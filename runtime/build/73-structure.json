@@ -1,0 +1,652 @@
+{
+ "note": "生成物：改卡片或 runtime/inputs/structure.json 后重跑 `python structure_build.py`。除 KU 外，其余四层都是归位结果，不是源内断言。",
+ "domain": {
+  "id": "design-history",
+  "zh": "设计史",
+  "chapters": [
+   {
+    "id": "ch01",
+    "zh": "第1章 史前时代"
+   },
+   {
+    "id": "ch02",
+    "zh": "第2章 早期文明"
+   }
+  ],
+  "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
+ },
+ "stats": {
+  "ku": 51,
+  "placed": 50,
+  "unplaced": 1,
+  "topics": 12,
+  "themes": 4,
+  "dimensions": 7,
+  "topics_single": [
+   "social-form"
+  ],
+  "uncovered_fields": 24
+ },
+ "chapters": [
+  {
+   "id": "ch01",
+   "zh": "第1章 史前时代",
+   "declared": true,
+   "n": 45,
+   "docs": [
+    "ch01"
+   ]
+  },
+  {
+   "id": "ch02",
+   "zh": "第2章 早期文明",
+   "declared": true,
+   "n": 6,
+   "docs": [
+    "ch02"
+   ]
+  }
+ ],
+ "domain_label": "设计史 · 第1章 史前时代、第2章 早期文明",
+ "themes": [
+  {
+   "id": "making",
+   "zh": "造物与技术",
+   "note": "东西是怎么做出来的：从工业序列到具体器形，再到材料本身。",
+   "topics": [
+    "lithic-industry",
+    "lithic-objects",
+    "ceramics",
+    "rock-art",
+    "woodcraft",
+    "materials"
+   ],
+   "cards": [
+    "acheulean",
+    "adze-bce7000",
+    "arnhem-land-aboriginal-artists",
+    "aurignacian",
+    "cave-painting-bce40000",
+    "ch01-fig01-undated",
+    "ch01-fig02-bce500000",
+    "ch01-fig03-bce37000",
+    "ch01-fig04-bce3500",
+    "ch01-fig05-bce5000",
+    "clay",
+    "dugout-canoe-bce9000",
+    "greenstone",
+    "handaxe-bce1700000",
+    "holmgaard-bow-bce9000",
+    "jomon",
+    "levallois",
+    "mode-1-to-mode-5",
+    "mousterian",
+    "oldowan",
+    "plow-6000bp",
+    "pot-bce12000",
+    "potters-wheel-undated",
+    "seal-undated",
+    "sickle-18000bp",
+    "sumer",
+    "tassili-rock-art-bce2500"
+   ],
+   "n": 27
+  },
+  {
+   "id": "time-and-agent",
+   "zh": "时间与主体",
+   "note": "谁在什么时候做：分期框架、人科支系、生计形态。",
+   "topics": [
+    "periodization",
+    "social-form",
+    "hominin"
+   ],
+   "cards": [
+    "homo-habilis",
+    "homo-neanderthalensis",
+    "homo-sapiens",
+    "hunters-and-gatherers",
+    "mesolithic",
+    "neolithic",
+    "paleolithic",
+    "stone-age",
+    "three-age-system"
+   ],
+   "n": 9
+  },
+  {
+   "id": "space",
+   "zh": "空间与地点",
+   "note": "在哪做的、在哪找到的。",
+   "topics": [
+    "places"
+   ],
+   "cards": [
+    "arnhem-land",
+    "english-lake-district",
+    "langdale-pike-axe-factory",
+    "lascaux",
+    "mesopotamia",
+    "olduvai-gorge"
+   ],
+   "n": 6
+  },
+  {
+   "id": "knowledge",
+   "zh": "知识生产",
+   "note": "我们凭什么这么说：学者、机构与文献。",
+   "topics": [
+    "scholarship",
+    "publications"
+   ],
+   "cards": [
+    "daniel-wilson",
+    "leakey",
+    "mumford",
+    "national-museum-of-denmark",
+    "thomsen",
+    "transformations-of-man",
+    "world-history-a-new-perspective",
+    "world-history-roberts"
+   ],
+   "n": 8
+  }
+ ],
+ "topics": [
+  {
+   "id": "lithic-industry",
+   "zh": "石器工业（序列与工序）",
+   "theme": "making",
+   "note": "以工业名与技术编号为主的术语簇：奥杜韦、阿舍利、莫斯特、奥瑞纳、绳文，外加 Mode 1—5 的编号体系与勒瓦娄哇工序。",
+   "cards": [
+    "acheulean",
+    "aurignacian",
+    "jomon",
+    "levallois",
+    "mode-1-to-mode-5",
+    "mousterian",
+    "oldowan",
+    "sumer"
+   ],
+   "n": 8,
+   "types": {
+    "procedure": 1,
+    "term": 7
+   }
+  },
+  {
+   "id": "periodization",
+   "zh": "分期与三时代",
+   "theme": "time-and-agent",
+   "note": "旧／中／新石器与石器时代，以及托姆森的三时代体系——分期单位与分期学说放在一起，因为它们互相定义。",
+   "cards": [
+    "mesolithic",
+    "neolithic",
+    "paleolithic",
+    "stone-age",
+    "three-age-system"
+   ],
+   "n": 5,
+   "types": {
+    "concept": 1,
+    "term": 4
+   }
+  },
+  {
+   "id": "social-form",
+   "zh": "社会形态",
+   "theme": "time-and-agent",
+   "note": "只有狩猎采集者一张。单卡成簇是实况：本章只给了这一个社会形态名。",
+   "cards": [
+    "hunters-and-gatherers"
+   ],
+   "n": 1,
+   "types": {
+    "term": 1
+   }
+  },
+  {
+   "id": "lithic-objects",
+   "zh": "石器器物",
+   "theme": "making",
+   "note": "手斧、图1.01—1.04、镰刀、锛——型制层面的器物，与上一条的「工业」分开：一个是分类名，一个是具体物。",
+   "cards": [
+    "adze-bce7000",
+    "ch01-fig01-undated",
+    "ch01-fig02-bce500000",
+    "ch01-fig03-bce37000",
+    "ch01-fig04-bce3500",
+    "handaxe-bce1700000",
+    "plow-6000bp",
+    "potters-wheel-undated",
+    "seal-undated",
+    "sickle-18000bp"
+   ],
+   "n": 10,
+   "types": {
+    "work": 10
+   }
+  },
+  {
+   "id": "ceramics",
+   "zh": "陶器",
+   "theme": "making",
+   "note": "陶罐与图1.05 陶制炊具。",
+   "cards": [
+    "ch01-fig05-bce5000",
+    "pot-bce12000"
+   ],
+   "n": 2,
+   "types": {
+    "work": 2
+   }
+  },
+  {
+   "id": "rock-art",
+   "zh": "岩画与图像",
+   "theme": "making",
+   "note": "洞穴壁画与塔西利岩画；阿纳姆地原住民艺术家（group）也归此簇——它在本章只以岩画作者的身份出现。",
+   "cards": [
+    "arnhem-land-aboriginal-artists",
+    "cave-painting-bce40000",
+    "tassili-rock-art-bce2500"
+   ],
+   "n": 3,
+   "types": {
+    "group": 1,
+    "work": 2
+   }
+  },
+  {
+   "id": "woodcraft",
+   "zh": "木作与复合器具",
+   "theme": "making",
+   "note": "独木舟与候姆皋弓：本章唯一两件以木材为主体、且需要复合工序的器物。",
+   "cards": [
+    "dugout-canoe-bce9000",
+    "holmgaard-bow-bce9000"
+   ],
+   "n": 2,
+   "types": {
+    "work": 2
+   }
+  },
+  {
+   "id": "places",
+   "zh": "遗址与地点",
+   "theme": "space",
+   "note": "5 处遗址／区域。按「地方」成簇，不按主题拆散：它们在本章的作用是给器物与岩画定位。",
+   "cards": [
+    "arnhem-land",
+    "english-lake-district",
+    "langdale-pike-axe-factory",
+    "lascaux",
+    "mesopotamia",
+    "olduvai-gorge"
+   ],
+   "n": 6,
+   "types": {
+    "place": 6
+   }
+  },
+  {
+   "id": "materials",
+   "zh": "材料",
+   "theme": "making",
+   "note": "黏土与绿岩。",
+   "cards": [
+    "clay",
+    "greenstone"
+   ],
+   "n": 2,
+   "types": {
+    "material": 2
+   }
+  },
+  {
+   "id": "hominin",
+   "zh": "人科演化",
+   "theme": "time-and-agent",
+   "note": "能人、智人、尼安德特人。",
+   "cards": [
+    "homo-habilis",
+    "homo-neanderthalensis",
+    "homo-sapiens"
+   ],
+   "n": 3,
+   "types": {
+    "taxon": 3
+   }
+  },
+  {
+   "id": "scholarship",
+   "zh": "学者与学科",
+   "theme": "knowledge",
+   "note": "利基、托姆森、威尔逊、芒福德与丹麦国家博物馆：本章的学科史线。",
+   "cards": [
+    "daniel-wilson",
+    "leakey",
+    "mumford",
+    "national-museum-of-denmark",
+    "thomsen"
+   ],
+   "n": 5,
+   "types": {
+    "institution": 1,
+    "person": 4
+   }
+  },
+  {
+   "id": "publications",
+   "zh": "文献",
+   "theme": "knowledge",
+   "note": "三本专著，只有书目身份，没有内容与接受史。",
+   "cards": [
+    "transformations-of-man",
+    "world-history-a-new-perspective",
+    "world-history-roberts"
+   ],
+   "n": 3,
+   "types": {
+    "publication": 3
+   }
+  }
+ ],
+ "dimensions": [
+  {
+   "id": "form",
+   "zh": "形态与结构",
+   "question": "它长什么样，各部分的构成关系如何",
+   "fields": [
+    "format_structure",
+    "visual_features",
+    "design_analysis",
+    "dimensions",
+    "characteristics",
+    "distinctions",
+    "properties",
+    "representation"
+   ],
+   "cards": 32
+  },
+  {
+   "id": "material",
+   "zh": "材料",
+   "question": "用什么做的，材料的限制在哪",
+   "fields": [
+    "medium_material",
+    "material_name_zh",
+    "inputs",
+    "constraints"
+   ],
+   "cards": 18
+  },
+  {
+   "id": "technique",
+   "zh": "技术与工序",
+   "question": "怎么做的，工序与操作机制是什么",
+   "fields": [
+    "technique",
+    "process_steps",
+    "operating_mechanism",
+    "roles",
+    "evolution",
+    "development_period",
+    "behavior_evidence",
+    "information_encoding"
+   ],
+   "cards": 20
+  },
+  {
+   "id": "function",
+   "zh": "功能与用途",
+   "question": "用来做什么，用途是实测还是推测",
+   "fields": [
+    "function_use",
+    "applications",
+    "purpose",
+    "outputs"
+   ],
+   "cards": 18
+  },
+  {
+   "id": "time",
+   "zh": "时间",
+   "question": "什么时候的，年代给定到什么精度",
+   "fields": [
+    "date",
+    "time_range",
+    "existence_range",
+    "period",
+    "active_period",
+    "earliest_use",
+    "historical_context",
+    "period_role"
+   ],
+   "cards": 39
+  },
+  {
+   "id": "context",
+   "zh": "语境与归属",
+   "question": "在哪、归谁、现在何处",
+   "fields": [
+    "production_context",
+    "administrative_context",
+    "region",
+    "geographic_range",
+    "collection_current",
+    "attribution_status",
+    "modern_name",
+    "rank",
+    "membership_rule",
+    "context"
+   ],
+   "cards": 24
+  },
+  {
+   "id": "meaning",
+   "zh": "意义与解释",
+   "question": "它意味着什么，学界对它的解释是什么",
+   "fields": [
+    "significance",
+    "impact",
+    "proposition",
+    "core_arguments",
+    "major_contributions",
+    "contribution_scope",
+    "taxonomic_debate",
+    "usage_history",
+    "relation_to_design",
+    "historical_role",
+    "definition",
+    "scope_note"
+   ],
+   "cards": 44
+  }
+ ],
+ "matrix": {
+  "making": {
+   "form": 26,
+   "material": 18,
+   "technique": 16,
+   "function": 18,
+   "time": 21,
+   "context": 14,
+   "meaning": 25
+  },
+  "time-and-agent": {
+   "form": 5,
+   "material": 0,
+   "technique": 4,
+   "function": 0,
+   "time": 9,
+   "context": 4,
+   "meaning": 7
+  },
+  "space": {
+   "form": 0,
+   "material": 0,
+   "technique": 0,
+   "function": 0,
+   "time": 6,
+   "context": 6,
+   "meaning": 5
+  },
+  "knowledge": {
+   "form": 0,
+   "material": 0,
+   "technique": 0,
+   "function": 0,
+   "time": 3,
+   "context": 0,
+   "meaning": 6
+  }
+ },
+ "topic_matrix": {
+  "lithic-industry": {
+   "form": 7,
+   "material": 1,
+   "technique": 1,
+   "function": 1,
+   "time": 5,
+   "context": 0,
+   "meaning": 7
+  },
+  "periodization": {
+   "form": 4,
+   "material": 0,
+   "technique": 1,
+   "function": 0,
+   "time": 5,
+   "context": 1,
+   "meaning": 5
+  },
+  "social-form": {
+   "form": 1,
+   "material": 0,
+   "technique": 0,
+   "function": 0,
+   "time": 1,
+   "context": 0,
+   "meaning": 1
+  },
+  "lithic-objects": {
+   "form": 10,
+   "material": 9,
+   "technique": 7,
+   "function": 10,
+   "time": 10,
+   "context": 7,
+   "meaning": 10
+  },
+  "ceramics": {
+   "form": 2,
+   "material": 2,
+   "technique": 2,
+   "function": 2,
+   "time": 2,
+   "context": 2,
+   "meaning": 2
+  },
+  "rock-art": {
+   "form": 3,
+   "material": 2,
+   "technique": 2,
+   "function": 1,
+   "time": 2,
+   "context": 3,
+   "meaning": 2
+  },
+  "woodcraft": {
+   "form": 2,
+   "material": 2,
+   "technique": 2,
+   "function": 2,
+   "time": 2,
+   "context": 2,
+   "meaning": 2
+  },
+  "places": {
+   "form": 0,
+   "material": 0,
+   "technique": 0,
+   "function": 0,
+   "time": 6,
+   "context": 6,
+   "meaning": 5
+  },
+  "materials": {
+   "form": 2,
+   "material": 2,
+   "technique": 2,
+   "function": 2,
+   "time": 0,
+   "context": 0,
+   "meaning": 2
+  },
+  "hominin": {
+   "form": 0,
+   "material": 0,
+   "technique": 3,
+   "function": 0,
+   "time": 3,
+   "context": 3,
+   "meaning": 1
+  },
+  "scholarship": {
+   "form": 0,
+   "material": 0,
+   "technique": 0,
+   "function": 0,
+   "time": 3,
+   "context": 0,
+   "meaning": 5
+  },
+  "publications": {
+   "form": 0,
+   "material": 0,
+   "technique": 0,
+   "function": 0,
+   "time": 0,
+   "context": 0,
+   "meaning": 1
+  }
+ },
+ "unplaced": [
+  {
+   "slug": "cuneiform",
+   "title": "楔形文字",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  }
+ ],
+ "warnings": [],
+ "uncovered_fields": [
+  "action_name",
+  "bibliographic_boundary",
+  "birth_death",
+  "boundary_note",
+  "concept_zh",
+  "constituent_terms",
+  "etymology",
+  "expertise",
+  "group_name_zh",
+  "image_assets",
+  "instance_boundary",
+  "name_original",
+  "nationality",
+  "occupation",
+  "official_name",
+  "resources",
+  "taxon_name_original",
+  "taxon_name_zh",
+  "term_original",
+  "term_original_language",
+  "term_zh",
+  "title_original",
+  "translation_note",
+  "translation_status"
+ ]
+}

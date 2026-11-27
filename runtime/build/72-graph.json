@@ -1,0 +1,2911 @@
+{
+ "note": "生成物：改卡片后重跑 `python graph.py`；空白节点是标了「待建」的端点，不是卡。",
+ "stats": {
+  "nodes": 64,
+  "built": 51,
+  "blank": 13,
+  "edges": 116,
+  "components": 12,
+  "bridges": 3,
+  "pairing": {
+   "missing": 15,
+   "no_inverse": 17,
+   "paired": 48,
+   "paired_synonym": 16,
+   "target_unbuilt": 20
+  }
+ },
+ "nodes": [
+  {
+   "ku": "units/terms/acheulean",
+   "slug": "acheulean",
+   "built": true,
+   "title": "阿舍利（Acheulean）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 5,
+   "out": 4,
+   "component": "C2"
+  },
+  {
+   "ku": "units/works/adze-bce7000",
+   "slug": "adze-bce7000",
+   "built": true,
+   "title": "扁斧（型制）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 3,
+   "component": "C1"
+  },
+  {
+   "ku": "units/places/arnhem-land",
+   "slug": "arnhem-land",
+   "built": true,
+   "title": "阿纳姆地（Arnhem Land）",
+   "type": "place",
+   "sub_type": "region",
+   "in": 1,
+   "out": 1,
+   "component": "C6"
+  },
+  {
+   "ku": "units/groups/arnhem-land-aboriginal-artists",
+   "slug": "arnhem-land-aboriginal-artists",
+   "built": true,
+   "title": "阿纳姆地原住民艺术家（Aboriginal artists of Arnhem Land）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 1,
+   "out": 1,
+   "component": "C6"
+  },
+  {
+   "ku": "units/terms/aurignacian",
+   "slug": "aurignacian",
+   "built": true,
+   "title": "奥瑞纳（Aurignacian）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 4,
+   "out": 5,
+   "component": "C2"
+  },
+  {
+   "ku": "units/works/cave-painting-bce40000",
+   "slug": "cave-painting-bce40000",
+   "built": true,
+   "title": "洞穴壁画（型制）",
+   "type": "work",
+   "sub_type": "rock_art",
+   "in": 2,
+   "out": 3,
+   "component": "C1"
+  },
+  {
+   "ku": "units/works/ch01-fig01-undated",
+   "slug": "ch01-fig01-undated",
+   "built": true,
+   "title": "图1.01 奥杜韦砍斫器（玛卡龚杜雷出土）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 3,
+   "component": "C2"
+  },
+  {
+   "ku": "units/works/ch01-fig02-bce500000",
+   "slug": "ch01-fig02-bce500000",
+   "built": true,
+   "title": "阿舍利手斧（未核）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 2,
+   "out": 1,
+   "component": "C2"
+  },
+  {
+   "ku": "units/works/ch01-fig03-bce37000",
+   "slug": "ch01-fig03-bce37000",
+   "built": true,
+   "title": "图1.03 奥瑞纳 Mode 4 长火石刀",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 1,
+   "out": 3,
+   "component": "C2"
+  },
+  {
+   "ku": "units/works/ch01-fig04-bce3500",
+   "slug": "ch01-fig04-bce3500",
+   "built": true,
+   "title": "图1.04 绿岩斧（兰代尔派克工场产品）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 3,
+   "out": 5,
+   "component": "C1"
+  },
+  {
+   "ku": "units/works/ch01-fig05-bce5000",
+   "slug": "ch01-fig05-bce5000",
+   "built": true,
+   "title": "图1.05 陶制炊具（绳文）",
+   "type": "work",
+   "sub_type": "ceramics",
+   "in": 2,
+   "out": 3,
+   "component": "C3"
+  },
+  {
+   "ku": "units/materials/clay",
+   "slug": "clay",
+   "built": true,
+   "title": "黏土（clay）",
+   "type": "material",
+   "sub_type": "ceramic",
+   "in": 1,
+   "out": 2,
+   "component": "C3"
+  },
+  {
+   "ku": "units/terms/cuneiform",
+   "slug": "cuneiform",
+   "built": true,
+   "title": "楔形文字",
+   "type": "term",
+   "sub_type": "technical_term",
+   "in": 0,
+   "out": 1,
+   "component": "C4"
+  },
+  {
+   "ku": "units/persons/daniel-wilson",
+   "slug": "daniel-wilson",
+   "built": true,
+   "title": "丹尼尔·威尔逊（Daniel Wilson）",
+   "type": "person",
+   "sub_type": "scholar",
+   "in": 1,
+   "out": 1,
+   "component": "C1"
+  },
+  {
+   "ku": "units/works/dugout-canoe-bce9000",
+   "slug": "dugout-canoe-bce9000",
+   "built": true,
+   "title": "独木舟",
+   "type": "work",
+   "sub_type": "vehicle",
+   "in": 1,
+   "out": 2,
+   "component": "C7"
+  },
+  {
+   "ku": "units/places/english-lake-district",
+   "slug": "english-lake-district",
+   "built": true,
+   "title": "英国湖区（English Lake District）",
+   "type": "place",
+   "sub_type": "region",
+   "in": 3,
+   "out": 3,
+   "component": "C1"
+  },
+  {
+   "ku": "units/materials/greenstone",
+   "slug": "greenstone",
+   "built": true,
+   "title": "绿岩（greenstone）",
+   "type": "material",
+   "sub_type": "stone",
+   "in": 2,
+   "out": 3,
+   "component": "C1"
+  },
+  {
+   "ku": "units/works/handaxe-bce1700000",
+   "slug": "handaxe-bce1700000",
+   "built": true,
+   "title": "手斧（型制）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 1,
+   "out": 3,
+   "component": "C2"
+  },
+  {
+   "ku": "units/works/holmgaard-bow-bce9000",
+   "slug": "holmgaard-bow-bce9000",
+   "built": true,
+   "title": "候姆皋弓（Holmgaard bow）",
+   "type": "work",
+   "sub_type": "weapon",
+   "in": 1,
+   "out": 3,
+   "component": "C7"
+  },
+  {
+   "ku": "units/taxons/homo-habilis",
+   "slug": "homo-habilis",
+   "built": true,
+   "title": "能人（Homo habilis）",
+   "type": "taxon",
+   "sub_type": "species",
+   "in": 2,
+   "out": 2,
+   "component": "C2"
+  },
+  {
+   "ku": "units/taxons/homo-neanderthalensis",
+   "slug": "homo-neanderthalensis",
+   "built": true,
+   "title": "穴居人（Neanderthal）",
+   "type": "taxon",
+   "sub_type": "subspecies",
+   "in": 2,
+   "out": 2,
+   "component": "C2"
+  },
+  {
+   "ku": "units/taxons/homo-sapiens",
+   "slug": "homo-sapiens",
+   "built": true,
+   "title": "智人（Homo sapiens）",
+   "type": "taxon",
+   "sub_type": "species",
+   "in": 4,
+   "out": 2,
+   "component": "C2"
+  },
+  {
+   "ku": "units/terms/hunters-and-gatherers",
+   "slug": "hunters-and-gatherers",
+   "built": true,
+   "title": "狩猎者和采集者（Hunter-Gatherers）",
+   "type": "term",
+   "sub_type": "social_form_name",
+   "in": 1,
+   "out": 1,
+   "component": "C5"
+  },
+  {
+   "ku": "units/terms/jomon",
+   "slug": "jomon",
+   "built": true,
+   "title": "绳文（Jomon）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 2,
+   "out": 2,
+   "component": "C3"
+  },
+  {
+   "ku": "units/places/langdale-pike-axe-factory",
+   "slug": "langdale-pike-axe-factory",
+   "built": true,
+   "title": "兰代尔派克斧头工场（Langdale Pike）",
+   "type": "place",
+   "sub_type": "site",
+   "in": 2,
+   "out": 2,
+   "component": "C1"
+  },
+  {
+   "ku": "units/places/lascaux",
+   "slug": "lascaux",
+   "built": true,
+   "title": "拉斯科洞窟（Lascaux）",
+   "type": "place",
+   "sub_type": "site",
+   "in": 2,
+   "out": 2,
+   "component": "C1"
+  },
+  {
+   "ku": "units/persons/leakey",
+   "slug": "leakey",
+   "built": true,
+   "title": "路易斯·利基（Louis Leakey）",
+   "type": "person",
+   "sub_type": "scholar",
+   "in": 3,
+   "out": 3,
+   "component": "C2"
+  },
+  {
+   "ku": "units/procedures/levallois",
+   "slug": "levallois",
+   "built": true,
+   "title": "勒瓦卢瓦技术（Levallois technique）",
+   "type": "procedure",
+   "sub_type": "craft_technique",
+   "in": 2,
+   "out": 2,
+   "component": "C2"
+  },
+  {
+   "ku": "units/terms/mesolithic",
+   "slug": "mesolithic",
+   "built": true,
+   "title": "中石器时代（Mesolithic）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 4,
+   "out": 3,
+   "component": "C1"
+  },
+  {
+   "ku": "units/places/mesopotamia",
+   "slug": "mesopotamia",
+   "built": true,
+   "title": "美索不达米亚",
+   "type": "place",
+   "sub_type": "region",
+   "in": 1,
+   "out": 1,
+   "component": "C4"
+  },
+  {
+   "ku": "units/terms/mode-1-to-mode-5",
+   "slug": "mode-1-to-mode-5",
+   "built": true,
+   "title": "Mode 1—Mode 5（五阶段体系）",
+   "type": "term",
+   "sub_type": "classification",
+   "in": 4,
+   "out": 4,
+   "component": "C2"
+  },
+  {
+   "ku": "units/terms/mousterian",
+   "slug": "mousterian",
+   "built": true,
+   "title": "莫斯特（Mousterian）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 4,
+   "out": 5,
+   "component": "C2"
+  },
+  {
+   "ku": "units/persons/mumford",
+   "slug": "mumford",
+   "built": true,
+   "title": "刘易斯·芒福德（Lewis Mumford）",
+   "type": "person",
+   "sub_type": "theorist",
+   "in": 2,
+   "out": 2,
+   "component": "C5"
+  },
+  {
+   "ku": "units/institutions/national-museum-of-denmark",
+   "slug": "national-museum-of-denmark",
+   "built": true,
+   "title": "丹麦国家博物馆（National Museum of Denmark）",
+   "type": "institution",
+   "sub_type": "museum",
+   "in": 2,
+   "out": 2,
+   "component": "C1"
+  },
+  {
+   "ku": "units/terms/neolithic",
+   "slug": "neolithic",
+   "built": true,
+   "title": "新石器时代（Neolithic）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 4,
+   "out": 3,
+   "component": "C1"
+  },
+  {
+   "ku": "units/terms/oldowan",
+   "slug": "oldowan",
+   "built": true,
+   "title": "奥杜韦文化（Oldowan）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 4,
+   "out": 4,
+   "component": "C2"
+  },
+  {
+   "ku": "units/places/olduvai-gorge",
+   "slug": "olduvai-gorge",
+   "built": true,
+   "title": "奥杜韦峡谷（Olduvai Gorge）",
+   "type": "place",
+   "sub_type": "site",
+   "in": 2,
+   "out": 2,
+   "component": "C2"
+  },
+  {
+   "ku": "units/terms/paleolithic",
+   "slug": "paleolithic",
+   "built": true,
+   "title": "旧石器时代（Paleolithic）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 3,
+   "out": 2,
+   "component": "C1"
+  },
+  {
+   "ku": "units/works/plow-6000bp",
+   "slug": "plow-6000bp",
+   "built": true,
+   "title": "犁（型制）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 0,
+   "component": "C8"
+  },
+  {
+   "ku": "units/works/pot-bce12000",
+   "slug": "pot-bce12000",
+   "built": true,
+   "title": "陶罐（型制）",
+   "type": "work",
+   "sub_type": "ceramics",
+   "in": 2,
+   "out": 4,
+   "component": "C3"
+  },
+  {
+   "ku": "units/works/potters-wheel-undated",
+   "slug": "potters-wheel-undated",
+   "built": true,
+   "title": "陶轮（型制）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 0,
+   "component": "C9"
+  },
+  {
+   "ku": "units/works/seal-undated",
+   "slug": "seal-undated",
+   "built": true,
+   "title": "印章（型制）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 0,
+   "component": "C10"
+  },
+  {
+   "ku": "units/works/sickle-18000bp",
+   "slug": "sickle-18000bp",
+   "built": true,
+   "title": "镰刀（型制）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 2,
+   "component": "C1"
+  },
+  {
+   "ku": "units/terms/stone-age",
+   "slug": "stone-age",
+   "built": true,
+   "title": "石器时代（Stone Age）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 4,
+   "out": 4,
+   "component": "C1"
+  },
+  {
+   "ku": "units/terms/sumer",
+   "slug": "sumer",
+   "built": true,
+   "title": "苏美尔",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 2,
+   "out": 1,
+   "component": "C4"
+  },
+  {
+   "ku": "units/works/tassili-rock-art-bce2500",
+   "slug": "tassili-rock-art-bce2500",
+   "built": true,
+   "title": "阿杰尔高原岩画",
+   "type": "work",
+   "sub_type": "rock_art",
+   "in": 2,
+   "out": 4,
+   "component": "C1"
+  },
+  {
+   "ku": "units/persons/thomsen",
+   "slug": "thomsen",
+   "built": true,
+   "title": "克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）",
+   "type": "person",
+   "sub_type": "scholar",
+   "in": 2,
+   "out": 2,
+   "component": "C1"
+  },
+  {
+   "ku": "units/concepts/three-age-system",
+   "slug": "three-age-system",
+   "built": true,
+   "title": "三时代体系（Three-Age System）",
+   "type": "concept",
+   "sub_type": "doctrine",
+   "in": 2,
+   "out": 2,
+   "component": "C1"
+  },
+  {
+   "ku": "units/publications/transformations-of-man",
+   "slug": "transformations-of-man",
+   "built": true,
+   "title": "《人类进化过程》（The Transformations of Man）",
+   "type": "publication",
+   "sub_type": "monograph",
+   "in": 1,
+   "out": 1,
+   "component": "C5"
+  },
+  {
+   "ku": "units/publications/world-history-a-new-perspective",
+   "slug": "world-history-a-new-perspective",
+   "built": true,
+   "title": "《世界历史：新观点》（World History: A New Perspective）",
+   "type": "publication",
+   "sub_type": "monograph",
+   "in": 0,
+   "out": 0,
+   "component": "C11"
+  },
+  {
+   "ku": "units/publications/world-history-roberts",
+   "slug": "world-history-roberts",
+   "built": true,
+   "title": "《世界历史》（History of the World）",
+   "type": "publication",
+   "sub_type": "monograph",
+   "in": 0,
+   "out": 0,
+   "component": "C12"
+  },
+  {
+   "ku": "units/places/aurignac",
+   "slug": "places/aurignac",
+   "built": false,
+   "title": "奥瑞纳克村",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/places/denmark",
+   "slug": "places/denmark",
+   "built": false,
+   "title": "丹麦",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/places/melka-kunrure",
+   "slug": "places/melka-kunrure",
+   "built": false,
+   "title": "玛卡龚杜雷",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/places/saint-acheul",
+   "slug": "places/saint-acheul",
+   "built": false,
+   "title": "圣阿舍利",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/places/tassili-n-ajjer",
+   "slug": "places/tassili-n-ajjer",
+   "built": false,
+   "title": "阿杰尔高原",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/procedures/bifacial-flaking",
+   "slug": "procedures/bifacial-flaking",
+   "built": false,
+   "title": "两面对称打制",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/procedures/composite-hafting",
+   "slug": "procedures/composite-hafting",
+   "built": false,
+   "title": "复合工具装柄",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/procedures/grinding-polishing",
+   "slug": "procedures/grinding-polishing",
+   "built": false,
+   "title": "石器的打磨与抛光",
+   "type": null,
+   "sub_type": null,
+   "in": 5,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/procedures/mode5-microlith",
+   "slug": "procedures/mode5-microlith",
+   "built": false,
+   "title": "Mode 5 细石器工艺",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/procedures/pottery",
+   "slug": "procedures/pottery",
+   "built": false,
+   "title": "陶器制作",
+   "type": null,
+   "sub_type": null,
+   "in": 4,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/procedures/prepared-core",
+   "slug": "procedures/prepared-core",
+   "built": false,
+   "title": "精制岩心打片",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/procedures/wood-shaping",
+   "slug": "procedures/wood-shaping",
+   "built": false,
+   "title": "木材削制与塑形",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  },
+  {
+   "ku": "units/terms/rock-art",
+   "slug": "terms/rock-art",
+   "built": false,
+   "title": "文献综述所述岩画传统",
+   "type": null,
+   "sub_type": null,
+   "in": 1,
+   "out": 0,
+   "component": null
+  }
+ ],
+ "edges": [
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/terms/acheulean",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/places/olduvai-gorge",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/persons/leakey",
+   "predicate": "discovered_by",
+   "inverse": "discoverer_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/places/saint-acheul",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/terms/mousterian",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/works/ch01-fig02-bce500000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig02-bce500000",
+   "to": "units/terms/acheulean",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-habilis",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-habilis",
+   "to": "units/persons/leakey",
+   "predicate": "associated_person",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/taxons/homo-habilis",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/terms/aurignacian",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-neanderthalensis",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-neanderthalensis",
+   "to": "units/procedures/levallois",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/terms/mousterian",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/places/aurignac",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/works/ch01-fig03-bce37000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/terms/acheulean",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/terms/aurignacian",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/procedures/levallois",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/taxons/homo-neanderthalensis",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/jomon",
+   "to": "units/works/ch01-fig05-bce5000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/jomon",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/terms/paleolithic",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/terms/mesolithic",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/terms/neolithic",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/concepts/three-age-system",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/paleolithic",
+   "to": "units/terms/stone-age",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/paleolithic",
+   "to": "units/terms/mesolithic",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/terms/stone-age",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/terms/paleolithic",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/terms/neolithic",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/terms/stone-age",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/terms/mesolithic",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/terms/acheulean",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/works/ch01-fig02-bce500000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/procedures/bifacial-flaking",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/ch01-fig01-undated",
+   "to": "units/terms/oldowan",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig01-undated",
+   "to": "units/places/melka-kunrure",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/ch01-fig01-undated",
+   "to": "units/works/handaxe-bce1700000",
+   "predicate": "variant_of",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig03-bce37000",
+   "to": "units/terms/aurignacian",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig03-bce37000",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig03-bce37000",
+   "to": "units/procedures/prepared-core",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/places/langdale-pike-axe-factory",
+   "predicate": "produced_at",
+   "inverse": "production_site_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/places/english-lake-district",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/materials/greenstone",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/terms/neolithic",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/terms/jomon",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/works/pot-bce12000",
+   "predicate": "variant_of",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/works/ch01-fig05-bce5000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/terms/jomon",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/materials/clay",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/dugout-canoe-bce9000",
+   "to": "units/procedures/mode5-microlith",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/dugout-canoe-bce9000",
+   "to": "units/works/holmgaard-bow-bce9000",
+   "predicate": "associated_work",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/holmgaard-bow-bce9000",
+   "to": "units/places/denmark",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/holmgaard-bow-bce9000",
+   "to": "units/works/dugout-canoe-bce9000",
+   "predicate": "associated_work",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/holmgaard-bow-bce9000",
+   "to": "units/procedures/wood-shaping",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/sickle-18000bp",
+   "to": "units/terms/neolithic",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/sickle-18000bp",
+   "to": "units/procedures/composite-hafting",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/adze-bce7000",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/adze-bce7000",
+   "to": "units/terms/mesolithic",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/adze-bce7000",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "variant_of",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/cave-painting-bce40000",
+   "to": "units/places/lascaux",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/cave-painting-bce40000",
+   "to": "units/works/tassili-rock-art-bce2500",
+   "predicate": "associated_work",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/cave-painting-bce40000",
+   "to": "units/terms/paleolithic",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/places/tassili-n-ajjer",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/works/cave-painting-bce40000",
+   "predicate": "associated_work",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/places/lascaux",
+   "predicate": "associated_work",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/terms/rock-art",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/places/olduvai-gorge",
+   "to": "units/terms/oldowan",
+   "predicate": "name_source_of",
+   "inverse": "named_after",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/olduvai-gorge",
+   "to": "units/persons/leakey",
+   "predicate": "excavation_site_of",
+   "inverse": "excavated_at",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/materials/greenstone",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/places/langdale-pike-axe-factory",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/places/langdale-pike-axe-factory",
+   "to": "units/places/english-lake-district",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/langdale-pike-axe-factory",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "production_site_of",
+   "inverse": "produced_at",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/lascaux",
+   "to": "units/works/cave-painting-bce40000",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/lascaux",
+   "to": "units/works/tassili-rock-art-bce2500",
+   "predicate": "associated_work",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/arnhem-land",
+   "to": "units/groups/arnhem-land-aboriginal-artists",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/materials/clay",
+   "to": "units/works/pot-bce12000",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/materials/clay",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/materials/greenstone",
+   "to": "units/places/english-lake-district",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/materials/greenstone",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "built": false,
+   "pending": true
+  },
+  {
+   "from": "units/materials/greenstone",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/procedures/levallois",
+   "to": "units/terms/mousterian",
+   "predicate": "procedure_used_by",
+   "inverse": "uses_procedure",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/procedures/levallois",
+   "to": "units/taxons/homo-neanderthalensis",
+   "predicate": "procedure_used_by",
+   "inverse": "uses_procedure",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/oldowan",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/acheulean",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/mousterian",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/aurignacian",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/concepts/three-age-system",
+   "to": "units/terms/stone-age",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/concepts/three-age-system",
+   "to": "units/persons/thomsen",
+   "predicate": "introduced_by",
+   "inverse": "introducer_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/institutions/national-museum-of-denmark",
+   "to": "units/persons/daniel-wilson",
+   "predicate": "associated_person",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/institutions/national-museum-of-denmark",
+   "to": "units/persons/thomsen",
+   "predicate": "associated_person",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/hunters-and-gatherers",
+   "to": "units/persons/mumford",
+   "predicate": "associated_person",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/leakey",
+   "to": "units/terms/oldowan",
+   "predicate": "discoverer_of",
+   "inverse": "discovered_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/leakey",
+   "to": "units/places/olduvai-gorge",
+   "predicate": "excavated_at",
+   "inverse": "excavation_site_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/leakey",
+   "to": "units/taxons/homo-habilis",
+   "predicate": "associated_person",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/thomsen",
+   "to": "units/concepts/three-age-system",
+   "predicate": "introducer_of",
+   "inverse": "introduced_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/thomsen",
+   "to": "units/institutions/national-museum-of-denmark",
+   "predicate": "associated_institution",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/daniel-wilson",
+   "to": "units/institutions/national-museum-of-denmark",
+   "predicate": "associated_institution",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/mumford",
+   "to": "units/publications/transformations-of-man",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/mumford",
+   "to": "units/terms/hunters-and-gatherers",
+   "predicate": "associated_person",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/groups/arnhem-land-aboriginal-artists",
+   "to": "units/places/arnhem-land",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/publications/transformations-of-man",
+   "to": "units/persons/mumford",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/mesopotamia",
+   "to": "units/terms/sumer",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/sumer",
+   "to": "units/places/mesopotamia",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/cuneiform",
+   "to": "units/terms/sumer",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "built": true,
+   "pending": false
+  }
+ ],
+ "components": [
+  {
+   "size": 17,
+   "members": [
+    "adze-bce7000",
+    "cave-painting-bce40000",
+    "ch01-fig04-bce3500",
+    "daniel-wilson",
+    "english-lake-district",
+    "greenstone",
+    "langdale-pike-axe-factory",
+    "lascaux",
+    "mesolithic",
+    "national-museum-of-denmark",
+    "neolithic",
+    "paleolithic",
+    "sickle-18000bp",
+    "stone-age",
+    "tassili-rock-art-bce2500",
+    "thomsen",
+    "three-age-system"
+   ],
+   "types": {
+    "concept": 1,
+    "institution": 1,
+    "material": 1,
+    "person": 2,
+    "place": 3,
+    "term": 4,
+    "work": 5
+   },
+   "id": "C1"
+  },
+  {
+   "size": 15,
+   "members": [
+    "acheulean",
+    "aurignacian",
+    "ch01-fig01-undated",
+    "ch01-fig02-bce500000",
+    "ch01-fig03-bce37000",
+    "handaxe-bce1700000",
+    "homo-habilis",
+    "homo-neanderthalensis",
+    "homo-sapiens",
+    "leakey",
+    "levallois",
+    "mode-1-to-mode-5",
+    "mousterian",
+    "oldowan",
+    "olduvai-gorge"
+   ],
+   "types": {
+    "person": 1,
+    "place": 1,
+    "procedure": 1,
+    "taxon": 3,
+    "term": 5,
+    "work": 4
+   },
+   "id": "C2"
+  },
+  {
+   "size": 4,
+   "members": [
+    "ch01-fig05-bce5000",
+    "clay",
+    "jomon",
+    "pot-bce12000"
+   ],
+   "types": {
+    "material": 1,
+    "term": 1,
+    "work": 2
+   },
+   "id": "C3"
+  },
+  {
+   "size": 3,
+   "members": [
+    "cuneiform",
+    "mesopotamia",
+    "sumer"
+   ],
+   "types": {
+    "place": 1,
+    "term": 2
+   },
+   "id": "C4"
+  },
+  {
+   "size": 3,
+   "members": [
+    "hunters-and-gatherers",
+    "mumford",
+    "transformations-of-man"
+   ],
+   "types": {
+    "person": 1,
+    "publication": 1,
+    "term": 1
+   },
+   "id": "C5"
+  },
+  {
+   "size": 2,
+   "members": [
+    "arnhem-land",
+    "arnhem-land-aboriginal-artists"
+   ],
+   "types": {
+    "group": 1,
+    "place": 1
+   },
+   "id": "C6"
+  },
+  {
+   "size": 2,
+   "members": [
+    "dugout-canoe-bce9000",
+    "holmgaard-bow-bce9000"
+   ],
+   "types": {
+    "work": 2
+   },
+   "id": "C7"
+  },
+  {
+   "size": 1,
+   "members": [
+    "plow-6000bp"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C8"
+  },
+  {
+   "size": 1,
+   "members": [
+    "potters-wheel-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C9"
+  },
+  {
+   "size": 1,
+   "members": [
+    "seal-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C10"
+  },
+  {
+   "size": 1,
+   "members": [
+    "world-history-a-new-perspective"
+   ],
+   "types": {
+    "publication": 1
+   },
+   "id": "C11"
+  },
+  {
+   "size": 1,
+   "members": [
+    "world-history-roberts"
+   ],
+   "types": {
+    "publication": 1
+   },
+   "id": "C12"
+  }
+ ],
+ "pairing": [
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/terms/acheulean",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/places/olduvai-gorge",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "site"
+  },
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/persons/leakey",
+   "predicate": "discovered_by",
+   "inverse": "discoverer_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "scholar"
+  },
+  {
+   "from": "units/terms/oldowan",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired_synonym",
+   "via": "includes_unit",
+   "to_type": "term",
+   "to_sub": "classification"
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/places/saint-acheul",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/terms/mousterian",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired_synonym",
+   "via": "includes_unit",
+   "to_type": "term",
+   "to_sub": "classification"
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/works/ch01-fig02-bce500000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/works/ch01-fig02-bce500000",
+   "to": "units/terms/acheulean",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/taxons/homo-habilis",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "status": "paired",
+   "to_type": "taxon",
+   "to_sub": "species"
+  },
+  {
+   "from": "units/taxons/homo-habilis",
+   "to": "units/persons/leakey",
+   "predicate": "associated_person",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "person",
+   "to_sub": "scholar"
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/taxons/homo-habilis",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "status": "paired",
+   "to_type": "taxon",
+   "to_sub": "species"
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/terms/aurignacian",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/taxons/homo-neanderthalensis",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "missing",
+   "to_type": "taxon",
+   "to_sub": "species"
+  },
+  {
+   "from": "units/taxons/homo-neanderthalensis",
+   "to": "units/procedures/levallois",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "paired",
+   "to_type": "procedure",
+   "to_sub": "craft_technique"
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "status": "paired",
+   "to_type": "taxon",
+   "to_sub": "species"
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/terms/mousterian",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired_synonym",
+   "via": "includes_unit",
+   "to_type": "term",
+   "to_sub": "classification"
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/places/aurignac",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/terms/aurignacian",
+   "to": "units/works/ch01-fig03-bce37000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/terms/acheulean",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/terms/aurignacian",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/terms/mode-1-to-mode-5",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired_synonym",
+   "via": "includes_unit",
+   "to_type": "term",
+   "to_sub": "classification"
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/procedures/levallois",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "paired",
+   "to_type": "procedure",
+   "to_sub": "craft_technique"
+  },
+  {
+   "from": "units/terms/mousterian",
+   "to": "units/taxons/homo-neanderthalensis",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "status": "missing",
+   "to_type": "taxon",
+   "to_sub": "subspecies"
+  },
+  {
+   "from": "units/terms/jomon",
+   "to": "units/works/ch01-fig05-bce5000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/terms/jomon",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/terms/paleolithic",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/terms/mesolithic",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/terms/neolithic",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/stone-age",
+   "to": "units/concepts/three-age-system",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired",
+   "to_type": "concept",
+   "to_sub": "doctrine"
+  },
+  {
+   "from": "units/terms/paleolithic",
+   "to": "units/terms/stone-age",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired_synonym",
+   "via": "includes_unit",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/paleolithic",
+   "to": "units/terms/mesolithic",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/terms/stone-age",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired_synonym",
+   "via": "includes_unit",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/terms/paleolithic",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/terms/neolithic",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/terms/stone-age",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired_synonym",
+   "via": "includes_unit",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/terms/mesolithic",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/terms/acheulean",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/works/ch01-fig02-bce500000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "status": "missing",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/procedures/bifacial-flaking",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/ch01-fig01-undated",
+   "to": "units/terms/oldowan",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/works/ch01-fig01-undated",
+   "to": "units/places/melka-kunrure",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/ch01-fig01-undated",
+   "to": "units/works/handaxe-bce1700000",
+   "predicate": "variant_of",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/works/ch01-fig03-bce37000",
+   "to": "units/terms/aurignacian",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/works/ch01-fig03-bce37000",
+   "to": "units/taxons/homo-sapiens",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "status": "missing",
+   "to_type": "taxon",
+   "to_sub": "species"
+  },
+  {
+   "from": "units/works/ch01-fig03-bce37000",
+   "to": "units/procedures/prepared-core",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/places/langdale-pike-axe-factory",
+   "predicate": "produced_at",
+   "inverse": "production_site_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "site"
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/places/english-lake-district",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "missing",
+   "to_type": "place",
+   "to_sub": "region"
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/materials/greenstone",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "status": "paired",
+   "to_type": "material",
+   "to_sub": "stone"
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/terms/neolithic",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/terms/jomon",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/works/pot-bce12000",
+   "predicate": "variant_of",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/works/ch01-fig05-bce5000",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "status": "missing",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/terms/jomon",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/materials/clay",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "status": "paired",
+   "to_type": "material",
+   "to_sub": "ceramic"
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/dugout-canoe-bce9000",
+   "to": "units/procedures/mode5-microlith",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/dugout-canoe-bce9000",
+   "to": "units/works/holmgaard-bow-bce9000",
+   "predicate": "associated_work",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "weapon"
+  },
+  {
+   "from": "units/works/holmgaard-bow-bce9000",
+   "to": "units/places/denmark",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/holmgaard-bow-bce9000",
+   "to": "units/works/dugout-canoe-bce9000",
+   "predicate": "associated_work",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "vehicle"
+  },
+  {
+   "from": "units/works/holmgaard-bow-bce9000",
+   "to": "units/procedures/wood-shaping",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/sickle-18000bp",
+   "to": "units/terms/neolithic",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/works/sickle-18000bp",
+   "to": "units/procedures/composite-hafting",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/adze-bce7000",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/adze-bce7000",
+   "to": "units/terms/mesolithic",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/works/adze-bce7000",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "variant_of",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/works/cave-painting-bce40000",
+   "to": "units/places/lascaux",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "site"
+  },
+  {
+   "from": "units/works/cave-painting-bce40000",
+   "to": "units/works/tassili-rock-art-bce2500",
+   "predicate": "associated_work",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "rock_art"
+  },
+  {
+   "from": "units/works/cave-painting-bce40000",
+   "to": "units/terms/paleolithic",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/places/tassili-n-ajjer",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/works/cave-painting-bce40000",
+   "predicate": "associated_work",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "rock_art"
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/places/lascaux",
+   "predicate": "associated_work",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "place",
+   "to_sub": "site"
+  },
+  {
+   "from": "units/works/tassili-rock-art-bce2500",
+   "to": "units/terms/rock-art",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/places/olduvai-gorge",
+   "to": "units/terms/oldowan",
+   "predicate": "name_source_of",
+   "inverse": "named_after",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/places/olduvai-gorge",
+   "to": "units/persons/leakey",
+   "predicate": "excavation_site_of",
+   "inverse": "excavated_at",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "scholar"
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/materials/greenstone",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "status": "paired",
+   "to_type": "material",
+   "to_sub": "stone"
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/places/langdale-pike-axe-factory",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "place",
+   "to_sub": "site"
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/places/langdale-pike-axe-factory",
+   "to": "units/places/english-lake-district",
+   "predicate": "part_of",
+   "inverse": "contains",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "region"
+  },
+  {
+   "from": "units/places/langdale-pike-axe-factory",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "production_site_of",
+   "inverse": "produced_at",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/places/lascaux",
+   "to": "units/works/cave-painting-bce40000",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "rock_art"
+  },
+  {
+   "from": "units/places/lascaux",
+   "to": "units/works/tassili-rock-art-bce2500",
+   "predicate": "associated_work",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "work",
+   "to_sub": "rock_art"
+  },
+  {
+   "from": "units/places/arnhem-land",
+   "to": "units/groups/arnhem-land-aboriginal-artists",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "status": "paired",
+   "to_type": "group",
+   "to_sub": "people"
+  },
+  {
+   "from": "units/materials/clay",
+   "to": "units/works/pot-bce12000",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/materials/clay",
+   "to": "units/procedures/pottery",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/materials/greenstone",
+   "to": "units/places/english-lake-district",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "region"
+  },
+  {
+   "from": "units/materials/greenstone",
+   "to": "units/procedures/grinding-polishing",
+   "predicate": "uses_procedure",
+   "inverse": "procedure_used_by",
+   "status": "target_unbuilt",
+   "to_type": null,
+   "to_sub": null
+  },
+  {
+   "from": "units/materials/greenstone",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/procedures/levallois",
+   "to": "units/terms/mousterian",
+   "predicate": "procedure_used_by",
+   "inverse": "uses_procedure",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/procedures/levallois",
+   "to": "units/taxons/homo-neanderthalensis",
+   "predicate": "procedure_used_by",
+   "inverse": "uses_procedure",
+   "status": "paired",
+   "to_type": "taxon",
+   "to_sub": "subspecies"
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/oldowan",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/acheulean",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/mousterian",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/mode-1-to-mode-5",
+   "to": "units/terms/aurignacian",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/concepts/three-age-system",
+   "to": "units/terms/stone-age",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/concepts/three-age-system",
+   "to": "units/persons/thomsen",
+   "predicate": "introduced_by",
+   "inverse": "introducer_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "scholar"
+  },
+  {
+   "from": "units/institutions/national-museum-of-denmark",
+   "to": "units/persons/daniel-wilson",
+   "predicate": "associated_person",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "person",
+   "to_sub": "scholar"
+  },
+  {
+   "from": "units/institutions/national-museum-of-denmark",
+   "to": "units/persons/thomsen",
+   "predicate": "associated_person",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "person",
+   "to_sub": "scholar"
+  },
+  {
+   "from": "units/terms/hunters-and-gatherers",
+   "to": "units/persons/mumford",
+   "predicate": "associated_person",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "person",
+   "to_sub": "theorist"
+  },
+  {
+   "from": "units/persons/leakey",
+   "to": "units/terms/oldowan",
+   "predicate": "discoverer_of",
+   "inverse": "discovered_by",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/persons/leakey",
+   "to": "units/places/olduvai-gorge",
+   "predicate": "excavated_at",
+   "inverse": "excavation_site_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "site"
+  },
+  {
+   "from": "units/persons/leakey",
+   "to": "units/taxons/homo-habilis",
+   "predicate": "associated_person",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "taxon",
+   "to_sub": "species"
+  },
+  {
+   "from": "units/persons/thomsen",
+   "to": "units/concepts/three-age-system",
+   "predicate": "introducer_of",
+   "inverse": "introduced_by",
+   "status": "paired",
+   "to_type": "concept",
+   "to_sub": "doctrine"
+  },
+  {
+   "from": "units/persons/thomsen",
+   "to": "units/institutions/national-museum-of-denmark",
+   "predicate": "associated_institution",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "institution",
+   "to_sub": "museum"
+  },
+  {
+   "from": "units/persons/daniel-wilson",
+   "to": "units/institutions/national-museum-of-denmark",
+   "predicate": "associated_institution",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "institution",
+   "to_sub": "museum"
+  },
+  {
+   "from": "units/persons/mumford",
+   "to": "units/publications/transformations-of-man",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "status": "paired",
+   "to_type": "publication",
+   "to_sub": "monograph"
+  },
+  {
+   "from": "units/persons/mumford",
+   "to": "units/terms/hunters-and-gatherers",
+   "predicate": "associated_person",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "term",
+   "to_sub": "social_form_name"
+  },
+  {
+   "from": "units/groups/arnhem-land-aboriginal-artists",
+   "to": "units/places/arnhem-land",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "region"
+  },
+  {
+   "from": "units/publications/transformations-of-man",
+   "to": "units/persons/mumford",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "theorist"
+  },
+  {
+   "from": "units/places/mesopotamia",
+   "to": "units/terms/sumer",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/sumer",
+   "to": "units/places/mesopotamia",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "region"
+  },
+  {
+   "from": "units/terms/cuneiform",
+   "to": "units/terms/sumer",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  }
+ ],
+ "bridges": [
+  {
+   "from": "sickle-18000bp",
+   "predicate": "part_of",
+   "to": "neolithic"
+  },
+  {
+   "from": "cave-painting-bce40000",
+   "predicate": "part_of",
+   "to": "paleolithic"
+  },
+  {
+   "from": "cuneiform",
+   "predicate": "located_at",
+   "to": "sumer"
+  }
+ ]
+}

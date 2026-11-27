@@ -1,0 +1,744 @@
+{
+  "map_version": "1.0.0",
+  "note": "字段落位表。每类给出知识主体的小节顺序与字段归属，字段必须恰好出现一次。原生九类的小节名取自 PNP 分册「写作字段」分组；标记 new=true 的小节是本域新增，用于源分组不存在但设计史论必需的属性。",
+  "types": {
+    "person": {
+      "sections": [
+        {
+          "name": "姓名",
+          "fields": [
+            "name_original"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "birth_death",
+            "birthplace",
+            "nationality",
+            "active_period"
+          ],
+          "new": false
+        },
+        {
+          "name": "身份",
+          "fields": [
+            "occupation",
+            "expertise"
+          ],
+          "new": false
+        },
+        {
+          "name": "教育与师承",
+          "fields": [
+            "education_training"
+          ],
+          "new": false
+        },
+        {
+          "name": "称号与头衔",
+          "fields": [
+            "awards"
+          ],
+          "new": false
+        },
+        {
+          "name": "评价与研究",
+          "fields": [
+            "contribution_scope",
+            "major_contributions"
+          ],
+          "new": false
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "institution": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "official_name",
+            "name_zh"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "founded",
+            "dissolved",
+            "functions",
+            "organizational_scope",
+            "historical_role"
+          ],
+          "new": false
+        },
+        {
+          "name": "地点",
+          "fields": [
+            "headquarters"
+          ],
+          "new": false
+        },
+        {
+          "name": "创设与组织",
+          "fields": [
+            "products_services",
+            "design_function",
+            "publishing_program"
+          ],
+          "new": false
+        },
+        {
+          "name": "赞助与收藏",
+          "fields": [
+            "collections"
+          ],
+          "new": false
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "work": {
+      "sections": [
+        {
+          "name": "题名",
+          "fields": [
+            "title_original"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "date",
+            "medium_material",
+            "technique",
+            "dimensions",
+            "format_structure"
+          ],
+          "new": false
+        },
+        {
+          "name": "图像与信息",
+          "fields": [
+            "visual_features",
+            "information_encoding",
+            "image_assets"
+          ],
+          "new": true
+        },
+        {
+          "name": "创作者",
+          "fields": [
+            "attribution_status"
+          ],
+          "new": false
+        },
+        {
+          "name": "创作过程",
+          "fields": [
+            "production_context"
+          ],
+          "new": false
+        },
+        {
+          "name": "功能与使用",
+          "fields": [
+            "function_use"
+          ],
+          "new": true
+        },
+        {
+          "name": "收藏与现状",
+          "fields": [
+            "collection_current"
+          ],
+          "new": false
+        },
+        {
+          "name": "评价与分析",
+          "fields": [
+            "design_analysis",
+            "significance"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "instance_boundary"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "publication": {
+      "sections": [
+        {
+          "name": "题名",
+          "fields": [
+            "title_original"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "language",
+            "edition",
+            "volume_issue",
+            "pages",
+            "identifiers"
+          ],
+          "new": false
+        },
+        {
+          "name": "出版",
+          "fields": [
+            "publisher",
+            "publication_place",
+            "publication_year"
+          ],
+          "new": false
+        },
+        {
+          "name": "内容与论证",
+          "fields": [
+            "contents",
+            "core_arguments",
+            "methodology",
+            "key_concepts"
+          ],
+          "new": true
+        },
+        {
+          "name": "接受与研究",
+          "fields": [
+            "reception"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "bibliographic_boundary"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "archive": {
+      "sections": [
+        {
+          "name": "题名",
+          "fields": [
+            "title_original"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "carrier",
+            "extent",
+            "language",
+            "content_summary"
+          ],
+          "new": false
+        },
+        {
+          "name": "成文",
+          "fields": [
+            "date_created",
+            "place_created"
+          ],
+          "new": false
+        },
+        {
+          "name": "保管",
+          "fields": [
+            "shelfmark",
+            "provenance",
+            "access_note"
+          ],
+          "new": false
+        },
+        {
+          "name": "出版与转录",
+          "fields": [
+            "publication_status",
+            "transcription_status"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "term": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "term_original",
+            "term_original_language",
+            "term_zh",
+            "translation_status",
+            "translation_note"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "definition",
+            "scope_note",
+            "time_range",
+            "characteristics",
+            "etymology"
+          ],
+          "new": false
+        },
+        {
+          "name": "历史用法",
+          "fields": [
+            "earliest_use",
+            "usage_history"
+          ],
+          "new": false
+        },
+        {
+          "name": "概念辨析",
+          "fields": [
+            "distinctions"
+          ],
+          "new": false
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "concept": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "concept_original",
+            "concept_zh"
+          ],
+          "new": false
+        },
+        {
+          "name": "命题与构成",
+          "fields": [
+            "proposition",
+            "constituent_terms"
+          ],
+          "new": true
+        },
+        {
+          "name": "语境与分期",
+          "fields": [
+            "context",
+            "period"
+          ],
+          "new": true
+        },
+        {
+          "name": "演变与影响",
+          "fields": [
+            "evolution",
+            "impact"
+          ],
+          "new": true
+        },
+        {
+          "name": "批评与研究",
+          "fields": [
+            "critiques"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "movement": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "movement_original",
+            "movement_zh"
+          ],
+          "new": false
+        },
+        {
+          "name": "分期与地理",
+          "fields": [
+            "period",
+            "geography"
+          ],
+          "new": true
+        },
+        {
+          "name": "主张与形式",
+          "fields": [
+            "defining_claims",
+            "formal_repertoire"
+          ],
+          "new": true
+        },
+        {
+          "name": "传播与史学",
+          "fields": [
+            "diffusion",
+            "historiography"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "material": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "material_name_original",
+            "material_name_zh"
+          ],
+          "new": false
+        },
+        {
+          "name": "成分与性能",
+          "fields": [
+            "composition",
+            "properties"
+          ],
+          "new": true
+        },
+        {
+          "name": "分期与应用",
+          "fields": [
+            "development_period",
+            "applications"
+          ],
+          "new": true
+        },
+        {
+          "name": "约束与代价",
+          "fields": [
+            "constraints",
+            "supply_economics",
+            "environmental_note"
+          ],
+          "new": true
+        },
+        {
+          "name": "意义与评价",
+          "fields": [
+            "significance"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "procedure": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "action_name"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "purpose",
+            "period_developed",
+            "historical_context"
+          ],
+          "new": false
+        },
+        {
+          "name": "参与角色",
+          "fields": [
+            "roles"
+          ],
+          "new": false
+        },
+        {
+          "name": "步骤",
+          "fields": [
+            "process_steps",
+            "operating_mechanism"
+          ],
+          "new": false
+        },
+        {
+          "name": "投入与产出",
+          "fields": [
+            "inputs",
+            "tools_equipment",
+            "outputs"
+          ],
+          "new": true
+        },
+        {
+          "name": "规则与例外",
+          "fields": [
+            "constraints",
+            "quality_criteria"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "event": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "event_original",
+            "event_zh"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "date_range",
+            "key_dates",
+            "scale_note",
+            "location_note"
+          ],
+          "new": false
+        },
+        {
+          "name": "背景与缘起",
+          "fields": [
+            "cause"
+          ],
+          "new": false
+        },
+        {
+          "name": "经过",
+          "fields": [
+            "process"
+          ],
+          "new": false
+        },
+        {
+          "name": "结果与后续",
+          "fields": [
+            "result",
+            "legacy"
+          ],
+          "new": false
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "place": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "modern_name",
+            "historical_names"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "coordinates",
+            "spatial_scope",
+            "administrative_context"
+          ],
+          "new": false
+        },
+        {
+          "name": "历史角色",
+          "fields": [
+            "period_role"
+          ],
+          "new": false
+        },
+        {
+          "name": "与设计史的关系",
+          "fields": [
+            "relation_to_design"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "taxon": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "taxon_name_original",
+            "taxon_name_zh",
+            "common_names"
+          ],
+          "new": false
+        },
+        {
+          "name": "基本信息",
+          "fields": [
+            "rank",
+            "authority",
+            "existence_range"
+          ],
+          "new": false
+        },
+        {
+          "name": "分布与形态",
+          "fields": [
+            "geographic_range",
+            "morphology"
+          ],
+          "new": true
+        },
+        {
+          "name": "行为与技术证据",
+          "fields": [
+            "behavior_evidence"
+          ],
+          "new": true
+        },
+        {
+          "name": "分类争议",
+          "fields": [
+            "taxonomic_debate"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    },
+    "group": {
+      "sections": [
+        {
+          "name": "名称",
+          "fields": [
+            "group_name_original",
+            "group_name_zh"
+          ],
+          "new": false
+        },
+        {
+          "name": "归属与规模",
+          "fields": [
+            "membership_rule",
+            "composition_scale",
+            "period_active"
+          ],
+          "new": true
+        },
+        {
+          "name": "分布与生计",
+          "fields": [
+            "region",
+            "livelihood"
+          ],
+          "new": true
+        },
+        {
+          "name": "内部组织",
+          "fields": [
+            "internal_organization"
+          ],
+          "new": true
+        },
+        {
+          "name": "表述与研究",
+          "fields": [
+            "representation"
+          ],
+          "new": true
+        },
+        {
+          "name": "对象边界",
+          "fields": [
+            "boundary_note"
+          ],
+          "new": true
+        }
+      ]
+    }
+  }
+}

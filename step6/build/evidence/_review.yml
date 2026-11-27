@@ -1,0 +1,3394 @@
+# 证据行级判读（生成物：改 step6/inputs/reviews.json 后重跑）
+evd-oldowan-001:
+  ku_id: units/terms/oldowan
+  field: term_original
+  claim_ids: [claim-8d1a9fc8982486d0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 括注逐字给出 Oldowan，原文以「被称为」引出，属直接命名陈述。"
+evd-oldowan-002:
+  ku_id: units/terms/oldowan
+  field: term_original_language
+  claim_ids: [claim-b74804910cc734fa]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文只给英文括注，未陈述语种；语言是据括注推断，判部分支持。"
+evd-oldowan-003:
+  ku_id: units/terms/oldowan
+  field: term_zh
+  claim_ids: [claim-49c2e301ab914521]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句给出「奥杜韦文化」，与括注一一对应。"
+evd-oldowan-004:
+  ku_id: units/terms/oldowan
+  field: translation_status
+  claim_ids: [claim-77a1e0b9d86f273d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "汉译与括注在同句内对应，全章无第二种译法。"
+evd-oldowan-005:
+  ku_id: units/terms/oldowan
+  field: translation_note
+  claim_ids: [claim-201a3fd5884c7835]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "译名说明是对源内用法的归纳，不是关于世界的断言。"
+evd-oldowan-006:
+  ku_id: units/terms/oldowan
+  field: definition
+  claim_ids: [claim-4d2aaecb94d6d6b0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2–3 给出「石器工具制造」与 Mode 1 别名，两半合成定义。"
+evd-oldowan-007:
+  ku_id: units/terms/oldowan
+  field: scope_note
+  claim_ids: [claim-0b7ef5709ccff029]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶3 列举东非、南非、南亚、西南亚与欧洲的分布，逐项对应。"
+evd-oldowan-008:
+  ku_id: units/terms/oldowan
+  field: characteristics
+  claim_ids: [claim-d4882cea0e3b255b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶3 叙述原料、石锤击打动作与剥片用途，未添未减。"
+evd-oldowan-009:
+  ku_id: units/terms/oldowan
+  field: etymology
+  claim_ids: [claim-3371b094c6d686a3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 明言得名于坦桑尼亚的奥杜韦峡谷。"
+evd-oldowan-010:
+  ku_id: units/terms/oldowan
+  field: earliest_use
+  claim_ids: [claim-0b598fc4f9efda66]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶3 的「很可能」「现存最早可辨识」两处限定被完整保留。"
+evd-oldowan-011:
+  ku_id: units/terms/oldowan
+  field: usage_history
+  claim_ids: [claim-7ec40ac14e4ac977]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4 说明后被阿舍利接替及其发生时期。"
+evd-oldowan-012:
+  ku_id: units/terms/oldowan
+  field: distinctions
+  claim_ids: [claim-bdf782290c2395ce]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2–4 提供 Mode 1／Mode 2 编号与加工方式差异；「不表示优劣」一句是编目补注，非原文字句。"
+evd-oldowan-013:
+  ku_id: units/terms/oldowan
+  field: boundary_note
+  claim_ids: [claim-296871b6731c09b0]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-acheulean-001:
+  ku_id: units/terms/acheulean
+  field: term_original
+  claim_ids: [claim-058f0f68e337f3f4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4 括注 Acheulean。"
+evd-acheulean-002:
+  ku_id: units/terms/acheulean
+  field: term_original_language
+  claim_ids: [claim-1a4bf47cf0994d50]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "只给英文括注，未陈述语种；判部分支持。"
+evd-acheulean-003:
+  ku_id: units/terms/acheulean
+  field: term_zh
+  claim_ids: [claim-17882aa513b01d60]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句作「阿舍利工具」「阿舍利石器」。"
+evd-acheulean-004:
+  ku_id: units/terms/acheulean
+  field: translation_status
+  claim_ids: [claim-388cf56f8a32e793]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "括注与汉译同句对应。"
+evd-acheulean-005:
+  ku_id: units/terms/acheulean
+  field: translation_note
+  claim_ids: [claim-2f522006257bab36]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "译名说明是对源内用法的归纳，不是关于世界的断言。"
+evd-acheulean-006:
+  ku_id: units/terms/acheulean
+  field: definition
+  claim_ids: [claim-57cad9219c78272d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4「与 Mode 2 工具相关」「以手斧为特征」两句合成定义。"
+evd-acheulean-007:
+  ku_id: units/terms/acheulean
+  field: scope_note
+  claim_ids: [claim-57a500e03b26b743]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4 非洲起源与传播范围，逐项对应。"
+evd-acheulean-008:
+  ku_id: units/terms/acheulean
+  field: characteristics
+  claim_ids: [claim-f4459079cdd85ebe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4–5 三种形制、两端对称、切肉刀刮刀鳞片刀，全部有原文。"
+evd-acheulean-009:
+  ku_id: units/terms/acheulean
+  field: time_range
+  claim_ids: [claim-2c3df27f44fe0120]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4 给出 170 万年前开始传播；结束年代原文未给，值只写起点，不声称上界。"
+evd-acheulean-010:
+  ku_id: units/terms/acheulean
+  field: etymology
+  claim_ids: [claim-365ac25428c0d74e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4 圣阿舍利郊区与 19 世纪发现。"
+evd-acheulean-011:
+  ku_id: units/terms/acheulean
+  field: usage_history
+  claim_ids: [claim-ff9f8b7c2f3a67c8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4「由智人之前的原始人创造」。"
+evd-acheulean-012:
+  ku_id: units/terms/acheulean
+  field: distinctions
+  claim_ids: [claim-661c42ea1da7b91b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4–5 与奥杜韦在材料、锤子形制、对称处理上的差异。"
+evd-acheulean-013:
+  ku_id: units/terms/acheulean
+  field: boundary_note
+  claim_ids: [claim-8988884cc110faa0]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-ch01-fig02-bce500000-001:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: title_original
+  claim_ids: [claim-52cfe22f7c830b60]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注首词即器名「阿舍利手斧」。"
+evd-ch01-fig02-bce500000-002:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: date
+  claim_ids: [claim-c00ef622d2ec5612]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注给出公元前 500,000–300,000；卡片加「约」字，未改数值。"
+evd-ch01-fig02-bce500000-003:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: medium_material
+  claim_ids: [claim-19792777f136c7fc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4–5 鹅卵石、圆石、火石、石英。"
+evd-ch01-fig02-bce500000-004:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: technique
+  claim_ids: [claim-1f16920086d34a8e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5「两端经过对称处理，因此……两面器」。"
+evd-ch01-fig02-bce500000-005:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: format_structure
+  claim_ids: [claim-937a65ad63dfc8d5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "成员一：¶4 给三种形制的器形描述。"
+evd-ch01-fig02-bce500000-006:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: format_structure
+  claim_ids: [claim-937a65ad63dfc8d5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "成员一：¶4 给三种形制的器形描述。"
+evd-ch01-fig02-bce500000-007:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: image_assets
+  claim_ids: [claim-4a8b928a2e0a7e46]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "书目字段：图号、文件哈希与版权行状态，供检索用。"
+evd-ch01-fig02-bce500000-008:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: function_use
+  claim_ids: [claim-6ae8c3a493f0fd42]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶6 明标推测并列举用途，卡片保留了推测性质。"
+evd-ch01-fig02-bce500000-009:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: design_analysis
+  claim_ids: [claim-fb1741d4fed566ea]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 的预想步骤说，原文未直接署名，卡片标为来源推测。"
+evd-ch01-fig02-bce500000-010:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: significance
+  claim_ids: [claim-3d7a123029f30712]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶6 归为科恩与米森的主张，未当作定论。"
+evd-ch01-fig02-bce500000-011:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: instance_boundary
+  claim_ids: [claim-fa08bae43647e744]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "粒度判定是编目决定，不是来源陈述。"
+evd-homo-habilis-001:
+  ku_id: units/taxons/homo-habilis
+  field: taxon_name_original
+  claim_ids: [claim-78d0187fa3285f9b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 括注逐字给出 Homo habilis，原文以「被称为」引出，属直接命名。"
+evd-homo-habilis-002:
+  ku_id: units/taxons/homo-habilis
+  field: taxon_name_zh
+  claim_ids: [claim-c020fc0dff95a84f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同一句给出中文名「能人」，与括注一一对应。"
+evd-homo-habilis-003:
+  ku_id: units/taxons/homo-habilis
+  field: rank
+  claim_ids: [claim-36023a108d06aeb4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文以「这一物种」指称，阶元「种」由此得出；源内未用分类学术语。"
+evd-homo-habilis-004:
+  ku_id: units/taxons/homo-habilis
+  field: existence_range
+  claim_ids: [claim-046aac5d7ff9b16e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同一句给出 260 万至 170 万年前与「旧石器时代早期」两个限定。"
+evd-homo-habilis-005:
+  ku_id: units/taxons/homo-habilis
+  field: behavior_evidence
+  claim_ids: [claim-a903f99ef2899082]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 首句称其为「第一个工具制造者」，是全章的工具行为起点。"
+evd-homo-habilis-006:
+  ku_id: units/taxons/homo-habilis
+  field: behavior_evidence
+  claim_ids: [claim-a903f99ef2899082]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 把奥杜韦工具制造与「能人」直接关联，作为其行为证据。"
+evd-homo-sapiens-001:
+  ku_id: units/taxons/homo-sapiens
+  field: taxon_name_zh
+  claim_ids: [claim-dea432755c4e444f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶6 以「进化成智人」给出中文名，源内无括注学名。"
+evd-homo-sapiens-002:
+  ku_id: units/taxons/homo-sapiens
+  field: existence_range
+  claim_ids: [claim-62a6ccda48cabb46]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶7 末两句给出起源年代、共存时长与穴居人消失时点；引文含相邻的共存句，故比字段值宽。"
+evd-homo-sapiens-003:
+  ku_id: units/taxons/homo-sapiens
+  field: geographic_range
+  claim_ids: [claim-da528bd902ded267]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句是 DNA 比较后的总结句，直接给出「从非洲移民到世界各地」。"
+evd-homo-sapiens-004:
+  ku_id: units/taxons/homo-sapiens
+  field: behavior_evidence
+  claim_ids: [claim-1f089a5a9c7f435b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶6 直接陈述其学会创造和制作工具。"
+evd-homo-sapiens-005:
+  ku_id: units/taxons/homo-sapiens
+  field: behavior_evidence
+  claim_ids: [claim-1f089a5a9c7f435b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶8 给出装饰物（项链、手镯、象牙珠）作为行为证据。"
+evd-homo-neanderthalensis-001:
+  ku_id: units/taxons/homo-neanderthalensis
+  field: taxon_name_zh
+  claim_ids: [claim-0026e035dc71b276]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶7 直接给出中文名「穴居人」与其阶元表述。"
+evd-homo-neanderthalensis-002:
+  ku_id: units/taxons/homo-neanderthalensis
+  field: rank
+  claim_ids: [claim-c0e56fb577a410f3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「亚种群」是源内唯一的阶元表述，本卡据此记「亚种」。"
+evd-homo-neanderthalensis-003:
+  ku_id: units/taxons/homo-neanderthalensis
+  field: existence_range
+  claim_ids: [claim-49399a0be1fc9f85]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶7 四句连给出现、完全形成、共存、消失四个节点；引文含中间一句智人起源，故宽于字段值。"
+evd-homo-neanderthalensis-004:
+  ku_id: units/taxons/homo-neanderthalensis
+  field: behavior_evidence
+  claim_ids: [claim-e7b6a0eff2e4bafc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "Mode 3 句给类型与工艺，第三句点明该技术与穴居人有关；两句合起来才是完整证据。"
+evd-homo-neanderthalensis-005:
+  ku_id: units/taxons/homo-neanderthalensis
+  field: taxonomic_debate
+  claim_ids: [claim-379ec8d85277a5f8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "阶元归属只有这一句，源内未讨论独立成种与否。"
+evd-aurignacian-001:
+  ku_id: units/terms/aurignacian
+  field: term_original
+  claim_ids: [claim-2f65937cf0e43da4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶8 括注逐字给出 Aurignacian。"
+evd-aurignacian-002:
+  ku_id: units/terms/aurignacian
+  field: term_original_language
+  claim_ids: [claim-8aaeb57d084c877f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "括注为拉丁字母拼写，按体例记「英语（据括注原文）」。"
+evd-aurignacian-003:
+  ku_id: units/terms/aurignacian
+  field: term_zh
+  claim_ids: [claim-2081b202284cf705]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同一处给出中文「奥瑞纳」。"
+evd-aurignacian-004:
+  ku_id: units/terms/aurignacian
+  field: translation_status
+  claim_ids: [claim-b703af80d5de6811]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "中文与括注在同一处出现，无第二种译法，判 confirmed。"
+evd-aurignacian-005:
+  ku_id: units/terms/aurignacian
+  field: definition
+  claim_ids: [claim-50ab5772585741d8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "首句把 Mode 4、年代、地域、文化名与代表器物写在一起。"
+evd-aurignacian-006:
+  ku_id: units/terms/aurignacian
+  field: scope_note
+  claim_ids: [claim-6ad62279ac8a9f35]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出制作者与「迁徙到欧洲」这一空间线索。"
+evd-aurignacian-007:
+  ku_id: units/terms/aurignacian
+  field: time_range
+  claim_ids: [claim-7bd4db510f4de8cf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "正文给 47,000—41,000 年前；图1.03 图注另给公元前 37,000—28,000，冲突见卡内说明。"
+evd-aurignacian-008:
+  ku_id: units/terms/aurignacian
+  field: characteristics
+  claim_ids: [claim-2224a1bee2de39d6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文跨三句：代表器物、命名、制作者、装饰物；范围比字段值宽，作用是把器物组合一次取全。"
+evd-aurignacian-009:
+  ku_id: units/terms/aurignacian
+  field: etymology
+  claim_ids: [claim-9c709b7a07f2f111]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "直接给出命名来源地：法国南部村庄奥瑞纳克。"
+evd-aurignacian-010:
+  ku_id: units/terms/aurignacian
+  field: usage_history
+  claim_ids: [claim-16ca08492e392f1a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "制作者是这一时期迁入欧洲的智人。"
+evd-aurignacian-011:
+  ku_id: units/terms/aurignacian
+  field: distinctions
+  claim_ids: [claim-99e2ca2340199e18]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句以「精制岩心而非粗糙鳞片石」与更早工业对比。"
+evd-mousterian-001:
+  ku_id: units/terms/mousterian
+  field: term_original
+  claim_ids: [claim-f02dd7f2065da179]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶7 括注逐字给出 Mousterian。"
+evd-mousterian-002:
+  ku_id: units/terms/mousterian
+  field: term_original_language
+  claim_ids: [claim-35163d686faabdc1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "括注为拉丁字母拼写，按体例记「英语（据括注原文）」。"
+evd-mousterian-003:
+  ku_id: units/terms/mousterian
+  field: term_zh
+  claim_ids: [claim-c23a6663c58d4d84]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同一处给出中文「莫斯特」。"
+evd-mousterian-004:
+  ku_id: units/terms/mousterian
+  field: translation_status
+  claim_ids: [claim-dc3f8de89ffbf729]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "中文与括注同处出现，无第二种译法，判 confirmed。"
+evd-mousterian-005:
+  ku_id: units/terms/mousterian
+  field: definition
+  claim_ids: [claim-a63feea6f15c1b48]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给编号、名称、来源（由阿舍利演变）与工艺（勒瓦卢瓦）。"
+evd-mousterian-006:
+  ku_id: units/terms/mousterian
+  field: characteristics
+  claim_ids: [claim-7dcbed49a9b19c23]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句描写勒瓦卢瓦工序的技术特征（鳞片石石芯像龟甲一样通体磨光）。"
+evd-mousterian-007:
+  ku_id: units/terms/mousterian
+  field: usage_history
+  claim_ids: [claim-0987b5ef7b5c2553]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句把技术与制作者（穴居人）绑定。"
+evd-mousterian-008:
+  ku_id: units/terms/mousterian
+  field: distinctions
+  claim_ids: [claim-70f7ca8adb656bb8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句给出「由阿舍利石器演变而来」，构成与 Mode 2 的区别。"
+evd-jomon-001:
+  ku_id: units/terms/jomon
+  field: term_original
+  claim_ids: [claim-938943878ee0dd6e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶15 括注逐字给出 Jomon。"
+evd-jomon-002:
+  ku_id: units/terms/jomon
+  field: term_original_language
+  claim_ids: [claim-52e700582b6bed58]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "括注是日语罗马字，故记「日语（罗马字，据括注原文）」。"
+evd-jomon-003:
+  ku_id: units/terms/jomon
+  field: term_zh
+  claim_ids: [claim-3068d51d6d188073]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同一处给出中文「绳文」。"
+evd-jomon-004:
+  ku_id: units/terms/jomon
+  field: translation_status
+  claim_ids: [claim-99c8479c0e738ef0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "中文与括注同处出现，判 confirmed。"
+evd-jomon-005:
+  ku_id: units/terms/jomon
+  field: definition
+  claim_ids: [claim-8aca0d10bd63dc36]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出样本年代与「世界最古老陶器之一」的定位，是定义的实质内容。"
+evd-jomon-006:
+  ku_id: units/terms/jomon
+  field: scope_note
+  claim_ids: [claim-f4669831e414e8c0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句以「绳文时代」指时段，是本卡 scope_note 中「时期义」的依据。"
+evd-jomon-007:
+  ku_id: units/terms/jomon
+  field: scope_note
+  claim_ids: [claim-f4669831e414e8c0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注作「早期绳文文化时期」，是「文化」义的独立一处证据。"
+evd-jomon-008:
+  ku_id: units/terms/jomon
+  field: time_range
+  claim_ids: [claim-b9fea5c35d1c9e8e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "年代限定的是「早期陶器的样本」，不是文化本身，字段值保留此限定。"
+evd-jomon-009:
+  ku_id: units/terms/jomon
+  field: characteristics
+  claim_ids: [claim-065af46db9e1c513]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "两句合起来给装饰工艺与装饰功能推断，字段值需要两者。"
+evd-jomon-010:
+  ku_id: units/terms/jomon
+  field: earliest_use
+  claim_ids: [claim-22055f975af363a7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「最古老」是源内对其年代的判断，记入 earliest_use。"
+evd-jomon-011:
+  ku_id: units/terms/jomon
+  field: usage_history
+  claim_ids: [claim-1bc7ff59baa47552]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句把绳文陶罐定性为「早期工艺而非工具制造」。"
+evd-jomon-012:
+  ku_id: units/terms/jomon
+  field: distinctions
+  claim_ids: [claim-cd1b100bb3a207cf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句用矛、弓箭、扁斧作对比，明确陶罐不是行动延伸。"
+evd-stone-age-001:
+  ku_id: units/terms/stone-age
+  field: term_zh
+  claim_ids: [claim-3b43d9d2b6955372]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 首句给出中文名并点明作者与时代。"
+evd-stone-age-002:
+  ku_id: units/terms/stone-age
+  field: definition
+  claim_ids: [claim-67095911e4133515]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句给出「三个时代之一」，另两个为青铜与铁器时代。"
+evd-stone-age-003:
+  ku_id: units/terms/stone-age
+  field: scope_note
+  claim_ids: [claim-6319376bc7de6b2b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 给出其结束与「文明」社会出现的时间关系。"
+evd-stone-age-004:
+  ku_id: units/terms/stone-age
+  field: time_range
+  claim_ids: [claim-35bec8e96e968ff5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶11 用一句把三段年代并列给出；本卡 time_range 是这三段的合成，源内未写整段跨度。"
+evd-stone-age-005:
+  ku_id: units/terms/stone-age
+  field: characteristics
+  claim_ids: [claim-2e245f3b1d3a973b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出「持续时间最长」这一特征，是源内唯一的整体性描述。"
+evd-stone-age-006:
+  ku_id: units/terms/stone-age
+  field: usage_history
+  claim_ids: [claim-0cb067c7a7841817]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句说明体系的目的：为史前古器物分类。"
+evd-stone-age-007:
+  ku_id: units/terms/stone-age
+  field: distinctions
+  claim_ids: [claim-1268f846d8f987f3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句以「另两个时代是青铜时代和铁器时代」划出并列关系。"
+evd-paleolithic-001:
+  ku_id: units/terms/paleolithic
+  field: term_zh
+  claim_ids: [claim-b44082998062a086]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶11 三段并列句中给出中文名。"
+evd-paleolithic-002:
+  ku_id: units/terms/paleolithic
+  field: definition
+  claim_ids: [claim-e1a6bae4026a6c1a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出内部三分，是源内对旧石器的唯一结构性描述。"
+evd-paleolithic-003:
+  ku_id: units/terms/paleolithic
+  field: scope_note
+  claim_ids: [claim-f8c3a464ce8b4d47]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句说明三段在世界各地延续数千年、特点各异。"
+evd-paleolithic-004:
+  ku_id: units/terms/paleolithic
+  field: time_range
+  claim_ids: [claim-1b3513c359d5ca12]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "起止年代逐字给出。"
+evd-paleolithic-005:
+  ku_id: units/terms/paleolithic
+  field: characteristics
+  claim_ids: [claim-9b856f4d8ce2bf64]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "与 definition 同句：内部再分早、中、晚三期。"
+evd-paleolithic-006:
+  ku_id: units/terms/paleolithic
+  field: earliest_use
+  claim_ids: [claim-1ed80c16453e5258]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 把「能人」定位在旧石器时代早期，是源内最早的使用实例。"
+evd-paleolithic-007:
+  ku_id: units/terms/paleolithic
+  field: usage_history
+  claim_ids: [claim-4f7871d4dac5a852]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出晚期已有定居者，用于纠正「定居始于新石器」。"
+evd-paleolithic-008:
+  ku_id: units/terms/paleolithic
+  field: distinctions
+  claim_ids: [claim-3eeb95e15f0fd1cc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "与中石器的分界（公元前 10000 年）即由本句末给出。"
+evd-mesolithic-001:
+  ku_id: units/terms/mesolithic
+  field: term_zh
+  claim_ids: [claim-aa9638008d0d41a2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶11 给出中文名与年代。"
+evd-mesolithic-002:
+  ku_id: units/terms/mesolithic
+  field: definition
+  claim_ids: [claim-263f659a928bcb0f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句确定其位置：三段之中段。"
+evd-mesolithic-003:
+  ku_id: units/terms/mesolithic
+  field: scope_note
+  claim_ids: [claim-799ca429d3ccb9d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句说明各地时段与社会特点不同，适用于三段。"
+evd-mesolithic-004:
+  ku_id: units/terms/mesolithic
+  field: time_range
+  claim_ids: [claim-69464443e53aa7cb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "起止年代逐字给出。"
+evd-mesolithic-005:
+  ku_id: units/terms/mesolithic
+  field: characteristics
+  claim_ids: [claim-8620c465e8732f65]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出间接特征：扁斧自该段后期起沿用。"
+evd-mesolithic-006:
+  ku_id: units/terms/mesolithic
+  field: characteristics
+  claim_ids: [claim-8620c465e8732f65]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出第二条间接特征：陶器史与该段紧密相关。"
+evd-mesolithic-007:
+  ku_id: units/terms/mesolithic
+  field: usage_history
+  claim_ids: [claim-cf275b8a88dc48a2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句给出该段晚期的器物使用延续情况。"
+evd-mesolithic-008:
+  ku_id: units/terms/mesolithic
+  field: distinctions
+  claim_ids: [claim-bcbf45854a5e3e53]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "两端年代同时给出，即与前后两段的分界。"
+evd-neolithic-001:
+  ku_id: units/terms/neolithic
+  field: term_zh
+  claim_ids: [claim-9ea7ec4a5f2f9c65]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶11 给出中文名与年代。"
+evd-neolithic-002:
+  ku_id: units/terms/neolithic
+  field: definition
+  claim_ids: [claim-05889cf4c1dfe157]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶12 首句把该段定义为从游牧群体到定居社群的转换期。"
+evd-neolithic-003:
+  ku_id: units/terms/neolithic
+  field: scope_note
+  claim_ids: [claim-36db8a3fcb383ce8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶4 说明本书叙事以新石器定居生活为起点。"
+evd-neolithic-004:
+  ku_id: units/terms/neolithic
+  field: time_range
+  claim_ids: [claim-30d6886d47b407cb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "起止年代逐字给出。"
+evd-neolithic-005:
+  ku_id: units/terms/neolithic
+  field: characteristics
+  claim_ids: [claim-05c695adc9f3d9c9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出打磨抛光与复合型扁斧的技术表现。"
+evd-neolithic-006:
+  ku_id: units/terms/neolithic
+  field: characteristics
+  claim_ids: [claim-05c695adc9f3d9c9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出陶器普遍这一并列特征。"
+evd-neolithic-007:
+  ku_id: units/terms/neolithic
+  field: usage_history
+  claim_ids: [claim-690f541a9923763f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句给出该段转型的后续影响。"
+evd-neolithic-008:
+  ku_id: units/terms/neolithic
+  field: distinctions
+  claim_ids: [claim-02627109cde3f0a6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句是本卡与「定居时代」这一直觉的分界所在。"
+evd-handaxe-bce1700000-001:
+  ku_id: units/works/handaxe-bce1700000
+  field: title_original
+  claim_ids: [claim-4a59bb4d795ec3e9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「以心形、锥形、卵形等形状划分的几种类…」所在整句取出，逐字可回查；§最早的工具 ¶4 即该句所在段。"
+evd-handaxe-bce1700000-002:
+  ku_id: units/works/handaxe-bce1700000
+  field: date
+  claim_ids: [claim-f3931952d6837467]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「该类工具在170万年前…」所在整句取出，逐字可回查；§最早的工具 ¶4 即该句所在段。"
+evd-handaxe-bce1700000-003:
+  ku_id: units/works/handaxe-bce1700000
+  field: medium_material
+  claim_ids: [claim-675219f4c3ca37a5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「但也有其他手斧是由天然的岩石如火石、…」所在整句取出，逐字可回查；§最早的工具 ¶5 即该句所在段。"
+evd-handaxe-bce1700000-004:
+  ku_id: units/works/handaxe-bce1700000
+  field: technique
+  claim_ids: [claim-29f43f23ebde618d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「阿舍利工具在石头的两端经过了对称处理…」所在整句取出，逐字可回查；§最早的工具 ¶5 即该句所在段。"
+evd-handaxe-bce1700000-005:
+  ku_id: units/works/handaxe-bce1700000
+  field: format_structure
+  claim_ids: [claim-90ec3736f57e4385]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「心形斧外形类似梨子，带有一个圆头…」所在整句取出，逐字可回查；§最早的工具 ¶4 即该句所在段。"
+evd-handaxe-bce1700000-006:
+  ku_id: units/works/handaxe-bce1700000
+  field: visual_features
+  claim_ids: [claim-ed3f0ef1863d2e2d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「所制成的形状也比奥杜韦时期的工具更具…」所在整句取出，逐字可回查；§最早的工具 ¶5 即该句所在段。"
+evd-handaxe-bce1700000-007:
+  ku_id: units/works/handaxe-bce1700000
+  field: attribution_status
+  claim_ids: [claim-b025b19222c5b073]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「都是由智人之前的原始人创造的…」所在整句取出，逐字可回查；§最早的工具 ¶4 即该句所在段。"
+evd-handaxe-bce1700000-008:
+  ku_id: units/works/handaxe-bce1700000
+  field: production_context
+  claim_ids: [claim-5fa45c95919dd424]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「有一些推测认为制作者的思考过程可能使…」所在整句取出，逐字可回查；§最早的工具 ¶5 即该句所在段。"
+evd-handaxe-bce1700000-009:
+  ku_id: units/works/handaxe-bce1700000
+  field: function_use
+  claim_ids: [claim-a08993feb9a9d085]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「阿舍利工具的用途只是一种推测…」所在整句取出，逐字可回查；§最早的工具 ¶6 即该句所在段。"
+evd-handaxe-bce1700000-010:
+  ku_id: units/works/handaxe-bce1700000
+  field: design_analysis
+  claim_ids: [claim-91f03aca9afb7ed6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「因此人们用两面器这个名称来描绘其特征…」所在整句取出，逐字可回查；§最早的工具 ¶5 即该句所在段。"
+evd-handaxe-bce1700000-011:
+  ku_id: units/works/handaxe-bce1700000
+  field: design_analysis
+  claim_ids: [claim-91f03aca9afb7ed6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「马雷克·科恩（Marek Kohn）…」所在整句取出，逐字可回查；§最早的工具 ¶6 即该句所在段。"
+evd-handaxe-bce1700000-012:
+  ku_id: units/works/handaxe-bce1700000
+  field: significance
+  claim_ids: [claim-c894fabf9b5dd1d6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「与“Mode 2”工具相关的是以心形…」所在整句取出，逐字可回查；§最早的工具 ¶4 即该句所在段。"
+evd-ch01-fig01-undated-001:
+  ku_id: units/works/ch01-fig01-undated
+  field: title_original
+  claim_ids: [claim-979f17e9bf1819a4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「玛卡龚杜雷（Melka Kunrur…」所在整句取出，逐字可回查；图1.01 图注 即该句所在段。"
+evd-ch01-fig01-undated-002:
+  ku_id: units/works/ch01-fig01-undated
+  field: medium_material
+  claim_ids: [claim-d446aabd882df6af]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「他们制造工具的原材料多半是在溪流或河…」所在整句取出，逐字可回查；§最早的工具 ¶3 即该句所在段。"
+evd-ch01-fig01-undated-003:
+  ku_id: units/works/ch01-fig01-undated
+  field: technique
+  claim_ids: [claim-154c0b402b40c172]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「工具制造者用球面的石锤击打岩心以去除…」所在整句取出，逐字可回查；§最早的工具 ¶3 即该句所在段。"
+evd-ch01-fig01-undated-004:
+  ku_id: units/works/ch01-fig01-undated
+  field: function_use
+  claim_ids: [claim-9fe749e2578042e3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「鳞片石锋利的边缘可以用来切割，岩心可…」所在整句取出，逐字可回查；§最早的工具 ¶3 即该句所在段。"
+evd-ch01-fig01-undated-005:
+  ku_id: units/works/ch01-fig01-undated
+  field: image_assets
+  claim_ids: [claim-8f344f817c83f11c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「玛卡龚杜雷（Melka Kunrur…」所在整句取出，逐字可回查；图1.01 图注 即该句所在段。"
+evd-ch01-fig01-undated-006:
+  ku_id: units/works/ch01-fig01-undated
+  field: production_context
+  claim_ids: [claim-2b1ecb8ff7b75c3e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「埃塞俄比亚…」所在整句取出，逐字可回查；图1.01 图注 即该句所在段。"
+evd-ch01-fig01-undated-007:
+  ku_id: units/works/ch01-fig01-undated
+  field: design_analysis
+  claim_ids: [claim-6c931347693186d8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「岩心可以用来砍东西…」所在整句取出，逐字可回查；§最早的工具 ¶3 即该句所在段。"
+evd-ch01-fig01-undated-008:
+  ku_id: units/works/ch01-fig01-undated
+  field: design_analysis
+  claim_ids: [claim-6c931347693186d8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「所制成的形状也比奥杜韦时期的工具更具…」所在整句取出，逐字可回查；§最早的工具 ¶5 即该句所在段。"
+evd-ch01-fig01-undated-009:
+  ku_id: units/works/ch01-fig01-undated
+  field: significance
+  claim_ids: [claim-44ce0c095e4cdfd8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「但是奥杜韦的样品是现存最早可辨识的工…」所在整句取出，逐字可回查；§最早的工具 ¶3 即该句所在段。"
+evd-ch01-fig03-bce37000-001:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: title_original
+  claim_ids: [claim-e350f8b9cd00c8b1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「奥瑞纳Mode4工具…」所在整句取出，逐字可回查；图1.03 图注 即该句所在段。"
+evd-ch01-fig03-bce37000-002:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: date
+  claim_ids: [claim-c10854924377d7ac]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「公元前37,000至公元前28,00…」所在整句取出，逐字可回查；图1.03 图注 即该句所在段。"
+evd-ch01-fig03-bce37000-003:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: date
+  claim_ids: [claim-c10854924377d7ac]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「“Mode 4”工具与47,000到…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-004:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: medium_material
+  claim_ids: [claim-e518c60c1016a3af]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「长火石刀…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-005:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: technique
+  claim_ids: [claim-278e6872479ff9cf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「用精制岩心而非粗糙鳞片石打造而成的长…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-006:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: format_structure
+  claim_ids: [claim-425d96850b3f63df]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「以及由处理过的骨头或鹿角制成的工具…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-007:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: attribution_status
+  claim_ids: [claim-0ddfdc93e6613572]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「在那段时期迁徙到欧洲的智人制造了这些…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-008:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: production_context
+  claim_ids: [claim-cce8abce0560b0c4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「奥瑞纳（Aurignacian）文化…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-009:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: design_analysis
+  claim_ids: [claim-61cfaba14deaca64]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「奥瑞纳时期工具所表现的自我意识水平暗…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-010:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: significance
+  claim_ids: [claim-efccdec51c8f8482]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「奥瑞纳Mode4工具…」所在整句取出，逐字可回查；图1.03 图注 即该句所在段。"
+evd-ch01-fig03-bce37000-011:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: significance
+  claim_ids: [claim-efccdec51c8f8482]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「其代表是用精制岩心而非粗糙鳞片石打造…」所在整句取出，逐字可回查；§最早的工具 ¶8 即该句所在段。"
+evd-ch01-fig03-bce37000-012:
+  ku_id: units/works/ch01-fig03-bce37000
+  field: image_assets
+  claim_ids: [claim-8ab7a0d69a8cfd29]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「奥瑞纳Mode4工具…」所在整句取出，逐字可回查；图1.03 图注 即该句所在段。"
+evd-ch01-fig04-bce3500-001:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: title_original
+  claim_ids: [claim-2ae6421e713f3fbb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「绿岩斧，兰代尔派克（Langdale…」所在整句取出，逐字可回查；图1.04 图注 即该句所在段。"
+evd-ch01-fig04-bce3500-002:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: date
+  claim_ids: [claim-0fb6185ecc1e7bb8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「新石器时代，公元前 3500—公元前…」所在整句取出，逐字可回查；图1.04 图注 即该句所在段。"
+evd-ch01-fig04-bce3500-003:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: medium_material
+  claim_ids: [claim-f47c7272c903eb21]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「绿岩为兰代尔斧子制造提供原材料…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-ch01-fig04-bce3500-004:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: technique
+  claim_ids: [claim-2684055e522f2fa9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「新石器时代，工具制造者开始对玄武岩和…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-ch01-fig04-bce3500-005:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: format_structure
+  claim_ids: [claim-90cc6f4ca50bad1a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「生产抛光斧头和扁斧…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-ch01-fig04-bce3500-006:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: attribution_status
+  claim_ids: [claim-31b10bbbb6b86f48]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「斧头工场产品…」所在整句取出，逐字可回查；图1.04 图注 即该句所在段。"
+evd-ch01-fig04-bce3500-007:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: production_context
+  claim_ids: [claim-9c05aa2672a0730b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「在英国湖区…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-ch01-fig04-bce3500-008:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: design_analysis
+  claim_ids: [claim-df4676ca8ce26b55]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「不适合做片刀的石头进行打磨和抛光…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-ch01-fig04-bce3500-009:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: design_analysis
+  claim_ids: [claim-df4676ca8ce26b55]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「兰代尔派克（Langdale Pik…」所在整句取出，逐字可回查；图1.04 图注 即该句所在段。"
+evd-ch01-fig04-bce3500-010:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: significance
+  claim_ids: [claim-f228528f4a31bcb6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「新石器时代，公元前 3500—公元前…」所在整句取出，逐字可回查；图1.04 图注 即该句所在段。"
+evd-ch01-fig04-bce3500-011:
+  ku_id: units/works/ch01-fig04-bce3500
+  field: image_assets
+  claim_ids: [claim-cf04fb6435b00da0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「绿岩斧…」所在整句取出，逐字可回查；图1.04 图注 即该句所在段。"
+evd-ch01-fig05-bce5000-001:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: title_original
+  claim_ids: [claim-2e6015d361b059a9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「陶制炊具…」所在整句取出，逐字可回查；图1.05 图注 即该句所在段。"
+evd-ch01-fig05-bce5000-002:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: date
+  claim_ids: [claim-a1abfa29dd77ecb2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「约公元前5000年…」所在整句取出，逐字可回查；图1.05 图注 即该句所在段。"
+evd-ch01-fig05-bce5000-003:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: medium_material
+  claim_ids: [claim-109983d40781773f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这是对黏土这一材料的成功运用…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-ch01-fig05-bce5000-004:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: technique
+  claim_ids: [claim-43e3a84e7b534ba0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「常用装饰为绳子按压所形成的图案…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-ch01-fig05-bce5000-005:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: format_structure
+  claim_ids: [claim-fb157143e00f5eea]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「罐的基本形式保持着直立…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-ch01-fig05-bce5000-006:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: production_context
+  claim_ids: [claim-9efc2964d933fff3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「早期绳文文化时期…」所在整句取出，逐字可回查；图1.05 图注 即该句所在段。"
+evd-ch01-fig05-bce5000-007:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: production_context
+  claim_ids: [claim-9efc2964d933fff3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「公元前约12000到公元前300年的…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-ch01-fig05-bce5000-008:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: function_use
+  claim_ids: [claim-67582d5882e2fab0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「陶器主要用来做饭和贮存东西…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-ch01-fig05-bce5000-009:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: design_analysis
+  claim_ids: [claim-470bdc19a296f63b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「该器皿设计生成了一种物的恒定形态…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-ch01-fig05-bce5000-010:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: significance
+  claim_ids: [claim-f6cdfa45ae9fb203]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这些样本被普遍认为是世界上最古老的陶…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-ch01-fig05-bce5000-011:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: significance
+  claim_ids: [claim-f6cdfa45ae9fb203]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「早期绳文文化时期…」所在整句取出，逐字可回查；图1.05 图注 即该句所在段。"
+evd-ch01-fig05-bce5000-012:
+  ku_id: units/works/ch01-fig05-bce5000
+  field: image_assets
+  claim_ids: [claim-0db110a70be33346]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「陶制炊具…」所在整句取出，逐字可回查；图1.05 图注 即该句所在段。"
+evd-pot-bce12000-001:
+  ku_id: units/works/pot-bce12000
+  field: title_original
+  claim_ids: [claim-ed00edb95a6c3cb5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「陶罐作为一种满足人类需求的新型器物…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-002:
+  ku_id: units/works/pot-bce12000
+  field: date
+  claim_ids: [claim-af85c2434405ed55]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「公元前约12000到公元前300年的…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-003:
+  ku_id: units/works/pot-bce12000
+  field: medium_material
+  claim_ids: [claim-e1233e0b011209b7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这是对黏土这一材料的成功运用…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-004:
+  ku_id: units/works/pot-bce12000
+  field: technique
+  claim_ids: [claim-c7e659c2e9131ebd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「常用装饰为绳子按压所形成的图案…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-005:
+  ku_id: units/works/pot-bce12000
+  field: format_structure
+  claim_ids: [claim-75c37c321cc2715a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「罐的基本形式保持着直立，但是呈现出不…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-006:
+  ku_id: units/works/pot-bce12000
+  field: visual_features
+  claim_ids: [claim-1213c382bfa0a901]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「因此我们推断这些重复的几何图形可能仅…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-007:
+  ku_id: units/works/pot-bce12000
+  field: information_encoding
+  claim_ids: [claim-39c64e26447e3879]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「有些设计可能蕴含着我们无法知晓的特殊…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-008:
+  ku_id: units/works/pot-bce12000
+  field: attribution_status
+  claim_ids: [claim-b84b688c7c8b67ba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「可以说绳文陶罐代表的是早期工艺而不是…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-009:
+  ku_id: units/works/pot-bce12000
+  field: production_context
+  claim_ids: [claim-830c05d0cb5f33d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「其用途在找到泥土制造技术前就已经构想…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-010:
+  ku_id: units/works/pot-bce12000
+  field: function_use
+  claim_ids: [claim-0047003c6217cba2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「从发明以来几个世纪都没有改变…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-011:
+  ku_id: units/works/pot-bce12000
+  field: design_analysis
+  claim_ids: [claim-d6627da10668b531]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「它并不像矛、弓箭或者扁斧一样是人类行…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-pot-bce12000-012:
+  ku_id: units/works/pot-bce12000
+  field: significance
+  claim_ids: [claim-3696b8fd644733c0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「所以它可能仍是广泛应用的最古老的人工…」所在整句取出，逐字可回查；§最早的工具 ¶15 即该句所在段。"
+evd-dugout-canoe-bce9000-001:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: title_original
+  claim_ids: [claim-7516f0de64ed6acb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「由空心树干制成的独木舟…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-002:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: date
+  claim_ids: [claim-6b111c28bd6e3966]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「也出现于这一时期…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-003:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: medium_material
+  claim_ids: [claim-70f2cbee462d52fd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「由空心树干制成的独木舟…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-004:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: technique
+  claim_ids: [claim-0c6bf49491f97e0f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「由空心树干制成的独木舟…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-005:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: format_structure
+  claim_ids: [claim-44d4c7f067680ea8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「由空心树干制成的独木舟…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-006:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: visual_features
+  claim_ids: [claim-70a8d088b509f338]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「由空心树干制成的独木舟…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-007:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: production_context
+  claim_ids: [claim-adbe5210809ba5d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「也出现于这一时期…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-008:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: function_use
+  claim_ids: [claim-facafcfb7ea497c2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「学者们认为第一艘船…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-009:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: design_analysis
+  claim_ids: [claim-ea8e3058401df5dd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「由空心树干制成的独木舟…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-dugout-canoe-bce9000-010:
+  ku_id: units/works/dugout-canoe-bce9000
+  field: significance
+  claim_ids: [claim-f79c4f000c6c5c6c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「学者们认为第一艘船…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-001:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: title_original
+  claim_ids: [claim-d599232900f80acb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「现存最古老完好的弓是来自丹麦的候姆皋…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-002:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: date
+  claim_ids: [claim-7f19ee8e1a33b12d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「它可以追溯到大约公元前9,000年…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-003:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: medium_material
+  claim_ids: [claim-96df25a17ed30da1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「附上有弹力的弯曲木条做弦…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-004:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: technique
+  claim_ids: [claim-e74c326d799ac7f5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「基础的木条必须由大木块削制，之后塑形…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-005:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: format_structure
+  claim_ids: [claim-3e4f6ea93b248426]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「箭有凹槽，弦就插在凹槽里…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-006:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: production_context
+  claim_ids: [claim-b375eb475b98b554]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这就意味着制作人或设计人需要熟悉射箭…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-007:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: function_use
+  claim_ids: [claim-a07a773e84a7e865]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「一些学者认为弓和箭是第一种复合的抛射…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-008:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: design_analysis
+  claim_ids: [claim-d79155f3ae66c4ed]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这种弓是比削切或雕刻而成的石器更为复…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-holmgaard-bow-bce9000-009:
+  ku_id: units/works/holmgaard-bow-bce9000
+  field: significance
+  claim_ids: [claim-2ffe157eea1593d1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这是那个时代的先进物品，今天人们仍然…」所在整句取出，逐字可回查；§最早的工具 ¶9 即该句所在段。"
+evd-sickle-18000bp-001:
+  ku_id: units/works/sickle-18000bp
+  field: title_original
+  claim_ids: [claim-7e49f4f82337898b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「镰刀作为一种用来割草或谷物的弯刀片工…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-002:
+  ku_id: units/works/sickle-18000bp
+  field: date
+  claim_ids: [claim-3f043524cf71cff9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「可追溯至18,000年到8,000年…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-003:
+  ku_id: units/works/sickle-18000bp
+  field: medium_material
+  claim_ids: [claim-fe326a14e4f31986]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这些镰刀有用火石制成的锯齿形刀片，插…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-004:
+  ku_id: units/works/sickle-18000bp
+  field: technique
+  claim_ids: [claim-07e9b7066150610c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这些镰刀有用火石制成的锯齿形刀片，插…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-005:
+  ku_id: units/works/sickle-18000bp
+  field: format_structure
+  claim_ids: [claim-430194338c1b488f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「第一批镰刀是复合型工具…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-006:
+  ku_id: units/works/sickle-18000bp
+  field: visual_features
+  claim_ids: [claim-236a4056b548f670]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「用火石制成的锯齿形刀片…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-007:
+  ku_id: units/works/sickle-18000bp
+  field: production_context
+  claim_ids: [claim-022a66a58121d62f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「人们在巴勒斯坦附近和约旦境内发现了镰…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-008:
+  ku_id: units/works/sickle-18000bp
+  field: function_use
+  claim_ids: [claim-a205d50c1e154e21]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「依靠拉锯动作…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-009:
+  ku_id: units/works/sickle-18000bp
+  field: design_analysis
+  claim_ids: [claim-b464c2ee6ae82868]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「而不是像之后的金属镰刀一样采用弯曲的…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-sickle-18000bp-010:
+  ku_id: units/works/sickle-18000bp
+  field: significance
+  claim_ids: [claim-e6dfdffd39dccf15]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这表明在农业成为定居社会的主要活动之…」所在整句取出，逐字可回查；§最早的工具 ¶14 即该句所在段。"
+evd-adze-bce7000-001:
+  ku_id: units/works/adze-bce7000
+  field: title_original
+  claim_ids: [claim-38aa4e14b046e31f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「扁斧是带有横向石片的斧子…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-002:
+  ku_id: units/works/adze-bce7000
+  field: date
+  claim_ids: [claim-f58d3f32e1be1b91]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「在中欧，扁斧从中石器时代后期一直被使…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-003:
+  ku_id: units/works/adze-bce7000
+  field: medium_material
+  claim_ids: [claim-0ed05a01d2a6cbbb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「斧子头部由像玄武岩的磨制石器制成，斧…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-004:
+  ku_id: units/works/adze-bce7000
+  field: technique
+  claim_ids: [claim-71f77635481b9042]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「斧子头部由像玄武岩的磨制石器制成，斧…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-005:
+  ku_id: units/works/adze-bce7000
+  field: format_structure
+  claim_ids: [claim-36b2418d6e350dab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「新时期时代典型的扁斧是复合型工具…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-006:
+  ku_id: units/works/adze-bce7000
+  field: visual_features
+  claim_ids: [claim-1a7ae64338a9f836]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「扁斧是带有横向石片的斧子…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-007:
+  ku_id: units/works/adze-bce7000
+  field: production_context
+  claim_ids: [claim-bd91ed8322c8ff4b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「在早期东南亚文化中也有使用…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-008:
+  ku_id: units/works/adze-bce7000
+  field: function_use
+  claim_ids: [claim-1661e841b5cf9434]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「用来磨平或雕刻纹路粗糙的木头…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-009:
+  ku_id: units/works/adze-bce7000
+  field: design_analysis
+  claim_ids: [claim-6145907e58246863]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「它的用途范围包括砍伐森林植被，创建耕…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-adze-bce7000-010:
+  ku_id: units/works/adze-bce7000
+  field: significance
+  claim_ids: [claim-c844b19c17f6e6e1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「扁斧有很多用途，在定居社群中更是格外…」所在整句取出，逐字可回查；§最早的工具 ¶13 即该句所在段。"
+evd-cave-painting-bce40000-001:
+  ku_id: units/works/cave-painting-bce40000
+  field: title_original
+  claim_ids: [claim-a551b57886ab2df0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「洞穴壁画或岩石艺术…」所在整句取出，逐字可回查；§文献综述 ¶2 即该句所在段。"
+evd-cave-painting-bce40000-002:
+  ku_id: units/works/cave-painting-bce40000
+  field: date
+  claim_ids: [claim-f3c5a1cba8c5f3a9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「至少有290,000年的历史…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶1 即该句所在段。"
+evd-cave-painting-bce40000-003:
+  ku_id: units/works/cave-painting-bce40000
+  field: date
+  claim_ids: [claim-f3c5a1cba8c5f3a9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「大约公元前40000年到公元前100…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶2 即该句所在段。"
+evd-cave-painting-bce40000-004:
+  ku_id: units/works/cave-painting-bce40000
+  field: medium_material
+  claim_ids: [claim-ad52b9171680c71d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「有极少数是由原始艺术家将塑性蜜蜡涂在…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶1 即该句所在段。"
+evd-cave-painting-bce40000-005:
+  ku_id: units/works/cave-painting-bce40000
+  field: technique
+  claim_ids: [claim-d376c145fc856342]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「然而不是所有的早期图像都是绘画，有些…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶1 即该句所在段。"
+evd-cave-painting-bce40000-006:
+  ku_id: units/works/cave-painting-bce40000
+  field: format_structure
+  claim_ids: [claim-309e2318ac53e849]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「但基本都是描绘鸟、动物和狩猎场景的…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶3 即该句所在段。"
+evd-cave-painting-bce40000-007:
+  ku_id: units/works/cave-painting-bce40000
+  field: visual_features
+  claim_ids: [claim-2eb24f7877790c8a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「虽然图片的风格化大于现实意义…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶3 即该句所在段。"
+evd-cave-painting-bce40000-008:
+  ku_id: units/works/cave-painting-bce40000
+  field: information_encoding
+  claim_ids: [claim-1564cb62be919dec]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「在洞穴和岩石上描绘的日常生活尤其是狩…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶1 即该句所在段。"
+evd-cave-painting-bce40000-009:
+  ku_id: units/works/cave-painting-bce40000
+  field: production_context
+  claim_ids: [claim-4afd4d3615567ed3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「学者们将它们的起源归于旧石器时代晚期…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶2 即该句所在段。"
+evd-cave-painting-bce40000-010:
+  ku_id: units/works/cave-painting-bce40000
+  field: function_use
+  claim_ids: [claim-b2cb2bafa06b88a8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「但近几年否定了早期的几个设想——比如…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶3 即该句所在段。"
+evd-cave-painting-bce40000-011:
+  ku_id: units/works/cave-painting-bce40000
+  field: design_analysis
+  claim_ids: [claim-057503a5ae917ae5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「图片所表明的是艺术家有能力从日常生活…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶3 即该句所在段。"
+evd-cave-painting-bce40000-012:
+  ku_id: units/works/cave-painting-bce40000
+  field: significance
+  claim_ids: [claim-f3f886b63178ce26]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「被认为是人类制作的首批图像…」所在整句取出，逐字可回查；§洞穴和岩石绘画 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-001:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: title_original
+  claim_ids: [claim-f581a5fbd08bfcdd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「在撒哈拉沙漠特别是阿杰尔高原可以找到…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-002:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: date
+  claim_ids: [claim-e17bf3cb0db4e957]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「它们可以追溯到公元前2500年至公元…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-003:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: medium_material
+  claim_ids: [claim-48c8774ad71c8877]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这些绘画的最好的例子…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-004:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: technique
+  claim_ids: [claim-3b9d93c6792d9cb5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这些绘画的最好的例子…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-005:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: format_structure
+  claim_ids: [claim-b9ced873b38eaf6f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「但是它们表现的是人类畜牧的情景而不是…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-006:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: visual_features
+  claim_ids: [claim-64084142e33d4a09]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「这些图画描绘了人类和动物…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-007:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: information_encoding
+  claim_ids: [claim-5b535072bbda323d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「因为到这时，畜牧是北非该地区的重要活…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-008:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: production_context
+  claim_ids: [claim-ce1dd4c82e15798c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「欧洲旧石器时代的洞穴壁画之后…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-009:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: design_analysis
+  claim_ids: [claim-f61da6be8a7820b2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「与拉斯科洞窟壁画和阿尔塔米拉壁画一样…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-tassili-rock-art-bce2500-010:
+  ku_id: units/works/tassili-rock-art-bce2500
+  field: significance
+  claim_ids: [claim-8789a3c4ea926e58]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文由锚点「可以找到这些绘画的最好的例子…」所在整句取出，逐字可回查；§文献综述 ¶1 即该句所在段。"
+evd-olduvai-gorge-001:
+  ku_id: units/places/olduvai-gorge
+  field: modern_name
+  claim_ids: [claim-ce6e70d8f6e98143]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 逐字给出「坦桑尼亚的奥杜韦峡谷」，是本卡名称与国别的唯一来源句。"
+evd-olduvai-gorge-002:
+  ku_id: units/places/olduvai-gorge
+  field: administrative_context
+  claim_ids: [claim-3bc5e966a24dd9b9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句以「坦桑尼亚的」作定语，国别为直接陈述，未涉及更大行政层级。"
+evd-olduvai-gorge-003:
+  ku_id: units/places/olduvai-gorge
+  field: period_role
+  claim_ids: [claim-a7a27376caf74268]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句给出得名关系与利基 20 世纪 30 年代的首次发现，是本卡历史角色的主句。"
+evd-olduvai-gorge-004:
+  ku_id: units/places/olduvai-gorge
+  field: period_role
+  claim_ids: [claim-a7a27376caf74268]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶3 补「奥杜韦的样品是现存最早可辨识的工具」，为 period_role 中「至今仍是」一句的依据。"
+evd-olduvai-gorge-005:
+  ku_id: units/places/olduvai-gorge
+  field: relation_to_design
+  claim_ids: [claim-44f66dc4b223a63a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶3 交代奥杜韦文化自东非向南非、南亚、西南亚与欧洲传播，说明此处为何成为叙述起点；但「叙述起点」是编目判断，引文只提供传播事实，已在卡内注明。"
+evd-olduvai-gorge-006:
+  ku_id: units/places/olduvai-gorge
+  field: boundary_note
+  claim_ids: [claim-4caae4bf0bffce75]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-english-lake-district-001:
+  ku_id: units/places/english-lake-district
+  field: modern_name
+  claim_ids: [claim-e164b1926dce6986]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶13 以「在英国湖区」引出，名称与国别同出一句。"
+evd-english-lake-district-002:
+  ku_id: units/places/english-lake-district
+  field: administrative_context
+  claim_ids: [claim-004f6d11e514a99c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句「英国」为国别陈述，未给郡级或更细的行政归属。"
+evd-english-lake-district-003:
+  ku_id: units/places/english-lake-district
+  field: period_role
+  claim_ids: [claim-7dde08fff20e0142]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句给出三项：绿岩供料、硬石提取、抛光斧头与扁斧生产，并冠以新石器时代。"
+evd-english-lake-district-004:
+  ku_id: units/places/english-lake-district
+  field: relation_to_design
+  claim_ids: [claim-1e5db1253e3ddd93]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注标明绿岩斧为兰代尔派克工场产品，与 ¶13 的产地陈述相接，构成「原料—成品」链的末端。"
+evd-english-lake-district-005:
+  ku_id: units/places/english-lake-district
+  field: boundary_note
+  claim_ids: [claim-1a68c335d87f5b83]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-langdale-pike-axe-factory-001:
+  ku_id: units/places/langdale-pike-axe-factory
+  field: modern_name
+  claim_ids: [claim-4c2df56e451ba6c6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注逐字给出「兰代尔派克（Langdale Pike）斧头工场」，是全卡唯一带原文名的一处。"
+evd-langdale-pike-axe-factory-002:
+  ku_id: units/places/langdale-pike-axe-factory
+  field: administrative_context
+  claim_ids: [claim-ab69dab5ddeb9583]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶13 把湖区的绿岩与兰代尔斧子连在一句，工场属地据此定为英国湖区。"
+evd-langdale-pike-axe-factory-003:
+  ku_id: units/places/langdale-pike-axe-factory
+  field: period_role
+  claim_ids: [claim-87dff9a172bff483]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注给出「新石器时代，公元前 3500—公元前 2100 年」，年代只此一处。"
+evd-langdale-pike-axe-factory-004:
+  ku_id: units/places/langdale-pike-axe-factory
+  field: period_role
+  claim_ids: [claim-87dff9a172bff483]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶13 补产品与原料关系（绿岩为兰代尔斧子提供原材料），与图注年代合为本卡的 period_role。"
+evd-langdale-pike-axe-factory-005:
+  ku_id: units/places/langdale-pike-axe-factory
+  field: relation_to_design
+  claim_ids: [claim-b48f022fc929ba5f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句把原料、产品与产地串成一句，是本卡「生产中段」这一定位的依据。"
+evd-langdale-pike-axe-factory-006:
+  ku_id: units/places/langdale-pike-axe-factory
+  field: boundary_note
+  claim_ids: [claim-42ee1c9c34660da8]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-lascaux-001:
+  ku_id: units/places/lascaux
+  field: modern_name
+  claim_ids: [claim-6e705c908f4cc076]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 在列举首批岩画地点时给出「拉斯科（Lascaux）」与法国西南部这一位置。"
+evd-lascaux-002:
+  ku_id: units/places/lascaux
+  field: administrative_context
+  claim_ids: [claim-a6187434f5857fdc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句「法国西南部」为国别与方位陈述，未给省区。"
+evd-lascaux-003:
+  ku_id: units/places/lascaux
+  field: period_role
+  claim_ids: [claim-93470e206f2c2d17]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同段末句「学者们将它们的起源归于旧石器时代晚期……大约公元前40000年到公元前10000年」，年代系于这批地点整体，本卡按此引用并注明系整体判断。"
+evd-lascaux-004:
+  ku_id: units/places/lascaux
+  field: relation_to_design
+  claim_ids: [claim-e3811f6f155f4b93]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句把拉斯科与阿尔塔米拉并举为同类，用以类比阿杰尔高原；引文可逐字回查，但语境是阿杰尔高原，已在「来源语境」注明。"
+evd-lascaux-005:
+  ku_id: units/places/lascaux
+  field: boundary_note
+  claim_ids: [claim-4e87dedc7610282c]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-arnhem-land-001:
+  ku_id: units/places/arnhem-land
+  field: modern_name
+  claim_ids: [claim-5bda42ad028d35df]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 逐字给出「澳大利亚北部阿纳姆地（Arnhem Land）」，名称、方位、国别同出一处。"
+evd-arnhem-land-002:
+  ku_id: units/places/arnhem-land
+  field: administrative_context
+  claim_ids: [claim-e54a37455adae648]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句「澳大利亚北部」为国别与方位，未给州或领地层级。"
+evd-arnhem-land-003:
+  ku_id: units/places/arnhem-land
+  field: period_role
+  claim_ids: [claim-d8a5d3589a18a3ca]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句给出遗迹数百处、图画上千幅、多数为绘画三项，并冠以「尤其丰富」。"
+evd-arnhem-land-004:
+  ku_id: units/places/arnhem-land
+  field: relation_to_design
+  claim_ids: [claim-6373def96afa40da]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句位于「首批图像」的论证末端，作为图像广泛分布的证据出场；「不是造物」是编目判断，已在卡内区分。"
+evd-arnhem-land-005:
+  ku_id: units/places/arnhem-land
+  field: boundary_note
+  claim_ids: [claim-3925f148f92d640e]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-clay-001:
+  ku_id: units/materials/clay
+  field: material_name_zh
+  claim_ids: [claim-1bfb56af39d2d336]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶15 末句逐字出现「黏土这一材料」，是本卡名称的唯一出处。"
+evd-clay-002:
+  ku_id: units/materials/clay
+  field: properties
+  claim_ids: [claim-76ff9b16f8639405]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「恒定形态」与「绳子按压所形成的图案」两句合成可塑与可压印两项性能；原文未直接写性能，属由器物陈述反推，已在卡内与「验证状态」标注。"
+evd-clay-003:
+  ku_id: units/materials/clay
+  field: development_period
+  claim_ids: [claim-c74063ea3ea306e4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同段并列三处时间信息：湖南 18000 年前的陶片、与中石器和新石器时代紧密相关、新石器时代陶器几乎普遍。"
+evd-clay-004:
+  ku_id: units/materials/clay
+  field: applications
+  claim_ids: [claim-f3ce3d5c21007c1f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「陶器主要用来做饭和贮存东西」为直接用途陈述。"
+evd-clay-005:
+  ku_id: units/materials/clay
+  field: significance
+  claim_ids: [claim-f6b0ab90f5f080fb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「这是对黏土这一材料的成功运用」与「可能仍是广泛应用的最古老的人工制品之一」为原句直接评价，解读性判断由原文给出、非本卡添加。"
+evd-clay-006:
+  ku_id: units/materials/clay
+  field: boundary_note
+  claim_ids: [claim-8e547b438a1c7395]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-greenstone-001:
+  ku_id: units/materials/greenstone
+  field: material_name_zh
+  claim_ids: [claim-4e1a4f1dc704b55d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶13 首句逐字出现「玄武岩和绿岩」，是本卡名称的唯一出处。"
+evd-greenstone-002:
+  ku_id: units/materials/greenstone
+  field: properties
+  claim_ids: [claim-841afb2467647c6f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「不适合做片刀」与「进行打磨和抛光」两句合成性能陈述，方向为原文明言，未作推断。"
+evd-greenstone-003:
+  ku_id: units/materials/greenstone
+  field: development_period
+  claim_ids: [claim-bfb7392602f47b14]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句以「新石器时代」起头，给出使用时段的起点。"
+evd-greenstone-004:
+  ku_id: units/materials/greenstone
+  field: development_period
+  claim_ids: [claim-bfb7392602f47b14]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注给出绿岩斧的年代（公元前 3500—2100 年），作为应用实例的年代补入；石料本身无年代，已在卡内注明。"
+evd-greenstone-005:
+  ku_id: units/materials/greenstone
+  field: applications
+  claim_ids: [claim-6dd6aaf1bf31f2dd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同段给出三项应用：兰代尔斧子、抛光斧头、扁斧。"
+evd-greenstone-006:
+  ku_id: units/materials/greenstone
+  field: constraints
+  claim_ids: [claim-2943d512bb75643c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「不适合做片刀」即加工路线的限制；「产地有限」一句是对源内只举湖区一处的转写，已在卡内说明不等于世上仅一处。"
+evd-greenstone-007:
+  ku_id: units/materials/greenstone
+  field: significance
+  claim_ids: [claim-d5c83737c2541ae6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "图注证明绿岩确有成品存世（兰代尔派克工场产品），支撑「性能决定加工路线并形成生产链」这一评价。"
+evd-greenstone-008:
+  ku_id: units/materials/greenstone
+  field: boundary_note
+  claim_ids: [claim-ddb7ebc831e80f8f]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-levallois-001:
+  ku_id: units/procedures/levallois
+  field: action_name
+  claim_ids: [claim-a5fb9012b6dc8bf5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶7 逐字给出「勒瓦卢瓦技术（Levallois technique）」，名称与括注同出一句。"
+evd-levallois-002:
+  ku_id: units/procedures/levallois
+  field: purpose
+  claim_ids: [claim-3cfb828fce6cc9e9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "该句以「莫斯特类型……其特点是由……复杂工序制作而成」把工序与产品绑定，目的为直接陈述。"
+evd-levallois-003:
+  ku_id: units/procedures/levallois
+  field: historical_context
+  claim_ids: [claim-8442d5ad2a7b7839]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同段给出演变来源（阿舍利）、体系位置（Mode 3）与使用者（穴居人）三项。"
+evd-levallois-004:
+  ku_id: units/procedures/levallois
+  field: roles
+  claim_ids: [claim-0f0092a26717d00b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「这种技术与穴居人有关」为使用者陈述；原文未给工匠身份、分工或传授关系，故值中保留「未给」。"
+evd-levallois-005:
+  ku_id: units/procedures/levallois
+  field: process_steps
+  claim_ids: [claim-c13de72a7f2fbca7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「能将鳞片石石芯像龟甲一样通体磨光」是源内唯一的工序描述，本卡只写这一步，不补剥片与修刃。"
+evd-levallois-006:
+  ku_id: units/procedures/levallois
+  field: operating_mechanism
+  claim_ids: [claim-1d18f24d13cf7ea3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「一种系统的方法」与「通体磨光」两句合成机制陈述；原文未解释为何通体处理能决定石片形状，本卡不补。"
+evd-levallois-007:
+  ku_id: units/procedures/levallois
+  field: inputs
+  claim_ids: [claim-ec5ca7b5348c5f2d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同句「鳞片石石芯」为投入物，逐字可查。"
+evd-levallois-008:
+  ku_id: units/procedures/levallois
+  field: outputs
+  claim_ids: [claim-a9ad8bcebc069b6d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "产出由「莫斯特类型由该工序制作而成」一句推出，原文未单列产出名，已在卡内注明。"
+evd-levallois-009:
+  ku_id: units/procedures/levallois
+  field: boundary_note
+  claim_ids: [claim-da6b072c8a6656a5]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定是编目决定，不是来源陈述。"
+evd-mode-1-to-mode-5-001:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: term_original
+  claim_ids: [claim-87dfd54c6ee56d9a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-002:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: term_original
+  claim_ids: [claim-87dfd54c6ee56d9a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-003:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: term_original
+  claim_ids: [claim-87dfd54c6ee56d9a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-004:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: term_original
+  claim_ids: [claim-87dfd54c6ee56d9a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-005:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: term_zh
+  claim_ids: [claim-1fc8bf8757977535]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「五阶段体系」出自 §文献综述 ¶3，但该句 OCR 在段首断裂，只作名称用；名称本身逐字可查。"
+evd-mode-1-to-mode-5-006:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: translation_note
+  claim_ids: [claim-728a296ef7a867d5]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "译名说明是对源内命名方式的归纳（编号不译、中文总称只见于断裂句），不是关于世界的断言。"
+evd-mode-1-to-mode-5-007:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: definition
+  claim_ids: [claim-4596c38e12fb9c05]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-008:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: definition
+  claim_ids: [claim-4596c38e12fb9c05]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-009:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: scope_note
+  claim_ids: [claim-753e2cfba78d4257]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-010:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: characteristics
+  claim_ids: [claim-ebbefcfba5a59423]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-011:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: characteristics
+  claim_ids: [claim-ebbefcfba5a59423]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-012:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: characteristics
+  claim_ids: [claim-ebbefcfba5a59423]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-013:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: characteristics
+  claim_ids: [claim-ebbefcfba5a59423]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-014:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: usage_history
+  claim_ids: [claim-ebf65df26763459e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-015:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: usage_history
+  claim_ids: [claim-ebf65df26763459e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-016:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: distinctions
+  claim_ids: [claim-16b953da66e95a98]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-017:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: distinctions
+  claim_ids: [claim-16b953da66e95a98]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-mode-1-to-mode-5-018:
+  ku_id: units/terms/mode-1-to-mode-5
+  field: boundary_note
+  claim_ids: [claim-7cf07e6c606388bc]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡是编号序列而非具体技术或三段分期，不是关于世界的断言。"
+evd-three-age-system-001:
+  ku_id: units/concepts/three-age-system
+  field: concept_zh
+  claim_ids: [claim-cc8957ace1a8e66c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「三时代体系」与「三个时代」两处名称逐字可查；前者所在句断裂，仅取名称。"
+evd-three-age-system-002:
+  ku_id: units/concepts/three-age-system
+  field: concept_zh
+  claim_ids: [claim-cc8957ace1a8e66c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「三时代体系」与「三个时代」两处名称逐字可查；前者所在句断裂，仅取名称。"
+evd-three-age-system-003:
+  ku_id: units/concepts/three-age-system
+  field: proposition
+  claim_ids: [claim-9c428e319d5af711]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 明说该「系统」以石头、青铜、铁三种原材料的使用划分三个时期；¶10 给出同样的三分。"
+evd-three-age-system-004:
+  ku_id: units/concepts/three-age-system
+  field: proposition
+  claim_ids: [claim-9c428e319d5af711]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 明说该「系统」以石头、青铜、铁三种原材料的使用划分三个时期；¶10 给出同样的三分。"
+evd-three-age-system-005:
+  ku_id: units/concepts/three-age-system
+  field: constituent_terms
+  claim_ids: [claim-a4085ac5237b8b7e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文直接陈述本字段。"
+evd-three-age-system-006:
+  ku_id: units/concepts/three-age-system
+  field: context
+  claim_ids: [claim-ede109f283ff57e9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 把它称作史前史划分的争论中心；¶10 给出托姆森的分类目的。"
+evd-three-age-system-007:
+  ku_id: units/concepts/three-age-system
+  field: context
+  claim_ids: [claim-ede109f283ff57e9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 把它称作史前史划分的争论中心；¶10 给出托姆森的分类目的。"
+evd-three-age-system-008:
+  ku_id: units/concepts/three-age-system
+  field: period
+  claim_ids: [claim-eed7c08ddabe89d8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 只给「19 世纪初」，未给具体年份，本卡照原精度写。"
+evd-three-age-system-009:
+  ku_id: units/concepts/three-age-system
+  field: evolution
+  claim_ids: [claim-3dbfe868afd1d2d2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 记威尔逊以三时代系统为依据、在丹麦国家博物馆模仿排列方式、1851 年出书。"
+evd-three-age-system-010:
+  ku_id: units/concepts/three-age-system
+  field: impact
+  claim_ids: [claim-ac161a649369feb8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 直接给出按年代排列群组的两个效果。"
+evd-three-age-system-011:
+  ku_id: units/concepts/three-age-system
+  field: boundary_note
+  claim_ids: [claim-80f504dc17946214]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡与石器时代、史前范畴、三段分期的界线，不是关于世界的断言。"
+evd-national-museum-of-denmark-001:
+  ku_id: units/institutions/national-museum-of-denmark
+  field: official_name
+  claim_ids: [claim-a4ba21209b2727d3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 以「在丹麦国家博物馆」称之；源内只有这一中文名，未给丹麦语正式名。"
+evd-national-museum-of-denmark-002:
+  ku_id: units/institutions/national-museum-of-denmark
+  field: historical_role
+  claim_ids: [claim-540f1443ee12fcac]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 只说威尔逊在此模仿托姆森的古器排列方式，本卡不扩写职能与藏品。"
+evd-national-museum-of-denmark-003:
+  ku_id: units/institutions/national-museum-of-denmark
+  field: boundary_note
+  claim_ids: [claim-a0bc811025c3e45a]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡是机构而非馆舍、排列方式或体系，不是关于世界的断言。"
+evd-hunters-and-gatherers-001:
+  ku_id: units/terms/hunters-and-gatherers
+  field: term_zh
+  claim_ids: [claim-af728b39a238a968]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 作「狩猎者和采集者组成的小社会」；¶12 作「狩猎和采集者的游牧群体」，同指一类人。"
+evd-hunters-and-gatherers-002:
+  ku_id: units/terms/hunters-and-gatherers
+  field: translation_note
+  claim_ids: [claim-aed131d406a13cca]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "译名说明是对源内命名方式的归纳，不是关于世界的断言。"
+evd-hunters-and-gatherers-003:
+  ku_id: units/terms/hunters-and-gatherers
+  field: definition
+  claim_ids: [claim-fc140ed1d9634a0c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 给「组成小社会」与「定居生活开始前消亡」，¶12 给「游牧群体」与「狩猎和采集」，两段合起来即定义。"
+evd-hunters-and-gatherers-004:
+  ku_id: units/terms/hunters-and-gatherers
+  field: definition
+  claim_ids: [claim-fc140ed1d9634a0c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 给「组成小社会」与「定居生活开始前消亡」，¶12 给「游牧群体」与「狩猎和采集」，两段合起来即定义。"
+evd-hunters-and-gatherers-005:
+  ku_id: units/terms/hunters-and-gatherers
+  field: scope_note
+  claim_ids: [claim-0005573dfe02c045]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 说这类小社会在石器时代定居生活开始前已消亡，适用范围即在此之前。"
+evd-hunters-and-gatherers-006:
+  ku_id: units/terms/hunters-and-gatherers
+  field: time_range
+  claim_ids: [claim-2e18e6ba8fb9713c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "时段取自 ¶5「在石器时代定居生活开始前就已消亡」；原文未给绝对年代，本卡不换算。"
+evd-hunters-and-gatherers-007:
+  ku_id: units/terms/hunters-and-gatherers
+  field: characteristics
+  claim_ids: [claim-5b0d5277ddc305ef]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 给「小社会」，¶12 给「游牧群体」与定居社群的对照项。"
+evd-hunters-and-gatherers-008:
+  ku_id: units/terms/hunters-and-gatherers
+  field: characteristics
+  claim_ids: [claim-5b0d5277ddc305ef]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 给「小社会」，¶12 给「游牧群体」与定居社群的对照项。"
+evd-hunters-and-gatherers-009:
+  ku_id: units/terms/hunters-and-gatherers
+  field: usage_history
+  claim_ids: [claim-2c99a5a6d2d91387]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "两处用法分属芒福德的界定与 Neolithic 转换叙述，未合并成一说。"
+evd-hunters-and-gatherers-010:
+  ku_id: units/terms/hunters-and-gatherers
+  field: usage_history
+  claim_ids: [claim-2c99a5a6d2d91387]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "两处用法分属芒福德的界定与 Neolithic 转换叙述，未合并成一说。"
+evd-hunters-and-gatherers-011:
+  ku_id: units/terms/hunters-and-gatherers
+  field: distinctions
+  claim_ids: [claim-7fd4d93244496c8a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶12 直接给出游牧群体与耕作、驯养、定居社群的对照。"
+evd-hunters-and-gatherers-012:
+  ku_id: units/terms/hunters-and-gatherers
+  field: boundary_note
+  claim_ids: [claim-cbe015423b3d6d7e]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡是社会形态名而非族群、物种或文化范畴，不是关于世界的断言。"
+evd-leakey-001:
+  ku_id: units/persons/leakey
+  field: name_original
+  claim_ids: [claim-8fc7b710ac852b97]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 括注逐字给出 Louis Leakey，原文以「考古学家」引出其身份，属直接命名。"
+evd-leakey-002:
+  ku_id: units/persons/leakey
+  field: active_period
+  claim_ids: [claim-0aeefb8b8594e3f5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 只给「于20世纪30年代发现第一批这种类型的工具」这一时点，本卡把它记为活动时期，是就源内所载活动而言，不等于其全部从业期。"
+evd-leakey-003:
+  ku_id: units/persons/leakey
+  field: occupation
+  claim_ids: [claim-96e9c285bc8c3b03]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 直称「考古学家路易斯·利基」，身份为原文用词。"
+evd-leakey-004:
+  ku_id: units/persons/leakey
+  field: expertise
+  claim_ids: [claim-d99d066beba89b33]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "源内只有「考古学家」这一身份标签，专业领域由此读出，未另作陈述。"
+evd-leakey-005:
+  ku_id: units/persons/leakey
+  field: contribution_scope
+  claim_ids: [claim-fe98905f1eddd4e6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 只载一次发现行为；本值把范围限定在源内所载，并说明命名归因于峡谷而非其人。"
+evd-leakey-006:
+  ku_id: units/persons/leakey
+  field: major_contributions
+  claim_ids: [claim-8f428dadb204a9f5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶2 直述 20 世纪 30 年代在奥杜韦峡谷发现第一批此类工具。"
+evd-leakey-007:
+  ku_id: units/persons/leakey
+  field: boundary_note
+  claim_ids: [claim-a5742ff189173d31]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡与奥杜韦文化、东非直立人的界线，不是关于世界的断言。"
+evd-thomsen-001:
+  ku_id: units/persons/thomsen
+  field: name_original
+  claim_ids: [claim-1bf46440e2b77d5a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 括注逐字给出 Jurgensen Thomsen；拼法与通行写法不同，本卡照录未改。"
+evd-thomsen-002:
+  ku_id: units/persons/thomsen
+  field: birth_death
+  claim_ids: [claim-8c84d69229a42d7a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 括注给出生卒「1788—1865年」，两端俱全。"
+evd-thomsen-003:
+  ku_id: units/persons/thomsen
+  field: nationality
+  claim_ids: [claim-8bec076fd6ce625a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 称「丹麦考古学家」，国别为原文用词。"
+evd-thomsen-004:
+  ku_id: units/persons/thomsen
+  field: active_period
+  claim_ids: [claim-a943cdd46ace9013]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 明写「于19世纪初系统总结的三个时代之一」。"
+evd-thomsen-005:
+  ku_id: units/persons/thomsen
+  field: occupation
+  claim_ids: [claim-42e53d9c6753622c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 直称「丹麦考古学家」。"
+evd-thomsen-006:
+  ku_id: units/persons/thomsen
+  field: expertise
+  claim_ids: [claim-b9499c61e2dd03bc]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "「考古学」由身份标签读出；「史前古器物分类」由「找到一个为不同地区、不同时代制造的史前古器物进行分类的体系」概括，源内未用「专业领域」这类说法。"
+evd-thomsen-007:
+  ku_id: units/persons/thomsen
+  field: contribution_scope
+  claim_ids: [claim-d70c735b28d65a76]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 分述总结三个时代与建立分类体系两件事，本值合为一句范围说明。"
+evd-thomsen-008:
+  ku_id: units/persons/thomsen
+  field: major_contributions
+  claim_ids: [claim-350e0b1f1f9d7cb9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 直述三时代的总结、按年代顺序排列群组的方法及其两点作用。"
+evd-thomsen-009:
+  ku_id: units/persons/thomsen
+  field: boundary_note
+  claim_ids: [claim-64cf5f4042a22088]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡与三时代体系、丹麦国家博物馆的界线，不是关于世界的断言。"
+evd-daniel-wilson-001:
+  ku_id: units/persons/daniel-wilson
+  field: name_original
+  claim_ids: [claim-7ab25f439d351f67]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 括注逐字给出 Daniel Wilson。"
+evd-daniel-wilson-002:
+  ku_id: units/persons/daniel-wilson
+  field: birth_death
+  claim_ids: [claim-72938100e5a71d36]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 括注给出生卒「1816—1892年」，两端俱全。"
+evd-daniel-wilson-003:
+  ku_id: units/persons/daniel-wilson
+  field: active_period
+  claim_ids: [claim-de75ee5901689296]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "源内只给 1851 年这一时点，本卡写作「19 世纪中叶」，属由时点归入世纪，未另作陈述。"
+evd-daniel-wilson-004:
+  ku_id: units/persons/daniel-wilson
+  field: occupation
+  claim_ids: [claim-4a37b3163236d78d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 直称「考古学家丹尼尔·威尔逊」。"
+evd-daniel-wilson-005:
+  ku_id: units/persons/daniel-wilson
+  field: expertise
+  claim_ids: [claim-0cbd84d36d24d2da]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "源内只有「考古学家」这一身份标签，专业领域由此读出。"
+evd-daniel-wilson-006:
+  ku_id: units/persons/daniel-wilson
+  field: contribution_scope
+  claim_ids: [claim-696676e6e84b94a1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 一句内含模仿排列与 1851 年发表专著两件事，本值按句中所及写范围。"
+evd-daniel-wilson-007:
+  ku_id: units/persons/daniel-wilson
+  field: major_contributions
+  claim_ids: [claim-db68d80284d33bce]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶10 直述 1851 年发表专著并向英语读者介绍「史前」一词。"
+evd-daniel-wilson-008:
+  ku_id: units/persons/daniel-wilson
+  field: boundary_note
+  claim_ids: [claim-718e7a36ff5639b6]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡与三时代体系、那本未建卡的专著的界线，不是关于世界的断言。"
+evd-mumford-001:
+  ku_id: units/persons/mumford
+  field: contribution_scope
+  claim_ids: [claim-da6704e207b1d609]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 转述该书的文明／文化区分，本值按转述范围写，并标明源内只此一处。"
+evd-mumford-002:
+  ku_id: units/persons/mumford
+  field: major_contributions
+  claim_ids: [claim-04e31ef62a688ece]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 直述文化定义及其所指的组织化生活方式。"
+evd-mumford-003:
+  ku_id: units/persons/mumford
+  field: boundary_note
+  claim_ids: [claim-1836d3f9b80c06d6]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡与其著作、与「文明」范畴的界线，不是关于世界的断言。"
+evd-arnhem-land-aboriginal-artists-001:
+  ku_id: units/groups/arnhem-land-aboriginal-artists
+  field: group_name_zh
+  claim_ids: [claim-20376908998f24ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 用「原住民艺术家们」这一合称，本卡照录并注明原文形态。"
+evd-arnhem-land-aboriginal-artists-002:
+  ku_id: units/groups/arnhem-land-aboriginal-artists
+  field: membership_rule
+  claim_ids: [claim-2fcd8c8c111399e2]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 只给「阿纳姆地」与「原住民艺术家」两个限定，入组标准与内部分层源内未述，本值是这两项限定的合并表述。"
+evd-arnhem-land-aboriginal-artists-003:
+  ku_id: units/groups/arnhem-land-aboriginal-artists
+  field: region
+  claim_ids: [claim-1dc5e87b2e6ef59e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 明写「澳大利亚北部阿纳姆地」。"
+evd-arnhem-land-aboriginal-artists-004:
+  ku_id: units/groups/arnhem-land-aboriginal-artists
+  field: representation
+  claim_ids: [claim-50c20f930b089978]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶1 的表述方式是区域计数加「原住民艺术家们创造的」，本值归纳这一表述，并把「无自称」写进值里。"
+evd-arnhem-land-aboriginal-artists-005:
+  ku_id: units/groups/arnhem-land-aboriginal-artists
+  field: boundary_note
+  claim_ids: [claim-3591fb2afe803665]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "边界判定说明本卡与单个艺术家、地区、作品的界线，不是关于世界的断言。"
+evd-transformations-of-man-001:
+  ku_id: units/publications/transformations-of-man
+  field: title_original
+  claim_ids: [claim-8648aa4255d3db61]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 括注逐字给出 The Transformations of Man。"
+evd-transformations-of-man-002:
+  ku_id: units/publications/transformations-of-man
+  field: core_arguments
+  claim_ids: [claim-f210cc1d738ad997]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶5 转述该书的文明／文化区分，本值为其要点合并，未外加书中其他主张。"
+evd-transformations-of-man-003:
+  ku_id: units/publications/transformations-of-man
+  field: bibliographic_boundary
+  claim_ids: [claim-bf97e6df48bccf2e]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "书目边界：陈述本章对该书的覆盖范围与不推断的边界，供检索与追补用。"
+evd-world-history-a-new-perspective-001:
+  ku_id: units/publications/world-history-a-new-perspective
+  field: title_original
+  claim_ids: [claim-0452179f7b799012]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶3 括注逐字给出 World History: A New Perspective。"
+evd-world-history-a-new-perspective-002:
+  ku_id: units/publications/world-history-a-new-perspective
+  field: bibliographic_boundary
+  claim_ids: [claim-777aa74f8d5e17ef]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "书目边界：陈述本章对该书的覆盖范围与不合并的边界，供检索与追补用。"
+evd-world-history-roberts-001:
+  ku_id: units/publications/world-history-roberts
+  field: title_original
+  claim_ids: [claim-fa4f2dcd25323292]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶3 括注逐字给出 History of the World。"
+evd-world-history-roberts-002:
+  ku_id: units/publications/world-history-roberts
+  field: bibliographic_boundary
+  claim_ids: [claim-d482beb8fb9e9d8d]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "书目边界：陈述本章对该书的覆盖范围与不合并的边界，供检索与追补用。"

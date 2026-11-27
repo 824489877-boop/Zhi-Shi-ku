@@ -1,0 +1,13 @@
+# 组合支持（生成物：改 step6/inputs/reviews.json 后重跑）
+claim-937a65ad63dfc8d5:
+  ku_id: units/works/ch01-fig02-bce500000
+  field: format_structure
+  members:
+    - evidence: evd-ch01-fig02-bce500000-005
+      role: "三种形制各自的器形特征"
+    - evidence: evd-ch01-fig02-bce500000-006
+      role: "图1.02 所指器名与年代"
+  joint: supported
+  reviewed: true
+  review_method: multi_span_joint_reading
+  reason: "¶4 只给形制分类，图注才指明图中是阿舍利手斧；拆开任一条都不足以支撑「图1.02 所示器形属三种形制之一」。"

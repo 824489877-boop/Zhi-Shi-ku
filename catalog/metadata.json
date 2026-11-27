@@ -1,0 +1,267 @@
+{
+  "catalog_version": "1.0.0",
+  "updated": "2026-11-27",
+  "tiers": [
+    {
+      "id": "T0",
+      "zh": "身份与溯源",
+      "note": "前 8 项缺一项即结构错误；后 2 项有则写，不写占位。",
+      "fields": [
+        {
+          "id": "title",
+          "zh": "标题",
+          "level": "required",
+          "value": "字符串",
+          "rule": "格式为「中文名（English Name）」。同名对象须加消歧限定，如朝代、领域或生卒。"
+        },
+        {
+          "id": "name_en",
+          "zh": "英文名",
+          "level": "required",
+          "value": "字符串",
+          "rule": "取自来源或可审查的权威记录；不得由文件名反推。无可靠英文名时用明确标注的转写，并在 disambiguation 或内容区说明依据。"
+        },
+        {
+          "id": "type",
+          "zh": "类型",
+          "level": "required",
+          "value": "枚举：本域启用的类型 id 之一",
+          "rule": "回答「这条知识是什么」，不是「对象属于哪个行业」。取值必须与所在目录一致。"
+        },
+        {
+          "id": "sub_type",
+          "zh": "子类",
+          "level": "required",
+          "value": "枚举：该类型的受控子类",
+          "rule": "未列入受控表的取值一律非法。子类决定字段模板，不得自造。"
+        },
+        {
+          "id": "role",
+          "zh": "认识论角色",
+          "level": "required",
+          "value": "枚举：subject / actor / context / source_document 之一（mention_only / subject_matter / apparatus 不可建卡）",
+          "rule": "回答「这个对象在这项研究里扮演什么」，与 type 正交，不可互相替代。未通过准入四问的对象不得建卡，因此卡上只允许四个可建卡角色。"
+        },
+        {
+          "id": "sources",
+          "zh": "来源绑定",
+          "level": "required",
+          "value": "对象数组",
+          "rule": "每条含 citation、location、doc_id。location 精确到章、印刷页或行段；网页来源精确到小节并记访问日期。"
+        },
+        {
+          "id": "created",
+          "zh": "创建日期",
+          "level": "required",
+          "value": "YYYY-MM-DD",
+          "rule": "建卡日期。修订生产文件时不得重置此日期。"
+        },
+        {
+          "id": "updated",
+          "zh": "更新日期",
+          "level": "required",
+          "value": "YYYY-MM-DD",
+          "rule": "最近一次实质修订日期；纯格式调整不改此值。"
+        },
+        {
+          "id": "aliases",
+          "zh": "别名",
+          "level": "optional",
+          "value": "字符串数组",
+          "rule": "真实存在的异名、旧名、译名变体。相邻但不同的对象不得并作别名。"
+        },
+        {
+          "id": "status",
+          "zh": "生命周期",
+          "level": "optional",
+          "value": "枚举：active | superseded",
+          "rule": "默认 active。被替代时写 superseded，并在关系层指向替代者；不删除文件。"
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "zh": "状态与治理",
+      "note": "派生字段由脚本或校验流程写入，人工不得直接改；其余字段按实际发生填写。",
+      "fields": [
+        {
+          "id": "evidence_status",
+          "zh": "证据状态",
+          "level": "derived",
+          "value": "枚举：unverified | source_backed | partially_verified | externally_verified | model_supported",
+          "rule": "由逐条陈述的证据推导，整卡取最低值。单源封顶 source_backed。不得手填。"
+        },
+        {
+          "id": "confidence",
+          "zh": "置信度",
+          "level": "derived",
+          "value": "枚举：low | medium | high",
+          "rule": "由证据缺口、独立性与一致性推导；不得由来源数量机械推导。"
+        },
+        {
+          "id": "consensus",
+          "zh": "接收状态",
+          "level": "optional",
+          "value": "枚举：tentative | confirmed | disputed",
+          "rule": "默认 tentative。confirmed 仅在人工确认后写入；模型写完不等于确认。"
+        },
+        {
+          "id": "source_count",
+          "zh": "来源数",
+          "level": "derived",
+          "value": "整数",
+          "rule": "等于 sources 去重后的条目数；不是独立来源数。"
+        },
+        {
+          "id": "process_ref",
+          "zh": "过程定位",
+          "level": "optional",
+          "value": "路径字符串",
+          "rule": "指向阅读、对齐或裁决记录；只在确有过程文件时填写，不复制过程正文进卡。"
+        },
+        {
+          "id": "last_verified",
+          "zh": "最近核对日",
+          "level": "optional",
+          "value": "YYYY-MM-DD 或 null",
+          "rule": "仅在实际发生核对后填写；内容区须说明该次核对覆盖了什么。"
+        },
+        {
+          "id": "review_due",
+          "zh": "计划复核日",
+          "level": "optional",
+          "value": "YYYY-MM-DD 或 null",
+          "rule": "无明确复查安排不制造日期。到期不表示此前内容一定正确。"
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "zh": "检索与导航",
+      "note": "只服务于查找与消歧，不承担事实断言，也不构成关系。",
+      "fields": [
+        {
+          "id": "disambiguation",
+          "zh": "消歧说明",
+          "level": "optional",
+          "value": "字符串",
+          "rule": "同名、同题、不同版本之间的区分依据；不写研究结论。"
+        },
+        {
+          "id": "links",
+          "zh": "外部链接",
+          "level": "optional",
+          "value": "对象数组：scheme、id、url",
+          "rule": "只接受同粒度、可复核的记录。链接存在不等于已读或已验证。"
+        },
+        {
+          "id": "location",
+          "zh": "粗粒度所在地",
+          "level": "optional",
+          "value": "字符串",
+          "rule": "用于快速定位，不替代 place 知识元；不得把研究时期写入此处。"
+        },
+        {
+          "id": "tags",
+          "zh": "标签",
+          "level": "optional",
+          "value": "字符串数组",
+          "rule": "检索用。标签共现不是关系，不进入图谱。"
+        },
+        {
+          "id": "conflicts",
+          "zh": "异文",
+          "level": "optional",
+          "value": "对象数组：claim、sources、note",
+          "rule": "并列各来源的不同说法及定位；不裁决为单一事实，不因冲突删卡。"
+        },
+        {
+          "id": "change_log",
+          "zh": "修订记录",
+          "level": "optional",
+          "value": "对象数组：date、note",
+          "rule": "每次实质修改一行，写清改了什么与依据；不记流水账。"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "描述",
+      "required": true,
+      "rule": "中英双语，语义对应，1–3 句。写对象是什么、边界在哪、与本体系的关系。不得用「本来源限于……」替代对象描述。"
+    },
+    {
+      "id": "知识主体",
+      "required": true,
+      "rule": "按类型填写专有字段。单值用散文，多条目用表格且末列为证据；每个值可追溯。关系不得写入本节。"
+    },
+    {
+      "id": "来源语境",
+      "required": true,
+      "rule": "本来源的语境、条件、例外与覆盖范围；区分来源的概括与撰写者的分析。"
+    },
+    {
+      "id": "外部补足",
+      "required": false,
+      "rule": "外部材料提供的新增知识，附来源与归属。只有 URL 或「仅供身份导航」不算补足。"
+    },
+    {
+      "id": "历史意义",
+      "required": false,
+      "rule": "对象在具体历史条件中的作用；区分来源评价与研究分析。禁止「具有重要意义」类套话。"
+    },
+    {
+      "id": "评价与争议",
+      "required": false,
+      "rule": "具名评价与撰写者判断分开，不把批评写成定论。无实质内容整节省略。"
+    },
+    {
+      "id": "比较与研究问题",
+      "required": false,
+      "rule": "相似与差异、可追问的联系、尚未证实的解释。未构成正式关系也要保留比较线索。"
+    },
+    {
+      "id": "在层级体系中的位置",
+      "required": false,
+      "rule": "对哪个研究问题提供什么材料，承担什么角色。不写批次操作流水账。"
+    },
+    {
+      "id": "关系",
+      "required": true,
+      "rule": "按宾语类型分组，每行一个受控谓词，链接到对方卡。无关系写「（暂无）」，不写推测。"
+    },
+    {
+      "id": "验证状态",
+      "required": true,
+      "rule": "当前证据范围、方法、日期、差异及未解决事项。不以单个身份命中宣称全部内容通过。"
+    },
+    {
+      "id": "验证历史",
+      "required": false,
+      "rule": "以前验证了什么、平台、URL、日期及结论是否被后证据取代。不用本轮未访问抹掉先前记录。"
+    },
+    {
+      "id": "参考文献",
+      "required": true,
+      "rule": "完整引用、页码／图号／跨度、网页链接和可核查定位。不只列仓库路径或来源名称。"
+    }
+  ],
+  "hard_rules": [
+    "一条信息只在一个层：身份进元数据，属性进内容，联系进关系。",
+    "类型专有属性一律写内容区，不得新增 frontmatter 字段。",
+    "无来源支持的字段整段不出现；不写「待补」「None」「暂无」占位。",
+    "未知只用三选一：未核、未载、不适用。",
+    "不编造数值、日期、人名、书名、机构名与引文。",
+    "亲缘、师承、任职、成员、创作、委托、收藏、所有权、影响、继承，全部进关系层。",
+    "evidence_status、confidence、source_count 为派生值，人工不得直接填写。",
+    "单源支持封顶 source_backed；模型推断写 model_supported，不得冒充来源陈述。",
+    "引文逐字，注明定位；转述不加引号，也不得反译成引文。",
+    "脚本只做机械校验，不判类型、不判关系方向、不判知识结构。"
+  ],
+  "unknown_tokens": [
+    "未核",
+    "未载",
+    "不适用"
+  ]
+}

@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 源文件：两章教材的 OCR 原文，未公开（版权原因）
+# 重新生成证据/探测需要时，把源文件放回本目录即可
+step3/source/
+
+# 系统临时
+.DS_Store
+Thumbs.db

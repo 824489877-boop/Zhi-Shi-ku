@@ -1,0 +1,306 @@
+{
+  "note": "发现层的判定规则。脚本只做机械归位与统计，「哪个簇算一个主题」这类判断写在这里，改规则即改结构，可审可回退。KU 不在此文件：KU 是卡片本身。",
+  "domain": {
+    "id": "design-history",
+    "zh": "设计史",
+    "chapters": [
+      {
+        "id": "ch01",
+        "zh": "第1章 史前时代"
+      },
+      {
+        "id": "ch02",
+        "zh": "第2章 早期文明"
+      }
+    ],
+    "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
+  },
+  "topics": [
+    {
+      "id": "lithic-industry",
+      "zh": "石器工业（序列与工序）",
+      "rule": {
+        "sub_types": [
+          "industry_name",
+          "classification",
+          "craft_technique"
+        ]
+      },
+      "note": "以工业名与技术编号为主的术语簇：奥杜韦、阿舍利、莫斯特、奥瑞纳、绳文，外加 Mode 1—5 的编号体系与勒瓦娄哇工序。"
+    },
+    {
+      "id": "periodization",
+      "zh": "分期与三时代",
+      "rule": {
+        "sub_types": [
+          "period_name",
+          "doctrine"
+        ]
+      },
+      "note": "旧／中／新石器与石器时代，以及托姆森的三时代体系——分期单位与分期学说放在一起，因为它们互相定义。"
+    },
+    {
+      "id": "social-form",
+      "zh": "社会形态",
+      "rule": {
+        "sub_types": [
+          "social_form_name"
+        ]
+      },
+      "note": "只有狩猎采集者一张。单卡成簇是实况：本章只给了这一个社会形态名。"
+    },
+    {
+      "id": "lithic-objects",
+      "zh": "石器器物",
+      "rule": {
+        "types": [
+          "work"
+        ],
+        "sub_types": [
+          "tool"
+        ]
+      },
+      "note": "手斧、图1.01—1.04、镰刀、锛——型制层面的器物，与上一条的「工业」分开：一个是分类名，一个是具体物。"
+    },
+    {
+      "id": "ceramics",
+      "zh": "陶器",
+      "rule": {
+        "types": [
+          "work"
+        ],
+        "sub_types": [
+          "ceramics"
+        ]
+      },
+      "note": "陶罐与图1.05 陶制炊具。"
+    },
+    {
+      "id": "rock-art",
+      "zh": "岩画与图像",
+      "rule": {
+        "types": [
+          "work",
+          "group"
+        ],
+        "sub_types": [
+          "rock_art",
+          "people"
+        ]
+      },
+      "note": "洞穴壁画与塔西利岩画；阿纳姆地原住民艺术家（group）也归此簇——它在本章只以岩画作者的身份出现。"
+    },
+    {
+      "id": "woodcraft",
+      "zh": "木作与复合器具",
+      "rule": {
+        "types": [
+          "work"
+        ],
+        "sub_types": [
+          "vehicle",
+          "weapon"
+        ]
+      },
+      "note": "独木舟与候姆皋弓：本章唯一两件以木材为主体、且需要复合工序的器物。"
+    },
+    {
+      "id": "places",
+      "zh": "遗址与地点",
+      "rule": {
+        "types": [
+          "place"
+        ]
+      },
+      "note": "5 处遗址／区域。按「地方」成簇，不按主题拆散：它们在本章的作用是给器物与岩画定位。"
+    },
+    {
+      "id": "materials",
+      "zh": "材料",
+      "rule": {
+        "types": [
+          "material"
+        ]
+      },
+      "note": "黏土与绿岩。"
+    },
+    {
+      "id": "hominin",
+      "zh": "人科演化",
+      "rule": {
+        "types": [
+          "taxon"
+        ]
+      },
+      "note": "能人、智人、尼安德特人。"
+    },
+    {
+      "id": "scholarship",
+      "zh": "学者与学科",
+      "rule": {
+        "types": [
+          "person",
+          "institution"
+        ]
+      },
+      "note": "利基、托姆森、威尔逊、芒福德与丹麦国家博物馆：本章的学科史线。"
+    },
+    {
+      "id": "publications",
+      "zh": "文献",
+      "rule": {
+        "types": [
+          "publication"
+        ]
+      },
+      "note": "三本专著，只有书目身份，没有内容与接受史。"
+    }
+  ],
+  "themes": [
+    {
+      "id": "making",
+      "zh": "造物与技术",
+      "topics": [
+        "lithic-industry",
+        "lithic-objects",
+        "ceramics",
+        "rock-art",
+        "woodcraft",
+        "materials"
+      ],
+      "note": "东西是怎么做出来的：从工业序列到具体器形，再到材料本身。"
+    },
+    {
+      "id": "time-and-agent",
+      "zh": "时间与主体",
+      "topics": [
+        "periodization",
+        "hominin",
+        "social-form"
+      ],
+      "note": "谁在什么时候做：分期框架、人科支系、生计形态。"
+    },
+    {
+      "id": "space",
+      "zh": "空间与地点",
+      "topics": [
+        "places"
+      ],
+      "note": "在哪做的、在哪找到的。"
+    },
+    {
+      "id": "knowledge",
+      "zh": "知识生产",
+      "topics": [
+        "scholarship",
+        "publications"
+      ],
+      "note": "我们凭什么这么说：学者、机构与文献。"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "form",
+      "zh": "形态与结构",
+      "fields": [
+        "format_structure",
+        "visual_features",
+        "design_analysis",
+        "dimensions",
+        "characteristics",
+        "distinctions",
+        "properties",
+        "representation"
+      ],
+      "question": "它长什么样，各部分的构成关系如何"
+    },
+    {
+      "id": "material",
+      "zh": "材料",
+      "fields": [
+        "medium_material",
+        "material_name_zh",
+        "inputs",
+        "constraints"
+      ],
+      "question": "用什么做的，材料的限制在哪"
+    },
+    {
+      "id": "technique",
+      "zh": "技术与工序",
+      "fields": [
+        "technique",
+        "process_steps",
+        "operating_mechanism",
+        "roles",
+        "evolution",
+        "development_period",
+        "behavior_evidence",
+        "information_encoding"
+      ],
+      "question": "怎么做的，工序与操作机制是什么"
+    },
+    {
+      "id": "function",
+      "zh": "功能与用途",
+      "fields": [
+        "function_use",
+        "applications",
+        "purpose",
+        "outputs"
+      ],
+      "question": "用来做什么，用途是实测还是推测"
+    },
+    {
+      "id": "time",
+      "zh": "时间",
+      "fields": [
+        "date",
+        "time_range",
+        "existence_range",
+        "period",
+        "active_period",
+        "earliest_use",
+        "historical_context",
+        "period_role"
+      ],
+      "question": "什么时候的，年代给定到什么精度"
+    },
+    {
+      "id": "context",
+      "zh": "语境与归属",
+      "fields": [
+        "production_context",
+        "administrative_context",
+        "region",
+        "geographic_range",
+        "collection_current",
+        "attribution_status",
+        "modern_name",
+        "rank",
+        "membership_rule",
+        "context"
+      ],
+      "question": "在哪、归谁、现在何处"
+    },
+    {
+      "id": "meaning",
+      "zh": "意义与解释",
+      "fields": [
+        "significance",
+        "impact",
+        "proposition",
+        "core_arguments",
+        "major_contributions",
+        "contribution_scope",
+        "taxonomic_debate",
+        "usage_history",
+        "relation_to_design",
+        "historical_role",
+        "definition",
+        "scope_note"
+      ],
+      "question": "它意味着什么，学界对它的解释是什么"
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "source": {
+    "file": "chapter-01.md",
+    "sha256": "b3044e8f5ee828bd94be95fc3a01db76b6e8c11b23de12be4dcd44c3fb7b6438",
+    "lines": 145,
+    "chars": 9630,
+    "chapter_title": "第1章 史前时代"
+  },
+  "sections": [
+    {
+      "title": "（章首，未分节）",
+      "line": 0,
+      "paras": 1,
+      "chars": 8
+    },
+    {
+      "title": "·简介",
+      "line": 6,
+      "paras": 6,
+      "chars": 1217
+    },
+    {
+      "title": "·语言的发端",
+      "line": 20,
+      "paras": 3,
+      "chars": 497
+    },
+    {
+      "title": "· 石器时代的迁徙",
+      "line": 28,
+      "paras": 2,
+      "chars": 530
+    },
+    {
+      "title": "· 最早的工具",
+      "line": 34,
+      "paras": 15,
+      "chars": 4144
+    },
+    {
+      "title": "·洞穴和岩石绘画",
+      "line": 112,
+      "paras": 4,
+      "chars": 900
+    },
+    {
+      "title": "· 参考文献",
+      "line": 122,
+      "paras": 0,
+      "chars": 0
+    },
+    {
+      "title": "文献综述",
+      "line": 124,
+      "paras": 4,
+      "chars": 862
+    }
+  ],
+  "stats": {
+    "sections": 7,
+    "paragraphs": 35,
+    "paragraph_chars": 8158,
+    "avg_para": 233.1,
+    "figures": 5,
+    "figures_with_rights": 4,
+    "images": 6,
+    "images_present": 0,
+    "names": 25,
+    "unique_latin": 25,
+    "dates": 23,
+    "defects": 14,
+    "bibliography": 4
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "·简介",
+      "line": 6
+    },
+    {
+      "level": 2,
+      "text": "·语言的发端",
+      "line": 20
+    },
+    {
+      "level": 2,
+      "text": "· 石器时代的迁徙",
+      "line": 28
+    },
+    {
+      "level": 2,
+      "text": "· 最早的工具",
+      "line": 34
+    },
+    {
+      "level": 2,
+      "text": "·洞穴和岩石绘画",
+      "line": 112
+    },
+    {
+      "level": 2,
+      "text": "· 参考文献",
+      "line": 122
+    },
+    {
+      "level": 2,
+      "text": "文献综述",
+      "line": 124
+    }
+  ],
+  "figures": [
+    {
+      "no": "1.01",
+      "caption": "玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。",
+      "line": 56,
+      "rights": "Didier Descouens/Wikimedia Commons",
+      "image": "images/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "1.02",
+      "caption": "阿舍利手斧，公元前500,000至公元前300,000年间。",
+      "line": 64,
+      "rights": "",
+      "image": "images/b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "1.03",
+      "caption": "奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。",
+      "line": 71,
+      "rights": "Didier Descouens/Wikimedia Commons",
+      "image": "images/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "1.04",
+      "caption": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。",
+      "line": 89,
+      "rights": "Portable Antiquities Scheme, Foreman",
+      "image": "images/37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "1.05",
+      "caption": "陶制炊具，早期绳文文化时期，约公元前5000年。",
+      "line": 106,
+      "rights": "The Trustees of the British Museum",
+      "image": "images/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg",
+      "image_exists": false
+    }
+  ],
+  "images": [
+    {
+      "path": "images/eb95230e8e1f6e976c56709d18be52d378fa24a99eb7ab61555fba2197c7634b.jpg",
+      "line": 1,
+      "exists": false
+    },
+    {
+      "path": "images/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg",
+      "line": 52,
+      "exists": false
+    },
+    {
+      "path": "images/b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg",
+      "line": 60,
+      "exists": false
+    },
+    {
+      "path": "images/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg",
+      "line": 67,
+      "exists": false
+    },
+    {
+      "path": "images/37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg",
+      "line": 85,
+      "exists": false
+    },
+    {
+      "path": "images/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg",
+      "line": 102,
+      "exists": false
+    }
+  ],
+  "names": [
+    {
+      "zh": "克里斯托弗·斯特林格",
+      "latin": "Christopher Stringer",
+      "line": 30
+    },
+    {
+      "zh": "米尔福德·沃尔波夫",
+      "latin": "Milford Wolpoff",
+      "line": 30
+    },
+    {
+      "zh": "奥杜韦文化",
+      "latin": "Oldowan",
+      "line": 38
+    },
+    {
+      "zh": "路易斯·利基",
+      "latin": "Louis Leakey",
+      "line": 38
+    },
+    {
+      "zh": "阿舍利",
+      "latin": "Acheulean",
+      "line": 40
+    },
+    {
+      "zh": "马雷克·科恩",
+      "latin": "Marek Kohn",
+      "line": 46
+    },
+    {
+      "zh": "史蒂芬·米森",
+      "latin": "Steven Mithen",
+      "line": 46
+    },
+    {
+      "zh": "莫斯特",
+      "latin": "Mousterian",
+      "line": 75
+    },
+    {
+      "zh": "勒瓦卢瓦技术",
+      "latin": "Levallois technique",
+      "line": 75
+    },
+    {
+      "zh": "奥瑞纳",
+      "latin": "Aurignacian",
+      "line": 77
+    },
+    {
+      "zh": "候姆皋弓",
+      "latin": "Holmgaard bow",
+      "line": 79
+    },
+    {
+      "zh": "日本绳文",
+      "latin": "Jomon",
+      "line": 110
+    },
+    {
+      "zh": "中央邦礼堂洞穴",
+      "latin": "Auditorium Cave state of Madhya Pradesh",
+      "line": 114
+    },
+    {
+      "zh": "欧莱里",
+      "latin": "Olary",
+      "line": 114
+    },
+    {
+      "zh": "阿纳姆地",
+      "latin": "Arnhem Land",
+      "line": 114
+    },
+    {
+      "zh": "佩什摩尔",
+      "latin": "Pech Merle",
+      "line": 116
+    },
+    {
+      "zh": "拉斯科",
+      "latin": "Lascaux",
+      "line": 116
+    },
+    {
+      "zh": "哥姆洞穴",
+      "latin": "Font-de-Gaume",
+      "line": 116
+    },
+    {
+      "zh": "阿尔塔米拉",
+      "latin": "Altamira",
+      "line": 116
+    },
+    {
+      "zh": "卡斯蒂约",
+      "latin": "El Castillo",
+      "line": 116
+    },
+    {
+      "zh": "克莱夫·庞廷",
+      "latin": "Clive Ponting",
+      "line": 130
+    },
+    {
+      "zh": "罗伯茨",
+      "latin": "J. M. Roberts",
+      "line": 130
+    },
+    {
+      "zh": "胡哈·安那尔",
+      "latin": "Hugh Honour",
+      "line": 130
+    },
+    {
+      "zh": "约翰·弗莱明",
+      "latin": "John Fleming",
+      "line": 130
+    },
+    {
+      "zh": "玛丽琳·斯托克斯塔德",
+      "latin": "Marilyn Stokstad",
+      "line": 130
+    }
+  ],
+  "dates": [
+    {
+      "kind": "wan",
+      "text": "260万年到170万年前",
+      "line": 8
+    },
+    {
+      "kind": "wan",
+      "text": "260万年",
+      "line": 8
+    },
+    {
+      "kind": "wan",
+      "text": "170万年",
+      "line": 8
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3200年",
+      "line": 26
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1800年",
+      "line": 26
+    },
+    {
+      "kind": "bce",
+      "text": "公元前600年",
+      "line": 26
+    },
+    {
+      "kind": "wan",
+      "text": "170万年前",
+      "line": 42
+    },
+    {
+      "kind": "wan",
+      "text": "170万年",
+      "line": 42
+    },
+    {
+      "kind": "bce",
+      "text": "公元前9,000年",
+      "line": 79
+    },
+    {
+      "kind": "ce",
+      "text": "1865年",
+      "line": 81
+    },
+    {
+      "kind": "ce",
+      "text": "1892年",
+      "line": 81
+    },
+    {
+      "kind": "ce",
+      "text": "1851年",
+      "line": 81
+    },
+    {
+      "kind": "bce",
+      "text": "公元前10000年",
+      "line": 83
+    },
+    {
+      "kind": "bce",
+      "text": "公元前10000年",
+      "line": 83
+    },
+    {
+      "kind": "bce",
+      "text": "公元前7000年",
+      "line": 83
+    },
+    {
+      "kind": "bce",
+      "text": "公元前7000年",
+      "line": 83
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2300年",
+      "line": 83
+    },
+    {
+      "kind": "wan",
+      "text": "200万年前",
+      "line": 83
+    },
+    {
+      "kind": "wan",
+      "text": "200万年",
+      "line": 83
+    },
+    {
+      "kind": "bce",
+      "text": "公元前300年",
+      "line": 110
+    },
+    {
+      "kind": "bce",
+      "text": "公元前40000年",
+      "line": 116
+    },
+    {
+      "kind": "bce",
+      "text": "公元前10000年",
+      "line": 116
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2500年至公元前1500年",
+      "line": 126
+    }
+  ],
+  "defects": [
+    {
+      "kind": "字间空格",
+      "line": 4,
+      "text": "章 史"
+    },
+    {
+      "kind": "句末无标点",
+      "line": 12,
+      "text": "早期的工具制造已经存续了几个世纪，甚至工业化社会亦采用了大规模生产的技术。就像我"
+    },
+    {
+      "kind": "字间空格",
+      "line": 18,
+      "text": "一 个"
+    },
+    {
+      "kind": "字间空格",
+      "line": 42,
+      "text": "工 具"
+    },
+    {
+      "kind": "字间空格",
+      "line": 46,
+      "text": "技 巧"
+    },
+    {
+      "kind": "字间空格",
+      "line": 77,
+      "text": "工 具"
+    },
+    {
+      "kind": "字间空格",
+      "line": 81,
+      "text": "另 两"
+    },
+    {
+      "kind": "字间空格",
+      "line": 83,
+      "text": "方 延"
+    },
+    {
+      "kind": "字间空格",
+      "line": 100,
+      "text": "要 依"
+    },
+    {
+      "kind": "字间空格",
+      "line": 110,
+      "text": "能 从"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 120,
+      "text": "尽管这些图像并不是写实的绘画，它们是根"
+    },
+    {
+      "kind": "字间空格",
+      "line": 126,
+      "text": "的 据"
+    },
+    {
+      "kind": "节序错乱",
+      "line": 122,
+      "text": "「文献综述」位于「参考文献」之后，正文段落被图注截断"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 124,
+      "text": "文献综述"
+    }
+  ],
+  "bibliography": [
+    {
+      "line": 133,
+      "text": "Honour, Hugh and John Fleming. The Visual Arts: A History, 4th ed. Englewood Cliffs, NJ: Prentice-Hall, 1995."
+    },
+    {
+      "line": 139,
+      "text": "Ponting, Clive. World History: A New Perspective. London: Chatto & Windus, 2000."
+    },
+    {
+      "line": 143,
+      "text": "Roberts, J. M. History of the World. New York: Oxford University Press, 1993."
+    },
+    {
+      "line": 145,
+      "text": "Stokstad, Marilyn. Art History. New York: Harry N. Abrams, 1995."
+    }
+  ]
+}

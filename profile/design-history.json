@@ -1,0 +1,261 @@
+{
+  "profile_version": "1.0.0",
+  "profile_id": "design-history",
+  "domain": {
+    "name_zh": "设计史论",
+    "name_en": "Design History and Theory",
+    "scope": "以现代设计的发生、传播与争论为对象，覆盖产品、家具、平面、字体、室内、建筑、展览与设计系统，兼及工艺、材料、机构、教育与理论话语。",
+    "period": "约 1750 年至今，重点为 19 世纪中叶以来的工业化设计。",
+    "languages": ["zh", "en"],
+    "source_kinds": ["专著与图录", "期刊与宣言", "未刊档案与图纸", "数据集", "机构与馆藏记录"],
+    "primary_use": "为设计史论研究与写作提供可追溯的知识元、关系与主题结构。"
+  },
+  "decision_order": [
+    { "step": "①", "question": "一个词或固定词组可下定义？", "result": "term", "note": "先判断是不是「词」的问题。" },
+    { "step": "②", "question": "多个术语构成一个可争论的思想整体？", "result": "concept", "note": "能说清主张、可被反驳。" },
+    { "step": "③", "question": "跨多个行动者、有共同主张与形式取向的时段性群体？", "result": "movement", "note": "有主张、有形式语汇、有时段。" },
+    { "step": "④", "question": "一种物质材料本身，可跨作品比较？", "result": "material", "note": "不是某件产品的用料。" },
+    { "step": "⑤", "question": "可重复、有输入与步骤的操作？", "result": "procedure", "note": "回答「怎么做」。" },
+    { "step": "⑥", "question": "一次性、有起止时间与参与者的发生？", "result": "event", "note": "计划、举办、取消分开。" },
+    { "step": "⑦", "question": "是集体，且由章程、职务或雇佣维系？", "result": "institution", "note": "企业、学校、博物馆、协会。" },
+    { "step": "⑧", "question": "是可说明「在……之内」的空间实体？", "result": "place", "note": "承担空间坐标，不承担组织身份。" },
+    { "step": "⑨", "question": "被制作、可观看或可使用的造物？", "result": "work", "note": "含建筑、产品、平面、字体、系统。" },
+    { "step": "⑩", "question": "是文本？已刊行还是未刊？", "result": "publication｜archive", "note": "已刊归 publication，未刊归 archive。" },
+    { "step": "⑪", "question": "是多人集合，且归属规则是血缘、地缘、身份或认同？", "result": "group", "note": "家族、族群、社群、阶层；有章程者回 institution。" },
+    { "step": "⑫", "question": "是被命名并界定的生物分类单元？", "result": "taxon", "note": "种、亚种、属；个体归 person，只有名称归 term。" },
+    { "step": "⑬", "question": "可指认到单个自然人？", "result": "person", "note": "最后才落到人，避免把人名当默认类型。" }
+  ],
+  "lineage": [
+    {
+      "source": "知识蒸馏系统搭建手册（15 类）",
+      "count": 15,
+      "adopted": ["person", "institution", "work", "publication", "archive", "term", "concept", "procedure", "event", "place"],
+      "adjusted": [
+        { "from": "建筑", "to": "work 的子类 building" },
+        { "from": "文化", "to": "停用，拆为 movement 与 concept" }
+      ],
+      "dropped": ["family", "polity", "civilization"],
+      "added": ["movement", "material"]
+    },
+    {
+      "source": "知识元分析 · PNP-KU（9 类）",
+      "count": 9,
+      "adopted": ["person", "institution", "place", "work", "archive", "term", "procedure", "event"],
+      "adjusted": [
+        { "from": "建筑作为 place 子类", "to": "work 的子类 building" },
+        { "from": "family", "to": "停用，亲缘进关系层" }
+      ],
+      "dropped": [],
+      "added": ["publication", "concept", "movement", "material"]
+    },
+    {
+      "source": "第四步语料（第1章 + 源侧 18 张真实卡）",
+      "count": 14,
+      "adopted": [],
+      "adjusted": [
+        { "from": "family 停用", "to": "作为 group 的子类 family 恢复；独立类型仍不设" },
+        { "from": "material 扩展层", "to": "域层（≥5 实例，转正）" },
+        { "from": "work/vehicle 交通工具", "to": "运载工具（车／船／飞行器），承接独木舟" }
+      ],
+      "dropped": [],
+      "added": ["taxon", "group", "term/style_name", "term/social_form_name"]
+    },
+    {
+      "source": "knowledge-distillation-workflow v5.3.0（8 类）",
+      "count": 8,
+      "adopted": ["person", "institution", "place", "work", "publication", "term", "procedure", "event"],
+      "adjusted": [
+        { "from": "无 archive 类型", "to": "本包补回 archive，未刊材料独立建卡" }
+      ],
+      "dropped": [],
+      "added": ["archive", "concept", "movement", "material"]
+    }
+  ],
+  "type_policy": {
+    "active": [
+      "person",
+      "group",
+      "taxon",
+      "institution",
+      "work",
+      "publication",
+      "archive",
+      "term",
+      "concept",
+      "movement",
+      "material",
+      "procedure",
+      "event",
+      "place"
+    ],
+    "extensions": [
+      {
+        "id": "movement",
+        "demote": "不足则降为 `term/style_name`（风格名），形式描述并入 `work.visual_features`；第四步核定为「暂缓」：第1章 0 实例、源侧 18 张卡 0 实例，证据不足以转正也不足以降级。"
+      }
+    ],
+    "disabled": [
+      {
+        "id": "family",
+        "zh": "家族",
+        "reason": "第四步部分推翻：家族不再作为独立类型，但作为 `group/family` 子类启用——源侧 18 张卡中有 2 张 family 卡（Aldobrandini、Borghese）在停用后无处安放，且家族不符合 institution 的判据（章程／职务／雇佣）。",
+        "replacement": "建 `group`，子类 `family`；成员逐个建 `person`；家族企业、家族工场有章程或雇佣者建 `institution`；亲缘仍可进关系层。"
+      },
+      {
+        "id": "polity",
+        "zh": "政治主体",
+        "reason": "立法、征税、外交等统治行为不是本域常规知识对象。",
+        "replacement": "政府机构建 institution，子类 government_agency；政策过程建 event。"
+      },
+      {
+        "id": "civilization",
+        "zh": "文明",
+        "reason": "跨国家阶段的最大文化单位过粗，无法支撑设计史论的具体论证。",
+        "replacement": "以 place 承担地域，以 movement 承担跨地域的风格与主张。"
+      },
+      {
+        "id": "culture",
+        "zh": "文化",
+        "reason": "弥散共享的文化形态缺少可判定边界，容易变成不可反驳的标签。",
+        "replacement": "有主张与成员者建 movement；可定义的词建 term；思想整体建 concept。"
+      },
+      {
+        "id": "building",
+        "zh": "建筑",
+        "reason": "本域把建筑视为被设计的作品，单列类型会切断与产品、室内的可比性。",
+        "replacement": "建 work，子类 building；建筑所在空间建 place。"
+      }
+    ]
+  },
+  "field_policy": {
+    "frontmatter_scope": "只放身份与溯源、状态与治理、检索与导航三类字段。",
+    "content_field_placement": "类型专有属性一律写入「知识主体」一节，不得新增 frontmatter 字段。",
+    "derived_fields": ["evidence_status", "confidence", "source_count"],
+    "forbidden_content_fields": [
+      "parent",
+      "spouse",
+      "child",
+      "sibling",
+      "teacher",
+      "student",
+      "member_of",
+      "affiliated_with",
+      "founder",
+      "owner",
+      "creator",
+      "designer",
+      "commissioner",
+      "patron",
+      "influenced_by",
+      "influences",
+      "predecessor",
+      "successor",
+      "related_ku",
+      "representative_works"
+    ],
+    "forbidden_content_field_reason": "凡指向另一知识元的字段，一律进关系层；在内容区重复会造成两套事实源。"
+  },
+  "validation": {
+    "min_sub_types": 3,
+    "min_fields": 6,
+    "extension_min_instances": 5,
+    "max_content_fields": 20
+  },
+  "boundary_policy": {
+    "version": "1.0.0",
+    "note": "第四步确立的类型边界规则。判据在前、命名在后；类型不足时不硬塞，先记候选。",
+    "principles": [
+      { "id": "P1", "rule": "判据优先于名称", "detail": "先看对象满足哪一条 `test`，再看它在来源里叫什么。名称像什么不算依据。" },
+      { "id": "P2", "rule": "sub_type 单值", "detail": "一张卡只能取一个子类。具有双重身份的对象（如绳文既是文化又是时期）以其中一个建卡，另一身份写进 `definition`／`scope_note`，需要时用关系层表达。" },
+      { "id": "P3", "rule": "粒度必须写明", "detail": "每个类型的最后一个字段都是对象边界；卡上必须写清这条卡指单件、型制还是集合。同一型制的若干实物，不重复建卡。" },
+      { "id": "P4", "rule": "判据不足不建卡", "detail": "落不进任何 `test` 的对象，先按 discovery_threshold 记入候选清单；未达门槛的，走 route 给出的既有落点，或明确不建。" },
+      { "id": "P5", "rule": "关系不代替类型", "detail": "两个对象的联系进关系层，不能因为「关系密切」就把它们并成一类，也不能因此建一张混合卡。" }
+    ],
+    "grain_levels": [
+      { "id": "instance", "zh": "单件／单次", "detail": "有独立编号、年代或出土地的具体实物；一件一卡。" },
+      { "id": "type", "zh": "型制／类别", "detail": "来源以类名陈述形制与工艺（手斧、砍斫器）；一型一卡，`instance_boundary` 写 `scope=type`。" },
+      { "id": "aggregate", "zh": "集合／群体", "detail": "以群体或组合为单位（族群、家族、器物组合）；组合本身不建卡，用关系层聚合。" }
+    ],
+    "discovery_threshold": 5,
+    "verdicts": [
+      { "id": "add", "zh": "新增类型", "require": "≥5 个可区分实例，且现有类型的 test 都无法容纳" },
+      { "id": "promote", "zh": "扩展转正", "require": "扩展层类型在语料中达到 ≥5 个可区分实例" },
+      { "id": "hold", "zh": "暂缓", "require": "实例不足或证据两向不足；写清触发条件再议" },
+      { "id": "reject", "zh": "不设类型", "require": "概念过粗、与既有类型重叠，或只是属性／派生视图" },
+      { "id": "route", "zh": "路由到既有类型", "require": "能落进既有 test，只是过去没有明确落点" }
+    ],
+    "sub_type_rule": "同一子类 id 可跨类型复用（如 `other`），但同一张卡只能取一个；子类名跨类型重复时，以类型 + 子类的组合为准，不以子类名单独指称。"
+  },
+  "decisions": [
+    {
+      "topic": "类型总数：15 / 9 / 8 三套源体系不一致",
+      "decision": "改为「核心层 + 域层 + 扩展层」可裁剪模型，本域启用 12 类。",
+      "reason": "类型数不是标准，可裁剪性与判定边界才是。固定 15 类会把艺术史的分类负担带进设计史；固定 8 类又丢失观念与流派。"
+    },
+    {
+      "topic": "元数据必填项：14 项 vs 12 项",
+      "decision": "合并为 21 个字段、三档管理：必填 7、派生 3、可选 11。",
+      "reason": "两套源体系对 confidence 与 evidence_status 是否手填相互矛盾；本包统一为派生，避免人工改状态。"
+    },
+    {
+      "topic": "类型专有字段放在 frontmatter 还是正文",
+      "decision": "一律放正文「知识主体」，frontmatter 只保留身份、溯源、治理与检索字段。",
+      "reason": "源体系一半把生卒、材料、尺寸写进 YAML，导致元数据膨胀且无法校验；分层后元数据可机械校验，内容由语义判断。"
+    },
+    {
+      "topic": "建筑：独立类型还是作品子类",
+      "decision": "作为 work 的子类 building。",
+      "reason": "设计史论需要把建筑与产品、室内、展览放在同一比较框架内；独立类型会切断这种可比性。"
+    },
+    {
+      "topic": "流派：culture、event 子类还是独立类型",
+      "decision": "新增独立类型 movement，标为扩展层。",
+      "reason": "设计史论的分期单位是流派与运动，其核心是可争论的主张与形式语汇；塞进 culture 会丢失主张层，塞进 event 会把它降为一次性发生。"
+    },
+    {
+      "topic": "材料：源体系完全缺失",
+      "decision": "新增独立类型 material，标为扩展层，需 ≥5 个实例验证。",
+      "reason": "材料是设计形式变化的物质前提，若只作为 work 的文本字段，无法跨作品比较，也无法沉淀材料史。"
+    },
+    {
+      "topic": "家族、政治主体、文明、文化",
+      "decision": "停用，给出替代建卡路径。",
+      "reason": "四类在本域要么过粗、要么与其他类型大量重叠；停用减少判定负担，且不丢失信息（均有替代路径）。"
+    },
+    {
+      "topic": "第四步：类型边界怎么审",
+      "decision": "把边界审查做成「判定闭包」：凡在语料中真实出现歧义的类型对，必须在 pairs 表里有明确裁决；未声明的对由判定顺序自动裁决并标 auto。",
+      "reason": "逐个读类型说明只能发现作者想到的冲突；闭包检查能逼出漏掉的对抗对，且可机械复核——新增类型、新增语料后重跑即可暴露新缺口。"
+    },
+    {
+      "topic": "第四步：新增 taxon（分类群）",
+      "decision": "新增域层类型 `taxon`，子类 species／subspecies／genus／lineage／other。",
+      "reason": "第1章出现 6 个可区分实例（能人、智人、穴居人、东非直立人、直立猿人、现代人祖先），既不是 person（不可指认单个自然人），也不满足 term（有形态、年代、行为陈述），group 只收社会群体。原 12 类无处安放。"
+    },
+    {
+      "topic": "第四步：新增 group（人群）",
+      "decision": "新增域层类型 `group`，子类 family／household／people／community／class／occupation_group／other；家族由停用类型改为 group 的子类。",
+      "reason": "源侧 18 张真实卡有 2 张 family 卡，停用后无落点；第1章另有族群、社群、游牧群体等 5 处实质陈述。institution 的判据是章程／职务／雇佣，血缘群体过不了这条判据。"
+    },
+    {
+      "topic": "第四步：material 由扩展层转正",
+      "decision": "`material` 升为域层，移出 extensions。",
+      "reason": "第1章出现 10 种材料名，其中火石、绿岩、黏土、木材、骨角 5 种满足「多件作品可比较应用 + 可考时段」，达到 profile 的 extension_min_instances。"
+    },
+    {
+      "topic": "第四步：movement 暂缓",
+      "decision": "保留扩展层，裁决记为 hold，并补 `term/style_name` 作为降级落点。",
+      "reason": "第1章 0 实例、源侧 18 卡 0 实例：不足以转正，也不足以按「不足则降级」下判——降级会误伤后文必然出现的流派章节。原降级路径写「降为 term（风格名）」，但 term 无 style_name 子类，属不可达路径，本次补上。"
+    },
+    {
+      "topic": "第四步：work 的粒度",
+      "decision": "work 允许两级粒度：单件（scope=instance）与型制（scope=type），由 `instance_boundary` 明写；同型制的多件实物不重复建卡。",
+      "reason": "第1章正文讲「手斧」这一型制，图1.02 却是一件具体手斧。原 test 只说「被制作的造物」，未定粒度，会导致同一对象建两卡或该建的没建。"
+    },
+    {
+      "topic": "第四步：term 的判定例外",
+      "decision": "`term/period_name` 与 `term/industry_name` 不以「有可考用法」为判据，改以「有可界定时段或所指范围」为判据。",
+      "reason": "原 test 要求「有可考的用法」，时期名与考古学文化名通常没有「用法」，只有所指时段；不改则这两个子类永远过不了本类型的 test，形成自相矛盾的契约。"
+    }
+  ]
+}

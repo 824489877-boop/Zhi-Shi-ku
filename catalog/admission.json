@@ -1,0 +1,140 @@
+{
+  "catalog_version": "1.0",
+  "updated": "2026-11-27",
+  "note": "准入不是一个判断，是四问加一张按序执行的裁决表。三态由四问算出，不许手填。",
+  "questions": [
+    {
+      "id": "Q1",
+      "zh": "断言问",
+      "ask": "来源是否对这个对象作出了超出「名字」的陈述？",
+      "pass_means": "有关于构成、年代、形制、行为、主张或处境的陈述，且能引到具体位置。",
+      "fail_means": "只有名字、并列或定位；出现频率高、是名人、以后可能用到，都不是断言。"
+    },
+    {
+      "id": "Q2",
+      "zh": "端点问",
+      "ask": "它是否是某条正式关系不可替代的端点？",
+      "pass_means": "缺了它，某条关系（发现于、产于、属于、提出于）就少一端。",
+      "fail_means": "可以并入上位对象或不建，关系仍成立。"
+    },
+    {
+      "id": "Q3",
+      "zh": "区分问",
+      "ask": "它与既有知识元是否可明确区分（名称、类型、范围不冲突）？",
+      "pass_means": "全库无同名；同类下不与既有卡重叠；范围可界定。",
+      "fail_means": "同名待消歧、范围与既有卡交叠、或它根本不是独立对象（属性、变体、派生视图）。"
+    },
+    {
+      "id": "Q4",
+      "zh": "角色问",
+      "ask": "角色是否属于可建卡角色？（硬闸门，先于其他三问）",
+      "pass_means": "role ∈ subject / actor / context / source_document。",
+      "fail_means": "role ∈ mention_only / subject_matter / apparatus，一律不建卡。"
+    }
+  ],
+  "verdicts": [
+    {
+      "id": "admit",
+      "zh": "建卡",
+      "means": "四问通过：有断言，可区分，角色可建卡。",
+      "next": "写 03-knowledge/units/，进分类账，登记证据"
+    },
+    {
+      "id": "pending",
+      "zh": "待决",
+      "means": "有断言或端点，但身份、范围或区分未定。",
+      "next": "不建卡，写 wait_for，留可复活入口"
+    },
+    {
+      "id": "reject",
+      "zh": "不建",
+      "means": "角色不可建卡，或断言与端点皆无。",
+      "next": "记 mention 表，注明复活条件"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R1",
+      "order": 1,
+      "when": "role 不可建卡",
+      "verdict": "reject",
+      "why": "硬闸门。角色不对，后面三问不必问。"
+    },
+    {
+      "id": "R2",
+      "order": 2,
+      "when": "消歧结论为 undecided",
+      "verdict": "pending",
+      "why": "与既有卡的关系未定，建了就是重复卡。"
+    },
+    {
+      "id": "R3",
+      "order": 3,
+      "when": "Q1 否 且 Q2 否",
+      "verdict": "reject",
+      "why": "断言与端点皆无，没有可写的东西，也没有不可替代的位置。"
+    },
+    {
+      "id": "R4",
+      "order": 4,
+      "when": "Q1 否 且 Q2 是",
+      "verdict": "pending",
+      "why": "有端点无断言：位置重要，但来源没给内容，等它被陈述。"
+    },
+    {
+      "id": "R5",
+      "order": 5,
+      "when": "Q3 否（原因＝范围未定）",
+      "verdict": "pending",
+      "why": "有断言但边界没划清，等定义或等与既有卡消歧。"
+    },
+    {
+      "id": "R6",
+      "order": 6,
+      "when": "Q3 否（原因＝不是独立对象）",
+      "verdict": "reject",
+      "why": "属性、变体、派生视图不是知识元；有断言也不建卡，写进上位对象。"
+    },
+    {
+      "id": "R7",
+      "order": 7,
+      "when": "其余（Q1 是、Q3 是）",
+      "verdict": "admit",
+      "why": "四问通过。"
+    }
+  ],
+  "disambig_values": [
+    { "id": "new", "zh": "全库无同名，可新建" },
+    { "id": "same", "zh": "已有同一对象，补卡不新建" },
+    { "id": "merge", "zh": "与既有卡应合并" },
+    { "id": "undecided", "zh": "待消歧，不建卡" }
+  ],
+  "q3_fail_kinds": [
+    { "id": "undetermined", "zh": "范围或定义未定，等考据" },
+    { "id": "not_independent", "zh": "不是独立对象：属性、变体、派生视图" }
+  ],
+  "misuse": [
+    "出现频率高不是断言",
+    "是名人不是断言",
+    "以后可能用到不是断言",
+    "别处已经建过卡不是断言，那是消歧结论 same",
+    "pending 不得当作 admit：待决不建卡",
+    "为连关系而造知识元：关系证据不足就 pending，不新建端点"
+  ],
+  "ledger_fields": [
+    { "id": "object", "zh": "对象", "rule": "来源里的写法；与硬案例词典同名时须完全一致" },
+    { "id": "ref", "zh": "定位", "rule": "doc_id:L行号 或 L起-L止，须能回查到 quote" },
+    { "id": "quote", "zh": "原文", "rule": "逐字摘引，去空白后须在 ref 行区间内出现" },
+    { "id": "role", "zh": "角色", "rule": "roles.json 的七值之一" },
+    { "id": "disambig", "zh": "消歧", "rule": "new / same / merge / undecided" },
+    { "id": "q1", "zh": "断言问", "rule": "true / false" },
+    { "id": "q2", "zh": "端点问", "rule": "true / false" },
+    { "id": "q3", "zh": "区分问", "rule": "true / false" },
+    { "id": "q3_fail_kind", "zh": "区分失败原因", "rule": "Q3 为 false 时必填" },
+    { "id": "type", "zh": "类型", "rule": "admit 必填；须与硬案例词典一致" },
+    { "id": "sub_type", "zh": "子类", "rule": "admit 必填；须在该类受控子类内" },
+    { "id": "note", "zh": "判据", "rule": "一句话说清为什么；reject 与 pending 必填" },
+    { "id": "wait_for", "zh": "复活条件", "rule": "pending 必填：等什么、在哪一章可能等到" },
+    { "id": "built", "zh": "已建卡", "rule": "true 时卡文件必须存在且类型一致" }
+  ]
+}

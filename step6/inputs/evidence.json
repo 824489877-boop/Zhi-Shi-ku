@@ -1,0 +1,3137 @@
+{
+  "note": "证据行输入。每行 = 一条证据；quote 必须是来源原文的逐字子串。scope 可省略，按 scopes 表或 default_scope 取。",
+  "source": "step3/source/chapter-01.md",
+  "default_scope": "source_claim",
+  "scopes": {
+    "term_original": "entity_identity_only",
+    "term_original_language": "entity_identity_only",
+    "term_zh": "entity_identity_only",
+    "translation_status": "entity_identity_only",
+    "title_original": "entity_identity_only",
+    "attribution_status": "entity_identity_only",
+    "date": "basic_fact",
+    "time_range": "source_claim",
+    "earliest_use": "source_claim",
+    "dimensions": "basic_fact",
+    "collection_current": "basic_fact",
+    "image_assets": "bibliographic_fact",
+    "design_analysis": "interpretive_claim",
+    "significance": "interpretive_claim",
+    "usage_history": "source_claim"
+  },
+  "cards": [
+    {
+      "slug": "oldowan",
+      "path": "step3/build/samples/oldowan.md",
+      "ku_id": "units/terms/oldowan",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "奥杜韦文化（Oldowan）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "acheulean",
+      "path": "step3/build/samples/acheulean.md",
+      "ku_id": "units/terms/acheulean",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "阿舍利（Acheulean）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch01-fig02-bce500000",
+      "path": "step3/build/samples/ch01-fig02-bce500000.md",
+      "ku_id": "units/works/ch01-fig02-bce500000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "阿舍利手斧（未核）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "homo-habilis",
+      "path": "step3/build/units/taxons/homo-habilis.md",
+      "ku_id": "units/taxons/homo-habilis",
+      "type": "taxon",
+      "doc_id": "ch01",
+      "title": "能人（Homo habilis）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "homo-sapiens",
+      "path": "step3/build/units/taxons/homo-sapiens.md",
+      "ku_id": "units/taxons/homo-sapiens",
+      "type": "taxon",
+      "doc_id": "ch01",
+      "title": "智人（Homo sapiens）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "homo-neanderthalensis",
+      "path": "step3/build/units/taxons/homo-neanderthalensis.md",
+      "ku_id": "units/taxons/homo-neanderthalensis",
+      "type": "taxon",
+      "doc_id": "ch01",
+      "title": "穴居人（Neanderthal）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aurignacian",
+      "path": "step3/build/units/terms/aurignacian.md",
+      "ku_id": "units/terms/aurignacian",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "奥瑞纳（Aurignacian）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mousterian",
+      "path": "step3/build/units/terms/mousterian.md",
+      "ku_id": "units/terms/mousterian",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "莫斯特（Mousterian）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "jomon",
+      "path": "step3/build/units/terms/jomon.md",
+      "ku_id": "units/terms/jomon",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "绳文（Jomon）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "stone-age",
+      "path": "step3/build/units/terms/stone-age.md",
+      "ku_id": "units/terms/stone-age",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "石器时代（Stone Age）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "paleolithic",
+      "path": "step3/build/units/terms/paleolithic.md",
+      "ku_id": "units/terms/paleolithic",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "旧石器时代（Paleolithic）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mesolithic",
+      "path": "step3/build/units/terms/mesolithic.md",
+      "ku_id": "units/terms/mesolithic",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "中石器时代（Mesolithic）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "neolithic",
+      "path": "step3/build/units/terms/neolithic.md",
+      "ku_id": "units/terms/neolithic",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "新石器时代（Neolithic）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "handaxe-bce1700000",
+      "path": "step3/build/units/works/handaxe-bce1700000.md",
+      "ku_id": "units/works/handaxe-bce1700000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "手斧（型制）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "ch01-fig01-undated",
+      "path": "step3/build/units/works/ch01-fig01-undated.md",
+      "ku_id": "units/works/ch01-fig01-undated",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "图1.01 奥杜韦砍斫器（玛卡龚杜雷出土）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "ch01-fig03-bce37000",
+      "path": "step3/build/units/works/ch01-fig03-bce37000.md",
+      "ku_id": "units/works/ch01-fig03-bce37000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "图1.03 奥瑞纳 Mode 4 长火石刀",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "ch01-fig04-bce3500",
+      "path": "step3/build/units/works/ch01-fig04-bce3500.md",
+      "ku_id": "units/works/ch01-fig04-bce3500",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "图1.04 绿岩斧（兰代尔派克工场产品）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "ch01-fig05-bce5000",
+      "path": "step3/build/units/works/ch01-fig05-bce5000.md",
+      "ku_id": "units/works/ch01-fig05-bce5000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "图1.05 陶制炊具（绳文）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "pot-bce12000",
+      "path": "step3/build/units/works/pot-bce12000.md",
+      "ku_id": "units/works/pot-bce12000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "陶罐（型制）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "dugout-canoe-bce9000",
+      "path": "step3/build/units/works/dugout-canoe-bce9000.md",
+      "ku_id": "units/works/dugout-canoe-bce9000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "独木舟",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "holmgaard-bow-bce9000",
+      "path": "step3/build/units/works/holmgaard-bow-bce9000.md",
+      "ku_id": "units/works/holmgaard-bow-bce9000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "候姆皋弓（Holmgaard bow）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "sickle-18000bp",
+      "path": "step3/build/units/works/sickle-18000bp.md",
+      "ku_id": "units/works/sickle-18000bp",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "镰刀（型制）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "adze-bce7000",
+      "path": "step3/build/units/works/adze-bce7000.md",
+      "ku_id": "units/works/adze-bce7000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "扁斧（型制）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "cave-painting-bce40000",
+      "path": "step3/build/units/works/cave-painting-bce40000.md",
+      "ku_id": "units/works/cave-painting-bce40000",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "洞穴壁画（型制）",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "tassili-rock-art-bce2500",
+      "path": "step3/build/units/works/tassili-rock-art-bce2500.md",
+      "ku_id": "units/works/tassili-rock-art-bce2500",
+      "type": "work",
+      "doc_id": "ch01",
+      "title": "阿杰尔高原岩画",
+      "non_factual_fields": [
+        "instance_boundary"
+      ],
+      "bibliographic_fields": [
+        "image_assets"
+      ]
+    },
+    {
+      "slug": "olduvai-gorge",
+      "path": "step3/build/units/places/olduvai-gorge.md",
+      "ku_id": "units/places/olduvai-gorge",
+      "type": "place",
+      "doc_id": "ch01",
+      "title": "奥杜韦峡谷（Olduvai Gorge）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "english-lake-district",
+      "path": "step3/build/units/places/english-lake-district.md",
+      "ku_id": "units/places/english-lake-district",
+      "type": "place",
+      "doc_id": "ch01",
+      "title": "英国湖区（English Lake District）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "langdale-pike-axe-factory",
+      "path": "step3/build/units/places/langdale-pike-axe-factory.md",
+      "ku_id": "units/places/langdale-pike-axe-factory",
+      "type": "place",
+      "doc_id": "ch01",
+      "title": "兰代尔派克斧头工场（Langdale Pike）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lascaux",
+      "path": "step3/build/units/places/lascaux.md",
+      "ku_id": "units/places/lascaux",
+      "type": "place",
+      "doc_id": "ch01",
+      "title": "拉斯科洞窟（Lascaux）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "arnhem-land",
+      "path": "step3/build/units/places/arnhem-land.md",
+      "ku_id": "units/places/arnhem-land",
+      "type": "place",
+      "doc_id": "ch01",
+      "title": "阿纳姆地（Arnhem Land）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "clay",
+      "path": "step3/build/units/materials/clay.md",
+      "ku_id": "units/materials/clay",
+      "type": "material",
+      "doc_id": "ch01",
+      "title": "黏土（clay）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "greenstone",
+      "path": "step3/build/units/materials/greenstone.md",
+      "ku_id": "units/materials/greenstone",
+      "type": "material",
+      "doc_id": "ch01",
+      "title": "绿岩（greenstone）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "levallois",
+      "path": "step3/build/units/procedures/levallois.md",
+      "ku_id": "units/procedures/levallois",
+      "type": "procedure",
+      "doc_id": "ch01",
+      "title": "勒瓦卢瓦技术（Levallois technique）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mode-1-to-mode-5",
+      "path": "step3/build/units/terms/mode-1-to-mode-5.md",
+      "ku_id": "units/terms/mode-1-to-mode-5",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "Mode 1—Mode 5（五阶段体系）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "three-age-system",
+      "path": "step3/build/units/concepts/three-age-system.md",
+      "ku_id": "units/concepts/three-age-system",
+      "type": "concept",
+      "doc_id": "ch01",
+      "title": "三时代体系（Three-Age System）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "national-museum-of-denmark",
+      "path": "step3/build/units/institutions/national-museum-of-denmark.md",
+      "ku_id": "units/institutions/national-museum-of-denmark",
+      "type": "institution",
+      "doc_id": "ch01",
+      "title": "丹麦国家博物馆（National Museum of Denmark）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "hunters-and-gatherers",
+      "path": "step3/build/units/terms/hunters-and-gatherers.md",
+      "ku_id": "units/terms/hunters-and-gatherers",
+      "type": "term",
+      "doc_id": "ch01",
+      "title": "狩猎者和采集者（Hunter-Gatherers）",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "leakey",
+      "path": "step3/build/units/persons/leakey.md",
+      "ku_id": "units/persons/leakey",
+      "type": "person",
+      "title": "路易斯·利基（Louis Leakey）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "thomsen",
+      "path": "step3/build/units/persons/thomsen.md",
+      "ku_id": "units/persons/thomsen",
+      "type": "person",
+      "title": "克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "daniel-wilson",
+      "path": "step3/build/units/persons/daniel-wilson.md",
+      "ku_id": "units/persons/daniel-wilson",
+      "type": "person",
+      "title": "丹尼尔·威尔逊（Daniel Wilson）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "mumford",
+      "path": "step3/build/units/persons/mumford.md",
+      "ku_id": "units/persons/mumford",
+      "type": "person",
+      "title": "刘易斯·芒福德（Lewis Mumford）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "arnhem-land-aboriginal-artists",
+      "path": "step3/build/units/groups/arnhem-land-aboriginal-artists.md",
+      "ku_id": "units/groups/arnhem-land-aboriginal-artists",
+      "type": "group",
+      "title": "阿纳姆地原住民艺术家（Aboriginal artists of Arnhem Land）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "transformations-of-man",
+      "path": "step3/build/units/publications/transformations-of-man.md",
+      "ku_id": "units/publications/transformations-of-man",
+      "type": "publication",
+      "title": "《人类进化过程》（The Transformations of Man）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [
+        "bibliographic_boundary"
+      ],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "world-history-a-new-perspective",
+      "path": "step3/build/units/publications/world-history-a-new-perspective.md",
+      "ku_id": "units/publications/world-history-a-new-perspective",
+      "type": "publication",
+      "title": "《世界历史：新观点》（World History: A New Perspective）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [
+        "bibliographic_boundary"
+      ],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "world-history-roberts",
+      "path": "step3/build/units/publications/world-history-roberts.md",
+      "ku_id": "units/publications/world-history-roberts",
+      "type": "publication",
+      "title": "《世界历史》（History of the World）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": [
+        "bibliographic_boundary"
+      ],
+      "doc_id": "ch01"
+    },
+    {
+      "slug": "mesopotamia",
+      "path": "step3/build/units/places/mesopotamia.md",
+      "ku_id": "units/places/mesopotamia",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "美索不达米亚",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sumer",
+      "path": "step3/build/units/terms/sumer.md",
+      "ku_id": "units/terms/sumer",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "苏美尔",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cuneiform",
+      "path": "step3/build/units/terms/cuneiform.md",
+      "ku_id": "units/terms/cuneiform",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "楔形文字",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "potters-wheel-undated",
+      "path": "step3/build/units/works/potters-wheel-undated.md",
+      "ku_id": "units/works/potters-wheel-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "陶轮（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "plow-6000bp",
+      "path": "step3/build/units/works/plow-6000bp.md",
+      "ku_id": "units/works/plow-6000bp",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "犁（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "seal-undated",
+      "path": "step3/build/units/works/seal-undated.md",
+      "ku_id": "units/works/seal-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "印章（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "rows": [
+    {
+      "card": "oldowan",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "oldowan",
+      "field": "term_original_language",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "oldowan",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "oldowan",
+      "field": "translation_status",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "oldowan",
+      "field": "translation_note",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶2–3",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "scope_note",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "在南亚、西南亚地区和欧洲多地也发现了这种工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "etymology",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "earliest_use",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶2–4",
+      "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oldowan",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "acheulean",
+      "field": "term_original_language",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "acheulean",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "acheulean",
+      "field": "translation_status",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "acheulean",
+      "field": "translation_note",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "阿舍利工具像它之前的工具一样，都是由智人之前的原始人创造的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "与“Mode 2”工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "scope_note",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶4–5",
+      "quote": "除了不同形状的手斧，阿舍利工具中还包括切肉刀、刮刀和再加工的鳞片刀。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "time_range",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "etymology",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "虽然阿舍利工具发展于非洲，但是它的名字起源于法国亚眠一个叫圣阿舍利的郊区，19世纪人们在那里发现了这些工具的样品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "阿舍利工具像它之前的工具一样，都是由智人之前的原始人创造的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶4–5",
+      "quote": "除了在材料和所用锤子形制与奥杜韦工具不同之外，阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "acheulean",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "虽然阿舍利工具发展于非洲，但是它的名字起源于法国亚眠一个叫圣阿舍利的郊区，19世纪人们在那里发现了这些工具的样品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "title_original",
+      "span": "S1 图1.02 图注",
+      "quote": "阿舍利手斧，公元前500,000至公元前300,000年间。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "date",
+      "span": "S1 图1.02 图注",
+      "quote": "阿舍利手斧，公元前500,000至公元前300,000年间。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶4–5",
+      "quote": "尽管可能许多手斧都是像奥杜韦工具一样由鹅卵石或圆石制成，但也有其他手斧是由天然的岩石如火石、石英等打制而成，所制成的形状也比奥杜韦时期的工具更具目的性。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "除了在材料和所用锤子形制与奥杜韦工具不同之外，阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "心形斧外形类似梨子，带有一个圆头；锥形斧是尖头；卵形斧是浑圆形的，其刀刃部分和把手之间没有明显的区分（图1.02）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "format_structure",
+      "span": "S1 图1.02 图注",
+      "quote": "阿舍利手斧，公元前500,000至公元前300,000年间。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "image_assets",
+      "span": "S1 图1.02 图注",
+      "quote": "阿舍利手斧，公元前500,000至公元前300,000年间。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶6",
+      "quote": "阿舍利工具的用途只是一种推测，但目前的观点认为它们是有多种用途，不仅能用于从树上伐取木材或者切肉，也能用于刮切兽皮。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "有一些推测认为制作者的思考过程可能使得他们能够提前预想工具使用的几个步骤，这样不仅能够将粗糙的石头外形塑造成精致的成品，也能考虑到再去创造多个工具，正如从原石上剥离大块的鳞片石后，可以把它切削成小块的鳞片石以备他用。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶6",
+      "quote": "马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的，因为它们显示出似乎超越了使用需求的高度技 巧、设计和对称性。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch01-fig02-bce500000",
+      "field": "instance_boundary",
+      "span": "S1 图1.02 图注；§最早的工具 ¶4",
+      "quote": "心形斧外形类似梨子，带有一个圆头；锥形斧是尖头；卵形斧是浑圆形的，其刀刃部分和把手之间没有明显的区分（图1.02）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-habilis",
+      "field": "taxon_name_original",
+      "span": "S1 §简介 ¶1",
+      "quote": "我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-habilis",
+      "field": "taxon_name_zh",
+      "span": "S1 §简介 ¶1",
+      "quote": "我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-habilis",
+      "field": "rank",
+      "span": "S1 §简介 ¶1",
+      "quote": "我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-habilis",
+      "field": "existence_range",
+      "span": "S1 §简介 ¶1",
+      "quote": "我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-habilis",
+      "field": "behavior_evidence",
+      "span": "S1 §简介 ¶1",
+      "quote": "我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-habilis",
+      "field": "behavior_evidence",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-sapiens",
+      "field": "taxon_name_zh",
+      "span": "S1 §简介 ¶6",
+      "quote": "经过石器时代的数个阶段，人类祖先逐渐进化成智人，他们学会了创造和制作工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-sapiens",
+      "field": "existence_range",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-sapiens",
+      "field": "geographic_range",
+      "span": "S1 §石器时代的迁徙 ¶1",
+      "quote": "最近，研究人员用澳大利亚和美拉尼西亚土著人的DNA样本比较50,000年前从非洲移民来的早期人类遗传特征后称：“走出非洲”理论具有真实性，并总结说智人是从非洲移民出来到世界各地居住的物种，没有与居住在这些地方的早期物种有基因的混合。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-sapiens",
+      "field": "behavior_evidence",
+      "span": "S1 §简介 ¶6",
+      "quote": "经过石器时代的数个阶段，人类祖先逐渐进化成智人，他们学会了创造和制作工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-sapiens",
+      "field": "behavior_evidence",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "智人还制造了项链、手镯和象牙珠。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-neanderthalensis",
+      "field": "taxon_name_zh",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-neanderthalensis",
+      "field": "rank",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-neanderthalensis",
+      "field": "existence_range",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-neanderthalensis",
+      "field": "behavior_evidence",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "homo-neanderthalensis",
+      "field": "taxonomic_debate",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "term_original_language",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "translation_status",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "scope_note",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "在那段时期迁徙到欧洲的智人制造了这些工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "time_range",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克。在那段时期迁徙到欧洲的智人制造了这些工具。智人还制造了项链、手镯和象牙珠。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "etymology",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "在那段时期迁徙到欧洲的智人制造了这些工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aurignacian",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "term_original_language",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "translation_status",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "这种技术与穴居人有关。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mousterian",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "term_original_language",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "translation_status",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "scope_note",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "scope_note",
+      "span": "S1 图1.05 图注",
+      "quote": "陶制炊具，早期绳文文化时期，约公元前5000年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "time_range",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "earliest_use",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jomon",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stone-age",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stone-age",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stone-age",
+      "field": "scope_note",
+      "span": "S1 §简介 ¶5",
+      "quote": "石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stone-age",
+      "field": "time_range",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stone-age",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "考虑到石器时代比其后两个时代持续的时间长很多，学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stone-age",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stone-age",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "考虑到石器时代比其后两个时代持续的时间长很多，学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "考虑到石器时代比其后两个时代持续的时间长很多，学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "scope_note",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "然而，应该注意到这些时期在世界各个地方 延续了数千年的时间，各个地区的社会和科技特点各不相同。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "time_range",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "考虑到石器时代比其后两个时代持续的时间长很多，学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "earliest_use",
+      "span": "S1 §简介 ¶1",
+      "quote": "我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "然而，第一个定居社会并不是出现在此时期内，原因是在旧石器时代晚期就已经存在一些分散的定居者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paleolithic",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "考虑到石器时代比其后两个时代持续的时间长很多，学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "scope_note",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "然而，应该注意到这些时期在世界各个地方 延续了数千年的时间，各个地区的社会和科技特点各不相同。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "time_range",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片，这表明与中石器时代和新石器时代紧密相关的陶器历史比之前想象的还要悠久。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mesolithic",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "term_zh",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "新石器时代非常重要，因为它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "scope_note",
+      "span": "S1 §简介 ¶4",
+      "quote": "笔者拥护后者的理论，所以开始用一个章节展开以新石器时期定居生活为起点的史前史叙述。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "time_range",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "它为农业的诸多发展和生活方式的创新开辟了道路，这种生活方式也是后来城市空间组织的先例。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neolithic",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "然而，第一个定居社会并不是出现在此时期内，原因是在旧石器时代晚期就已经存在一些分散的定居者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "title_original",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "与“Mode 2”工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "date",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "奥杜韦工具之后的新式工具属于阿舍利工 具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "尽管可能许多手斧都是像奥杜韦工具一样由鹅卵石或圆石制成，但也有其他手斧是由天然的岩石如火石、石英等打制而成，所制成的形状也比奥杜韦时期的工具更具目的性。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "除了在材料和所用锤子形制与奥杜韦工具不同之外，阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "心形斧外形类似梨子，带有一个圆头；锥形斧是尖头；卵形斧是浑圆形的，其刀刃部分和把手之间没有明显的区分（图1.02）。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "visual_features",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "尽管可能许多手斧都是像奥杜韦工具一样由鹅卵石或圆石制成，但也有其他手斧是由天然的岩石如火石、石英等打制而成，所制成的形状也比奥杜韦时期的工具更具目的性。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "attribution_status",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "阿舍利工具像它之前的工具一样，都是由智人之前的原始人创造的。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "有一些推测认为制作者的思考过程可能使得他们能够提前预想工具使用的几个步骤，这样不仅能够将粗糙的石头外形塑造成精致的成品，也能考虑到再去创造多个工具，正如从原石上剥离大块的鳞片石后，可以把它切削成小块的鳞片石以备他用。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶6",
+      "quote": "阿舍利工具的用途只是一种推测，但目前的观点认为它们是有多种用途，不仅能用于从树上伐取木材或者切肉，也能用于刮切兽皮。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "除了在材料和所用锤子形制与奥杜韦工具不同之外，阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶6",
+      "quote": "马雷克·科恩（Marek Kohn）和史蒂芬·米森（Steven Mithen）则认为许多手斧可能具有象征性的目的，因为它们显示出似乎超越了使用需求的高度技 巧、设计和对称性。"
+    },
+    {
+      "card": "handaxe-bce1700000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶4",
+      "quote": "与“Mode 2”工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "title_original",
+      "span": "S1 图1.01 图注",
+      "quote": "玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "他们制造工具的原材料多半是在溪流或河流中找到的光滑的岩心，有时亦被称为鹅卵石或圆石。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西（图1.01）。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "image_assets",
+      "span": "S1 图1.01 图注",
+      "quote": "玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "production_context",
+      "span": "S1 图1.01 图注",
+      "quote": "玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西（图1.01）。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶5",
+      "quote": "尽管可能许多手斧都是像奥杜韦工具一样由鹅卵石或圆石制成，但也有其他手斧是由天然的岩石如火石、石英等打制而成，所制成的形状也比奥杜韦时期的工具更具目的性。"
+    },
+    {
+      "card": "ch01-fig01-undated",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "title_original",
+      "span": "S1 图1.03 图注",
+      "quote": "奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "date",
+      "span": "S1 图1.03 图注",
+      "quote": "奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "date",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "attribution_status",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "在那段时期迁徙到欧洲的智人制造了这些工具。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "奥瑞纳时期工具所表现的自我意识水平暗示了智人和早期物种及亚种群的不同之处。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "significance",
+      "span": "S1 图1.03 图注",
+      "quote": "奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工 具（图1.03）。"
+    },
+    {
+      "card": "ch01-fig03-bce37000",
+      "field": "image_assets",
+      "span": "S1 图1.03 图注",
+      "quote": "奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "title_original",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "date",
+      "span": "S1 图1.04 图注",
+      "quote": "新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "attribution_status",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "design_analysis",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "significance",
+      "span": "S1 图1.04 图注",
+      "quote": "新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "ch01-fig04-bce3500",
+      "field": "image_assets",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "title_original",
+      "span": "S1 图1.05 图注",
+      "quote": "陶制炊具，早期绳文文化时期，约公元前5000年。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "date",
+      "span": "S1 图1.05 图注",
+      "quote": "陶制炊具，早期绳文文化时期，约公元前5000年。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "production_context",
+      "span": "S1 图1.05 图注",
+      "quote": "陶制炊具，早期绳文文化时期，约公元前5000年。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "significance",
+      "span": "S1 图1.05 图注",
+      "quote": "陶制炊具，早期绳文文化时期，约公元前5000年。"
+    },
+    {
+      "card": "ch01-fig05-bce5000",
+      "field": "image_assets",
+      "span": "S1 图1.05 图注",
+      "quote": "陶制炊具，早期绳文文化时期，约公元前5000年。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "title_original",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "陶罐作为一种满足人类需求的新型器物，在设计上有所突破。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "date",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "visual_features",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "information_encoding",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "attribution_status",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。"
+    },
+    {
+      "card": "pot-bce12000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "title_original",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "date",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "visual_features",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "dugout-canoe-bce9000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "title_original",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow），它可以追溯到大约公元前9,000年。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "date",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow），它可以追溯到大约公元前9,000年。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "早期的狩猎将箭和弓——附上有弹力的弯曲木条做弦——结合在一起使用。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "基础的木条必须由大木块削制，之后塑形以便赋予它拉伸的强度。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "箭有凹槽，弦就插在凹槽里。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "木材必须有弹性，这样拉弓时才会弯曲，这就意味着制作人或设计人需要熟悉射箭过程中各个部分是如何结合在一起的。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "一些学者认为弓和箭是第一种复合的抛射武器，尽管箭本身就被定义为一种复合工具。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "这种弓是比削切或雕刻而成的石器更为复杂的东西。"
+    },
+    {
+      "card": "holmgaard-bow-bce9000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "这是那个时代的先进物品，今天人们仍然遵循这种设计来制造弓箭。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "title_original",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "镰刀作为一种用来割草或谷物的弯刀片工具，可追溯至18,000年到8,000年前，人们在巴勒斯坦附近和约旦境内发现了镰刀的残余，这表明在农业成为定居社会的主要活动之前，原始耕作工具就已经存在很久了。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "date",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "镰刀作为一种用来割草或谷物的弯刀片工具，可追溯至18,000年到8,000年前，人们在巴勒斯坦附近和约旦境内发现了镰刀的残余，这表明在农业成为定居社会的主要活动之前，原始耕作工具就已经存在很久了。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "这些镰刀有用火石制成的锯齿形刀片，插入弯曲的木头或骨头块里。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "这些镰刀有用火石制成的锯齿形刀片，插入弯曲的木头或骨头块里。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "第一批镰刀是复合型工具。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "visual_features",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "这些镰刀有用火石制成的锯齿形刀片，插入弯曲的木头或骨头块里。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "镰刀作为一种用来割草或谷物的弯刀片工具，可追溯至18,000年到8,000年前，人们在巴勒斯坦附近和约旦境内发现了镰刀的残余，这表明在农业成为定居社会的主要活动之前，原始耕作工具就已经存在很久了。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "这种镰刀使用时需要 依靠拉锯动作，而不是像之后的金属镰刀一样采用弯曲的扫除型收割姿势。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "这种镰刀使用时需要 依靠拉锯动作，而不是像之后的金属镰刀一样采用弯曲的扫除型收割姿势。"
+    },
+    {
+      "card": "sickle-18000bp",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶14",
+      "quote": "镰刀作为一种用来割草或谷物的弯刀片工具，可追溯至18,000年到8,000年前，人们在巴勒斯坦附近和约旦境内发现了镰刀的残余，这表明在农业成为定居社会的主要活动之前，原始耕作工具就已经存在很久了。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "title_original",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "date",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "medium_material",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "technique",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "format_structure",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "visual_features",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "production_context",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "function_use",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "design_analysis",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "adze-bce7000",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "扁斧有很多用途，在定居社群中更是格外有价值。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "title_original",
+      "span": "S1 §文献综述 ¶2",
+      "quote": "没有什么理论能够确定性地将洞穴壁画或岩石艺术与第一个文字系统联系起来，但是早期岩石雕刻与构成第一个类文字的标记两者间有着很明显的联系。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "date",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "date",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "quote": "学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "medium_material",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "然而不是所有的早期图像都是绘画，有些是石刻，还有极少数是由原始艺术家将塑性蜜蜡涂在岩石表面创造出来的浮雕图案。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "technique",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "然而不是所有的早期图像都是绘画，有些是石刻，还有极少数是由原始艺术家将塑性蜜蜡涂在岩石表面创造出来的浮雕图案。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "format_structure",
+      "span": "S1 §洞穴和岩石绘画 ¶3",
+      "quote": "尽管各地的绘画风格不同，但基本都是描绘鸟、动物和狩猎场景的（彩图1）。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "visual_features",
+      "span": "S1 §洞穴和岩石绘画 ¶3",
+      "quote": "虽然图片的风格化大于现实意义，最近研究者还是更倾向于将这些绘画诠释为对狩猎者实际观察的描述。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "information_encoding",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "production_context",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "quote": "学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "function_use",
+      "span": "S1 §洞穴和岩石绘画 ¶3",
+      "quote": "学者们仍在争论这些图画的意义，但近几年否定了早期的几个设想——比如能对狩猎结果产生有利影响的魔力，或是基于洞穴被用作朝拜场所而预设的宗教意义。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "design_analysis",
+      "span": "S1 §洞穴和岩石绘画 ¶3",
+      "quote": "不管怎样，图片所表明的是艺术家有能力从日常生活中筛选出重大的事件并提炼出表现形式。"
+    },
+    {
+      "card": "cave-painting-bce40000",
+      "field": "significance",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "title_original",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "date",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "medium_material",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "technique",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "format_structure",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物，但是它们表现的是人类畜牧的情景而不是狩猎的情景，因为到这时，畜牧是北非该地区的重要活动。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "visual_features",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物，但是它们表现的是人类畜牧的情景而不是狩猎的情景，因为到这时，畜牧是北非该地区的重要活动。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "information_encoding",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物，但是它们表现的是人类畜牧的情景而不是狩猎的情景，因为到这时，畜牧是北非该地区的重要活动。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "production_context",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "design_analysis",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物，但是它们表现的是人类畜牧的情景而不是狩猎的情景，因为到这时，畜牧是北非该地区的重要活动。"
+    },
+    {
+      "card": "tassili-rock-art-bce2500",
+      "field": "significance",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。"
+    },
+    {
+      "card": "olduvai-gorge",
+      "field": "modern_name",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。"
+    },
+    {
+      "card": "olduvai-gorge",
+      "field": "administrative_context",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。"
+    },
+    {
+      "card": "olduvai-gorge",
+      "field": "period_role",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。"
+    },
+    {
+      "card": "olduvai-gorge",
+      "field": "period_role",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "奥杜韦文化在东非繁盛起来之后传播到了南非。在南亚、西南亚地区和欧洲多地也发现了这种工具。奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具。他们制造工具的原材料多半是在溪流或河流中找到的光滑的岩心，有时亦被称为鹅卵石或圆石。工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石。鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西（图1.01）。"
+    },
+    {
+      "card": "olduvai-gorge",
+      "field": "relation_to_design",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "奥杜韦文化在东非繁盛起来之后传播到了南非。在南亚、西南亚地区和欧洲多地也发现了这种工具。奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具。他们制造工具的原材料多半是在溪流或河流中找到的光滑的岩心，有时亦被称为鹅卵石或圆石。工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石。鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西（图1.01）。"
+    },
+    {
+      "card": "olduvai-gorge",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。"
+    },
+    {
+      "card": "english-lake-district",
+      "field": "modern_name",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "english-lake-district",
+      "field": "administrative_context",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "english-lake-district",
+      "field": "period_role",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "english-lake-district",
+      "field": "relation_to_design",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "english-lake-district",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "langdale-pike-axe-factory",
+      "field": "modern_name",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "langdale-pike-axe-factory",
+      "field": "administrative_context",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "langdale-pike-axe-factory",
+      "field": "period_role",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "langdale-pike-axe-factory",
+      "field": "period_role",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "langdale-pike-axe-factory",
+      "field": "relation_to_design",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "langdale-pike-axe-factory",
+      "field": "boundary_note",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "lascaux",
+      "field": "modern_name",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "quote": "直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）和西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）地区发现的首批岩画。这些地方的图画要比之前提到的其他地方的图画年代近得多。学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始。"
+    },
+    {
+      "card": "lascaux",
+      "field": "administrative_context",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "quote": "直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）和西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）地区发现的首批岩画。这些地方的图画要比之前提到的其他地方的图画年代近得多。学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始。"
+    },
+    {
+      "card": "lascaux",
+      "field": "period_role",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "quote": "直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）和西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）地区发现的首批岩画。这些地方的图画要比之前提到的其他地方的图画年代近得多。学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始。"
+    },
+    {
+      "card": "lascaux",
+      "field": "relation_to_design",
+      "span": "S1 §文献综述 ¶1",
+      "quote": "现有各种不同的体系记录了史前时代的变化，此中需要大量的研究来创建一种有序的叙述，以便证实石器时代、青铜时代和铁器时代的 据富有想象力的形式组合而来，也就是我们今天所说的看图说话的形式。欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物，但是它们表现的是人类畜牧的情景而不是狩猎的情景，因为到这时，畜牧是北非该地区的重要活动。"
+    },
+    {
+      "card": "lascaux",
+      "field": "boundary_note",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "quote": "直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）和西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）地区发现的首批岩画。这些地方的图画要比之前提到的其他地方的图画年代近得多。学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始。"
+    },
+    {
+      "card": "arnhem-land",
+      "field": "modern_name",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议。然而不是所有的早期图像都是绘画，有些是石刻，还有极少数是由原始艺术家将塑性蜜蜡涂在岩石表面创造出来的浮雕图案。许多学者称最古老的岩石文化是中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）的石刻。他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年。更多早期岩石艺术的例子还有在澳大利亚南部欧莱里（Olary）地区发现的石刻，包括圆形、轨道形和杯形等几何形状。这样的形状也出现在澳大利亚其他地区和世界各地。澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。"
+    },
+    {
+      "card": "arnhem-land",
+      "field": "administrative_context",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议。然而不是所有的早期图像都是绘画，有些是石刻，还有极少数是由原始艺术家将塑性蜜蜡涂在岩石表面创造出来的浮雕图案。许多学者称最古老的岩石文化是中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）的石刻。他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年。更多早期岩石艺术的例子还有在澳大利亚南部欧莱里（Olary）地区发现的石刻，包括圆形、轨道形和杯形等几何形状。这样的形状也出现在澳大利亚其他地区和世界各地。澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。"
+    },
+    {
+      "card": "arnhem-land",
+      "field": "period_role",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议。然而不是所有的早期图像都是绘画，有些是石刻，还有极少数是由原始艺术家将塑性蜜蜡涂在岩石表面创造出来的浮雕图案。许多学者称最古老的岩石文化是中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）的石刻。他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年。更多早期岩石艺术的例子还有在澳大利亚南部欧莱里（Olary）地区发现的石刻，包括圆形、轨道形和杯形等几何形状。这样的形状也出现在澳大利亚其他地区和世界各地。澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。"
+    },
+    {
+      "card": "arnhem-land",
+      "field": "relation_to_design",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议。然而不是所有的早期图像都是绘画，有些是石刻，还有极少数是由原始艺术家将塑性蜜蜡涂在岩石表面创造出来的浮雕图案。许多学者称最古老的岩石文化是中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）的石刻。他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年。更多早期岩石艺术的例子还有在澳大利亚南部欧莱里（Olary）地区发现的石刻，包括圆形、轨道形和杯形等几何形状。这样的形状也出现在澳大利亚其他地区和世界各地。澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。"
+    },
+    {
+      "card": "arnhem-land",
+      "field": "boundary_note",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议。然而不是所有的早期图像都是绘画，有些是石刻，还有极少数是由原始艺术家将塑性蜜蜡涂在岩石表面创造出来的浮雕图案。许多学者称最古老的岩石文化是中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）的石刻。他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年。更多早期岩石艺术的例子还有在澳大利亚南部欧莱里（Olary）地区发现的石刻，包括圆形、轨道形和杯形等几何形状。这样的形状也出现在澳大利亚其他地区和世界各地。澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。"
+    },
+    {
+      "card": "clay",
+      "field": "material_name_zh",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片，这表明与中石器时代和新石器时代紧密相关的陶器历史比之前想象的还要悠久。早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。陶罐作为一种满足人类需求的新型器物，在设计上有所突破。它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "clay",
+      "field": "properties",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片，这表明与中石器时代和新石器时代紧密相关的陶器历史比之前想象的还要悠久。早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。陶罐作为一种满足人类需求的新型器物，在设计上有所突破。它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "clay",
+      "field": "development_period",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片，这表明与中石器时代和新石器时代紧密相关的陶器历史比之前想象的还要悠久。早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。陶罐作为一种满足人类需求的新型器物，在设计上有所突破。它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "clay",
+      "field": "applications",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片，这表明与中石器时代和新石器时代紧密相关的陶器历史比之前想象的还要悠久。早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。陶罐作为一种满足人类需求的新型器物，在设计上有所突破。它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "clay",
+      "field": "significance",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片，这表明与中石器时代和新石器时代紧密相关的陶器历史比之前想象的还要悠久。早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。陶罐作为一种满足人类需求的新型器物，在设计上有所突破。它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "clay",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶15",
+      "quote": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。考古学家在中国南部的湖南省发掘出18,000年前的陶器碎片，这表明与中石器时代和新石器时代紧密相关的陶器历史比之前想象的还要悠久。早期陶器的样本还与公元前约12000到公元前300年的日本绳文（Jomon）时代有关，这些样本被普遍认为是世界上最古老的陶器之一。陶罐作为一种满足人类需求的新型器物，在设计上有所突破。它并不像矛、弓箭或者扁斧一样是人类行动的延伸，而是一个装盛器皿，其用途在找到泥土制造技术前就已经构想好了。更重要的是陶罐的基本功能 从发明以来几个世纪都没有改变，所以它可能仍是广泛应用的最古老的人工制品之一（图1.05）。陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式，有些设计可能蕴含着我们无法知晓的特殊含义，因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。"
+    },
+    {
+      "card": "greenstone",
+      "field": "material_name_zh",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "greenstone",
+      "field": "properties",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "greenstone",
+      "field": "development_period",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "greenstone",
+      "field": "development_period",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "greenstone",
+      "field": "applications",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "greenstone",
+      "field": "constraints",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "greenstone",
+      "field": "significance",
+      "span": "S1 图1.04 图注",
+      "quote": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。"
+    },
+    {
+      "card": "greenstone",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶13",
+      "quote": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（图1.04）。扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用。新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的。扁斧有很多用途，在定居社群中更是格外有价值。它的用途范围包括砍伐森林植被，创建耕地和放牧，以及制造房屋和船舶所用的木材等。"
+    },
+    {
+      "card": "levallois",
+      "field": "action_name",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "purpose",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "historical_context",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "roles",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "process_steps",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "operating_mechanism",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "inputs",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "outputs",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "levallois",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前，但考古学家认为他们在之后的220,000年才完全形成。在100,000多年间，穴居人与智人共存，而现代人的祖先智人起源于约200,000年前。智人与穴居人一直共存到约30,000年前，之后穴居人消失。"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工具（图1.03）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "term_original",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "智人还发明了“Mode 5”工具，即一种细石器，它由小块石头制成，用于矛等狩猎武器的尖端，之后也被用作箭头。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "term_zh",
+      "span": "S1 §文献综述 ¶3",
+      "quote": "三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "translation_note",
+      "span": "S1 §文献综述 ¶3",
+      "quote": "三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "scope_note",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "智人还发明了“Mode 5”工具，即一种细石器，它由小块石头制成，用于矛等狩猎武器的尖端，之后也被用作箭头。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶7",
+      "quote": "奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶9",
+      "quote": "智人还发明了“Mode 5”工具，即一种细石器，它由小块石头制成，用于矛等狩猎武器的尖端，之后也被用作箭头。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶3",
+      "quote": "奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶8",
+      "quote": "“Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，以及由处理过的骨头或鹿角制成的工具（图1.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mode-1-to-mode-5",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "concept_zh",
+      "span": "S1 §文献综述 ¶3",
+      "quote": "三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "concept_zh",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "proposition",
+      "span": "S1 §简介 ¶5",
+      "quote": "史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统，这个系统以石头、青铜、铁三种原材料的使用进行划分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "proposition",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "constituent_terms",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "context",
+      "span": "S1 §简介 ¶5",
+      "quote": "史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统，这个系统以石头、青铜、铁三种原材料的使用进行划分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "context",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "period",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "evolution",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "impact",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "按年代顺序排列群组的方法不仅实现了按照工具制造的时代特征归类，也让人们能更好地理解制造石器的人类及其祖先。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "three-age-system",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶11",
+      "quote": "学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "national-museum-of-denmark",
+      "field": "official_name",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "national-museum-of-denmark",
+      "field": "historical_role",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "national-museum-of-denmark",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "term_zh",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "translation_note",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "definition",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "definition",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "新石器时代非常重要，因为它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "scope_note",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "time_range",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "characteristics",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "characteristics",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "新石器时代非常重要，因为它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "usage_history",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "usage_history",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "新石器时代非常重要，因为它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "distinctions",
+      "span": "S1 §最早的工具 ¶12",
+      "quote": "新石器时代非常重要，因为它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hunters-and-gatherers",
+      "field": "boundary_note",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "leakey",
+      "field": "name_original",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "leakey",
+      "field": "active_period",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "leakey",
+      "field": "occupation",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "leakey",
+      "field": "expertise",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "leakey",
+      "field": "contribution_scope",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "leakey",
+      "field": "major_contributions",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "leakey",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶2",
+      "quote": "与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "thomsen",
+      "field": "name_original",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "thomsen",
+      "field": "birth_death",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "thomsen",
+      "field": "nationality",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "thomsen",
+      "field": "active_period",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "thomsen",
+      "field": "occupation",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "thomsen",
+      "field": "expertise",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "thomsen",
+      "field": "contribution_scope",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "thomsen",
+      "field": "major_contributions",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "按年代顺序排列群组的方法不仅实现了按照工具制造的时代特征归类，也让人们能更好地理解制造石器的人类及其祖先。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "thomsen",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "name_original",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "birth_death",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "active_period",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "occupation",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "expertise",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "contribution_scope",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "major_contributions",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "daniel-wilson",
+      "field": "boundary_note",
+      "span": "S1 §最早的工具 ¶10",
+      "quote": "在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mumford",
+      "field": "contribution_scope",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mumford",
+      "field": "major_contributions",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mumford",
+      "field": "boundary_note",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arnhem-land-aboriginal-artists",
+      "field": "group_name_zh",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "arnhem-land-aboriginal-artists",
+      "field": "membership_rule",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arnhem-land-aboriginal-artists",
+      "field": "region",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arnhem-land-aboriginal-artists",
+      "field": "representation",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arnhem-land-aboriginal-artists",
+      "field": "boundary_note",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "quote": "澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "transformations-of-man",
+      "field": "title_original",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "transformations-of-man",
+      "field": "core_arguments",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "transformations-of-man",
+      "field": "bibliographic_boundary",
+      "span": "S1 §简介 ¶5",
+      "quote": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现，将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会，而这些小社会在石器时代定居生活开始前就已消亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-history-a-new-perspective",
+      "field": "title_original",
+      "span": "S1 §文献综述 ¶3",
+      "quote": "作为世界历史叙事的一个范例，我借鉴了克莱夫·庞廷（Clive Ponting）的《世界历史：新观点》（World History: A New Perspective）和J. M. 罗伯茨（J. M. Roberts）的《世界历史》（History of the World）这两本书。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "world-history-a-new-perspective",
+      "field": "bibliographic_boundary",
+      "span": "S1 §文献综述 ¶3",
+      "quote": "作为世界历史叙事的一个范例，我借鉴了克莱夫·庞廷（Clive Ponting）的《世界历史：新观点》（World History: A New Perspective）和J. M. 罗伯茨（J. M. Roberts）的《世界历史》（History of the World）这两本书。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-history-roberts",
+      "field": "title_original",
+      "span": "S1 §文献综述 ¶3",
+      "quote": "作为世界历史叙事的一个范例，我借鉴了克莱夫·庞廷（Clive Ponting）的《世界历史：新观点》（World History: A New Perspective）和J. M. 罗伯茨（J. M. Roberts）的《世界历史》（History of the World）这两本书。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "world-history-roberts",
+      "field": "bibliographic_boundary",
+      "span": "S1 §文献综述 ¶3",
+      "quote": "作为世界历史叙事的一个范例，我借鉴了克莱夫·庞廷（Clive Ponting）的《世界历史：新观点》（World History: A New Perspective）和J. M. 罗伯茨（J. M. Roberts）的《世界历史》（History of the World）这两本书。",
+      "scope": "source_claim"
+    }
+  ]
+}

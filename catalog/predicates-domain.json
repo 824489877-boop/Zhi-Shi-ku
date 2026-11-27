@@ -1,0 +1,417 @@
+{
+  "version": "1.0.0",
+  "note": "本域补充谓词。来源不是想象：18 张真实知识元卡里实际使用、但 relation-types.yml 未覆盖的 8 个谓词，逐一补出方向、端点与反向。手册另称有 44 个正向谓词，但只给了禁令未给清单，无法逐条合并，故以工作流 67 个为基底。",
+  "base_total": 67,
+  "predicates": [
+    {
+      "id": "patronized_by",
+      "zh": "受赞助于",
+      "domain": [
+        "person",
+        "institution",
+        "work",
+        "event"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "patron_of",
+      "note": "接受委托、资助、年金或保护。真实卡出现 2 次。不得与 employed_by 混用：受雇是薪酬关系，受赞助是资源支持。"
+    },
+    {
+      "id": "patron_of",
+      "zh": "赞助",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "person",
+        "institution",
+        "work",
+        "event"
+      ],
+      "inverse": "patronized_by",
+      "note": "patronized_by 的反向。"
+    },
+    {
+      "id": "installed_at",
+      "zh": "安置于",
+      "domain": [
+        "work"
+      ],
+      "range": [
+        "place",
+        "institution"
+      ],
+      "inverse": "installation_of",
+      "note": "作品被安置、悬挂、嵌入或固定于某处。与 located_at 的区别：located_at 是所在地，installed_at 指作品与建筑空间的实际安装关系。真实卡出现 2 次。"
+    },
+    {
+      "id": "installation_of",
+      "zh": "安置对象为",
+      "domain": [
+        "place",
+        "institution"
+      ],
+      "range": [
+        "work"
+      ],
+      "inverse": "installed_at",
+      "note": "installed_at 的反向。"
+    },
+    {
+      "id": "trained_by",
+      "zh": "受训于",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "trainer_of",
+      "note": "学徒、师承、研究指导。真实卡出现 1 次；卡内注明不称博士导师。不得与 educated_at 混用：后者是就读机构。"
+    },
+    {
+      "id": "trainer_of",
+      "zh": "训练",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse": "trained_by",
+      "note": "trained_by 的反向。"
+    },
+    {
+      "id": "employed_by",
+      "zh": "受雇于",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "institution",
+        "person"
+      ],
+      "inverse": "employer_of",
+      "note": "有薪酬的任职。真实卡出现 1 次。无薪职务或成员资格用 member_of。"
+    },
+    {
+      "id": "employer_of",
+      "zh": "雇佣",
+      "domain": [
+        "institution",
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse": "employed_by",
+      "note": "employed_by 的反向。"
+    },
+    {
+      "id": "friend_of",
+      "zh": "朋友",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse": "friend_of",
+      "note": "对称关系，两端同谓词。真实卡出现 1 次，依据为来源明称 close friends。不得由通信或致谢推定。"
+    },
+    {
+      "id": "supplied_by",
+      "zh": "由…供给",
+      "domain": [
+        "work",
+        "institution",
+        "procedure"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "supplier_of",
+      "note": "材料、部件或服务的供给方。真实卡出现 1 次。与 commissioned_by 区分：委托是定制，供给是供货。"
+    },
+    {
+      "id": "supplier_of",
+      "zh": "供给",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "work",
+        "institution",
+        "procedure"
+      ],
+      "inverse": "supplied_by",
+      "note": "supplied_by 的反向。"
+    },
+    {
+      "id": "held_by",
+      "zh": "由…持有",
+      "domain": [
+        "work",
+        "archive"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "holder_of",
+      "note": "实际持有或保管，不必然等于所有权。真实卡出现 1 次。所有权用 owned_by／owner_of。"
+    },
+    {
+      "id": "holder_of",
+      "zh": "持有",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "work",
+        "archive"
+      ],
+      "inverse": "held_by",
+      "note": "held_by 的反向。"
+    },
+    {
+      "id": "acquired_by",
+      "zh": "由…购得",
+      "domain": [
+        "work",
+        "archive"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "acquirer_of",
+      "note": "取得方式为购买、交换或受赠。真实卡出现 1 次。取得方式写进 scope，不另造谓词。"
+    },
+    {
+      "id": "acquirer_of",
+      "zh": "购得",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "work",
+        "archive"
+      ],
+      "inverse": "acquired_by",
+      "note": "acquired_by 的反向。"
+    },
+    {
+      "id": "advised_by",
+      "zh": "获其建议",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "adviser_of",
+      "note": "写作、研究或决策上获得建议。真实卡出现 2 次。与 trained_by 区分：建议不构成师承。"
+    },
+    {
+      "id": "adviser_of",
+      "zh": "提供建议",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse": "advised_by",
+      "note": "advised_by 的反向。"
+    },
+    {
+      "id": "spouse_of",
+      "zh": "配偶",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse": "spouse_of",
+      "note": "对称关系，两端同谓词。真实卡出现 1 次。婚姻时间写进 time，不由相识时间倒推。"
+    },
+    {
+      "id": "educated_at",
+      "zh": "就读于",
+      "domain": [
+        "person"
+      ],
+      "range": [
+        "institution"
+      ],
+      "inverse": "alumnus_of",
+      "note": "学历教育关系。真实卡出现 1 次。与 trained_by 区分：就读看机构，师承看人。"
+    },
+    {
+      "id": "alumnus_of",
+      "zh": "校友",
+      "domain": [
+        "institution"
+      ],
+      "range": [
+        "person"
+      ],
+      "inverse": "educated_at",
+      "note": "educated_at 的反向。"
+    },
+    {
+      "id": "owned_by",
+      "zh": "所有权属于",
+      "domain": [
+        "work",
+        "archive"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "owner_of",
+      "note": "法律意义上的所有权。真实卡出现 1 次。与 held_by 区分：持有是实际保管，不必然是所有权。"
+    },
+    {
+      "id": "owner_of",
+      "zh": "拥有",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "work",
+        "archive"
+      ],
+      "inverse": "owned_by",
+      "note": "owned_by 的反向。"
+    },
+    {
+      "id": "named_after",
+      "zh": "得名于",
+      "domain": [
+        "term",
+        "work",
+        "place"
+      ],
+      "range": [
+        "place",
+        "person"
+      ],
+      "inverse": "name_source_of",
+      "note": "名称取自某地或某人。第一章：阿舍利得名于圣阿舍利、奥杜韦得名于奥杜韦峡谷、奥瑞纳得名于奥瑞纳克。仅用于可考的命名来源，不用于「与之相关」。"
+    },
+    {
+      "id": "name_source_of",
+      "zh": "为…提供名称",
+      "domain": [
+        "place",
+        "person"
+      ],
+      "range": [
+        "term",
+        "work",
+        "place"
+      ],
+      "inverse": "named_after",
+      "note": "named_after 的反向。"
+    },
+    {
+      "id": "excavated_at",
+      "zh": "出土于",
+      "domain": [
+        "work",
+        "archive"
+      ],
+      "range": [
+        "place"
+      ],
+      "inverse": "excavation_site_of",
+      "note": "考古出土的具体地点。第一章：玛卡龚杜雷出土砍斫器。与 produced_at 区分：出土是发现地，产地在制造地。"
+    },
+    {
+      "id": "excavation_site_of",
+      "zh": "出土有",
+      "domain": [
+        "place"
+      ],
+      "range": [
+        "work",
+        "archive"
+      ],
+      "inverse": "excavated_at",
+      "note": "excavated_at 的反向。"
+    },
+    {
+      "id": "discovered_by",
+      "zh": "由…发现",
+      "domain": [
+        "work",
+        "archive"
+      ],
+      "range": [
+        "person",
+        "institution"
+      ],
+      "inverse": "discoverer_of",
+      "note": "发现者。第一章：利基在 1930 年代发现奥杜韦工具。与 created_by 区分：发现者不是制作者。"
+    },
+    {
+      "id": "discoverer_of",
+      "zh": "发现",
+      "domain": [
+        "person",
+        "institution"
+      ],
+      "range": [
+        "work",
+        "archive"
+      ],
+      "inverse": "discovered_by",
+      "note": "discovered_by 的反向。"
+    },
+    {
+      "id": "produced_at",
+      "zh": "产自",
+      "domain": [
+        "work"
+      ],
+      "range": [
+        "place",
+        "institution"
+      ],
+      "inverse": "production_site_of",
+      "note": "制造或开采地点。第一章：兰代尔派克斧头工场产品。非批量生产的手工制品可用，但须来源明确写出地点。"
+    },
+    {
+      "id": "production_site_of",
+      "zh": "出产",
+      "domain": [
+        "place",
+        "institution"
+      ],
+      "range": [
+        "work"
+      ],
+      "inverse": "produced_at",
+      "note": "produced_at 的反向。"
+    }
+  ],
+  "updated": "2026-11-27",
+  "rationale": "本域补充谓词：源侧受控表未覆盖、真实语料确有用法。每条须能在卡上指出具体依据。"
+}

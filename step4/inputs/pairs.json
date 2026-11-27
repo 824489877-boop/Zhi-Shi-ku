@@ -1,0 +1,410 @@
+{
+  "version": "1.0",
+  "updated": "2026-11-27",
+  "note": "类型两两之间的裁决表。只写「会混淆的对」：判据问题、谁赢、凭什么。未在此表出现的对，由 decision_order 自动裁决，矩阵里标 auto。",
+  "pairs": [
+    {
+      "a": "work",
+      "b": "place",
+      "hard": true,
+      "question": "岩画、壁画、摩崖石刻：是作品还是地点的一部分？",
+      "win": "work",
+      "why": "图像是被制作的造物，归 work/rock_art；洞窟、崖壁、高原只提供空间坐标，归 place。两卡分建，用 located_at 连接。判据是「有没有被制作」而不是「长在什么地方」。"
+    },
+    {
+      "a": "place",
+      "b": "institution",
+      "hard": true,
+      "question": "「××工场」「××博物馆」：地点还是机构？",
+      "win": "institution",
+      "why": "先看有没有成员、章程、职务或雇佣陈述：有则 institution，没有则只是 place。只有地名 + 产出（如兰代尔派克斧头工场）时归 place/site，产出用 produced_at 指向作品。"
+    },
+    {
+      "a": "place",
+      "b": "procedure",
+      "hard": false,
+      "question": "产地与产地上的做法混淆。",
+      "win": "place",
+      "why": "地名归 place，做法归 procedure；「某地出产」是关系层的 produced_at，不写进 procedure 的名称。"
+    },
+    {
+      "a": "institution",
+      "b": "procedure",
+      "hard": false,
+      "question": "工场、作坊、行会：组织还是做法？",
+      "win": "institution",
+      "why": "组织有成员与职务，归 institution；工序有输入与步骤，归 procedure。行会有章程，归 institution/association。"
+    },
+    {
+      "a": "term",
+      "b": "concept",
+      "hard": true,
+      "question": "「三时代体系」「走出非洲」：词还是观念？",
+      "win": "concept",
+      "why": "能用一个词下定义的是 term；需要多个术语、有命题、可被反驳的是 concept。判据是「有没有主张」，不是「是不是专名」。"
+    },
+    {
+      "a": "term",
+      "b": "movement",
+      "hard": true,
+      "question": "奥杜韦文化、绳文：是术语还是流派？",
+      "win": "term",
+      "why": "movement 要求共同主张 + 形式取向 + 多名行动者；考古学文化与时期名只有命名、时段与器物组合，归 term/industry_name 或 period_name。"
+    },
+    {
+      "a": "term",
+      "b": "event",
+      "hard": true,
+      "question": "「石器时代」「某某革命」：时期还是事件？",
+      "win": "term",
+      "why": "时期是可界定时段的名称（term/period_name），事件有起止与参与者（event）。「工业革命」这类既指过程又指时期的，以事件建卡，时期义写进 scope_note。"
+    },
+    {
+      "a": "term",
+      "b": "group",
+      "hard": true,
+      "question": "「狩猎采集者」：术语还是人群？",
+      "win": "term",
+      "why": "泛称、无专名、无构成，归 term/social_form_name；有专名、有成员与活动陈述的群体归 group。判据是「能不能指认到具体一群人」。"
+    },
+    {
+      "a": "term",
+      "b": "taxon",
+      "hard": true,
+      "question": "「能人」：一个词还是一个分类单元？",
+      "win": "taxon",
+      "why": "有形态、年代、行为陈述的分类单元归 taxon；只有名称与定义的归 term。译名争议写进 taxon 的 conflicts，不另建 term 卡。"
+    },
+    {
+      "a": "term",
+      "b": "work",
+      "hard": true,
+      "question": "器物类名（手斧、砍斫器）：类型还是作品？",
+      "win": "work",
+      "why": "来源以类名陈述形制、材料、工艺与用途时，按型制建 work（scope=type）；只解释词义而无形制陈述时才是 term/technical_term。"
+    },
+    {
+      "a": "term",
+      "b": "procedure",
+      "hard": true,
+      "question": "「勒瓦卢瓦技术」：术语还是工序？",
+      "win": "procedure",
+      "why": "有输入、步骤、产出且可重复的归 procedure；只解释名词含义的归 term。名称里带「技术」「法」「工艺」不构成判据，看有没有步骤。"
+    },
+    {
+      "a": "term",
+      "b": "material",
+      "hard": false,
+      "question": "材料名：术语还是材料？",
+      "win": "material",
+      "why": "材料在有组成、性能与多件应用时归 material；只在词义层面出现（如「绿岩」一词的得名）时并入 material 的名称字段，不另建 term。"
+    },
+    {
+      "a": "work",
+      "b": "concept",
+      "hard": false,
+      "question": "「书写系统」「设计系统」：造物还是观念？",
+      "win": "work",
+      "why": "有可描述的构成与组织规则、被制作出来的系统归 work/system；讲主张与争论的归 concept。证据只到提及层面时两者都不建。"
+    },
+    {
+      "a": "work",
+      "b": "procedure",
+      "hard": true,
+      "question": "复合工具、装配件：作品还是工序？",
+      "win": "work",
+      "why": "成品归 work（复合写在 format_structure）；把材料固定起来的操作归 procedure/assembly。属性不建卡，操作才建卡。"
+    },
+    {
+      "a": "work",
+      "b": "material",
+      "hard": true,
+      "question": "陶罐与黏土：作品还是材料？",
+      "win": "work",
+      "why": "具体器物归 work；材料本身归 material。一件作品的用料写 work.medium_material，不因此建材料卡；材料卡只在能跨多件作品比较时建。"
+    },
+    {
+      "a": "work",
+      "b": "group",
+      "hard": false,
+      "question": "群体创作的整体（如某族群的全部岩画）：作品还是人群？",
+      "win": "group",
+      "why": "以人为单位归 group，以物为单位归 work。群体创作成果不合成一张作品卡，逐件建 work，用 created_by 指向 group。"
+    },
+    {
+      "a": "publication",
+      "b": "archive",
+      "hard": true,
+      "question": "已刊的书、已编校的通信集：出版物还是档案？",
+      "win": "publication",
+      "why": "只看出版状态：已刊行、有版本与页码者归 publication；未刊、需档号或叶码定位者归 archive。主题是「通信」「手稿」不影响判断。"
+    },
+    {
+      "a": "publication",
+      "b": "concept",
+      "hard": true,
+      "question": "一本书与它提出的理论：分别建还是一起建？",
+      "win": "publication",
+      "why": "书是出版物（载体），理论是 concept（主张）。两者分建并用 proposes／proposed_in 连接；不得把理论写进书的 contents 就算完。"
+    },
+    {
+      "a": "concept",
+      "b": "archive",
+      "hard": false,
+      "question": "未刊手稿里的主张：档案还是观念？",
+      "win": "archive",
+      "why": "文献形态归 archive；其中提出的主张若被独立讨论，另建 concept 并用 documented_in 连接。"
+    },
+    {
+      "a": "concept",
+      "b": "movement",
+      "hard": true,
+      "question": "「走出非洲」与「包豪斯」：观念还是流派？",
+      "win": "concept",
+      "why": "单一命题归 concept；有共同主张 + 形式语汇 + 多名行动者 + 可界定时段的归 movement。判据是「有没有一群人在做」。"
+    },
+    {
+      "a": "group",
+      "b": "institution",
+      "hard": true,
+      "question": "家族、族群、阶层与学院、公司：都是「集体」，怎么分？",
+      "win": "institution",
+      "why": "归属规则是章程、职务或雇佣的归 institution；是血缘、地缘、身份或自我认同的归 group。有章程的家族企业归 institution，家族本身仍归 group/family。"
+    },
+    {
+      "a": "group",
+      "b": "person",
+      "hard": true,
+      "question": "「原住民艺术家」与某一位艺术家。",
+      "win": "group",
+      "why": "多人集合归 group，可指认的单个自然人归 person。来源点名个人时建 person，群体另建 group，用 member_of 连接。"
+    },
+    {
+      "a": "group",
+      "b": "taxon",
+      "hard": true,
+      "question": "穴居人、智人：人群还是物种？",
+      "win": "taxon",
+      "why": "由体质与遗传界定的分类单元归 taxon；由血缘、地缘、身份或认同界定的社会群体归 group。「人」字不构成判据。"
+    },
+    {
+      "a": "group",
+      "b": "concept",
+      "hard": false,
+      "question": "「定居社群」：群体还是社会形态？",
+      "win": "concept",
+      "why": "泛指的社会形态与阶段特征归 concept 或 term/social_form_name；有专名与具体构成的群体归 group。"
+    },
+    {
+      "a": "group",
+      "b": "movement",
+      "hard": true,
+      "question": "一个学派／一群主张相同的人：人群还是流派？",
+      "win": "movement",
+      "why": "有共同主张与形式取向、跨越多个行动者或机构者归 movement；只是同族、同乡、同业的归 group。师承群体若形成主张，归 movement。"
+    },
+    {
+      "a": "taxon",
+      "b": "person",
+      "hard": true,
+      "question": "「能人」与「利基」：都是人？",
+      "win": "taxon",
+      "why": "物种、亚种、属归 taxon；单个自然人归 person。taxon 的年代是物种存续期，person 的生卒是个体生命。"
+    },
+    {
+      "a": "taxon",
+      "b": "movement",
+      "hard": false,
+      "question": "人种与「人类学思潮」混淆。",
+      "win": "taxon",
+      "why": "分类单元归 taxon；围绕它形成的理论争论归 concept，围绕它形成的研究传统才可能归 movement。"
+    },
+    {
+      "a": "material",
+      "b": "procedure",
+      "hard": true,
+      "question": "「绿岩」「打磨抛光」：材料还是做法？",
+      "win": "material",
+      "why": "物质本身归 material；对它施加的可重复操作归 procedure。材料的可加工性写进 material.properties，加工步骤写进 procedure.process_steps。"
+    },
+    {
+      "a": "movement",
+      "b": "event",
+      "hard": false,
+      "question": "一场运动与一次展览。",
+      "win": "event",
+      "why": "有起止与参与者的一次发生归 event；跨多年、有共同主张与形式取向的归 movement。系列展的单届归 event，整个系列若形成主张可归 movement。"
+    },
+    {
+      "a": "procedure",
+      "b": "event",
+      "hard": true,
+      "question": "「委托缔约」与「某次委托」。",
+      "win": "procedure",
+      "why": "可重复的做法归 procedure；某一次具体的谈判、签署、交付归 event。判据是「换个人重做一次还成立吗」。"
+    },
+    {
+      "a": "person",
+      "b": "institution",
+      "hard": false,
+      "question": "以人名命名的公司、基金会。",
+      "win": "institution",
+      "why": "组织归 institution，人名归 person；两者分建，用 founded_by／named_after 连接。不因同名而合并。"
+    },
+    {
+      "a": "person",
+      "b": "term",
+      "hard": false,
+      "question": "「能人」「某某式」这类以人／物命名的词。",
+      "win": "person",
+      "why": "指人的归 person，指词义与命名用法的归 term；「某某式」是风格名（term/style_name），不是人。"
+    }
+  ],
+  "shared_fields": [
+    {
+      "id": "boundary_note",
+      "rule": "对象边界：每类都有，含义统一为「本条与相邻类型的界线」，值必须是散文，不写关系。"
+    },
+    {
+      "id": "title_original",
+      "rule": "原文题名：work 指作品题名，publication 指书名／篇名，archive 指文献题名；同一 id 不跨类型套用格式要求。"
+    },
+    {
+      "id": "significance",
+      "rule": "意义与评价：work 讲设计史意义，material 讲材料对形式的影响；不得互相搬运评语。"
+    },
+    {
+      "id": "language",
+      "rule": "语言：publication 指出版语言，archive 指文献语言；多语并列，不折算为一种。"
+    },
+    {
+      "id": "period",
+      "rule": "时期：concept 指主张有效的时期，movement 指流派起止；区间的端点各自标公元前／公元。"
+    },
+    {
+      "id": "constraints",
+      "rule": "约束：material 指材料的性能与环境限制，procedure 指工序的规则与例外；同 id 不同义，按类型读。"
+    }
+  ],
+  "time_fields": [
+    {
+      "type": "work",
+      "field": "date",
+      "means": "创作或制作年代；区间保留来源精度"
+    },
+    {
+      "type": "publication",
+      "field": "publication_year",
+      "means": "出版年；版次不同则分行"
+    },
+    {
+      "type": "archive",
+      "field": "date_created",
+      "means": "成文时间；与收藏时间分开"
+    },
+    {
+      "type": "term",
+      "field": "time_range",
+      "means": "所指时段；时期名与文化名必写"
+    },
+    {
+      "type": "concept",
+      "field": "period",
+      "means": "主张有效时期"
+    },
+    {
+      "type": "movement",
+      "field": "period",
+      "means": "流派起止"
+    },
+    {
+      "type": "material",
+      "field": "development_period",
+      "means": "开发与应用时期"
+    },
+    {
+      "type": "procedure",
+      "field": "period_developed",
+      "means": "工序形成或盛行时期"
+    },
+    {
+      "type": "event",
+      "field": "date_range",
+      "means": "事件起止；另有 key_dates 记节点"
+    },
+    {
+      "type": "person",
+      "field": "active_period",
+      "means": "活动时期；与生卒分开"
+    },
+    {
+      "type": "place",
+      "field": "period_role",
+      "means": "各时期角色，不是存续期"
+    },
+    {
+      "type": "taxon",
+      "field": "existence_range",
+      "means": "物种存续年代"
+    },
+    {
+      "type": "group",
+      "field": "period_active",
+      "means": "群体被记载存在的时段"
+    },
+    {
+      "type": "event",
+      "field": "key_dates",
+      "means": "关键时刻节点；可多条，与 date_range 分开"
+    }
+  ],
+  "test_defects": [
+    {
+      "type": "term",
+      "defect": "原判据要求「有可考的用法」，但 period_name／industry_name／style_name／social_form_name 四个子类通常没有「用法」，只有所指时段或风格特征，导致子类永远过不了本类型的 test。",
+      "fix": "在 test 里写入子类例外：这四个子类改以「可界定的时段、所指范围或风格特征」为判据。"
+    },
+    {
+      "type": "work",
+      "defect": "原判据「被制作、可被观看或使用的造物」没有规定粒度，正文讲型制、图注给单件时，同一对象会建两卡或该建的没建。",
+      "fix": "允许 instance／type 两级粒度，由 instance_boundary 写 scope；同型制的多件实物不重复建卡。"
+    },
+    {
+      "type": "place",
+      "defect": "原判据「可说明在……之内的空间实体」不能排除机构与建筑：博物馆、工场都「在某个地方之内」。",
+      "fix": "补一句判定顺序：先看有无成员与职务（institution），再看有无被制作的形制（work），最后才按空间归 place。"
+    },
+    {
+      "type": "institution",
+      "defect": "原判据只认章程、职务、雇佣，血缘群体（家族）三样都不满足，源侧 2 张 family 卡无处安放。",
+      "fix": "新增 group 承接；institution 的 boundary 补一句「血缘、地缘、身份归属者归 group」。"
+    },
+    {
+      "type": "concept",
+      "defect": "原判据「需要一个以上术语才能说清」偏语言学，无法排除 movement（流派也需要多个术语）。",
+      "fix": "以「有无可反驳的命题」为主判据，movement 另加「有形式语汇与多名行动者」作为区分。"
+    },
+    {
+      "type": "movement",
+      "defect": "扩展层的降级路径写「降为 term（风格名）」，但 term 没有 style_name 子类，路径不可达。",
+      "fix": "补 term/style_name；第四步同时把 movement 裁为 hold，不立即降级。"
+    }
+  ],
+  "sub_type_notes": [
+    {
+      "id": "textile",
+      "types": [
+        "work",
+        "material"
+      ],
+      "rule": "同名不同义：work/textile 指织物成品（挂毯、面料设计），material/textile 指纤维材料（棉、麻、丝、人造纤维）。按「成品还是材料」分，不按词面分。"
+    },
+    {
+      "id": "other",
+      "types": [
+        "*"
+      ],
+      "rule": "「其他」是兜底，不是默认值：连续三张卡都落 other，说明类型或子类缺口，应记入候选清单而不是继续兜底。"
+    }
+  ]
+}

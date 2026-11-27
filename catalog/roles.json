@@ -1,0 +1,99 @@
+{
+  "catalog_version": "1.0",
+  "updated": "2026-11-27",
+  "note": "角色与类型正交：类型答「这条知识是什么」，角色答「这个对象在这项研究里扮演什么」。角色是准入的硬闸门，先于其他三问。",
+  "roles": [
+    {
+      "id": "subject",
+      "zh": "研究对象",
+      "en": "subject",
+      "cardable": true,
+      "question": "这个对象本身是被研究的东西吗？",
+      "rule": "来源对它的形制、年代、构成、主张或处境作出陈述，本卡就是这些陈述的落点。",
+      "typical_types": [
+        "work",
+        "material",
+        "place",
+        "concept",
+        "term",
+        "taxon",
+        "movement",
+        "event",
+        "procedure"
+      ],
+      "counter": "它不是叙述的工具，也不是别人说话的背景；若它只作背景出现，用 context。"
+    },
+    {
+      "id": "actor",
+      "zh": "行动者",
+      "en": "actor",
+      "cardable": true,
+      "question": "它是作出行动、提出主张或执行职能的那一方吗？",
+      "rule": "人、组织、群体以主事者身份出现：制造、发现、提出、委托、收藏、发表、教学。",
+      "typical_types": [
+        "person",
+        "institution",
+        "group"
+      ],
+      "counter": "被制造的东西不是行动者；一次行动本身归 event 或 procedure。"
+    },
+    {
+      "id": "context",
+      "zh": "背景",
+      "en": "context",
+      "cardable": true,
+      "question": "它为其他对象提供时间、空间或制度条件，而自身未被陈述吗？",
+      "rule": "关系需要它作端点（发现地、原料产地、制度环境），但来源没有对它自身作出超出定位的陈述。",
+      "typical_types": [
+        "place",
+        "institution",
+        "event"
+      ],
+      "counter": "一旦来源开始陈述它自身（构成、沿革、职能），角色转为 subject，按该类型的判据建卡。"
+    },
+    {
+      "id": "source_document",
+      "zh": "证据文献",
+      "en": "source document",
+      "cardable": true,
+      "question": "本章是据它立论的吗（体例来源、数据来源、框架来源）？",
+      "rule": "正文说明其内容被采用为叙事框架、分期依据或数据出处，而不只是被列入致谢与书目。",
+      "typical_types": [
+        "publication",
+        "archive"
+      ],
+      "counter": "只在参考文献里列出的书目条目是 apparatus，不是 source_document。"
+    },
+    {
+      "id": "mention_only",
+      "zh": "仅提及",
+      "en": "mention only",
+      "cardable": false,
+      "question": "它只是名字被写到，没有任何陈述，也不是必要端点吗？",
+      "rule": "出现一次或几次名字，来源未就它作出超出名称与位置的陈述，关系层也不需要它作端点。",
+      "typical_types": [],
+      "counter": "若它是某条正式关系不可替代的端点（发现地、产地），改判 context 并进 pending。"
+    },
+    {
+      "id": "subject_matter",
+      "zh": "作品题材",
+      "en": "subject matter",
+      "cardable": false,
+      "question": "它是被某件作品描绘、装饰或再现的内容吗？",
+      "rule": "画中的动物、器表的纹样、浮雕再现的场景：属于作品的属性，写进该作品的 visual_features 或题材字段。",
+      "typical_types": [],
+      "counter": "当它被单独命名、并被反复用来指认某一风格时，另建 term（风格名），不再算题材。"
+    },
+    {
+      "id": "apparatus",
+      "zh": "学术装置",
+      "en": "apparatus",
+      "cardable": false,
+      "question": "它是致谢者、书目条目、编者译者这类学术装置吗？",
+      "rule": "附着于文本生产与流通的人与物：致谢对象、参考文献条目、丛书编者、译者、出版方。",
+      "typical_types": [],
+      "counter": "书目条目一旦被正文实质性引用为论证依据，角色转 source_document。"
+    }
+  ],
+  "hint_note": "typical_types 只是常见搭配，不是判据；与实际类型交叉时只报提示，不报错。"
+}

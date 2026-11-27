@@ -1,0 +1,190 @@
+# 71 索引报表（第 1 章 · 45 张卡）
+
+生成物：改卡片或 `step6` 输入后重跑 `python index.py`。这份报表只回答「库里有什么、在哪、覆盖到哪」，不判断内容对错。
+
+## 规模
+
+| 项 | 数 |
+|---|---|
+| 卡片 | 51 |
+| 陈述 | 441 |
+| 证据行 | 377 |
+| 关系边 | 116 |
+| 索引词 | 6666 |
+
+## 类型分布
+
+| 类型 | 卡 | 陈述 | 证据 | 关系边 | 状态 |
+|---|---|---|---|---|---|
+| concept | 1 | 8 | 11 | 2 | source_backed 1 |
+| group | 1 | 5 | 5 | 1 | source_backed 1 |
+| institution | 1 | 3 | 3 | 2 | source_backed 1 |
+| material | 2 | 13 | 14 | 5 | source_backed 2 |
+| person | 4 | 27 | 27 | 8 | source_backed 4 |
+| place | 6 | 30 | 27 | 11 | source_backed 5、unverified 1 |
+| procedure | 1 | 9 | 9 | 2 | source_backed 1 |
+| publication | 3 | 7 | 7 | 1 | source_backed 3 |
+| taxon | 3 | 17 | 16 | 6 | source_backed 3 |
+| term | 13 | 133 | 118 | 39 | source_backed 11、unverified 2 |
+| work | 16 | 189 | 140 | 39 | source_backed 7、unverified 9 |
+
+## 状态分布
+
+| confidence | 卡 |
+|---|---|
+| `medium` | 8 |
+| `low` | 43 |
+
+| evidence_status | 卡 |
+|---|---|
+| `source_backed` | 39 |
+| `unverified` | 12 |
+
+软缺口最多的 8 张（缺口只降 confidence，不是错误）：
+
+| 卡 | 类型 | 软缺口 | confidence |
+|---|---|---|---|
+| `world-history-a-new-perspective` | publication | 7 | `low` |
+| `world-history-roberts` | publication | 7 | `low` |
+| `transformations-of-man` | publication | 6 | `low` |
+| `mumford` | person | 5 | `low` |
+| `potters-wheel-undated` | work | 5 | `low` |
+| `plow-6000bp` | work | 4 | `low` |
+| `seal-undated` | work | 4 | `low` |
+| `sumer` | term | 4 | `low` |
+
+## 字段覆盖
+
+同一字段出现在几张卡上——跨类型共用的字段（如 `time_range`）越多，后面的对照就越省事；只出现一次的字段是这一章的特产。
+
+| 字段 | 卡 | 类型 |
+|---|---|---|
+| `boundary_note` | 32 | concept、group、institution、material、person、place、procedure、taxon、term |
+| `title_original` | 19 | publication、work |
+| `significance` | 18 | material、work |
+| `date` | 16 | work |
+| `format_structure` | 16 | work |
+| `instance_boundary` | 16 | work |
+| `function_use` | 15 | work |
+| `medium_material` | 15 | work |
+| `characteristics` | 13 | term |
+| `definition` | 13 | term |
+| `design_analysis` | 13 | work |
+| `distinctions` | 13 | term |
+| `technique` | 13 | work |
+| `term_zh` | 13 | term |
+| `visual_features` | 13 | work |
+| `production_context` | 12 | work |
+| `translation_note` | 12 | term |
+| `usage_history` | 12 | term |
+| `scope_note` | 11 | term |
+| `attribution_status` | 8 | work |
+| `time_range` | 8 | term |
+| `term_original` | 7 | term |
+| `administrative_context` | 6 | place |
+| `collection_current` | 6 | work |
+| `dimensions` | 6 | work |
+| `modern_name` | 6 | place |
+| `period_role` | 6 | place |
+| `translation_status` | 6 | term |
+| `image_assets` | 5 | work |
+| `relation_to_design` | 5 | place |
+| `term_original_language` | 5 | term |
+| `contribution_scope` | 4 | person |
+| `etymology` | 4 | term |
+| `major_contributions` | 4 | person |
+| `active_period` | 3 | person |
+| `behavior_evidence` | 3 | taxon |
+| `bibliographic_boundary` | 3 | publication |
+| `earliest_use` | 3 | term |
+| `existence_range` | 3 | taxon |
+| `expertise` | 3 | person |
+| `information_encoding` | 3 | work |
+| `name_original` | 3 | person |
+| `occupation` | 3 | person |
+| `taxon_name_zh` | 3 | taxon |
+| `applications` | 2 | material |
+| `birth_death` | 2 | person |
+| `development_period` | 2 | material |
+| `material_name_zh` | 2 | material |
+| `properties` | 2 | material |
+| `rank` | 2 | taxon |
+| `action_name` | 1 | procedure |
+| `concept_zh` | 1 | concept |
+| `constituent_terms` | 1 | concept |
+| `constraints` | 1 | material |
+| `context` | 1 | concept |
+| `core_arguments` | 1 | publication |
+| `evolution` | 1 | concept |
+| `geographic_range` | 1 | taxon |
+| `group_name_zh` | 1 | group |
+| `historical_context` | 1 | procedure |
+| `historical_role` | 1 | institution |
+| `impact` | 1 | concept |
+| `inputs` | 1 | procedure |
+| `membership_rule` | 1 | group |
+| `nationality` | 1 | person |
+| `official_name` | 1 | institution |
+| `operating_mechanism` | 1 | procedure |
+| `outputs` | 1 | procedure |
+| `period` | 1 | concept |
+| `process_steps` | 1 | procedure |
+| `proposition` | 1 | concept |
+| `purpose` | 1 | procedure |
+| `region` | 1 | group |
+| `representation` | 1 | group |
+| `resources` | 1 | place |
+| `roles` | 1 | procedure |
+| `taxon_name_original` | 1 | taxon |
+| `taxonomic_debate` | 1 | taxon |
+
+## 关系谓词
+
+| 谓词 | 出边 | 逆谓词 |
+|---|---|---|
+| `part_of` | 16 | `contains` |
+| `uses_procedure` | 15 | `procedure_used_by` |
+| `located_at` | 8 | `location_of` |
+| `includes_unit` | 7 | `member_of` |
+| `associated_person` | 6 | **无** |
+| `associated_work` | 6 | **无** |
+| `predecessor_of` | 6 | `successor_of` |
+| `exemplified_by` | 5 | `instantiates` |
+| `instantiates` | 5 | `exemplified_by` |
+| `successor_of` | 5 | `predecessor_of` |
+| `location_of` | 4 | `located_at` |
+| `created_by` | 3 | `creator_of` |
+| `derived_from` | 3 | `source_of` |
+| `named_after` | 3 | `name_source_of` |
+| `source_of` | 3 | `derived_from` |
+| `variant_of` | 3 | **无** |
+| `associated_institution` | 2 | **无** |
+| `contains` | 2 | `member_of` |
+| `procedure_used_by` | 2 | `uses_procedure` |
+| `author_of` | 1 | `authored_by` |
+| `authored_by` | 1 | `author_of` |
+| `creator_of` | 1 | `created_by` |
+| `discovered_by` | 1 | `discoverer_of` |
+| `discoverer_of` | 1 | `discovered_by` |
+| `excavated_at` | 1 | `excavation_site_of` |
+| `excavation_site_of` | 1 | `excavated_at` |
+| `introduced_by` | 1 | `introducer_of` |
+| `introducer_of` | 1 | `introduced_by` |
+| `name_source_of` | 1 | `named_after` |
+| `produced_at` | 1 | `production_site_of` |
+| `production_site_of` | 1 | `produced_at` |
+
+## 连接状况
+
+- 出边为 0 的卡：5 张（`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`world-history-a-new-perspective`、`world-history-roberts`）
+- 指向已建卡：96 条
+- 指向未建卡：20 条（标「待建」20 条，未标但无卡 **0 条**）
+- 未建端点的提及次数：石器的打磨与抛光×5、陶器制作×3、Mode 5 细石器工艺×1、两面对称打制×1、丹麦×1、制陶×1、圣阿舍利×1、复合工具装柄×1、奥瑞纳克村×1、文献综述所述岩画传统×1、木材削制与塑形×1、玛卡龚杜雷×1、精制岩心打片×1、阿杰尔高原×1
+
+## 查法
+
+```
+python index.py -q 三时代
+python index.py -q 手斧 打磨 --top 5
+python index.py -q "Lewis Mumford" --json
+```

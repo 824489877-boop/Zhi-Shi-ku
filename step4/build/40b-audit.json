@@ -1,0 +1,35 @@
+{
+  "generated": "2026-11-27",
+  "fingerprint": "b09b6e0a3766",
+  "types": 14,
+  "sub_types": 123,
+  "content_fields": 166,
+  "pairs_total": 91,
+  "pairs_declared": 32,
+  "pairs_hard": 21,
+  "risk_pairs": 30,
+  "risk_uncovered": [],
+  "cases": 33,
+  "verdicts": {
+    "add": 2,
+    "hold": 1,
+    "promote": 1,
+    "reject": 4,
+    "route": 2
+  },
+  "audit_items": [
+    "A1 说明完整度：每类都要有回答、判据、边界、本域口径",
+    "A2 判据缺陷：判据本身不成立或不可达的地方",
+    "A3 字段同名：同 id 出现在多个类型",
+    "A4 中文名撞车：不同 id 用了同一个中文名",
+    "A5 子类同名：同 id 出现在多个类型",
+    "A6 时间表达：14 种字段名，各有各的所指",
+    "A7 粒度字段：每类必须有一个说清「这条卡指什么范围」的字段",
+    "A8 降级路径：扩展类型说「不足则降为 X」，X 必须真实存在",
+    "A9 语料覆盖：这一章与源卡里到底有没有该类实例",
+    "A10 判定闭包：语料里并列考虑过的类型对，必须都有明确裁决"
+  ],
+  "unverified_types": [
+    "movement"
+  ]
+}

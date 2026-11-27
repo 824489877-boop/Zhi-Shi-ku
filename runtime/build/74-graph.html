@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知识图谱 · 设计史 · 第1章 史前时代、第2章 早期文明</title>
+<style>
+:root{
+  --ink:#1f2d3d; --muted:#6b7c8f; --faint:#9aa8b6; --line:#ccd8e4;
+  --blue-d:#1f3a5f; --blue:#2f6fa8; --blue-l:#4b8fc4; --leaf:#4a90a4;
+  --amber:#c07a1e; --bg:#fbfcfd; --panel:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font:14px/1.6 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+#app{display:flex;flex-direction:column;height:100%}
+header{padding:14px 20px 10px;background:#fff;border-bottom:1px solid #e6edf4;flex:0 0 auto}
+h1{margin:0;font-size:19px;letter-spacing:.3px}
+.sub{margin:4px 0 10px;color:var(--muted);font-size:12px}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+input[type=search]{width:250px;padding:6px 10px;border:1px solid #d5e0ea;border-radius:6px;font-size:12.5px;outline:none;background:#fff}
+input[type=search]:focus{border-color:var(--blue-l);box-shadow:0 0 0 3px rgba(75,143,196,.12)}
+label.chk{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:#41546a;cursor:pointer;user-select:none}
+label.chk input{accent-color:var(--blue);margin:0}
+button{padding:6px 12px;border:1px solid #d5e0ea;border-radius:6px;background:#fff;font-size:12.5px;color:#33475b;cursor:pointer}
+button:hover{border-color:var(--blue-l);color:var(--blue)}
+.legend{margin-top:9px;display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);align-items:center}
+.legend i{display:inline-block;width:26px;height:0;border-top:1.5px solid #a9bccd;vertical-align:middle;margin-right:6px}
+.legend i.rel{border-top:1.5px dashed #9db6cc}
+.legend i.blank{border-top:1.5px dotted #c3ccd6}
+.legend i.brg{border-top:1.5px solid var(--amber)}
+.legend i.un{border-top:1.5px dotted #93a3b4}
+main{flex:1 1 auto;display:flex;min-height:0;overflow:hidden}
+#stage{flex:1 1 auto;min-width:0;position:relative;overflow:hidden;background:
+  radial-gradient(circle at 1px 1px, #e8eef5 1px, transparent 0) 0 0/22px 22px, var(--bg)}
+svg{width:100%;height:100%;display:block;cursor:grab}
+svg.drag{cursor:grabbing}
+aside{flex:0 0 330px;background:var(--panel);border-left:1px solid #e6edf4;overflow:auto;padding:18px}
+aside h2{margin:0 0 8px;font-size:14.5px}
+aside p{margin:0 0 10px;font-size:12.5px;color:#4a5c70;line-height:1.75}
+aside .hint{font-size:12px;color:var(--faint);line-height:1.7}
+.kv{display:grid;grid-template-columns:76px 1fr;gap:3px 8px;font-size:12.5px;margin:10px 0 14px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;color:var(--ink);word-break:break-all}
+.tag{display:inline-block;padding:1px 7px;margin:0 4px 4px 0;border-radius:10px;background:#eef4f9;color:#3a628a;font-size:11.5px}
+.rels{border-top:1px solid #eef2f7;margin-top:6px;padding-top:8px}
+.rels h3{font-size:12.5px;margin:8px 0 6px;color:var(--muted);font-weight:600}
+.rel{display:block;width:100%;text-align:left;border:0;background:none;padding:4px 6px;border-radius:5px;font-size:12px;color:#33475b;cursor:pointer;line-height:1.5}
+.rel:hover{background:#f2f7fb;color:var(--blue)}
+.rel .p{color:var(--blue);font-family:ui-monospace,Consolas,monospace;font-size:11.5px}
+/* —— 图形元素 —— */
+.edge-struct{stroke:#c9d6e2;stroke-width:1;fill:none}
+.edge-rel{stroke:#a8bfd3;stroke-width:.85;stroke-dasharray:3 3;fill:none;opacity:.34}
+.edge-blank{stroke:#c3ccd6;stroke-width:.9;stroke-dasharray:1.5 3;fill:none;opacity:.65}
+.edge-brg{stroke:var(--amber);stroke-width:1.1;stroke-dasharray:none;fill:none;opacity:.55}
+.node{cursor:pointer}
+.node text{pointer-events:none;user-select:none}
+.box{stroke-width:0}
+.dom .box{fill:var(--blue-d)}
+.th .box{fill:var(--blue)}
+.tp .box{fill:var(--blue-l)}
+.dom text{fill:#fff;font-size:14.5px;font-weight:600}
+.th text{fill:#fff;font-size:13px;font-weight:600}
+.tp text{fill:#fff;font-size:11.5px}
+.card .dot{fill:var(--leaf);stroke:#fff;stroke-width:1.2}
+.card text{fill:#3a4c60;font-size:10.5px}
+.blank .dot{fill:#fff;stroke:var(--faint);stroke-width:1.2;stroke-dasharray:2 1.6}
+.blank text{fill:var(--faint);font-size:10px;font-style:italic}
+.band{fill:none;stroke:#e2eaf2;stroke-width:1;stroke-dasharray:6 5}
+.bandlab{fill:#8695a6;font-size:12px;font-weight:600}
+.hide-struct .edge-struct,.hide-rel .edge-rel,.hide-blank .edge-blank,.hide-brg .edge-brg{display:none}
+svg.focus .node{opacity:.14}
+svg.focus .node.lit{opacity:1}
+svg.focus .edge-struct,svg.focus .edge-rel{opacity:.05}
+svg.focus .edge-rel.lit,svg.focus .edge-struct.lit{opacity:.95;stroke:var(--blue);stroke-width:1.2}
+svg.focus .edge-brg.lit{opacity:1}
+.node.sel .box{stroke:#1f2d3d;stroke-width:2.5;stroke-opacity:.6}
+.node.sel .dot{r:6;stroke:#1f2d3d;stroke-width:2.4}
+.node.un .dot{fill:#fff;stroke:#93a3b4;stroke-width:1.3}
+.node.un text{fill:#7c8b9c;font-style:italic}
+.warn{color:#8a5a12;font-weight:600}
+.node.sel .dot{stroke:#1f2d3d;stroke-width:2;stroke-opacity:.6}
+.node.hit .box{stroke:var(--amber);stroke-width:3;stroke-opacity:1}
+.card.hit .dot,.blank.hit .dot{fill:var(--amber);stroke:#fff}
+.card.hit text{fill:#8a5a12;font-weight:600}
+.count{font-size:11.5px;color:var(--faint)}
+select{padding:6px 8px;border:1px solid #d5e0ea;border-radius:6px;font-size:12.5px;background:#fff;color:#33475b;outline:none;cursor:pointer}
+select:focus{border-color:var(--blue-l)}
+button.active{border-color:var(--amber);color:var(--amber);background:#fdf6ec}
+/* 过滤／路径高亮用 display 而非 opacity，避免与 svg.focus 的淡化规则抢优先级 */
+.node.off{display:none}
+.edge-struct.off,.edge-rel.off,.edge-blank.off,.edge-brg.off{display:none}
+.node.path .dot{fill:var(--amber);stroke:#8a5a12}
+.card.path text,.blank.path text{fill:#8a5a12;font-weight:600}
+.edge-rel.path{stroke:var(--amber);stroke-width:1.6;stroke-dasharray:none;opacity:.85}
+.desc{margin:2px 0 10px;font-size:12.5px;color:#3c4f63;line-height:1.72}
+.dis{margin:0 0 10px;font-size:12px;color:var(--muted);line-height:1.6}
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>知识图谱 · 设计史 · 第1章 史前时代、第2章 早期文明</h1>
+    <p class="sub">50 个知识元（另有 1 个未挂载） · 12 个研究主题 · 4 个主题层 · 96 条正式关系 · 12 个连通块 · 13 个对端未建</p>
+    <div class="tools">
+      <input id="q" type="search" placeholder="搜索知识元、主题、类型或谓词">
+      <label class="chk"><input type="checkbox" data-layer="struct" checked>主题层级</label>
+      <label class="chk"><input type="checkbox" data-layer="rel" checked>正式关系</label>
+      <label class="chk"><input type="checkbox" data-layer="blank" checked>对端未建</label>
+      <label class="chk"><input type="checkbox" data-layer="brg" checked>桥边</label>
+      <select id="ftype" title="按类型过滤知识元"><option value="">全部类型</option></select>
+      <select id="fpred" title="按谓词过滤关系"><option value="">全部谓词</option></select>
+      <button id="pathbtn" title="点两个知识元，找最短关系链">最短路径</button>
+      <button id="reset">重置视图</button>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="legend">
+      <span><i></i>主题层级（域 › 题 › 簇 › 卡）</span>
+      <span><i class="rel"></i>正式关系（卡片写的谓词）</span>
+      <span><i class="blank"></i>对端未建</span>
+      <span><i class="brg"></i>桥边（拆掉就断）</span>
+      <span><i class="un"></i>未挂载（还没归簇）</span>
+      <span>拖动平移 · 滚轮缩放 · 点击节点看判据</span>
+    </div>
+  </header>
+  <main>
+    <div id="stage">
+      <svg id="canvas">
+        <g id="vp">
+          <g id="g-struct"></g>
+          <g id="g-rel"></g>
+          <g id="g-blank"></g>
+          <g id="g-nodes"></g>
+        </g>
+      </svg>
+    </div>
+    <aside id="panel"></aside>
+  </main>
+</div>
+<script>
+const D = {"domain":{"id":"design-history","zh":"设计史","chapter":"设计史 · 第1章 史前时代、第2章 早期文明","question":"人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的","x":738.0,"y":10,"w":190,"h":40},"themes":[{"id":"making","zh":"造物与技术","note":"东西是怎么做出来的：从工业序列到具体器形，再到材料本身。","n":27,"x":330.0,"y":118,"w":580,"h":34},{"id":"time-and-agent","zh":"时间与主体","note":"谁在什么时候做：分期框架、人科支系、生计形态。","n":9,"x":832.0,"y":118,"w":304,"h":34},{"id":"knowledge","zh":"知识生产","note":"我们凭什么这么说：学者、机构与文献。","n":8,"x":1150.0,"y":118,"w":212,"h":34},{"id":"space","zh":"空间与地点","note":"在哪做的、在哪找到的。","n":6,"x":1376.0,"y":118,"w":120,"h":34}],"topics":[{"id":"lithic-industry","zh":"石器工业（序列与工序）","n":8,"theme":"making","x":100.0,"y":214,"w":84,"h":40,"lines":["石器工业"],"note":"以工业名与技术编号为主的术语簇：奥杜韦、阿舍利、莫斯特、奥瑞纳、绳文，外加 Mode 1—5 的编号体系与勒瓦娄哇工序。"},{"id":"lithic-objects","zh":"石器器物","n":10,"theme":"making","x":192.0,"y":214,"w":84,"h":40,"lines":["石器器物"],"note":"手斧、图1.01—1.04、镰刀、锛——型制层面的器物，与上一条的「工业」分开：一个是分类名，一个是具体物。"},{"id":"ceramics","zh":"陶器","n":2,"theme":"making","x":284.0,"y":214,"w":84,"h":40,"lines":["陶器"],"note":"陶罐与图1.05 陶制炊具。"},{"id":"rock-art","zh":"岩画与图像","n":3,"theme":"making","x":376.0,"y":214,"w":84,"h":40,"lines":["岩画与图像"],"note":"洞穴壁画与塔西利岩画；阿纳姆地原住民艺术家（group）也归此簇——它在本章只以岩画作者的身份出现。"},{"id":"woodcraft","zh":"木作与复合器具","n":2,"theme":"making","x":468.0,"y":214,"w":84,"h":40,"lines":["木作与复合器","具"],"note":"独木舟与候姆皋弓：本章唯一两件以木材为主体、且需要复合工序的器物。"},{"id":"materials","zh":"材料","n":2,"theme":"making","x":560.0,"y":214,"w":84,"h":40,"lines":["材料"],"note":"黏土与绿岩。"},{"id":"periodization","zh":"分期与三时代","n":5,"theme":"time-and-agent","x":740.0,"y":214,"w":84,"h":40,"lines":["分期与三时代"],"note":"旧／中／新石器与石器时代，以及托姆森的三时代体系——分期单位与分期学说放在一起，因为它们互相定义。"},{"id":"social-form","zh":"社会形态","n":1,"theme":"time-and-agent","x":832.0,"y":214,"w":84,"h":40,"lines":["社会形态"],"note":"只有狩猎采集者一张。单卡成簇是实况：本章只给了这一个社会形态名。"},{"id":"hominin","zh":"人科演化","n":3,"theme":"time-and-agent","x":924.0,"y":214,"w":84,"h":40,"lines":["人科演化"],"note":"能人、智人、尼安德特人。"},{"id":"scholarship","zh":"学者与学科","n":5,"theme":"knowledge","x":1104.0,"y":214,"w":84,"h":40,"lines":["学者与学科"],"note":"利基、托姆森、威尔逊、芒福德与丹麦国家博物馆：本章的学科史线。"},{"id":"publications","zh":"文献","n":3,"theme":"knowledge","x":1196.0,"y":214,"w":84,"h":40,"lines":["文献"],"note":"三本专著，只有书目身份，没有内容与接受史。"},{"id":"places","zh":"遗址与地点","n":6,"theme":"space","x":1376.0,"y":214,"w":84,"h":40,"lines":["遗址与地点"],"note":"5 处遗址／区域。按「地方」成簇，不按主题拆散：它们在本章的作用是给器物与岩画定位。"}],"cards":[{"id":"acheulean","x":100.0,"y":292,"topic":"lithic-industry","theme":"making","t":"阿舍利（Acheulean）","s":"阿舍利","lines":["阿舍利"],"type":"term","sub":"industry_name","st":"source_backed","cf":"medium","cl":13,"ev":13,"deg":9,"in":5,"out":4,"comp":"C2","tags":["史前","石器","考古学文化"],"en":"Acheulean","aliases":[],"desc":"奥杜韦之后的新式石器工业，以两面加工的手斧为标志，考古学编号为 Mode 2，名称来自法国亚眠的圣阿舍利。手斧按器形分为心形、锥形与卵形，另有切肉刀、刮刀与再加工的鳞片刀。","dis":"null"},{"id":"aurignacian","x":100.0,"y":334,"topic":"lithic-industry","theme":"making","t":"奥瑞纳（Aurignacian）","s":"奥瑞纳","lines":["奥瑞纳"],"type":"term","sub":"industry_name","st":"source_backed","cf":"medium","cl":13,"ev":11,"deg":9,"in":4,"out":5,"comp":"C2","tags":["史前","石器","考古学文化"],"en":"Aurignacian","aliases":["奥瑞纳文化","奥瑞纳期"],"desc":"与 Mode 4 工具相关的考古学文化，分布于 47,000 至 41,000 年前的欧洲和西南亚，代表器物是用精制岩心打造的长火石刀与骨、鹿角制工具，由迁徙至欧洲的智人制造，得名于法国南部村庄奥瑞纳克。","dis":"null"},{"id":"jomon","x":100.0,"y":376,"topic":"lithic-industry","theme":"making","t":"绳文（Jomon）","s":"绳文","lines":["绳文"],"type":"term","sub":"industry_name","st":"source_backed","cf":"medium","cl":13,"ev":12,"deg":4,"in":2,"out":2,"comp":"C3","tags":["史前","陶器","考古学文化"],"en":"Jomon","aliases":["绳文文化","绳文时代"],"desc":"日本以绳文陶器为标志的早期文化，早期陶器样本的年代约当公元前 12000 至公元前 300 年，被普遍认为是世界上最古老的陶器之一；常见装饰为绳子按压形成的图案。","dis":"null"},{"id":"levallois","x":100.0,"y":418,"topic":"lithic-industry","theme":"making","t":"勒瓦卢瓦技术（Levallois technique）","s":"勒瓦卢瓦技术","lines":["勒瓦卢瓦技","术"],"type":"procedure","sub":"craft_technique","st":"source_backed","cf":"low","cl":9,"ev":9,"deg":4,"in":2,"out":2,"comp":"C2","tags":["史前","石器","工序","旧石器"],"en":"Levallois technique","aliases":["勒瓦卢瓦"],"desc":"一种复杂工序，源内称其为系统的方法：能把鳞片石石芯像龟甲一样通体磨光。莫斯特（Mode 3）类型即以此法制作，其使用者为穴居人。","dis":"本卡是工序，不是莫斯特（Mode 3）这一石器类型，也不是使用它的穴居人"},{"id":"mode-1-to-mode-5","x":100.0,"y":460,"topic":"lithic-industry","theme":"making","t":"Mode 1—Mode 5（五阶段体系）","s":"Mode 1—Mode 5","lines":["Mode ","1—Mo…"],"type":"term","sub":"classification","st":"source_backed","cf":"low","cl":9,"ev":18,"deg":8,"in":4,"out":4,"comp":"C2","tags":["史前","石器","技术分类"],"en":"Modes 1–5","aliases":["五阶段体系","Modes"],"desc":"以 Mode 1 至 Mode 5 五个编号依次指称石器时代工具制造技术的序列：Mode 1 是奥杜韦工具更具时代感的名称，Mode 2 是阿舍利石器，Mode 3 是莫斯特类型，Mode 4 与奥瑞纳文化相关，Mode 5 是细石器。编号的用处是把奥杜韦工具与阿舍利工具以及奥杜韦文化之后的诸文化区分开。","dis":"本卡是把石器技术按编号排序的序列，不是其中任一文化或技术；奥杜韦、阿舍利、莫斯特、奥瑞纳各另有 term 卡"},{"id":"mousterian","x":100.0,"y":502,"topic":"lithic-industry","theme":"making","t":"莫斯特（Mousterian）","s":"莫斯特","lines":["莫斯特"],"type":"term","sub":"industry_name","st":"source_backed","cf":"low","cl":10,"ev":8,"deg":9,"in":4,"out":5,"comp":"C2","tags":["史前","石器","考古学文化"],"en":"Mousterian","aliases":["莫斯特类型","Mode 3"],"desc":"由阿舍利石器演变而来的石器类型，编号 Mode 3，以勒瓦卢瓦技术的复杂工序为特征——把鳞片石石芯像龟甲一样通体磨光；该技术与穴居人有关。","dis":"null"},{"id":"oldowan","x":100.0,"y":544,"topic":"lithic-industry","theme":"making","t":"奥杜韦文化（Oldowan）","s":"奥杜韦文化","lines":["奥杜韦文化"],"type":"term","sub":"industry_name","st":"source_backed","cf":"medium","cl":13,"ev":13,"deg":8,"in":4,"out":4,"comp":"C2","tags":["史前","石器","考古学文化"],"en":"Oldowan","aliases":[],"desc":"与能人及东非直立人、直立猿人相关的石器工具制造，考古学家以坦桑尼亚的奥杜韦峡谷命名，亦称 Mode 1。它以鹅卵石或圆石为原料，用石锤击打岩心剥取鳞片石，鳞片石与岩心分别承担切割与砍砸。","dis":"null"},{"id":"sumer","x":100.0,"y":586,"topic":"lithic-industry","theme":"making","t":"苏美尔","s":"苏美尔","lines":["苏美尔"],"type":"term","sub":"industry_name","st":"unverified","cf":"low","cl":7,"ev":0,"deg":3,"in":2,"out":1,"comp":"C4","tags":["早期文明","美索不达米亚","文字","城邦"],"en":"Sumer","aliases":["苏美尔文明"],"desc":"美索不达米亚南部的早期文明，源内称其为「首个出现文字的早期文明地」；由大约 12 个城邦组成，每个城邦各有神庙。苏美尔人以众多发明闻名，其中最重要的是楔形文字；其印章、货币、轮车等也构成本章早期设计的叙述主线。","dis":"本卡是美索不达米亚南部的早期文明，不是美索不达米亚这一区域，也不是楔形文字、印章等单项发明"},{"id":"adze-bce7000","x":192.0,"y":292,"topic":"lithic-objects","theme":"making","t":"扁斧（型制）","s":"扁斧","lines":["扁斧"],"type":"work","sub":"tool","st":"source_backed","cf":"low","cl":11,"ev":10,"deg":3,"in":0,"out":3,"comp":"C1","tags":["史前","石器","木作","型制"],"en":"adze","aliases":["扁斧型制","石扁斧"],"desc":"带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头。新石器时代典型的扁斧是复合型工具：斧头由玄武岩一类磨制石器制成，斧杆为木制。中欧自中石器时代后期一直使用，早期东南亚文化中亦有使用；在定居社群中用途尤广。","dis":"本卡是扁斧这一器类的型制，不是斧，也不是图1.04 的绿岩斧"},{"id":"ch01-fig01-undated","x":192.0,"y":334,"topic":"lithic-objects","theme":"making","t":"图1.01 奥杜韦砍斫器（玛卡龚杜雷出土）","s":"图1.01 奥杜韦砍斫器","lines":["图1.01"," 奥杜韦…"],"type":"work","sub":"tool","st":"unverified","cf":"low","cl":15,"ev":9,"deg":3,"in":0,"out":3,"comp":"C2","tags":["史前","石器","奥杜韦","埃塞俄比亚"],"en":"Oldowan chopper from Melka Kunrure","aliases":["图1.01"],"desc":"图1.01 所示的一件奥杜韦文化砍斫器，出土于埃塞俄比亚的玛卡龚杜雷（Melka Kunrure）。属 Mode 1 工业：以球面石锤击打岩心，剥下薄鳞片石作刃，留下岩心作砍器。图注未给年代，尺寸与收藏地亦未载。","dis":"本卡是图1.01 所示一件砍斫器，不是奥杜韦工业，也不是「砍斫器」型制"},{"id":"ch01-fig02-bce500000","x":192.0,"y":376,"topic":"lithic-objects","theme":"making","t":"阿舍利手斧（未核）","s":"阿舍利手斧","lines":["阿舍利手斧"],"type":"work","sub":"tool","st":"unverified","cf":"low","cl":14,"ev":11,"deg":3,"in":2,"out":1,"comp":"C2","tags":["史前","石器","手斧"],"en":"未核","aliases":[],"desc":"图1.02 所示的一件阿舍利手斧，年代约在公元前 50 万年至前 30 万年之间。器身两面经对称打制，属阿舍利工业的代表器形；本卡只记录这一件可见的器物，不是「手斧」器类的总卡。","dis":"本卡指图1.02 所示一件手斧，不是「手斧」这一器类的总卡"},{"id":"ch01-fig03-bce37000","x":192.0,"y":418,"topic":"lithic-objects","theme":"making","t":"图1.03 奥瑞纳 Mode 4 长火石刀","s":"图1.03 奥瑞纳 Mode 4 长火石刀","lines":["图1.03"," 奥瑞纳…"],"type":"work","sub":"tool","st":"unverified","cf":"low","cl":15,"ev":12,"deg":4,"in":1,"out":3,"comp":"C2","tags":["史前","石器","奥瑞纳","火石"],"en":"Aurignacian Mode 4 long flint blade","aliases":["图1.03"],"desc":"图1.03 所示的一件奥瑞纳 Mode 4 工具，即用精制岩心而非粗糙鳞片石打造的长火石刀。图注年代为公元前 37,000 至前 28,000 年，正文同段作 47,000 至 41,000 年前，两说不一致。制作者为迁徙到欧洲的智人。","dis":"本卡是图1.03 所示一件长火石刀，不是奥瑞纳文化，也不是 Mode 4 器类"},{"id":"ch01-fig04-bce3500","x":192.0,"y":460,"topic":"lithic-objects","theme":"making","t":"图1.04 绿岩斧（兰代尔派克工场产品）","s":"图1.04 绿岩斧","lines":["图1.04"," 绿岩斧"],"type":"work","sub":"tool","st":"unverified","cf":"low","cl":15,"ev":11,"deg":8,"in":3,"out":5,"comp":"C1","tags":["史前","石器","新石器","绿岩","英国"],"en":"Greenstone axe from Langdale Pike","aliases":["图1.04","兰代尔斧"],"desc":"图1.04 所示的一件绿岩斧，为兰代尔派克（Langdale Pike）斧头工场产品，新石器时代，公元前 3500 至前 2100 年。绿岩属不适合做片刀的硬石，新石器时代的工具制造者改以打磨和抛光成形；原料出自英国湖区，那里是提取硬石生产抛光斧头与扁斧的诸多地区之一。","dis":"本卡是图1.04 所示一件绿岩斧，不是兰代尔派克工场，也不是扁斧型制"},{"id":"handaxe-bce1700000","x":192.0,"y":502,"topic":"lithic-objects","theme":"making","t":"手斧（型制）","s":"手斧","lines":["手斧"],"type":"work","sub":"tool","st":"source_backed","cf":"medium","cl":12,"ev":12,"deg":4,"in":1,"out":3,"comp":"C2","tags":["史前","石器","手斧","型制"],"en":"handaxe","aliases":["手斧型制","阿舍利手斧（器类）"],"desc":"阿舍利（Mode 2）工业中的砍斫器形，按心形、锥形、卵形三种形状划分；多以鹅卵石或圆石打制，亦有火石、石英等天然岩石，石头的两端经对称处理，故称两面器。用途为推测：伐取木材、切肉、刮切兽皮；另有研究者认为许多手斧具象征目的。","dis":"本卡是手斧这一器类的型制，不是任何一件手斧；图1.02 所示单件另建卡"},{"id":"plow-6000bp","x":192.0,"y":544,"topic":"lithic-objects","theme":"making","t":"犁（型制）","s":"犁","lines":["犁"],"type":"work","sub":"tool","st":"unverified","cf":"low","cl":7,"ev":0,"deg":0,"in":0,"out":0,"comp":"C8","tags":["早期文明","农耕","工具","型制"],"en":"plow","aliases":["犁具"],"desc":"奥贝德人或更早的该地区居民很可能发明的农具，源内称其对农耕的重要性相当于弓箭对狩猎；除加快播种外，还可能是第一个由动物而非人类驱动的复合工具。最早可能追溯至 6000 年前，建立在驯化牛的基础上；由套在牲口上的木质框架结构组成，拉动时框架固定的竖直木桩耕翻表层土壤。到公元前3000年，苏美尔人引进青铜刀片，大大提高了工作效率。","dis":"本卡是犁这一器物型制，不是某个犁单件"},{"id":"potters-wheel-undated","x":192.0,"y":586,"topic":"lithic-objects","theme":"making","t":"陶轮（型制）","s":"陶轮","lines":["陶轮"],"type":"work","sub":"tool","st":"unverified","cf":"low","cl":6,"ev":0,"deg":0,"in":0,"out":0,"comp":"C9","tags":["早期文明","陶器","机械","型制"],"en":"potter's wheel","aliases":["制陶轮盘"],"desc":"制陶时转动、以成形的轮盘。奥贝德人可能最早使用，用泥条盘筑制壶时以手或脚慢慢转动；一些学者将其看作第一个机械装置，因为部件可在人力驱动下转动。奥贝德与乌鲁克物质文化的主要区别在于是否引入应用变速轮原理的制陶快轮——圆形装置上紧发条以储存旋转动能，再由陶艺工人释放。","dis":"本卡是陶轮这一器物型制，不是某个陶轮单件；慢轮与快轮同属本卡，不拆成两张"},{"id":"seal-undated","x":192.0,"y":628,"topic":"lithic-objects","theme":"making","t":"印章（型制）","s":"印章","lines":["印章"],"type":"work","sub":"tool","st":"unverified","cf":"low","cl":7,"ev":0,"deg":0,"in":0,"out":0,"comp":"C10","tags":["早期文明","苏美尔","印章","所有权","型制"],"en":"seal","aliases":["图章"],"desc":"苏美尔地区可视化表达的一种，与印度河流域文明发现的相似；用来证明文件真实性、确立财产所有权。第一批印章是一面刻有设计样式的黏土图章，创制于有文字记录的早期，用于签署文件、标记容器盖子和贮藏室门廊；按压湿黏土留下反向图案，由烘烤过的砖块制成，含苏美尔统治者的标志性与象征图案。通过全体平民能辨识的图案，印章证明物件的官方性、确保其社会接纳度，是特定图像具备公众权威性的早期例子。","dis":"本卡是苏美尔印章这一器物型制，不是图2.03 所示的圆柱印章单件（另建卡）"},{"id":"sickle-18000bp","x":192.0,"y":670,"topic":"lithic-objects","theme":"making","t":"镰刀（型制）","s":"镰刀","lines":["镰刀"],"type":"work","sub":"tool","st":"source_backed","cf":"low","cl":11,"ev":10,"deg":2,"in":0,"out":2,"comp":"C1","tags":["史前","石器","农具","型制"],"en":"sickle","aliases":["镰刀型制","火石镰刀"],"desc":"用来割草或谷物的弯刀片工具，可追溯至 18,000 到 8,000 年前。第一批镰刀是复合型工具：锯齿形火石刀片插在弯曲的木头或骨头块里，使用时靠拉锯动作，不同于后来金属镰刀的扫除型收割姿势。","dis":"本卡是镰刀这一器类的型制，不是某一件出土镰刀"},{"id":"ch01-fig05-bce5000","x":284.0,"y":292,"topic":"ceramics","theme":"making","t":"图1.05 陶制炊具（绳文）","s":"图1.05 陶制炊具","lines":["图1.05"," 陶制炊具"],"type":"work","sub":"ceramics","st":"unverified","cf":"low","cl":15,"ev":12,"deg":5,"in":2,"out":3,"comp":"C3","tags":["史前","陶器","绳文","日本"],"en":"Jomon ceramic cooking vessel","aliases":["图1.05"],"desc":"图1.05 所示的一件陶制炊具，早期绳文文化时期，约公元前 5000 年。器形为直立的罐，黏土成形，常用装饰为绳子按压形成的图案；用途以做饭为主，兼及贮存。图注未给制作者、尺寸与收藏编号。","dis":"本卡是图1.05 所示一件陶制炊具，不是绳文文化，也不是陶罐型制"},{"id":"pot-bce12000","x":284.0,"y":334,"topic":"ceramics","theme":"making","t":"陶罐（型制）","s":"陶罐","lines":["陶罐"],"type":"work","sub":"ceramics","st":"source_backed","cf":"medium","cl":13,"ev":12,"deg":6,"in":2,"out":4,"comp":"C3","tags":["史前","陶器","型制"],"en":"clay pot","aliases":["陶罐型制","绳文陶罐"],"desc":"以黏土成形、直立的基本罐形为特征的装盛器皿。它不像矛、弓箭或扁斧那样是人类行动的延伸，用途在找到泥土制造技术之前就已构想好；主要用来做饭和贮存，常用装饰为绳子按压形成的图案，基本功能自发明以来几个世纪未变。","dis":"本卡是陶罐这一器类的型制，不是图1.05 所示单件"},{"id":"arnhem-land-aboriginal-artists","x":376.0,"y":292,"topic":"rock-art","theme":"making","t":"阿纳姆地原住民艺术家（Aboriginal artists of Arnhem Land）","s":"阿纳姆地原住民艺术家","lines":["阿纳姆地原","住民艺术家"],"type":"group","sub":"people","st":"source_backed","cf":"low","cl":5,"ev":5,"deg":2,"in":1,"out":1,"comp":"C6","tags":["史前","岩画","群体"],"en":"Aboriginal artists of Arnhem Land","aliases":["原住民艺术家"],"desc":"澳大利亚北部阿纳姆地的原住民艺术家群体，在本区域留下数百处岩画遗迹、上千幅图画，其中大多数是绘画。","dis":"本卡是按地域与创作身份界定的群体，不是单个艺术家，也不是阿纳姆地这一地区"},{"id":"cave-painting-bce40000","x":376.0,"y":334,"topic":"rock-art","theme":"making","t":"洞穴壁画（型制）","s":"洞穴壁画","lines":["洞穴壁画"],"type":"work","sub":"rock_art","st":"source_backed","cf":"low","cl":12,"ev":12,"deg":5,"in":2,"out":3,"comp":"C1","tags":["史前","岩画","图像","型制"],"en":"cave painting","aliases":["洞穴壁画","岩画","岩石艺术"],"desc":"在洞穴和岩石上描绘日常生活尤其狩猎的叙事性图像，被认为是人类制作的首批图像。同期岩体艺术不全是绘画，也有石刻，极少数是以塑性蜜蜡在岩面做出的浮雕。法国西南部与西班牙北部的洞窟绘画属旧石器时代晚期，约公元前 40000 至前 10000 年；题材以鸟、动物与狩猎场景为主，风格化大于写实。","dis":"本卡是洞穴壁画与岩石绘画这一型制，不是某一洞窟，也不是阿杰尔高原岩画"},{"id":"tassili-rock-art-bce2500","x":376.0,"y":376,"topic":"rock-art","theme":"making","t":"阿杰尔高原岩画","s":"阿杰尔高原岩画","lines":["阿杰尔高原","岩画"],"type":"work","sub":"rock_art","st":"source_backed","cf":"low","cl":11,"ev":10,"deg":6,"in":2,"out":4,"comp":"C1","tags":["史前","岩画","撒哈拉","畜牧"],"en":"Tassili n'Ajjer rock paintings","aliases":["阿杰尔高原绘画","撒哈拉岩画"],"desc":"撒哈拉沙漠、特别是阿杰尔高原的岩画，可追溯到公元前 2500 至前 1500 年。与拉斯科、阿尔塔米拉一样描绘人与动物，但题材是畜牧而非狩猎——因为到这时，畜牧已是北非该地区的重要活动。原文称这批绘画是欧洲旧石器时代洞穴壁画之后「这些绘画的最好的例子」。","dis":"本卡是阿杰尔高原这一批同产地、同题材的岩画，不逐幅建卡"},{"id":"dugout-canoe-bce9000","x":468.0,"y":292,"topic":"woodcraft","theme":"making","t":"独木舟","s":"独木舟","lines":["独木舟"],"type":"work","sub":"vehicle","st":"source_backed","cf":"low","cl":11,"ev":10,"deg":3,"in":1,"out":2,"comp":"C7","tags":["史前","船","运载工具"],"en":"dugout canoe","aliases":["独木舟","第一艘船"],"desc":"由空心树干制成的舟，学者们认为它是第一艘船，与 Mode 5 细石器、候姆皋弓出现于同一时期。源内只有这一句，形制、尺寸、制作工序与出土地均无。","dis":"本卡是独木舟这一器类的最早实例，不是任何一件出土独木舟"},{"id":"holmgaard-bow-bce9000","x":468.0,"y":334,"topic":"woodcraft","theme":"making","t":"候姆皋弓（Holmgaard bow）","s":"候姆皋弓","lines":["候姆皋弓"],"type":"work","sub":"weapon","st":"unverified","cf":"low","cl":14,"ev":9,"deg":4,"in":1,"out":3,"comp":"C7","tags":["史前","武器","弓","丹麦"],"en":"Holmgaard bow","aliases":["Holmgaard bow"],"desc":"来自丹麦的弓，可追溯到大约公元前 9000 年，是现存最古老完好的弓。以削制、塑形的大木条为身，配以有弹力的弯曲木条作弦；原文称它是那个时代的先进物品，今天人们仍遵循这种设计来制造弓箭。","dis":"本卡是候姆皋弓这一件，不是「弓」这一器类"},{"id":"clay","x":560.0,"y":292,"topic":"materials","theme":"making","t":"黏土（clay）","s":"黏土","lines":["黏土"],"type":"material","sub":"ceramic","st":"source_backed","cf":"low","cl":6,"ev":6,"deg":3,"in":1,"out":2,"comp":"C3","tags":["史前","材料","陶器","新石器"],"en":"clay","aliases":["泥土","陶土"],"desc":"制陶所用的材料。源内只在一处直接评价它：绳文陶罐的器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。在此之前，陶罐的用途已在找到泥土制造技术之前就被构想好了。","dis":"本卡是材料，不是陶罐这一器物（另建 work 卡），也不是制陶工艺"},{"id":"greenstone","x":560.0,"y":334,"topic":"materials","theme":"making","t":"绿岩（greenstone）","s":"绿岩","lines":["绿岩"],"type":"material","sub":"stone","st":"source_backed","cf":"low","cl":7,"ev":8,"deg":5,"in":2,"out":3,"comp":"C1","tags":["史前","材料","石料","新石器","磨制石器"],"en":"greenstone","aliases":["绿岩"],"desc":"一种不适合做片刀的石料。新石器时代，工具制造者开始对玄武岩和绿岩这类石头进行打磨和抛光；英国湖区的绿岩为兰代尔斧子的制造提供原材料，图1.04 的绿岩斧即其成品。","dis":"本卡是石料，不是产地（英国湖区、兰代尔派克工场另建 place 卡）"},{"id":"mesolithic","x":740.0,"y":292,"topic":"periodization","theme":"time-and-agent","t":"中石器时代（Mesolithic）","s":"中石器时代","lines":["中石器时代"],"type":"term","sub":"period_name","st":"source_backed","cf":"low","cl":9,"ev":8,"deg":7,"in":4,"out":3,"comp":"C1","tags":["史前","分期的单位"],"en":"Mesolithic","aliases":[],"desc":"石器时代三段中的中段，公元前 10000 年至公元前 7000 年；上承旧石器时代，下接新石器时代。源内关于该段自身的陈述很少，只在与扁斧、陶器的关系中被提及。","dis":"null"},{"id":"neolithic","x":740.0,"y":334,"topic":"periodization","theme":"time-and-agent","t":"新石器时代（Neolithic）","s":"新石器时代","lines":["新石器时代"],"type":"term","sub":"period_name","st":"source_backed","cf":"low","cl":9,"ev":8,"deg":7,"in":4,"out":3,"comp":"C1","tags":["史前","分期的单位","定居与农业"],"en":"Neolithic","aliases":[],"desc":"石器时代三段中的最后一段，公元前 7000 年至公元前 2300 年，是从狩猎采集的游牧群体转向耕作、驯养与定居社群的转换期；本书的史前史叙述以新石器时期定居生活为起点。","dis":"null"},{"id":"paleolithic","x":740.0,"y":376,"topic":"periodization","theme":"time-and-agent","t":"旧石器时代（Paleolithic）","s":"旧石器时代","lines":["旧石器时代"],"type":"term","sub":"period_name","st":"source_backed","cf":"low","cl":10,"ev":8,"deg":5,"in":3,"out":2,"comp":"C1","tags":["史前","分期的单位"],"en":"Paleolithic","aliases":[],"desc":"石器时代三段中的第一段，从 200 万年前延伸到公元前 10000 年，内部又分早期、中期和晚期；第一个工具制造者「能人」生存在其早期。","dis":"null"},{"id":"stone-age","x":740.0,"y":418,"topic":"periodization","theme":"time-and-agent","t":"石器时代（Stone Age）","s":"石器时代","lines":["石器时代"],"type":"term","sub":"period_name","st":"source_backed","cf":"low","cl":9,"ev":7,"deg":8,"in":4,"out":4,"comp":"C1","tags":["史前","分期的单位"],"en":"Stone Age","aliases":[],"desc":"以石头、青铜、铁三种原料划分的三时代体系中的第一个时代，由丹麦考古学家托姆森于 19 世纪初系统总结，内部再分为旧石器、中石器、新石器三段。","dis":"null"},{"id":"three-age-system","x":740.0,"y":460,"topic":"periodization","theme":"time-and-agent","t":"三时代体系（Three-Age System）","s":"三时代体系","lines":["三时代体系"],"type":"concept","sub":"doctrine","st":"source_backed","cf":"low","cl":8,"ev":11,"deg":4,"in":2,"out":2,"comp":"C1","tags":["史前","分期","考古学史"],"en":"Three-Age System","aliases":["三个时代"],"desc":"按石头、青铜、铁三种原材料的使用，把「能人」与人类工具制造分离成三个时期的划分系统；由丹麦考古学家托姆森于 19 世纪初系统总结，用于把不同地区、不同时代制造的史前古器物归入同一序列。石器时代内部再分旧、中、新三段，即在此框架内进行。","dis":"本卡是分期体系，不是石器时代本身（term 另建卡），也不是「史前」这一范畴"},{"id":"hunters-and-gatherers","x":832.0,"y":292,"topic":"social-form","theme":"time-and-agent","t":"狩猎者和采集者（Hunter-Gatherers）","s":"狩猎者和采集者","lines":["狩猎者和采","集者"],"type":"term","sub":"social_form_name","st":"source_backed","cf":"low","cl":9,"ev":12,"deg":2,"in":1,"out":1,"comp":"C5","tags":["史前","社会形态","生计方式"],"en":"hunter-gatherers","aliases":[],"desc":"以狩猎和采集为生、组成小社会而尚未定居的群体。源内两处用法略有差别：芒福德说这类「狩猎者和采集者组成的小社会」在石器时代定居生活开始前就已消亡；叙述新石器时代时则称其为转向耕作、驯养与定居之前的「游牧群体」。","dis":"本卡是社会形态名（泛称），不是某一具体族群，也不是物种名"},{"id":"homo-habilis","x":924.0,"y":292,"topic":"hominin","theme":"time-and-agent","t":"能人（Homo habilis）","s":"能人","lines":["能人"],"type":"taxon","sub":"species","st":"source_backed","cf":"medium","cl":6,"ev":6,"deg":4,"in":2,"out":2,"comp":"C2","tags":["史前","人科","分类单元"],"en":"Homo habilis","aliases":[],"desc":"生存在 260 万至 170 万年前旧石器时代早期的人科物种，被本书叙述为第一个工具制造者；与其及东非直立人、直立猿人相关的石器工具制造被称为奥杜韦文化。","dis":"null"},{"id":"homo-neanderthalensis","x":924.0,"y":334,"topic":"hominin","theme":"time-and-agent","t":"穴居人（Neanderthal）","s":"穴居人","lines":["穴居人"],"type":"taxon","sub":"subspecies","st":"source_backed","cf":"low","cl":6,"ev":5,"deg":4,"in":2,"out":2,"comp":"C2","tags":["史前","人科","分类单元"],"en":"Neanderthal","aliases":["尼安德特人"],"desc":"被本书称为现代人或智人一个亚种群的古人类，最初出现于 60 万至 35 万年前，与智人共存 10 余万年，至约 3 万年前消失；与莫斯特（Mode 3）类型及勒瓦卢瓦技术相关。","dis":"null"},{"id":"homo-sapiens","x":924.0,"y":376,"topic":"hominin","theme":"time-and-agent","t":"智人（Homo sapiens）","s":"智人","lines":["智人"],"type":"taxon","sub":"species","st":"source_backed","cf":"low","cl":5,"ev":5,"deg":6,"in":4,"out":2,"comp":"C2","tags":["史前","人科","分类单元"],"en":"Homo sapiens","aliases":["现代人"],"desc":"由人类祖先经石器时代诸阶段进化而来的物种，起源于约 20 万年前，学会创造和制作工具，制造了奥瑞纳与细石器工具、项链与象牙珠，并自非洲扩散至世界各地。","dis":"null"},{"id":"daniel-wilson","x":1104.0,"y":292,"topic":"scholarship","theme":"knowledge","t":"丹尼尔·威尔逊（Daniel Wilson）","s":"丹尼尔·威尔逊","lines":["丹尼尔·威","尔逊"],"type":"person","sub":"scholar","st":"source_backed","cf":"low","cl":8,"ev":8,"deg":2,"in":1,"out":1,"comp":"C1","tags":["史前","考古学家","史前一词"],"en":"Daniel Wilson","aliases":["威尔逊"],"desc":"考古学家，以三时代系统为依据，在丹麦国家博物馆模仿托姆森的古器排列方式，并于 1851 年发表专著，向以英语为母语的公众介绍「史前」一词。","dis":"本卡是考古学家丹尼尔·威尔逊个人，不是三时代体系，也不是他 1851 年的那本专著（源内无题名，未建 publication 卡）"},{"id":"leakey","x":1104.0,"y":334,"topic":"scholarship","theme":"knowledge","t":"路易斯·利基（Louis Leakey）","s":"路易斯·利基","lines":["路易斯·利","基"],"type":"person","sub":"scholar","st":"source_backed","cf":"low","cl":7,"ev":7,"deg":6,"in":3,"out":3,"comp":"C2","tags":["史前","考古学家","奥杜韦"],"en":"Louis Leakey","aliases":[],"desc":"考古学家，20 世纪 30 年代在坦桑尼亚的奥杜韦峡谷发现第一批奥杜韦类型的石器工具。","dis":"本卡是考古学家路易斯·利基个人，不含其家族其他成员、研究团队与后继发掘"},{"id":"mumford","x":1104.0,"y":376,"topic":"scholarship","theme":"knowledge","t":"刘易斯·芒福德（Lewis Mumford）","s":"刘易斯·芒福德","lines":["刘易斯·芒","福德"],"type":"person","sub":"theorist","st":"source_backed","cf":"low","cl":3,"ev":3,"deg":4,"in":2,"out":2,"comp":"C5","tags":["史前","理论家","文化与文明"],"en":"Lewis Mumford","aliases":["芒福德"],"desc":"在《人类进化过程》一书中把早期文明相关的活动视作文明的表现，并把文化定义为与组织化生活方式的分离。","dis":"本卡是刘易斯·芒福德个人，不是《人类进化过程》这本书（另建 publication 卡）"},{"id":"national-museum-of-denmark","x":1104.0,"y":418,"topic":"scholarship","theme":"knowledge","t":"丹麦国家博物馆（National Museum of Denmark）","s":"丹麦国家博物馆","lines":["丹麦国家博","物馆"],"type":"institution","sub":"museum","st":"source_backed","cf":"low","cl":3,"ev":3,"deg":4,"in":2,"out":2,"comp":"C1","tags":["史前","博物馆","丹麦","考古学史"],"en":"National Museum of Denmark","aliases":[],"desc":"丹麦的博物馆。本章只有一句提及：威尔逊以三时代系统为依据，在此模仿托姆森的古器排列方式。同句还说他于 1851 年发表专著，向以英语为母语的大众介绍「史前」一词。成立年、馆址城市、藏品范围与职能，原文均未交代。","dis":"本卡是机构，不是其馆舍建筑，也不是托姆森的古器排列方式或三时代体系本身"},{"id":"thomsen","x":1104.0,"y":460,"topic":"scholarship","theme":"knowledge","t":"克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）","s":"克里斯蒂安斯泰恩森·托姆森","lines":["克里斯蒂安","斯泰恩森…"],"type":"person","sub":"scholar","st":"source_backed","cf":"medium","cl":9,"ev":9,"deg":4,"in":2,"out":2,"comp":"C1","tags":["史前","考古学家","三时代体系"],"en":"Jurgensen Thomsen","aliases":["托姆森"],"desc":"丹麦考古学家，19 世纪初系统总结了石器、青铜、铁三个时代，目的是为不同地区、不同时代制造的史前古器物建立一套分类体系。","dis":"本卡是丹麦考古学家托姆森个人，不是三时代体系本身（另建 concept 卡）"},{"id":"transformations-of-man","x":1196.0,"y":292,"topic":"publications","theme":"knowledge","t":"《人类进化过程》（The Transformations of Man）","s":"《人类进化过程》","lines":["《人类进化","过程》"],"type":"publication","sub":"monograph","st":"source_backed","cf":"low","cl":3,"ev":3,"deg":2,"in":1,"out":1,"comp":"C5","tags":["史前","专著","文化与文明"],"en":"The Transformations of Man","aliases":["人类进化过程"],"desc":"刘易斯·芒福德的专著。本章转述它的一处区分：把早期文明相关的活动视作文明的表现，把文化定义为与组织化生活方式的分离。","dis":"本卡是芒福德的这本书，不是芒福德本人（另建 person 卡）"},{"id":"world-history-a-new-perspective","x":1196.0,"y":334,"topic":"publications","theme":"knowledge","t":"《世界历史：新观点》（World History: A New Perspective）","s":"《世界历史：新观点》","lines":["《世界历史","：新观点》"],"type":"publication","sub":"monograph","st":"source_backed","cf":"low","cl":2,"ev":2,"deg":0,"in":0,"out":0,"comp":"C11","tags":["史前","专著","世界史叙事"],"en":"World History: A New Perspective","aliases":["世界历史：新观点"],"desc":"克莱夫·庞廷的专著，本章把它列为「世界历史叙事的一个范例」，并说明借鉴了它的叙事框架。","dis":"本卡是庞廷的这一本，与罗伯茨的《世界历史》是两本书，不合并"},{"id":"world-history-roberts","x":1196.0,"y":376,"topic":"publications","theme":"knowledge","t":"《世界历史》（History of the World）","s":"《世界历史》","lines":["《世界历史","》"],"type":"publication","sub":"monograph","st":"source_backed","cf":"low","cl":2,"ev":2,"deg":0,"in":0,"out":0,"comp":"C12","tags":["史前","专著","世界史叙事"],"en":"History of the World","aliases":["世界历史"],"desc":"J. M. 罗伯茨的专著，本章把它与庞廷的那本并列，作为所借鉴的世界历史叙事范例。","dis":"本卡是罗伯茨的这一本，与庞廷的《世界历史：新观点》是两本书，不合并"},{"id":"arnhem-land","x":1376.0,"y":292,"topic":"places","theme":"space","t":"阿纳姆地（Arnhem Land）","s":"阿纳姆地","lines":["阿纳姆地"],"type":"place","sub":"region","st":"source_backed","cf":"low","cl":5,"ev":5,"deg":2,"in":1,"out":1,"comp":"C6","tags":["史前","澳大利亚","区域","岩画"],"en":"Arnhem Land","aliases":["阿纳姆地"],"desc":"澳大利亚北部的一处区域，岩石艺术尤其丰富。原住民艺术家在此创造了数百处遗迹，包含上千幅图画，其中大多数是绘画。","dis":"本卡是澳大利亚北部的区域，不是其中某一处具体遗址或某幅岩画"},{"id":"english-lake-district","x":1376.0,"y":334,"topic":"places","theme":"space","t":"英国湖区（English Lake District）","s":"英国湖区","lines":["英国湖区"],"type":"place","sub":"region","st":"source_backed","cf":"low","cl":5,"ev":5,"deg":6,"in":3,"out":3,"comp":"C1","tags":["史前","新石器","英国","区域","硬石开采"],"en":"Lake District","aliases":["湖区"],"desc":"英国的一处区域，新石器时代是提取硬石以生产抛光斧头和扁斧的诸多地区之一。区内的绿岩为兰代尔斧子制造提供原材料。","dis":"本卡是英国的区域，不是其境内的兰代尔派克斧头工场"},{"id":"langdale-pike-axe-factory","x":1376.0,"y":376,"topic":"places","theme":"space","t":"兰代尔派克斧头工场（Langdale Pike）","s":"兰代尔派克斧头工场","lines":["兰代尔派克","斧头工场"],"type":"place","sub":"site","st":"source_backed","cf":"low","cl":5,"ev":6,"deg":4,"in":2,"out":2,"comp":"C1","tags":["史前","新石器","英国","生产点","石器"],"en":"Langdale Pike axe factory","aliases":["兰代尔派克","兰代尔斧头工场"],"desc":"英国湖区境内的一处斧头生产点，新石器时代以绿岩制造斧子，图1.04 的绿岩斧即其产品。源内给出的年代范围为公元前 3500 至公元前 2100 年，只系于该图注。","dis":"本卡是生产点，不是所在的英国湖区（区域另建卡），也不是其产品绿岩斧"},{"id":"lascaux","x":1376.0,"y":418,"topic":"places","theme":"space","t":"拉斯科洞窟（Lascaux）","s":"拉斯科洞窟","lines":["拉斯科洞窟"],"type":"place","sub":"site","st":"source_backed","cf":"low","cl":5,"ev":5,"deg":4,"in":2,"out":2,"comp":"C1","tags":["史前","旧石器","法国","洞窟","岩画"],"en":"Lascaux","aliases":["拉斯科"],"desc":"法国西南部的一处洞窟，与佩什摩尔、哥姆洞穴以及西班牙北部的阿尔塔米拉、卡斯蒂约并列，是受到最多关注的首批岩画发现地之一。洞内壁画属旧石器时代晚期，约公元前 40000 至公元前 10000 年。","dis":"本卡是洞窟这一空间实体，不是洞内壁画（另建 work/rock_art 卡）"},{"id":"mesopotamia","x":1376.0,"y":460,"topic":"places","theme":"space","t":"美索不达米亚","s":"美索不达米亚","lines":["美索不达米","亚"],"type":"place","sub":"region","st":"unverified","cf":"low","cl":5,"ev":0,"deg":2,"in":1,"out":1,"comp":"C4","tags":["早期文明","两河流域","区域"],"en":"Mesopotamia","aliases":["两河流域"],"desc":"位于底格里斯河和幼发拉底河附近、即现今叙利亚和土耳其一部分以及伊拉克大部分地区的区域；源内将「文明」概念下的生活方式首次出现的地区归于此地。黏土资源非常丰富，而石头、木材、金属则较为稀缺。","dis":"本卡是底格里斯河与幼发拉底河之间的区域，不是其中任一文明（苏美尔、奥贝德等另建 term 卡），也不是任一城邦"},{"id":"olduvai-gorge","x":1376.0,"y":502,"topic":"places","theme":"space","t":"奥杜韦峡谷（Olduvai Gorge）","s":"奥杜韦峡谷","lines":["奥杜韦峡谷"],"type":"place","sub":"site","st":"source_backed","cf":"low","cl":5,"ev":6,"deg":4,"in":2,"out":2,"comp":"C2","tags":["史前","东非","遗址","考古学"],"en":"Olduvai Gorge","aliases":["奥杜韦"],"desc":"坦桑尼亚境内的一处峡谷，奥杜韦文化因之得名。20 世纪 30 年代，考古学家路易斯·利基在此发现第一批奥杜韦类型的工具，这批样品至今仍是现存最早可辨识的工具。","dis":"本卡是坦桑尼亚的峡谷遗址，不是「奥杜韦文化」这一石器工业名"},{"id":"cuneiform","x":72.9,"y":766,"topic":null,"theme":null,"un":true,"doc_id":"ch02","why":"没有 Topic 规则的（类型／子类／标签）组合命中","wide":true,"t":"楔形文字","s":"楔形文字","lines":["楔形文字"],"type":"term","sub":"technical_term","st":"unverified","cf":"low","cl":9,"ev":0,"deg":1,"in":0,"out":1,"comp":"C4","tags":["早期文明","文字","苏美尔","楔形文字"],"en":"cuneiform","aliases":[],"desc":"苏美尔人最重要的发明，学者认为是最早有记载的文字，可追溯到公元前3000年前。名称源于拉丁词语「楔形的」（wedge-shaped），参考箭头外形；发源于每个单字形似实物的象形文字系统，后逐渐抽象化、数量缩减近三分之二，愈发音韵化。记录员用芦苇笔在湿黏土上刻写，晒干或烤干；泥板文书主要用于商业与行政事务，也用于学校练习、书信与宗教宣讲。","dis":"本卡是苏美尔的楔形文字这一书写系统，不是承载它的泥板，也不是埃及象形文字"}],"blanks":[{"id":"places/aurignac","ku":"units/places/aurignac","t":"奥瑞纳克村","s":"奥瑞纳克村","lines":["奥瑞纳克村"],"x":60.0,"y":870,"froms":["aurignacian"]},{"id":"places/denmark","ku":"units/places/denmark","t":"丹麦","s":"丹麦","lines":["丹麦"],"x":173.0,"y":870,"froms":["holmgaard-bow-bce9000"]},{"id":"places/melka-kunrure","ku":"units/places/melka-kunrure","t":"玛卡龚杜雷","s":"玛卡龚杜雷","lines":["玛卡龚杜雷"],"x":286.0,"y":870,"froms":["ch01-fig01-undated"]},{"id":"places/saint-acheul","ku":"units/places/saint-acheul","t":"圣阿舍利","s":"圣阿舍利","lines":["圣阿舍利"],"x":399.0,"y":870,"froms":["acheulean"]},{"id":"places/tassili-n-ajjer","ku":"units/places/tassili-n-ajjer","t":"阿杰尔高原","s":"阿杰尔高原","lines":["阿杰尔高原"],"x":512.0,"y":870,"froms":["tassili-rock-art-bce2500"]},{"id":"procedures/bifacial-flaking","ku":"units/procedures/bifacial-flaking","t":"两面对称打制","s":"两面对称打制","lines":["两面对称打制"],"x":625.0,"y":870,"froms":["handaxe-bce1700000"]},{"id":"procedures/composite-hafting","ku":"units/procedures/composite-hafting","t":"复合工具装柄","s":"复合工具装柄","lines":["复合工具装柄"],"x":738.0,"y":870,"froms":["sickle-18000bp"]},{"id":"procedures/grinding-polishing","ku":"units/procedures/grinding-polishing","t":"石器的打磨与抛光","s":"石器的打磨与抛光","lines":["石器的打磨与","抛光"],"x":851.0,"y":870,"froms":["adze-bce7000","ch01-fig04-bce3500","english-lake-district","greenstone","neolithic"]},{"id":"procedures/mode5-microlith","ku":"units/procedures/mode5-microlith","t":"Mode 5 细石器工艺","s":"Mode 5 细石器工艺","lines":["Mode 5"," 细石器工艺"],"x":964.0,"y":870,"froms":["dugout-canoe-bce9000"]},{"id":"procedures/pottery","ku":"units/procedures/pottery","t":"陶器制作","s":"陶器制作","lines":["陶器制作"],"x":1077.0,"y":870,"froms":["ch01-fig05-bce5000","clay","jomon","pot-bce12000"]},{"id":"procedures/prepared-core","ku":"units/procedures/prepared-core","t":"精制岩心打片","s":"精制岩心打片","lines":["精制岩心打片"],"x":1190.0,"y":870,"froms":["ch01-fig03-bce37000"]},{"id":"procedures/wood-shaping","ku":"units/procedures/wood-shaping","t":"木材削制与塑形","s":"木材削制与塑形","lines":["木材削制与塑","形"],"x":1303.0,"y":870,"froms":["holmgaard-bow-bce9000"]},{"id":"terms/rock-art","ku":"units/terms/rock-art","t":"文献综述所述岩画传统","s":"文献综述所述岩画传统","lines":["文献综述所述","岩画传统"],"x":1416.0,"y":870,"froms":["tassili-rock-art-bce2500"]}],"edges":[{"s":"oldowan","t":"acheulean","p":"predecessor_of","k":"rel","br":false},{"s":"oldowan","t":"olduvai-gorge","p":"named_after","k":"rel","br":false},{"s":"oldowan","t":"leakey","p":"discovered_by","k":"rel","br":false},{"s":"oldowan","t":"mode-1-to-mode-5","p":"part_of","k":"rel","br":false},{"s":"acheulean","t":"blank:places/saint-acheul","p":"named_after","k":"blank"},{"s":"acheulean","t":"mousterian","p":"predecessor_of","k":"rel","br":false},{"s":"acheulean","t":"mode-1-to-mode-5","p":"part_of","k":"rel","br":false},{"s":"acheulean","t":"ch01-fig02-bce500000","p":"exemplified_by","k":"rel","br":false},{"s":"ch01-fig02-bce500000","t":"acheulean","p":"instantiates","k":"rel","br":false},{"s":"homo-habilis","t":"homo-sapiens","p":"predecessor_of","k":"rel","br":false},{"s":"homo-habilis","t":"leakey","p":"associated_person","k":"rel","br":false},{"s":"homo-sapiens","t":"homo-habilis","p":"successor_of","k":"rel","br":false},{"s":"homo-sapiens","t":"aurignacian","p":"creator_of","k":"rel","br":false},{"s":"homo-neanderthalensis","t":"homo-sapiens","p":"part_of","k":"rel","br":false},{"s":"homo-neanderthalensis","t":"levallois","p":"uses_procedure","k":"rel","br":false},{"s":"aurignacian","t":"homo-sapiens","p":"created_by","k":"rel","br":false},{"s":"aurignacian","t":"mousterian","p":"successor_of","k":"rel","br":false},{"s":"aurignacian","t":"mode-1-to-mode-5","p":"part_of","k":"rel","br":false},{"s":"aurignacian","t":"blank:places/aurignac","p":"named_after","k":"blank"},{"s":"aurignacian","t":"ch01-fig03-bce37000","p":"exemplified_by","k":"rel","br":false},{"s":"mousterian","t":"acheulean","p":"successor_of","k":"rel","br":false},{"s":"mousterian","t":"aurignacian","p":"predecessor_of","k":"rel","br":false},{"s":"mousterian","t":"mode-1-to-mode-5","p":"part_of","k":"rel","br":false},{"s":"mousterian","t":"levallois","p":"uses_procedure","k":"rel","br":false},{"s":"mousterian","t":"homo-neanderthalensis","p":"created_by","k":"rel","br":false},{"s":"jomon","t":"ch01-fig05-bce5000","p":"exemplified_by","k":"rel","br":false},{"s":"jomon","t":"blank:procedures/pottery","p":"uses_procedure","k":"blank"},{"s":"stone-age","t":"paleolithic","p":"includes_unit","k":"rel","br":false},{"s":"stone-age","t":"mesolithic","p":"includes_unit","k":"rel","br":false},{"s":"stone-age","t":"neolithic","p":"includes_unit","k":"rel","br":false},{"s":"stone-age","t":"three-age-system","p":"part_of","k":"rel","br":false},{"s":"paleolithic","t":"stone-age","p":"part_of","k":"rel","br":false},{"s":"paleolithic","t":"mesolithic","p":"predecessor_of","k":"rel","br":false},{"s":"mesolithic","t":"stone-age","p":"part_of","k":"rel","br":false},{"s":"mesolithic","t":"paleolithic","p":"successor_of","k":"rel","br":false},{"s":"mesolithic","t":"neolithic","p":"predecessor_of","k":"rel","br":false},{"s":"neolithic","t":"stone-age","p":"part_of","k":"rel","br":false},{"s":"neolithic","t":"mesolithic","p":"successor_of","k":"rel","br":false},{"s":"neolithic","t":"blank:procedures/grinding-polishing","p":"uses_procedure","k":"blank"},{"s":"handaxe-bce1700000","t":"acheulean","p":"part_of","k":"rel","br":false},{"s":"handaxe-bce1700000","t":"ch01-fig02-bce500000","p":"exemplified_by","k":"rel","br":false},{"s":"handaxe-bce1700000","t":"blank:procedures/bifacial-flaking","p":"uses_procedure","k":"blank"},{"s":"ch01-fig01-undated","t":"oldowan","p":"instantiates","k":"rel","br":false},{"s":"ch01-fig01-undated","t":"blank:places/melka-kunrure","p":"located_at","k":"blank"},{"s":"ch01-fig01-undated","t":"handaxe-bce1700000","p":"variant_of","k":"rel","br":false},{"s":"ch01-fig03-bce37000","t":"aurignacian","p":"instantiates","k":"rel","br":false},{"s":"ch01-fig03-bce37000","t":"homo-sapiens","p":"created_by","k":"rel","br":false},{"s":"ch01-fig03-bce37000","t":"blank:procedures/prepared-core","p":"uses_procedure","k":"blank"},{"s":"ch01-fig04-bce3500","t":"langdale-pike-axe-factory","p":"produced_at","k":"rel","br":false},{"s":"ch01-fig04-bce3500","t":"english-lake-district","p":"located_at","k":"rel","br":false},{"s":"ch01-fig04-bce3500","t":"greenstone","p":"derived_from","k":"rel","br":false},{"s":"ch01-fig04-bce3500","t":"blank:procedures/grinding-polishing","p":"uses_procedure","k":"blank"},{"s":"ch01-fig04-bce3500","t":"neolithic","p":"instantiates","k":"rel","br":false},{"s":"ch01-fig05-bce5000","t":"jomon","p":"instantiates","k":"rel","br":false},{"s":"ch01-fig05-bce5000","t":"pot-bce12000","p":"variant_of","k":"rel","br":false},{"s":"ch01-fig05-bce5000","t":"blank:procedures/pottery","p":"uses_procedure","k":"blank"},{"s":"pot-bce12000","t":"ch01-fig05-bce5000","p":"exemplified_by","k":"rel","br":false},{"s":"pot-bce12000","t":"jomon","p":"part_of","k":"rel","br":false},{"s":"pot-bce12000","t":"clay","p":"derived_from","k":"rel","br":false},{"s":"pot-bce12000","t":"blank:procedures/pottery","p":"uses_procedure","k":"blank"},{"s":"dugout-canoe-bce9000","t":"blank:procedures/mode5-microlith","p":"uses_procedure","k":"blank"},{"s":"dugout-canoe-bce9000","t":"holmgaard-bow-bce9000","p":"associated_work","k":"rel","br":false},{"s":"holmgaard-bow-bce9000","t":"blank:places/denmark","p":"located_at","k":"blank"},{"s":"holmgaard-bow-bce9000","t":"dugout-canoe-bce9000","p":"associated_work","k":"rel","br":false},{"s":"holmgaard-bow-bce9000","t":"blank:procedures/wood-shaping","p":"uses_procedure","k":"blank"},{"s":"sickle-18000bp","t":"neolithic","p":"part_of","k":"rel","br":true},{"s":"sickle-18000bp","t":"blank:procedures/composite-hafting","p":"uses_procedure","k":"blank"},{"s":"adze-bce7000","t":"blank:procedures/grinding-polishing","p":"uses_procedure","k":"blank"},{"s":"adze-bce7000","t":"mesolithic","p":"part_of","k":"rel","br":false},{"s":"adze-bce7000","t":"ch01-fig04-bce3500","p":"variant_of","k":"rel","br":false},{"s":"cave-painting-bce40000","t":"lascaux","p":"located_at","k":"rel","br":false},{"s":"cave-painting-bce40000","t":"tassili-rock-art-bce2500","p":"associated_work","k":"rel","br":false},{"s":"cave-painting-bce40000","t":"paleolithic","p":"part_of","k":"rel","br":true},{"s":"tassili-rock-art-bce2500","t":"blank:places/tassili-n-ajjer","p":"located_at","k":"blank"},{"s":"tassili-rock-art-bce2500","t":"cave-painting-bce40000","p":"associated_work","k":"rel","br":false},{"s":"tassili-rock-art-bce2500","t":"lascaux","p":"associated_work","k":"rel","br":false},{"s":"tassili-rock-art-bce2500","t":"blank:terms/rock-art","p":"part_of","k":"blank"},{"s":"olduvai-gorge","t":"oldowan","p":"name_source_of","k":"rel","br":false},{"s":"olduvai-gorge","t":"leakey","p":"excavation_site_of","k":"rel","br":false},{"s":"english-lake-district","t":"greenstone","p":"source_of","k":"rel","br":false},{"s":"english-lake-district","t":"langdale-pike-axe-factory","p":"contains","k":"rel","br":false},{"s":"english-lake-district","t":"blank:procedures/grinding-polishing","p":"location_of","k":"blank"},{"s":"langdale-pike-axe-factory","t":"english-lake-district","p":"part_of","k":"rel","br":false},{"s":"langdale-pike-axe-factory","t":"ch01-fig04-bce3500","p":"production_site_of","k":"rel","br":false},{"s":"lascaux","t":"cave-painting-bce40000","p":"location_of","k":"rel","br":false},{"s":"lascaux","t":"tassili-rock-art-bce2500","p":"associated_work","k":"rel","br":false},{"s":"arnhem-land","t":"arnhem-land-aboriginal-artists","p":"location_of","k":"rel","br":false},{"s":"clay","t":"pot-bce12000","p":"source_of","k":"rel","br":false},{"s":"clay","t":"blank:procedures/pottery","p":"uses_procedure","k":"blank"},{"s":"greenstone","t":"english-lake-district","p":"derived_from","k":"rel","br":false},{"s":"greenstone","t":"blank:procedures/grinding-polishing","p":"uses_procedure","k":"blank"},{"s":"greenstone","t":"ch01-fig04-bce3500","p":"source_of","k":"rel","br":false},{"s":"levallois","t":"mousterian","p":"procedure_used_by","k":"rel","br":false},{"s":"levallois","t":"homo-neanderthalensis","p":"procedure_used_by","k":"rel","br":false},{"s":"mode-1-to-mode-5","t":"oldowan","p":"includes_unit","k":"rel","br":false},{"s":"mode-1-to-mode-5","t":"acheulean","p":"includes_unit","k":"rel","br":false},{"s":"mode-1-to-mode-5","t":"mousterian","p":"includes_unit","k":"rel","br":false},{"s":"mode-1-to-mode-5","t":"aurignacian","p":"includes_unit","k":"rel","br":false},{"s":"three-age-system","t":"stone-age","p":"contains","k":"rel","br":false},{"s":"three-age-system","t":"thomsen","p":"introduced_by","k":"rel","br":false},{"s":"national-museum-of-denmark","t":"daniel-wilson","p":"associated_person","k":"rel","br":false},{"s":"national-museum-of-denmark","t":"thomsen","p":"associated_person","k":"rel","br":false},{"s":"hunters-and-gatherers","t":"mumford","p":"associated_person","k":"rel","br":false},{"s":"leakey","t":"oldowan","p":"discoverer_of","k":"rel","br":false},{"s":"leakey","t":"olduvai-gorge","p":"excavated_at","k":"rel","br":false},{"s":"leakey","t":"homo-habilis","p":"associated_person","k":"rel","br":false},{"s":"thomsen","t":"three-age-system","p":"introducer_of","k":"rel","br":false},{"s":"thomsen","t":"national-museum-of-denmark","p":"associated_institution","k":"rel","br":false},{"s":"daniel-wilson","t":"national-museum-of-denmark","p":"associated_institution","k":"rel","br":false},{"s":"mumford","t":"transformations-of-man","p":"author_of","k":"rel","br":false},{"s":"mumford","t":"hunters-and-gatherers","p":"associated_person","k":"rel","br":false},{"s":"arnhem-land-aboriginal-artists","t":"arnhem-land","p":"located_at","k":"rel","br":false},{"s":"transformations-of-man","t":"mumford","p":"authored_by","k":"rel","br":false},{"s":"mesopotamia","t":"sumer","p":"location_of","k":"rel","br":false},{"s":"sumer","t":"mesopotamia","p":"located_at","k":"rel","br":false},{"s":"cuneiform","t":"sumer","p":"located_at","k":"rel","br":true}],"struct":[{"s":"domain","t":"theme:making"},{"s":"theme:making","t":"topic:lithic-industry"},{"s":"theme:making","t":"topic:lithic-objects"},{"s":"theme:making","t":"topic:ceramics"},{"s":"theme:making","t":"topic:rock-art"},{"s":"theme:making","t":"topic:woodcraft"},{"s":"theme:making","t":"topic:materials"},{"s":"domain","t":"theme:time-and-agent"},{"s":"theme:time-and-agent","t":"topic:periodization"},{"s":"theme:time-and-agent","t":"topic:social-form"},{"s":"theme:time-and-agent","t":"topic:hominin"},{"s":"domain","t":"theme:knowledge"},{"s":"theme:knowledge","t":"topic:scholarship"},{"s":"theme:knowledge","t":"topic:publications"},{"s":"domain","t":"theme:space"},{"s":"theme:space","t":"topic:places"},{"s":"topic:lithic-industry","t":"acheulean"},{"s":"topic:lithic-industry","t":"aurignacian"},{"s":"topic:lithic-industry","t":"jomon"},{"s":"topic:lithic-industry","t":"levallois"},{"s":"topic:lithic-industry","t":"mode-1-to-mode-5"},{"s":"topic:lithic-industry","t":"mousterian"},{"s":"topic:lithic-industry","t":"oldowan"},{"s":"topic:lithic-industry","t":"sumer"},{"s":"topic:lithic-objects","t":"adze-bce7000"},{"s":"topic:lithic-objects","t":"ch01-fig01-undated"},{"s":"topic:lithic-objects","t":"ch01-fig02-bce500000"},{"s":"topic:lithic-objects","t":"ch01-fig03-bce37000"},{"s":"topic:lithic-objects","t":"ch01-fig04-bce3500"},{"s":"topic:lithic-objects","t":"handaxe-bce1700000"},{"s":"topic:lithic-objects","t":"plow-6000bp"},{"s":"topic:lithic-objects","t":"potters-wheel-undated"},{"s":"topic:lithic-objects","t":"seal-undated"},{"s":"topic:lithic-objects","t":"sickle-18000bp"},{"s":"topic:ceramics","t":"ch01-fig05-bce5000"},{"s":"topic:ceramics","t":"pot-bce12000"},{"s":"topic:rock-art","t":"arnhem-land-aboriginal-artists"},{"s":"topic:rock-art","t":"cave-painting-bce40000"},{"s":"topic:rock-art","t":"tassili-rock-art-bce2500"},{"s":"topic:woodcraft","t":"dugout-canoe-bce9000"},{"s":"topic:woodcraft","t":"holmgaard-bow-bce9000"},{"s":"topic:materials","t":"clay"},{"s":"topic:materials","t":"greenstone"},{"s":"topic:periodization","t":"mesolithic"},{"s":"topic:periodization","t":"neolithic"},{"s":"topic:periodization","t":"paleolithic"},{"s":"topic:periodization","t":"stone-age"},{"s":"topic:periodization","t":"three-age-system"},{"s":"topic:social-form","t":"hunters-and-gatherers"},{"s":"topic:hominin","t":"homo-habilis"},{"s":"topic:hominin","t":"homo-neanderthalensis"},{"s":"topic:hominin","t":"homo-sapiens"},{"s":"topic:scholarship","t":"daniel-wilson"},{"s":"topic:scholarship","t":"leakey"},{"s":"topic:scholarship","t":"mumford"},{"s":"topic:scholarship","t":"national-museum-of-denmark"},{"s":"topic:scholarship","t":"thomsen"},{"s":"topic:publications","t":"transformations-of-man"},{"s":"topic:publications","t":"world-history-a-new-perspective"},{"s":"topic:publications","t":"world-history-roberts"},{"s":"topic:places","t":"arnhem-land"},{"s":"topic:places","t":"english-lake-district"},{"s":"topic:places","t":"langdale-pike-axe-factory"},{"s":"topic:places","t":"lascaux"},{"s":"topic:places","t":"mesopotamia"},{"s":"topic:places","t":"olduvai-gorge"}],"types":{"person":"人物","institution":"机构","work":"作品","publication":"出版物","archive":"档案","term":"术语","concept":"观念","movement":"流派","material":"材料","procedure":"工艺","event":"事件","place":"地点","taxon":"分类群","group":"人群"},"un":{"n":1,"y":766},"chapters":[{"id":"ch01","zh":"第1章 史前时代","declared":true,"n":45,"docs":["ch01"]},{"id":"ch02","zh":"第2章 早期文明","declared":true,"n":6,"docs":["ch02"]}],"type_filter":[["work",16],["term",13],["place",6],["person",4],["publication",3],["taxon",3],["material",2],["concept",1],["group",1],["institution",1],["procedure",1]],"predicates":[["part_of",15],["includes_unit",7],["associated_person",6],["associated_work",6],["predecessor_of",6],["exemplified_by",5],["instantiates",5],["located_at",5],["successor_of",5],["created_by",3],["derived_from",3],["location_of",3],["source_of",3],["variant_of",3],["associated_institution",2],["contains",2],["procedure_used_by",2],["uses_procedure",2],["author_of",1],["authored_by",1],["creator_of",1],["discovered_by",1],["discoverer_of",1],["excavated_at",1],["excavation_site_of",1],["introduced_by",1],["introducer_of",1],["name_source_of",1],["named_after",1],["produced_at",1],["production_site_of",1]],"size":{"w":1476,"h":930},"meta":{"title":"知识图谱 · 设计史 · 第1章 史前时代、第2章 早期文明","sub":"50 个知识元（另有 1 个未挂载） · 12 个研究主题 · 4 个主题层 · 96 条正式关系 · 12 个连通块 · 13 个对端未建","bridges":["sickle-18000bp —part_of→ neolithic","cave-painting-bce40000 —part_of→ paleolithic","cuneiform —located_at→ sumer"],"pairing":{"missing":15,"no_inverse":17,"paired":48,"paired_synonym":16,"target_unbuilt":20}}};
+const SVG = document.getElementById('canvas'), VP = document.getElementById('vp');
+const NS = 'http://www.w3.org/2000/svg';
+const el = (t, a, p) => { const n = document.createElementNS(NS, t);
+  for (const k in (a || {})) n.setAttribute(k, a[k]); if (p) p.appendChild(n); return n; };
+const box = (n, g) => {
+  const r = el('rect', {x: n.x - n.w / 2, y: n.y - n.h / 2, width: n.w, height: n.h, rx: n.h / 2.6, class: 'box'}, g);
+  r.dataset.node = 1; return r;
+};
+const texts = (n, g, root) => {
+  const ls = n.lines || [n.zh];
+  const y0 = n.y - (ls.length - 1) * 6.2 + 4;
+  ls.forEach((s, i) => el('text', {x: n.x, y: y0 + i * 12.4, 'text-anchor': 'middle'}, g).textContent = s);
+};
+
+const pos = {};                       // id -> {x,y}
+const byId = {};
+const E = {struct: [], rel: [], blank: []};
+
+function draw() {
+  const gS = document.getElementById('g-struct'),
+        gR = document.getElementById('g-rel'),
+        gB = document.getElementById('g-blank'),
+        gN = document.getElementById('g-nodes');
+
+  // 领域
+  D.domain.lines = [D.domain.zh];
+  pos.domain = D.domain;
+  const gd = el('g', {class: 'node dom', 'data-id': 'domain', transform: ''}, gN);
+  box(D.domain, gd); texts(D.domain, gd); byId.domain = {kind: 'domain', d: D.domain};
+
+  // 主题
+  D.themes.forEach(t => {
+    t.lines = [t.zh]; pos['theme:' + t.id] = t;
+    const g = el('g', {class: 'node th', 'data-id': 'theme:' + t.id}, gN);
+    box(t, g); texts(t, g); byId['theme:' + t.id] = {kind: 'theme', d: t};
+  });
+  // 簇
+  D.topics.forEach(t => {
+    pos['topic:' + t.id] = t;
+    const g = el('g', {class: 'node tp', 'data-id': 'topic:' + t.id}, gN);
+    box(t, g); texts(t, g); byId['topic:' + t.id] = {kind: 'topic', d: t};
+  });
+  // 卡
+  D.cards.forEach(c => {
+    pos[c.id] = c;
+    const g = el('g', {class: 'node card' + (c.un ? ' un' : ''), 'data-id': c.id}, gN);
+    el('circle', {cx: c.x, cy: c.y, r: 4.2, class: 'dot'}, g);
+    const ls = c.lines, y0 = c.y + 15.5;
+    ls.forEach((s, i) => el('text', {x: c.x, y: y0 + i * 12, 'text-anchor': 'middle'}, g).textContent = s);
+    byId[c.id] = {kind: 'card', d: c};
+  });
+  // 未挂载带：卡在、图在，只是没有簇归它。单列一条，免得被当成「图里漏了」
+  if (D.un && D.un.n) {
+    const yu = D.un.y - 34;
+    el('line', {x1: D.size.w * .02, y1: yu + 18, x2: D.size.w * .98, y2: yu + 18, class: 'band'}, gB);
+    el('text', {x: D.size.w * .02, y: yu, class: 'bandlab'}, gB)
+      .textContent = '尚未挂载主题（' + D.un.n + '）——卡在库里，还没有归到任何簇';
+  }
+  // 空节点
+  const yb = D.blanks.length ? D.blanks[0].y - 34 : 0;
+  if (D.blanks.length) {
+    el('line', {x1: D.size.w * .02, y1: yb + 18, x2: D.size.w * .98, y2: yb + 18, class: 'band'}, gB);
+    el('text', {x: D.size.w * .02, y: yb, class: 'bandlab'}, gB)
+      .textContent = '对端未建卡（' + D.blanks.length + '）——卡片里写了，库里还没有这张';
+  }
+  D.blanks.forEach(b => {
+    pos['blank:' + b.id] = b;
+    const g = el('g', {class: 'node blank', 'data-id': 'blank:' + b.id}, gB);
+    el('circle', {cx: b.x, cy: b.y, r: 3.4, class: 'dot'}, g);
+    b.lines.forEach((s, i) => el('text', {x: b.x, y: b.y + 14 + i * 10.5, 'text-anchor': 'middle'}, g).textContent = s);
+    byId['blank:' + b.id] = {kind: 'blank', d: b};
+  });
+
+  // 边
+  const edge = (a, b, cls) => {
+    if (!a || !b) return null;
+    const y1 = a.y + (a.h ? a.h / 2 : 6), y2 = b.y - (b.h ? b.h / 2 : 6);
+    if (y1 >= y2) return null;
+    return el('path', {d: `M${a.x},${y1} L${b.x},${y2}`, class: cls}, null);
+  };
+  D.struct.forEach(s => {
+    const p = edge(pos[s.s], pos[s.t], 'edge-struct');
+    if (p) { p.dataset.s = s.s; p.dataset.t = s.t; gS.appendChild(p); E.struct.push(p); }
+  });
+  D.edges.forEach(e => {
+    const a = pos[e.s], b = pos[e.t];
+    if (!a || !b) return;
+    const cls = 'edge-' + (e.k === 'blank' ? 'blank' : (e.br ? 'brg' : 'rel'));
+    const dx = b.x - a.x, dy = b.y - a.y;
+    const sag = Math.abs(dx) * .12 + 26;
+    const p = el('path', {d: `M${a.x},${a.y + 5} C${a.x + dx * .15},${a.y + sag} ${b.x - dx * .15},${b.y - sag} ${b.x},${b.y - 5}`,
+      class: cls, 'data-p': e.p}, null);
+    p.dataset.s = e.s; p.dataset.t = e.t;
+    (e.k === 'blank' ? gB : gR).appendChild(p);
+    (e.k === 'blank' ? E.blank : E.rel).push(p);
+  });
+
+  fit();
+}
+
+// —— 平移缩放 ——
+let K = 1, TX = 0, TY = 0;
+const apply = () => VP.setAttribute('transform', `translate(${TX},${TY}) scale(${K})`);
+function fit() {
+  const r = SVG.getBoundingClientRect();
+  const pad = 18;
+  K = Math.min((r.width - pad * 2) / D.size.w, (r.height - pad * 2) / D.size.h);
+  K = Math.max(.28, Math.min(1, K));
+  TX = (r.width - D.size.w * K) / 2;
+  TY = (r.height - D.size.h * K) * .4;
+  apply();
+}
+let drag = null;
+SVG.addEventListener('mousedown', e => { drag = {x: e.clientX - TX, y: e.clientY - TY}; SVG.classList.add('drag'); });
+window.addEventListener('mousemove', e => { if (!drag) return; TX = e.clientX - drag.x; TY = e.clientY - drag.y; apply(); });
+window.addEventListener('mouseup', () => { drag = null; SVG.classList.remove('drag'); });
+SVG.addEventListener('wheel', e => {
+  e.preventDefault();
+  const r = SVG.getBoundingClientRect();
+  const mx = e.clientX - r.left, my = e.clientY - r.top;
+  const k2 = Math.max(.25, Math.min(3.2, K * (e.deltaY < 0 ? 1.12 : .89)));
+  TX = mx - (mx - TX) * (k2 / K); TY = my - (my - TY) * (k2 / K); K = k2; apply();
+}, {passive: false});
+
+// —— 高亮 ——
+function clearLit() {
+  SVG.classList.remove('focus');
+  document.querySelectorAll('.node').forEach(n => n.classList.remove('lit'));
+  [...E.struct, ...E.rel, ...E.blank].forEach(p => p.classList.remove('lit'));
+}
+function light(id) {
+  clearLit(); SVG.classList.add('focus');
+  const n = document.querySelector(`.node[data-id="${CSS.escape(id)}"]`);
+  if (n) n.classList.add('lit');
+  [...E.struct, ...E.rel, ...E.blank].forEach(p => {
+    if (p.dataset.s === id || p.dataset.t === id) {
+      p.classList.add('lit');
+      const other = p.dataset.s === id ? p.dataset.t : p.dataset.s;
+      const on = document.querySelector(`.node[data-id="${CSS.escape(other)}"]`);
+      if (on) on.classList.add('lit');
+    }
+  });
+  // 结构上父级也要亮，否则点一张卡看不到它归在哪
+  const parent = {topic: null};
+  const n2 = byId[id];
+  if (n2 && n2.kind === 'card') { addLit('topic:' + n2.d.topic); addLit('theme:' + n2.d.theme); addLit('domain'); }
+  if (n2 && n2.kind === 'topic') { addLit('theme:' + n2.d.theme); addLit('domain'); }
+  if (n2 && n2.kind === 'theme') addLit('domain');
+  function addLit(k) {
+    const e = document.querySelector(`.node[data-id="${CSS.escape(k)}"]`);
+    if (e) e.classList.add('lit');
+    [...E.struct].forEach(p => { if (p.dataset.t === k) p.classList.add('lit'); });
+  }
+}
+
+// —— 右栏 ——
+const P = document.getElementById('panel');
+const ST = {unverified: '未核实', source_backed: '单源有据', partially_verified: '多源印证', externally_verified: '人工核实'};
+const CF = {low: '低', medium: '中', high: '高'};
+function home() {
+  P.innerHTML = `<h2>选择一个节点</h2>
+  <p>这张图有四层，只有最下一层是事实：<b>知识元</b>是卡片，源内确有；上面三层是把卡片按规则归位得到的
+  （<code>runtime/inputs/structure.json</code>），换规则就换结构，它们不代表作者说过什么。</p>
+  <p>实线是层级，虚线是卡片自己写的关系谓词。虚线不对应主张，也不保证双向——一条边只说明
+  某张卡的「## 关系」表里有这一行。</p>
+  <p class="hint">共 ${D.cards.length} 张卡、${D.edges.filter(e => e.k === 'rel').length} 条正式关系、
+  ${D.blanks.length} 个对端未建。点任一节点看它的判据；滚轮缩放，拖动平移。</p>`;
+}
+function relRows(id) {
+  const out = D.edges.filter(e => e.s === id), inn = D.edges.filter(e => e.t === id);
+  const row = (e, dir) => {
+    const other = dir === 'out' ? e.t : e.s;
+    const nm = (byId[other] && (byId[other].d.s || byId[other].d.zh || byId[other].d.title)) || other;
+    return `<button class="rel" data-go="${other}"><span class="p">${dir === 'out' ? '→' : '←'} ${e.p}</span>
+      ${dir === 'out' ? '' : '来自 '}${nm}${e.k === 'blank' ? '（未建卡）' : ''}</button>`;
+  };
+  return out.map(e => row(e, 'out')).join('') + inn.map(e => row(e, 'in')).join('');
+}
+function show(id) {
+  const n = byId[id]; if (!n) return home();
+  document.querySelectorAll('.node.sel').forEach(x => x.classList.remove('sel'));
+  const g = document.querySelector(`.node[data-id="${CSS.escape(id)}"]`); if (g) g.classList.add('sel');
+  const d = n.d;
+  let h = '';
+  if (n.kind === 'card') {
+    const tp = D.topics.find(t => t.id === d.topic), th = D.themes.find(t => t.id === d.theme);
+    h = `<h2>${d.t}</h2>
+    <div class="kv">
+      <dt>标识</dt><dd>${d.id}</dd>
+      <dt>类型</dt><dd>${D.types[d.type] || d.type}${d.sub ? ' · ' + d.sub : ''}</dd>${d.en ? `<dt>原名</dt><dd>${d.en}</dd>` : ''}${d.aliases && d.aliases.length ? `<dt>别名</dt><dd>${d.aliases.join('、')}</dd>` : ''}
+      <dt>归位</dt><dd>${d.un ? '<span class="warn">未挂载</span> — 没有 Topic 规则命中它的类型／子类' : (th ? th.zh : '') + ' › ' + (tp ? tp.zh : '')}</dd>
+      <dt>证据</dt><dd>${ST[d.st] || d.st}（confidence ${CF[d.cf] || d.cf}）</dd>
+      <dt>规模</dt><dd>${d.cl} 条陈述 · ${d.ev} 条证据</dd>
+      <dt>连接</dt><dd>${d.in} 入 · ${d.out} 出 · 连通块 ${d.comp || '—'}</dd>
+    </div>
+    ${d.desc ? `<p class="desc">${d.desc}</p>` : ''}${d.dis ? `<p class="dis">消歧 · ${d.dis}</p>` : ''}
+    ${d.tags && d.tags.length ? '<div>' + d.tags.map(t => `<span class="tag">${t}</span>`).join('') + '</div>' : ''}
+    <div class="rels"><h3>关系（卡片自己写的）</h3>${relRows(d.id) || '<p class="hint">未写关系。</p>'}</div>`;
+  } else if (n.kind === 'topic') {
+    const th = D.themes.find(t => t.id === d.theme);
+    h = `<h2>${d.zh}</h2>
+    <div class="kv">
+      <dt>层级</dt><dd>${th ? th.zh : ''} › 本簇</dd>
+      <dt>卡数</dt><dd>${d.n}</dd>
+      <dt>规则</dt><dd>类型 + 子类 + 标签的合取（见 structure.json）</dd>
+    </div>
+    <p>${d.note || ''}</p>
+    <p class="hint">这一层是归位，不是断言：同一批卡换了规则就会换簇。</p>`;
+  } else if (n.kind === 'theme') {
+    h = `<h2>${d.zh}</h2>
+    <div class="kv"><dt>卡数</dt><dd>${d.n}</dd><dt>下辖</dt><dd>${d.topics.map(t => (D.topics.find(x => x.id === t) || {}).zh).filter(Boolean).join('、')}</dd></div>
+    <p>${d.note || ''}</p>`;
+  } else if (n.kind === 'blank') {
+    h = `<h2>${d.t}</h2>
+    <div class="kv">
+      <dt>标识</dt><dd>${d.ku}</dd>
+      <dt>状态</dt><dd>对端未建卡：卡片写了这个端点，库里还没有它</dd>
+      <dt>来自</dt><dd>${d.froms.join('、') || '—'}</dd>
+    </div>
+    <p>不是内容缺口，是建卡缺口。补卡之前，这条边的另一端是空的，图的连通性也因此断开。</p>`;
+  } else {
+    h = `<h2>${d.zh} · ${d.chapter}</h2>
+    <div class="kv"><dt>问题</dt><dd>${d.question}</dd>
+    <dt>规模</dt><dd>${D.cards.length} 卡 · ${D.topics.length} 簇 · ${D.themes.length} 题</dd></div>
+    <p class="hint">域层是这份语料的范围声明，不是知识本身。</p>`;
+  }
+  P.innerHTML = h;
+  P.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { show(b.dataset.go); light(b.dataset.go); });
+}
+P.onclick = e => { const b = e.target.closest('[data-go]'); if (b) { show(b.dataset.go); light(b.dataset.go); } };
+
+SVG.addEventListener('click', e => { if (e.target === SVG) { clearLit(); document.querySelectorAll('.node.sel').forEach(x => x.classList.remove('sel')); home(); } });
+
+document.querySelectorAll('[data-layer]').forEach(c => {
+  c.onchange = () => SVG.classList.toggle('hide-' + c.dataset.layer, !c.checked);
+});
+document.getElementById('reset').onclick = () => {
+  document.getElementById('q').value = '';
+  FT.value = ''; FP.value = ''; applyFilters();
+  pathMode = false; pathFrom = null; clearPath();
+  document.getElementById('pathbtn').classList.remove('active');
+  document.querySelectorAll('[data-layer]').forEach(c => { c.checked = true; SVG.classList.remove('hide-' + c.dataset.layer); });
+  document.querySelectorAll('.node').forEach(n => n.classList.remove('hit', 'sel'));
+  clearLit(); fit(); home(); document.getElementById('count').textContent = '';
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+};
+
+const Q = document.getElementById('q');
+Q.addEventListener('input', () => {
+  const q = Q.value.trim().toLowerCase();
+  document.querySelectorAll('.node').forEach(n => n.classList.remove('hit'));
+  if (!q) { document.getElementById('count').textContent = ''; return; }
+  const hit = new Set();
+  const add = id => { const g = document.querySelector(`.node[data-id="${CSS.escape(id)}"]`); if (g) { g.classList.add('hit'); hit.add(id); } };
+  D.cards.forEach(c => {
+    const hay = [c.id, c.t, c.type, c.sub, (c.tags || []).join(' '), (c.aliases || []).join(' '), c.desc].join(' ').toLowerCase();
+    if (hay.includes(q)) add(c.id);
+  });
+  D.topics.forEach(t => { if ((t.zh + t.note).toLowerCase().includes(q)) add('topic:' + t.id); });
+  D.themes.forEach(t => { if ((t.zh + (t.note || '')).toLowerCase().includes(q)) add('theme:' + t.id); });
+  D.blanks.forEach(b => { if ((b.t + b.ku).toLowerCase().includes(q)) add('blank:' + b.id); });
+  D.edges.forEach(e => { if (e.p.includes(q)) { add(e.s); add(e.t); } });
+  document.getElementById('count').textContent = '匹配 ' + hit.size + ' 个节点';
+});
+Q.addEventListener('keydown', e => { if (e.key === 'Escape') { Q.value = ''; Q.dispatchEvent(new Event('input')); } });
+
+// —— 类型 / 谓词过滤 ——
+const FT = document.getElementById('ftype'), FP = document.getElementById('fpred');
+D.type_filter.forEach(([t, n]) => FT.appendChild(new Option((D.types[t] || t) + ' · ' + n, t)));
+D.predicates.forEach(([p, n]) => FP.appendChild(new Option(p + ' · ' + n, p)));
+function nodeOff(id) {
+  const n = document.querySelector(`.node[data-id="${CSS.escape(id)}"]`);
+  return !!(n && n.classList.contains('off'));
+}
+function applyFilters() {
+  const ty = FT.value, pr = FP.value;
+  document.querySelectorAll('.node').forEach(n => n.classList.remove('off'));
+  [...E.struct, ...E.rel, ...E.blank].forEach(p => p.classList.remove('off'));
+  if (ty) {
+    D.cards.forEach(c => { if (c.type !== ty) { const n = document.querySelector(`.node[data-id="${CSS.escape(c.id)}"]`); if (n) n.classList.add('off'); } });
+    D.blanks.forEach(b => { const n = document.querySelector(`.node[data-id="blank:${CSS.escape(b.id)}"]`); if (n) n.classList.add('off'); });
+  }
+  [...E.rel, ...E.blank].forEach(p => {
+    if (pr && p.dataset.p !== pr) p.classList.add('off');
+    else if (ty && (nodeOff(p.dataset.s) || nodeOff(p.dataset.t))) p.classList.add('off');
+  });
+  [...E.struct].forEach(p => { if (ty && nodeOff(p.dataset.t)) p.classList.add('off'); });
+}
+FT.onchange = applyFilters;
+FP.onchange = applyFilters;
+
+// —— 最短路径 ——
+let pathMode = false, pathFrom = null;
+document.getElementById('pathbtn').onclick = function () {
+  pathMode = !pathMode; pathFrom = null;
+  this.classList.toggle('active', pathMode);
+  clearPath();
+  if (pathMode) P.innerHTML = '<h2>最短路径</h2><p>点一个知识元作起点，再点一个作终点，看两者之间最短的正式关系链（未建卡的端点不计入）。</p>';
+};
+function clearPath() {
+  document.querySelectorAll('.node.path').forEach(n => n.classList.remove('path'));
+  [...E.rel].forEach(p => p.classList.remove('path'));
+  SVG.classList.remove('focus');
+}
+function pathClick(id) {
+  if (!byId[id] || byId[id].kind !== 'card') return;
+  if (!pathFrom) { pathFrom = id; clearPath(); litPathNode(id); return; }
+  if (pathFrom === id) { clearPath(); pathFrom = null; P.innerHTML = '<h2>最短路径</h2><p>已取消。</p>'; return; }
+  renderPath(shortestPath(pathFrom, id), pathFrom, id);
+  pathFrom = null;
+}
+function shortestPath(a, b) {
+  const adj = {};
+  D.edges.forEach(e => { if (e.k !== 'rel') return;
+    (adj[e.s] = adj[e.s] || []).push({to: e.t, p: e.p});
+    (adj[e.t] = adj[e.t] || []).push({to: e.s, p: e.p}); });
+  const prev = {[a]: null}, q = [a];
+  while (q.length) {
+    const u = q.shift();
+    if (u === b) break;
+    (adj[u] || []).forEach(v => { if (!(v.to in prev)) { prev[v.to] = {from: u, p: v.p}; q.push(v.to); } });
+  }
+  if (!(b in prev)) return null;
+  const nodes = [b]; let cur = b;
+  while (cur !== a) { cur = prev[cur].from; nodes.unshift(cur); }
+  const steps = [];
+  for (let i = 0; i < nodes.length - 1; i++) steps.push({s: nodes[i], t: nodes[i + 1], p: prev[nodes[i + 1]].p});
+  return {nodes, steps};
+}
+function litPathNode(id) {
+  const n = document.querySelector(`.node[data-id="${CSS.escape(id)}"]`);
+  if (n) n.classList.add('path');
+}
+function renderPath(res, a, b) {
+  clearPath();
+  const name = id => byId[id] && byId[id].d ? (byId[id].d.t || byId[id].d.zh || id) : id;
+  if (!res) { P.innerHTML = `<h2>无路径</h2><p>${name(a)} 与 ${name(b)} 之间没有正式关系相连（可能隔着未建卡的端点）。</p>`; return; }
+  SVG.classList.add('focus');
+  res.nodes.forEach(litPathNode);
+  res.steps.forEach(st => {
+    const e = [...E.rel].find(p => p.dataset.s === st.s && p.dataset.t === st.t && p.dataset.p === st.p);
+    if (e) e.classList.add('path');
+  });
+  const rows = res.steps.map(st => `${name(st.s)} <span class="p">—${st.p}→</span> ${name(st.t)}`).join('<br>');
+  P.innerHTML = `<h2>最短路径 · ${res.steps.length} 步</h2><p style="line-height:1.9">${rows}</p><p class="hint">${res.nodes.length} 个节点。琥珀色为路径边。</p>`;
+}
+
+draw(); home();
+// —— 交互绑定（必须在 draw() 之后：节点此刻才存在）——
+document.querySelectorAll('.node').forEach(n => {
+  const id = n.dataset.id;
+  n.addEventListener('mouseenter', () => light(id));
+  n.addEventListener('mouseleave', () => { const s = document.querySelector('.node.sel');
+    if (s) light(s.dataset.id); else clearLit(); });
+  n.addEventListener('click', ev => { ev.stopPropagation(); if (pathMode) return pathClick(id); go(id, true); });
+});
+// 深链：#节点 id 直接打开（也方便截图验收）
+function go(id, push) {
+  if (!byId[id]) return;
+  show(id); light(id);
+  if (push) history.replaceState(null, '', '#' + encodeURIComponent(id));
+}
+const H0 = decodeURIComponent(location.hash.slice(1));
+if (H0) go(H0, false);
+</script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+# 73 发现层：KU → Topic → Theme → Dimension → Domain
+
+生成物：改卡片或 `runtime/inputs/structure.json` 后重跑 `python structure_build.py`。
+
+这一层只做归位与计量。**KU 是事实（卡片本身），上面四层是规则算出来的分组**，规则写在 `structure.json` 里，改规则即改结构。任何一条都不该被当成源内断言引用。
+
+## 五层
+
+| 层 | 单位 | 数 | 说明 |
+|---|---|---|---|
+| L1 KU | 卡片 | 51 | 知识元，事实层 |
+| L2 Topic | 同质对象簇 | 12 | 按对象类型与子类归位，每卡恰好一簇 |
+| L3 Theme | 研究面向 | 4 | 若干 Topic 的上位并合 |
+| L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
+| L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明 |
+
+归位率 50/51：**1 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+
+## 域
+
+> 人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的
+
+## 章节
+
+图是叠加的：各章的卡进同一张图，按 `doc_id` 分开计数。章多了以后，「哪几张卡来自哪一章」只看这一节，不靠记忆。
+
+| 章节 | doc_id | 卡 |
+|---|---|---|
+| 第1章 史前时代 | `ch01` | 45 |
+| 第2章 早期文明 | `ch02` | 6 |
+| **合计** | | 51 |
+
+## 树
+
+```
+设计史 · 第1章 史前时代、第2章 早期文明（51 KU，其中 1 未挂载）
+├─ making 造物与技术（27）
+│  ├─ lithic-industry 石器工业（序列与工序）（8）：acheulean、aurignacian、jomon、levallois、mode-1-to-mode-5、mousterian、oldowan、sumer
+│  ├─ lithic-objects 石器器物（10）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
+│  ├─ ceramics 陶器（2）：ch01-fig05-bce5000、pot-bce12000
+│  ├─ rock-art 岩画与图像（3）：arnhem-land-aboriginal-artists、cave-painting-bce40000、tassili-rock-art-bce2500
+│  ├─ woodcraft 木作与复合器具（2）：dugout-canoe-bce9000、holmgaard-bow-bce9000
+│  └─ materials 材料（2）：clay、greenstone
+├─ time-and-agent 时间与主体（9）
+│  ├─ periodization 分期与三时代（5）：mesolithic、neolithic、paleolithic、stone-age、three-age-system
+│  ├─ social-form 社会形态（1）：hunters-and-gatherers
+│  └─ hominin 人科演化（3）：homo-habilis、homo-neanderthalensis、homo-sapiens
+├─ space 空间与地点（6）
+│  └─ places 遗址与地点（6）：arnhem-land、english-lake-district、langdale-pike-axe-factory、lascaux、mesopotamia、olduvai-gorge
+└─ knowledge 知识生产（8）
+   ├─ scholarship 学者与学科（5）：daniel-wilson、leakey、mumford、national-museum-of-denmark、thomsen
+   └─ publications 文献（3）：transformations-of-man、world-history-a-new-perspective、world-history-roberts
+```
+
+## 维度覆盖（Theme × Dimension）
+
+单元格是「该主题下写过此维度至少一个字段的卡数／该主题卡数」。`—` 是零覆盖：那一面在这一题里完全没有材料。
+
+| Theme | 形态与结构 | 材料 | 技术与工序 | 功能与用途 | 时间 | 语境与归属 | 意义与解释 |
+|---|---|---|---|---|---|---|---|
+| 造物与技术（27） | 26/27 | 18/27 | 16/27 | 18/27 | 21/27 | 14/27 | 25/27 |
+| 时间与主体（9） | 5/9 | — | 4/9 | — | 9/9 | 4/9 | 7/9 |
+| 空间与地点（6） | — | — | — | — | 6/6 | 6/6 | 5/6 |
+| 知识生产（8） | — | — | — | — | 3/8 | — | 6/8 |
+| **全库** | 32/51 | 18/51 | 20/51 | 18/51 | 39/51 | 24/51 | 44/51 |
+
+## 空在哪
+
+- **形态与结构**（全库 32/51，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **材料**（全库 18/51，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **技术与工序**（全库 20/51，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **功能与用途**（全库 18/51，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **时间**（全库 39/51，够）：四个主题都有材料
+- **语境与归属**（全库 24/51，薄）：1/4 个主题完全没有——缺 知识生产
+- **意义与解释**（全库 44/51，够）：四个主题都有材料
+
+零覆盖组合共 11 个（共 28 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
+
+## 单卡成簇
+
+这些簇只有一张卡——不是错，是本章只给了一个成员，攒够同类才谈得上簇：
+
+- `social-form` 社会形态：hunters-and-gatherers
+
+## 未挂载（1 张）
+
+这些卡在库里、在图里，但还没有归到任何 Topic——因为 `structure.json` 里没有一条规则能命中它们的（类型／子类／标签）组合。**这是缺口，不是错误**：补一条规则或改一下卡的子类，重跑即可；不补就一直留在这里被看见。
+
+| 卡 | 类型／子类 | 章 | 原因 |
+|---|---|---|---|
+| `cuneiform` 楔形文字 | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+
+最常见的成因是「新章节带来了新的子类」——第一章全是石器与陶器，第二章一讲建筑与平面，`work/building`、`work/poster` 就没有归处。此时该动的是规则，不是内容。
+
+
+## 没进维度的字段（24 个）
+
+以下是名称、身份、边界说明一类，不承担分析维度的角色：
+
+`action_name`、`bibliographic_boundary`、`birth_death`、`boundary_note`、`concept_zh`、`constituent_terms`、`etymology`、`expertise`、`group_name_zh`、`image_assets`、`instance_boundary`、`name_original`、`nationality`、`occupation`、`official_name`、`resources`、`taxon_name_original`、`taxon_name_zh`、`term_original`、`term_original_language`、`term_zh`、`title_original`、`translation_note`、`translation_status`
+
+## 口径
+
+- Topic 的规则是「类型 + 子类 + 标签」的合取，按 `structure.json` 里的顺序先到先得；
+- 一张卡进两个簇会被报出来（本版 0 例）；没有规则命中则进「未挂载」，不阻塞出图——加新章时缺规则是常态，配错规则才是事故；
+- 规则本身写坏了（Theme 指向不存在的 Topic、Dimension 指向不存在的字段）仍然直接报错，不出产物；
+- Dimension 按字段归组，字段名拼错会被当场抓住；
+- 覆盖只计「字段有值」，不计值的对错——对错在第四、六步。

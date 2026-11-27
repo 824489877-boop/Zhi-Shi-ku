@@ -1,0 +1,61 @@
+{
+  "manifest_version": "1.0.0",
+  "note": "第二步抽取器的输入清单。所有路径均为原始参考材料，只读。换机器时只改这里。",
+  "inputs": {
+    "info_ku": {
+      "label": "知识元内容与字段详细说明（八类完整写作示范）",
+      "path": "E:/知识库/知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "role": "九节正文范式 + 八类核心字段字典 + 公共字段字典"
+    },
+    "info_examples_dir": {
+      "label": "INFO-KU 八篇展开示范",
+      "path": "E:/知识库/知识元分析/INFO-KU/examples",
+      "role": "实例样本：正文小节与核心内容字段的实际写法"
+    },
+    "pnp_common": {
+      "label": "PNP 九类通用规则与元数据",
+      "path": "E:/知识库/知识元分析/PNP-KU/按类型/00-通用规则与元数据.md",
+      "role": "frontmatter 字段路径、正文骨架、通用重复条目、关系记录列"
+    },
+    "pnp_types_dir": {
+      "label": "PNP 九类写作分册",
+      "path": "E:/知识库/知识元分析/PNP-KU/按类型",
+      "role": "每类写作字段分组、对象边界、固定目录、登记数"
+    },
+    "pnp_cards_dir": {
+      "label": "PNP 十八篇真实知识元卡",
+      "path": "E:/知识库/知识元分析/PNP-KU/知识元",
+      "role": "实例样本：frontmatter 键、小节顺序、表头、关系块"
+    },
+    "body_template": {
+      "label": "知识元正文模板 v4.0",
+      "path": "E:/知识库/copys/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/body-template.md",
+      "role": "通用六节结构 + 八类专有字段键名"
+    },
+    "relation_types": {
+      "label": "关系契约 v3.0",
+      "path": "E:/知识库/copys/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.md",
+      "role": "关系字段、relation_source / review_status 枚举、弱关联"
+    },
+    "relation_types_yml": {
+      "label": "受控谓词表",
+      "path": "E:/知识库/copys/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.yml",
+      "role": "62 个受控谓词、6 个历史泛型、inverse 映射"
+    },
+    "taxonomy": {
+      "label": "知识元分类体系与命名规范",
+      "path": "E:/知识库/copys/knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/taxonomy.md",
+      "role": "文件命名规则、命名禁忌、年份后缀"
+    },
+    "claim_evidence": {
+      "label": "Claim / Evidence 治理契约",
+      "path": "E:/知识库/copys/knowledge-distillation-workflow/.agents/skills/05-quality/lint/references/claim-evidence-governance.md",
+      "role": "证据信封键、claim_scope、verification_level、evidence_status"
+    },
+    "manual": {
+      "label": "知识蒸馏系统搭建手册",
+      "path": "E:/知识库/知识蒸馏系统搭建手册(1).md",
+      "role": "证据 9 列、claim_scope 五级、独立性分组"
+    }
+  }
+}

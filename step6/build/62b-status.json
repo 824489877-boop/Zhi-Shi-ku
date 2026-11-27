@@ -1,0 +1,1085 @@
+{
+  "note": "状态派生的机器摘要；供下游脚本与检查器读，不手改。",
+  "summary": {
+    "cards": 51,
+    "drift": 0
+  },
+  "cards": [
+    {
+      "slug": "oldowan",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "acheulean",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "ch01-fig02-bce500000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "dimensions",
+        "visual_features",
+        "attribution_status",
+        "collection_current"
+      ],
+      "soft_gaps": []
+    },
+    {
+      "slug": "homo-habilis",
+      "type": "taxon",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "homo-sapiens",
+      "type": "taxon",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `taxon_name_original` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "homo-neanderthalensis",
+      "type": "taxon",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `taxon_name_original` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "aurignacian",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "mousterian",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `scope_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "jomon",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "stone-age",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "paleolithic",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "mesolithic",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "neolithic",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "handaxe-bce1700000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "ch01-fig01-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "date",
+        "dimensions",
+        "format_structure",
+        "visual_features",
+        "attribution_status",
+        "collection_current"
+      ],
+      "soft_gaps": []
+    },
+    {
+      "slug": "ch01-fig03-bce37000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "dimensions",
+        "visual_features",
+        "function_use",
+        "collection_current"
+      ],
+      "soft_gaps": []
+    },
+    {
+      "slug": "ch01-fig04-bce3500",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "dimensions",
+        "visual_features",
+        "function_use",
+        "collection_current"
+      ],
+      "soft_gaps": []
+    },
+    {
+      "slug": "ch01-fig05-bce5000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "dimensions",
+        "visual_features",
+        "attribution_status",
+        "collection_current"
+      ],
+      "soft_gaps": []
+    },
+    {
+      "slug": "pot-bce12000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "dugout-canoe-bce9000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "holmgaard-bow-bce9000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "dimensions",
+        "visual_features",
+        "attribution_status",
+        "collection_current"
+      ],
+      "soft_gaps": []
+    },
+    {
+      "slug": "sickle-18000bp",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "adze-bce7000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "cave-painting-bce40000",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "tassili-rock-art-bce2500",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "olduvai-gorge",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `spatial_scope` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "english-lake-district",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `spatial_scope` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "langdale-pike-axe-factory",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `spatial_scope` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "lascaux",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `spatial_scope` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "arnhem-land",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `spatial_scope` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "clay",
+      "type": "material",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `material_name_original` 未出现在知识主体表",
+        "必填字段 `composition` 未出现在知识主体表",
+        "必填字段 `constraints` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "greenstone",
+      "type": "material",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `material_name_original` 未出现在知识主体表",
+        "必填字段 `composition` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "levallois",
+      "type": "procedure",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `tools_equipment` 未出现在知识主体表",
+        "必填字段 `constraints` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "mode-1-to-mode-5",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "three-age-system",
+      "type": "concept",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `concept_original` 未出现在知识主体表",
+        "必填字段 `critiques` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "national-museum-of-denmark",
+      "type": "institution",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `founded` 未出现在知识主体表",
+        "必填字段 `headquarters` 未出现在知识主体表",
+        "必填字段 `functions` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "hunters-and-gatherers",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "leakey",
+      "type": "person",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `birth_death` 未出现在知识主体表",
+        "必填字段 `nationality` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "thomsen",
+      "type": "person",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "medium",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": []
+    },
+    {
+      "slug": "daniel-wilson",
+      "type": "person",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `nationality` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "mumford",
+      "type": "person",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `birth_death` 未出现在知识主体表",
+        "必填字段 `nationality` 未出现在知识主体表",
+        "必填字段 `occupation` 未出现在知识主体表",
+        "必填字段 `active_period` 未出现在知识主体表",
+        "必填字段 `expertise` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "arnhem-land-aboriginal-artists",
+      "type": "group",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `group_name_original` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "transformations-of-man",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `publication_year` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `contents` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "world-history-a-new-perspective",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `publication_year` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `contents` 未出现在知识主体表",
+        "必填字段 `core_arguments` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "world-history-roberts",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `publication_year` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `contents` 未出现在知识主体表",
+        "必填字段 `core_arguments` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "mesopotamia",
+      "type": "place",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 0
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "0"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "modern_name",
+        "administrative_context",
+        "period_role",
+        "resources",
+        "boundary_note"
+      ],
+      "soft_gaps": [
+        "必填字段 `spatial_scope` 未出现在知识主体表",
+        "必填字段 `relation_to_design` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "sumer",
+      "type": "term",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 0
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "0"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "term_zh",
+        "translation_note",
+        "definition",
+        "characteristics",
+        "scope_note",
+        "distinctions",
+        "boundary_note"
+      ],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "cuneiform",
+      "type": "term",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 0
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "0"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "term_original",
+        "term_zh",
+        "translation_status",
+        "definition",
+        "etymology",
+        "characteristics",
+        "usage_history",
+        "distinctions",
+        "boundary_note"
+      ],
+      "soft_gaps": [
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "potters-wheel-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 0
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "0"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "title_original",
+        "date",
+        "format_structure",
+        "function_use",
+        "significance",
+        "instance_boundary"
+      ],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `medium_material` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `design_analysis` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "plow-6000bp",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 0
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "0"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "title_original",
+        "date",
+        "medium_material",
+        "format_structure",
+        "function_use",
+        "significance",
+        "instance_boundary"
+      ],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `design_analysis` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "seal-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 0
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "0"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "title_original",
+        "date",
+        "medium_material",
+        "format_structure",
+        "function_use",
+        "significance",
+        "instance_boundary"
+      ],
+      "soft_gaps": [
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `design_analysis` 未出现在知识主体表"
+      ]
+    }
+  ]
+}

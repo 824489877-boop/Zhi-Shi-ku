@@ -1,0 +1,1270 @@
+{
+  "source": {
+    "file": "chapter-01.md",
+    "sha256": "4d5309ca0175df6f86bed044c33fe0660c9f9a1b4ab27bda70632abba5946b2f",
+    "lines": 368,
+    "chars": 21659,
+    "chapter_title": "第2章 早期文明"
+  },
+  "sections": [
+    {
+      "title": "（章首，未分节）",
+      "line": 0,
+      "paras": 2,
+      "chars": 26
+    },
+    {
+      "title": "· 简介",
+      "line": 5,
+      "paras": 1,
+      "chars": 211
+    },
+    {
+      "title": "· 美索不达米亚",
+      "line": 9,
+      "paras": 23,
+      "chars": 4132
+    },
+    {
+      "title": "·腓尼基",
+      "line": 93,
+      "paras": 8,
+      "chars": 1655
+    },
+    {
+      "title": "·埃及",
+      "line": 126,
+      "paras": 15,
+      "chars": 2993
+    },
+    {
+      "title": "· 爱琴海文明",
+      "line": 167,
+      "paras": 5,
+      "chars": 1222
+    },
+    {
+      "title": "·印度河流域文明",
+      "line": 179,
+      "paras": 6,
+      "chars": 1202
+    },
+    {
+      "title": "·中国",
+      "line": 212,
+      "paras": 17,
+      "chars": 3350
+    },
+    {
+      "title": "中国汉字",
+      "line": 264,
+      "paras": 1,
+      "chars": 351
+    },
+    {
+      "title": "· 其他早期文化",
+      "line": 268,
+      "paras": 8,
+      "chars": 1625
+    },
+    {
+      "title": "· 参考文献",
+      "line": 286,
+      "paras": 0,
+      "chars": 0
+    },
+    {
+      "title": "文献综述",
+      "line": 288,
+      "paras": 2,
+      "chars": 902
+    },
+    {
+      "title": "著作",
+      "line": 294,
+      "paras": 0,
+      "chars": 0
+    },
+    {
+      "title": "论文",
+      "line": 338,
+      "paras": 0,
+      "chars": 0
+    },
+    {
+      "title": "网络资料",
+      "line": 360,
+      "paras": 0,
+      "chars": 0
+    }
+  ],
+  "stats": {
+    "sections": 14,
+    "paragraphs": 88,
+    "paragraph_chars": 17669,
+    "avg_para": 200.8,
+    "figures": 11,
+    "figures_with_rights": 10,
+    "images": 11,
+    "images_present": 0,
+    "names": 40,
+    "unique_latin": 38,
+    "dates": 101,
+    "defects": 34,
+    "bibliography": 13
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "· 简介",
+      "line": 5
+    },
+    {
+      "level": 2,
+      "text": "· 美索不达米亚",
+      "line": 9
+    },
+    {
+      "level": 2,
+      "text": "·腓尼基",
+      "line": 93
+    },
+    {
+      "level": 2,
+      "text": "·埃及",
+      "line": 126
+    },
+    {
+      "level": 2,
+      "text": "· 爱琴海文明",
+      "line": 167
+    },
+    {
+      "level": 2,
+      "text": "·印度河流域文明",
+      "line": 179
+    },
+    {
+      "level": 2,
+      "text": "·中国",
+      "line": 212
+    },
+    {
+      "level": 2,
+      "text": "中国汉字",
+      "line": 264
+    },
+    {
+      "level": 2,
+      "text": "· 其他早期文化",
+      "line": 268
+    },
+    {
+      "level": 2,
+      "text": "· 参考文献",
+      "line": 286
+    },
+    {
+      "level": 2,
+      "text": "文献综述",
+      "line": 288
+    },
+    {
+      "level": 2,
+      "text": "著作",
+      "line": 294
+    },
+    {
+      "level": 2,
+      "text": "论文",
+      "line": 338
+    },
+    {
+      "level": 2,
+      "text": "网络资料",
+      "line": 360
+    }
+  ],
+  "figures": [
+    {
+      "no": "2.01",
+      "caption": "奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年。",
+      "line": 21,
+      "rights": "The Art Archive/Alamy",
+      "image": "images/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.02",
+      "caption": "苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文，美索不达米亚，巴比伦，公元前4世纪至公元前1世纪。",
+      "line": 46,
+      "rights": "The Metropolitan Museum of Art, Purchase, 1886 (86.11.286a)",
+      "image": "images/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.03",
+      "caption": "苏美尔圆柱印章，公元前2350—公元前2150年及现代印记。",
+      "line": 71,
+      "rights": "The Metropolitan Museum of Art, Gift of Nanette B. Kelekian, 1999 (1999.325.4)",
+      "image": "images/064bcc7ce1ef6c0896c1db627d798eb62de3a61088779b1a800a51c1db07e418.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.04",
+      "caption": "吕底亚金币，公元前560—公元前546年。",
+      "line": 82,
+      "rights": "The Metropolitan Museum of Art, Gift of the American Society for the Excavation of Sardis, 1926 (26.59.2)",
+      "image": "images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.05",
+      "caption": "雅典三排桨座战船，浅浮雕，希腊，公元前400年。",
+      "line": 98,
+      "rights": "Universal Images Group/SuperStock",
+      "image": "images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.06",
+      "caption": "比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前 10 世纪。版权信息：The Art Archive/Alamy",
+      "line": 119,
+      "rights": "",
+      "image": "images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.07",
+      "caption": "图坦卡蒙墓中出土的折叠椅，公元前 1333—公元前 1323 年。",
+      "line": 162,
+      "rights": "INTERFOTO/Alamy",
+      "image": "images/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.08",
+      "caption": "印度河流域印模，摩亨佐达罗，印度河流域文明，公元前 2500—公元前 1700 年。",
+      "line": 191,
+      "rights": "Robert Harding Picture Library Ltd/Alamy",
+      "image": "images/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.09",
+      "caption": "黏土牛车模型，摩亨佐达罗，印度河流域文明，约公元前2400年。",
+      "line": 206,
+      "rights": "Universal Images Group/SuperStock",
+      "image": "images/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.10",
+      "caption": "青铜方鼎，商朝，公元前 16 世纪。",
+      "line": 238,
+      "rights": "The Art Archive/Alamy",
+      "image": "images/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "2.11",
+      "caption": "甲骨文，商朝，中国。",
+      "line": 260,
+      "rights": "China Images/Alamy",
+      "image": "images/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg",
+      "image_exists": false
+    }
+  ],
+  "images": [
+    {
+      "path": "images/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg",
+      "line": 17,
+      "exists": false
+    },
+    {
+      "path": "images/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg",
+      "line": 43,
+      "exists": false
+    },
+    {
+      "path": "images/064bcc7ce1ef6c0896c1db627d798eb62de3a61088779b1a800a51c1db07e418.jpg",
+      "line": 67,
+      "exists": false
+    },
+    {
+      "path": "images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "line": 78,
+      "exists": false
+    },
+    {
+      "path": "images/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg",
+      "line": 108,
+      "exists": false
+    },
+    {
+      "path": "images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+      "line": 115,
+      "exists": false
+    },
+    {
+      "path": "images/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg",
+      "line": 158,
+      "exists": false
+    },
+    {
+      "path": "images/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+      "line": 187,
+      "exists": false
+    },
+    {
+      "path": "images/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg",
+      "line": 202,
+      "exists": false
+    },
+    {
+      "path": "images/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg",
+      "line": 234,
+      "exists": false
+    },
+    {
+      "path": "images/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg",
+      "line": 256,
+      "exists": false
+    }
+  ],
+  "names": [
+    {
+      "zh": "其之前出现过奥贝德文明",
+      "latin": "Ubaid",
+      "line": 13
+    },
+    {
+      "zh": "乌鲁克文化",
+      "latin": "Uruk",
+      "line": 31
+    },
+    {
+      "zh": "吕底亚人",
+      "latin": "Lydians",
+      "line": 61
+    },
+    {
+      "zh": "吕底亚国王克利萨斯王",
+      "latin": "Croesus",
+      "line": 63
+    },
+    {
+      "zh": "居鲁士大帝",
+      "latin": "Cyrus the Great",
+      "line": 91
+    },
+    {
+      "zh": "新月沃地",
+      "latin": "Fertile Crescent",
+      "line": 95
+    },
+    {
+      "zh": "其他民族中包括腓尼基人",
+      "latin": "Phoenicians",
+      "line": 95
+    },
+    {
+      "zh": "比布鲁斯",
+      "latin": "Byblos",
+      "line": 95
+    },
+    {
+      "zh": "西顿",
+      "latin": "Sidon",
+      "line": 95
+    },
+    {
+      "zh": "泰尔",
+      "latin": "Tyre",
+      "line": 95
+    },
+    {
+      "zh": "其中迦太基人",
+      "latin": "Carthage",
+      "line": 95
+    },
+    {
+      "zh": "叙利亚北闪米特",
+      "latin": "North Semitic",
+      "line": 124
+    },
+    {
+      "zh": "比布鲁斯",
+      "latin": "Byblos",
+      "line": 124
+    },
+    {
+      "zh": "国王阿希雷姆",
+      "latin": "Ahiram",
+      "line": 124
+    },
+    {
+      "zh": "印度婆罗米",
+      "latin": "Brahmi",
+      "line": 124
+    },
+    {
+      "zh": "属于王后赫特弗瑞丝",
+      "latin": "Hetepheres",
+      "line": 146
+    },
+    {
+      "zh": "法老图坦卡蒙",
+      "latin": "Tutankhamen",
+      "line": 148
+    },
+    {
+      "zh": "克里特",
+      "latin": "Crete",
+      "line": 169
+    },
+    {
+      "zh": "得名于弥诺斯王",
+      "latin": "King Minos",
+      "line": 169
+    },
+    {
+      "zh": "其宫殿位于克诺索斯",
+      "latin": "Knossos",
+      "line": 169
+    },
+    {
+      "zh": "迈锡尼",
+      "latin": "Mycenaean",
+      "line": 169
+    },
+    {
+      "zh": "卡马瑞斯陶罐",
+      "latin": "Kamares Ware",
+      "line": 171
+    },
+    {
+      "zh": "洞口可以俯瞰斐斯托斯",
+      "latin": "Phaistos",
+      "line": 171
+    },
+    {
+      "zh": "以埃及人或黎凡特人",
+      "latin": "Levantine",
+      "line": 171
+    },
+    {
+      "zh": "克里特线形文字",
+      "latin": "Cretan script",
+      "line": 177
+    },
+    {
+      "zh": "哈拉帕",
+      "latin": "Harappan",
+      "line": 183
+    },
+    {
+      "zh": "哈拉帕",
+      "latin": "Harappa",
+      "line": 183
+    },
+    {
+      "zh": "摩亨佐达罗",
+      "latin": "Mohenjo-Daro",
+      "line": 183
+    },
+    {
+      "zh": "昌胡达罗",
+      "latin": "Chanhu-Daro",
+      "line": 183
+    },
+    {
+      "zh": "莎拉·艾兰",
+      "latin": "Sarah Allan",
+      "line": 220
+    },
+    {
+      "zh": "奥尔梅克",
+      "latin": "Olmec",
+      "line": 272
+    },
+    {
+      "zh": "萨巴特克",
+      "latin": "Zapotec",
+      "line": 272
+    },
+    {
+      "zh": "康沃尔",
+      "latin": "Cornwall",
+      "line": 282
+    },
+    {
+      "zh": "剑桥郡",
+      "latin": "Cambridgeshire",
+      "line": 282
+    },
+    {
+      "zh": "埃斯勒姆",
+      "latin": "Isleham",
+      "line": 282
+    },
+    {
+      "zh": "瓮棺",
+      "latin": "Umfield",
+      "line": 284
+    },
+    {
+      "zh": "亨利·霍奇",
+      "latin": "Henry Hodge",
+      "line": 290
+    },
+    {
+      "zh": "莎拉·艾伦",
+      "latin": "Sarah Allan",
+      "line": 290
+    },
+    {
+      "zh": "斯坦利·艾尔彭",
+      "latin": "Stanley Alpern",
+      "line": 290
+    },
+    {
+      "zh": "史密斯",
+      "latin": "Edward Lucie-Smith",
+      "line": 290
+    }
+  ],
+  "dates": [
+    {
+      "kind": "bce",
+      "text": "公元前 7000",
+      "line": 3
+    },
+    {
+      "kind": "bce",
+      "text": "公元前 900",
+      "line": 3
+    },
+    {
+      "kind": "bce",
+      "text": "公元前5300年",
+      "line": 13
+    },
+    {
+      "kind": "bce",
+      "text": "公元前4000年",
+      "line": 13
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000年",
+      "line": 29
+    },
+    {
+      "kind": "bce",
+      "text": "公元前4000年",
+      "line": 31
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3100年",
+      "line": 31
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000年",
+      "line": 39
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3400年",
+      "line": 59
+    },
+    {
+      "kind": "bce",
+      "text": "公元前7",
+      "line": 61
+    },
+    {
+      "kind": "bce",
+      "text": "公元前560年",
+      "line": 63
+    },
+    {
+      "kind": "bce",
+      "text": "公元前546年",
+      "line": 63
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3500年",
+      "line": 65
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2000年",
+      "line": 65
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1274年",
+      "line": 89
+    },
+    {
+      "kind": "bce",
+      "text": "公元前539年",
+      "line": 91
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1550年",
+      "line": 95
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1200年",
+      "line": 95
+    },
+    {
+      "kind": "bce",
+      "text": "公元前800年",
+      "line": 95
+    },
+    {
+      "kind": "bce",
+      "text": "公元前50年",
+      "line": 95
+    },
+    {
+      "kind": "bce",
+      "text": "公元前6",
+      "line": 104
+    },
+    {
+      "kind": "bce",
+      "text": "公元前4",
+      "line": 111
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3",
+      "line": 111
+    },
+    {
+      "kind": "bce",
+      "text": "公元前11",
+      "line": 124
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3100年",
+      "line": 128
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3100年至公元前2700年",
+      "line": 128
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2700年至公元前1069年",
+      "line": 128
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3100年",
+      "line": 134
+    },
+    {
+      "kind": "bce",
+      "text": "公元前394年",
+      "line": 134
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3500年",
+      "line": 142
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1600年",
+      "line": 142
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1500年",
+      "line": 142
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2686",
+      "line": 148
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2613年",
+      "line": 148
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1333",
+      "line": 148
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1323年",
+      "line": 148
+    },
+    {
+      "kind": "ce",
+      "text": "1922年",
+      "line": 148
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2040至公元前1674年",
+      "line": 150
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000年",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1000年",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000年",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1600年",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1400年",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1400",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1100年",
+      "line": 169
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000年",
+      "line": 171
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1500年",
+      "line": 171
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2000年",
+      "line": 171
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1500年",
+      "line": 175
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2100",
+      "line": 177
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1700年",
+      "line": 177
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1700至公元前1550年",
+      "line": 177
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1450年",
+      "line": 177
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1200年",
+      "line": 177
+    },
+    {
+      "kind": "bce",
+      "text": "公元前900年",
+      "line": 177
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2700",
+      "line": 181
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1500年",
+      "line": 181
+    },
+    {
+      "kind": "bce",
+      "text": "公元前5000年",
+      "line": 183
+    },
+    {
+      "kind": "bce",
+      "text": "公元前7000年",
+      "line": 214
+    },
+    {
+      "kind": "bce",
+      "text": "公元前5200至公元前3000年",
+      "line": 214
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3500年",
+      "line": 214
+    },
+    {
+      "kind": "bce",
+      "text": "公元前4100",
+      "line": 218
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2600年",
+      "line": 218
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000",
+      "line": 218
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1900年",
+      "line": 218
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2070至公元前1600年",
+      "line": 220
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1600",
+      "line": 220
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1046年",
+      "line": 220
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2000",
+      "line": 222
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1500年",
+      "line": 222
+    },
+    {
+      "kind": "bce",
+      "text": "公元前5000至公元前4500年",
+      "line": 222
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1600",
+      "line": 226
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1400年",
+      "line": 226
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1600",
+      "line": 228
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1046年",
+      "line": 228
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1046",
+      "line": 232
+    },
+    {
+      "kind": "bce",
+      "text": "公元前256年",
+      "line": 232
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1200年",
+      "line": 252
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1400年",
+      "line": 266
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2",
+      "line": 266
+    },
+    {
+      "kind": "bce",
+      "text": "公元前14000",
+      "line": 270
+    },
+    {
+      "kind": "bce",
+      "text": "公元前300年",
+      "line": 270
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1400年",
+      "line": 272
+    },
+    {
+      "kind": "bce",
+      "text": "公元前500年",
+      "line": 272
+    },
+    {
+      "kind": "bce",
+      "text": "公元前 1000 年",
+      "line": 274
+    },
+    {
+      "kind": "ce",
+      "text": "1000 年",
+      "line": 274
+    },
+    {
+      "kind": "bce",
+      "text": "公元前3000年",
+      "line": 276
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1000",
+      "line": 276
+    },
+    {
+      "kind": "bce",
+      "text": "公元前500年",
+      "line": 276
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1500年",
+      "line": 278
+    },
+    {
+      "kind": "bce",
+      "text": "公元前800年",
+      "line": 278
+    },
+    {
+      "kind": "bce",
+      "text": "公元前2100",
+      "line": 282
+    },
+    {
+      "kind": "bce",
+      "text": "公元前700年",
+      "line": 282
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1000年",
+      "line": 282
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1800年",
+      "line": 282
+    },
+    {
+      "kind": "bce",
+      "text": "公元前500年",
+      "line": 282
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1300",
+      "line": 284
+    },
+    {
+      "kind": "bce",
+      "text": "公元前750年",
+      "line": 284
+    },
+    {
+      "kind": "ce",
+      "text": "2007年",
+      "line": 290
+    },
+    {
+      "kind": "ce",
+      "text": "2005年",
+      "line": 290
+    }
+  ],
+  "defects": [
+    {
+      "kind": "字间空格",
+      "line": 1,
+      "text": "章 早"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 3,
+      "text": "(公元前 7000—公元前 900)"
+    },
+    {
+      "kind": "句末无标点",
+      "line": 11,
+      "text": "会出现了非正式的劳动力划分，但是直到首个文明出现才正式明确了社会分工，这一时期工"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 15,
+      "text": "创造了彩陶，包括广泛分布在整个地区深度各异的碗(图2.01)。彩陶需要两道工序："
+    },
+    {
+      "kind": "字间空格",
+      "line": 33,
+      "text": "制 造"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 41,
+      "text": "在湿黏土上刻写楔形文字，然后将其放在太阳下晒干或放进窑里烤干。由于要负责文字的记"
+    },
+    {
+      "kind": "字间空格",
+      "line": 59,
+      "text": "硬 岩"
+    },
+    {
+      "kind": "字间空格",
+      "line": 61,
+      "text": "以 及"
+    },
+    {
+      "kind": "字间空格",
+      "line": 65,
+      "text": "孔 洞"
+    },
+    {
+      "kind": "字间空格",
+      "line": 89,
+      "text": "料 制"
+    },
+    {
+      "kind": "字间空格",
+      "line": 106,
+      "text": "的 设"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 113,
+      "text": "。很多世纪以后，人们才认识到设计师可以参与到各种不同的项目中，而不仅仅是创造单一"
+    },
+    {
+      "kind": "字间空格",
+      "line": 124,
+      "text": "后 形"
+    },
+    {
+      "kind": "字间空格",
+      "line": 128,
+      "text": "的 仪"
+    },
+    {
+      "kind": "字间空格",
+      "line": 142,
+      "text": "亚 被"
+    },
+    {
+      "kind": "字间空格",
+      "line": 152,
+      "text": "装 满"
+    },
+    {
+      "kind": "句末无标点",
+      "line": 171,
+      "text": "有抽象图案以及关于人类、动物和以埃及人或黎凡特人（Levantine）为原型创造"
+    },
+    {
+      "kind": "字间空格",
+      "line": 181,
+      "text": "常 人"
+    },
+    {
+      "kind": "字间空格",
+      "line": 185,
+      "text": "滑 石"
+    },
+    {
+      "kind": "字间空格",
+      "line": 198,
+      "text": "还 有"
+    },
+    {
+      "kind": "字间空格",
+      "line": 200,
+      "text": "他 金"
+    },
+    {
+      "kind": "字间空格",
+      "line": 216,
+      "text": "型 中"
+    },
+    {
+      "kind": "字间空格",
+      "line": 222,
+      "text": "车 轮"
+    },
+    {
+      "kind": "字间空格",
+      "line": 228,
+      "text": "仰 他"
+    },
+    {
+      "kind": "字间空格",
+      "line": 232,
+      "text": "许 多"
+    },
+    {
+      "kind": "字间空格",
+      "line": 266,
+      "text": "个 文"
+    },
+    {
+      "kind": "句末无标点",
+      "line": 272,
+      "text": "的几个历法系统之一。在北美洲地区还曾发现铜及铜合金制成的手工艺品，可追溯至公元前"
+    },
+    {
+      "kind": "句末无标点",
+      "line": 290,
+      "text": "inavia in the Bronze Age: Development of"
+    },
+    {
+      "kind": "节序错乱",
+      "line": 286,
+      "text": "「文献综述」位于「参考文献」之后，正文段落被图注截断"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 264,
+      "text": "中国汉字"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 288,
+      "text": "文献综述"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 294,
+      "text": "著作"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 338,
+      "text": "论文"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 360,
+      "text": "网络资料"
+    }
+  ],
+  "bibliography": [
+    {
+      "line": 298,
+      "text": "Hodges, Henry. Technology in the Ancient World. New York: Barnes & Noble, 1970."
+    },
+    {
+      "line": 304,
+      "text": "Honour, Hugh and John Fleming. The Visual Arts: A History, 4th ed. Englewood Cliffs, NJ: Prentice-Hall, 1995."
+    },
+    {
+      "line": 310,
+      "text": "Jian, Hang and Guo Qiuhui. Chinese Arts & Crafts: History, Techniques and Forms. Translated by Zhu Youruo and Song Peiming. Beijing: China Intercontinental Press, 2006."
+    },
+    {
+      "line": 316,
+      "text": "Lucie-Smith, Edward. Furniture: A Concise History. New York and Toronto: Oxford University Press, 1979."
+    },
+    {
+      "line": 322,
+      "text": "Oliver, Robert and J. D. Fage. A Short History of Africa. Baltimore: Penguin Books (Penguin African Library), 1962."
+    },
+    {
+      "line": 328,
+      "text": "Ponting, Clive. World History: A New Perspective. London: Chatto & Windus, 2000."
+    },
+    {
+      "line": 334,
+      "text": "Stokstad, Marilyn. Art History. New York: Harry N. Abrams, 1995."
+    },
+    {
+      "line": 342,
+      "text": "Allan, Sarah, “Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm,” Journal of Asian Studies 66, no. 2 (May 2007)."
+    },
+    {
+      "line": 348,
+      "text": "Alpern, Stanley B., \"Did They or Didn't They Invent It? Iron in Sub-Saharan Africa,\" History in Africa 32 (2005)."
+    },
+    {
+      "line": 354,
+      "text": "Beale, Thomas Wight, \"Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,\" Journal of Near Eastern Studies 37, no. 4 (October 1978)."
+    },
+    {
+      "line": 362,
+      "text": "Barbieri-Low, Anthony, “Wheeled Vehicles in the Chinese Bronze Age (c. 2000—741 b.c),” Sino-Platonic Papers 99 (February 2000), http:// www.sino-platonic.org/abstracts/spp099_wheeled_vehicles.html ( accessed September 20, 2011 ) ."
+    },
+    {
+      "line": 366,
+      "text": "Stig-Sørensen, Marie Louise, “Scandinavia in the Bronze Age: Development of Bronze Use,” http://www.jrank.org/history/pages/6478/Scandinavia-In-Bronze-Age.html (accessed October 3, 2011)."
+    },
+    {
+      "line": 368,
+      "text": "( accessed October 3, 2011 )."
+    }
+  ]
+}

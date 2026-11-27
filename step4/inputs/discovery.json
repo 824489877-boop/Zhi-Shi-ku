@@ -1,0 +1,284 @@
+{
+  "version": "1.0",
+  "updated": "2026-11-27",
+  "threshold": 5,
+  "note": "语料里出现、但 12 类原有体系容纳不下的对象，逐条给出裁决。门槛：≥5 个可区分实例才可新增类型；不足者必须给出既有落点或明确不建。verdict 取值见 profile 的 boundary_policy.verdicts。",
+  "candidates": [
+    {
+      "id": "taxon",
+      "zh": "分类群",
+      "verdict": "add",
+      "instances": 6,
+      "vs": [
+        "person",
+        "group",
+        "term"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L8",
+          "quote": "称为“能人”（Homo habilis）"
+        },
+        {
+          "ref": "ch01:L38",
+          "quote": "亚种东非直立人、直立猿人"
+        },
+        {
+          "ref": "ch01:L75",
+          "quote": "穴居人是现代人或智人的一个亚种群"
+        },
+        {
+          "ref": "ch01:L75",
+          "quote": "现代人的祖先智人起源于约200,000年前"
+        }
+      ],
+      "gap": "person 要求可指认的单个自然人，物种不是个体；term 只要求可下定义，承载不了形态、年代与工具行为。原 12 类无处安放。",
+      "decision": "新增域层类型 taxon，子类 species／subspecies／genus／lineage／other，11 个字段。",
+      "fallback": "只有名称、无形态或年代陈述者降为 term；单个个体（遗骸、标本）归 person 的边界说明，不建 taxon。"
+    },
+    {
+      "id": "group",
+      "zh": "人群",
+      "verdict": "add",
+      "instances": 7,
+      "vs": [
+        "institution",
+        "movement",
+        "person"
+      ],
+      "evidence": [
+        {
+          "ref": "cards:03-family-aldobrandini-family.md",
+          "quote": "成员与联姻"
+        },
+        {
+          "ref": "cards:04-family-borghese-family.md",
+          "quote": "分期的活动与财产变化"
+        },
+        {
+          "ref": "ch01:L114",
+          "quote": "原住民艺术家们创造的数百处遗迹"
+        },
+        {
+          "ref": "ch01:L32",
+          "quote": "一些族群通过征服他者追求霸权"
+        }
+      ],
+      "gap": "institution 的判据是章程／职务／雇佣，家族、族群、阶层三样都不满足；person 又不能指认多人。源侧 18 张卡有 2 张 family 卡在停用后无落点。",
+      "decision": "新增域层类型 group，子类 family／household／people／community／class／occupation_group／other，10 个字段。7 个实例中 2 处为泛称（狩猎采集者、游牧群体），按 H14 路由到 term/social_form_name；仍余 5 个可区分实例，达到门槛。",
+      "fallback": "有章程者归 institution；有共同主张与形式语汇者归 movement；泛称不建卡，写 term/social_form_name。"
+    },
+    {
+      "id": "material",
+      "zh": "材料",
+      "verdict": "promote",
+      "instances": 10,
+      "vs": [
+        "work",
+        "term",
+        "procedure"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L44",
+          "quote": "天然的岩石如火石、石英"
+        },
+        {
+          "ref": "ch01:L98",
+          "quote": "玄武岩和绿岩"
+        },
+        {
+          "ref": "ch01:L110",
+          "quote": "找到泥土制造技术"
+        },
+        {
+          "ref": "ch01:L79",
+          "quote": "木材必须有弹性"
+        }
+      ],
+      "gap": "扩展层类型按 profile 需 ≥5 个可区分实例才转正；第1章出现 10 种材料名，其中火石、绿岩、黏土、木材、骨角 5 种满足「跨多件作品可比较应用 + 可考时段」。",
+      "decision": "由扩展层升为域层，移出 extensions；判定不通过的材料名（只出现一次的）并入 work.medium_material。",
+      "fallback": "无法跨作品比较时降为 term（材料名）。"
+    },
+    {
+      "id": "movement",
+      "zh": "流派",
+      "verdict": "hold",
+      "instances": 0,
+      "vs": [
+        "term",
+        "concept",
+        "group"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L38",
+          "quote": "考古学家称为奥杜韦文化（Oldowan）"
+        },
+        {
+          "ref": "ch01:L106",
+          "quote": "早期绳文文化时期"
+        }
+      ],
+      "gap": "第1章 0 实例、源侧 18 卡 0 实例：不足以转正，也不足以按「不足则降级」下判。本章的「文化」都是考古学文化名，没有主张与形式语汇，已由 term/industry_name 承接。",
+      "decision": "保留扩展层，裁决记 hold；补 term/style_name 作为降级落点，使原降级路径可达。触发条件：任一章出现 ≥5 个有主张与形式语汇的流派，或全书画册级语料出现 3 个以上，即转正式域层。",
+      "fallback": "降为 term/style_name（风格名），形式描述并入 work.visual_features。"
+    },
+    {
+      "id": "family",
+      "zh": "家族（作为独立类型）",
+      "verdict": "route",
+      "instances": 2,
+      "route_to": "group/family",
+      "vs": [
+        "institution",
+        "person",
+        "group"
+      ],
+      "evidence": [
+        {
+          "ref": "cards:03-family-aldobrandini-family.md",
+          "quote": "沿革、财产与收藏"
+        },
+        {
+          "ref": "cards:04-family-borghese-family.md",
+          "quote": "联姻、支系与研究入口"
+        }
+      ],
+      "gap": "第一步把 family 整类停用，理由是「亲缘进关系层」；但源侧真实卡确实以家族为分析单位（财产、联姻、收藏），停用后 2 张卡无落点。",
+      "decision": "不恢复独立类型（会与 person、institution 三头重叠）；改为 group 的子类 family 承接。",
+      "fallback": "成员进 person；家族企业有章程者进 institution。"
+    },
+    {
+      "id": "sign_system",
+      "zh": "书写／符号系统",
+      "verdict": "reject",
+      "instances": 3,
+      "vs": [
+        "work",
+        "concept"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L22",
+          "quote": "它们组成了文字"
+        },
+        {
+          "ref": "ch01:L26",
+          "quote": "书写系统的第一批例证"
+        },
+        {
+          "ref": "ch01:L128",
+          "quote": "第一个文字系统"
+        }
+      ],
+      "gap": "本章只有 3 处提及，无构成、机制与规则陈述，达不到 5 个可区分实例，也缺少可建卡的属性。",
+      "decision": "不设类型。有符号清单与组织规则时按 work/system 建；讲主张与争论时按 concept 建。"
+    },
+    {
+      "id": "technocomplex",
+      "zh": "工业复合体（文化 + 器物组合 + 时段）",
+      "verdict": "reject",
+      "instances": 5,
+      "vs": [
+        "term",
+        "movement"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L38",
+          "quote": "奥杜韦文化（Oldowan）"
+        },
+        {
+          "ref": "ch01:L40",
+          "quote": "阿舍利（Acheulean）石器“Mode 2”"
+        },
+        {
+          "ref": "ch01:L75",
+          "quote": "莫斯特（Mousterian）类型"
+        },
+        {
+          "ref": "ch01:L77",
+          "quote": "奥瑞纳（Aurignacian）文化"
+        },
+        {
+          "ref": "ch01:L110",
+          "quote": "绳文（Jomon）时代"
+        }
+      ],
+      "gap": "看似需要新类型，实则复合体的三部分已经各有落点：名称归 term/industry_name，器物逐件归 work，时段归 term.time_range；器物组合是可派生视图，不是独立知识元。",
+      "decision": "不设类型。工业名建 term/industry_name；组合视图由关系层聚合（同一 industry 下的 work 列表），不建卡。"
+    },
+    {
+      "id": "motif",
+      "zh": "纹样／母题",
+      "verdict": "reject",
+      "instances": 3,
+      "vs": [
+        "work",
+        "term"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L110",
+          "quote": "常用装饰为绳子按压所形成的图案"
+        },
+        {
+          "ref": "ch01:L114",
+          "quote": "圆形、轨道形和杯形等几何形状"
+        },
+        {
+          "ref": "ch01:L118",
+          "quote": "彩图1"
+        }
+      ],
+      "gap": "3 处提及均为对某件器物的装饰描述，没有独立命名与谱系，门槛不足。",
+      "decision": "不建卡。写进所属作品的 visual_features；被单独命名并用于指认风格时，才作为 term/style_name 或检索标签。"
+    },
+    {
+      "id": "assemblage",
+      "zh": "器物组合／藏品群",
+      "verdict": "reject",
+      "instances": 3,
+      "vs": [
+        "work",
+        "group"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L40",
+          "quote": "奥杜韦的样品是现存最早可辨识的工具"
+        },
+        {
+          "ref": "ch01:L44",
+          "quote": "阿舍利工具中还包括切肉刀、刮刀"
+        },
+        {
+          "ref": "ch01:L110",
+          "quote": "18,000年前的陶器碎片"
+        }
+      ],
+      "gap": "组合是若干张 work 卡的集合，本身没有独立属性；若建卡会与成员卡重复记载。",
+      "decision": "不建卡。用关系层聚合（同一出土地／同一工业下的作品列表），需要时以查询视图呈现。"
+    },
+    {
+      "id": "dating_method",
+      "zh": "断代方法",
+      "verdict": "route",
+      "instances": 1,
+      "route_to": "procedure/analytical_method",
+      "vs": [
+        "procedure",
+        "term"
+      ],
+      "evidence": [
+        {
+          "ref": "ch01:L114",
+          "quote": "随着碳年代测定技术的精确化"
+        }
+      ],
+      "gap": "本章只作为方法名提及，无步骤；不需要新类型，既有 procedure/analytical_method 已能承接。",
+      "decision": "不新增。他章给出流程时建 procedure/analytical_method；只解释名词时归 term/technical_term。"
+    }
+  ]
+}

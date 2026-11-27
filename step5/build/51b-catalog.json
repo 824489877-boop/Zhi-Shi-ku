@@ -1,0 +1,142 @@
+{
+  "chapter": "第1章 史前时代",
+  "objects": 56,
+  "verdicts": {
+    "admit": 45,
+    "pending": 4,
+    "reject": 7
+  },
+  "roles": {
+    "subject": 41,
+    "actor": 6,
+    "context": 2,
+    "source_document": 3,
+    "mention_only": 1,
+    "subject_matter": 1,
+    "apparatus": 2
+  },
+  "cardable_roles": [
+    "subject",
+    "actor",
+    "context",
+    "source_document"
+  ],
+  "blocked_roles": [
+    "mention_only",
+    "subject_matter",
+    "apparatus"
+  ],
+  "built": [
+    "能人（Homo habilis）",
+    "智人（Homo sapiens）",
+    "穴居人（尼安德特人）",
+    "奥杜韦文化（Oldowan）",
+    "阿舍利（Acheulean）",
+    "奥瑞纳（Aurignacian）",
+    "莫斯特（Mode 3）",
+    "绳文（Jomon）",
+    "Mode 1—Mode 5",
+    "勒瓦卢瓦技术（Levallois）",
+    "三时代体系",
+    "石器时代",
+    "旧石器时代",
+    "中石器时代",
+    "新石器时代",
+    "手斧（型制）",
+    "图1.02 阿舍利手斧（单件）",
+    "图1.01 奥杜韦砍斫器",
+    "图1.03 奥瑞纳 Mode 4 长火石刀",
+    "图1.04 绿岩斧（兰代尔派克产品）",
+    "图1.05 陶制炊具",
+    "陶罐（型制）",
+    "独木舟",
+    "候姆皋弓（Holmgaard bow）",
+    "镰刀",
+    "扁斧",
+    "洞穴壁画",
+    "阿杰尔高原岩画",
+    "黏土",
+    "绿岩",
+    "兰代尔派克斧头工场",
+    "英国湖区",
+    "奥杜韦峡谷",
+    "拉斯科洞窟",
+    "阿纳姆地",
+    "丹麦国家博物馆",
+    "路易斯·利基（Louis Leakey）",
+    "托姆森（Thomsen）",
+    "丹尼尔·威尔逊（Daniel Wilson）",
+    "刘易斯·芒福德（Lewis Mumford）",
+    "阿纳姆地原住民艺术家",
+    "《人类进化过程》（The Transformations of Man）",
+    "《世界历史：新观点》（庞廷）",
+    "《世界历史》（罗伯茨）",
+    "狩猎者和采集者（泛称）"
+  ],
+  "to_build": [],
+  "pending": [
+    {
+      "object": "东非直立人／直立猿人",
+      "role": "subject",
+      "rule": "R4",
+      "wait_for": "他章给出形态、年代或产地陈述时转 admit；在此之前与能人合并会丢信息，故不建卡也不并卡。"
+    },
+    {
+      "object": "书写系统",
+      "role": "subject",
+      "rule": "R5",
+      "wait_for": "他章给出符号清单与组织规则（按 work/system 建），或给出关于起源的争论（按 concept 建）。"
+    },
+    {
+      "object": "丹麦（国）",
+      "role": "context",
+      "rule": "R4",
+      "wait_for": "有对该国史前文化或制度的陈述时转 subject，按 place/country 建卡。"
+    },
+    {
+      "object": "美索不达米亚",
+      "role": "context",
+      "rule": "R4",
+      "wait_for": "他章有城市、文字或制度陈述时按 place/region 建卡。"
+    }
+  ],
+  "reject": [
+    {
+      "object": "《视觉艺术：历史》（Honour & Fleming）",
+      "role": "apparatus",
+      "rule": "R1"
+    },
+    {
+      "object": "《艺术史》（Stokstad）",
+      "role": "apparatus",
+      "rule": "R1"
+    },
+    {
+      "object": "绳纹按压图案／重复几何图形",
+      "role": "subject_matter",
+      "rule": "R1"
+    },
+    {
+      "object": "复合工具",
+      "role": "subject",
+      "rule": "R6"
+    },
+    {
+      "object": "碳年代测定技术",
+      "role": "subject",
+      "rule": "R3"
+    },
+    {
+      "object": "心形斧／锥形斧／卵形斧",
+      "role": "subject",
+      "rule": "R6"
+    },
+    {
+      "object": "坦桑尼亚",
+      "role": "mention_only",
+      "rule": "R1"
+    }
+  ],
+  "refs_ok": 56,
+  "hard_case_diffs": []
+}

@@ -1,0 +1,456 @@
+{
+  "version": "1.0",
+  "updated": "2026-11-27",
+  "note": "语料里真实出现过歧义的对象，逐条给出强制裁决。每条只回答两件事：它属于哪个类型（或明确不建卡），凭什么。refs 指向行号或源卡文件名，可供回查。",
+  "cases": [
+    {
+      "id": "H01",
+      "object": "洞穴壁画（拉斯科、阿尔塔米拉、阿杰尔高原）",
+      "refs": [
+        "ch01:L116",
+        "ch01:L126"
+      ],
+      "candidates": [
+        "work",
+        "place"
+      ],
+      "verdict": "work/rock_art",
+      "rule": "图像本体是被制作的造物，属于作品；洞窟只提供空间坐标，另建 place/site。两卡用 located_at 连接，不把壁画内容写进 place 的字段。"
+    },
+    {
+      "id": "H02",
+      "object": "拉斯科洞窟",
+      "refs": [
+        "ch01:L116"
+      ],
+      "candidates": [
+        "place",
+        "work"
+      ],
+      "verdict": "place/site",
+      "rule": "洞窟是「在……之内」的空间实体，本身不是被设计的造物；洞内壁画另建 work/rock_art。同一地名既是被发现地又被当成作品名时，以空间实体为 place。"
+    },
+    {
+      "id": "H03",
+      "object": "兰代尔派克斧头工场",
+      "refs": [
+        "ch01:L89",
+        "ch01:L98"
+      ],
+      "candidates": [
+        "institution",
+        "place",
+        "procedure"
+      ],
+      "verdict": "place/site",
+      "rule": "「工场」二字不足以建机构卡：来源没有成员、章程、职务或雇佣关系的陈述。只作 place/site，产出关系用 produced_at 指向作品。有成员与组织陈述时才补建 institution/workshop。"
+    },
+    {
+      "id": "H04",
+      "object": "奥杜韦文化",
+      "refs": [
+        "ch01:L38",
+        "ch01:L40"
+      ],
+      "candidates": [
+        "term",
+        "movement",
+        "event"
+      ],
+      "verdict": "term/industry_name",
+      "rule": "它是考古学家给一类石器工业起的名字，没有主张、没有成员名册，不构成 movement；也不是一次性发生。可定义、有命名来源与时段，归 term。"
+    },
+    {
+      "id": "H05",
+      "object": "绳文（Jomon）",
+      "refs": [
+        "ch01:L110"
+      ],
+      "candidates": [
+        "term",
+        "movement"
+      ],
+      "verdict": "term/industry_name",
+      "rule": "同时指文化与时期，但一张卡只能取一个子类：以考古学文化（industry_name）建卡，时期含义写进 definition 与 scope_note。不另建 period_name 卡，避免同一实体两卡各说一半。"
+    },
+    {
+      "id": "H06",
+      "object": "Mode 1—Mode 5",
+      "refs": [
+        "ch01:L40",
+        "ch01:L75",
+        "ch01:L79"
+      ],
+      "candidates": [
+        "term",
+        "concept"
+      ],
+      "verdict": "term/classification",
+      "rule": "五档是分类体系的档位名，不是可争论的思想整体（那是 concept）。Mode 3 与莫斯特指同一实体时，在 usage_history 记别名，不重复建卡。"
+    },
+    {
+      "id": "H07",
+      "object": "石器时代／旧石器时代／中石器时代／新石器时代",
+      "refs": [
+        "ch01:L81",
+        "ch01:L83"
+      ],
+      "candidates": [
+        "term",
+        "event"
+      ],
+      "verdict": "term/period_name",
+      "rule": "时期是可定义、可争议的名称，不是一次性发生。判据不用「有可考用法」，改用「可界定时段」——这正是不以用法为判据的子类例外。"
+    },
+    {
+      "id": "H08",
+      "object": "三时代体系",
+      "refs": [
+        "ch01:L81"
+      ],
+      "candidates": [
+        "concept",
+        "term"
+      ],
+      "verdict": "concept",
+      "rule": "它是一条主张（按石、青铜、铁三种材料分期），可被反驳、有提出者与语境；单个词可定义的才是 term。"
+    },
+    {
+      "id": "H09",
+      "object": "勒瓦卢瓦技术",
+      "refs": [
+        "ch01:L75"
+      ],
+      "candidates": [
+        "procedure",
+        "term",
+        "work"
+      ],
+      "verdict": "procedure/craft_technique",
+      "rule": "有输入（石核）、步骤（通体修理）与产出（预定形状的石片），可重复可传授，归 procedure。术语义只在需要单独解释「勒瓦卢瓦」这一词时另建 term。"
+    },
+    {
+      "id": "H10",
+      "object": "手斧（型制）",
+      "refs": [
+        "ch01:L42",
+        "ch01:L44"
+      ],
+      "candidates": [
+        "work",
+        "term"
+      ],
+      "verdict": "work/tool",
+      "rule": "型制级作品：来源以类名陈述形制、工艺与用途，instance_boundary 写 scope=type。同型制的多件实物不重复建卡。"
+    },
+    {
+      "id": "H11",
+      "object": "图1.02 阿舍利手斧（单件）",
+      "refs": [
+        "ch01:L64"
+      ],
+      "candidates": [
+        "work",
+        "term"
+      ],
+      "verdict": "work/tool",
+      "rule": "单件级作品：有图注、年代区间与形制描述，instance_boundary 写 scope=instance。与「手斧（型制）」那条的型制卡并存，用 instance_of 连接，不合并。"
+    },
+    {
+      "id": "H12",
+      "object": "能人（Homo habilis）",
+      "refs": [
+        "ch01:L8"
+      ],
+      "candidates": [
+        "taxon",
+        "person",
+        "term"
+      ],
+      "verdict": "taxon/species",
+      "rule": "生物分类单元：有学名、年代、工具行为陈述，但不是可指认的单个自然人（person 不成立），也不只是词（term 太薄）。"
+    },
+    {
+      "id": "H13",
+      "object": "穴居人（尼安德特人）",
+      "refs": [
+        "ch01:L75"
+      ],
+      "candidates": [
+        "taxon",
+        "group"
+      ],
+      "verdict": "taxon/subspecies",
+      "rule": "它是生物分类上的亚种，不是社会群体：归属由体质与遗传界定，不由血缘、地缘或认同界定。group 收的是社会群体。"
+    },
+    {
+      "id": "H14",
+      "object": "狩猎者和采集者（泛称）",
+      "refs": [
+        "ch01:L16",
+        "ch01:L96"
+      ],
+      "candidates": [
+        "group",
+        "term",
+        "concept"
+      ],
+      "verdict": "term/social_form_name",
+      "rule": "它不是一个群体，而是一个社会形态名：没有专名、没有可指认的构成，group 的判据（成员与活动）不成立；作为术语可定义、可比较，故归 term/social_form_name。与「人们」「大众」这类无可定义内容的泛称不同——后者才是泛称不建卡。"
+    },
+    {
+      "id": "H15",
+      "object": "阿纳姆地原住民艺术家",
+      "refs": [
+        "ch01:L114"
+      ],
+      "candidates": [
+        "group",
+        "person"
+      ],
+      "verdict": "group/people",
+      "rule": "有多人、有地域、有身份归属与创作陈述，符合 group；不是单个自然人。若来源点名某一位艺术家，另建 person 并用 created_by 连接。"
+    },
+    {
+      "id": "H16",
+      "object": "阿尔多布兰迪尼家族",
+      "refs": [
+        "cards:03-family-aldobrandini-family.md"
+      ],
+      "candidates": [
+        "group",
+        "institution",
+        "person"
+      ],
+      "verdict": "group/family",
+      "rule": "归属规则是血缘与联姻，不是章程、职务或雇佣，institution 的判据过不了；也不是单个自然人。源卡原用 family 类型，本契约改为 group 的子类。"
+    },
+    {
+      "id": "H17",
+      "object": "圣路加学院（Accademia di San Luca）",
+      "refs": [
+        "cards:05-institution-accademia-di-san-luca.md"
+      ],
+      "candidates": [
+        "institution",
+        "group"
+      ],
+      "verdict": "institution/school",
+      "rule": "有章程、职务与成员资格，属 institution；不是靠血缘或认同维系的群体。学院所在的建筑另建 work/building。"
+    },
+    {
+      "id": "H18",
+      "object": "罗马（城）",
+      "refs": [
+        "cards:07-place-rome.md"
+      ],
+      "candidates": [
+        "place",
+        "work"
+      ],
+      "verdict": "place/city",
+      "rule": "城市作为空间与行政实体归 place；城内的建筑、广场、街区分别是 work 与 place/district。不因「城市也是人造物」就归 work。"
+    },
+    {
+      "id": "H19",
+      "object": "丹麦国家博物馆",
+      "refs": [
+        "ch01:L81"
+      ],
+      "candidates": [
+        "institution",
+        "place"
+      ],
+      "verdict": "institution/museum",
+      "rule": "有职能（收藏、陈列）与机构身份，归 institution；馆舍建筑与所在城市另建 work/building 与 place。"
+    },
+    {
+      "id": "H20",
+      "object": "《人类进化过程》（The Transformations of Man）",
+      "refs": [
+        "ch01:L16"
+      ],
+      "candidates": [
+        "publication",
+        "concept",
+        "archive"
+      ],
+      "verdict": "publication/monograph",
+      "rule": "已刊行的书，有作者与书名，归 publication。本章只出现书名与作者、无内容陈述，「内容与论证」「接受与研究」两节整节省略，不得用书名推测论点。"
+    },
+    {
+      "id": "H21",
+      "object": "刘易斯·芒福德",
+      "refs": [
+        "ch01:L16"
+      ],
+      "candidates": [
+        "person",
+        "institution"
+      ],
+      "verdict": "person/theorist",
+      "rule": "单个自然人，且有超出姓名的实质陈述（著作与观点），归 person；其任职机构进关系层。"
+    },
+    {
+      "id": "H22",
+      "object": "独木舟",
+      "refs": [
+        "ch01:L79"
+      ],
+      "candidates": [
+        "work",
+        "material"
+      ],
+      "verdict": "work/vehicle",
+      "rule": "被制作、可使用的水上运载工具，归 work/vehicle（子类已扩为「运载工具（车／船／飞行器）」）。所用木材本身建 material，不写进作品的内容字段。"
+    },
+    {
+      "id": "H23",
+      "object": "图1.05 陶制炊具",
+      "refs": [
+        "ch01:L106",
+        "ch01:L110"
+      ],
+      "candidates": [
+        "work",
+        "material"
+      ],
+      "verdict": "work/ceramics",
+      "rule": "具体一件器物，归 work/ceramics。黏土作为材料另建 material/ceramic；材料卡讲成分与性能，作品卡讲形制与用途。"
+    },
+    {
+      "id": "H24",
+      "object": "黏土",
+      "refs": [
+        "ch01:L110"
+      ],
+      "candidates": [
+        "material",
+        "work",
+        "term"
+      ],
+      "verdict": "material/ceramic",
+      "rule": "材料本身：有可辨识组成与性能，在多件器物上形成可比较的应用，且有可考的应用时段。单件作品的用料写在 work.medium_material，不建材料卡。"
+    },
+    {
+      "id": "H25",
+      "object": "绳纹按压图案／重复几何图形",
+      "refs": [
+        "ch01:L110"
+      ],
+      "candidates": [
+        "work",
+        "term"
+      ],
+      "verdict": "none",
+      "rule": "装饰母题不是独立知识元：写进所属作品的 visual_features；只有当它被单独命名、并被反复用来指认某一风格时，才建 term（风格名）或作为某类型卡的检索标签。"
+    },
+    {
+      "id": "H26",
+      "object": "书写系统",
+      "refs": [
+        "ch01:L22",
+        "ch01:L26",
+        "ch01:L128"
+      ],
+      "candidates": [
+        "work",
+        "concept"
+      ],
+      "verdict": "none",
+      "rule": "本章只有 3 处提及、无构成与机制陈述，证据不足以建卡。若他章给出符号清单与组织规则，按 work/system 建（被设计出来的符号系统）；给出的是主张与争论，则归 concept。"
+    },
+    {
+      "id": "H27",
+      "object": "走出非洲理论／多地区进化说",
+      "refs": [
+        "ch01:L30"
+      ],
+      "candidates": [
+        "concept",
+        "term",
+        "movement"
+      ],
+      "verdict": "concept",
+      "rule": "有命题（现代人类起源于非洲并迁出）、有提出者、有对抗理论、有证据检验，属 concept。movement 要求共同主张之外还有形式取向与多名行动者，此处不成立。"
+    },
+    {
+      "id": "H28",
+      "object": "复合工具",
+      "refs": [
+        "ch01:L79"
+      ],
+      "candidates": [
+        "work",
+        "procedure"
+      ],
+      "verdict": "none",
+      "rule": "「复合」是属性不是类型：属性写进具体作品的 format_structure（两种材料结合）；把材料固定到杆上的操作归 procedure/assembly。不为属性建卡。"
+    },
+    {
+      "id": "H29",
+      "object": "阿杰尔高原岩刻",
+      "refs": [
+        "ch01:L126"
+      ],
+      "candidates": [
+        "work",
+        "place"
+      ],
+      "verdict": "work/rock_art",
+      "rule": "与「洞穴壁画」同判：图像归 work/rock_art，高原归 place/region。两卡用 located_at 连接。"
+    },
+    {
+      "id": "H30",
+      "object": "碳年代测定技术",
+      "refs": [
+        "ch01:L114"
+      ],
+      "candidates": [
+        "procedure",
+        "term"
+      ],
+      "verdict": "none",
+      "rule": "本章只作为方法名提及，没有输入、步骤与产出，procedure 的判据不成立，不建卡。他章给出流程时再建 procedure/analytical_method。"
+    },
+    {
+      "id": "H31",
+      "object": "《Patrons and Painters》（源卡作 archive）",
+      "refs": [
+        "cards:11-archive-patrons-and-painters.md"
+      ],
+      "candidates": [
+        "archive",
+        "publication"
+      ],
+      "verdict": "publication/monograph",
+      "rule": "已刊行、有出版与版本信息的书，按本契约归 publication；源卡归 archive 属旧范式遗留。archive 只收未刊、需档号或叶码定位的材料。迁移时改类型并保留原证据。"
+    },
+    {
+      "id": "H32",
+      "object": "已编校出版的通信集",
+      "refs": [
+        "cards:12-archive-montaiglon-academy-correspondence.md"
+      ],
+      "candidates": [
+        "archive",
+        "publication"
+      ],
+      "verdict": "publication/edited_volume",
+      "rule": "有编者与版次的通信集是出版物；未刊原件、单封信归 archive。判断只看出版状态，不看主题是不是「通信」。"
+    },
+    {
+      "id": "H33",
+      "object": "委托契约程序",
+      "refs": [
+        "cards:15-procedure-commission-contracting.md"
+      ],
+      "candidates": [
+        "procedure",
+        "event"
+      ],
+      "verdict": "procedure/design_method",
+      "rule": "可重复的缔约做法，有角色、协商事项与产出，归 procedure；某一次具体委托的谈判与签署才是 event。"
+    }
+  ]
+}

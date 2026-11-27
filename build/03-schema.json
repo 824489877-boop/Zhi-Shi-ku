@@ -1,0 +1,2162 @@
+{
+  "$schema": "my-agent-kds/contract@1.0",
+  "profile": "design-history",
+  "domain": {
+    "name_zh": "设计史论",
+    "name_en": "Design History and Theory",
+    "scope": "以现代设计的发生、传播与争论为对象，覆盖产品、家具、平面、字体、室内、建筑、展览与设计系统，兼及工艺、材料、机构、教育与理论话语。",
+    "period": "约 1750 年至今，重点为 19 世纪中叶以来的工业化设计。",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "source_kinds": [
+      "专著与图录",
+      "期刊与宣言",
+      "未刊档案与图纸",
+      "数据集",
+      "机构与馆藏记录"
+    ],
+    "primary_use": "为设计史论研究与写作提供可追溯的知识元、关系与主题结构。"
+  },
+  "input_digest": "5ded3d8e4c2d692f270187cc5eb7c21413a8605a0f44a2b3c35eb676703eb489",
+  "layers": {
+    "person": "core",
+    "group": "domain",
+    "taxon": "domain",
+    "institution": "core",
+    "work": "core",
+    "publication": "core",
+    "archive": "domain",
+    "term": "core",
+    "concept": "domain",
+    "movement": "extension",
+    "material": "domain",
+    "procedure": "domain",
+    "event": "core",
+    "place": "domain"
+  },
+  "frontmatter": {
+    "required": [
+      "title",
+      "name_en",
+      "type",
+      "sub_type",
+      "role",
+      "sources",
+      "created",
+      "updated"
+    ],
+    "derived": [
+      "evidence_status",
+      "confidence",
+      "source_count"
+    ],
+    "optional": [
+      "aliases",
+      "status",
+      "consensus",
+      "process_ref",
+      "last_verified",
+      "review_due",
+      "disambiguation",
+      "links",
+      "location",
+      "tags",
+      "conflicts",
+      "change_log"
+    ],
+    "enums": {
+      "type": [
+        "person",
+        "group",
+        "taxon",
+        "institution",
+        "work",
+        "publication",
+        "archive",
+        "term",
+        "concept",
+        "movement",
+        "material",
+        "procedure",
+        "event",
+        "place"
+      ],
+      "sub_type": {
+        "person": [
+          "designer",
+          "architect",
+          "craftsperson",
+          "entrepreneur",
+          "theorist",
+          "educator",
+          "artist",
+          "engineer",
+          "editor",
+          "scholar",
+          "other"
+        ],
+        "group": [
+          "family",
+          "household",
+          "people",
+          "community",
+          "class",
+          "occupation_group",
+          "other"
+        ],
+        "taxon": [
+          "species",
+          "subspecies",
+          "genus",
+          "lineage",
+          "other"
+        ],
+        "institution": [
+          "company",
+          "design_office",
+          "school",
+          "university",
+          "museum",
+          "association",
+          "publisher",
+          "government_agency",
+          "workshop",
+          "other"
+        ],
+        "work": [
+          "product",
+          "furniture",
+          "lighting",
+          "graphic",
+          "poster",
+          "typeface",
+          "packaging",
+          "interior",
+          "building",
+          "exhibition_design",
+          "system",
+          "textile",
+          "ceramics",
+          "vehicle",
+          "tool",
+          "weapon",
+          "rock_art",
+          "other"
+        ],
+        "publication": [
+          "monograph",
+          "journal_article",
+          "manifesto",
+          "catalogue",
+          "report",
+          "textbook",
+          "edited_volume",
+          "magazine_issue",
+          "other"
+        ],
+        "archive": [
+          "correspondence",
+          "manuscript",
+          "drawing",
+          "patent",
+          "catalogue_original",
+          "photograph",
+          "administrative_record",
+          "clipping",
+          "other"
+        ],
+        "term": [
+          "concept_name",
+          "design_principle",
+          "classification",
+          "technical_term",
+          "translation_term",
+          "period_name",
+          "industry_name",
+          "style_name",
+          "social_form_name",
+          "other"
+        ],
+        "concept": [
+          "design_theory",
+          "ideology",
+          "doctrine",
+          "program",
+          "critique",
+          "other"
+        ],
+        "movement": [
+          "style",
+          "movement",
+          "school_of_thought",
+          "reform_movement",
+          "avant_garde",
+          "other"
+        ],
+        "material": [
+          "metal",
+          "wood",
+          "plastic",
+          "glass",
+          "ceramic",
+          "textile",
+          "composite",
+          "paper",
+          "stone",
+          "other"
+        ],
+        "procedure": [
+          "manufacturing",
+          "craft_technique",
+          "design_method",
+          "finishing",
+          "assembly",
+          "analytical_method",
+          "other"
+        ],
+        "event": [
+          "exhibition",
+          "competition",
+          "founding",
+          "conference",
+          "reform",
+          "strike",
+          "publication_event",
+          "disaster",
+          "other"
+        ],
+        "place": [
+          "city",
+          "region",
+          "site",
+          "campus",
+          "district",
+          "other"
+        ]
+      },
+      "role": [
+        "subject",
+        "actor",
+        "context",
+        "source_document",
+        "mention_only",
+        "subject_matter",
+        "apparatus"
+      ],
+      "role_cardable": [
+        "subject",
+        "actor",
+        "context",
+        "source_document"
+      ],
+      "role_blocked": [
+        "mention_only",
+        "subject_matter",
+        "apparatus"
+      ],
+      "status": [
+        "active",
+        "superseded"
+      ],
+      "evidence_status": [
+        "unverified",
+        "source_backed",
+        "partially_verified",
+        "externally_verified",
+        "model_supported"
+      ],
+      "confidence": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "consensus": [
+        "tentative",
+        "confirmed",
+        "disputed"
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "描述",
+      "required": true,
+      "rule": "中英双语，语义对应，1–3 句。写对象是什么、边界在哪、与本体系的关系。不得用「本来源限于……」替代对象描述。"
+    },
+    {
+      "id": "知识主体",
+      "required": true,
+      "rule": "按类型填写专有字段。单值用散文，多条目用表格且末列为证据；每个值可追溯。关系不得写入本节。"
+    },
+    {
+      "id": "来源语境",
+      "required": true,
+      "rule": "本来源的语境、条件、例外与覆盖范围；区分来源的概括与撰写者的分析。"
+    },
+    {
+      "id": "外部补足",
+      "required": false,
+      "rule": "外部材料提供的新增知识，附来源与归属。只有 URL 或「仅供身份导航」不算补足。"
+    },
+    {
+      "id": "历史意义",
+      "required": false,
+      "rule": "对象在具体历史条件中的作用；区分来源评价与研究分析。禁止「具有重要意义」类套话。"
+    },
+    {
+      "id": "评价与争议",
+      "required": false,
+      "rule": "具名评价与撰写者判断分开，不把批评写成定论。无实质内容整节省略。"
+    },
+    {
+      "id": "比较与研究问题",
+      "required": false,
+      "rule": "相似与差异、可追问的联系、尚未证实的解释。未构成正式关系也要保留比较线索。"
+    },
+    {
+      "id": "在层级体系中的位置",
+      "required": false,
+      "rule": "对哪个研究问题提供什么材料，承担什么角色。不写批次操作流水账。"
+    },
+    {
+      "id": "关系",
+      "required": true,
+      "rule": "按宾语类型分组，每行一个受控谓词，链接到对方卡。无关系写「（暂无）」，不写推测。"
+    },
+    {
+      "id": "验证状态",
+      "required": true,
+      "rule": "当前证据范围、方法、日期、差异及未解决事项。不以单个身份命中宣称全部内容通过。"
+    },
+    {
+      "id": "验证历史",
+      "required": false,
+      "rule": "以前验证了什么、平台、URL、日期及结论是否被后证据取代。不用本轮未访问抹掉先前记录。"
+    },
+    {
+      "id": "参考文献",
+      "required": true,
+      "rule": "完整引用、页码／图号／跨度、网页链接和可核查定位。不只列仓库路径或来源名称。"
+    }
+  ],
+  "types": [
+    {
+      "id": "person",
+      "zh": "人物",
+      "layer": "core",
+      "question": "这是谁，他/她做了什么？",
+      "test": "可指认到单个自然人，且来源对其有超出姓名的实质陈述。",
+      "boundary": "与其所属机构、所参与流派分建；任职与成员关系进关系层，不写进内容。",
+      "sub_types": [
+        {
+          "id": "designer",
+          "zh": "设计师"
+        },
+        {
+          "id": "architect",
+          "zh": "建筑师"
+        },
+        {
+          "id": "craftsperson",
+          "zh": "工匠／技师"
+        },
+        {
+          "id": "entrepreneur",
+          "zh": "企业家／制造商"
+        },
+        {
+          "id": "theorist",
+          "zh": "理论家／批评家"
+        },
+        {
+          "id": "educator",
+          "zh": "教育家"
+        },
+        {
+          "id": "artist",
+          "zh": "艺术家"
+        },
+        {
+          "id": "engineer",
+          "zh": "工程师"
+        },
+        {
+          "id": "editor",
+          "zh": "编者／出版人"
+        },
+        {
+          "id": "scholar",
+          "zh": "学者／考古学家"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "name_original",
+          "zh": "原文姓名",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "birth_death",
+          "zh": "生卒",
+          "level": "core",
+          "value": "日期或区间"
+        },
+        {
+          "id": "birthplace",
+          "zh": "出生地",
+          "level": "conditional",
+          "value": "地名"
+        },
+        {
+          "id": "nationality",
+          "zh": "国籍／文化归属",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "occupation",
+          "zh": "身份／职业",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "active_period",
+          "zh": "活动时期",
+          "level": "core",
+          "value": "区间或世纪"
+        },
+        {
+          "id": "education_training",
+          "zh": "学历与训练",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "expertise",
+          "zh": "专业领域",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "contribution_scope",
+          "zh": "贡献范围",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "major_contributions",
+          "zh": "主要贡献",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "awards",
+          "zh": "奖项与荣誉",
+          "level": "optional",
+          "value": "列表"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "父母、配偶、子女等亲缘",
+        "师承与受教关系",
+        "任职与成员身份",
+        "合作与赞助",
+        "作品归属",
+        "影响与被影响"
+      ]
+    },
+    {
+      "id": "group",
+      "zh": "人群",
+      "layer": "domain",
+      "question": "这是哪一群人，他们凭什么算作一群，做了什么？",
+      "test": "由可陈述的归属规则（血缘、婚姻、地域、身份或自我认同）界定的多人集合，且来源对其构成、活动或处境有实质陈述。",
+      "boundary": "有章程、职务或雇佣关系者归 institution；有共同主张与形式取向者归 movement；单个自然人归 person；生物分类单元归 taxon。",
+      "sub_types": [
+        {
+          "id": "family",
+          "zh": "家族"
+        },
+        {
+          "id": "household",
+          "zh": "家庭／家户"
+        },
+        {
+          "id": "people",
+          "zh": "族群／民族"
+        },
+        {
+          "id": "community",
+          "zh": "社群／聚落"
+        },
+        {
+          "id": "class",
+          "zh": "阶层／等级"
+        },
+        {
+          "id": "occupation_group",
+          "zh": "职业群体"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "group_name_original",
+          "zh": "原文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "group_name_zh",
+          "zh": "中文名",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "membership_rule",
+          "zh": "归属规则",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "composition_scale",
+          "zh": "构成与规模",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "period_active",
+          "zh": "存续时段",
+          "level": "conditional",
+          "value": "区间"
+        },
+        {
+          "id": "region",
+          "zh": "分布与所在地",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "livelihood",
+          "zh": "生计与经济基础",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "internal_organization",
+          "zh": "内部组织",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "representation",
+          "zh": "被表述的方式",
+          "level": "optional",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "成员个人",
+        "所属机构与文化",
+        "该群体参与的展览与事件"
+      ]
+    },
+    {
+      "id": "taxon",
+      "zh": "分类群",
+      "layer": "domain",
+      "question": "这是哪一类生物，它什么时候存在，做了什么？",
+      "test": "有一个被命名并界定的生物分类单元（种、亚种或属），且来源对其形态、年代或行为有超出名称的实质陈述。",
+      "boundary": "具体某个个体归 person；只有名称而无形态、年代或行为陈述的归 term；社会群体归 group。",
+      "sub_types": [
+        {
+          "id": "species",
+          "zh": "种"
+        },
+        {
+          "id": "subspecies",
+          "zh": "亚种"
+        },
+        {
+          "id": "genus",
+          "zh": "属"
+        },
+        {
+          "id": "lineage",
+          "zh": "谱系／支系"
+        },
+        {
+          "id": "other",
+          "zh": "其他阶元"
+        }
+      ],
+      "fields": [
+        {
+          "id": "taxon_name_original",
+          "zh": "学名",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "taxon_name_zh",
+          "zh": "中文名",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "rank",
+          "zh": "阶元",
+          "level": "conditional",
+          "value": "枚举"
+        },
+        {
+          "id": "authority",
+          "zh": "命名者与年份",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "common_names",
+          "zh": "俗名与旧称",
+          "level": "optional",
+          "value": "列表"
+        },
+        {
+          "id": "existence_range",
+          "zh": "存在年代",
+          "level": "core",
+          "value": "区间"
+        },
+        {
+          "id": "geographic_range",
+          "zh": "分布范围",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "morphology",
+          "zh": "形态特征",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "behavior_evidence",
+          "zh": "行为与技术证据",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "taxonomic_debate",
+          "zh": "分类争议",
+          "level": "optional",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "具体个体（考古标本、遗骸）",
+        "社会群体与族群",
+        "所属文化或工业类型"
+      ]
+    },
+    {
+      "id": "institution",
+      "zh": "机构",
+      "layer": "core",
+      "question": "这个组织是什么，它做了什么？",
+      "test": "成员资格由章程、职务或雇佣关系决定，且来源对其职能有实质陈述。",
+      "boundary": "与同名建筑、品牌、母公司和前身分建；机构不是地点，也不是政治实体。",
+      "sub_types": [
+        {
+          "id": "company",
+          "zh": "企业／制造商"
+        },
+        {
+          "id": "design_office",
+          "zh": "设计事务所"
+        },
+        {
+          "id": "school",
+          "zh": "学校／学院"
+        },
+        {
+          "id": "university",
+          "zh": "大学"
+        },
+        {
+          "id": "museum",
+          "zh": "博物馆／展陈机构"
+        },
+        {
+          "id": "association",
+          "zh": "协会／团体"
+        },
+        {
+          "id": "publisher",
+          "zh": "出版社／期刊社"
+        },
+        {
+          "id": "government_agency",
+          "zh": "政府机构"
+        },
+        {
+          "id": "workshop",
+          "zh": "工坊／工厂"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "official_name",
+          "zh": "正式名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "name_zh",
+          "zh": "中文名",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "founded",
+          "zh": "成立／开放",
+          "level": "core",
+          "value": "日期或年份"
+        },
+        {
+          "id": "dissolved",
+          "zh": "终止",
+          "level": "conditional",
+          "value": "日期或年份"
+        },
+        {
+          "id": "headquarters",
+          "zh": "所在地",
+          "level": "core",
+          "value": "地名"
+        },
+        {
+          "id": "functions",
+          "zh": "职能",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "organizational_scope",
+          "zh": "组织范围",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "products_services",
+          "zh": "产品与业务",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "design_function",
+          "zh": "设计职能",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "collections",
+          "zh": "收藏范围",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "publishing_program",
+          "zh": "出版项目",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "historical_role",
+          "zh": "历史角色",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "负责人、成员、员工",
+        "上级与下属机构",
+        "前身与继承机构",
+        "委托与赞助",
+        "馆藏具体作品",
+        "建筑与地址"
+      ]
+    },
+    {
+      "id": "work",
+      "zh": "作品",
+      "layer": "core",
+      "question": "这件东西是什么，它如何被设计出来？",
+      "test": "被制作、可被观看或使用的造物；有可描述的形制、材料或视觉组织。",
+      "boundary": "单件作品与系列、版本、复制品分别判断；建筑在本域作为 work 的子类，不另建类型。",
+      "sub_types": [
+        {
+          "id": "product",
+          "zh": "工业产品"
+        },
+        {
+          "id": "furniture",
+          "zh": "家具"
+        },
+        {
+          "id": "lighting",
+          "zh": "灯具"
+        },
+        {
+          "id": "graphic",
+          "zh": "平面设计"
+        },
+        {
+          "id": "poster",
+          "zh": "海报"
+        },
+        {
+          "id": "typeface",
+          "zh": "字体／字样"
+        },
+        {
+          "id": "packaging",
+          "zh": "包装"
+        },
+        {
+          "id": "interior",
+          "zh": "室内"
+        },
+        {
+          "id": "building",
+          "zh": "建筑"
+        },
+        {
+          "id": "exhibition_design",
+          "zh": "展览设计"
+        },
+        {
+          "id": "system",
+          "zh": "设计系统／导视"
+        },
+        {
+          "id": "textile",
+          "zh": "纺织"
+        },
+        {
+          "id": "ceramics",
+          "zh": "陶瓷"
+        },
+        {
+          "id": "vehicle",
+          "zh": "运载工具（车／船／飞行器）"
+        },
+        {
+          "id": "tool",
+          "zh": "工具"
+        },
+        {
+          "id": "weapon",
+          "zh": "武器／投射器"
+        },
+        {
+          "id": "rock_art",
+          "zh": "岩画／石刻"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "title_original",
+          "zh": "原名／型号",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "date",
+          "zh": "时间",
+          "level": "core",
+          "value": "日期或区间"
+        },
+        {
+          "id": "attribution_status",
+          "zh": "归属状态",
+          "level": "core",
+          "value": "枚举：confirmed｜attributed｜disputed｜unknown"
+        },
+        {
+          "id": "medium_material",
+          "zh": "材料与媒介",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "technique",
+          "zh": "主要工艺",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "dimensions",
+          "zh": "尺寸",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "format_structure",
+          "zh": "形制与结构",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "visual_features",
+          "zh": "视觉特征",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "function_use",
+          "zh": "功能与使用",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "information_encoding",
+          "zh": "信息编码",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "production_context",
+          "zh": "生产条件",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "collection_current",
+          "zh": "收藏与现状",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "image_assets",
+          "zh": "图像资产",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "design_analysis",
+          "zh": "设计分析",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "significance",
+          "zh": "设计史意义",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "instance_boundary",
+          "zh": "实例边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "创作者、设计者、作坊",
+        "委托人与赞助人",
+        "收藏与所有权变迁",
+        "所属流派与机构",
+        "使用过的工艺与材料（作为对象）",
+        "相关事件"
+      ]
+    },
+    {
+      "id": "publication",
+      "zh": "出版物",
+      "layer": "core",
+      "question": "这部出版物是什么，它主张了什么？",
+      "test": "经刊行、具书目身份，可被引用到版本与页码。",
+      "boundary": "未刊手稿、信件、图纸归 archive；单篇文章与其所在期刊分别判断。",
+      "sub_types": [
+        {
+          "id": "monograph",
+          "zh": "专著"
+        },
+        {
+          "id": "journal_article",
+          "zh": "期刊论文"
+        },
+        {
+          "id": "manifesto",
+          "zh": "宣言／纲领"
+        },
+        {
+          "id": "catalogue",
+          "zh": "图录／样本册"
+        },
+        {
+          "id": "report",
+          "zh": "报告"
+        },
+        {
+          "id": "textbook",
+          "zh": "教材"
+        },
+        {
+          "id": "edited_volume",
+          "zh": "编著／文集"
+        },
+        {
+          "id": "magazine_issue",
+          "zh": "期刊／期号"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "title_original",
+          "zh": "原题名",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "publisher",
+          "zh": "出版者",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "publication_place",
+          "zh": "出版地",
+          "level": "core",
+          "value": "地名"
+        },
+        {
+          "id": "publication_year",
+          "zh": "出版年",
+          "level": "core",
+          "value": "年份"
+        },
+        {
+          "id": "edition",
+          "zh": "版次",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "volume_issue",
+          "zh": "卷期",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "pages",
+          "zh": "页数／图版",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "language",
+          "zh": "语言",
+          "level": "core",
+          "value": "语言代码或名称"
+        },
+        {
+          "id": "identifiers",
+          "zh": "标识符",
+          "level": "conditional",
+          "value": "列表：DOI／ISBN／OCLC"
+        },
+        {
+          "id": "contents",
+          "zh": "内容结构",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "core_arguments",
+          "zh": "核心论点",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "methodology",
+          "zh": "方法",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "key_concepts",
+          "zh": "提出的概念",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "reception",
+          "zh": "接受与影响",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "bibliographic_boundary",
+          "zh": "书目边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "作者、编者、译者",
+        "所属机构与丛书",
+        "被引用与被评论",
+        "相关作品与事件"
+      ]
+    },
+    {
+      "id": "archive",
+      "zh": "档案",
+      "layer": "domain",
+      "question": "这份文献是什么，它记录了什么？",
+      "test": "以文献形态存在、可定位到档号或叶码，且未以出版物形式流通。",
+      "boundary": "已刊行者归 publication；一封信与一部通信集分别建卡。",
+      "sub_types": [
+        {
+          "id": "correspondence",
+          "zh": "书信"
+        },
+        {
+          "id": "manuscript",
+          "zh": "手稿"
+        },
+        {
+          "id": "drawing",
+          "zh": "图纸／草图"
+        },
+        {
+          "id": "patent",
+          "zh": "专利"
+        },
+        {
+          "id": "catalogue_original",
+          "zh": "原始样本／目录"
+        },
+        {
+          "id": "photograph",
+          "zh": "照片"
+        },
+        {
+          "id": "administrative_record",
+          "zh": "行政／企业档案"
+        },
+        {
+          "id": "clipping",
+          "zh": "剪报"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "title_original",
+          "zh": "原题名",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "date_created",
+          "zh": "成文时间",
+          "level": "core",
+          "value": "日期或区间"
+        },
+        {
+          "id": "place_created",
+          "zh": "成文地点",
+          "level": "conditional",
+          "value": "地名"
+        },
+        {
+          "id": "carrier",
+          "zh": "载体形态",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "extent",
+          "zh": "数量与尺寸",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "language",
+          "zh": "语言",
+          "level": "core",
+          "value": "语言代码或名称"
+        },
+        {
+          "id": "content_summary",
+          "zh": "内容摘要",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "shelfmark",
+          "zh": "档号／索书号",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "provenance",
+          "zh": "来源与递藏",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "publication_status",
+          "zh": "刊布状态",
+          "level": "core",
+          "value": "枚举：未刊｜已刊｜刊录｜转引"
+        },
+        {
+          "id": "transcription_status",
+          "zh": "释读状态",
+          "level": "core",
+          "value": "枚举：原件｜影像｜释读｜转录"
+        },
+        {
+          "id": "access_note",
+          "zh": "访问条件",
+          "level": "optional",
+          "value": "文本"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "作者与收信人",
+        "保管机构",
+        "所属档案系列",
+        "被刊录于何出版物",
+        "涉及的人物与作品"
+      ]
+    },
+    {
+      "id": "term",
+      "zh": "术语",
+      "layer": "core",
+      "question": "这个词是什么意思？",
+      "test": "可下定义，指向一个具体词或固定词组，有可考的用法。例外：`period_name`、`industry_name`、`style_name`、`social_form_name` 四个子类不以「用法」为判据，改以「可界定的时段、所指范围或风格特征」为判据。",
+      "boundary": "需要多个术语才能说清的思想整体归 concept；可重复的操作归 procedure。",
+      "sub_types": [
+        {
+          "id": "concept_name",
+          "zh": "概念名称"
+        },
+        {
+          "id": "design_principle",
+          "zh": "设计原则"
+        },
+        {
+          "id": "classification",
+          "zh": "分类名称"
+        },
+        {
+          "id": "technical_term",
+          "zh": "技术术语"
+        },
+        {
+          "id": "translation_term",
+          "zh": "译名／对译词"
+        },
+        {
+          "id": "period_name",
+          "zh": "时期名"
+        },
+        {
+          "id": "industry_name",
+          "zh": "考古学文化／工业类型"
+        },
+        {
+          "id": "style_name",
+          "zh": "风格名"
+        },
+        {
+          "id": "social_form_name",
+          "zh": "社会形态名"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "term_original",
+          "zh": "原文术语",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "term_original_language",
+          "zh": "原文语言",
+          "level": "core",
+          "value": "语言代码或名称"
+        },
+        {
+          "id": "term_zh",
+          "zh": "中文术语",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "translation_status",
+          "zh": "译名状态",
+          "level": "core",
+          "value": "枚举：confirmed｜provisional｜disputed｜machine_suggested"
+        },
+        {
+          "id": "definition",
+          "zh": "定义",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "scope_note",
+          "zh": "适用范围",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "time_range",
+          "zh": "所指时段",
+          "level": "conditional",
+          "value": "区间"
+        },
+        {
+          "id": "characteristics",
+          "zh": "必要特征",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "etymology",
+          "zh": "词源",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "earliest_use",
+          "zh": "最早用例",
+          "level": "conditional",
+          "value": "文本＋定位"
+        },
+        {
+          "id": "usage_history",
+          "zh": "用法变迁",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "distinctions",
+          "zh": "概念辨析",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "translation_note",
+          "zh": "译名说明",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "提出者",
+        "上位、下位与相邻术语",
+        "使用该术语的流派与文献",
+        "作为实例的作品"
+      ]
+    },
+    {
+      "id": "concept",
+      "zh": "观念",
+      "layer": "domain",
+      "question": "这个观念主张什么？",
+      "test": "需要一个以上术语才能说清的思想整体，有可辨识的主张与提出语境。",
+      "boundary": "单词可定义者归 term；有组织形式与成员者归 movement；具体一次发生归 event。",
+      "sub_types": [
+        {
+          "id": "design_theory",
+          "zh": "设计理论"
+        },
+        {
+          "id": "ideology",
+          "zh": "意识形态"
+        },
+        {
+          "id": "doctrine",
+          "zh": "教义／信条"
+        },
+        {
+          "id": "program",
+          "zh": "纲领／方案"
+        },
+        {
+          "id": "critique",
+          "zh": "批评立场"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "concept_original",
+          "zh": "原文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "concept_zh",
+          "zh": "中文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "proposition",
+          "zh": "核心主张",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "constituent_terms",
+          "zh": "构成术语",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "context",
+          "zh": "提出语境",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "period",
+          "zh": "有效时期",
+          "level": "core",
+          "value": "区间或世纪"
+        },
+        {
+          "id": "evolution",
+          "zh": "演变",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "impact",
+          "zh": "影响",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "critiques",
+          "zh": "争议与批评",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "提出者与追随者",
+        "承载文献",
+        "所属流派",
+        "作为例证的作品"
+      ]
+    },
+    {
+      "id": "movement",
+      "zh": "流派",
+      "layer": "extension",
+      "question": "这个流派或运动是什么，它主张并做成了什么？",
+      "test": "有可辨识的共同主张与形式取向，跨越多个行动者或机构，且有可界定的时段。",
+      "boundary": "单一机构归 institution；单一主张归 concept；仅时间段与风格描述而无主张者，作为 term 的风格名处理。",
+      "sub_types": [
+        {
+          "id": "style",
+          "zh": "风格"
+        },
+        {
+          "id": "movement",
+          "zh": "运动"
+        },
+        {
+          "id": "school_of_thought",
+          "zh": "学派"
+        },
+        {
+          "id": "reform_movement",
+          "zh": "改革运动"
+        },
+        {
+          "id": "avant_garde",
+          "zh": "先锋派"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "movement_original",
+          "zh": "原文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "movement_zh",
+          "zh": "中文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "period",
+          "zh": "起止时段",
+          "level": "core",
+          "value": "区间"
+        },
+        {
+          "id": "geography",
+          "zh": "地域范围",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "defining_claims",
+          "zh": "核心主张",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "formal_repertoire",
+          "zh": "形式语汇",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "diffusion",
+          "zh": "传播",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "historiography",
+          "zh": "史学与命名",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "代表人物与机构",
+        "代表作品",
+        "前后继承的流派",
+        "相关展览与出版物"
+      ]
+    },
+    {
+      "id": "material",
+      "zh": "材料",
+      "layer": "domain",
+      "question": "这种材料是什么，它为什么改变了设计？",
+      "test": "有可辨识的组成与性能，在多个设计中形成可比较的应用，且有可考的开发或应用时段。",
+      "boundary": "具体一件产品的用料归 work；加工方法归 procedure；材料作为知识对象单独建卡。",
+      "sub_types": [
+        {
+          "id": "metal",
+          "zh": "金属"
+        },
+        {
+          "id": "wood",
+          "zh": "木材"
+        },
+        {
+          "id": "plastic",
+          "zh": "塑料／合成材料"
+        },
+        {
+          "id": "glass",
+          "zh": "玻璃"
+        },
+        {
+          "id": "ceramic",
+          "zh": "陶瓷"
+        },
+        {
+          "id": "textile",
+          "zh": "纺织材料"
+        },
+        {
+          "id": "composite",
+          "zh": "复合材料"
+        },
+        {
+          "id": "paper",
+          "zh": "纸与纸基材料"
+        },
+        {
+          "id": "stone",
+          "zh": "石料"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "material_name_original",
+          "zh": "原文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "material_name_zh",
+          "zh": "中文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "composition",
+          "zh": "组成与结构",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "properties",
+          "zh": "性能",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "development_period",
+          "zh": "开发与应用时期",
+          "level": "core",
+          "value": "区间"
+        },
+        {
+          "id": "applications",
+          "zh": "设计应用",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "constraints",
+          "zh": "加工与使用限制",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "supply_economics",
+          "zh": "供应与成本",
+          "level": "conditional",
+          "value": "散文"
+        },
+        {
+          "id": "environmental_note",
+          "zh": "环境与健康",
+          "level": "optional",
+          "value": "散文"
+        },
+        {
+          "id": "significance",
+          "zh": "设计史意义",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "开发者与专利人",
+        "使用该材料的作品",
+        "相关工艺",
+        "供应企业与产地"
+      ]
+    },
+    {
+      "id": "procedure",
+      "zh": "工艺",
+      "layer": "domain",
+      "question": "一般怎么做，为什么有效？",
+      "test": "可重复、可传授，有输入、步骤与产出，且不限于一次具体发生。",
+      "boundary": "只描述「怎么做」；「是什么」归 term，材料本身归 material，一次实施归 event。",
+      "sub_types": [
+        {
+          "id": "manufacturing",
+          "zh": "制造工艺"
+        },
+        {
+          "id": "craft_technique",
+          "zh": "手工艺技法"
+        },
+        {
+          "id": "design_method",
+          "zh": "设计方法"
+        },
+        {
+          "id": "finishing",
+          "zh": "表面处理"
+        },
+        {
+          "id": "assembly",
+          "zh": "连接与装配"
+        },
+        {
+          "id": "analytical_method",
+          "zh": "分析方法"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "action_name",
+          "zh": "动作名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "purpose",
+          "zh": "目的",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "inputs",
+          "zh": "输入",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "tools_equipment",
+          "zh": "工具与设备",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "process_steps",
+          "zh": "步骤",
+          "level": "core",
+          "value": "有序列表"
+        },
+        {
+          "id": "operating_mechanism",
+          "zh": "作用原理",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "outputs",
+          "zh": "产出",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "constraints",
+          "zh": "条件与限制",
+          "level": "core",
+          "value": "列表"
+        },
+        {
+          "id": "quality_criteria",
+          "zh": "质量判据",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "roles",
+          "zh": "角色分工",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "period_developed",
+          "zh": "发展时期",
+          "level": "conditional",
+          "value": "区间"
+        },
+        {
+          "id": "historical_context",
+          "zh": "历史语境",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "发明者与实践者",
+        "使用该工艺的作品",
+        "相关材料",
+        "实施该工艺的事件与企业"
+      ]
+    },
+    {
+      "id": "event",
+      "zh": "事件",
+      "layer": "core",
+      "question": "发生了什么，结果如何？",
+      "test": "一次性、有起止时间与参与者，可与其他发生项区分。",
+      "boundary": "持续多年的运动归 movement；制度化的常设机构归 institution；反复举办的系列展作为 event 的一个实例建卡。",
+      "sub_types": [
+        {
+          "id": "exhibition",
+          "zh": "展览"
+        },
+        {
+          "id": "competition",
+          "zh": "竞赛／征集"
+        },
+        {
+          "id": "founding",
+          "zh": "创立／创校"
+        },
+        {
+          "id": "conference",
+          "zh": "会议／大会"
+        },
+        {
+          "id": "reform",
+          "zh": "改革／改制"
+        },
+        {
+          "id": "strike",
+          "zh": "罢工／冲突"
+        },
+        {
+          "id": "publication_event",
+          "zh": "发布／出版事件"
+        },
+        {
+          "id": "disaster",
+          "zh": "事故／灾害"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "event_original",
+          "zh": "原名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "event_zh",
+          "zh": "中文名称",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "date_range",
+          "zh": "起止时间",
+          "level": "core",
+          "value": "区间"
+        },
+        {
+          "id": "location_note",
+          "zh": "地点",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "cause",
+          "zh": "起因",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "process",
+          "zh": "经过",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "result",
+          "zh": "结果",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "legacy",
+          "zh": "后续影响",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "key_dates",
+          "zh": "关键节点",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "scale_note",
+          "zh": "规模",
+          "level": "conditional",
+          "value": "文本"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "参与者与组织者",
+        "举办地点",
+        "相关作品与出版物",
+        "所属流派与机构"
+      ]
+    },
+    {
+      "id": "place",
+      "zh": "地点",
+      "layer": "domain",
+      "question": "这个地理实体在哪，它在设计史中是什么角色？",
+      "test": "可说明「在……之内」的空间实体，有可界定的范围。",
+      "boundary": "机构、建筑与地点分建：机构是组织，建筑是 work，地点承担空间坐标与区域角色。",
+      "sub_types": [
+        {
+          "id": "city",
+          "zh": "城市"
+        },
+        {
+          "id": "region",
+          "zh": "区域"
+        },
+        {
+          "id": "site",
+          "zh": "遗址／场地"
+        },
+        {
+          "id": "campus",
+          "zh": "园区／校区"
+        },
+        {
+          "id": "district",
+          "zh": "街区／产业区"
+        },
+        {
+          "id": "other",
+          "zh": "其他"
+        }
+      ],
+      "fields": [
+        {
+          "id": "modern_name",
+          "zh": "今名",
+          "level": "core",
+          "value": "文本"
+        },
+        {
+          "id": "historical_names",
+          "zh": "历史名称",
+          "level": "conditional",
+          "value": "列表"
+        },
+        {
+          "id": "coordinates",
+          "zh": "坐标",
+          "level": "conditional",
+          "value": "数值"
+        },
+        {
+          "id": "spatial_scope",
+          "zh": "空间范围",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "administrative_context",
+          "zh": "行政背景",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "period_role",
+          "zh": "分期角色",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "relation_to_design",
+          "zh": "与设计史的关系",
+          "level": "core",
+          "value": "散文"
+        },
+        {
+          "id": "boundary_note",
+          "zh": "对象边界",
+          "level": "core",
+          "value": "散文"
+        }
+      ],
+      "moved_out": [
+        "相关人物与机构",
+        "相关作品与事件",
+        "行政归属变更（作为事件）"
+      ]
+    }
+  ],
+  "disabled_types": [
+    {
+      "id": "family",
+      "zh": "家族",
+      "replacement": "建 `group`，子类 `family`；成员逐个建 `person`；家族企业、家族工场有章程或雇佣者建 `institution`；亲缘仍可进关系层。"
+    },
+    {
+      "id": "polity",
+      "zh": "政治主体",
+      "replacement": "政府机构建 institution，子类 government_agency；政策过程建 event。"
+    },
+    {
+      "id": "civilization",
+      "zh": "文明",
+      "replacement": "以 place 承担地域，以 movement 承担跨地域的风格与主张。"
+    },
+    {
+      "id": "culture",
+      "zh": "文化",
+      "replacement": "有主张与成员者建 movement；可定义的词建 term；思想整体建 concept。"
+    },
+    {
+      "id": "building",
+      "zh": "建筑",
+      "replacement": "建 work，子类 building；建筑所在空间建 place。"
+    }
+  ],
+  "forbidden_content_fields": [
+    "parent",
+    "spouse",
+    "child",
+    "sibling",
+    "teacher",
+    "student",
+    "member_of",
+    "affiliated_with",
+    "founder",
+    "owner",
+    "creator",
+    "designer",
+    "commissioner",
+    "patron",
+    "influenced_by",
+    "influences",
+    "predecessor",
+    "successor",
+    "related_ku",
+    "representative_works"
+  ],
+  "unknown_tokens": [
+    "未核",
+    "未载",
+    "不适用"
+  ],
+  "hard_rules": [
+    "一条信息只在一个层：身份进元数据，属性进内容，联系进关系。",
+    "类型专有属性一律写内容区，不得新增 frontmatter 字段。",
+    "无来源支持的字段整段不出现；不写「待补」「None」「暂无」占位。",
+    "未知只用三选一：未核、未载、不适用。",
+    "不编造数值、日期、人名、书名、机构名与引文。",
+    "亲缘、师承、任职、成员、创作、委托、收藏、所有权、影响、继承，全部进关系层。",
+    "evidence_status、confidence、source_count 为派生值，人工不得直接填写。",
+    "单源支持封顶 source_backed；模型推断写 model_supported，不得冒充来源陈述。",
+    "引文逐字，注明定位；转述不加引号，也不得反译成引文。",
+    "脚本只做机械校验，不判类型、不判关系方向、不判知识结构。"
+  ],
+  "validation": {
+    "min_sub_types": 3,
+    "min_fields": 6,
+    "extension_min_instances": 5,
+    "max_content_fields": 20
+  }
+}
