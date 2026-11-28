@@ -670,6 +670,83 @@
       "title": "印章（型制）",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "ubaid",
+      "path": "step3/build/units/terms/ubaid.md",
+      "ku_id": "units/terms/ubaid",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "奥贝德文明（Ubaid）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "uruk",
+      "path": "step3/build/units/terms/uruk.md",
+      "ku_id": "units/terms/uruk",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "乌鲁克文化（Uruk）",
+      "non_factual_fields": [
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "city-state",
+      "path": "step3/build/units/terms/city-state.md",
+      "ku_id": "units/terms/city-state",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "城邦",
+      "non_factual_fields": [
+        "translation_note",
+        "boundary_note"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "coin-undated",
+      "path": "step3/build/units/works/coin-undated.md",
+      "ku_id": "units/works/coin-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "硬币（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "wheeled-vehicle-bce3500",
+      "path": "step3/build/units/works/wheeled-vehicle-bce3500.md",
+      "ku_id": "units/works/wheeled-vehicle-bce3500",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "轮车（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chariot-undated",
+      "path": "step3/build/units/works/chariot-undated.md",
+      "ku_id": "units/works/chariot-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "二轮战车（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cylinder-seal-bce3400",
+      "path": "step3/build/units/works/cylinder-seal-bce3400.md",
+      "ku_id": "units/works/cylinder-seal-bce3400",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "圆柱印章（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [

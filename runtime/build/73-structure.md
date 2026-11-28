@@ -8,13 +8,13 @@
 
 | 层 | 单位 | 数 | 说明 |
 |---|---|---|---|
-| L1 KU | 卡片 | 51 | 知识元，事实层 |
+| L1 KU | 卡片 | 58 | 知识元，事实层 |
 | L2 Topic | 同质对象簇 | 12 | 按对象类型与子类归位，每卡恰好一簇 |
 | L3 Theme | 研究面向 | 4 | 若干 Topic 的上位并合 |
 | L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
 | L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明 |
 
-归位率 50/51：**1 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+归位率 56/58：**2 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
 
 ## 域
 
@@ -27,23 +27,23 @@
 | 章节 | doc_id | 卡 |
 |---|---|---|
 | 第1章 史前时代 | `ch01` | 45 |
-| 第2章 早期文明 | `ch02` | 6 |
-| **合计** | | 51 |
+| 第2章 早期文明 | `ch02` | 13 |
+| **合计** | | 58 |
 
 ## 树
 
 ```
-设计史 · 第1章 史前时代、第2章 早期文明（51 KU，其中 1 未挂载）
-├─ making 造物与技术（27）
-│  ├─ lithic-industry 石器工业（序列与工序）（8）：acheulean、aurignacian、jomon、levallois、mode-1-to-mode-5、mousterian、oldowan、sumer
-│  ├─ lithic-objects 石器器物（10）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
+设计史 · 第1章 史前时代、第2章 早期文明（58 KU，其中 2 未挂载）
+├─ making 造物与技术（32）
+│  ├─ lithic-industry 石器工业（序列与工序）（10）：acheulean、aurignacian、jomon、levallois、mode-1-to-mode-5、mousterian、oldowan、sumer、ubaid、uruk
+│  ├─ lithic-objects 石器器物（11）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
 │  ├─ ceramics 陶器（2）：ch01-fig05-bce5000、pot-bce12000
 │  ├─ rock-art 岩画与图像（3）：arnhem-land-aboriginal-artists、cave-painting-bce40000、tassili-rock-art-bce2500
-│  ├─ woodcraft 木作与复合器具（2）：dugout-canoe-bce9000、holmgaard-bow-bce9000
+│  ├─ woodcraft 木作与复合器具（4）：chariot-undated、dugout-canoe-bce9000、holmgaard-bow-bce9000、wheeled-vehicle-bce3500
 │  └─ materials 材料（2）：clay、greenstone
-├─ time-and-agent 时间与主体（9）
+├─ time-and-agent 时间与主体（10）
 │  ├─ periodization 分期与三时代（5）：mesolithic、neolithic、paleolithic、stone-age、three-age-system
-│  ├─ social-form 社会形态（1）：hunters-and-gatherers
+│  ├─ social-form 社会形态（2）：city-state、hunters-and-gatherers
 │  └─ hominin 人科演化（3）：homo-habilis、homo-neanderthalensis、homo-sapiens
 ├─ space 空间与地点（6）
 │  └─ places 遗址与地点（6）：arnhem-land、english-lake-district、langdale-pike-axe-factory、lascaux、mesopotamia、olduvai-gorge
@@ -58,37 +58,36 @@
 
 | Theme | 形态与结构 | 材料 | 技术与工序 | 功能与用途 | 时间 | 语境与归属 | 意义与解释 |
 |---|---|---|---|---|---|---|---|
-| 造物与技术（27） | 26/27 | 18/27 | 16/27 | 18/27 | 21/27 | 14/27 | 25/27 |
-| 时间与主体（9） | 5/9 | — | 4/9 | — | 9/9 | 4/9 | 7/9 |
+| 造物与技术（32） | 31/32 | 20/32 | 16/32 | 21/32 | 26/32 | 14/32 | 27/32 |
+| 时间与主体（10） | 6/10 | — | 4/10 | — | 9/10 | 4/10 | 8/10 |
 | 空间与地点（6） | — | — | — | — | 6/6 | 6/6 | 5/6 |
 | 知识生产（8） | — | — | — | — | 3/8 | — | 6/8 |
-| **全库** | 32/51 | 18/51 | 20/51 | 18/51 | 39/51 | 24/51 | 44/51 |
+| **全库** | 39/58 | 20/58 | 20/58 | 22/58 | 45/58 | 24/58 | 48/58 |
 
 ## 空在哪
 
-- **形态与结构**（全库 32/51，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **材料**（全库 18/51，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **技术与工序**（全库 20/51，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **功能与用途**（全库 18/51，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **时间**（全库 39/51，够）：四个主题都有材料
-- **语境与归属**（全库 24/51，薄）：1/4 个主题完全没有——缺 知识生产
-- **意义与解释**（全库 44/51，够）：四个主题都有材料
+- **形态与结构**（全库 39/58，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **材料**（全库 20/58，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **技术与工序**（全库 20/58，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **功能与用途**（全库 22/58，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **时间**（全库 45/58，够）：四个主题都有材料
+- **语境与归属**（全库 24/58，薄）：1/4 个主题完全没有——缺 知识生产
+- **意义与解释**（全库 48/58，够）：四个主题都有材料
 
 零覆盖组合共 11 个（共 28 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
 
 ## 单卡成簇
 
-这些簇只有一张卡——不是错，是本章只给了一个成员，攒够同类才谈得上簇：
+无。
 
-- `social-form` 社会形态：hunters-and-gatherers
-
-## 未挂载（1 张）
+## 未挂载（2 张）
 
 这些卡在库里、在图里，但还没有归到任何 Topic——因为 `structure.json` 里没有一条规则能命中它们的（类型／子类／标签）组合。**这是缺口，不是错误**：补一条规则或改一下卡的子类，重跑即可；不补就一直留在这里被看见。
 
 | 卡 | 类型／子类 | 章 | 原因 |
 |---|---|---|---|
 | `cuneiform` 楔形文字 | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `coin-undated` 硬币（型制） | work/product | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 
 最常见的成因是「新章节带来了新的子类」——第一章全是石器与陶器，第二章一讲建筑与平面，`work/building`、`work/poster` 就没有归处。此时该动的是规则，不是内容。
 

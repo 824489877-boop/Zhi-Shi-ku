@@ -1,11 +1,11 @@
 {
  "note": "生成物：改卡片或 step6 输入后重跑 `python index.py`；本文件不含判读，只做定位。",
  "stats": {
-  "cards": 51,
-  "claims": 441,
+  "cards": 58,
+  "claims": 484,
   "evidence": 377,
   "relations": 116,
-  "terms": 6666,
+  "terms": 7390,
   "types": {
    "concept": 1,
    "group": 1,
@@ -16,8 +16,8 @@
    "procedure": 1,
    "publication": 3,
    "taxon": 3,
-   "term": 13,
-   "work": 16
+   "term": 16,
+   "work": 20
   }
  },
  "cards": [
@@ -328,6 +328,60 @@
    "tokens": 265
   },
   {
+   "slug": "chariot-undated",
+   "ku_id": "units/works/chariot-undated",
+   "path": "step3/build/units/works/chariot-undated.md",
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "title": "二轮战车（型制）",
+   "name_en": "chariot",
+   "aliases": [
+    "双轮战车"
+   ],
+   "tags": [
+    "早期文明",
+    "军事",
+    "战车",
+    "型制"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 5,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 190
+  },
+  {
+   "slug": "city-state",
+   "ku_id": "units/terms/city-state",
+   "path": "step3/build/units/terms/city-state.md",
+   "type": "term",
+   "sub_type": "social_form_name",
+   "role": "subject",
+   "title": "城邦",
+   "name_en": "city-state",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "美索不达米亚",
+    "城邦",
+    "社会组织"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 6,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 192
+  },
+  {
    "slug": "clay",
    "ku_id": "units/materials/clay",
    "path": "step3/build/units/materials/clay.md",
@@ -357,6 +411,35 @@
    "tokens": 282
   },
   {
+   "slug": "coin-undated",
+   "ku_id": "units/works/coin-undated",
+   "path": "step3/build/units/works/coin-undated.md",
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "title": "硬币（型制）",
+   "name_en": "coin",
+   "aliases": [
+    "钱币",
+    "货币"
+   ],
+   "tags": [
+    "早期文明",
+    "货币",
+    "符号系统",
+    "型制"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 6,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 234
+  },
+  {
    "slug": "cuneiform",
    "ku_id": "units/terms/cuneiform",
    "path": "step3/build/units/terms/cuneiform.md",
@@ -381,6 +464,34 @@
    "evidence": 0,
    "relations": 1,
    "tokens": 294
+  },
+  {
+   "slug": "cylinder-seal-bce3400",
+   "ku_id": "units/works/cylinder-seal-bce3400",
+   "path": "step3/build/units/works/cylinder-seal-bce3400.md",
+   "type": "work",
+   "sub_type": "tool",
+   "role": "subject",
+   "title": "圆柱印章（型制）",
+   "name_en": "cylinder seal",
+   "aliases": [
+    "圆柱印模"
+   ],
+   "tags": [
+    "早期文明",
+    "苏美尔",
+    "印章",
+    "型制"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 6,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 193
   },
   {
    "slug": "daniel-wilson",
@@ -1363,6 +1474,90 @@
    "tokens": 189
   },
   {
+   "slug": "ubaid",
+   "ku_id": "units/terms/ubaid",
+   "path": "step3/build/units/terms/ubaid.md",
+   "type": "term",
+   "sub_type": "industry_name",
+   "role": "subject",
+   "title": "奥贝德文明（Ubaid）",
+   "name_en": "Ubaid",
+   "aliases": [
+    "奥贝德"
+   ],
+   "tags": [
+    "早期文明",
+    "美索不达米亚",
+    "奥贝德",
+    "彩陶"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 7,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 231
+  },
+  {
+   "slug": "uruk",
+   "ku_id": "units/terms/uruk",
+   "path": "step3/build/units/terms/uruk.md",
+   "type": "term",
+   "sub_type": "industry_name",
+   "role": "subject",
+   "title": "乌鲁克文化（Uruk）",
+   "name_en": "Uruk",
+   "aliases": [
+    "乌鲁克"
+   ],
+   "tags": [
+    "早期文明",
+    "美索不达米亚",
+    "乌鲁克",
+    "快轮"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 7,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 251
+  },
+  {
+   "slug": "wheeled-vehicle-bce3500",
+   "ku_id": "units/works/wheeled-vehicle-bce3500",
+   "path": "step3/build/units/works/wheeled-vehicle-bce3500.md",
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "title": "轮车（型制）",
+   "name_en": "wheeled vehicle",
+   "aliases": [
+    "轮动车辆"
+   ],
+   "tags": [
+    "早期文明",
+    "运输",
+    "轮车",
+    "型制"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 6,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 161
+  },
+  {
    "slug": "world-history-a-new-perspective",
    "ku_id": "units/publications/world-history-a-new-perspective",
    "path": "step3/build/units/publications/world-history-a-new-perspective.md",
@@ -1596,6 +1791,11 @@
     "value": "本卡是考古学文化／工业名，不是单件器物（图1.03 另建 work 卡），也不是「奥瑞纳期」这一时段名"
    },
    {
+    "card": "city-state",
+    "type": "term",
+    "value": "本卡是社会/政治组织形式（term），不是苏美尔文明（另建卡），也不是任何具体城邦（源内未点名，不建 place 卡）"
+   },
+   {
     "card": "clay",
     "type": "material",
     "value": "本卡是材料，不是器物（陶罐另建 work 卡，图1.05 陶制炊具另建 work 卡），也不是制陶这一工艺（procedure 待建）。「泥土制造技术」在原句里指制陶技术，不单指材料本身，故本卡不把技术内容并入"
@@ -1734,6 +1934,16 @@
     "card": "three-age-system",
     "type": "concept",
     "value": "本卡是分期体系，不是石器时代本身（term 另建卡），也不是「史前」这一范畴；石器时代内部再分旧、中、新三段，属该体系的下一层划分，另见石器时代卡"
+   },
+   {
+    "card": "ubaid",
+    "type": "term",
+    "value": "本卡是考古文化名，不是奥贝德人群体（按裁定并入本卡），不是彩陶、陶轮、犁（work 另建卡）"
+   },
+   {
+    "card": "uruk",
+    "type": "term",
+    "value": "本卡是考古文化名，不是斜缘碗（器物，源内未单列建卡）、制陶快轮（并入陶轮卡）、苏美尔文明（另建卡）"
    }
   ],
   "characteristics": [
@@ -1746,6 +1956,11 @@
     "card": "aurignacian",
     "type": "term",
     "value": "用精制岩心而非粗糙鳞片石打造长火石刀；另有骨头或鹿角制成的工具；伴出项链、手镯与象牙珠"
+   },
+   {
+    "card": "city-state",
+    "type": "term",
+    "value": "因运河和边界地区贸易增长，阶层分化的城市兴起而形成城邦；城邦聚合伴随建筑规划"
    },
    {
     "card": "cuneiform",
@@ -1801,6 +2016,16 @@
     "card": "sumer",
     "type": "term",
     "value": "由大约 12 个城邦组成，每个城邦都有各自的神庙，用以供奉城邦的保护神、祭司和国王；工匠能全部时间用于制造家用、战争、贸易用途的物品"
+   },
+   {
+    "card": "ubaid",
+    "type": "term",
+    "value": "建立聚居社会；全年性稳定农业；纺织、皮革、金属制品、陶器等行业与广泛贸易网络；创造彩陶"
+   },
+   {
+    "card": "uruk",
+    "type": "term",
+    "value": "与早期苏美尔文明重叠；贸易增长、阶层分明的城市出现；确立苏美尔城市与政治模式"
    }
   ],
   "collection_current": [
@@ -1929,6 +2154,21 @@
     "value": "约公元前 5000 年，早期绳文文化时期"
    },
    {
+    "card": "chariot-undated",
+    "type": "work",
+    "value": "公元前2000年后由苏美尔人创造更轻便的两轮推车，后发展为军用二轮战车"
+   },
+   {
+    "card": "coin-undated",
+    "type": "work",
+    "value": "公元前7世纪由吕底亚人制造标准重量的硬币；最早的硬币之一铸于公元前560年至公元前546年"
+   },
+   {
+    "card": "cylinder-seal-bce3400",
+    "type": "work",
+    "value": "大约公元前3400年以圆柱体形式重新设计；图2.03 样例为公元前2350—公元前2150年"
+   },
+   {
     "card": "dugout-canoe-bce9000",
     "type": "work",
     "value": "出现于「这一时期」，承指 Mode 5 工具与候姆皋弓所属时段（约公元前 9000 年）"
@@ -1972,6 +2212,11 @@
     "card": "tassili-rock-art-bce2500",
     "type": "work",
     "value": "公元前 2500 至前 1500 年"
+   },
+   {
+    "card": "wheeled-vehicle-bce3500",
+    "type": "work",
+    "value": "公元前3500年出现"
    }
   ],
   "definition": [
@@ -1984,6 +2229,11 @@
     "card": "aurignacian",
     "type": "term",
     "value": "与 Mode 4 工具相关的考古学文化，代表器物为精制岩心打造的长火石刀及骨、鹿角制工具"
+   },
+   {
+    "card": "city-state",
+    "type": "term",
+    "value": "苏美尔文明由大约 12 个城邦组成；每个城邦各有神庙，用以供奉城邦的保护神、祭司和国王"
    },
    {
     "card": "cuneiform",
@@ -2164,6 +2414,11 @@
     "value": "与莫斯特（Mode 3）相比以精制岩心取代粗糙鳞片石；编号 Mode 4，与 Mode 1—3、Mode 5 同列石器时代工具制造的五阶段体系"
    },
    {
+    "card": "city-state",
+    "type": "term",
+    "value": "是苏美尔文明的组织形式，与埃及「没有城邦体制」形成对照"
+   },
+   {
     "card": "cuneiform",
     "type": "term",
     "value": "作为「象形文字系统」的后继与抽象化（前身按裁定并入本卡）；与埃及象形文字是两套不同的文字系统"
@@ -2217,6 +2472,16 @@
     "card": "sumer",
     "type": "term",
     "value": "与奥贝德文明、乌鲁克文化同属美索不达米亚早期文化序列，源内未给苏美尔本身的统一起止年代"
+   },
+   {
+    "card": "ubaid",
+    "type": "term",
+    "value": "与乌鲁克文化同属美索不达米亚文化序列；源内以是否引入制陶快轮区分两者物质文化"
+   },
+   {
+    "card": "uruk",
+    "type": "term",
+    "value": "与奥贝德文明以是否引入制陶快轮相区分；快轮从机械过程产生能量，是「机器」与「工具」的主要区别所在"
    }
   ],
   "earliest_use": [
@@ -2336,6 +2601,21 @@
     "value": "直立罐形；罐的基本形式保持直立而表现形式多样"
    },
    {
+    "card": "chariot-undated",
+    "type": "work",
+    "value": "引进带辐条的轮子；车前端弯曲以防御敌人投石"
+   },
+   {
+    "card": "coin-undated",
+    "type": "work",
+    "value": "标准重量；秉承苏美尔印章的外形"
+   },
+   {
+    "card": "cylinder-seal-bce3400",
+    "type": "work",
+    "value": "圆柱体；刻印人类与动物斗争的类似场景，在黏土版上模印产生相同浮雕"
+   },
+   {
     "card": "dugout-canoe-bce9000",
     "type": "work",
     "value": "舟体为一段空心树干，无拼接构件之记载"
@@ -2379,6 +2659,11 @@
     "card": "tassili-rock-art-bce2500",
     "type": "work",
     "value": "人与动物同处的场面；表现畜牧情景而非狩猎情景"
+   },
+   {
+    "card": "wheeled-vehicle-bce3500",
+    "type": "work",
+    "value": "轮子中间有可供车轴穿过的孔洞"
    }
   ],
   "function_use": [
@@ -2416,6 +2701,21 @@
     "card": "ch01-fig05-bce5000",
     "type": "work",
     "value": "主要用来做饭（炊具）；陶器亦用于贮存东西"
+   },
+   {
+    "card": "chariot-undated",
+    "type": "work",
+    "value": "军事作战；赫梯人在卡迭石之战部署5000到6000辆，亚述人为士兵装备战车"
+   },
+   {
+    "card": "coin-undated",
+    "type": "work",
+    "value": "价值的象征，用于交换货物和服务；作为经济价值的符号系统，使财富与实际货物分离、以货币积累财富"
+   },
+   {
+    "card": "cylinder-seal-bce3400",
+    "type": "work",
+    "value": "压印在广口瓶盖或房门上，证明财产属于拥有或控制刻印图像的个人"
    },
    {
     "card": "dugout-canoe-bce9000",
@@ -2456,6 +2756,11 @@
     "card": "sickle-18000bp",
     "type": "work",
     "value": "割草或谷物；使用时依靠拉锯动作"
+   },
+   {
+    "card": "wheeled-vehicle-bce3500",
+    "type": "work",
+    "value": "满足城市生活与建筑规划带来的人力和材料运输需求；牛和马先后作为拉车牲畜"
    }
   ],
   "geographic_range": [
@@ -2581,6 +2886,21 @@
     "value": "本卡是图1.05 所示一件炊具，不是绳文文化（term 卡），也不是陶罐型制卡；黏土作为材料另建 material 卡"
    },
    {
+    "card": "chariot-undated",
+    "type": "work",
+    "value": "本卡是二轮战车型制，不是轮车（另建卡），不是卡迭石之战（event 另建卡）"
+   },
+   {
+    "card": "coin-undated",
+    "type": "work",
+    "value": "本卡是硬币型制，不是图2.04 吕底亚金币单件（另建卡）"
+   },
+   {
+    "card": "cylinder-seal-bce3400",
+    "type": "work",
+    "value": "本卡是圆柱印章型制，不是印章（另建卡）；图2.03 是其样例，并入本卡不另建单件"
+   },
+   {
     "card": "dugout-canoe-bce9000",
     "type": "work",
     "value": "本卡是独木舟这一器类的最早实例，不是某一件出土独木舟；具体实物待有出土地与年代后再建单件卡"
@@ -2624,6 +2944,11 @@
     "card": "tassili-rock-art-bce2500",
     "type": "work",
     "value": "本卡是阿杰尔高原这一批同产地、同题材的岩画，不逐幅建卡；与洞穴壁画型制卡以产地、年代与题材区分，不合并"
+   },
+   {
+    "card": "wheeled-vehicle-bce3500",
+    "type": "work",
+    "value": "本卡是轮车型制，不是双轮战车（另建卡），也不是带辐条的轮子（源内归入战车演变）"
    }
   ],
   "major_contributions": [
@@ -2697,6 +3022,11 @@
     "value": "黏土"
    },
    {
+    "card": "cylinder-seal-bce3400",
+    "type": "work",
+    "value": "硬岩"
+   },
+   {
     "card": "dugout-canoe-bce9000",
     "type": "work",
     "value": "空心树干"
@@ -2735,6 +3065,11 @@
     "card": "tassili-rock-art-bce2500",
     "type": "work",
     "value": "岩面绘画"
+   },
+   {
+    "card": "wheeled-vehicle-bce3500",
+    "type": "work",
+    "value": "最初的轮子由木头制成"
    }
   ],
   "membership_rule": [
@@ -3138,6 +3473,11 @@
     "value": "对黏土的成功运用使器皿获得了恒定形态，这一形态自发明以来数世纪未变，陶罐因此可能仍是广泛应用的最古老的人工制品之一；源内据此把绳文陶罐判为早期工艺而非工具制造"
    },
    {
+    "card": "coin-undated",
+    "type": "work",
+    "value": "货币作为符号系统在更广范围促进货物交换；钱币使用普及并最终成为希腊和罗马经济的一部分，划分了货币经济与以物易物社会的界限"
+   },
+   {
     "card": "dugout-canoe-bce9000",
     "type": "work",
     "value": "被认为是第一艘船，与弓、细石器同属这一时期的技术成果"
@@ -3321,6 +3661,16 @@
     "card": "oldowan",
     "type": "term",
     "value": "Oldowan"
+   },
+   {
+    "card": "ubaid",
+    "type": "term",
+    "value": "Ubaid"
+   },
+   {
+    "card": "uruk",
+    "type": "term",
+    "value": "Uruk"
    }
   ],
   "term_original_language": [
@@ -3360,6 +3710,11 @@
     "card": "aurignacian",
     "type": "term",
     "value": "奥瑞纳"
+   },
+   {
+    "card": "city-state",
+    "type": "term",
+    "value": "城邦"
    },
    {
     "card": "cuneiform",
@@ -3415,6 +3770,16 @@
     "card": "sumer",
     "type": "term",
     "value": "苏美尔"
+   },
+   {
+    "card": "ubaid",
+    "type": "term",
+    "value": "奥贝德文明"
+   },
+   {
+    "card": "uruk",
+    "type": "term",
+    "value": "乌鲁克文化"
    }
   ],
   "time_range": [
@@ -3457,6 +3822,16 @@
     "card": "stone-age",
     "type": "term",
     "value": "内部三分：旧石器时代 200 万年前至公元前 10000 年；中石器时代 公元前 10000 至前 7000 年；新石器时代 公元前 7000 至前 2300 年"
+   },
+   {
+    "card": "ubaid",
+    "type": "term",
+    "value": "可追溯到约公元前5300年，延续到公元前4000年"
+   },
+   {
+    "card": "uruk",
+    "type": "term",
+    "value": "约从公元前4000年延续至公元前3100年"
    }
   ],
   "title_original": [
@@ -3494,6 +3869,21 @@
     "card": "ch01-fig05-bce5000",
     "type": "work",
     "value": "陶制炊具"
+   },
+   {
+    "card": "chariot-undated",
+    "type": "work",
+    "value": "二轮战车"
+   },
+   {
+    "card": "coin-undated",
+    "type": "work",
+    "value": "硬币"
+   },
+   {
+    "card": "cylinder-seal-bce3400",
+    "type": "work",
+    "value": "印模（圆柱体）"
    },
    {
     "card": "dugout-canoe-bce9000",
@@ -3546,6 +3936,11 @@
     "value": "The Transformations of Man"
    },
    {
+    "card": "wheeled-vehicle-bce3500",
+    "type": "work",
+    "value": "轮动车辆"
+   },
+   {
     "card": "world-history-a-new-perspective",
     "type": "publication",
     "value": "World History: A New Perspective"
@@ -3566,6 +3961,11 @@
     "card": "aurignacian",
     "type": "term",
     "value": "源内作「奥瑞纳（Aurignacian）文化」，另处作「奥瑞纳期」；括注与中文一一对应，未出现第二种译法"
+   },
+   {
+    "card": "city-state",
+    "type": "term",
+    "value": "源内只用「城邦」；name_en 取通行英文名 city-state"
    },
    {
     "card": "hunters-and-gatherers",
@@ -3710,6 +4110,16 @@
     "card": "stone-age",
     "type": "term",
     "value": "托姆森用它为不同地区、不同时代制造的史前古器物分类，并依年代顺序排列群组"
+   },
+   {
+    "card": "ubaid",
+    "type": "term",
+    "value": "可能是最早使用陶轮的人；很可能发明了犁；彩陶需制陶与上釉两道工序，精于不同工序的工匠合作完成"
+   },
+   {
+    "card": "uruk",
+    "type": "term",
+    "value": "引入应用变速轮原理的制陶快轮；产量增加使陶瓷装饰简化，产物为斜缘未加工碗，用途未知，后被大量遗弃"
    }
   ],
   "visual_features": [
@@ -5180,6 +5590,7 @@
    "cave-painting-bce40000": 6,
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 20,
+   "chariot-undated": 2,
    "homo-neanderthalensis": 4,
    "homo-sapiens": 1,
    "jomon": 1,
@@ -5245,6 +5656,7 @@
    "stone-age": 4
   },
   "12": {
+   "city-state": 3,
    "jomon": 1,
    "sumer": 3
   },
@@ -5252,6 +5664,9 @@
    "ch01-fig05-bce5000": 2,
    "jomon": 3,
    "pot-bce12000": 2
+  },
+  "1274": {
+   "chariot-undated": 2
   },
   "1500": {
    "tassili-rock-art-bce2500": 4
@@ -5309,7 +5724,11 @@
    "sumer": 2
   },
   "2.03": {
+   "cylinder-seal-bce3400": 7,
    "seal-undated": 3
+  },
+  "2.04": {
+   "coin-undated": 3
   },
   "2.6": {
    "homo-habilis": 1
@@ -5325,10 +5744,16 @@
    "paleolithic": 5,
    "stone-age": 2
   },
+  "2000": {
+   "chariot-undated": 4
+  },
   "2100": {
    "ch01-fig04-bce3500": 4,
    "greenstone": 2,
    "langdale-pike-axe-factory": 4
+  },
+  "2150": {
+   "cylinder-seal-bce3400": 4
   },
   "22": {
    "homo-neanderthalensis": 2
@@ -5336,6 +5761,9 @@
   "2300": {
    "neolithic": 3,
    "stone-age": 2
+  },
+  "2350": {
+   "cylinder-seal-bce3400": 4
   },
   "2500": {
    "tassili-rock-art-bce2500": 4
@@ -5381,6 +5809,12 @@
   "300000": {
    "ch01-fig02-bce500000": 2
   },
+  "3100": {
+   "uruk": 4
+  },
+  "3400": {
+   "cylinder-seal-bce3400": 4
+  },
   "35": {
    "homo-neanderthalensis": 3
   },
@@ -5390,7 +5824,8 @@
   "3500": {
    "ch01-fig04-bce3500": 4,
    "greenstone": 2,
-   "langdale-pike-axe-factory": 4
+   "langdale-pike-axe-factory": 4,
+   "wheeled-vehicle-bce3500": 4
   },
   "37": {
    "ch01-fig03-bce37000": 4
@@ -5411,7 +5846,9 @@
    "lascaux": 1
   },
   "4000": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "ubaid": 4,
+   "uruk": 4
   },
   "40000": {
    "cave-painting-bce40000": 5,
@@ -5428,6 +5865,7 @@
   "5": {
    "acheulean": 2,
    "aurignacian": 4,
+   "chariot-undated": 1,
    "dugout-canoe-bce9000": 8,
    "homo-sapiens": 2,
    "mode-1-to-mode-5": 32,
@@ -5441,18 +5879,27 @@
    "ch01-fig02-bce500000": 1
   },
   "5000": {
-   "ch01-fig05-bce5000": 4
+   "ch01-fig05-bce5000": 4,
+   "chariot-undated": 3
   },
   "500000": {
    "ch01-fig02-bce500000": 2
   },
   "5300": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "ubaid": 4
+  },
+  "546": {
+   "coin-undated": 4
+  },
+  "560": {
+   "coin-undated": 4
   },
   "5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg": {
    "ch01-fig03-bce37000": 2
   },
   "6": {
+   "chariot-undated": 1,
    "plow-6000bp": 1
   },
   "60": {
@@ -5462,9 +5909,11 @@
    "homo-neanderthalensis": 1
   },
   "6000": {
+   "chariot-undated": 3,
    "plow-6000bp": 3
   },
   "7": {
+   "coin-undated": 3,
    "mesolithic": 1,
    "mode-1-to-mode-5": 2,
    "neolithic": 1
@@ -5479,6 +5928,9 @@
   },
   "74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg": {
    "ch01-fig05-bce5000": 2
+  },
+  "7th": {
+   "coin-undated": 1
   },
   "8": {
    "sickle-18000bp": 4
@@ -5497,7 +5949,8 @@
    "homo-neanderthalensis": 1,
    "homo-sapiens": 1,
    "mesolithic": 1,
-   "national-museum-of-denmark": 1
+   "national-museum-of-denmark": 1,
+   "ubaid": 1
   },
   "above": {
    "cave-painting-bce40000": 1,
@@ -5521,6 +5974,9 @@
    "mesopotamia": 1,
    "neolithic": 1,
    "sumer": 1
+  },
+  "accumulation": {
+   "coin-undated": 1
   },
   "acheulean": {
    "acheulean": 16,
@@ -5573,6 +6029,7 @@
   "after": {
    "acheulean": 1,
    "aurignacian": 1,
+   "chariot-undated": 1,
    "cuneiform": 1,
    "oldowan": 1,
    "tassili-rock-art-bce2500": 1
@@ -5593,6 +6050,9 @@
    "stone-age": 1,
    "thomsen": 1
   },
+  "aggregation": {
+   "city-state": 1
+  },
   "ago": {
    "aurignacian": 1,
    "ch01-fig03-bce37000": 1,
@@ -5604,6 +6064,9 @@
   },
   "agree": {
    "ch01-fig03-bce37000": 1
+  },
+  "agriculture": {
+   "ubaid": 1
   },
   "all": {
    "cave-painting-bce40000": 2,
@@ -5618,12 +6081,17 @@
   "also": {
    "adze-bce7000": 1,
    "ch01-fig05-bce5000": 1,
+   "chariot-undated": 1,
    "cuneiform": 1,
-   "oldowan": 1
+   "oldowan": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "altamira": {
    "lascaux": 1,
    "tassili-rock-art-bce2500": 1
+  },
+  "ambitious": {
+   "city-state": 1
   },
   "amiens": {
    "acheulean": 1
@@ -5631,6 +6099,9 @@
   "among": {
    "jomon": 1,
    "lascaux": 1
+  },
+  "anatolia": {
+   "coin-undated": 1
   },
   "ancestors": {
    "homo-sapiens": 1
@@ -5641,6 +6112,7 @@
   },
   "animals": {
    "cave-painting-bce40000": 1,
+   "cylinder-seal-bce3400": 1,
    "plow-6000bp": 1,
    "tassili-rock-art-bce2500": 1
   },
@@ -5654,11 +6126,13 @@
    "aurignacian": 1
   },
   "appeared": {
-   "mesopotamia": 1
+   "mesopotamia": 1,
+   "uruk": 1
   },
   "appearing": {
    "dugout-canoe-bce9000": 1,
-   "homo-neanderthalensis": 1
+   "homo-neanderthalensis": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "archaeological": {
    "aurignacian": 1
@@ -5674,6 +6148,9 @@
   "archaic": {
    "homo-neanderthalensis": 1
   },
+  "archivists": {
+   "cylinder-seal-bce3400": 1
+  },
   "area": {
    "sumer": 1
   },
@@ -5687,7 +6164,11 @@
    "arnhem-land": 14,
    "arnhem-land-aboriginal-artists": 13
   },
+  "arose": {
+   "city-state": 1
+  },
   "around": {
+   "cylinder-seal-bce3400": 1,
    "seal-undated": 1
   },
   "arrangement": {
@@ -5724,6 +6205,9 @@
    "mumford": 1,
    "oldowan": 1,
    "transformations-of-man": 1
+  },
+  "assyrians": {
+   "chariot-undated": 1
   },
   "attention": {
    "lascaux": 1
@@ -5769,6 +6253,9 @@
    "greenstone": 1,
    "langdale-pike-axe-factory": 1
   },
+  "axle": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg": {
    "ch01-fig02-bce500000": 2
   },
@@ -5784,13 +6271,19 @@
   "basic": {
    "pot-bce12000": 2
   },
+  "battle": {
+   "chariot-undated": 1
+  },
   "bce": {
    "cave-painting-bce40000": 1,
    "ch01-fig02-bce500000": 1,
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 1,
    "ch01-fig05-bce5000": 1,
+   "chariot-undated": 2,
+   "coin-undated": 2,
    "cuneiform": 1,
+   "cylinder-seal-bce3400": 2,
    "holmgaard-bow-bce9000": 1,
    "jomon": 1,
    "langdale-pike-axe-factory": 1,
@@ -5799,7 +6292,10 @@
    "neolithic": 1,
    "paleolithic": 1,
    "plow-6000bp": 1,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 1,
+   "uruk": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "beads": {
    "homo-sapiens": 1
@@ -5830,6 +6326,9 @@
    "cave-painting-bce40000": 1,
    "lascaux": 1
   },
+  "belonged": {
+   "cylinder-seal-bce3400": 2
+  },
   "belongs": {
    "ch01-fig01-undated": 1,
    "three-age-system": 1
@@ -5843,6 +6342,9 @@
   "between": {
    "aurignacian": 1,
    "potters-wheel-undated": 1
+  },
+  "bevelled-rim": {
+   "uruk": 1
   },
   "biface": {
    "handaxe-bce1700000": 1
@@ -5891,6 +6393,9 @@
    "plow-6000bp": 1,
    "pot-bce12000": 1
   },
+  "bowls": {
+   "uruk": 1
+  },
   "bows": {
    "holmgaard-bow-bce9000": 1
   },
@@ -5912,16 +6417,27 @@
   "build": {
    "potters-wheel-undated": 1
   },
+  "building": {
+   "city-state": 1,
+   "wheeled-vehicle-bce3500": 1
+  },
+  "built": {
+   "ubaid": 1
+  },
   "c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg": {
    "ch01-fig01-undated": 2
   },
   "called": {
+   "city-state": 1,
    "homo-habilis": 1,
    "oldowan": 1
   },
   "calls": {
    "holmgaard-bow-bce9000": 1,
    "tassili-rock-art-bce2500": 1
+  },
+  "canal": {
+   "city-state": 1
   },
   "canoe": {
    "dugout-canoe-bce9000": 4
@@ -5938,8 +6454,12 @@
   "carrying": {
    "seal-undated": 1
   },
+  "cart": {
+   "chariot-undated": 2
+  },
   "carved": {
-   "cave-painting-bce40000": 1
+   "cave-painting-bce40000": 1,
+   "cylinder-seal-bce3400": 2
   },
   "castillo": {
    "lascaux": 1
@@ -5947,18 +6467,23 @@
   "cattle": {
    "plow-6000bp": 1
   },
+  "caucasus": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "cave": {
    "cave-painting-bce40000": 6,
    "lascaux": 1,
    "tassili-rock-art-bce2500": 1
   },
   "central": {
-   "adze-bce7000": 1
+   "adze-bce7000": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "centuries": {
    "pot-bce12000": 1
   },
   "century": {
+   "coin-undated": 1,
    "stone-age": 1,
    "thomsen": 1,
    "three-age-system": 1
@@ -5967,7 +6492,8 @@
    "ch01-fig05-bce5000": 5
   },
   "ceramics": {
-   "jomon": 1
+   "jomon": 1,
+   "uruk": 1
   },
   "certified": {
    "seal-undated": 1
@@ -6003,8 +6529,15 @@
   "characteristics": {
    "mesolithic": 2
   },
+  "chariot": {
+   "chariot-undated": 5
+  },
+  "chariots": {
+   "chariot-undated": 2
+  },
   "chiefly": {
-   "cuneiform": 1
+   "cuneiform": 1,
+   "uruk": 1
   },
   "chopper": {
    "ch01-fig01-undated": 5
@@ -6021,18 +6554,32 @@
    "world-history-a-new-perspective": 1,
    "world-history-roberts": 1
   },
+  "cities": {
+   "city-state": 1,
+   "uruk": 1
+  },
   "city": {
    "national-museum-of-denmark": 1
   },
+  "city's": {
+   "city-state": 1
+  },
+  "city-state": {
+   "city-state": 6
+  },
   "city-states": {
+   "city-state": 3,
    "sumer": 1
   },
   "civilisation": {
+   "city-state": 1,
    "mesopotamia": 1,
    "mumford": 2,
    "seal-undated": 1,
    "sumer": 1,
-   "transformations-of-man": 2
+   "transformations-of-man": 2,
+   "ubaid": 1,
+   "uruk": 1
   },
   "classification": {
    "thomsen": 1
@@ -6048,6 +6595,7 @@
    "ch01-fig05-bce5000": 1,
    "clay": 13,
    "cuneiform": 1,
+   "cylinder-seal-bce3400": 1,
    "mesopotamia": 1,
    "pot-bce12000": 6,
    "potters-wheel-undated": 1,
@@ -6066,11 +6614,21 @@
   "coiling": {
    "potters-wheel-undated": 1
   },
+  "coin": {
+   "coin-undated": 5
+  },
   "coinage": {
    "sumer": 1
   },
+  "coins": {
+   "coin-undated": 2
+  },
   "collections": {
    "national-museum-of-denmark": 1
+  },
+  "combat": {
+   "chariot-undated": 1,
+   "cylinder-seal-bce3400": 1
   },
   "comes": {
    "ch01-fig04-bce3500": 1
@@ -6144,6 +6702,9 @@
   "contemporaneous": {
    "cave-painting-bce40000": 1
   },
+  "controlled": {
+   "cylinder-seal-bce3400": 1
+  },
   "cooking": {
    "ch01-fig05-bce5000": 6,
    "pot-bce12000": 1
@@ -6172,6 +6733,9 @@
   "create": {
    "thomsen": 1
   },
+  "croesus": {
+   "coin-undated": 1
+  },
   "cultivation": {
    "hunters-and-gatherers": 1,
    "neolithic": 1
@@ -6181,7 +6745,8 @@
    "jomon": 1,
    "mumford": 1,
    "potters-wheel-undated": 1,
-   "transformations-of-man": 1
+   "transformations-of-man": 1,
+   "uruk": 2
   },
   "cultures": {
    "adze-bce7000": 1,
@@ -6192,6 +6757,7 @@
    "sumer": 1
   },
   "curved": {
+   "chariot-undated": 1,
    "holmgaard-bow-bce9000": 1,
    "sickle-18000bp": 1
   },
@@ -6203,6 +6769,12 @@
    "handaxe-bce1700000": 1,
    "oldowan": 1,
    "sickle-18000bp": 1
+  },
+  "cylinder": {
+   "cylinder-seal-bce3400": 5
+  },
+  "cylindrical": {
+   "cylinder-seal-bce3400": 1
   },
   "daily": {
    "cave-painting-bce40000": 1
@@ -6226,7 +6798,9 @@
    "homo-habilis": 1,
    "hunters-and-gatherers": 1,
    "sickle-18000bp": 1,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 1,
+   "uruk": 1
   },
   "dates": {
    "ch01-fig03-bce37000": 1
@@ -6249,6 +6823,12 @@
    "thomsen": 1,
    "transformations-of-man": 1
   },
+  "deity": {
+   "city-state": 1
+  },
+  "demanded": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "denmark": {
    "daniel-wilson": 1,
    "holmgaard-bow-bce9000": 1,
@@ -6256,6 +6836,9 @@
   },
   "depict": {
    "tassili-rock-art-bce2500": 1
+  },
+  "deploying": {
+   "chariot-undated": 1
   },
   "derives": {
    "cuneiform": 1
@@ -6290,6 +6873,10 @@
   "develop": {
    "sumer": 1
   },
+  "developed": {
+   "chariot-undated": 2,
+   "ubaid": 1
+  },
   "device": {
    "potters-wheel-undated": 2
   },
@@ -6303,6 +6890,9 @@
   "different": {
    "thomsen": 1,
    "three-age-system": 1
+  },
+  "differs": {
+   "uruk": 1
   },
   "dimensions": {
    "ch01-fig01-undated": 1,
@@ -6358,11 +6948,15 @@
    "hunters-and-gatherers": 1,
    "plow-6000bp": 1
   },
+  "door": {
+   "cylinder-seal-bce3400": 1
+  },
   "doors": {
    "seal-undated": 1
   },
   "drawn": {
    "lascaux": 1,
+   "wheeled-vehicle-bce3500": 1,
    "world-history-roberts": 1
   },
   "dressed": {
@@ -6382,6 +6976,7 @@
    "hunters-and-gatherers": 1
   },
   "each": {
+   "city-state": 1,
    "cuneiform": 1,
    "sumer": 1
   },
@@ -6389,6 +6984,7 @@
    "plow-6000bp": 1
   },
   "earliest": {
+   "coin-undated": 1,
    "cuneiform": 1,
    "olduvai-gorge": 1,
    "plow-6000bp": 1,
@@ -6397,6 +6993,7 @@
   "early": {
    "adze-bce7000": 1,
    "ch01-fig05-bce5000": 1,
+   "city-state": 1,
    "jomon": 2,
    "mumford": 1,
    "oldowan": 1,
@@ -6405,7 +7002,9 @@
    "sumer": 2,
    "thomsen": 1,
    "three-age-system": 1,
-   "transformations-of-man": 1
+   "transformations-of-man": 1,
+   "ubaid": 1,
+   "uruk": 1
   },
   "early-civilisation": {
    "sumer": 1
@@ -6415,6 +7014,9 @@
   },
   "east": {
    "homo-habilis": 1
+  },
+  "economic": {
+   "coin-undated": 1
   },
   "efficiency": {
    "plow-6000bp": 1
@@ -6426,6 +7028,7 @@
    "seal-undated": 1
   },
   "en": {
+   "city-state": 2,
    "hunters-and-gatherers": 2,
    "mesolithic": 2,
    "mumford": 2,
@@ -6434,8 +7037,14 @@
    "stone-age": 2,
    "sumer": 2
   },
+  "enabling": {
+   "coin-undated": 1
+  },
   "ends": {
    "handaxe-bce1700000": 2
+  },
+  "enemy": {
+   "chariot-undated": 1
   },
   "energy": {
    "potters-wheel-undated": 1
@@ -6452,8 +7061,12 @@
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 1,
+   "chariot-undated": 1,
+   "city-state": 1,
    "clay": 1,
+   "coin-undated": 1,
    "cuneiform": 1,
+   "cylinder-seal-bce3400": 1,
    "daniel-wilson": 1,
    "dugout-canoe-bce9000": 1,
    "english-lake-district": 9,
@@ -6490,6 +7103,9 @@
    "thomsen": 1,
    "three-age-system": 1,
    "transformations-of-man": 1,
+   "ubaid": 1,
+   "uruk": 1,
+   "wheeled-vehicle-bce3500": 1,
    "world-history-a-new-perspective": 1,
    "world-history-roberts": 1
   },
@@ -6500,6 +7116,9 @@
   "ensured": {
    "seal-undated": 1
   },
+  "equipped": {
+   "chariot-undated": 1
+  },
   "erectus": {
    "homo-habilis": 1
   },
@@ -6508,6 +7127,10 @@
   },
   "establish": {
    "seal-undated": 1
+  },
+  "established": {
+   "ubaid": 1,
+   "uruk": 1
   },
   "ethiopia": {
    "ch01-fig01-undated": 1
@@ -6519,12 +7142,14 @@
    "adze-bce7000": 1,
    "aurignacian": 2,
    "ch01-fig03-bce37000": 1,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "evaluates": {
    "clay": 1
   },
   "event": {
+   "chariot-undated": 2,
    "olduvai-gorge": 2
   },
   "evolved": {
@@ -6543,6 +7168,12 @@
   },
   "exceptionally": {
    "arnhem-land": 1
+  },
+  "exchange": {
+   "coin-undated": 1
+  },
+  "exchangeable": {
+   "coin-undated": 1
   },
   "exercises": {
    "cuneiform": 1
@@ -6578,13 +7209,20 @@
    "plow-6000bp": 1
   },
   "fast": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
+  },
+  "faster": {
+   "uruk": 1
   },
   "felling": {
    "handaxe-bce1700000": 1
   },
   "few": {
    "cave-painting-bce40000": 1
+  },
+  "fig": {
+   "cylinder-seal-bce3400": 1
   },
   "figure": {
    "ch01-fig01-undated": 1,
@@ -6603,6 +7241,7 @@
   },
   "first": {
    "cave-painting-bce40000": 1,
+   "chariot-undated": 1,
    "dugout-canoe-bce9000": 1,
    "homo-habilis": 1,
    "homo-neanderthalensis": 1,
@@ -6616,7 +7255,9 @@
    "seal-undated": 1,
    "sickle-18000bp": 1,
    "stone-age": 1,
-   "sumer": 1
+   "sumer": 1,
+   "ubaid": 1,
+   "wheeled-vehicle-bce3500": 2
   },
   "fixed": {
    "hunters-and-gatherers": 1,
@@ -6646,7 +7287,8 @@
    "sickle-18000bp": 1
   },
   "flywheel": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
   },
   "followed": {
    "acheulean": 1,
@@ -6654,6 +7296,7 @@
    "mode-1-to-mode-5": 1
   },
   "following": {
+   "coin-undated": 1,
    "daniel-wilson": 1,
    "mesolithic": 1,
    "national-museum-of-denmark": 1
@@ -6669,7 +7312,9 @@
   },
   "form": {
    "ch01-fig05-bce5000": 1,
+   "city-state": 2,
    "clay": 1,
+   "cylinder-seal-bce3400": 1,
    "dugout-canoe-bce9000": 1,
    "pot-bce12000": 1,
    "seal-undated": 1,
@@ -6683,7 +7328,8 @@
    "leakey": 1,
    "olduvai-gorge": 1,
    "pot-bce12000": 1,
-   "seal-undated": 1
+   "seal-undated": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "founding": {
    "national-museum-of-denmark": 1
@@ -6700,6 +7346,12 @@
    "aurignacian": 1,
    "cave-painting-bce40000": 1,
    "lascaux": 1
+  },
+  "front": {
+   "chariot-undated": 1
+  },
+  "frontier": {
+   "city-state": 1
   },
   "function": {
    "pot-bce12000": 1
@@ -6725,6 +7377,9 @@
   "go": {
    "plow-6000bp": 1
   },
+  "goods": {
+   "coin-undated": 2
+  },
   "gorge": {
    "leakey": 1,
    "oldowan": 1,
@@ -6746,7 +7401,9 @@
    "langdale-pike-axe-factory": 2
   },
   "grew": {
-   "cuneiform": 1
+   "city-state": 1,
+   "cuneiform": 1,
+   "uruk": 1
   },
   "grind": {
    "greenstone": 1
@@ -6796,6 +7453,7 @@
   },
   "hard": {
    "ch01-fig04-bce3500": 2,
+   "cylinder-seal-bce3400": 1,
    "english-lake-district": 1
   },
   "harnessed": {
@@ -6832,6 +7490,12 @@
    "world-history-a-new-perspective": 14,
    "world-history-roberts": 14
   },
+  "hittites": {
+   "chariot-undated": 1
+  },
+  "hole": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "hollowed": {
    "dugout-canoe-bce9000": 1
   },
@@ -6854,6 +7518,9 @@
    "oldowan": 1,
    "paleolithic": 1
   },
+  "horses": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "human": {
    "homo-neanderthalensis": 1,
    "homo-sapiens": 1,
@@ -6862,6 +7529,7 @@
   },
   "humans": {
    "cave-painting-bce40000": 1,
+   "cylinder-seal-bce3400": 1,
    "homo-neanderthalensis": 1,
    "plow-6000bp": 1,
    "tassili-rock-art-bce2500": 1
@@ -6892,6 +7560,7 @@
    "olduvai-gorge": 1
   },
   "image": {
+   "cylinder-seal-bce3400": 1,
    "seal-undated": 1
   },
   "images": {
@@ -6920,14 +7589,21 @@
    "cuneiform": 1,
    "tassili-rock-art-bce2500": 1
   },
+  "impressed": {
+   "cylinder-seal-bce3400": 1
+  },
   "including": {
-   "greenstone": 1
+   "greenstone": 1,
+   "ubaid": 1
   },
   "increasingly": {
    "cuneiform": 1
   },
   "indus": {
    "seal-undated": 1
+  },
+  "industries": {
+   "ubaid": 1
   },
   "industry": {
    "acheulean": 1,
@@ -6963,6 +7639,7 @@
   "into": {
    "aurignacian": 1,
    "ch01-fig03-bce37000": 1,
+   "chariot-undated": 1,
    "handaxe-bce1700000": 1,
    "homo-sapiens": 1,
    "langdale-pike-axe-factory": 1,
@@ -6980,7 +7657,8 @@
    "national-museum-of-denmark": 1
   },
   "introduction": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
   },
   "invented": {
    "plow-6000bp": 1
@@ -6990,6 +7668,9 @@
   },
   "inventions": {
    "sumer": 1
+  },
+  "inventors": {
+   "ubaid": 1
   },
   "iraq": {
    "mesopotamia": 1
@@ -7012,6 +7693,7 @@
   },
   "jar": {
    "ch01-fig05-bce5000": 1,
+   "cylinder-seal-bce3400": 1,
    "pot-bce12000": 1
   },
   "jomon": {
@@ -7022,14 +7704,24 @@
   "jurgensen": {
    "thomsen": 16
   },
+  "kadesh": {
+   "chariot-undated": 1
+  },
   "kiln-fired": {
    "cuneiform": 1
   },
   "kind": {
    "greenstone": 1
   },
+  "king": {
+   "city-state": 1,
+   "coin-undated": 1
+  },
   "kunrure": {
    "ch01-fig01-undated": 8
+  },
+  "labour": {
+   "wheeled-vehicle-bce3500": 1
   },
   "lake": {
    "ch01-fig04-bce3500": 1,
@@ -7059,8 +7751,10 @@
   },
   "later": {
    "adze-bce7000": 1,
+   "chariot-undated": 1,
    "cuneiform": 1,
-   "sickle-18000bp": 1
+   "sickle-18000bp": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "latin": {
    "cuneiform": 1
@@ -7074,6 +7768,9 @@
   },
   "learned": {
    "homo-sapiens": 1
+  },
+  "leatherwork": {
+   "ubaid": 1
   },
   "leaving": {
    "ch01-fig01-undated": 1
@@ -7093,15 +7790,23 @@
    "mumford": 12,
    "transformations-of-man": 1
   },
+  "lid": {
+   "cylinder-seal-bce3400": 1
+  },
   "lids": {
    "seal-undated": 1
   },
   "life": {
    "cave-painting-bce40000": 1,
+   "city-state": 1,
    "hunters-and-gatherers": 1,
    "mesopotamia": 1,
    "mumford": 1,
-   "transformations-of-man": 1
+   "transformations-of-man": 1,
+   "wheeled-vehicle-bce3500": 1
+  },
+  "lighter": {
+   "chariot-undated": 1
   },
   "like": {
    "levallois": 1,
@@ -7138,16 +7843,25 @@
    "homo-habilis": 1,
    "paleolithic": 2
   },
+  "lydia": {
+   "coin-undated": 1
+  },
+  "lydians": {
+   "coin-undated": 1
+  },
   "made": {
    "aurignacian": 1,
    "cave-painting-bce40000": 1,
    "ch01-fig03-bce37000": 1,
+   "chariot-undated": 1,
    "clay": 1,
+   "coin-undated": 1,
    "dugout-canoe-bce9000": 1,
    "levallois": 1,
    "seal-undated": 2,
    "thomsen": 1,
-   "three-age-system": 1
+   "three-age-system": 1,
+   "ubaid": 1
   },
   "main": {
    "potters-wheel-undated": 1,
@@ -7191,7 +7905,11 @@
    "english-lake-district": 3,
    "greenstone": 1,
    "levallois": 2,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
+  },
+  "materials": {
+   "wheeled-vehicle-bce3500": 1
   },
   "may": {
    "plow-6000bp": 2
@@ -7201,6 +7919,9 @@
   },
   "mechanical": {
    "potters-wheel-undated": 1
+  },
+  "meet": {
+   "wheeled-vehicle-bce3500": 1
   },
   "melka": {
    "ch01-fig01-undated": 8
@@ -7222,11 +7943,17 @@
   },
   "mesopotamia": {
    "mesopotamia": 4,
-   "sumer": 1
+   "sumer": 1,
+   "ubaid": 1,
+   "uruk": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "metal": {
    "mesopotamia": 1,
    "sickle-18000bp": 1
+  },
+  "metalwork": {
+   "ubaid": 1
   },
   "method": {
    "levallois": 2
@@ -7246,9 +7973,15 @@
    "aurignacian": 1,
    "ch01-fig03-bce37000": 1
   },
+  "military": {
+   "chariot-undated": 1
+  },
   "million": {
    "homo-habilis": 1,
    "paleolithic": 1
+  },
+  "minted": {
+   "coin-undated": 1
   },
   "mode": {
    "acheulean": 12,
@@ -7275,6 +8008,9 @@
   },
   "modes": {
    "mode-1-to-mode-5": 14
+  },
+  "money": {
+   "coin-undated": 1
   },
   "monograph": {
    "daniel-wilson": 1,
@@ -7331,6 +8067,7 @@
   },
   "name": {
    "ch01-fig02-bce500000": 1,
+   "city-state": 2,
    "handaxe-bce1700000": 1,
    "hunters-and-gatherers": 2,
    "jomon": 2,
@@ -7387,6 +8124,9 @@
    "stone-age": 1,
    "three-age-system": 1
   },
+  "network": {
+   "ubaid": 1
+  },
   "new": {
    "world-history-a-new-perspective": 14
   },
@@ -7409,7 +8149,8 @@
    "arnhem-land": 1,
    "arnhem-land-aboriginal-artists": 1,
    "cave-painting-bce40000": 1,
-   "lascaux": 1
+   "lascaux": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "note": {
    "jomon": 2
@@ -7426,6 +8167,9 @@
   "numbering": {
    "mode-1-to-mode-5": 1
   },
+  "numerous": {
+   "uruk": 1
+  },
   "object": {
    "ch01-fig02-bce500000": 1,
    "holmgaard-bow-bce9000": 1
@@ -7435,6 +8179,9 @@
   },
   "ocr": {
    "mode-1-to-mode-5": 2
+  },
+  "off": {
+   "chariot-undated": 1
   },
   "offers": {
    "dugout-canoe-bce9000": 1
@@ -7465,6 +8212,7 @@
   },
   "one": {
    "ch01-fig04-bce3500": 1,
+   "coin-undated": 2,
    "dugout-canoe-bce9000": 1,
    "english-lake-district": 1,
    "langdale-pike-axe-factory": 1,
@@ -7474,7 +8222,8 @@
   },
   "only": {
    "dugout-canoe-bce9000": 1,
-   "langdale-pike-axe-factory": 1
+   "langdale-pike-axe-factory": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "onward": {
    "adze-bce7000": 1
@@ -7482,6 +8231,9 @@
   "order": {
    "thomsen": 1,
    "three-age-system": 1
+  },
+  "organisational": {
+   "city-state": 1
   },
   "organised": {
    "hunters-and-gatherers": 1,
@@ -7502,6 +8254,12 @@
   "out": {
    "cuneiform": 1
   },
+  "outcome": {
+   "coin-undated": 1
+  },
+  "output": {
+   "uruk": 1
+  },
   "ovate": {
    "acheulean": 1,
    "handaxe-bce1700000": 1
@@ -7512,14 +8270,25 @@
    "levallois": 1,
    "mousterian": 1
   },
+  "overlapping": {
+   "uruk": 1
+  },
   "own": {
+   "city-state": 1,
    "sumer": 1
+  },
+  "owned": {
+   "cylinder-seal-bce3400": 1
   },
   "ownership": {
    "seal-undated": 1
   },
+  "oxen": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "painted": {
-   "cave-painting-bce40000": 1
+   "cave-painting-bce40000": 1,
+   "ubaid": 1
   },
   "painting": {
    "cave-painting-bce40000": 5,
@@ -7548,8 +8317,17 @@
    "mesopotamia": 1,
    "tassili-rock-art-bce2500": 1
   },
+  "particular": {
+   "cylinder-seal-bce3400": 1
+  },
   "parts": {
    "potters-wheel-undated": 1
+  },
+  "patron": {
+   "city-state": 1
+  },
+  "pattern": {
+   "uruk": 1
   },
   "patterns": {
    "ch01-fig05-bce5000": 1,
@@ -7564,7 +8342,8 @@
   },
   "people": {
    "plow-6000bp": 1,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 1
   },
   "period": {
    "ch01-fig05-bce5000": 1,
@@ -7583,6 +8362,7 @@
   },
   "person": {
    "arnhem-land-aboriginal-artists": 2,
+   "cylinder-seal-bce3400": 1,
    "homo-habilis": 2,
    "olduvai-gorge": 2,
    "transformations-of-man": 1
@@ -7602,6 +8382,9 @@
   "phrase": {
    "hunters-and-gatherers": 1
   },
+  "physical": {
+   "coin-undated": 1
+  },
   "pictographic": {
    "cuneiform": 1
   },
@@ -7617,6 +8400,7 @@
    "arnhem-land-aboriginal-artists": 2,
    "cave-painting-bce40000": 2,
    "ch01-fig04-bce3500": 2,
+   "city-state": 2,
    "english-lake-district": 2,
    "greenstone": 3,
    "langdale-pike-axe-factory": 2,
@@ -7627,7 +8411,8 @@
    "cave-painting-bce40000": 1
   },
   "plough": {
-   "plow-6000bp": 1
+   "plow-6000bp": 1,
+   "ubaid": 1
   },
   "plow": {
    "plow-6000bp": 4
@@ -7643,6 +8428,9 @@
    "ch01-fig04-bce3500": 2,
    "english-lake-district": 1
   },
+  "political": {
+   "uruk": 1
+  },
   "ponting": {
    "world-history-a-new-perspective": 1
   },
@@ -7651,6 +8439,9 @@
   },
   "portable": {
    "ch01-fig04-bce3500": 2
+  },
+  "possibly": {
+   "ubaid": 1
   },
   "pot": {
    "pot-bce12000": 4
@@ -7662,13 +8453,16 @@
    "potters-wheel-undated": 1
   },
   "potter's": {
-   "potters-wheel-undated": 4
+   "potters-wheel-undated": 4,
+   "ubaid": 1
   },
   "pottery": {
    "clay": 1,
    "jomon": 1,
    "mesolithic": 1,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2,
+   "uruk": 1
   },
   "power": {
    "potters-wheel-undated": 1
@@ -7678,6 +8472,9 @@
   },
   "practitioners": {
    "levallois": 1
+  },
+  "preceded": {
+   "ubaid": 1
   },
   "preceding": {
    "mesolithic": 1
@@ -7709,8 +8506,15 @@
    "jomon": 1,
    "seal-undated": 1
   },
+  "priests": {
+   "city-state": 1
+  },
   "principle": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
+  },
+  "probable": {
+   "ubaid": 1
   },
   "probably": {
    "plow-6000bp": 1,
@@ -7727,6 +8531,7 @@
    "arnhem-land": 1,
    "ch01-fig04-bce3500": 2,
    "clay": 1,
+   "cylinder-seal-bce3400": 1,
    "homo-sapiens": 1
   },
   "product": {
@@ -7736,8 +8541,17 @@
   "products": {
    "langdale-pike-axe-factory": 1
   },
+  "projectiles": {
+   "chariot-undated": 1
+  },
+  "property": {
+   "cylinder-seal-bce3400": 1
+  },
   "prove": {
    "seal-undated": 1
+  },
+  "proved": {
+   "cylinder-seal-bce3400": 1
   },
   "public": {
    "daniel-wilson": 1,
@@ -7793,6 +8607,9 @@
   "records": {
    "ch01-fig02-bce500000": 1
   },
+  "redesigned": {
+   "cylinder-seal-bce3400": 1
+  },
   "reduced": {
    "cuneiform": 1
   },
@@ -7826,11 +8643,17 @@
   "released": {
    "potters-wheel-undated": 1
   },
+  "relief": {
+   "cylinder-seal-bce3400": 1
+  },
   "reliefs": {
    "cave-painting-bce40000": 1
   },
   "religious": {
    "cuneiform": 1
+  },
+  "remains": {
+   "uruk": 1
   },
   "represented": {
    "aurignacian": 1
@@ -7870,6 +8693,9 @@
   "role": {
    "olduvai-gorge": 2
   },
+  "rolled": {
+   "cylinder-seal-bce3400": 1
+  },
   "rotate": {
    "potters-wheel-undated": 1
   },
@@ -7887,7 +8713,8 @@
    "cave-painting-bce40000": 1,
    "ch01-fig02-bce500000": 1,
    "jomon": 1,
-   "lascaux": 1
+   "lascaux": 1,
+   "uruk": 1
   },
   "rulers": {
    "seal-undated": 1
@@ -7905,6 +8732,7 @@
    "acheulean": 1
   },
   "same": {
+   "cylinder-seal-bce3400": 1,
    "dugout-canoe-bce9000": 1,
    "national-museum-of-denmark": 1
   },
@@ -7928,11 +8756,16 @@
    "mesopotamia": 1
   },
   "scenes": {
-   "cave-painting-bce40000": 1
+   "cave-painting-bce40000": 1,
+   "cylinder-seal-bce3400": 1
   },
   "scheme": {
    "ch01-fig04-bce3500": 2,
    "three-age-system": 1
+  },
+  "schemes": {
+   "city-state": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "scholars": {
    "cuneiform": 1,
@@ -7952,6 +8785,8 @@
    "cuneiform": 1
   },
   "seal": {
+   "coin-undated": 2,
+   "cylinder-seal-bce3400": 6,
    "seal-undated": 4
   },
   "seals": {
@@ -7961,6 +8796,9 @@
   "sentence": {
    "dugout-canoe-bce9000": 1,
    "national-museum-of-denmark": 1
+  },
+  "separates": {
+   "coin-undated": 1
   },
   "separation": {
    "mumford": 1,
@@ -7983,6 +8821,12 @@
   "serves": {
    "mode-1-to-mode-5": 1
   },
+  "services": {
+   "coin-undated": 1
+  },
+  "serving": {
+   "city-state": 1
+  },
   "set": {
    "adze-bce7000": 1,
    "sickle-18000bp": 1
@@ -7990,7 +8834,8 @@
   "settled": {
    "adze-bce7000": 1,
    "hunters-and-gatherers": 2,
-   "neolithic": 1
+   "neolithic": 1,
+   "ubaid": 1
   },
   "settlement": {
    "neolithic": 1
@@ -8002,6 +8847,7 @@
    "english-lake-district": 1
   },
   "shape": {
+   "coin-undated": 1,
    "potters-wheel-undated": 1
   },
   "shaped": {
@@ -8034,11 +8880,15 @@
    "sickle-18000bp": 2
   },
   "sign": {
+   "coin-undated": 1,
    "cuneiform": 1,
    "seal-undated": 1
   },
   "similar": {
    "seal-undated": 1
+  },
+  "simplified": {
+   "uruk": 1
   },
   "since": {
    "potters-wheel-undated": 1,
@@ -8073,11 +8923,19 @@
   "social": {
    "seal-undated": 1
   },
+  "socially": {
+   "city-state": 1,
+   "uruk": 1
+  },
   "societies": {
    "hunters-and-gatherers": 2
   },
+  "society": {
+   "ubaid": 1
+  },
   "some": {
    "cave-painting-bce40000": 1,
+   "city-state": 1,
    "handaxe-bce1700000": 1,
    "potters-wheel-undated": 1,
    "sumer": 1
@@ -8091,14 +8949,16 @@
    "holmgaard-bow-bce9000": 1,
    "plow-6000bp": 1,
    "sumer": 1,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 1
   },
   "southeast": {
    "adze-bce7000": 1
   },
   "southern": {
    "aurignacian": 1,
-   "sumer": 1
+   "sumer": 1,
+   "uruk": 1
   },
   "southwest": {
    "aurignacian": 1,
@@ -8128,11 +8988,17 @@
   "spherical": {
    "ch01-fig01-undated": 1
   },
+  "spoked": {
+   "chariot-undated": 1
+  },
   "spot": {
    "dugout-canoe-bce9000": 1
   },
   "spread": {
    "homo-sapiens": 1
+  },
+  "stable": {
+   "ubaid": 1
   },
   "stages": {
    "homo-sapiens": 1
@@ -8140,8 +9006,14 @@
   "stake": {
    "plow-6000bp": 1
   },
+  "stamp": {
+   "cylinder-seal-bce3400": 1
+  },
   "stamps": {
    "seal-undated": 1
+  },
+  "standard-weight": {
+   "coin-undated": 1
   },
   "stave": {
    "holmgaard-bow-bce9000": 2
@@ -8153,6 +9025,7 @@
   "stone": {
    "adze-bce7000": 1,
    "ch01-fig04-bce3500": 2,
+   "cylinder-seal-bce3400": 1,
    "english-lake-district": 1,
    "greenstone": 1,
    "homo-habilis": 1,
@@ -8185,6 +9058,10 @@
   },
   "storeroom": {
    "seal-undated": 1
+  },
+  "stratified": {
+   "city-state": 1,
+   "uruk": 1
   },
   "strength": {
    "holmgaard-bow-bce9000": 1
@@ -8223,21 +9100,31 @@
   "successful": {
    "clay": 1
   },
+  "successfully": {
+   "chariot-undated": 1
+  },
   "successive": {
    "mode-1-to-mode-5": 1
   },
   "such": {
+   "cylinder-seal-bce3400": 1,
    "tassili-rock-art-bce2500": 1
   },
   "sumer": {
    "seal-undated": 1,
-   "sumer": 6
+   "sumer": 6,
+   "ubaid": 1
   },
   "sumerian": {
+   "city-state": 2,
+   "coin-undated": 2,
+   "cylinder-seal-bce3400": 1,
    "seal-undated": 1,
-   "sumer": 4
+   "sumer": 4,
+   "uruk": 2
   },
   "sumerians": {
+   "chariot-undated": 1,
    "cuneiform": 1,
    "plow-6000bp": 1,
    "sumer": 1
@@ -8255,6 +9142,9 @@
   "sweeping": {
    "sickle-18000bp": 1
   },
+  "symbol": {
+   "coin-undated": 1
+  },
   "symbolic": {
    "handaxe-bce1700000": 1,
    "seal-undated": 1
@@ -8266,6 +9156,7 @@
    "mesopotamia": 1
   },
   "system": {
+   "coin-undated": 1,
    "cuneiform": 1,
    "daniel-wilson": 1,
    "national-museum-of-denmark": 1,
@@ -8281,6 +9172,9 @@
   "systematised": {
    "stone-age": 1,
    "three-age-system": 1
+  },
+  "tablet": {
+   "cylinder-seal-bce3400": 1
   },
   "tablets": {
    "cuneiform": 1
@@ -8313,6 +9207,8 @@
    "mode-1-to-mode-5": 1
   },
   "temple": {
+   "city-state": 1,
+   "cylinder-seal-bce3400": 1,
    "sumer": 1
   },
   "tensile": {
@@ -8322,6 +9218,7 @@
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 2,
+   "city-state": 2,
    "cuneiform": 1,
    "homo-habilis": 2,
    "homo-neanderthalensis": 2,
@@ -8344,6 +9241,7 @@
   },
   "their": {
    "cave-painting-bce40000": 1,
+   "chariot-undated": 1,
    "seal-undated": 1,
    "sumer": 1
   },
@@ -8356,9 +9254,13 @@
    "national-museum-of-denmark": 1,
    "olduvai-gorge": 1
   },
+  "these": {
+   "city-state": 1
+  },
   "they": {
    "seal-undated": 1,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 1
   },
   "thin": {
    "ch01-fig01-undated": 1
@@ -8436,6 +9338,11 @@
    "levallois": 1,
    "mousterian": 1
   },
+  "trade": {
+   "city-state": 1,
+   "ubaid": 1,
+   "uruk": 1
+  },
   "transformations": {
    "mumford": 1,
    "transformations-of-man": 14
@@ -8446,6 +9353,9 @@
   },
   "transmits": {
    "transformations-of-man": 1
+  },
+  "transport": {
+   "wheeled-vehicle-bce3500": 1
   },
   "transversely": {
    "adze-bce7000": 1
@@ -8459,6 +9369,9 @@
   },
   "tripartite": {
    "three-age-system": 1
+  },
+  "troops": {
+   "chariot-undated": 1
   },
   "trunk": {
    "dugout-canoe-bce9000": 1
@@ -8474,6 +9387,7 @@
    "potters-wheel-undated": 1
   },
   "twelve": {
+   "city-state": 1,
    "sumer": 1
   },
   "two": {
@@ -8483,6 +9397,9 @@
   },
   "two-thirds": {
    "cuneiform": 1
+  },
+  "two-wheeled": {
+   "chariot-undated": 2
   },
   "type": {
    "ch01-fig02-bce500000": 1,
@@ -8496,11 +9413,20 @@
   },
   "ubaid": {
    "plow-6000bp": 1,
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "ubaid": 15,
+   "uruk": 1
+  },
+  "undecorated": {
+   "uruk": 1
   },
   "under": {
+   "coin-undated": 1,
    "mesopotamia": 1,
    "potters-wheel-undated": 1
+  },
+  "unknown": {
+   "uruk": 1
   },
   "unlike": {
    "pot-bce12000": 1
@@ -8519,15 +9445,23 @@
    "ch01-fig05-bce5000": 1,
    "pot-bce12000": 1
   },
+  "urban": {
+   "city-state": 1,
+   "uruk": 1,
+   "wheeled-vehicle-bce3500": 1
+  },
   "uruk": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 15
   },
   "use": {
+   "chariot-undated": 1,
    "clay": 2,
    "handaxe-bce1700000": 1,
    "pot-bce12000": 1,
    "stone-age": 1,
-   "three-age-system": 1
+   "three-age-system": 1,
+   "uruk": 1
   },
   "used": {
    "adze-bce7000": 2,
@@ -8537,11 +9471,15 @@
    "seal-undated": 2,
    "sickle-18000bp": 1
   },
+  "users": {
+   "ubaid": 1
+  },
   "uses": {
    "hunters-and-gatherers": 1
   },
   "using": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
   },
   "usual": {
    "jomon": 1
@@ -8552,8 +9490,16 @@
   "valuable": {
    "adze-bce7000": 1
   },
+  "value": {
+   "coin-undated": 2
+  },
+  "vehicle": {
+   "chariot-undated": 1,
+   "wheeled-vehicle-bce3500": 4
+  },
   "vehicles": {
-   "sumer": 1
+   "sumer": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "vertical": {
    "plow-6000bp": 1
@@ -8578,6 +9524,12 @@
   "walls": {
    "cave-painting-bce40000": 1
   },
+  "war": {
+   "chariot-undated": 2
+  },
+  "ward": {
+   "chariot-undated": 1
+  },
   "wax": {
    "cave-painting-bce40000": 1
   },
@@ -8589,24 +9541,48 @@
   "ways": {
    "hunters-and-gatherers": 1
   },
+  "wealth": {
+   "coin-undated": 1
+  },
+  "weaving": {
+   "ubaid": 1
+  },
   "wedge-shaped": {
    "cuneiform": 4
   },
   "well": {
    "homo-sapiens": 1
   },
+  "went": {
+   "city-state": 1
+  },
+  "western": {
+   "coin-undated": 1
+  },
   "wet": {
    "cuneiform": 1,
    "seal-undated": 1
   },
   "what": {
+   "city-state": 1,
    "plow-6000bp": 1
   },
   "wheel": {
-   "potters-wheel-undated": 6
+   "potters-wheel-undated": 6,
+   "ubaid": 1,
+   "uruk": 1
   },
   "wheeled": {
-   "sumer": 1
+   "chariot-undated": 1,
+   "sumer": 1,
+   "wheeled-vehicle-bce3500": 5
+  },
+  "wheels": {
+   "chariot-undated": 1,
+   "wheeled-vehicle-bce3500": 1
+  },
+  "when": {
+   "cylinder-seal-bce3400": 1
   },
   "where": {
    "arnhem-land": 1,
@@ -8628,6 +9604,9 @@
    "potters-wheel-undated": 1,
    "thomsen": 1
   },
+  "whoever": {
+   "cylinder-seal-bce3400": 1
+  },
   "whole": {
    "ch01-fig02-bce500000": 1
   },
@@ -8637,10 +9616,17 @@
   "whose": {
    "jomon": 1,
    "plow-6000bp": 1,
+   "uruk": 1,
    "world-history-a-new-perspective": 1
+  },
+  "wide": {
+   "ubaid": 1
   },
   "widely": {
    "jomon": 1
+  },
+  "wider": {
+   "coin-undated": 1
   },
   "wikimedia": {
    "ch01-fig01-undated": 2,
@@ -8657,7 +9643,8 @@
   },
   "wood": {
    "handaxe-bce1700000": 1,
-   "sickle-18000bp": 1
+   "sickle-18000bp": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "wooden": {
    "adze-bce7000": 1,
@@ -8680,7 +9667,8 @@
    "langdale-pike-axe-factory": 2,
    "lascaux": 3,
    "oldowan": 2,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2
   },
   "worked": {
    "acheulean": 1,
@@ -8722,6 +9710,9 @@
   "wrote": {
    "cuneiform": 1
   },
+  "year-round": {
+   "ubaid": 1
+  },
   "years": {
    "aurignacian": 1,
    "ch01-fig03-bce37000": 1,
@@ -8735,6 +9726,9 @@
   "yet": {
    "hunters-and-gatherers": 1
   },
+  "yielding": {
+   "uruk": 1
+  },
   "一一": {
    "aurignacian": 2,
    "oldowan": 2
@@ -8747,6 +9741,7 @@
    "mumford": 1
   },
   "一事": {
+   "chariot-undated": 1,
    "olduvai-gorge": 2
   },
   "一些": {
@@ -8799,7 +9794,10 @@
   "一器": {
    "adze-bce7000": 1,
    "ch01-fig02-bce500000": 1,
+   "chariot-undated": 1,
    "clay": 1,
+   "coin-undated": 1,
+   "cylinder-seal-bce3400": 1,
    "dugout-canoe-bce9000": 3,
    "handaxe-bce1700000": 1,
    "holmgaard-bow-bce9000": 3,
@@ -8807,7 +9805,9 @@
    "pot-bce12000": 1,
    "potters-wheel-undated": 1,
    "seal-undated": 1,
-   "sickle-18000bp": 1
+   "sickle-18000bp": 1,
+   "uruk": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "一地": {
    "arnhem-land-aboriginal-artists": 3
@@ -8919,6 +9919,9 @@
    "levallois": 1,
    "olduvai-gorge": 1
   },
+  "一社": {
+   "city-state": 1
+  },
   "一种复杂工序": {
    "levallois": 1
   },
@@ -8942,7 +9945,8 @@
    "neolithic": 2
   },
   "一群": {
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 1
   },
   "一致": {
    "ch01-fig03-bce37000": 1,
@@ -8980,7 +9984,11 @@
    "olduvai-gorge": 2
   },
   "一部": {
+   "coin-undated": 2,
    "mesopotamia": 3
+  },
+  "一铸": {
+   "coin-undated": 3
   },
   "一面": {
    "seal-undated": 3
@@ -9107,6 +10115,9 @@
   "上千幅图画": {
    "arnhem-land-aboriginal-artists": 5
   },
+  "上即": {
+   "cylinder-seal-bce3400": 1
+  },
   "上大": {
    "stone-age": 2
   },
@@ -9125,6 +10136,9 @@
   },
   "上木": {
    "adze-bce7000": 2
+  },
+  "上模": {
+   "cylinder-seal-bce3400": 3
   },
   "上溯": {
    "cave-painting-bce40000": 2,
@@ -9148,6 +10162,9 @@
   },
   "上都不同": {
    "acheulean": 2
+  },
+  "上釉": {
+   "ubaid": 2
   },
   "下一": {
    "three-age-system": 2
@@ -9192,6 +10209,9 @@
   "不一": {
    "ch01-fig03-bce37000": 1
   },
+  "不仅": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "不作": {
    "homo-sapiens": 2
   },
@@ -9219,6 +10239,7 @@
   },
   "不另": {
    "arnhem-land": 2,
+   "cylinder-seal-bce3400": 3,
    "greenstone": 2,
    "homo-sapiens": 2,
    "olduvai-gorge": 2,
@@ -9227,6 +10248,9 @@
   "不另建": {
    "arnhem-land": 2,
    "olduvai-gorge": 2
+  },
+  "不另建单件卡": {
+   "cylinder-seal-bce3400": 1
   },
   "不另建卡": {
    "homo-sapiens": 2,
@@ -9257,7 +10281,8 @@
    "sickle-18000bp": 3,
    "stone-age": 4,
    "thomsen": 6,
-   "three-age-system": 10
+   "three-age-system": 10,
+   "ubaid": 2
   },
   "不含": {
    "homo-sapiens": 2,
@@ -9293,6 +10318,7 @@
   },
   "不建": {
    "arnhem-land": 2,
+   "city-state": 4,
    "cuneiform": 2,
    "daniel-wilson": 2,
    "levallois": 2
@@ -9382,10 +10408,20 @@
   "不是单件器物": {
    "aurignacian": 2
   },
+  "不是卡迭石之战": {
+   "chariot-undated": 2
+  },
+  "不是印章": {
+   "cylinder-seal-bce3400": 3
+  },
+  "不是双轮战车": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "不是器物": {
    "clay": 2
   },
   "不是图": {
+   "coin-undated": 3,
    "pot-bce12000": 3,
    "seal-undated": 3
   },
@@ -9401,8 +10437,14 @@
   "不是奥瑞纳文化": {
    "ch01-fig03-bce37000": 3
   },
+  "不是奥贝德人群体": {
+   "ubaid": 2
+  },
   "不是已证结论": {
    "ch01-fig02-bce500000": 2
+  },
+  "不是彩陶": {
+   "ubaid": 2
   },
   "不是所在的区域": {
    "langdale-pike-axe-factory": 2
@@ -9418,6 +10460,9 @@
   },
   "不是文化名": {
    "mesolithic": 2
+  },
+  "不是斜缘碗": {
+   "uruk": 2
   },
   "不是斧": {
    "adze-bce7000": 3
@@ -9461,11 +10506,17 @@
   "不是苏美尔": {
    "mesopotamia": 2
   },
+  "不是苏美尔文明": {
+   "city-state": 3
+  },
   "不是莫斯特": {
    "levallois": 1
   },
   "不是译名": {
    "mousterian": 2
+  },
+  "不是轮车": {
+   "chariot-undated": 3
   },
   "不是遗址": {
    "oldowan": 2
@@ -9527,8 +10578,12 @@
    "greenstone": 2
   },
   "不达": {
+   "city-state": 3,
    "mesopotamia": 12,
-   "sumer": 14
+   "sumer": 14,
+   "ubaid": 7,
+   "uruk": 5,
+   "wheeled-vehicle-bce3500": 1
   },
   "不适": {
    "ch01-fig04-bce3500": 5,
@@ -9558,6 +10613,9 @@
   "与三": {
    "handaxe-bce1700000": 2
   },
+  "与上": {
+   "ubaid": 2
+  },
   "与中": {
    "arnhem-land": 2,
    "aurignacian": 2,
@@ -9573,7 +10631,8 @@
    "oldowan": 2
   },
   "与乌": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2
   },
   "与人": {
    "three-age-system": 1
@@ -9630,6 +10689,7 @@
    "acheulean": 2
   },
   "与动": {
+   "cylinder-seal-bce3400": 3,
    "tassili-rock-art-bce2500": 5
   },
   "与勒": {
@@ -9663,7 +10723,11 @@
    "three-age-system": 2
   },
   "与埃": {
+   "city-state": 2,
    "cuneiform": 2
+  },
+  "与埃及": {
+   "city-state": 2
   },
   "与塑": {
    "holmgaard-bow-bce9000": 4
@@ -9673,7 +10737,8 @@
    "handaxe-bce1700000": 2,
    "leakey": 2,
    "mode-1-to-mode-5": 7,
-   "sumer": 2
+   "sumer": 2,
+   "uruk": 3
   },
   "与奥杜韦": {
    "acheulean": 2
@@ -9697,6 +10762,9 @@
   "与定居社群相对": {
    "hunters-and-gatherers": 2
   },
+  "与实": {
+   "coin-undated": 3
+  },
   "与对": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
@@ -9712,11 +10780,17 @@
   "与幼": {
    "mesopotamia": 1
   },
+  "与广": {
+   "ubaid": 3
+  },
   "与庞": {
    "world-history-roberts": 4
   },
   "与庞廷的": {
    "world-history-roberts": 3
+  },
+  "与建": {
+   "wheeled-vehicle-bce3500": 3
   },
   "与弓": {
    "dugout-canoe-bce9000": 4
@@ -9765,6 +10839,9 @@
   "与放": {
    "adze-bce7000": 2
   },
+  "与政": {
+   "uruk": 3
+  },
   "与文": {
    "mode-1-to-mode-5": 2,
    "mumford": 5,
@@ -9789,7 +10866,8 @@
   "与早": {
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
-   "homo-sapiens": 2
+   "homo-sapiens": 2,
+   "uruk": 3
   },
   "与时": {
    "jomon": 2
@@ -9805,6 +10883,9 @@
   },
   "与智人分建两卡": {
    "homo-neanderthalensis": 2
+  },
+  "与服": {
+   "coin-undated": 1
   },
   "与木": {
    "adze-bce7000": 2
@@ -9846,6 +10927,9 @@
   },
   "与私": {
    "cuneiform": 2
+  },
+  "与种": {
+   "city-state": 1
   },
   "与科": {
    "mesolithic": 2,
@@ -9946,6 +11030,9 @@
   "与贮": {
    "pot-bce12000": 2
   },
+  "与边": {
+   "city-state": 1
+  },
   "与铁": {
    "stone-age": 2
   },
@@ -10019,6 +11106,7 @@
    "ch01-fig01-undated": 4,
    "ch01-fig05-bce5000": 2,
    "clay": 2,
+   "coin-undated": 3,
    "daniel-wilson": 2,
    "leakey": 10,
    "national-museum-of-denmark": 2,
@@ -10041,7 +11129,8 @@
   },
   "业与": {
    "cuneiform": 1,
-   "neolithic": 2
+   "neolithic": 2,
+   "ubaid": 3
   },
   "业中": {
    "handaxe-bce1700000": 1
@@ -10136,7 +11225,8 @@
   "两者": {
    "adze-bce7000": 2,
    "lascaux": 2,
-   "levallois": 2
+   "levallois": 2,
+   "ubaid": 2
   },
   "两者不合并": {
    "levallois": 2
@@ -10146,6 +11236,12 @@
   },
   "两说不一致": {
    "ch01-fig03-bce37000": 1
+  },
+  "两轮": {
+   "chariot-undated": 3
+  },
+  "两道": {
+   "ubaid": 2
   },
   "两部": {
    "holmgaard-bow-bce9000": 2
@@ -10179,6 +11275,7 @@
   },
   "个人": {
    "ch01-fig04-bce3500": 2,
+   "cylinder-seal-bce3400": 3,
    "daniel-wilson": 3,
    "leakey": 7,
    "mumford": 3,
@@ -10187,6 +11284,9 @@
   },
   "个体": {
    "homo-habilis": 2
+  },
+  "个具": {
+   "city-state": 1
   },
   "个出": {
    "sumer": 3
@@ -10200,10 +11300,15 @@
   "个名": {
    "oldowan": 2
   },
+  "个在": {
+   "chariot-undated": 1
+  },
   "个城": {
+   "city-state": 6,
    "sumer": 6
   },
   "个城邦组成": {
+   "city-state": 3,
    "sumer": 3
   },
   "个子": {
@@ -10310,6 +11415,9 @@
   "中心": {
    "three-age-system": 2
   },
+  "中成": {
+   "chariot-undated": 1
+  },
   "中找": {
    "ch01-fig01-undated": 2
   },
@@ -10328,8 +11436,12 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
+   "chariot-undated": 2,
+   "city-state": 2,
    "clay": 2,
+   "coin-undated": 2,
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 2,
    "daniel-wilson": 2,
    "dugout-canoe-bce9000": 2,
    "english-lake-district": 2,
@@ -10366,6 +11478,9 @@
    "thomsen": 2,
    "three-age-system": 2,
    "transformations-of-man": 2,
+   "ubaid": 2,
+   "uruk": 2,
+   "wheeled-vehicle-bce3500": 2,
    "world-history-a-new-perspective": 2,
    "world-history-roberts": 2
   },
@@ -10437,6 +11552,12 @@
   "中被": {
    "mesolithic": 1
   },
+  "中部": {
+   "wheeled-vehicle-bce3500": 1
+  },
+  "中间": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "丰富": {
    "arnhem-land": 3,
    "mesopotamia": 3
@@ -10487,6 +11608,7 @@
   },
   "为公": {
    "ch01-fig03-bce37000": 1,
+   "cylinder-seal-bce3400": 2,
    "langdale-pike-axe-factory": 1
   },
   "为兰": {
@@ -10496,6 +11618,9 @@
   },
   "为兰代尔派克": {
    "ch01-fig04-bce3500": 1
+  },
+  "为军": {
+   "chariot-undated": 2
   },
   "为到": {
    "tassili-rock-art-bce2500": 1
@@ -10511,6 +11636,7 @@
    "ch01-fig01-undated": 2
   },
   "为可": {
+   "coin-undated": 1,
    "potters-wheel-undated": 2
   },
   "为史": {
@@ -10531,6 +11657,9 @@
   "为塑": {
    "cave-painting-bce40000": 2
   },
+  "为士": {
+   "chariot-undated": 3
+  },
   "为复": {
    "adze-bce7000": 4,
    "neolithic": 2
@@ -10548,6 +11677,9 @@
   "为对": {
    "cave-painting-bce40000": 2
   },
+  "为希": {
+   "coin-undated": 2
+  },
   "为弯": {
    "sickle-18000bp": 2
   },
@@ -10560,9 +11692,15 @@
   "为所": {
    "world-history-roberts": 1
   },
+  "为拉": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "为推": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 3
+  },
+  "为斜": {
+   "uruk": 2
   },
   "为斧": {
    "adze-bce7000": 2
@@ -10595,7 +11733,8 @@
    "potters-wheel-undated": 2
   },
   "为材": {
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "cylinder-seal-bce3400": 1
   },
   "为标": {
    "acheulean": 1,
@@ -10631,6 +11770,9 @@
   "为生": {
    "hunters-and-gatherers": 5
   },
+  "为用": {
+   "chariot-undated": 1
+  },
   "为男": {
    "handaxe-bce1700000": 2
   },
@@ -10657,6 +11799,9 @@
    "levallois": 5,
    "mousterian": 2
   },
+  "为符": {
+   "coin-undated": 2
+  },
   "为第": {
    "homo-habilis": 3
   },
@@ -10672,6 +11817,9 @@
   },
   "为细石器": {
    "mode-1-to-mode-5": 2
+  },
+  "为经": {
+   "coin-undated": 3
   },
   "为绘": {
    "arnhem-land": 2
@@ -10689,6 +11837,12 @@
   },
   "为能": {
    "handaxe-bce1700000": 2
+  },
+  "为苏": {
+   "cylinder-seal-bce3400": 1
+  },
+  "为苏美尔圆柱印章": {
+   "cylinder-seal-bce3400": 1
   },
   "为英": {
    "daniel-wilson": 4
@@ -10766,7 +11920,8 @@
    "pot-bce12000": 1,
    "potters-wheel-undated": 1,
    "sickle-18000bp": 2,
-   "three-age-system": 2
+   "three-age-system": 2,
+   "uruk": 3
   },
   "主要用来做饭": {
    "ch01-fig05-bce5000": 2
@@ -10800,6 +11955,7 @@
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 2,
    "clay": 2,
+   "coin-undated": 4,
    "english-lake-district": 5,
    "jomon": 5,
    "lascaux": 3,
@@ -10813,15 +11969,29 @@
   "之得": {
    "olduvai-gorge": 1
   },
+  "之战": {
+   "chariot-undated": 6
+  },
   "之用": {
    "handaxe-bce1700000": 2
+  },
+  "之简": {
+   "uruk": 1
   },
   "之记": {
    "dugout-canoe-bce9000": 2
   },
   "乌鲁": {
    "potters-wheel-undated": 1,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2,
+   "uruk": 21
+  },
+  "乌鲁克": {
+   "uruk": 9
+  },
+  "乌鲁克文化": {
+   "uruk": 10
   },
   "乎普": {
    "clay": 2,
@@ -10856,6 +12026,9 @@
   "也不是制陶工艺": {
    "clay": 1
   },
+  "也不是制陶快轮": {
+   "uruk": 1
+  },
   "也不是单件器物": {
    "oldowan": 2
   },
@@ -10867,6 +12040,9 @@
   },
   "也不是图": {
    "adze-bce7000": 1
+  },
+  "也不是彩陶": {
+   "ubaid": 1
   },
   "也不是扁斧": {
    "ch01-fig04-bce3500": 2
@@ -10886,6 +12062,9 @@
   "也不是绳文文化": {
    "pot-bce12000": 2
   },
+  "也不是轮子本身": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "也不是陶罐型制": {
    "ch01-fig05-bce5000": 1
   },
@@ -10894,6 +12073,9 @@
   },
   "也不替原文调和": {
    "daniel-wilson": 2
+  },
+  "也出": {
+   "wheeled-vehicle-bce3500": 1
   },
   "也发": {
    "oldowan": 2
@@ -10992,11 +12174,20 @@
   "了工": {
    "plow-6000bp": 1
   },
+  "了彩": {
+   "ubaid": 1
+  },
   "了恒": {
    "clay": 2
   },
   "了数": {
    "arnhem-land": 1
+  },
+  "了更": {
+   "chariot-undated": 1
+  },
+  "了犁": {
+   "ubaid": 2
   },
   "了畜": {
    "tassili-rock-art-bce2500": 2
@@ -11004,8 +12195,20 @@
   "了石": {
    "thomsen": 1
   },
+  "了苏": {
+   "uruk": 1
+  },
+  "了货": {
+   "coin-undated": 2
+  },
   "予拉": {
    "holmgaard-bow-bce9000": 4
+  },
+  "争中": {
+   "chariot-undated": 1
+  },
+  "争的": {
+   "cylinder-seal-bce3400": 3
   },
   "争议": {
    "cave-painting-bce40000": 2,
@@ -11019,7 +12222,11 @@
   },
   "事件": {
    "cave-painting-bce40000": 2,
+   "chariot-undated": 1,
    "olduvai-gorge": 2
+  },
+  "事作": {
+   "chariot-undated": 2
   },
   "事务": {
    "cuneiform": 3
@@ -11035,6 +12242,7 @@
    "ch01-fig02-bce500000": 2
   },
   "事的": {
+   "chariot-undated": 1,
    "world-history-a-new-perspective": 3,
    "world-history-roberts": 2
   },
@@ -11047,22 +12255,43 @@
   "二种": {
    "aurignacian": 2
   },
+  "二轮": {
+   "chariot-undated": 16
+  },
+  "二轮战车": {
+   "chariot-undated": 10
+  },
   "于": {
    "daniel-wilson": 2,
    "leakey": 2
   },
+  "于不": {
+   "ubaid": 2
+  },
   "于书": {
    "cuneiform": 2
+  },
+  "于交": {
+   "coin-undated": 2
   },
   "于伐": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "于作": {
+   "chariot-undated": 1
+  },
+  "于公": {
+   "coin-undated": 3
   },
   "于其": {
    "aurignacian": 2
   },
   "于写": {
    "cave-painting-bce40000": 5
+  },
+  "于军": {
+   "chariot-undated": 1
   },
   "于农": {
    "sickle-18000bp": 4
@@ -11117,6 +12346,9 @@
   "于弓": {
    "plow-6000bp": 3
   },
+  "于引": {
+   "uruk": 1
+  },
   "于手": {
    "ch01-fig02-bce500000": 2
   },
@@ -11129,6 +12361,9 @@
   },
   "于拉": {
    "cuneiform": 3
+  },
+  "于拥": {
+   "cylinder-seal-bce3400": 3
   },
   "于新": {
    "cave-painting-bce40000": 2,
@@ -11169,9 +12404,15 @@
   "于源": {
    "arnhem-land": 2
   },
+  "于满": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "于澳": {
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 2
+  },
+  "于特": {
+   "cylinder-seal-bce3400": 1
   },
   "于畜": {
    "tassili-rock-art-bce2500": 2
@@ -11191,6 +12432,12 @@
   },
   "于约": {
    "homo-sapiens": 3
+  },
+  "于美": {
+   "wheeled-vehicle-bce3500": 1
+  },
+  "于苏": {
+   "ubaid": 1
   },
   "于英": {
    "langdale-pike-axe-factory": 2
@@ -11227,22 +12474,33 @@
   "亚与": {
    "oldowan": 2
   },
+  "亚人": {
+   "coin-undated": 3
+  },
+  "亚出": {
+   "ubaid": 1
+  },
   "亚北": {
    "arnhem-land": 6,
    "arnhem-land-aboriginal-artists": 5
   },
   "亚南": {
    "mesopotamia": 2,
-   "sumer": 4
+   "sumer": 4,
+   "uruk": 1
   },
   "亚和": {
    "mesopotamia": 3
+  },
+  "亚国": {
+   "coin-undated": 1
   },
   "亚境": {
    "olduvai-gorge": 1
   },
   "亚文": {
-   "adze-bce7000": 3
+   "adze-bce7000": 3,
+   "ubaid": 2
   },
   "亚早": {
    "sumer": 2
@@ -11257,7 +12515,9 @@
    "homo-habilis": 2,
    "leakey": 3,
    "oldowan": 3,
-   "olduvai-gorge": 1
+   "olduvai-gorge": 1,
+   "ubaid": 1,
+   "uruk": 1
   },
   "亚眠": {
    "acheulean": 3
@@ -11268,8 +12528,17 @@
    "homo-neanderthalensis": 9,
    "homo-sapiens": 2
   },
+  "亚西": {
+   "coin-undated": 1
+  },
   "亚这": {
    "sumer": 3
+  },
+  "亚述": {
+   "chariot-undated": 3
+  },
+  "亚金": {
+   "coin-undated": 3
   },
   "些分": {
    "paleolithic": 2
@@ -11292,6 +12561,9 @@
   },
   "交代": {
    "national-museum-of-denmark": 1
+  },
+  "交换": {
+   "coin-undated": 6
   },
   "亦暗": {
    "cave-painting-bce40000": 2
@@ -11347,6 +12619,9 @@
   "产地有限": {
    "greenstone": 2
   },
+  "产属": {
+   "cylinder-seal-bce3400": 3
+  },
   "产所": {
    "seal-undated": 3
   },
@@ -11359,11 +12634,17 @@
    "langdale-pike-axe-factory": 9
   },
   "产物": {
-   "ch01-fig03-bce37000": 2
+   "ch01-fig03-bce37000": 2,
+   "uruk": 3
   },
   "产生": {
    "cave-painting-bce40000": 2,
-   "potters-wheel-undated": 2
+   "cylinder-seal-bce3400": 3,
+   "potters-wheel-undated": 2,
+   "uruk": 2
+  },
+  "产量": {
+   "uruk": 3
   },
   "产链": {
    "english-lake-district": 2,
@@ -11377,9 +12658,15 @@
    "ch01-fig03-bce37000": 2,
    "tassili-rock-art-bce2500": 5
   },
+  "人为": {
+   "chariot-undated": 2
+  },
   "人之": {
    "acheulean": 2,
    "handaxe-bce1700000": 2
+  },
+  "人也": {
+   "chariot-undated": 1
   },
   "人仍": {
    "holmgaard-bow-bce9000": 2
@@ -11405,17 +12692,20 @@
   },
   "人创": {
    "acheulean": 2,
+   "chariot-undated": 3,
    "handaxe-bce1700000": 2
   },
   "人制": {
    "aurignacian": 5,
-   "ch01-fig03-bce37000": 2
+   "ch01-fig03-bce37000": 2,
+   "coin-undated": 3
   },
   "人刻": {
    "cuneiform": 2
   },
   "人力": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "人及": {
    "oldowan": 1
@@ -11428,11 +12718,15 @@
    "potters-wheel-undated": 3
   },
   "人在": {
+   "chariot-undated": 2,
    "thomsen": 2
   },
   "人工": {
    "clay": 2,
    "pot-bce12000": 2
+  },
+  "人建": {
+   "ubaid": 1
   },
   "人引": {
    "plow-6000bp": 5
@@ -11448,8 +12742,14 @@
   "人所": {
    "mode-1-to-mode-5": 2
   },
+  "人投": {
+   "chariot-undated": 3
+  },
   "人数": {
    "arnhem-land-aboriginal-artists": 2
+  },
+  "人是": {
+   "chariot-undated": 1
   },
   "人最": {
    "cuneiform": 3
@@ -11479,6 +12779,7 @@
   },
   "人类": {
    "cave-painting-bce40000": 3,
+   "cylinder-seal-bce3400": 3,
    "homo-neanderthalensis": 1,
    "homo-sapiens": 3,
    "jomon": 2,
@@ -11498,8 +12799,12 @@
    "mumford": 8,
    "transformations-of-man": 14
   },
+  "人群": {
+   "ubaid": 2
+  },
   "人这": {
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 1
   },
   "人释": {
    "potters-wheel-undated": 1
@@ -11509,6 +12814,9 @@
   },
   "什摩": {
    "lascaux": 1
+  },
+  "仅存": {
+   "wheeled-vehicle-bce3500": 1
   },
   "仅有": {
    "jomon": 2,
@@ -11525,6 +12833,9 @@
   },
   "今天": {
    "holmgaard-bow-bce9000": 1
+  },
+  "今未": {
+   "uruk": 1
   },
   "介于": {
    "mesolithic": 2
@@ -11557,6 +12868,9 @@
   "从中": {
    "mesolithic": 2
   },
+  "从公": {
+   "uruk": 3
+  },
   "从原": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
@@ -11571,7 +12885,8 @@
    "neolithic": 2
   },
   "从机": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "uruk": 2
   },
   "从清": {
    "adze-bce7000": 2
@@ -11831,6 +13146,7 @@
    "sumer": 1
   },
   "以供": {
+   "city-state": 2,
    "sumer": 2
   },
   "以依": {
@@ -11865,6 +13181,9 @@
   },
   "以图": {
    "seal-undated": 2
+  },
+  "以圆": {
+   "cylinder-seal-bce3400": 3
   },
   "以坦": {
    "oldowan": 1
@@ -11923,6 +13242,9 @@
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
   },
+  "以物": {
+   "coin-undated": 2
+  },
   "以狩": {
    "hunters-and-gatherers": 5
   },
@@ -11972,6 +13294,12 @@
    "national-museum-of-denmark": 1,
    "three-age-system": 2
   },
+  "以货": {
+   "coin-undated": 3
+  },
+  "以货币积累财富": {
+   "coin-undated": 2
+  },
   "以赋": {
    "holmgaard-bow-bce9000": 2
   },
@@ -11980,6 +13308,9 @@
   },
   "以锋": {
    "ch01-fig01-undated": 2
+  },
+  "以防": {
+   "chariot-undated": 3
   },
   "以颜": {
    "cave-painting-bce40000": 2
@@ -12034,6 +13365,7 @@
    "sickle-18000bp": 3
   },
   "件卡": {
+   "cylinder-seal-bce3400": 1,
    "dugout-canoe-bce9000": 2
   },
   "件另": {
@@ -12101,7 +13433,11 @@
    "jomon": 2
   },
   "价值": {
-   "adze-bce7000": 4
+   "adze-bce7000": 4,
+   "coin-undated": 6
+  },
+  "价值的象征": {
+   "coin-undated": 2
   },
   "价它": {
    "clay": 1
@@ -12114,6 +13450,7 @@
   },
   "任何": {
    "arnhem-land-aboriginal-artists": 6,
+   "city-state": 3,
    "dugout-canoe-bce9000": 1,
    "handaxe-bce1700000": 3,
    "langdale-pike-axe-factory": 2,
@@ -12203,13 +13540,20 @@
    "seal-undated": 1
   },
   "会的": {
+   "coin-undated": 2,
    "stone-age": 2
+  },
+  "会组": {
+   "city-state": 3
   },
   "会群": {
    "homo-neanderthalensis": 2
   },
   "会而": {
    "hunters-and-gatherers": 3
+  },
+  "会阶": {
+   "uruk": 1
   },
   "传授": {
    "levallois": 2
@@ -12241,12 +13585,18 @@
   "伴出项链": {
    "aurignacian": 2
   },
+  "伴随": {
+   "city-state": 3
+  },
   "伸到": {
    "adze-bce7000": 2,
    "paleolithic": 1
   },
   "伸强": {
    "holmgaard-bow-bce9000": 4
+  },
+  "似场": {
+   "cylinder-seal-bce3400": 3
   },
   "似实": {
    "cuneiform": 3
@@ -12323,10 +13673,14 @@
    "neolithic": 2
   },
   "体制": {
+   "city-state": 2,
    "handaxe-bce1700000": 2
   },
   "体即": {
    "dugout-canoe-bce9000": 2
+  },
+  "体城": {
+   "city-state": 3
   },
   "体实": {
    "dugout-canoe-bce9000": 2
@@ -12347,6 +13701,9 @@
   "体年": {
    "potters-wheel-undated": 2,
    "seal-undated": 2
+  },
+  "体形": {
+   "cylinder-seal-bce3400": 2
   },
   "体愈": {
    "cuneiform": 2
@@ -12369,6 +13726,9 @@
   },
   "体生": {
    "langdale-pike-axe-factory": 2
+  },
+  "体的": {
+   "cylinder-seal-bce3400": 1
   },
   "体磨": {
    "levallois": 3,
@@ -12396,8 +13756,12 @@
   },
   "何一": {
    "arnhem-land-aboriginal-artists": 2,
+   "city-state": 1,
    "dugout-canoe-bce9000": 1,
    "handaxe-bce1700000": 3
+  },
+  "何具": {
+   "city-state": 2
   },
   "何内": {
    "arnhem-land-aboriginal-artists": 2
@@ -12454,11 +13818,13 @@
   "作为": {
    "arnhem-land": 2,
    "ch01-fig05-bce5000": 2,
+   "coin-undated": 5,
    "cuneiform": 4,
    "english-lake-district": 2,
    "lascaux": 2,
    "oldowan": 2,
    "pot-bce12000": 2,
+   "wheeled-vehicle-bce3500": 3,
    "world-history-roberts": 1
   },
   "作为装盛器皿": {
@@ -12497,6 +13863,9 @@
   "作它": {
    "levallois": 2
   },
+  "作完": {
+   "ubaid": 2
+  },
   "作岩": {
    "arnhem-land-aboriginal-artists": 2
   },
@@ -12513,6 +13882,9 @@
   },
   "作弦": {
    "holmgaard-bow-bce9000": 1
+  },
+  "作战": {
+   "chariot-undated": 3
   },
   "作效": {
    "plow-6000bp": 1
@@ -12586,6 +13958,15 @@
   "佩什": {
    "lascaux": 1
   },
+  "使产": {
+   "uruk": 1
+  },
+  "使以": {
+   "coin-undated": 1
+  },
+  "使以货币积累财富": {
+   "coin-undated": 1
+  },
   "使其": {
    "levallois": 2
   },
@@ -12602,6 +13983,7 @@
   "使用": {
    "adze-bce7000": 4,
    "ch01-fig02-bce500000": 2,
+   "coin-undated": 2,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
    "levallois": 6,
@@ -12610,7 +13992,8 @@
    "oldowan": 2,
    "potters-wheel-undated": 3,
    "sickle-18000bp": 3,
-   "three-age-system": 1
+   "three-age-system": 1,
+   "ubaid": 3
   },
   "使用时靠拉锯动作": {
    "sickle-18000bp": 1
@@ -12620,6 +14003,15 @@
   },
   "使相": {
    "three-age-system": 2
+  },
+  "使财": {
+   "coin-undated": 2
+  },
+  "使陶": {
+   "uruk": 2
+  },
+  "例为": {
+   "cylinder-seal-bce3400": 2
   },
   "例地": {
    "langdale-pike-axe-factory": 2
@@ -12641,7 +14033,14 @@
    "greenstone": 1
   },
   "供奉": {
+   "city-state": 3,
    "sumer": 2
+  },
+  "供奉城邦的保护神": {
+   "city-state": 1
+  },
+  "供车": {
+   "wheeled-vehicle-bce3500": 3
   },
   "依外": {
    "three-age-system": 2
@@ -12660,6 +14059,12 @@
   "依靠": {
    "sickle-18000bp": 2
   },
+  "便的": {
+   "chariot-undated": 3
+  },
+  "促进": {
+   "coin-undated": 3
+  },
   "俄比": {
    "ch01-fig01-undated": 6
   },
@@ -12667,6 +14072,7 @@
    "seal-undated": 1
   },
   "保护": {
+   "city-state": 3,
    "sumer": 2
   },
   "保持": {
@@ -12710,6 +14116,9 @@
   "借鉴": {
    "world-history-a-new-perspective": 3,
    "world-history-roberts": 1
+  },
+  "值的": {
+   "coin-undated": 6
   },
   "倾向": {
    "cave-painting-bce40000": 2
@@ -12755,6 +14164,9 @@
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2
   },
+  "像的": {
+   "cylinder-seal-bce3400": 3
+  },
   "像矛": {
    "pot-bce12000": 1
   },
@@ -12771,7 +14183,10 @@
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 5,
+   "chariot-undated": 4,
+   "coin-undated": 9,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 9,
    "dugout-canoe-bce9000": 2,
    "greenstone": 4,
    "holmgaard-bow-bce9000": 3,
@@ -12786,7 +14201,10 @@
    "potters-wheel-undated": 2,
    "stone-age": 6,
    "sumer": 2,
-   "tassili-rock-art-bce2500": 3
+   "tassili-rock-art-bce2500": 3,
+   "ubaid": 6,
+   "uruk": 6,
+   "wheeled-vehicle-bce3500": 3
   },
   "元归": {
    "homo-neanderthalensis": 2
@@ -12801,7 +14219,8 @@
    "neolithic": 2
   },
   "先后": {
-   "oldowan": 2
+   "oldowan": 2,
+   "wheeled-vehicle-bce3500": 3
   },
   "先把": {
    "ch01-fig02-bce500000": 2,
@@ -12838,6 +14257,9 @@
    "langdale-pike-axe-factory": 2,
    "neolithic": 2
   },
+  "克利": {
+   "coin-undated": 1
+  },
   "克大": {
    "mesopotamia": 1
   },
@@ -12846,7 +14268,9 @@
    "greenstone": 3
   },
   "克文": {
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2,
+   "uruk": 11
   },
   "克斧": {
    "ch01-fig04-bce3500": 4,
@@ -12871,6 +14295,13 @@
   "克里": {
    "thomsen": 8
   },
+  "克陶": {
+   "uruk": 1
+  },
+  "入制": {
+   "ubaid": 2,
+   "uruk": 2
+  },
   "入叙": {
    "arnhem-land": 2
   },
@@ -12884,17 +14315,23 @@
    "greenstone": 2
   },
   "入应": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 3
   },
   "入弯": {
    "sickle-18000bp": 2
   },
+  "入战": {
+   "wheeled-vehicle-bce3500": 2
+  },
   "入本": {
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 2,
    "daniel-wilson": 2,
    "mesopotamia": 2,
    "mumford": 2,
-   "plow-6000bp": 2
+   "plow-6000bp": 2,
+   "ubaid": 3
   },
   "入组": {
    "arnhem-land-aboriginal-artists": 2
@@ -12903,8 +14340,17 @@
    "arnhem-land": 2,
    "lascaux": 2
   },
+  "入陶": {
+   "uruk": 2
+  },
   "全体": {
    "seal-undated": 3
+  },
+  "全年": {
+   "ubaid": 3
+  },
+  "全年性稳定农业": {
+   "ubaid": 2
   },
   "全形": {
    "homo-neanderthalensis": 2
@@ -12925,7 +14371,10 @@
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 5,
+   "chariot-undated": 4,
+   "coin-undated": 9,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 9,
    "dugout-canoe-bce9000": 2,
    "greenstone": 4,
    "holmgaard-bow-bce9000": 3,
@@ -12940,16 +14389,23 @@
    "potters-wheel-undated": 2,
    "stone-age": 6,
    "sumer": 2,
-   "tassili-rock-art-bce2500": 3
+   "tassili-rock-art-bce2500": 3,
+   "ubaid": 6,
+   "uruk": 6,
+   "wheeled-vehicle-bce3500": 3
   },
   "公元前": {
    "ch01-fig04-bce3500": 3,
+   "chariot-undated": 4,
+   "coin-undated": 3,
+   "cylinder-seal-bce3400": 4,
    "greenstone": 2,
    "langdale-pike-axe-factory": 2,
    "mesolithic": 3,
    "neolithic": 3,
    "stone-age": 4,
-   "tassili-rock-art-bce2500": 2
+   "tassili-rock-art-bce2500": 2,
+   "wheeled-vehicle-bce3500": 3
   },
   "兰代": {
    "ch01-fig04-bce3500": 26,
@@ -12996,6 +14452,12 @@
   "关联": {
    "mesolithic": 2,
    "thomsen": 2
+  },
+  "兴起": {
+   "city-state": 3
+  },
+  "兵装": {
+   "chariot-undated": 3
   },
   "其一": {
    "mesopotamia": 1
@@ -13060,6 +14522,10 @@
   "其发展始于非洲": {
    "acheulean": 2
   },
+  "其可": {
+   "cylinder-seal-bce3400": 1,
+   "ubaid": 1
+  },
   "其同": {
    "greenstone": 2
   },
@@ -13112,6 +14578,9 @@
   "其最": {
    "aurignacian": 2
   },
+  "其样": {
+   "cylinder-seal-bce3400": 2
+  },
   "其框": {
    "world-history-a-new-perspective": 2
   },
@@ -13126,7 +14595,11 @@
   },
   "其用": {
    "jomon": 2,
-   "pot-bce12000": 2
+   "pot-bce12000": 2,
+   "uruk": 1
+  },
+  "其用途至今未知": {
+   "uruk": 1
   },
   "其相": {
    "homo-habilis": 2
@@ -13171,6 +14644,7 @@
    "acheulean": 2,
    "arnhem-land": 3,
    "ch01-fig05-bce5000": 2,
+   "city-state": 3,
    "dugout-canoe-bce9000": 4,
    "english-lake-district": 2,
    "handaxe-bce1700000": 2,
@@ -13308,7 +14782,8 @@
   },
   "内以": {
    "jomon": 2,
-   "pot-bce12000": 2
+   "pot-bce12000": 2,
+   "ubaid": 2
   },
   "内作": {
    "arnhem-land-aboriginal-artists": 2,
@@ -13332,6 +14807,7 @@
   },
   "内只": {
    "arnhem-land-aboriginal-artists": 2,
+   "city-state": 2,
    "clay": 1,
    "daniel-wilson": 2,
    "dugout-canoe-bce9000": 1,
@@ -13370,6 +14846,9 @@
   "内并": {
    "world-history-a-new-perspective": 2
   },
+  "内归": {
+   "wheeled-vehicle-bce3500": 2
+  },
   "内所": {
    "lascaux": 2
   },
@@ -13390,6 +14869,7 @@
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 2,
    "ch01-fig05-bce5000": 2,
+   "city-state": 3,
    "dugout-canoe-bce9000": 2,
    "homo-neanderthalensis": 2,
    "leakey": 2,
@@ -13402,7 +14882,8 @@
    "seal-undated": 2,
    "sickle-18000bp": 2,
    "sumer": 4,
-   "tassili-rock-art-bce2500": 2
+   "tassili-rock-art-bce2500": 2,
+   "uruk": 2
   },
   "内正": {
    "sumer": 2
@@ -13424,7 +14905,8 @@
    "levallois": 1,
    "olduvai-gorge": 2,
    "plow-6000bp": 1,
-   "sumer": 1
+   "sumer": 1,
+   "ubaid": 1
   },
   "内给": {
    "langdale-pike-axe-factory": 1
@@ -13508,9 +14990,19 @@
   "写进": {
    "jomon": 2
   },
+  "军事": {
+   "chariot-undated": 9
+  },
+  "军事作战": {
+   "chariot-undated": 2
+  },
+  "军用": {
+   "chariot-undated": 3
+  },
   "农业": {
    "neolithic": 7,
-   "sickle-18000bp": 4
+   "sickle-18000bp": 4,
+   "ubaid": 3
   },
   "农具": {
    "plow-6000bp": 1,
@@ -13525,6 +15017,9 @@
   "决定": {
    "greenstone": 2,
    "holmgaard-bow-bce9000": 2
+  },
+  "准重": {
+   "coin-undated": 5
   },
   "减近": {
    "cuneiform": 3
@@ -13601,6 +15096,9 @@
    "stone-age": 4,
    "sumer": 3,
    "three-age-system": 2,
+   "ubaid": 1,
+   "uruk": 3,
+   "wheeled-vehicle-bce3500": 4,
    "world-history-a-new-perspective": 2
   },
   "出现于": {
@@ -13608,6 +15106,7 @@
   },
   "出的": {
    "cave-painting-bce40000": 1,
+   "coin-undated": 1,
    "langdale-pike-axe-factory": 1
   },
   "出自": {
@@ -13692,6 +15191,9 @@
   "刃配": {
    "sickle-18000bp": 2
   },
+  "分两": {
+   "ubaid": 2
+  },
   "分为": {
    "acheulean": 3,
    "mode-1-to-mode-5": 2,
@@ -13702,6 +15204,9 @@
   "分之": {
    "cuneiform": 3
   },
+  "分了": {
+   "coin-undated": 2
+  },
   "分以": {
    "mesopotamia": 3
   },
@@ -13711,6 +15216,9 @@
   "分别": {
    "hunters-and-gatherers": 2,
    "oldowan": 1
+  },
+  "分化": {
+   "city-state": 3
   },
   "分即": {
    "handaxe-bce1700000": 2
@@ -13753,6 +15261,9 @@
   "分早": {
    "paleolithic": 3
   },
+  "分明": {
+   "uruk": 3
+  },
   "分智": {
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2
@@ -13784,6 +15295,7 @@
    "stone-age": 1
   },
   "分离": {
+   "coin-undated": 3,
    "hunters-and-gatherers": 2,
    "mumford": 5,
    "three-age-system": 3,
@@ -13829,10 +15341,14 @@
    "handaxe-bce1700000": 6
   },
   "划分": {
+   "coin-undated": 2,
    "handaxe-bce1700000": 1,
    "mode-1-to-mode-5": 6,
    "stone-age": 3,
    "three-age-system": 3
+  },
+  "划带": {
+   "wheeled-vehicle-bce3500": 3
   },
   "列为": {
    "world-history-a-new-perspective": 1,
@@ -13844,6 +15360,9 @@
   "列出": {
    "leakey": 2,
    "world-history-a-new-perspective": 2
+  },
+  "列建": {
+   "uruk": 2
   },
   "列方": {
    "daniel-wilson": 3,
@@ -13899,18 +15418,35 @@
   "创建耕地与放牧地": {
    "adze-bce7000": 2
   },
+  "创设": {
+   "ubaid": 1
+  },
+  "创设纺织": {
+   "ubaid": 1
+  },
   "创造": {
    "acheulean": 2,
    "arnhem-land": 3,
    "arnhem-land-aboriginal-artists": 2,
+   "chariot-undated": 3,
    "handaxe-bce1700000": 2,
-   "homo-sapiens": 3
+   "homo-sapiens": 3,
+   "ubaid": 3
+  },
+  "创造了彩陶": {
+   "ubaid": 1
+  },
+  "创造彩陶": {
+   "ubaid": 2
   },
   "初出": {
    "homo-neanderthalensis": 3
   },
   "初由": {
    "three-age-system": 2
+  },
+  "初的": {
+   "wheeled-vehicle-bce3500": 3
   },
   "初系": {
    "stone-age": 1,
@@ -13936,6 +15472,7 @@
   "利亚": {
    "arnhem-land": 9,
    "arnhem-land-aboriginal-artists": 5,
+   "coin-undated": 1,
    "mesopotamia": 3
   },
   "利以": {
@@ -13993,6 +15530,9 @@
    "mode-1-to-mode-5": 5,
    "mousterian": 5
   },
+  "利萨": {
+   "coin-undated": 1
+  },
   "利边": {
    "ch01-fig01-undated": 2,
    "oldowan": 2
@@ -14009,7 +15549,11 @@
   },
   "别在": {
    "oldowan": 2,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
+  },
+  "别所": {
+   "uruk": 2
   },
   "别承": {
    "oldowan": 1
@@ -14029,6 +15573,7 @@
    "handaxe-bce1700000": 3
   },
   "到": {
+   "chariot-undated": 3,
    "sickle-18000bp": 3
   },
   "到一": {
@@ -14046,7 +15591,8 @@
    "paleolithic": 1,
    "plow-6000bp": 3,
    "sumer": 2,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 3
   },
   "到公元前": {
    "plow-6000bp": 3
@@ -14078,6 +15624,9 @@
   },
   "到的": {
    "ch01-fig01-undated": 2
+  },
+  "到约": {
+   "ubaid": 3
   },
   "到这": {
    "tassili-rock-art-bce2500": 1
@@ -14129,6 +15678,9 @@
   "制决": {
    "holmgaard-bow-bce9000": 2
   },
+  "制刻": {
+   "cylinder-seal-bce3400": 3
+  },
   "制卡": {
    "ch01-fig05-bce5000": 2,
    "tassili-rock-art-bce2500": 2
@@ -14141,7 +15693,8 @@
   },
   "制品": {
    "clay": 2,
-   "pot-bce12000": 2
+   "pot-bce12000": 2,
+   "ubaid": 3
   },
   "制器": {
    "ch01-fig04-bce3500": 2
@@ -14172,7 +15725,8 @@
    "dugout-canoe-bce9000": 3,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
-   "seal-undated": 3
+   "seal-undated": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "制斧": {
    "adze-bce7000": 4
@@ -14198,6 +15752,7 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 3,
    "clay": 5,
+   "coin-undated": 3,
    "english-lake-district": 3,
    "greenstone": 4,
    "holmgaard-bow-bce9000": 3,
@@ -14219,7 +15774,12 @@
   },
   "制陶": {
    "clay": 14,
-   "potters-wheel-undated": 8
+   "potters-wheel-undated": 8,
+   "ubaid": 4,
+   "uruk": 8
+  },
+  "制陶快轮": {
+   "uruk": 2
   },
   "制陶所用的材料": {
    "clay": 1
@@ -14237,7 +15797,8 @@
    "cave-painting-bce40000": 2
   },
   "刻印": {
-   "cuneiform": 2
+   "cuneiform": 2,
+   "cylinder-seal-bce3400": 6
   },
   "刻同": {
    "arnhem-land": 2
@@ -14320,10 +15881,14 @@
    "aurignacian": 1,
    "clay": 2,
    "handaxe-bce1700000": 2,
-   "hunters-and-gatherers": 5
+   "hunters-and-gatherers": 5,
+   "ubaid": 1
   },
   "前穴": {
    "homo-sapiens": 2
+  },
+  "前端": {
+   "chariot-undated": 3
   },
   "前约": {
    "ch01-fig05-bce5000": 2
@@ -14376,6 +15941,9 @@
   "割草或谷物": {
    "sickle-18000bp": 2
   },
+  "力和": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "力的": {
    "holmgaard-bow-bce9000": 3
   },
@@ -14397,8 +15965,12 @@
   },
   "功运": {
    "ch01-fig05-bce5000": 2,
+   "chariot-undated": 1,
    "clay": 3,
    "jomon": 2
+  },
+  "加使": {
+   "uruk": 2
   },
   "加工": {
    "acheulean": 8,
@@ -14407,7 +15979,8 @@
    "greenstone": 4,
    "handaxe-bce1700000": 4,
    "langdale-pike-axe-factory": 2,
-   "oldowan": 4
+   "oldowan": 4,
+   "uruk": 3
   },
   "加引": {
    "mode-1-to-mode-5": 2
@@ -14423,6 +15996,9 @@
   },
   "加柄": {
    "sickle-18000bp": 2
+  },
+  "加索": {
+   "wheeled-vehicle-bce3500": 1
   },
   "务或": {
    "langdale-pike-axe-factory": 2
@@ -14441,6 +16017,7 @@
   },
   "动物": {
    "cave-painting-bce40000": 5,
+   "cylinder-seal-bce3400": 3,
    "hunters-and-gatherers": 4,
    "neolithic": 2,
    "plow-6000bp": 3,
@@ -14461,6 +16038,9 @@
   "动视": {
    "mumford": 3,
    "transformations-of-man": 3
+  },
+  "动车": {
+   "wheeled-vehicle-bce3500": 9
   },
   "动过": {
    "plow-6000bp": 2
@@ -14517,7 +16097,8 @@
    "cave-painting-bce40000": 2
   },
   "化同": {
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2
   },
   "化名": {
    "acheulean": 2,
@@ -14525,7 +16106,9 @@
    "leakey": 2,
    "mesolithic": 2,
    "mode-1-to-mode-5": 4,
-   "oldowan": 2
+   "oldowan": 2,
+   "ubaid": 2,
+   "uruk": 2
   },
   "化因": {
    "olduvai-gorge": 1
@@ -14541,7 +16124,8 @@
    "olduvai-gorge": 2
   },
   "化序": {
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2
   },
   "化得": {
    "homo-habilis": 2,
@@ -14573,12 +16157,14 @@
   },
   "化的": {
    "cave-painting-bce40000": 2,
+   "city-state": 3,
    "lascaux": 2,
    "leakey": 2,
    "mumford": 2,
    "olduvai-gorge": 2,
    "pot-bce12000": 2,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 1
   },
   "化相": {
    "ch01-fig03-bce37000": 2,
@@ -14613,6 +16199,12 @@
   "北非": {
    "tassili-rock-art-bce2500": 5
   },
+  "北高": {
+   "wheeled-vehicle-bce3500": 1
+  },
+  "匠合": {
+   "ubaid": 2
+  },
   "匠能": {
    "sumer": 2
   },
@@ -14646,12 +16238,15 @@
    "mode-1-to-mode-5": 3,
    "mumford": 6,
    "tassili-rock-art-bce2500": 2,
-   "transformations-of-man": 1
+   "transformations-of-man": 1,
+   "ubaid": 2,
+   "uruk": 2
   },
   "区别": {
    "levallois": 2,
    "oldowan": 2,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 3
   },
   "区取": {
    "langdale-pike-axe-factory": 2
@@ -14702,6 +16297,9 @@
   "区经": {
    "tassili-rock-art-bce2500": 2
   },
+  "区贸": {
+   "city-state": 3
+  },
   "区重": {
    "tassili-rock-art-bce2500": 2
   },
@@ -14725,6 +16323,8 @@
   "单件": {
    "acheulean": 4,
    "aurignacian": 2,
+   "coin-undated": 3,
+   "cylinder-seal-bce3400": 3,
    "dugout-canoe-bce9000": 2,
    "handaxe-bce1700000": 3,
    "jomon": 2,
@@ -14751,7 +16351,8 @@
    "homo-sapiens": 3
   },
   "单列": {
-   "sumer": 2
+   "sumer": 2,
+   "uruk": 2
   },
   "单字": {
    "cuneiform": 3
@@ -14764,7 +16365,8 @@
    "sickle-18000bp": 2
   },
   "单项": {
-   "sumer": 1
+   "sumer": 1,
+   "ubaid": 1
   },
   "南亚": {
    "adze-bce7000": 3,
@@ -14779,7 +16381,8 @@
    "lascaux": 5,
    "mesopotamia": 2,
    "potters-wheel-undated": 2,
-   "sumer": 4
+   "sumer": 4,
+   "uruk": 1
   },
   "南非": {
    "oldowan": 2
@@ -14800,6 +16403,7 @@
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 4,
+   "city-state": 2,
    "clay": 5,
    "daniel-wilson": 5,
    "english-lake-district": 4,
@@ -14825,6 +16429,7 @@
   },
   "卡不": {
    "clay": 2,
+   "cylinder-seal-bce3400": 2,
    "daniel-wilson": 2,
    "hunters-and-gatherers": 2,
    "leakey": 2,
@@ -14871,8 +16476,12 @@
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "chariot-undated": 3,
+   "city-state": 3,
    "clay": 3,
+   "coin-undated": 3,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 3,
    "daniel-wilson": 3,
    "dugout-canoe-bce9000": 3,
    "english-lake-district": 3,
@@ -14909,11 +16518,17 @@
    "thomsen": 3,
    "three-age-system": 3,
    "transformations-of-man": 1,
+   "ubaid": 3,
+   "uruk": 3,
+   "wheeled-vehicle-bce3500": 3,
    "world-history-a-new-perspective": 1,
    "world-history-roberts": 1
   },
   "卡照": {
    "thomsen": 2
+  },
+  "卡迭": {
+   "chariot-undated": 6
   },
   "卡龚": {
    "ch01-fig01-undated": 15
@@ -14925,14 +16540,35 @@
    "mode-1-to-mode-5": 2,
    "mousterian": 9
   },
+  "印产": {
+   "cylinder-seal-bce3400": 2
+  },
+  "印人": {
+   "cylinder-seal-bce3400": 2
+  },
+  "印图": {
+   "cylinder-seal-bce3400": 3
+  },
+  "印在": {
+   "cylinder-seal-bce3400": 3
+  },
   "印度": {
    "seal-undated": 3
   },
+  "印时": {
+   "cylinder-seal-bce3400": 1
+  },
   "印模": {
+   "cylinder-seal-bce3400": 12,
    "seal-undated": 2
   },
+  "印着": {
+   "cylinder-seal-bce3400": 1
+  },
   "印章": {
+   "coin-undated": 4,
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 22,
    "seal-undated": 34,
    "sumer": 10
   },
@@ -14991,6 +16627,9 @@
   "即莫斯特类型": {
    "mode-1-to-mode-5": 2
   },
+  "即证": {
+   "cylinder-seal-bce3400": 1
+  },
   "即该": {
    "english-lake-district": 2
   },
@@ -15017,6 +16656,9 @@
   "历史": {
    "world-history-a-new-perspective": 20,
    "world-history-roberts": 22
+  },
+  "压印": {
+   "cylinder-seal-bce3400": 3
   },
   "压形": {
    "ch01-fig05-bce5000": 3,
@@ -15113,7 +16755,8 @@
    "mode-1-to-mode-5": 2
   },
   "原理": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "uruk": 3
   },
   "原的": {
    "tassili-rock-art-bce2500": 1
@@ -15178,6 +16821,9 @@
   "及奥": {
    "mode-1-to-mode-5": 3
   },
+  "及并": {
+   "coin-undated": 2
+  },
   "及石": {
    "mode-1-to-mode-5": 2
   },
@@ -15195,7 +16841,12 @@
    "mode-1-to-mode-5": 2
   },
   "双轮": {
-   "sumer": 2
+   "chariot-undated": 6,
+   "sumer": 2,
+   "wheeled-vehicle-bce3500": 3
+  },
+  "双轮战车": {
+   "chariot-undated": 6
   },
   "反向": {
    "seal-undated": 3
@@ -15203,7 +16854,9 @@
   "发展": {
    "acheulean": 4,
    "cave-painting-bce40000": 2,
-   "potters-wheel-undated": 2
+   "chariot-undated": 4,
+   "potters-wheel-undated": 2,
+   "ubaid": 1
   },
   "发拉": {
    "mesopotamia": 4
@@ -15219,7 +16872,8 @@
    "mumford": 2,
    "plow-6000bp": 3,
    "pot-bce12000": 3,
-   "sumer": 4
+   "sumer": 4,
+   "ubaid": 3
   },
   "发条": {
    "potters-wheel-undated": 3
@@ -15288,9 +16942,11 @@
    "mode-1-to-mode-5": 2
   },
   "取通": {
+   "city-state": 2,
    "sumer": 2
   },
   "取通行英文名": {
+   "city-state": 2,
    "sumer": 2
   },
   "取鳞": {
@@ -15308,7 +16964,8 @@
    "mousterian": 5
   },
   "变速": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "uruk": 3
   },
   "叙事": {
    "arnhem-land": 2,
@@ -15343,6 +17000,9 @@
   "口为": {
    "sickle-18000bp": 2
   },
+  "口瓶": {
+   "cylinder-seal-bce3400": 3
+  },
   "古人": {
    "homo-neanderthalensis": 1
   },
@@ -15373,6 +17033,10 @@
   },
   "古岩": {
    "cave-painting-bce40000": 2
+  },
+  "古文": {
+   "ubaid": 3,
+   "uruk": 3
   },
   "古老": {
    "ch01-fig05-bce5000": 2,
@@ -15434,8 +17098,12 @@
    "cave-painting-bce40000": 6,
    "ch01-fig04-bce3500": 6,
    "ch01-fig05-bce5000": 2,
+   "chariot-undated": 5,
+   "city-state": 2,
    "clay": 6,
+   "coin-undated": 3,
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 6,
    "daniel-wilson": 2,
    "english-lake-district": 6,
    "greenstone": 5,
@@ -15459,17 +17127,27 @@
    "sumer": 4,
    "thomsen": 4,
    "three-age-system": 3,
-   "transformations-of-man": 2
+   "transformations-of-man": 2,
+   "ubaid": 2,
+   "uruk": 2,
+   "wheeled-vehicle-bce3500": 3
   },
   "另建卡": {
    "adze-bce7000": 2,
    "cave-painting-bce40000": 2,
+   "chariot-undated": 5,
+   "city-state": 2,
+   "coin-undated": 3,
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 3,
    "jomon": 2,
    "mousterian": 4,
    "seal-undated": 5,
    "sumer": 4,
-   "three-age-system": 3
+   "three-age-system": 3,
+   "ubaid": 2,
+   "uruk": 2,
+   "wheeled-vehicle-bce3500": 3
   },
   "另指": {
    "homo-sapiens": 2
@@ -15534,6 +17212,7 @@
   },
   "只用": {
    "arnhem-land-aboriginal-artists": 2,
+   "city-state": 2,
    "sumer": 2
   },
   "只登": {
@@ -15576,6 +17255,15 @@
   "叫圣": {
    "acheulean": 2
   },
+  "可交": {
+   "coin-undated": 1
+  },
+  "可交换货物与服务": {
+   "coin-undated": 1
+  },
+  "可供": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "可在": {
    "potters-wheel-undated": 3
   },
@@ -15608,15 +17296,18 @@
   },
   "可能": {
    "clay": 2,
+   "coin-undated": 1,
    "handaxe-bce1700000": 2,
    "jomon": 2,
    "oldowan": 2,
    "plow-6000bp": 7,
    "pot-bce12000": 6,
-   "potters-wheel-undated": 5
+   "potters-wheel-undated": 5,
+   "ubaid": 6
   },
   "可见": {
-   "ch01-fig02-bce500000": 1
+   "ch01-fig02-bce500000": 1,
+   "cylinder-seal-bce3400": 1
   },
   "可视": {
    "cuneiform": 2,
@@ -15639,11 +17330,15 @@
    "holmgaard-bow-bce9000": 1,
    "sickle-18000bp": 3,
    "sumer": 2,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 3
   },
   "可追溯到公元前": {
    "cuneiform": 3,
    "tassili-rock-art-bce2500": 1
+  },
+  "可追溯到约公元前": {
+   "ubaid": 2
   },
   "可追溯至": {
    "sickle-18000bp": 3
@@ -15758,7 +17453,11 @@
   "号的": {
    "mode-1-to-mode-5": 1
   },
+  "号系": {
+   "coin-undated": 8
+  },
   "司和": {
+   "city-state": 3,
    "sumer": 2
   },
   "各不": {
@@ -15776,6 +17475,9 @@
    "mesolithic": 2,
    "paleolithic": 2
   },
+  "各城": {
+   "city-state": 1
+  },
   "各建": {
    "greenstone": 2,
    "homo-neanderthalensis": 2,
@@ -15783,14 +17485,24 @@
    "stone-age": 2
   },
   "各有": {
+   "city-state": 3,
    "sumer": 1
   },
   "各自": {
    "sumer": 2
   },
+  "合与": {
+   "city-state": 1
+  },
   "合为": {
    "mesolithic": 2,
    "paleolithic": 2
+  },
+  "合伴": {
+   "city-state": 2
+  },
+  "合作": {
+   "ubaid": 2
   },
   "合做": {
    "ch01-fig04-bce3500": 5,
@@ -15881,10 +17593,12 @@
   "同属": {
    "dugout-canoe-bce9000": 2,
    "potters-wheel-undated": 3,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2
   },
   "同工": {
-   "ch01-fig03-bce37000": 2
+   "ch01-fig03-bce37000": 2,
+   "ubaid": 2
   },
   "同时": {
    "ch01-fig01-undated": 2,
@@ -15902,8 +17616,12 @@
   "同段": {
    "ch01-fig03-bce37000": 3
   },
+  "同浮": {
+   "cylinder-seal-bce3400": 2
+  },
   "同的": {
-   "cuneiform": 2
+   "cuneiform": 2,
+   "cylinder-seal-bce3400": 1
   },
   "同类": {
    "ch01-fig01-undated": 2,
@@ -16003,8 +17721,14 @@
    "acheulean": 2,
    "oldowan": 2
   },
+  "后作": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "后再": {
    "dugout-canoe-bce9000": 2
+  },
+  "后发": {
+   "chariot-undated": 2
   },
   "后塑": {
    "holmgaard-bow-bce9000": 2
@@ -16020,6 +17744,7 @@
    "mesolithic": 6
   },
   "后来": {
+   "chariot-undated": 1,
    "neolithic": 2,
    "sickle-18000bp": 3
   },
@@ -16028,6 +17753,9 @@
   },
   "后用": {
    "cuneiform": 2
+  },
+  "后由": {
+   "chariot-undated": 2
   },
   "后的": {
    "acheulean": 3,
@@ -16063,6 +17791,12 @@
   },
   "后能": {
    "clay": 2
+  },
+  "后被": {
+   "uruk": 2
+  },
+  "后被大量遗弃": {
+   "uruk": 2
   },
   "后逐": {
    "cuneiform": 1
@@ -16104,6 +17838,12 @@
   "向诠": {
    "cave-painting-bce40000": 2
   },
+  "吕底": {
+   "coin-undated": 7
+  },
+  "吕底亚金币单件": {
+   "coin-undated": 2
+  },
   "否具": {
    "handaxe-bce1700000": 2
   },
@@ -16111,7 +17851,9 @@
    "cave-painting-bce40000": 2
   },
   "否引": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2,
+   "uruk": 2
   },
   "否独": {
    "homo-neanderthalensis": 2
@@ -16141,6 +17883,9 @@
   "含青": {
    "stone-age": 2
   },
+  "呈斜": {
+   "uruk": 1
+  },
   "员与": {
    "leakey": 2
   },
@@ -16164,6 +17909,7 @@
    "tassili-rock-art-bce2500": 2
   },
   "和国": {
+   "city-state": 3,
    "sumer": 2
   },
   "和土": {
@@ -16194,14 +17940,26 @@
   "和晚": {
    "paleolithic": 3
   },
+  "和服": {
+   "coin-undated": 2
+  },
   "和木": {
    "handaxe-bce1700000": 2
+  },
+  "和材": {
+   "wheeled-vehicle-bce3500": 3
+  },
+  "和欧": {
+   "wheeled-vehicle-bce3500": 1
   },
   "和狩": {
    "cave-painting-bce40000": 2
   },
   "和绿": {
    "greenstone": 1
+  },
+  "和罗": {
+   "coin-undated": 2
   },
   "和船": {
    "adze-bce7000": 2
@@ -16215,6 +17973,9 @@
    "pot-bce12000": 1,
    "seal-undated": 3
   },
+  "和边": {
+   "city-state": 2
+  },
   "和采": {
    "hunters-and-gatherers": 20,
    "mumford": 4,
@@ -16223,6 +17984,9 @@
   },
   "和铁": {
    "stone-age": 2
+  },
+  "和马": {
+   "wheeled-vehicle-bce3500": 3
   },
   "品一": {
    "english-lake-district": 2
@@ -16409,7 +18173,10 @@
    "aurignacian": 5,
    "ch01-fig02-bce500000": 1,
    "ch01-fig03-bce37000": 4,
+   "chariot-undated": 1,
    "clay": 3,
+   "coin-undated": 1,
+   "cylinder-seal-bce3400": 1,
    "english-lake-district": 2,
    "greenstone": 2,
    "mesolithic": 2,
@@ -16419,7 +18186,10 @@
    "seal-undated": 1,
    "stone-age": 2,
    "thomsen": 7,
-   "three-age-system": 9
+   "three-age-system": 9,
+   "ubaid": 1,
+   "uruk": 5,
+   "wheeled-vehicle-bce3500": 1
   },
   "器的": {
    "adze-bce7000": 2,
@@ -16441,6 +18211,9 @@
   },
   "器盖": {
    "seal-undated": 3
+  },
+  "器等": {
+   "ubaid": 3
   },
   "器类": {
    "adze-bce7000": 3,
@@ -16489,6 +18262,9 @@
   "因素": {
    "three-age-system": 2
   },
+  "因运": {
+   "city-state": 3
+  },
   "团队": {
    "leakey": 5
   },
@@ -16497,6 +18273,9 @@
   },
   "围为": {
    "langdale-pike-axe-factory": 1
+  },
+  "围促": {
+   "coin-undated": 3
   },
   "固定": {
    "hunters-and-gatherers": 4,
@@ -16526,6 +18305,8 @@
    "langdale-pike-axe-factory": 10
   },
   "国王": {
+   "city-state": 3,
+   "coin-undated": 1,
    "sumer": 2
   },
   "国的": {
@@ -16547,6 +18328,7 @@
    "ch01-fig04-bce3500": 17,
    "ch01-fig05-bce5000": 17,
    "clay": 2,
+   "cylinder-seal-bce3400": 6,
    "english-lake-district": 2,
    "greenstone": 7,
    "handaxe-bce1700000": 5,
@@ -16563,6 +18345,7 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
+   "cylinder-seal-bce3400": 3,
    "lascaux": 2,
    "seal-undated": 5
   },
@@ -16638,7 +18421,17 @@
    "potters-wheel-undated": 3
   },
   "圆柱": {
+   "cylinder-seal-bce3400": 25,
    "seal-undated": 3
+  },
+  "圆柱体": {
+   "cylinder-seal-bce3400": 4
+  },
+  "圆柱印模": {
+   "cylinder-seal-bce3400": 6
+  },
+  "圆柱印章": {
+   "cylinder-seal-bce3400": 8
   },
   "圆石": {
    "ch01-fig01-undated": 2,
@@ -16678,6 +18471,9 @@
   "土成": {
    "ch01-fig05-bce5000": 1,
    "pot-bce12000": 1
+  },
+  "土版": {
+   "cylinder-seal-bce3400": 3
   },
   "土独": {
    "dugout-canoe-bce9000": 3
@@ -16728,7 +18524,9 @@
   "在于": {
    "oldowan": 2,
    "potters-wheel-undated": 1,
-   "sickle-18000bp": 2
+   "sickle-18000bp": 2,
+   "uruk": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "在五": {
    "levallois": 2,
@@ -16748,6 +18546,12 @@
   },
   "在剥": {
    "levallois": 2
+  },
+  "在北": {
+   "wheeled-vehicle-bce3500": 1
+  },
+  "在卡": {
+   "chariot-undated": 2
   },
   "在原": {
    "clay": 2,
@@ -16775,11 +18579,17 @@
   "在巴": {
    "sickle-18000bp": 2
   },
+  "在广": {
+   "cylinder-seal-bce3400": 3
+  },
   "在弯": {
    "sickle-18000bp": 1
   },
   "在当": {
    "tassili-rock-art-bce2500": 2
+  },
+  "在战": {
+   "chariot-undated": 1
   },
   "在找": {
    "clay": 1,
@@ -16794,6 +18604,9 @@
   },
   "在时": {
    "stone-age": 2
+  },
+  "在更": {
+   "coin-undated": 3
   },
   "在本": {
    "arnhem-land-aboriginal-artists": 1
@@ -16861,6 +18674,9 @@
   "在驯": {
    "plow-6000bp": 3
   },
+  "在黏": {
+   "cylinder-seal-bce3400": 3
+  },
   "地与": {
    "adze-bce7000": 2,
    "ch01-fig04-bce3500": 2,
@@ -16879,6 +18695,7 @@
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 3,
    "ch01-fig04-bce3500": 3,
+   "city-state": 3,
    "english-lake-district": 5,
    "mesopotamia": 6,
    "plow-6000bp": 1,
@@ -16959,7 +18776,8 @@
    "cave-painting-bce40000": 2
   },
   "场景": {
-   "cave-painting-bce40000": 5
+   "cave-painting-bce40000": 5,
+   "cylinder-seal-bce3400": 3
   },
   "场给": {
    "english-lake-district": 2
@@ -17034,13 +18852,17 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "chariot-undated": 25,
+   "coin-undated": 25,
+   "cylinder-seal-bce3400": 25,
    "handaxe-bce1700000": 33,
    "plow-6000bp": 25,
    "pot-bce12000": 33,
    "potters-wheel-undated": 25,
    "seal-undated": 25,
    "sickle-18000bp": 31,
-   "tassili-rock-art-bce2500": 2
+   "tassili-rock-art-bce2500": 2,
+   "wheeled-vehicle-bce3500": 25
   },
   "型制另建": {
    "ch01-fig04-bce3500": 2
@@ -17084,6 +18906,7 @@
    "homo-neanderthalensis": 2
   },
   "埃及": {
+   "city-state": 2,
    "cuneiform": 5
   },
   "埃塞": {
@@ -17093,11 +18916,15 @@
    "ch01-fig01-undated": 3
   },
   "城市": {
+   "city-state": 4,
    "national-museum-of-denmark": 1,
    "neolithic": 2,
-   "seal-undated": 2
+   "seal-undated": 2,
+   "uruk": 6,
+   "wheeled-vehicle-bce3500": 3
   },
   "城邦": {
+   "city-state": 51,
    "mesopotamia": 3,
    "sumer": 14
   },
@@ -17134,6 +18961,12 @@
   },
   "基个": {
    "leakey": 3
+  },
+  "基于": {
+   "chariot-undated": 1
+  },
+  "基于作战目的": {
+   "chariot-undated": 1
   },
   "基因": {
    "homo-sapiens": 2
@@ -17187,6 +19020,13 @@
    "olduvai-gorge": 1,
    "sickle-18000bp": 2
   },
+  "增加": {
+   "uruk": 3
+  },
+  "增长": {
+   "city-state": 3,
+   "uruk": 3
+  },
   "壁画": {
    "cave-painting-bce40000": 19,
    "lascaux": 14,
@@ -17197,6 +19037,9 @@
   },
   "壁面": {
    "cave-painting-bce40000": 2
+  },
+  "士兵": {
+   "chariot-undated": 3
   },
   "壶时": {
    "potters-wheel-undated": 3
@@ -17276,6 +19119,9 @@
   "备公": {
    "seal-undated": 3
   },
+  "备战": {
+   "chariot-undated": 3
+  },
   "备用": {
    "handaxe-bce1700000": 2
   },
@@ -17313,6 +19159,7 @@
    "handaxe-bce1700000": 2
   },
   "外形": {
+   "coin-undated": 3,
    "cuneiform": 3,
    "handaxe-bce1700000": 2,
    "levallois": 2
@@ -17436,8 +19283,13 @@
    "seal-undated": 2
   },
   "大约": {
+   "city-state": 3,
+   "cylinder-seal-bce3400": 3,
    "holmgaard-bow-bce9000": 1,
    "sumer": 3
+  },
+  "大约公元前": {
+   "cylinder-seal-bce3400": 3
   },
   "大致": {
    "stone-age": 2
@@ -17450,6 +19302,9 @@
   },
   "大部": {
    "mesopotamia": 3
+  },
+  "大量": {
+   "uruk": 3
   },
   "天人": {
    "holmgaard-bow-bce9000": 1
@@ -17468,6 +19323,9 @@
   "头两": {
    "acheulean": 2,
    "ch01-fig02-bce500000": 2
+  },
+  "头制": {
+   "wheeled-vehicle-bce3500": 3
   },
   "头加": {
    "adze-bce7000": 2
@@ -17513,6 +19371,7 @@
    "neolithic": 2
   },
   "奉城": {
+   "city-state": 3,
    "sumer": 2
   },
   "套不": {
@@ -17593,7 +19452,15 @@
    "mesopotamia": 3,
    "plow-6000bp": 1,
    "potters-wheel-undated": 6,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 24,
+   "uruk": 3
+  },
+  "奥贝德": {
+   "ubaid": 9
+  },
+  "奥贝德文明": {
+   "ubaid": 10
   },
   "奥贝德等另建": {
    "mesopotamia": 1
@@ -17698,6 +19565,9 @@
   "威性": {
    "seal-undated": 3
   },
+  "子中": {
+   "wheeled-vehicle-bce3500": 2
+  },
   "子制": {
    "english-lake-district": 3
   },
@@ -17713,10 +19583,19 @@
   "子时": {
    "stone-age": 2
   },
+  "子本": {
+   "wheeled-vehicle-bce3500": 1
+  },
+  "子由": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "子的": {
    "ch01-fig04-bce3500": 2,
    "english-lake-district": 2,
    "greenstone": 1
+  },
+  "孔洞": {
+   "wheeled-vehicle-bce3500": 3
   },
   "字可": {
    "sumer": 2
@@ -17758,7 +19637,8 @@
   "存在": {
    "homo-habilis": 1,
    "paleolithic": 5,
-   "sickle-18000bp": 2
+   "sickle-18000bp": 2,
+   "wheeled-vehicle-bce3500": 1
   },
   "存旋": {
    "potters-wheel-undated": 3
@@ -17862,6 +19742,9 @@
   "它在": {
    "adze-bce7000": 2
   },
+  "它将": {
+   "coin-undated": 1
+  },
   "它指": {
    "hunters-and-gatherers": 4
   },
@@ -17898,6 +19781,9 @@
   "安斯": {
    "thomsen": 8
   },
+  "安纳": {
+   "coin-undated": 1
+  },
   "完全": {
    "homo-neanderthalensis": 2
   },
@@ -17906,7 +19792,8 @@
   },
   "完成": {
    "holmgaard-bow-bce9000": 2,
-   "levallois": 2
+   "levallois": 2,
+   "ubaid": 2
   },
   "完整": {
    "handaxe-bce1700000": 2
@@ -17931,6 +19818,9 @@
   "定了": {
    "greenstone": 2
   },
+  "定农": {
+   "ubaid": 3
+  },
   "定图": {
    "seal-undated": 3
   },
@@ -17949,7 +19839,8 @@
    "neolithic": 3
   },
   "定并": {
-   "cuneiform": 2
+   "cuneiform": 2,
+   "ubaid": 3
   },
   "定形": {
    "ch01-fig05-bce5000": 2,
@@ -17967,6 +19858,7 @@
   "定的": {
    "arnhem-land-aboriginal-artists": 3,
    "clay": 2,
+   "cylinder-seal-bce3400": 1,
    "mesolithic": 2,
    "plow-6000bp": 3
   },
@@ -18006,7 +19898,8 @@
    "handaxe-bce1700000": 2
   },
   "实际": {
-   "cave-painting-bce40000": 2
+   "cave-painting-bce40000": 2,
+   "coin-undated": 3
   },
   "宣讲": {
    "cuneiform": 3
@@ -18094,6 +19987,9 @@
    "clay": 2,
    "mesolithic": 2
   },
+  "富与": {
+   "coin-undated": 3
+  },
   "察的": {
    "cave-painting-bce40000": 2
   },
@@ -18125,6 +20021,9 @@
   },
   "对本": {
    "national-museum-of-denmark": 2
+  },
+  "对照": {
+   "city-state": 2
   },
   "对狩": {
    "cave-painting-bce40000": 4,
@@ -18164,6 +20063,9 @@
    "clay": 3,
    "jomon": 2
   },
+  "导致": {
+   "coin-undated": 1
+  },
   "射武": {
    "holmgaard-bow-bce9000": 2
   },
@@ -18172,6 +20074,9 @@
   },
   "将其": {
    "potters-wheel-undated": 3
+  },
+  "将财": {
+   "coin-undated": 1
   },
   "小到": {
    "ch01-fig02-bce500000": 2,
@@ -18191,23 +20096,37 @@
   "少有": {
    "clay": 2
   },
+  "尔之": {
+   "ubaid": 1
+  },
   "尔人": {
+   "chariot-undated": 3,
    "cuneiform": 3,
    "plow-6000bp": 5,
    "sumer": 5
   },
   "尔印": {
+   "coin-undated": 4,
    "seal-undated": 1
+  },
+  "尔圆": {
+   "cylinder-seal-bce3400": 1
   },
   "尔地": {
    "seal-undated": 1
+  },
+  "尔城": {
+   "city-state": 1,
+   "uruk": 2
   },
   "尔塔": {
    "lascaux": 5,
    "tassili-rock-art-bce2500": 3
   },
   "尔文": {
-   "sumer": 8
+   "city-state": 8,
+   "sumer": 8,
+   "uruk": 5
   },
   "尔斧": {
    "ch01-fig04-bce3500": 8,
@@ -18231,7 +20150,8 @@
    "langdale-pike-axe-factory": 16
   },
   "尔的": {
-   "cuneiform": 1
+   "cuneiform": 1,
+   "uruk": 1
   },
   "尔统": {
    "seal-undated": 1
@@ -18305,6 +20225,10 @@
   "层": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "层分": {
+   "city-state": 3,
+   "uruk": 3
+  },
   "层划": {
    "three-age-system": 2
   },
@@ -18362,7 +20286,8 @@
    "hunters-and-gatherers": 4,
    "neolithic": 5,
    "paleolithic": 2,
-   "sickle-18000bp": 4
+   "sickle-18000bp": 4,
+   "ubaid": 3
   },
   "居者": {
    "paleolithic": 2
@@ -18372,6 +20297,12 @@
   },
   "屋和": {
    "adze-bce7000": 2
+  },
+  "展为": {
+   "chariot-undated": 3
+  },
+  "展全": {
+   "ubaid": 1
   },
   "展后": {
    "acheulean": 2
@@ -18388,6 +20319,9 @@
   "展示": {
    "handaxe-bce1700000": 2
   },
+  "展而": {
+   "chariot-undated": 1
+  },
   "展贡": {
    "potters-wheel-undated": 2
   },
@@ -18397,11 +20331,17 @@
   "属不": {
    "ch01-fig04-bce3500": 1
   },
+  "属于": {
+   "cylinder-seal-bce3400": 4
+  },
   "属关": {
    "leakey": 2
   },
   "属则": {
    "mesopotamia": 3
+  },
+  "属制": {
+   "ubaid": 3
   },
   "属只": {
    "homo-neanderthalensis": 2
@@ -18435,7 +20375,8 @@
    "ch01-fig04-bce3500": 2
   },
   "属美": {
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2
   },
   "属莫": {
    "levallois": 2
@@ -18467,6 +20408,7 @@
   },
   "岩为": {
    "ch01-fig04-bce3500": 2,
+   "cylinder-seal-bce3400": 1,
    "english-lake-district": 3,
    "greenstone": 1,
    "langdale-pike-axe-factory": 2
@@ -18619,7 +20561,8 @@
    "sickle-18000bp": 10,
    "stone-age": 2,
    "thomsen": 2,
-   "three-age-system": 7
+   "three-age-system": 7,
+   "uruk": 4
   },
   "工具制造者": {
    "homo-habilis": 2
@@ -18633,7 +20576,8 @@
   },
   "工匠": {
    "levallois": 2,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2
   },
   "工场": {
    "ch01-fig04-bce3500": 24,
@@ -18657,7 +20601,8 @@
    "mode-1-to-mode-5": 4,
    "mousterian": 3,
    "pot-bce12000": 2,
-   "tassili-rock-art-bce2500": 2
+   "tassili-rock-art-bce2500": 2,
+   "ubaid": 4
   },
   "工序比": {
    "ch01-fig03-bce37000": 2
@@ -18674,6 +20619,9 @@
   "工的": {
    "acheulean": 6,
    "oldowan": 2
+  },
+  "工碗": {
+   "uruk": 3
   },
   "工艺": {
    "ch01-fig04-bce3500": 2,
@@ -18722,14 +20670,57 @@
   "巴勒": {
    "sickle-18000bp": 4
   },
+  "币之": {
+   "coin-undated": 3
+  },
+  "币作": {
+   "coin-undated": 2
+  },
+  "币使": {
+   "coin-undated": 2
+  },
+  "币单": {
+   "coin-undated": 3
+  },
+  "币型": {
+   "coin-undated": 2
+  },
+  "币是": {
+   "coin-undated": 1
+  },
+  "币积": {
+   "coin-undated": 3
+  },
+  "币经": {
+   "coin-undated": 2
+  },
+  "币这": {
+   "coin-undated": 1
+  },
+  "市与": {
+   "uruk": 3
+  },
+  "市兴": {
+   "city-state": 3
+  },
+  "市出": {
+   "uruk": 3
+  },
   "市徽": {
    "seal-undated": 2
+  },
+  "市生": {
+   "city-state": 1,
+   "wheeled-vehicle-bce3500": 3
   },
   "市空": {
    "neolithic": 2
   },
   "布于": {
    "aurignacian": 3
+  },
+  "希腊": {
+   "coin-undated": 2
   },
   "带圆": {
    "acheulean": 2,
@@ -18746,11 +20737,18 @@
   "带有": {
    "adze-bce7000": 1
   },
+  "带来": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "带横": {
    "adze-bce7000": 2
   },
   "带横向石片的斧子": {
    "adze-bce7000": 2
+  },
+  "带辐": {
+   "chariot-undated": 3,
+   "wheeled-vehicle-bce3500": 2
   },
   "带锯": {
    "sickle-18000bp": 2
@@ -18812,6 +20810,8 @@
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "coin-undated": 2,
+   "cylinder-seal-bce3400": 4,
    "daniel-wilson": 2,
    "dugout-canoe-bce9000": 2,
    "greenstone": 2,
@@ -18827,7 +20827,9 @@
    "potters-wheel-undated": 2,
    "stone-age": 6,
    "tassili-rock-art-bce2500": 3,
-   "thomsen": 2
+   "thomsen": 2,
+   "ubaid": 6,
+   "uruk": 2
   },
   "年与": {
    "transformations-of-man": 2
@@ -18875,10 +20877,22 @@
   "年代首次发现": {
    "ch01-fig01-undated": 2
   },
+  "年以": {
+   "cylinder-seal-bce3400": 2
+  },
   "年份": {
    "daniel-wilson": 4,
    "potters-wheel-undated": 2,
    "seal-undated": 2
+  },
+  "年出": {
+   "wheeled-vehicle-bce3500": 3
+  },
+  "年出现": {
+   "wheeled-vehicle-bce3500": 2
+  },
+  "年出现的轮动车辆": {
+   "wheeled-vehicle-bce3500": 1
   },
   "年前": {
    "acheulean": 4,
@@ -18900,6 +20914,9 @@
   "年前的陶片相连": {
    "clay": 2
   },
+  "年卡": {
+   "chariot-undated": 1
+  },
   "年发": {
    "daniel-wilson": 5,
    "national-museum-of-denmark": 1,
@@ -18913,26 +20930,47 @@
    "national-museum-of-denmark": 1,
    "three-age-system": 2
   },
+  "年后": {
+   "chariot-undated": 4
+  },
+  "年吕": {
+   "coin-undated": 1
+  },
   "年均": {
    "cave-painting-bce40000": 2
+  },
+  "年延": {
+   "uruk": 3
+  },
+  "年延续至公元前": {
+   "uruk": 3
+  },
+  "年性": {
+   "ubaid": 3
   },
   "年才": {
    "homo-neanderthalensis": 2
   },
   "年的": {
    "ch01-fig05-bce5000": 2,
-   "daniel-wilson": 1
+   "daniel-wilson": 1,
+   "uruk": 1
+  },
+  "年的文化": {
+   "uruk": 1
   },
   "年的那本专著": {
    "daniel-wilson": 1
   },
   "年至": {
    "ch01-fig02-bce500000": 1,
+   "coin-undated": 3,
    "jomon": 2,
    "mesolithic": 3,
    "neolithic": 3
   },
   "年至公元前": {
+   "coin-undated": 3,
    "jomon": 2,
    "mesolithic": 3,
    "neolithic": 3
@@ -18961,13 +20999,19 @@
   "并入": {
    "clay": 2,
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 2,
    "daniel-wilson": 2,
    "mesopotamia": 2,
    "mumford": 2,
-   "plow-6000bp": 2
+   "plow-6000bp": 2,
+   "ubaid": 3,
+   "uruk": 2
   },
   "并入本卡": {
    "plow-6000bp": 2
+  },
+  "并入陶轮卡": {
+   "uruk": 2
   },
   "并列": {
    "daniel-wilson": 2,
@@ -18977,12 +21021,18 @@
    "world-history-a-new-perspective": 2,
    "world-history-roberts": 5
   },
+  "并可": {
+   "ubaid": 1
+  },
   "并因": {
    "greenstone": 2
   },
   "并存": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "并引": {
+   "chariot-undated": 1
   },
   "并归": {
    "three-age-system": 2
@@ -18993,6 +21043,9 @@
   "并提": {
    "cave-painting-bce40000": 2,
    "greenstone": 2
+  },
+  "并最": {
+   "coin-undated": 2
   },
   "并未": {
    "mesolithic": 2
@@ -19027,10 +21080,17 @@
   "幼发": {
    "mesopotamia": 4
   },
+  "广口": {
+   "cylinder-seal-bce3400": 3
+  },
   "广泛": {
    "arnhem-land": 2,
    "clay": 2,
-   "pot-bce12000": 2
+   "pot-bce12000": 2,
+   "ubaid": 3
+  },
+  "广范": {
+   "coin-undated": 3
   },
   "庄奥": {
    "aurignacian": 3
@@ -19048,7 +21108,8 @@
    "mode-1-to-mode-5": 8,
    "oldowan": 2,
    "sumer": 2,
-   "three-age-system": 3
+   "three-age-system": 3,
+   "ubaid": 2
   },
   "序制": {
    "homo-neanderthalensis": 2,
@@ -19075,7 +21136,8 @@
    "pot-bce12000": 2
   },
   "序的": {
-   "mode-1-to-mode-5": 1
+   "mode-1-to-mode-5": 1,
+   "ubaid": 2
   },
   "序短": {
    "ch01-fig01-undated": 2
@@ -19092,16 +21154,23 @@
   "应用": {
    "clay": 2,
    "pot-bce12000": 2,
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "uruk": 3
   },
   "应的": {
    "arnhem-land-aboriginal-artists": 2
+  },
+  "底亚": {
+   "coin-undated": 7
   },
   "底格": {
    "mesopotamia": 4
   },
   "底河": {
    "mesopotamia": 4
+  },
+  "庙档": {
+   "cylinder-seal-bce3400": 1
   },
   "庞廷": {
    "world-history-a-new-perspective": 2,
@@ -19133,7 +21202,12 @@
   },
   "延续": {
    "mesolithic": 2,
-   "paleolithic": 2
+   "paleolithic": 2,
+   "ubaid": 3,
+   "uruk": 3
+  },
+  "延续到公元前": {
+   "ubaid": 3
   },
   "廷的": {
    "world-history-a-new-perspective": 2,
@@ -19143,6 +21217,7 @@
    "homo-neanderthalensis": 2
   },
   "建单": {
+   "cylinder-seal-bce3400": 3,
    "dugout-canoe-bce9000": 2
   },
   "建卡": {
@@ -19150,7 +21225,11 @@
    "cave-painting-bce40000": 4,
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
+   "chariot-undated": 5,
+   "city-state": 2,
+   "coin-undated": 3,
    "cuneiform": 4,
+   "cylinder-seal-bce3400": 3,
    "greenstone": 2,
    "handaxe-bce1700000": 3,
    "holmgaard-bow-bce9000": 2,
@@ -19166,17 +21245,26 @@
    "stone-age": 2,
    "sumer": 4,
    "tassili-rock-art-bce2500": 3,
-   "three-age-system": 3
+   "three-age-system": 3,
+   "ubaid": 2,
+   "uruk": 4,
+   "wheeled-vehicle-bce3500": 3
   },
   "建房": {
    "adze-bce7000": 2
   },
   "建立": {
    "plow-6000bp": 3,
-   "thomsen": 3
+   "thomsen": 3,
+   "ubaid": 3
+  },
+  "建立聚居社会": {
+   "ubaid": 2
   },
   "建筑": {
-   "national-museum-of-denmark": 5
+   "city-state": 3,
+   "national-museum-of-denmark": 5,
+   "wheeled-vehicle-bce3500": 3
   },
   "建耕": {
    "adze-bce7000": 2
@@ -19248,6 +21336,9 @@
   "式自": {
    "clay": 2
   },
+  "式重": {
+   "cylinder-seal-bce3400": 3
+  },
   "式随": {
    "sickle-18000bp": 2
   },
@@ -19285,7 +21376,9 @@
    "holmgaard-bow-bce9000": 3
   },
   "引入": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2,
+   "uruk": 5
   },
   "引出": {
    "daniel-wilson": 2
@@ -19297,7 +21390,11 @@
    "mode-1-to-mode-5": 2
   },
   "引进": {
+   "chariot-undated": 3,
    "plow-6000bp": 5
+  },
+  "引进带辐条的轮子": {
+   "chariot-undated": 2
   },
   "弦两": {
    "holmgaard-bow-bce9000": 2
@@ -19318,6 +21415,7 @@
    "sickle-18000bp": 2
   },
   "弯曲": {
+   "chariot-undated": 3,
    "holmgaard-bow-bce9000": 5,
    "sickle-18000bp": 7
   },
@@ -19337,7 +21435,8 @@
    "mesopotamia": 1
   },
   "归入": {
-   "three-age-system": 3
+   "three-age-system": 3,
+   "wheeled-vehicle-bce3500": 2
   },
   "归其": {
    "leakey": 2
@@ -19437,7 +21536,9 @@
   "形式": {
    "cave-painting-bce40000": 2,
    "ch01-fig05-bce5000": 4,
+   "city-state": 6,
    "clay": 2,
+   "cylinder-seal-bce3400": 3,
    "jomon": 4,
    "lascaux": 2,
    "pot-bce12000": 2
@@ -19455,11 +21556,15 @@
   "形成": {
    "cave-painting-bce40000": 2,
    "ch01-fig05-bce5000": 3,
+   "city-state": 5,
    "clay": 2,
    "greenstone": 2,
    "homo-neanderthalensis": 2,
    "jomon": 3,
    "pot-bce12000": 5
+  },
+  "形成对照": {
+   "city-state": 2
   },
   "形文": {
    "cuneiform": 24,
@@ -19494,6 +21599,9 @@
   "形赋": {
    "holmgaard-bow-bce9000": 2
   },
+  "彩陶": {
+   "ubaid": 14
+  },
   "影响": {
    "cave-painting-bce40000": 2
   },
@@ -19526,7 +21634,14 @@
   },
   "很可": {
    "oldowan": 2,
-   "plow-6000bp": 1
+   "plow-6000bp": 1,
+   "ubaid": 3
+  },
+  "很可能发明了犁": {
+   "ubaid": 2
+  },
+  "很可能发明犁的人": {
+   "ubaid": 1
   },
   "很多": {
    "stone-age": 2
@@ -19563,6 +21678,9 @@
   "徙至": {
    "aurignacian": 3
   },
+  "御敌": {
+   "chariot-undated": 3
+  },
   "循此": {
    "holmgaard-bow-bce9000": 2
   },
@@ -19577,17 +21695,23 @@
   },
   "德人": {
    "plow-6000bp": 1,
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "ubaid": 4
   },
   "德以": {
    "hunters-and-gatherers": 2
   },
   "德文": {
    "potters-wheel-undated": 2,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 11,
+   "uruk": 2
   },
   "德本": {
    "transformations-of-man": 1
+  },
+  "德物": {
+   "uruk": 1
   },
   "德特": {
    "homo-neanderthalensis": 6
@@ -19664,7 +21788,12 @@
    "plow-6000bp": 3
   },
   "快轮": {
-   "potters-wheel-undated": 8
+   "potters-wheel-undated": 8,
+   "ubaid": 2,
+   "uruk": 17
+  },
+  "快轮使产量增加": {
+   "uruk": 1
   },
   "念下": {
    "mesopotamia": 3
@@ -19705,6 +21834,9 @@
   },
   "性相": {
    "plow-6000bp": 3
+  },
+  "性稳": {
+   "ubaid": 3
   },
   "性能": {
    "greenstone": 2
@@ -19800,6 +21932,7 @@
    "potters-wheel-undated": 1
   },
   "成为": {
+   "coin-undated": 3,
    "english-lake-district": 2,
    "langdale-pike-axe-factory": 2,
    "neolithic": 2,
@@ -19819,6 +21952,7 @@
   },
   "成功": {
    "ch01-fig05-bce5000": 2,
+   "chariot-undated": 1,
    "clay": 3,
    "jomon": 2
   },
@@ -19849,10 +21983,16 @@
    "jomon": 2,
    "pot-bce12000": 2
   },
+  "成城": {
+   "city-state": 2
+  },
   "成复": {
    "adze-bce7000": 2,
    "holmgaard-bow-bce9000": 2,
    "sickle-18000bp": 2
+  },
+  "成对": {
+   "city-state": 2
   },
   "成小": {
    "handaxe-bce1700000": 2,
@@ -19877,6 +22017,9 @@
   "成成": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "成所": {
+   "city-state": 1
   },
   "成斧": {
    "langdale-pike-axe-factory": 2
@@ -19953,6 +22096,9 @@
   "或入": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "或印": {
+   "cylinder-seal-bce3400": 1
+  },
   "或史": {
    "world-history-a-new-perspective": 2,
    "world-history-roberts": 2
@@ -19973,12 +22119,18 @@
   "或户": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "或房": {
+   "cylinder-seal-bce3400": 3
+  },
   "或扁": {
    "pot-bce12000": 3
   },
   "或技": {
    "mesolithic": 2,
    "mode-1-to-mode-5": 1
+  },
+  "或控": {
+   "cylinder-seal-bce3400": 3
   },
   "或文": {
    "homo-neanderthalensis": 2
@@ -20035,10 +22187,22 @@
    "ch01-fig03-bce37000": 2
   },
   "战争": {
+   "chariot-undated": 1,
    "sumer": 4
   },
+  "战目": {
+   "chariot-undated": 1
+  },
   "战车": {
-   "sumer": 2
+   "chariot-undated": 33,
+   "sumer": 2,
+   "wheeled-vehicle-bce3500": 5
+  },
+  "战这": {
+   "chariot-undated": 1
+  },
+  "战部": {
+   "chariot-undated": 3
   },
   "户数": {
    "arnhem-land-aboriginal-artists": 2
@@ -20048,6 +22212,9 @@
   },
   "房屋": {
    "adze-bce7000": 2
+  },
+  "房门": {
+   "cylinder-seal-bce3400": 3
   },
   "所借": {
    "world-history-roberts": 1
@@ -20062,7 +22229,11 @@
    "mode-1-to-mode-5": 2
   },
   "所在": {
-   "langdale-pike-axe-factory": 3
+   "langdale-pike-axe-factory": 3,
+   "uruk": 2
+  },
+  "所导": {
+   "coin-undated": 1
   },
   "所属": {
    "dugout-canoe-bce9000": 2,
@@ -20139,6 +22310,9 @@
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
    "homo-sapiens": 2
+  },
+  "所谓": {
+   "city-state": 1
   },
   "所述": {
    "tassili-rock-art-bce2500": 2
@@ -20231,6 +22405,9 @@
    "ch01-fig03-bce37000": 3,
    "mode-1-to-mode-5": 2
   },
+  "托利": {
+   "coin-undated": 1
+  },
   "托姆": {
    "daniel-wilson": 5,
    "national-museum-of-denmark": 8,
@@ -20292,6 +22469,9 @@
   },
   "承旧": {
    "mesolithic": 1
+  },
+  "承苏": {
+   "coin-undated": 3
   },
   "承载": {
    "cuneiform": 3
@@ -20377,6 +22557,9 @@
    "levallois": 1,
    "mousterian": 3
   },
+  "投石": {
+   "chariot-undated": 3
+  },
   "抛光": {
    "adze-bce7000": 2,
    "ch01-fig04-bce3500": 12,
@@ -20392,6 +22575,7 @@
    "holmgaard-bow-bce9000": 2
   },
   "护神": {
+   "city-state": 3,
    "sumer": 2
   },
   "抽象": {
@@ -20460,11 +22644,17 @@
   "拉沙": {
    "tassili-rock-art-bce2500": 3
   },
+  "拉车": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "拉锯": {
    "sickle-18000bp": 5
   },
   "拜场": {
    "cave-painting-bce40000": 2
+  },
+  "拥有": {
+   "cylinder-seal-bce3400": 3
   },
   "括注": {
    "acheulean": 6,
@@ -20600,7 +22790,11 @@
    "stone-age": 2
   },
   "按裁": {
-   "cuneiform": 2
+   "cuneiform": 2,
+   "ubaid": 3
+  },
+  "按裁定并入本卡": {
+   "ubaid": 3
   },
   "挖凿": {
    "dugout-canoe-bce9000": 2
@@ -20612,6 +22806,7 @@
    "tassili-rock-art-bce2500": 2
   },
   "换成": {
+   "coin-undated": 1,
    "tassili-rock-art-bce2500": 2
   },
   "换时": {
@@ -20619,6 +22814,9 @@
   },
   "换期": {
    "neolithic": 1
+  },
+  "换货": {
+   "coin-undated": 3
   },
   "据书": {
    "mumford": 2,
@@ -20713,6 +22911,9 @@
   "接评": {
    "clay": 1
   },
+  "控制": {
+   "cylinder-seal-bce3400": 3
+  },
   "推断": {
    "cave-painting-bce40000": 2,
    "mode-1-to-mode-5": 2,
@@ -20724,6 +22925,9 @@
   "推测": {
    "ch01-fig02-bce500000": 4,
    "handaxe-bce1700000": 3
+  },
+  "推车": {
+   "chariot-undated": 3
   },
   "描绘": {
    "cave-painting-bce40000": 1,
@@ -20829,6 +23033,13 @@
   "政事": {
    "cuneiform": 3
   },
+  "政治": {
+   "city-state": 3,
+   "uruk": 3
+  },
+  "政治组织形式": {
+   "city-state": 3
+  },
   "故不": {
    "arnhem-land": 2,
    "daniel-wilson": 2,
@@ -20894,6 +23105,9 @@
   },
   "效率": {
    "plow-6000bp": 1
+  },
+  "敌人": {
+   "chariot-undated": 3
   },
   "教宣": {
    "cuneiform": 3
@@ -21013,7 +23227,9 @@
    "pot-bce12000": 4,
    "potters-wheel-undated": 1,
    "sumer": 4,
-   "transformations-of-man": 6
+   "transformations-of-man": 6,
+   "ubaid": 9,
+   "uruk": 16
   },
   "文化与文明": {
    "mumford": 3,
@@ -21036,6 +23252,7 @@
    "ch01-fig03-bce37000": 3
   },
   "文名": {
+   "city-state": 2,
    "hunters-and-gatherers": 6,
    "mesolithic": 6,
    "mumford": 2,
@@ -21073,7 +23290,11 @@
    "jomon": 10
   },
   "文明": {
+   "chariot-undated": 3,
+   "city-state": 11,
+   "coin-undated": 3,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 3,
    "mesopotamia": 14,
    "mumford": 15,
    "plow-6000bp": 3,
@@ -21081,7 +23302,10 @@
    "seal-undated": 4,
    "stone-age": 4,
    "sumer": 20,
-   "transformations-of-man": 11
+   "transformations-of-man": 11,
+   "ubaid": 15,
+   "uruk": 10,
+   "wheeled-vehicle-bce3500": 3
   },
   "文献": {
    "tassili-rock-art-bce2500": 2
@@ -21104,6 +23328,9 @@
    "clay": 3,
    "jomon": 7,
    "pot-bce12000": 12
+  },
+  "斗争": {
+   "cylinder-seal-bce3400": 3
   },
   "料与": {
    "tassili-rock-art-bce2500": 2,
@@ -21157,6 +23384,15 @@
   "料范": {
    "world-history-a-new-perspective": 2,
    "world-history-roberts": 2
+  },
+  "料运": {
+   "wheeled-vehicle-bce3500": 3
+  },
+  "斜缘": {
+   "uruk": 5
+  },
+  "斜面": {
+   "uruk": 1
   },
   "斧三": {
    "ch01-fig02-bce500000": 2
@@ -21316,6 +23552,9 @@
    "mousterian": 18,
    "olduvai-gorge": 2
   },
+  "斯王": {
+   "coin-undated": 1
+  },
   "斯科": {
    "cave-painting-bce40000": 2,
    "lascaux": 16,
@@ -21389,6 +23628,9 @@
   "新观点": {
    "world-history-a-new-perspective": 14,
    "world-history-roberts": 3
+  },
+  "新设": {
+   "cylinder-seal-bce3400": 3
   },
   "方式": {
    "adze-bce7000": 2,
@@ -21516,7 +23758,8 @@
    "sickle-18000bp": 2
   },
   "早使": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "ubaid": 3
   },
   "早发": {
    "aurignacian": 2
@@ -21542,8 +23785,12 @@
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 7,
+   "chariot-undated": 3,
+   "city-state": 4,
    "clay": 2,
+   "coin-undated": 3,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 3,
    "homo-habilis": 3,
    "homo-sapiens": 4,
    "jomon": 10,
@@ -21557,15 +23804,25 @@
    "sickle-18000bp": 2,
    "sumer": 13,
    "three-age-system": 2,
-   "transformations-of-man": 3
+   "transformations-of-man": 3,
+   "ubaid": 4,
+   "uruk": 6,
+   "wheeled-vehicle-bce3500": 3
   },
   "早期文明": {
+   "chariot-undated": 3,
+   "city-state": 3,
+   "coin-undated": 3,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 3,
    "mesopotamia": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 3,
    "seal-undated": 3,
-   "sumer": 3
+   "sumer": 3,
+   "ubaid": 3,
+   "uruk": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "早期绳文文化时期": {
    "ch01-fig05-bce5000": 3
@@ -21574,7 +23831,11 @@
    "homo-sapiens": 2
   },
   "早的": {
+   "coin-undated": 3,
    "plow-6000bp": 3
+  },
+  "时产": {
+   "cylinder-seal-bce3400": 1
   },
   "时代": {
    "adze-bce7000": 10,
@@ -21630,6 +23891,7 @@
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 5,
+   "coin-undated": 1,
    "dugout-canoe-bce9000": 5,
    "handaxe-bce1700000": 2,
    "jomon": 6,
@@ -21675,10 +23937,14 @@
   "明与": {
    "mumford": 2
   },
+  "明了": {
+   "ubaid": 2
+  },
   "明以": {
    "ch01-fig05-bce5000": 2,
    "clay": 4,
-   "pot-bce12000": 3
+   "pot-bce12000": 3,
+   "uruk": 2
   },
   "明借": {
    "world-history-a-new-perspective": 1
@@ -21716,13 +23982,24 @@
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
   },
+  "明有": {
+   "uruk": 1
+  },
   "明物": {
    "seal-undated": 3
   },
+  "明犁": {
+   "ubaid": 1
+  },
+  "明由": {
+   "city-state": 2
+  },
   "明的": {
+   "city-state": 3,
    "mumford": 3,
    "plow-6000bp": 1,
-   "transformations-of-man": 5
+   "transformations-of-man": 5,
+   "uruk": 3
   },
   "明相": {
    "mumford": 3,
@@ -21731,8 +24008,18 @@
   "明约": {
    "potters-wheel-undated": 2
   },
+  "明财": {
+   "cylinder-seal-bce3400": 3
+  },
+  "明重": {
+   "uruk": 2
+  },
   "明闻": {
    "sumer": 1
+  },
+  "易增": {
+   "city-state": 3,
+   "uruk": 3
   },
   "易斯": {
    "ch01-fig01-undated": 2,
@@ -21744,8 +24031,14 @@
    "olduvai-gorge": 7,
    "transformations-of-man": 3
   },
+  "易物": {
+   "coin-undated": 2
+  },
   "易用": {
    "sumer": 2
+  },
+  "易网": {
+   "ubaid": 3
   },
   "是一": {
    "ch01-fig02-bce500000": 2,
@@ -21779,6 +24072,9 @@
   "是书": {
    "cuneiform": 2
   },
+  "是二": {
+   "chariot-undated": 3
+  },
   "是产": {
    "greenstone": 3
   },
@@ -21796,7 +24092,11 @@
   "是他": {
    "daniel-wilson": 1
   },
+  "是价": {
+   "coin-undated": 1
+  },
   "是任": {
+   "city-state": 3,
    "dugout-canoe-bce9000": 1,
    "handaxe-bce1700000": 3,
    "mesopotamia": 3,
@@ -21815,6 +24115,12 @@
   "是兰": {
    "ch01-fig04-bce3500": 3
   },
+  "是其可见样例": {
+   "cylinder-seal-bce3400": 1
+  },
+  "是其样例": {
+   "cylinder-seal-bce3400": 2
+  },
   "是具": {
    "english-lake-district": 2,
    "langdale-pike-axe-factory": 2,
@@ -21832,7 +24138,8 @@
    "mousterian": 2
   },
   "是制": {
-   "clay": 3
+   "clay": 3,
+   "uruk": 1
   },
   "是勒": {
    "mousterian": 2
@@ -21859,9 +24166,16 @@
    "jomon": 2,
    "oldowan": 2
   },
+  "是卡": {
+   "chariot-undated": 3
+  },
   "是印": {
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 3,
    "seal-undated": 4
+  },
+  "是双": {
+   "wheeled-vehicle-bce3500": 3
   },
   "是发": {
    "olduvai-gorge": 2
@@ -21875,7 +24189,9 @@
   "是否": {
    "handaxe-bce1700000": 2,
    "homo-neanderthalensis": 2,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2,
+   "uruk": 2
   },
   "是器": {
    "clay": 2
@@ -21886,8 +24202,12 @@
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "coin-undated": 3,
    "pot-bce12000": 3,
    "seal-undated": 3
+  },
+  "是圆": {
+   "cylinder-seal-bce3400": 3
   },
   "是地": {
    "acheulean": 4,
@@ -21899,6 +24219,9 @@
   "是埃": {
    "cuneiform": 3
   },
+  "是城": {
+   "city-state": 1
+  },
   "是复": {
    "adze-bce7000": 1,
    "sickle-18000bp": 3
@@ -21907,7 +24230,8 @@
    "ch01-fig01-undated": 3,
    "ch01-fig03-bce37000": 3,
    "mode-1-to-mode-5": 3,
-   "olduvai-gorge": 2
+   "olduvai-gorge": 2,
+   "ubaid": 3
   },
   "是奥杜韦工具": {
    "mode-1-to-mode-5": 2
@@ -21941,6 +24265,9 @@
   "是已": {
    "ch01-fig02-bce500000": 2
   },
+  "是带": {
+   "wheeled-vehicle-bce3500": 2
+  },
   "是广": {
    "clay": 2
   },
@@ -21955,6 +24282,9 @@
   },
   "是形容词": {
    "sumer": 2
+  },
+  "是彩": {
+   "ubaid": 3
   },
   "是所": {
    "langdale-pike-axe-factory": 3
@@ -21997,6 +24327,9 @@
    "mode-1-to-mode-5": 2,
    "sumer": 2
   },
+  "是斜": {
+   "uruk": 3
+  },
   "是斧": {
    "adze-bce7000": 3
   },
@@ -22011,7 +24344,8 @@
   },
   "是最": {
    "cuneiform": 3,
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "ubaid": 3
   },
   "是机": {
    "national-museum-of-denmark": 3
@@ -22092,7 +24426,11 @@
   "是研": {
    "ch01-fig02-bce500000": 2
   },
+  "是硬": {
+   "coin-undated": 3
+  },
   "是社": {
+   "city-state": 2,
    "homo-neanderthalensis": 2,
    "hunters-and-gatherers": 3
   },
@@ -22128,13 +24466,17 @@
    "world-history-roberts": 1
   },
   "是美": {
-   "sumer": 4
+   "sumer": 4,
+   "ubaid": 1,
+   "uruk": 1
   },
   "是考": {
    "aurignacian": 2,
    "daniel-wilson": 1,
    "jomon": 2,
-   "leakey": 1
+   "leakey": 1,
+   "ubaid": 2,
+   "uruk": 2
   },
   "是聚": {
    "adze-bce7000": 2
@@ -22144,6 +24486,7 @@
    "transformations-of-man": 2
   },
   "是苏": {
+   "city-state": 5,
    "cuneiform": 1,
    "mesopotamia": 2,
    "seal-undated": 1,
@@ -22178,6 +24521,13 @@
   },
   "是路": {
    "leakey": 2
+  },
+  "是轮": {
+   "chariot-undated": 3,
+   "wheeled-vehicle-bce3500": 4
+  },
+  "是边": {
+   "uruk": 1
   },
   "是造": {
    "arnhem-land": 2
@@ -22220,6 +24570,7 @@
    "national-museum-of-denmark": 2
   },
   "是首": {
+   "chariot-undated": 1,
    "sumer": 2
   },
   "显区": {
@@ -22250,6 +24601,9 @@
   "晚期是其内部相位": {
    "paleolithic": 2
   },
+  "普及": {
+   "coin-undated": 2
+  },
   "普遍": {
    "ch01-fig05-bce5000": 2,
    "clay": 2,
@@ -22275,6 +24629,9 @@
   },
   "暗示": {
    "cave-painting-bce40000": 2
+  },
+  "曲以": {
+   "chariot-undated": 3
   },
   "曲扫": {
    "sickle-18000bp": 2
@@ -22318,10 +24675,16 @@
   "更宽": {
    "hunters-and-gatherers": 2
   },
+  "更广": {
+   "coin-undated": 3
+  },
   "更早": {
    "homo-sapiens": 2,
    "levallois": 2,
    "plow-6000bp": 1
+  },
+  "更轻": {
+   "chariot-undated": 3
   },
   "替原": {
    "daniel-wilson": 2,
@@ -22334,7 +24697,8 @@
    "tassili-rock-art-bce2500": 2
   },
   "最初": {
-   "homo-neanderthalensis": 3
+   "homo-neanderthalensis": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "最初出现于": {
    "homo-neanderthalensis": 3
@@ -22359,16 +24723,21 @@
   "最早": {
    "aurignacian": 2,
    "ch01-fig01-undated": 2,
+   "coin-undated": 3,
    "cuneiform": 3,
    "dugout-canoe-bce9000": 3,
    "oldowan": 2,
    "olduvai-gorge": 3,
    "paleolithic": 2,
    "plow-6000bp": 3,
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "ubaid": 3
   },
   "最早可能追溯至": {
    "plow-6000bp": 1
+  },
+  "最终": {
+   "coin-undated": 2
   },
   "最重": {
    "cuneiform": 3,
@@ -22416,8 +24785,14 @@
   "有利": {
    "cave-painting-bce40000": 2
   },
+  "有可": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "有各": {
    "sumer": 2
+  },
+  "有城": {
+   "city-state": 2
   },
   "有差": {
    "hunters-and-gatherers": 1
@@ -22458,6 +24833,7 @@
    "handaxe-bce1700000": 1
   },
   "有神": {
+   "city-state": 3,
    "sumer": 1
   },
   "有装": {
@@ -22473,11 +24849,17 @@
   "有象": {
    "ch01-fig02-bce500000": 2
   },
+  "有重": {
+   "uruk": 1
+  },
   "有限": {
    "greenstone": 2
   },
   "有骨": {
    "aurignacian": 2
+  },
+  "服务": {
+   "coin-undated": 3
   },
   "朝拜": {
    "cave-painting-bce40000": 2
@@ -22536,7 +24918,11 @@
    "mesolithic": 2
   },
   "期文": {
+   "chariot-undated": 3,
+   "city-state": 3,
+   "coin-undated": 3,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 3,
    "jomon": 3,
    "mesopotamia": 3,
    "mumford": 3,
@@ -22544,7 +24930,10 @@
    "potters-wheel-undated": 3,
    "seal-undated": 3,
    "sumer": 12,
-   "transformations-of-man": 3
+   "transformations-of-man": 3,
+   "ubaid": 4,
+   "uruk": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "期方": {
    "world-history-a-new-perspective": 2,
@@ -22563,6 +24952,7 @@
   },
   "期的": {
    "ch01-fig03-bce37000": 2,
+   "city-state": 1,
    "dugout-canoe-bce9000": 2,
    "handaxe-bce1700000": 2,
    "homo-habilis": 1,
@@ -22574,6 +24964,9 @@
   },
   "期绳": {
    "ch01-fig05-bce5000": 7
+  },
+  "期苏": {
+   "uruk": 3
   },
   "期设": {
    "sumer": 1
@@ -22596,7 +24989,8 @@
   },
   "木头": {
    "adze-bce7000": 3,
-   "sickle-18000bp": 5
+   "sickle-18000bp": 5,
+   "wheeled-vehicle-bce3500": 3
   },
   "木杆": {
    "adze-bce7000": 4
@@ -22646,9 +25040,13 @@
   "未出现第二种译法": {
    "aurignacian": 2
   },
+  "未加": {
+   "uruk": 3
+  },
   "未单": {
    "arnhem-land-aboriginal-artists": 2,
-   "sumer": 2
+   "sumer": 2,
+   "uruk": 2
   },
   "未及": {
    "mumford": 2
@@ -22679,7 +25077,11 @@
    "holmgaard-bow-bce9000": 16
   },
   "未点": {
-   "arnhem-land": 2
+   "arnhem-land": 2,
+   "city-state": 3
+  },
+  "未知": {
+   "uruk": 3
   },
   "未给": {
    "arnhem-land-aboriginal-artists": 2,
@@ -22793,8 +25195,12 @@
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "chariot-undated": 3,
+   "city-state": 3,
    "clay": 5,
+   "coin-undated": 3,
    "cuneiform": 5,
+   "cylinder-seal-bce3400": 5,
    "daniel-wilson": 7,
    "dugout-canoe-bce9000": 3,
    "english-lake-district": 3,
@@ -22831,6 +25237,9 @@
    "thomsen": 5,
    "three-age-system": 3,
    "transformations-of-man": 3,
+   "ubaid": 6,
+   "uruk": 3,
+   "wheeled-vehicle-bce3500": 3,
    "world-history-a-new-perspective": 3,
    "world-history-roberts": 3
   },
@@ -22925,6 +25334,12 @@
   "本卡是石料": {
    "greenstone": 3
   },
+  "本卡是硬币型制": {
+   "coin-undated": 2
+  },
+  "本卡是社会": {
+   "city-state": 2
+  },
   "本卡是社会形态名": {
    "hunters-and-gatherers": 3
   },
@@ -22934,6 +25349,10 @@
   "本卡是考古学文化": {
    "aurignacian": 2
   },
+  "本卡是考古文化名": {
+   "ubaid": 2,
+   "uruk": 2
+  },
   "本卡是芒福德个人": {
    "mumford": 2
   },
@@ -22942,6 +25361,9 @@
   },
   "本卡是路易斯": {
    "leakey": 2
+  },
+  "本卡是轮车型制": {
+   "wheeled-vehicle-bce3500": 2
   },
   "本卡是陶轮型制": {
    "potters-wheel-undated": 2
@@ -23016,7 +25438,8 @@
    "national-museum-of-denmark": 3,
    "sumer": 2,
    "thomsen": 1,
-   "three-age-system": 3
+   "three-age-system": 3,
+   "wheeled-vehicle-bce3500": 1
   },
   "本馆": {
    "national-museum-of-denmark": 2
@@ -23096,7 +25519,8 @@
    "daniel-wilson": 2
   },
   "机器": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "uruk": 4
   },
   "机构": {
    "national-museum-of-denmark": 3,
@@ -23106,7 +25530,8 @@
    "thomsen": 2
   },
   "机械": {
-   "potters-wheel-undated": 11
+   "potters-wheel-undated": 11,
+   "uruk": 2
   },
   "杂工": {
    "homo-neanderthalensis": 2,
@@ -23163,11 +25588,13 @@
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 4,
    "clay": 13,
+   "cylinder-seal-bce3400": 1,
    "dugout-canoe-bce9000": 4,
    "english-lake-district": 5,
    "greenstone": 7,
    "jomon": 2,
-   "three-age-system": 3
+   "three-age-system": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "材料本身即器形": {
    "dugout-canoe-bce9000": 2
@@ -23232,7 +25659,9 @@
    "holmgaard-bow-bce9000": 2
   },
   "条的": {
-   "english-lake-district": 2
+   "chariot-undated": 3,
+   "english-lake-district": 2,
+   "wheeled-vehicle-bce3500": 2
   },
   "条盘": {
    "potters-wheel-undated": 3
@@ -23263,6 +25692,9 @@
    "ch01-fig03-bce37000": 2,
    "homo-sapiens": 2
   },
+  "来发": {
+   "chariot-undated": 1
+  },
   "来城": {
    "neolithic": 2
   },
@@ -23280,9 +25712,11 @@
    "english-lake-district": 2
   },
   "来的": {
+   "chariot-undated": 1,
    "cuneiform": 2,
    "homo-sapiens": 1,
-   "mousterian": 3
+   "mousterian": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "来砍": {
    "ch01-fig01-undated": 2
@@ -23347,6 +25781,9 @@
   "林植": {
    "adze-bce7000": 2
   },
+  "果之": {
+   "coin-undated": 1
+  },
   "果产": {
    "cave-painting-bce40000": 2
   },
@@ -23389,11 +25826,19 @@
   "某幅": {
    "arnhem-land": 3
   },
+  "柱体": {
+   "cylinder-seal-bce3400": 7
+  },
   "柱印": {
+   "cylinder-seal-bce3400": 18,
    "seal-undated": 3
   },
   "标准": {
-   "arnhem-land-aboriginal-artists": 2
+   "arnhem-land-aboriginal-artists": 2,
+   "coin-undated": 5
+  },
+  "标准重量": {
+   "coin-undated": 2
   },
   "标出": {
    "ch01-fig04-bce3500": 2
@@ -23429,6 +25874,12 @@
   "样以": {
    "pot-bce12000": 2,
    "tassili-rock-art-bce2500": 2
+  },
+  "样例": {
+   "cylinder-seal-bce3400": 5
+  },
+  "样例为公元前": {
+   "cylinder-seal-bce3400": 2
   },
   "样品": {
    "acheulean": 2,
@@ -23485,6 +25936,9 @@
    "world-history-a-new-perspective": 2,
    "world-history-roberts": 2
   },
+  "案管": {
+   "cylinder-seal-bce3400": 1
+  },
   "案证": {
    "seal-undated": 2
   },
@@ -23498,6 +25952,9 @@
    "mode-1-to-mode-5": 2,
    "mousterian": 2
   },
+  "档案": {
+   "cylinder-seal-bce3400": 1
+  },
   "桩在": {
    "plow-6000bp": 2
   },
@@ -23507,11 +25964,15 @@
   "梨带": {
    "acheulean": 2
   },
+  "梯人": {
+   "chariot-undated": 3
+  },
   "械装": {
    "potters-wheel-undated": 3
   },
   "械过": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "uruk": 2
   },
   "森个": {
    "thomsen": 3
@@ -23573,6 +26034,15 @@
    "thomsen": 2,
    "three-age-system": 2
   },
+  "模印": {
+   "cylinder-seal-bce3400": 3
+  },
+  "模式": {
+   "uruk": 3
+  },
+  "模或": {
+   "cylinder-seal-bce3400": 1
+  },
   "模磨": {
    "greenstone": 2
   },
@@ -23604,7 +26074,8 @@
    "handaxe-bce1700000": 2,
    "oldowan": 2,
    "potters-wheel-undated": 2,
-   "tassili-rock-art-bce2500": 5
+   "tassili-rock-art-bce2500": 5,
+   "wheeled-vehicle-bce3500": 1
   },
   "欧洲的大多数地方": {
    "handaxe-bce1700000": 2
@@ -23705,6 +26176,9 @@
   "此说属来源的推测": {
    "ch01-fig02-bce500000": 2
   },
+  "此间": {
+   "uruk": 1
+  },
   "步都": {
    "holmgaard-bow-bce9000": 2
   },
@@ -23794,10 +26268,12 @@
    "three-age-system": 2
   },
   "每个": {
+   "city-state": 3,
    "cuneiform": 3,
    "sumer": 3
   },
   "每个城邦各有神庙": {
+   "city-state": 3,
    "sumer": 1
   },
   "比亚": {
@@ -23850,13 +26326,18 @@
   "沙漠": {
    "tassili-rock-art-bce2500": 3
   },
+  "没有城邦体制": {
+   "city-state": 2
+  },
   "河与": {
+   "city-state": 1,
    "mesopotamia": 1
   },
   "河之": {
    "mesopotamia": 1
   },
   "河和": {
+   "city-state": 2,
    "mesopotamia": 3
   },
   "河床": {
@@ -23869,6 +26350,15 @@
   },
   "河附": {
    "mesopotamia": 3
+  },
+  "治时": {
+   "coin-undated": 1
+  },
+  "治模": {
+   "uruk": 3
+  },
+  "治组": {
+   "city-state": 3
   },
   "治者": {
    "seal-undated": 1
@@ -23917,6 +26407,9 @@
   "泛称": {
    "cuneiform": 2,
    "hunters-and-gatherers": 6
+  },
+  "泛贸": {
+   "ubaid": 3
   },
   "泥制": {
    "potters-wheel-undated": 2
@@ -24007,6 +26500,9 @@
   "洲东": {
    "potters-wheel-undated": 2
   },
+  "洲中": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "洲以": {
    "handaxe-bce1700000": 2
   },
@@ -24036,11 +26532,17 @@
    "ch01-fig03-bce37000": 3,
    "handaxe-bce1700000": 2
   },
+  "活与": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "活中": {
    "cave-painting-bce40000": 2
   },
   "活为": {
    "neolithic": 3
+  },
+  "活伴": {
+   "city-state": 1
   },
   "活动": {
    "mumford": 3,
@@ -24080,8 +26582,17 @@
    "ch01-fig01-undated": 2,
    "oldowan": 2
   },
+  "济与": {
+   "coin-undated": 2
+  },
+  "济价": {
+   "coin-undated": 3
+  },
   "济活": {
    "tassili-rock-art-bce2500": 4
+  },
+  "济的": {
+   "coin-undated": 2
   },
   "浑圆": {
    "acheulean": 2,
@@ -24089,7 +26600,8 @@
    "handaxe-bce1700000": 4
   },
   "浮雕": {
-   "cave-painting-bce40000": 5
+   "cave-painting-bce40000": 5,
+   "cylinder-seal-bce3400": 3
   },
   "涂在": {
    "cave-painting-bce40000": 2
@@ -24163,6 +26675,7 @@
    "arnhem-land-aboriginal-artists": 6,
    "aurignacian": 2,
    "ch01-fig05-bce5000": 2,
+   "city-state": 5,
    "clay": 5,
    "cuneiform": 2,
    "daniel-wilson": 5,
@@ -24196,6 +26709,9 @@
    "tassili-rock-art-bce2500": 2,
    "thomsen": 2,
    "transformations-of-man": 2,
+   "ubaid": 3,
+   "uruk": 2,
+   "wheeled-vehicle-bce3500": 2,
    "world-history-a-new-perspective": 4,
    "world-history-roberts": 2
   },
@@ -24238,7 +26754,8 @@
    "dugout-canoe-bce9000": 1
   },
   "源内只用": {
-   "arnhem-land-aboriginal-artists": 2
+   "arnhem-land-aboriginal-artists": 2,
+   "city-state": 2
   },
   "源内只给书名": {
    "transformations-of-man": 2
@@ -24255,6 +26772,9 @@
   },
   "源内将": {
    "mesopotamia": 1
+  },
+  "源内归入战车演变": {
+   "wheeled-vehicle-bce3500": 2
   },
   "源内把": {
    "leakey": 2
@@ -24274,8 +26794,12 @@
   "源内未单列": {
    "sumer": 2
   },
+  "源内未单列建卡": {
+   "uruk": 2
+  },
   "源内未点名": {
-   "arnhem-land": 2
+   "arnhem-land": 2,
+   "city-state": 3
   },
   "源内未给具体年份": {
    "potters-wheel-undated": 2,
@@ -24311,7 +26835,8 @@
    "cuneiform": 3,
    "holmgaard-bow-bce9000": 1,
    "sumer": 2,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 3
   },
   "溯至": {
    "cave-painting-bce40000": 2,
@@ -24323,10 +26848,14 @@
    "ch01-fig01-undated": 2,
    "oldowan": 2
   },
+  "满足": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "演变": {
    "levallois": 2,
    "mode-1-to-mode-5": 2,
-   "mousterian": 5
+   "mousterian": 5,
+   "wheeled-vehicle-bce3500": 2
   },
   "潮湿": {
    "seal-undated": 2
@@ -24380,6 +26909,7 @@
   },
   "点名": {
    "arnhem-land": 2,
+   "city-state": 3,
    "langdale-pike-axe-factory": 2
   },
   "点是": {
@@ -24478,6 +27008,9 @@
   "片转": {
    "greenstone": 2
   },
+  "版上": {
+   "cylinder-seal-bce3400": 3
+  },
   "版地": {
    "transformations-of-man": 2,
    "world-history-a-new-perspective": 2,
@@ -24530,6 +27063,9 @@
    "aurignacian": 2,
    "homo-sapiens": 3
   },
+  "牛和": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "牛的": {
    "plow-6000bp": 3
   },
@@ -24569,16 +27105,22 @@
    "pot-bce12000": 2
   },
   "物与": {
-   "cave-painting-bce40000": 3
+   "cave-painting-bce40000": 3,
+   "coin-undated": 1
   },
   "物为": {
    "aurignacian": 2,
-   "tassili-rock-art-bce2500": 2
+   "tassili-rock-art-bce2500": 2,
+   "uruk": 2
+  },
+  "物交": {
+   "coin-undated": 2
   },
   "物件": {
    "seal-undated": 3
   },
   "物分": {
+   "coin-undated": 3,
    "stone-age": 2,
    "thomsen": 4
   },
@@ -24591,6 +27133,7 @@
   },
   "物和": {
    "cave-painting-bce40000": 2,
+   "coin-undated": 2,
    "neolithic": 2
   },
   "物品": {
@@ -24598,9 +27141,13 @@
    "sumer": 2
   },
   "物型": {
+   "chariot-undated": 1,
+   "coin-undated": 1,
+   "cylinder-seal-bce3400": 1,
    "plow-6000bp": 1,
    "potters-wheel-undated": 1,
-   "seal-undated": 1
+   "seal-undated": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "物建": {
    "thomsen": 1
@@ -24614,8 +27161,15 @@
   "物得": {
    "three-age-system": 2
   },
+  "物斗": {
+   "cylinder-seal-bce3400": 3
+  },
+  "物易": {
+   "coin-undated": 2
+  },
   "物是": {
-   "aurignacian": 1
+   "aurignacian": 1,
+   "uruk": 1
   },
   "物生": {
    "english-lake-district": 2
@@ -24627,6 +27181,9 @@
    "jomon": 2,
    "pot-bce12000": 2,
    "sickle-18000bp": 1
+  },
+  "物社": {
+   "coin-undated": 2
   },
   "物种": {
    "aurignacian": 2,
@@ -24643,7 +27200,9 @@
    "plow-6000bp": 3
   },
   "物质": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2,
+   "uruk": 1
   },
   "物还": {
    "ch01-fig03-bce37000": 2
@@ -24660,6 +27219,9 @@
   "牲口": {
    "plow-6000bp": 3
   },
+  "牲畜": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "特与": {
    "homo-neanderthalensis": 2
   },
@@ -24673,6 +27235,7 @@
    "levallois": 2
   },
   "特定": {
+   "cylinder-seal-bce3400": 1,
    "seal-undated": 3
   },
   "特征": {
@@ -24705,7 +27268,8 @@
    "olduvai-gorge": 2
   },
   "犁": {
-   "plow-6000bp": 10
+   "plow-6000bp": 10,
+   "ubaid": 2
   },
   "犁具": {
    "plow-6000bp": 12
@@ -24717,7 +27281,8 @@
    "plow-6000bp": 2
   },
   "犁的": {
-   "plow-6000bp": 4
+   "plow-6000bp": 4,
+   "ubaid": 1
   },
   "犁这": {
    "plow-6000bp": 1
@@ -24806,6 +27371,12 @@
    "greenstone": 5,
    "neolithic": 2
   },
+  "王克": {
+   "coin-undated": 1
+  },
+  "王统": {
+   "coin-undated": 1
+  },
   "玛卡": {
    "ch01-fig01-undated": 15
   },
@@ -24829,7 +27400,8 @@
    "aurignacian": 2,
    "dugout-canoe-bce9000": 3,
    "homo-neanderthalensis": 3,
-   "three-age-system": 2
+   "three-age-system": 2,
+   "ubaid": 1
   },
   "现今": {
    "mesopotamia": 3
@@ -24843,6 +27415,9 @@
   },
   "现其": {
    "mumford": 2
+  },
+  "现在": {
+   "wheeled-vehicle-bce3500": 1
   },
   "现地": {
    "lascaux": 1,
@@ -24881,7 +27456,8 @@
    "ch01-fig03-bce37000": 2,
    "homo-sapiens": 2,
    "mesopotamia": 3,
-   "seal-undated": 1
+   "seal-undated": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "现第": {
    "aurignacian": 2,
@@ -24915,10 +27491,14 @@
    "ch01-fig02-bce500000": 2
   },
   "理的": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "uruk": 3
   },
   "理程": {
    "levallois": 2
+  },
+  "理者": {
+   "cylinder-seal-bce3400": 1
   },
   "理解": {
    "thomsen": 2,
@@ -24963,6 +27543,12 @@
   "瓦是": {
    "levallois": 2
   },
+  "瓶盖": {
+   "cylinder-seal-bce3400": 3
+  },
+  "瓷装": {
+   "uruk": 3
+  },
   "生产": {
    "ch01-fig04-bce3500": 3,
    "english-lake-district": 7,
@@ -24999,14 +27585,20 @@
   },
   "生活": {
    "cave-painting-bce40000": 5,
+   "city-state": 1,
    "hunters-and-gatherers": 9,
    "mesopotamia": 3,
    "mumford": 7,
    "neolithic": 5,
-   "transformations-of-man": 5
+   "transformations-of-man": 5,
+   "wheeled-vehicle-bce3500": 3
+  },
+  "生相": {
+   "cylinder-seal-bce3400": 3
   },
   "生能": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "uruk": 2
   },
   "生计": {
    "hunters-and-gatherers": 3
@@ -25018,9 +27610,14 @@
    "cave-painting-bce40000": 2,
    "ch01-fig04-bce3500": 2
   },
+  "用二": {
+   "chariot-undated": 2
+  },
   "用于": {
    "ch01-fig02-bce500000": 2,
    "ch01-fig05-bce5000": 2,
+   "chariot-undated": 1,
+   "coin-undated": 2,
    "cuneiform": 6,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
@@ -25029,7 +27626,8 @@
    "seal-undated": 1,
    "sumer": 2,
    "tassili-rock-art-bce2500": 2,
-   "three-age-system": 1
+   "three-age-system": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "用于把不同地区": {
    "three-age-system": 1
@@ -25038,6 +27636,7 @@
    "seal-undated": 1
   },
   "用以": {
+   "city-state": 2,
    "sumer": 2
   },
   "用作": {
@@ -25057,7 +27656,8 @@
    "mousterian": 2
   },
   "用变": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "uruk": 3
   },
   "用处": {
    "ch01-fig03-bce37000": 2,
@@ -25072,12 +27672,18 @@
   "用工": {
    "oldowan": 2
   },
+  "用战": {
+   "chariot-undated": 1
+  },
   "用打": {
    "ch01-fig04-bce3500": 2,
    "greenstone": 4
   },
   "用时": {
    "sickle-18000bp": 3
+  },
+  "用普": {
+   "coin-undated": 2
   },
   "用木": {
    "adze-bce7000": 2
@@ -25118,6 +27724,9 @@
   "用石": {
    "oldowan": 1
   },
+  "用硬": {
+   "cylinder-seal-bce3400": 1
+  },
   "用粗": {
    "ch01-fig03-bce37000": 2
   },
@@ -25144,6 +27753,9 @@
    "ch01-fig05-bce5000": 1,
    "pot-bce12000": 1
   },
+  "用车": {
+   "chariot-undated": 1
+  },
   "用途": {
    "adze-bce7000": 3,
    "ch01-fig02-bce500000": 4,
@@ -25153,7 +27765,8 @@
    "handaxe-bce1700000": 5,
    "jomon": 2,
    "pot-bce12000": 5,
-   "sumer": 2
+   "sumer": 2,
+   "uruk": 3
   },
   "用途为推测": {
    "ch01-fig02-bce500000": 2,
@@ -25161,6 +27774,9 @@
   },
   "用途以做饭为主": {
    "ch01-fig05-bce5000": 1
+  },
+  "用途未知": {
+   "uruk": 2
   },
   "用途清单从清地": {
    "adze-bce7000": 2
@@ -25172,7 +27788,8 @@
    "handaxe-bce1700000": 2
   },
   "用陶": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "ubaid": 3
   },
   "用需": {
    "ch01-fig02-bce500000": 2,
@@ -25200,14 +27817,19 @@
   "由勒": {
    "homo-neanderthalensis": 2
   },
+  "由吕": {
+   "coin-undated": 2
+  },
   "由城": {
    "seal-undated": 2
   },
   "由大": {
+   "city-state": 3,
    "holmgaard-bow-bce9000": 2,
    "sumer": 3
   },
   "由大约": {
+   "city-state": 1,
    "sumer": 3
   },
   "由套": {
@@ -25225,6 +27847,9 @@
   "由智": {
    "acheulean": 2,
    "handaxe-bce1700000": 2
+  },
+  "由木": {
+   "wheeled-vehicle-bce3500": 3
   },
   "由此": {
    "olduvai-gorge": 4
@@ -25247,8 +27872,14 @@
   "由空心树干制成": {
    "dugout-canoe-bce9000": 2
   },
+  "由苏": {
+   "chariot-undated": 2
+  },
   "由路": {
    "ch01-fig01-undated": 2
+  },
+  "由轮": {
+   "chariot-undated": 1
   },
   "由迁": {
    "aurignacian": 3
@@ -25353,11 +27984,17 @@
   "界各": {
    "homo-sapiens": 3
   },
+  "界地": {
+   "city-state": 3
+  },
   "界定": {
    "arnhem-land-aboriginal-artists": 3,
    "hunters-and-gatherers": 2,
    "mesolithic": 2,
    "transformations-of-man": 2
+  },
+  "界限": {
+   "coin-undated": 2
   },
   "留下": {
    "arnhem-land-aboriginal-artists": 1,
@@ -25394,6 +28031,7 @@
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 1,
+   "coin-undated": 2,
    "english-lake-district": 1,
    "homo-neanderthalensis": 4,
    "langdale-pike-axe-factory": 1,
@@ -25424,7 +28062,11 @@
   },
   "的两": {
    "ch01-fig01-undated": 2,
+   "chariot-undated": 3,
    "handaxe-bce1700000": 3
+  },
+  "的个": {
+   "cylinder-seal-bce3400": 3
   },
   "的中": {
    "langdale-pike-axe-factory": 2,
@@ -25433,13 +28075,23 @@
   },
   "的主": {
    "adze-bce7000": 2,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 3
+  },
+  "的主要区别所在": {
+   "uruk": 2
+  },
+  "的乌": {
+   "uruk": 1
   },
   "的书": {
    "mumford": 2
   },
   "的争": {
    "three-age-system": 2
+  },
+  "的二": {
+   "chariot-undated": 1
   },
   "的五": {
    "aurignacian": 2,
@@ -25451,11 +28103,14 @@
   },
   "的人": {
    "clay": 2,
+   "cylinder-seal-bce3400": 1,
    "homo-habilis": 1,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
    "thomsen": 2,
-   "three-age-system": 2
+   "three-age-system": 2,
+   "ubaid": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "的代": {
    "ch01-fig02-bce500000": 1,
@@ -25484,6 +28139,7 @@
    "tassili-rock-art-bce2500": 1
   },
   "的保": {
+   "city-state": 3,
    "sumer": 2
   },
   "的先": {
@@ -25513,6 +28169,9 @@
    "mumford": 2,
    "thomsen": 2
   },
+  "的军": {
+   "chariot-undated": 1
+  },
   "的农": {
    "plow-6000bp": 1
   },
@@ -25534,7 +28193,8 @@
    "ch01-fig04-bce3500": 2,
    "greenstone": 1,
    "pot-bce12000": 2,
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 3
   },
   "的功": {
    "seal-undated": 2
@@ -25559,6 +28219,9 @@
   },
   "的博": {
    "national-museum-of-denmark": 1
+  },
+  "的印": {
+   "cylinder-seal-bce3400": 1
   },
   "的原": {
    "acheulean": 2,
@@ -25609,6 +28272,12 @@
   "的后继与抽象化": {
    "cuneiform": 2
   },
+  "的吕": {
+   "coin-undated": 2
+  },
+  "的吕底亚金币单件": {
+   "coin-undated": 1
+  },
   "的命": {
    "leakey": 2,
    "olduvai-gorge": 2
@@ -25651,6 +28320,10 @@
    "pot-bce12000": 3,
    "sickle-18000bp": 3
   },
+  "的城": {
+   "city-state": 3,
+   "uruk": 4
+  },
   "的基": {
    "ch01-fig05-bce5000": 4,
    "clay": 2,
@@ -25666,6 +28339,7 @@
    "sickle-18000bp": 2
   },
   "的外": {
+   "coin-undated": 3,
    "cuneiform": 2
   },
   "的大": {
@@ -25683,7 +28357,11 @@
    "ch01-fig03-bce37000": 2,
    "homo-habilis": 2,
    "leakey": 3,
-   "oldowan": 3
+   "oldowan": 3,
+   "ubaid": 1
+  },
+  "的孔": {
+   "wheeled-vehicle-bce3500": 3
   },
   "的字": {
    "cuneiform": 2
@@ -25727,7 +28405,8 @@
    "mode-1-to-mode-5": 2,
    "oldowan": 2,
    "olduvai-gorge": 8,
-   "three-age-system": 2
+   "three-age-system": 2,
+   "ubaid": 2
   },
   "的年": {
    "ch01-fig03-bce37000": 2,
@@ -25757,6 +28436,7 @@
   },
   "的形": {
    "clay": 2,
+   "cylinder-seal-bce3400": 1,
    "handaxe-bce1700000": 2
   },
   "的性": {
@@ -25820,7 +28500,8 @@
   "的文": {
    "cuneiform": 5,
    "hunters-and-gatherers": 2,
-   "mesopotamia": 2
+   "mesopotamia": 2,
+   "uruk": 1
   },
   "的斧": {
    "adze-bce7000": 3,
@@ -25839,7 +28520,8 @@
    "jomon": 3,
    "seal-undated": 6,
    "sickle-18000bp": 2,
-   "sumer": 7
+   "sumer": 7,
+   "ubaid": 1
   },
   "的时": {
    "mesolithic": 2,
@@ -25866,6 +28548,9 @@
    "plow-6000bp": 3,
    "sickle-18000bp": 5
   },
+  "的未": {
+   "uruk": 1
+  },
   "的材": {
    "clay": 1
   },
@@ -25873,6 +28558,7 @@
    "aurignacian": 2
   },
   "的标": {
+   "coin-undated": 1,
    "levallois": 2,
    "seal-undated": 1
   },
@@ -25903,7 +28589,8 @@
    "transformations-of-man": 3
   },
   "的浮": {
-   "cave-painting-bce40000": 3
+   "cave-painting-bce40000": 3,
+   "cylinder-seal-bce3400": 1
   },
   "的游": {
    "hunters-and-gatherers": 6,
@@ -25912,6 +28599,9 @@
   "的物": {
    "homo-sapiens": 1,
    "sumer": 2
+  },
+  "的牲": {
+   "wheeled-vehicle-bce3500": 1
   },
   "的特": {
    "levallois": 2,
@@ -25931,6 +28621,9 @@
    "clay": 1,
    "mode-1-to-mode-5": 1,
    "transformations-of-man": 2
+  },
+  "的界": {
+   "coin-undated": 2
   },
   "的目": {
    "ch01-fig01-undated": 2,
@@ -25968,6 +28661,7 @@
   },
   "的硬": {
    "ch01-fig04-bce3500": 5,
+   "coin-undated": 6,
    "langdale-pike-axe-factory": 2
   },
   "的碎": {
@@ -25979,22 +28673,37 @@
   "的神": {
    "sumer": 2
   },
+  "的种": {
+   "chariot-undated": 1
+  },
   "的穴": {
    "levallois": 1
   },
   "的竖": {
    "plow-6000bp": 3
   },
+  "的符": {
+   "coin-undated": 3
+  },
   "的第": {
    "mesolithic": 2,
    "paleolithic": 5,
    "stone-age": 1
   },
+  "的类": {
+   "cylinder-seal-bce3400": 3
+  },
   "的系": {
    "three-age-system": 2
   },
+  "的组": {
+   "city-state": 3
+  },
   "的经": {
    "tassili-rock-art-bce2500": 2
+  },
+  "的结": {
+   "coin-undated": 1
   },
   "的绘": {
    "tassili-rock-art-bce2500": 2
@@ -26039,6 +28748,9 @@
   "的考": {
    "aurignacian": 3
   },
+  "的聚": {
+   "city-state": 1
+  },
   "的自": {
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
@@ -26048,6 +28760,7 @@
    "dugout-canoe-bce9000": 1
   },
   "的苏": {
+   "city-state": 1,
    "mesopotamia": 2
   },
   "的英": {
@@ -26079,6 +28792,7 @@
    "mode-1-to-mode-5": 1
   },
   "的象": {
+   "coin-undated": 3,
    "cuneiform": 3
   },
   "的起": {
@@ -26091,7 +28805,9 @@
    "transformations-of-man": 2
   },
   "的轮": {
-   "potters-wheel-undated": 1
+   "chariot-undated": 3,
+   "potters-wheel-undated": 1,
+   "wheeled-vehicle-bce3500": 6
   },
   "的造": {
    "lascaux": 2
@@ -26151,6 +28867,9 @@
    "dugout-canoe-bce9000": 7,
    "holmgaard-bow-bce9000": 11
   },
+  "皮革": {
+   "ubaid": 6
+  },
   "皿获": {
    "clay": 2
   },
@@ -26162,6 +28881,9 @@
   },
   "盖子": {
    "seal-undated": 3
+  },
+  "盖或": {
+   "cylinder-seal-bce3400": 3
   },
   "盘筑": {
    "potters-wheel-undated": 3
@@ -26176,6 +28898,7 @@
   "目的": {
    "ch01-fig01-undated": 2,
    "ch01-fig02-bce500000": 2,
+   "chariot-undated": 1,
    "handaxe-bce1700000": 5,
    "thomsen": 1,
    "three-age-system": 2
@@ -26244,12 +28967,14 @@
    "homo-habilis": 2
   },
   "相区": {
-   "mode-1-to-mode-5": 2
+   "mode-1-to-mode-5": 2,
+   "uruk": 2
   },
   "相区分": {
    "mode-1-to-mode-5": 2
   },
   "相同": {
+   "cylinder-seal-bce3400": 3,
    "mesolithic": 2,
    "paleolithic": 2
   },
@@ -26297,6 +29022,12 @@
   "眠的": {
    "acheulean": 1
   },
+  "着人": {
+   "cylinder-seal-bce3400": 1
+  },
+  "着各": {
+   "city-state": 1
+  },
   "着我": {
    "pot-bce12000": 2
   },
@@ -26330,6 +29061,9 @@
   },
   "石为": {
    "oldowan": 1
+  },
+  "石之": {
+   "chariot-undated": 6
   },
   "石以": {
    "ch01-fig01-undated": 2,
@@ -26581,6 +29315,15 @@
   "础木": {
    "holmgaard-bow-bce9000": 2
   },
+  "硬岩": {
+   "cylinder-seal-bce3400": 5
+  },
+  "硬币": {
+   "coin-undated": 30
+  },
+  "硬币是价值的象征": {
+   "coin-undated": 1
+  },
   "硬石": {
    "ch01-fig04-bce3500": 10,
    "english-lake-district": 8,
@@ -26600,7 +29343,8 @@
    "pot-bce12000": 2
   },
   "确立": {
-   "seal-undated": 3
+   "seal-undated": 3,
+   "uruk": 3
   },
   "确立财产所有权": {
    "seal-undated": 3
@@ -26608,6 +29352,9 @@
   "碎片": {
    "ch01-fig01-undated": 2,
    "levallois": 2
+  },
+  "碗这": {
+   "uruk": 1
   },
   "磨与": {
    "adze-bce7000": 2,
@@ -26691,6 +29438,8 @@
    "arnhem-land": 2
   },
   "社会": {
+   "city-state": 6,
+   "coin-undated": 2,
    "homo-neanderthalensis": 2,
    "hunters-and-gatherers": 16,
    "mesolithic": 2,
@@ -26700,13 +29449,18 @@
    "seal-undated": 1,
    "sickle-18000bp": 4,
    "stone-age": 2,
-   "transformations-of-man": 4
+   "transformations-of-man": 4,
+   "ubaid": 3,
+   "uruk": 1
   },
   "社会形态": {
    "hunters-and-gatherers": 3
   },
   "社会的出现一致": {
    "stone-age": 2
+  },
+  "社会组织": {
+   "city-state": 3
   },
   "社群": {
    "adze-bce7000": 5,
@@ -26719,12 +29473,16 @@
    "three-age-system": 2
   },
   "神庙": {
+   "city-state": 3,
+   "cylinder-seal-bce3400": 1,
    "sumer": 3
   },
   "祭司": {
+   "city-state": 3,
    "sumer": 2
   },
   "祭司和国王": {
+   "city-state": 3,
    "sumer": 2
   },
   "福德": {
@@ -26740,6 +29498,9 @@
   },
   "私人": {
    "cuneiform": 2
+  },
+  "秉承": {
+   "coin-undated": 3
   },
   "种": {
    "homo-habilis": 2
@@ -26780,6 +29541,9 @@
   "种工": {
    "oldowan": 2
   },
+  "种建": {
+   "city-state": 1
+  },
   "种形": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 3
@@ -26787,6 +29551,9 @@
   "种技": {
    "levallois": 2,
    "mode-1-to-mode-5": 2
+  },
+  "种族": {
+   "chariot-undated": 1
   },
   "种物": {
    "ch01-fig05-bce5000": 2,
@@ -26797,6 +29564,9 @@
   "种用": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "种种": {
+   "city-state": 1
   },
   "种系": {
    "mousterian": 2
@@ -26833,6 +29603,9 @@
   "科物": {
    "homo-habilis": 1
   },
+  "积累": {
+   "coin-undated": 3
+  },
   "称两": {
    "acheulean": 2,
    "ch01-fig02-bce500000": 2,
@@ -26852,7 +29625,8 @@
    "hunters-and-gatherers": 1,
    "levallois": 1,
    "plow-6000bp": 1,
-   "sumer": 1
+   "sumer": 1,
+   "ubaid": 1
   },
   "称加": {
    "ch01-fig01-undated": 2,
@@ -26904,9 +29678,15 @@
    "plow-6000bp": 2,
    "potters-wheel-undated": 2
   },
+  "程产": {
+   "uruk": 2
+  },
   "程度": {
    "cave-painting-bce40000": 2,
    "levallois": 2
+  },
+  "稳定": {
+   "ubaid": 3
   },
   "穴以": {
    "lascaux": 1
@@ -26965,6 +29745,9 @@
    "lascaux": 3,
    "neolithic": 2
   },
+  "穿过": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "窑烤": {
    "cuneiform": 2
   },
@@ -26982,6 +29765,9 @@
   },
   "立一": {
    "thomsen": 3
+  },
+  "立了": {
+   "uruk": 1
   },
   "立人": {
    "homo-habilis": 1,
@@ -27019,6 +29805,12 @@
    "clay": 2,
    "jomon": 2
   },
+  "立聚": {
+   "ubaid": 3
+  },
+  "立苏": {
+   "uruk": 2
+  },
   "立财": {
    "seal-undated": 3
   },
@@ -27041,10 +29833,17 @@
    "national-museum-of-denmark": 1
   },
   "章型": {
+   "cylinder-seal-bce3400": 2,
    "seal-undated": 2
   },
   "章对": {
    "transformations-of-man": 2
+  },
+  "章属": {
+   "cylinder-seal-bce3400": 1
+  },
+  "章所": {
+   "coin-undated": 1
   },
   "章把": {
    "world-history-a-new-perspective": 1,
@@ -27066,6 +29865,7 @@
    "hunters-and-gatherers": 2
   },
   "章的": {
+   "coin-undated": 3,
    "olduvai-gorge": 2
   },
   "章程": {
@@ -27086,6 +29886,7 @@
   },
   "章这": {
    "cuneiform": 2,
+   "cylinder-seal-bce3400": 1,
    "seal-undated": 1
   },
   "端与": {
@@ -27093,6 +29894,9 @@
   },
   "端对": {
    "acheulean": 2
+  },
+  "端弯": {
+   "chariot-undated": 3
   },
   "端的": {
    "langdale-pike-axe-factory": 2
@@ -27107,6 +29911,12 @@
   },
   "笔在": {
    "cuneiform": 3
+  },
+  "符号": {
+   "coin-undated": 8
+  },
+  "符号系统": {
+   "coin-undated": 3
   },
   "第一": {
    "dugout-canoe-bce9000": 11,
@@ -27146,7 +29956,8 @@
    "sumer": 2
   },
   "等单": {
-   "sumer": 1
+   "sumer": 1,
+   "ubaid": 1
   },
   "等另": {
    "mesopotamia": 1,
@@ -27169,11 +29980,18 @@
   "等继": {
    "seal-undated": 2
   },
+  "等行": {
+   "ubaid": 3
+  },
   "筑信": {
    "national-museum-of-denmark": 2
   },
   "筑制": {
    "potters-wheel-undated": 1
+  },
+  "筑规": {
+   "city-state": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "筑陶": {
    "potters-wheel-undated": 2
@@ -27187,8 +30005,14 @@
   "签署文件": {
    "seal-undated": 2
   },
+  "简化": {
+   "uruk": 3
+  },
   "算人": {
    "arnhem-land-aboriginal-artists": 2
+  },
+  "管理": {
+   "cylinder-seal-bce3400": 1
   },
   "箭": {
    "holmgaard-bow-bce9000": 2
@@ -27216,8 +30040,12 @@
    "holmgaard-bow-bce9000": 2
   },
   "米亚": {
+   "city-state": 3,
    "mesopotamia": 12,
-   "sumer": 14
+   "sumer": 14,
+   "ubaid": 7,
+   "uruk": 5,
+   "wheeled-vehicle-bce3500": 1
   },
   "米拉": {
    "lascaux": 5,
@@ -27226,6 +30054,12 @@
   "米森": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "类与": {
+   "cylinder-seal-bce3400": 3
+  },
+  "类似": {
+   "cylinder-seal-bce3400": 3
   },
   "类体": {
    "thomsen": 1
@@ -27326,6 +30160,9 @@
    "hunters-and-gatherers": 4,
    "neolithic": 2
   },
+  "精于": {
+   "ubaid": 2
+  },
   "精制": {
    "aurignacian": 7,
    "ch01-fig03-bce37000": 7,
@@ -27382,6 +30219,7 @@
    "three-age-system": 2
   },
   "系统": {
+   "coin-undated": 8,
    "cuneiform": 10,
    "daniel-wilson": 3,
    "levallois": 3,
@@ -27401,8 +30239,15 @@
    "three-age-system": 2
   },
   "索不": {
+   "city-state": 3,
    "mesopotamia": 12,
-   "sumer": 14
+   "sumer": 14,
+   "ubaid": 7,
+   "uruk": 5,
+   "wheeled-vehicle-bce3500": 1
+  },
+  "索和": {
+   "wheeled-vehicle-bce3500": 1
   },
   "紧发": {
    "potters-wheel-undated": 3
@@ -27411,21 +30256,32 @@
    "clay": 2,
    "mesolithic": 2
   },
+  "累财": {
+   "coin-undated": 3
+  },
   "繁盛": {
    "oldowan": 2
   },
   "约": {
    "acheulean": 4
   },
+  "约从": {
+   "uruk": 3
+  },
+  "约从公元前": {
+   "uruk": 3
+  },
   "约公": {
    "cave-painting-bce40000": 5,
    "ch01-fig02-bce500000": 2,
    "ch01-fig05-bce5000": 3,
+   "cylinder-seal-bce3400": 3,
    "dugout-canoe-bce9000": 2,
    "holmgaard-bow-bce9000": 3,
    "jomon": 2,
    "lascaux": 3,
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "ubaid": 3
   },
   "约公元前": {
    "cave-painting-bce40000": 3,
@@ -27469,6 +30325,9 @@
    "thomsen": 3,
    "three-age-system": 3
   },
+  "纪安": {
+   "coin-undated": 1
+  },
   "纪未": {
    "clay": 2,
    "pot-bce12000": 1
@@ -27476,6 +30335,9 @@
   "纪没": {
    "ch01-fig05-bce5000": 2,
    "pot-bce12000": 2
+  },
+  "纪由": {
+   "coin-undated": 2
   },
   "纳与": {
    "homo-sapiens": 1
@@ -27497,6 +30359,9 @@
   "纳度": {
    "seal-undated": 1
   },
+  "纳托": {
+   "coin-undated": 1
+  },
   "纳文": {
    "aurignacian": 6,
    "ch01-fig03-bce37000": 5,
@@ -27512,6 +30377,9 @@
   "纹路": {
    "adze-bce7000": 3
   },
+  "纺织": {
+   "ubaid": 5
+  },
   "线从": {
    "greenstone": 2
   },
@@ -27522,6 +30390,7 @@
    "mesolithic": 2
   },
   "组成": {
+   "city-state": 3,
    "hunters-and-gatherers": 8,
    "mumford": 2,
    "plow-6000bp": 3,
@@ -27540,6 +30409,7 @@
   "组织": {
    "arnhem-land-aboriginal-artists": 2,
    "cave-painting-bce40000": 2,
+   "city-state": 9,
    "hunters-and-gatherers": 2,
    "langdale-pike-axe-factory": 2,
    "mumford": 7,
@@ -27565,6 +30435,9 @@
   "织名": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "织形": {
+   "city-state": 6
+  },
   "织成": {
    "cave-painting-bce40000": 2
   },
@@ -27574,6 +30447,9 @@
   "织方": {
    "mumford": 2,
    "transformations-of-man": 2
+  },
+  "终成": {
+   "coin-undated": 2
   },
   "终直": {
    "clay": 2
@@ -27587,6 +30463,7 @@
    "handaxe-bce1700000": 5
   },
   "经济": {
+   "coin-undated": 7,
    "tassili-rock-art-bce2500": 4
   },
   "经石": {
@@ -27611,7 +30488,8 @@
    "sickle-18000bp": 2
   },
   "结果": {
-   "cave-painting-bce40000": 2
+   "cave-painting-bce40000": 2,
+   "coin-undated": 1
   },
   "结的": {
    "stone-age": 2
@@ -27718,12 +30596,16 @@
    "national-museum-of-denmark": 3,
    "three-age-system": 2
   },
+  "统在": {
+   "coin-undated": 2
+  },
   "统总": {
    "stone-age": 3,
    "thomsen": 3,
    "three-age-system": 3
   },
   "统治": {
+   "coin-undated": 1,
    "seal-undated": 1
   },
   "统的": {
@@ -27742,12 +30624,18 @@
   "继的": {
    "three-age-system": 2
   },
+  "续到": {
+   "ubaid": 3
+  },
   "续数": {
    "mesolithic": 2,
    "paleolithic": 2
   },
   "续时": {
    "stone-age": 2
+  },
+  "续至": {
+   "uruk": 3
   },
   "续阿": {
    "olduvai-gorge": 2
@@ -27832,8 +30720,17 @@
   "缘切": {
    "ch01-fig01-undated": 2
   },
+  "缘呈": {
+   "uruk": 1
+  },
+  "缘未": {
+   "uruk": 2
+  },
   "缘用": {
    "oldowan": 2
+  },
+  "缘碗": {
+   "uruk": 3
   },
   "缩减": {
    "cuneiform": 3
@@ -27882,6 +30779,9 @@
    "clay": 1,
    "pot-bce12000": 1
   },
+  "网络": {
+   "ubaid": 3
+  },
   "罗伯": {
    "world-history-a-new-perspective": 3,
    "world-history-roberts": 2
@@ -27890,6 +30790,7 @@
    "world-history-roberts": 1
   },
   "罗马": {
+   "coin-undated": 2,
    "jomon": 2
   },
   "罗马字": {
@@ -27901,23 +30802,39 @@
   "置学": {
    "cave-painting-bce40000": 2
   },
+  "署了": {
+   "chariot-undated": 1
+  },
   "署文": {
    "seal-undated": 3
   },
   "美尔": {
+   "chariot-undated": 3,
+   "city-state": 9,
+   "coin-undated": 4,
    "cuneiform": 9,
+   "cylinder-seal-bce3400": 4,
    "mesopotamia": 7,
    "plow-6000bp": 5,
    "seal-undated": 6,
-   "sumer": 29
+   "sumer": 29,
+   "ubaid": 1,
+   "uruk": 8
   },
   "美索": {
+   "city-state": 3,
    "mesopotamia": 12,
-   "sumer": 14
+   "sumer": 14,
+   "ubaid": 7,
+   "uruk": 5,
+   "wheeled-vehicle-bce3500": 1
   },
   "美索不达米亚": {
+   "city-state": 3,
    "mesopotamia": 10,
-   "sumer": 5
+   "sumer": 5,
+   "ubaid": 3,
+   "uruk": 3
   },
   "美索不达米亚南部": {
    "mesopotamia": 2
@@ -27930,7 +30847,8 @@
    "homo-neanderthalensis": 2,
    "hunters-and-gatherers": 14,
    "neolithic": 3,
-   "sumer": 4
+   "sumer": 4,
+   "ubaid": 3
   },
   "群或": {
    "hunters-and-gatherers": 2
@@ -27974,7 +30892,9 @@
    "olduvai-gorge": 4,
    "stone-age": 1,
    "thomsen": 9,
-   "three-age-system": 4
+   "three-age-system": 4,
+   "ubaid": 3,
+   "uruk": 3
   },
   "考古学": {
    "daniel-wilson": 2,
@@ -28003,6 +30923,10 @@
   },
   "考古学编号为": {
    "acheulean": 1
+  },
+  "考古文化": {
+   "ubaid": 1,
+   "uruk": 1
   },
   "考箭": {
    "cuneiform": 3
@@ -28070,6 +30994,12 @@
   "者更": {
    "cave-painting-bce40000": 2
   },
+  "者物": {
+   "ubaid": 2
+  },
+  "者用": {
+   "cylinder-seal-bce3400": 1
+  },
   "者的": {
    "hunters-and-gatherers": 2,
    "leakey": 2,
@@ -28120,6 +31050,9 @@
   "而尚": {
    "hunters-and-gatherers": 3
   },
+  "而形": {
+   "city-state": 3
+  },
   "而成": {
    "holmgaard-bow-bce9000": 2,
    "levallois": 2
@@ -28129,6 +31062,7 @@
    "pot-bce12000": 2
   },
   "而来": {
+   "chariot-undated": 1,
    "homo-sapiens": 1,
    "levallois": 2,
    "mode-1-to-mode-5": 2,
@@ -28189,6 +31123,12 @@
   "联系": {
    "three-age-system": 2
   },
+  "聚合": {
+   "city-state": 3
+  },
+  "聚居": {
+   "ubaid": 3
+  },
   "聚落": {
    "adze-bce7000": 2
   },
@@ -28229,7 +31169,8 @@
    "pot-bce12000": 2
   },
   "能发": {
-   "plow-6000bp": 1
+   "plow-6000bp": 1,
+   "ubaid": 3
   },
   "能完": {
    "holmgaard-bow-bce9000": 2
@@ -28247,7 +31188,8 @@
   "能是": {
    "plow-6000bp": 3,
    "pot-bce12000": 2,
-   "potters-wheel-undated": 4
+   "potters-wheel-undated": 4,
+   "ubaid": 3
   },
   "能最": {
    "potters-wheel-undated": 1
@@ -28269,13 +31211,17 @@
    "plow-6000bp": 3
   },
   "能量": {
-   "potters-wheel-undated": 2
+   "potters-wheel-undated": 2,
+   "uruk": 2
   },
   "能预": {
    "handaxe-bce1700000": 2
   },
   "脚慢": {
    "potters-wheel-undated": 3
+  },
+  "腊和": {
+   "coin-undated": 2
   },
   "自中": {
    "adze-bce7000": 5,
@@ -28336,9 +31282,11 @@
    "acheulean": 2
   },
   "至今": {
-   "olduvai-gorge": 1
+   "olduvai-gorge": 1,
+   "uruk": 1
   },
   "至公": {
+   "coin-undated": 3,
    "greenstone": 2,
    "jomon": 3,
    "langdale-pike-axe-factory": 3,
@@ -28346,7 +31294,8 @@
    "mesolithic": 3,
    "neolithic": 3,
    "paleolithic": 2,
-   "stone-age": 2
+   "stone-age": 2,
+   "uruk": 3
   },
   "至公元前": {
    "greenstone": 2,
@@ -28373,6 +31322,9 @@
   },
   "致与": {
    "stone-age": 2
+  },
+  "致的": {
+   "coin-undated": 1
   },
   "舍利": {
    "acheulean": 29,
@@ -28468,14 +31420,21 @@
    "daniel-wilson": 2
   },
   "苏美": {
+   "chariot-undated": 3,
+   "city-state": 9,
+   "coin-undated": 4,
    "cuneiform": 9,
+   "cylinder-seal-bce3400": 4,
    "mesopotamia": 7,
    "plow-6000bp": 5,
    "seal-undated": 6,
-   "sumer": 29
+   "sumer": 29,
+   "ubaid": 1,
+   "uruk": 8
   },
   "苏美尔": {
    "cuneiform": 5,
+   "cylinder-seal-bce3400": 3,
    "mesopotamia": 3,
    "seal-undated": 3,
    "sumer": 12
@@ -28487,7 +31446,11 @@
    "sumer": 2
   },
   "苏美尔文明": {
-   "sumer": 6
+   "sumer": 6,
+   "uruk": 2
+  },
+  "苏美尔文明由大约": {
+   "city-state": 2
   },
   "若干": {
    "ch01-fig02-bce500000": 2,
@@ -28518,6 +31481,7 @@
    "english-lake-district": 1
   },
   "英文": {
+   "city-state": 2,
    "hunters-and-gatherers": 4,
    "mesolithic": 4,
    "mumford": 2,
@@ -28551,6 +31515,7 @@
    "world-history-roberts": 3
   },
   "范围": {
+   "coin-undated": 3,
    "langdale-pike-axe-factory": 1,
    "national-museum-of-denmark": 1,
    "world-history-a-new-perspective": 2,
@@ -28601,6 +31566,9 @@
   "获得": {
    "clay": 2,
    "lascaux": 2
+  },
+  "萨斯": {
+   "coin-undated": 1
   },
   "落建": {
    "adze-bce7000": 2
@@ -28661,6 +31629,9 @@
   "行": {
    "mumford": 2
   },
+  "行业": {
+   "ubaid": 3
+  },
   "行分": {
    "three-age-system": 2
   },
@@ -28682,6 +31653,7 @@
    "ch01-fig02-bce500000": 2
   },
   "行英": {
+   "city-state": 2,
    "hunters-and-gatherers": 2,
    "mesolithic": 2,
    "neolithic": 2,
@@ -28770,7 +31742,8 @@
    "cave-painting-bce40000": 2
   },
   "被大": {
-   "greenstone": 2
+   "greenstone": 2,
+   "uruk": 2
   },
   "被广": {
    "pot-bce12000": 2
@@ -28821,7 +31794,8 @@
    "greenstone": 2
   },
   "裁定": {
-   "cuneiform": 2
+   "cuneiform": 2,
+   "ubaid": 3
   },
   "裂处": {
    "ch01-fig01-undated": 2
@@ -28831,6 +31805,9 @@
   },
   "装上木制斧杆": {
    "adze-bce7000": 2
+  },
+  "装备": {
+   "chariot-undated": 3
   },
   "装柄": {
    "adze-bce7000": 2,
@@ -28851,7 +31828,8 @@
   "装饰": {
    "ch01-fig05-bce5000": 3,
    "jomon": 3,
-   "pot-bce12000": 11
+   "pot-bce12000": 11,
+   "uruk": 3
   },
   "西南": {
    "aurignacian": 3,
@@ -28864,11 +31842,15 @@
    "cave-painting-bce40000": 3,
    "lascaux": 1
   },
+  "西部": {
+   "coin-undated": 1
+  },
   "要关": {
    "cuneiform": 2
   },
   "要区": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "uruk": 3
   },
   "要原": {
    "three-age-system": 2
@@ -28908,6 +31890,9 @@
   "见其": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "见样": {
+   "cylinder-seal-bce3400": 1
+  },
   "见的": {
    "ch01-fig02-bce500000": 1
   },
@@ -28926,6 +31911,10 @@
   "观点": {
    "world-history-a-new-perspective": 14,
    "world-history-roberts": 3
+  },
+  "规划": {
+   "city-state": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "规模": {
    "greenstone": 2
@@ -28998,6 +31987,7 @@
    "pot-bce12000": 2
   },
   "计的": {
+   "cylinder-seal-bce3400": 1,
    "lascaux": 2,
    "sumer": 1
   },
@@ -29073,11 +32063,15 @@
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 4
   },
+  "设纺": {
+   "ubaid": 1
+  },
   "设计": {
    "arnhem-land": 2,
    "ch01-fig02-bce500000": 2,
    "ch01-fig05-bce5000": 2,
    "clay": 1,
+   "cylinder-seal-bce3400": 3,
    "handaxe-bce1700000": 2,
    "holmgaard-bow-bce9000": 5,
    "jomon": 2,
@@ -29087,6 +32081,7 @@
    "sumer": 1
   },
   "证明": {
+   "cylinder-seal-bce3400": 3,
    "seal-undated": 6
   },
   "证明文件的真实性": {
@@ -29265,6 +32260,9 @@
   "调和": {
    "daniel-wilson": 2
   },
+  "谓城": {
+   "city-state": 1
+  },
   "谷作": {
    "oldowan": 2
   },
@@ -29297,6 +32295,7 @@
   },
   "象征": {
    "ch01-fig02-bce500000": 2,
+   "coin-undated": 3,
    "handaxe-bce1700000": 5,
    "seal-undated": 1
   },
@@ -29311,19 +32310,31 @@
    "mesopotamia": 3,
    "plow-6000bp": 1,
    "potters-wheel-undated": 6,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 24,
+   "uruk": 3
   },
   "贡献": {
    "potters-wheel-undated": 2
   },
   "财产": {
+   "cylinder-seal-bce3400": 3,
    "seal-undated": 3
   },
+  "财富": {
+   "coin-undated": 6
+  },
   "货币": {
+   "coin-undated": 25,
    "sumer": 2
   },
+  "货物": {
+   "coin-undated": 8
+  },
   "质文": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2,
+   "uruk": 1
   },
   "质框": {
    "plow-6000bp": 3
@@ -29337,7 +32348,13 @@
    "seal-undated": 3
   },
   "贸易": {
-   "sumer": 2
+   "city-state": 3,
+   "sumer": 2,
+   "ubaid": 3,
+   "uruk": 3
+  },
+  "贸易增长": {
+   "uruk": 2
   },
   "贸易用途的物品": {
    "sumer": 2
@@ -29350,6 +32367,9 @@
   },
   "赋予": {
    "holmgaard-bow-bce9000": 4
+  },
+  "赫梯": {
+   "chariot-undated": 3
   },
   "走打": {
    "greenstone": 2
@@ -29385,9 +32405,15 @@
   "起点上溯至": {
    "paleolithic": 2
   },
+  "起而": {
+   "city-state": 3
+  },
   "超出": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "足城": {
+   "wheeled-vehicle-bce3500": 3
   },
   "路易": {
    "ch01-fig01-undated": 2,
@@ -29432,8 +32458,45 @@
    "mesolithic": 1,
    "sumer": 2
   },
+  "车前": {
+   "chariot-undated": 3
+  },
+  "车发": {
+   "chariot-undated": 1
+  },
+  "车后": {
+   "chariot-undated": 1
+  },
+  "车型": {
+   "chariot-undated": 2,
+   "wheeled-vehicle-bce3500": 2
+  },
+  "车并": {
+   "chariot-undated": 1
+  },
+  "车演": {
+   "wheeled-vehicle-bce3500": 2
+  },
+  "车牲": {
+   "wheeled-vehicle-bce3500": 2
+  },
+  "车的": {
+   "chariot-undated": 1,
+   "wheeled-vehicle-bce3500": 1
+  },
   "车等": {
    "sumer": 3
+  },
+  "车轴": {
+   "wheeled-vehicle-bce3500": 3
+  },
+  "车辆": {
+   "chariot-undated": 1,
+   "wheeled-vehicle-bce3500": 9
+  },
+  "车这": {
+   "chariot-undated": 1,
+   "wheeled-vehicle-bce3500": 1
   },
   "转动": {
    "potters-wheel-undated": 12
@@ -29456,20 +32519,43 @@
   "轮与": {
    "potters-wheel-undated": 3
   },
+  "轮从": {
+   "uruk": 2
+  },
   "轮以": {
    "potters-wheel-undated": 2
+  },
+  "轮使": {
+   "uruk": 1
+  },
+  "轮动": {
+   "wheeled-vehicle-bce3500": 9
+  },
+  "轮动车辆": {
+   "wheeled-vehicle-bce3500": 8
+  },
+  "轮区": {
+   "ubaid": 2
   },
   "轮单": {
    "potters-wheel-undated": 1
   },
+  "轮卡": {
+   "uruk": 2
+  },
   "轮原": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "uruk": 3
   },
   "轮同": {
    "potters-wheel-undated": 3
   },
   "轮型": {
    "potters-wheel-undated": 2
+  },
+  "轮子": {
+   "chariot-undated": 3,
+   "wheeled-vehicle-bce3500": 8
   },
   "轮廓": {
    "handaxe-bce1700000": 2
@@ -29478,19 +32564,39 @@
    "handaxe-bce1700000": 2
   },
   "轮战": {
-   "sumer": 2
+   "chariot-undated": 22,
+   "sumer": 2,
+   "wheeled-vehicle-bce3500": 3
+  },
+  "轮推": {
+   "chariot-undated": 3
   },
   "轮的": {
-   "potters-wheel-undated": 4
+   "potters-wheel-undated": 4,
+   "ubaid": 2
   },
   "轮盘": {
    "potters-wheel-undated": 7
   },
+  "轮相": {
+   "uruk": 2
+  },
+  "轮等": {
+   "ubaid": 1
+  },
   "轮车": {
-   "sumer": 9
+   "chariot-undated": 5,
+   "sumer": 9,
+   "wheeled-vehicle-bce3500": 25
   },
   "轮这": {
    "potters-wheel-undated": 1
+  },
+  "轴穿": {
+   "wheeled-vehicle-bce3500": 3
+  },
+  "轻便": {
+   "chariot-undated": 3
   },
   "载其": {
    "leakey": 2
@@ -29507,8 +32613,24 @@
   "较为": {
    "mesopotamia": 3
   },
+  "辆": {
+   "chariot-undated": 2
+  },
+  "辆战": {
+   "chariot-undated": 1
+  },
+  "辆战车": {
+   "chariot-undated": 1
+  },
+  "辐条": {
+   "chariot-undated": 3,
+   "wheeled-vehicle-bce3500": 2
+  },
   "输出": {
    "english-lake-district": 2
+  },
+  "输需": {
+   "wheeled-vehicle-bce3500": 3
   },
   "辨识": {
    "ch01-fig01-undated": 2,
@@ -29516,16 +32638,24 @@
    "olduvai-gorge": 3,
    "seal-undated": 3
   },
+  "边界": {
+   "city-state": 3
+  },
   "边缘": {
    "ch01-fig01-undated": 2,
-   "oldowan": 2
+   "oldowan": 2,
+   "uruk": 1
   },
   "达的": {
    "seal-undated": 1
   },
   "达米": {
+   "city-state": 3,
    "mesopotamia": 12,
-   "sumer": 14
+   "sumer": 14,
+   "ubaid": 7,
+   "uruk": 5,
+   "wheeled-vehicle-bce3500": 1
   },
   "迁徙": {
    "aurignacian": 5,
@@ -29536,17 +32666,23 @@
   },
   "过的": {
    "ch01-fig03-bce37000": 2,
-   "seal-undated": 3
+   "seal-undated": 3,
+   "wheeled-vehicle-bce3500": 3
   },
   "过程": {
    "holmgaard-bow-bce9000": 2,
    "mumford": 8,
    "plow-6000bp": 2,
    "potters-wheel-undated": 2,
-   "transformations-of-man": 14
+   "transformations-of-man": 14,
+   "uruk": 2
+  },
+  "运河": {
+   "city-state": 3
   },
   "运用": {
    "ch01-fig05-bce5000": 2,
+   "chariot-undated": 1,
    "clay": 3,
    "jomon": 2
   },
@@ -29555,6 +32691,9 @@
   },
   "运载工具": {
    "dugout-canoe-bce9000": 3
+  },
+  "运输": {
+   "wheeled-vehicle-bce3500": 9
   },
   "近三": {
    "cuneiform": 3
@@ -29655,6 +32794,9 @@
    "greenstone": 1,
    "hunters-and-gatherers": 3
   },
+  "进交": {
+   "coin-undated": 1
+  },
   "进入": {
    "arnhem-land": 4,
    "english-lake-district": 2,
@@ -29664,6 +32806,9 @@
    "homo-sapiens": 1,
    "mumford": 8,
    "transformations-of-man": 14
+  },
+  "进带": {
+   "chariot-undated": 3
   },
   "进物": {
    "holmgaard-bow-bce9000": 3
@@ -29675,6 +32820,9 @@
    "greenstone": 1,
    "neolithic": 2,
    "three-age-system": 3
+  },
+  "进货": {
+   "coin-undated": 2
   },
   "进部": {
    "plow-6000bp": 2
@@ -29690,11 +32838,17 @@
    "cave-painting-bce40000": 4,
    "ch01-fig04-bce3500": 4
   },
+  "迭石": {
+   "chariot-undated": 6
+  },
   "述为": {
    "homo-habilis": 1
   },
   "述主": {
    "sumer": 1
+  },
+  "述人": {
+   "chariot-undated": 3
   },
   "述以": {
    "neolithic": 3
@@ -29745,7 +32899,8 @@
    "plow-6000bp": 3,
    "sickle-18000bp": 3,
    "sumer": 2,
-   "tassili-rock-art-bce2500": 1
+   "tassili-rock-art-bce2500": 1,
+   "ubaid": 3
   },
   "适合": {
    "ch01-fig04-bce3500": 5,
@@ -29808,11 +32963,17 @@
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
   },
+  "途未": {
+   "uruk": 2
+  },
   "途清": {
    "adze-bce7000": 2
   },
   "途的": {
    "sumer": 2
+  },
+  "途至": {
+   "uruk": 1
   },
   "通体": {
    "levallois": 11,
@@ -29822,6 +32983,7 @@
    "levallois": 2
   },
   "通行": {
+   "city-state": 2,
    "hunters-and-gatherers": 2,
    "mesolithic": 2,
    "neolithic": 2,
@@ -29834,14 +32996,20 @@
    "seal-undated": 3
   },
   "速轮": {
-   "potters-wheel-undated": 3
+   "potters-wheel-undated": 3,
+   "uruk": 3
   },
   "造了": {
    "arnhem-land": 1,
-   "homo-sapiens": 1
+   "chariot-undated": 1,
+   "homo-sapiens": 1,
+   "ubaid": 1
   },
   "造兰": {
    "greenstone": 2
+  },
+  "造出": {
+   "coin-undated": 1
   },
   "造分": {
    "three-age-system": 3
@@ -29858,6 +33026,9 @@
   },
   "造弓": {
    "holmgaard-bow-bce9000": 3
+  },
+  "造彩": {
+   "ubaid": 2
   },
   "造成": {
    "handaxe-bce1700000": 2
@@ -29878,6 +33049,12 @@
   },
   "造斧": {
    "langdale-pike-axe-factory": 3
+  },
+  "造更": {
+   "chariot-undated": 2
+  },
+  "造标": {
+   "coin-undated": 2
   },
   "造物": {
    "arnhem-land": 2,
@@ -29916,12 +33093,18 @@
    "ch01-fig05-bce5000": 2,
    "jomon": 5
   },
+  "道工": {
+   "ubaid": 2
+  },
   "遗址": {
    "arnhem-land": 3,
    "arnhem-land-aboriginal-artists": 2,
    "mesopotamia": 2,
    "oldowan": 2,
    "olduvai-gorge": 9
+  },
+  "遗弃": {
+   "uruk": 2
   },
   "遗迹": {
    "arnhem-land": 5,
@@ -29948,20 +33131,32 @@
    "acheulean": 2,
    "ch01-fig04-bce3500": 1
   },
+  "邦体": {
+   "city-state": 2
+  },
   "邦各": {
+   "city-state": 3,
    "sumer": 1
   },
   "邦或": {
    "mesopotamia": 2
   },
   "邦的": {
+   "city-state": 4,
    "sumer": 2
   },
   "邦礼": {
    "arnhem-land": 2
   },
   "邦组": {
+   "city-state": 3,
    "sumer": 3
+  },
+  "邦聚": {
+   "city-state": 2
+  },
+  "邦这": {
+   "city-state": 1
   },
   "邦都": {
    "sumer": 2
@@ -29990,6 +33185,7 @@
   },
   "部分": {
    "arnhem-land-aboriginal-artists": 2,
+   "coin-undated": 2,
    "holmgaard-bow-bce9000": 4,
    "mesopotamia": 6
   },
@@ -30012,12 +33208,19 @@
    "arnhem-land": 2,
    "aurignacian": 2,
    "cave-painting-bce40000": 3,
+   "coin-undated": 1,
    "lascaux": 2,
    "mode-1-to-mode-5": 2,
    "sumer": 4
   },
   "部相": {
    "paleolithic": 2
+  },
+  "部署": {
+   "chariot-undated": 3
+  },
+  "部贸": {
+   "uruk": 1
   },
   "部资": {
    "thomsen": 2
@@ -30055,6 +33258,9 @@
    "neolithic": 3,
    "transformations-of-man": 2
   },
+  "釉两": {
+   "ubaid": 2
+  },
   "释为": {
    "cave-painting-bce40000": 2
   },
@@ -30084,6 +33290,9 @@
   "里的": {
    "mumford": 2
   },
+  "重叠": {
+   "uruk": 3
+  },
   "重含": {
    "cuneiform": 2
   },
@@ -30098,6 +33307,7 @@
    "cave-painting-bce40000": 2
   },
   "重新": {
+   "cylinder-seal-bce3400": 3,
    "greenstone": 2
   },
   "重要": {
@@ -30107,18 +33317,40 @@
    "sumer": 3,
    "tassili-rock-art-bce2500": 5
   },
+  "重量": {
+   "coin-undated": 5
+  },
   "量为": {
    "potters-wheel-undated": 2
+  },
+  "量增": {
+   "uruk": 3
+  },
+  "量的": {
+   "coin-undated": 3
+  },
+  "量社": {
+   "uruk": 1
   },
   "量缩": {
    "cuneiform": 3
   },
+  "量遗": {
+   "uruk": 2
+  },
   "金属": {
    "mesopotamia": 3,
-   "sickle-18000bp": 3
+   "sickle-18000bp": 3,
+   "ubaid": 3
   },
   "金属则较为稀缺": {
    "mesopotamia": 3
+  },
+  "金属制品": {
+   "ubaid": 3
+  },
+  "金币": {
+   "coin-undated": 3
   },
   "鉴了": {
    "world-history-a-new-perspective": 1
@@ -30128,6 +33360,9 @@
   },
   "针对": {
    "ch01-fig04-bce3500": 2
+  },
+  "钱币": {
+   "coin-undated": 14
   },
   "铁三": {
    "stone-age": 1,
@@ -30156,6 +33391,9 @@
   "铜时": {
    "stone-age": 4,
    "three-age-system": 2
+  },
+  "铸于": {
+   "coin-undated": 3
   },
   "链与": {
    "homo-sapiens": 1
@@ -30229,6 +33467,9 @@
   "长的": {
    "paleolithic": 2
   },
+  "门上": {
+   "cylinder-seal-bce3400": 3
+  },
   "门廊": {
    "seal-undated": 3
   },
@@ -30254,6 +33495,9 @@
   "间无": {
    "handaxe-bce1700000": 2
   },
+  "间有": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "间比": {
    "stone-age": 2
   },
@@ -30266,6 +33510,9 @@
   "间组": {
    "neolithic": 2
   },
+  "间美": {
+   "uruk": 1
+  },
   "闻名": {
    "sumer": 1
   },
@@ -30275,11 +33522,18 @@
   "队分": {
    "leakey": 2
   },
+  "防御": {
+   "chariot-undated": 3
+  },
   "阶元": {
    "homo-neanderthalensis": 2
   },
   "阶元归属只有一句": {
    "homo-neanderthalensis": 2
+  },
+  "阶层": {
+   "city-state": 3,
+   "uruk": 3
   },
   "阶段": {
    "aurignacian": 2,
@@ -30369,6 +33623,9 @@
   "际观": {
    "cave-painting-bce40000": 2
   },
+  "际货": {
+   "coin-undated": 3
+  },
   "陈述": {
    "langdale-pike-axe-factory": 2,
    "mesolithic": 1
@@ -30394,6 +33651,9 @@
   "除锤石外也用骨头": {
    "handaxe-bce1700000": 2
   },
+  "陶与": {
+   "ubaid": 2
+  },
   "陶制": {
    "ch01-fig05-bce5000": 16,
    "clay": 2,
@@ -30415,7 +33675,8 @@
    "mesolithic": 3,
    "neolithic": 2,
    "pot-bce12000": 10,
-   "potters-wheel-undated": 6
+   "potters-wheel-undated": 6,
+   "ubaid": 3
   },
   "陶器几乎普遍": {
    "neolithic": 2
@@ -30432,7 +33693,9 @@
    "clay": 1
   },
   "陶快": {
-   "potters-wheel-undated": 1
+   "potters-wheel-undated": 1,
+   "ubaid": 2,
+   "uruk": 8
   },
   "陶所": {
    "clay": 1
@@ -30448,6 +33711,9 @@
   },
   "陶片": {
    "clay": 2
+  },
+  "陶瓷": {
+   "uruk": 3
   },
   "陶罐": {
    "ch01-fig05-bce5000": 7,
@@ -30465,16 +33731,30 @@
    "potters-wheel-undated": 1
   },
   "陶轮": {
-   "potters-wheel-undated": 36
+   "potters-wheel-undated": 36,
+   "ubaid": 8,
+   "uruk": 2
+  },
+  "陶轮等单项器物": {
+   "ubaid": 1
   },
   "陶这": {
    "clay": 2
+  },
+  "陶需": {
+   "ubaid": 2
+  },
+  "随之": {
+   "uruk": 1
   },
   "随即": {
    "daniel-wilson": 2
   },
   "随器": {
    "sickle-18000bp": 2
+  },
+  "随建": {
+   "city-state": 2
   },
   "随手": {
    "levallois": 2
@@ -30484,6 +33764,9 @@
   },
   "随时间抽象化": {
    "cuneiform": 2
+  },
+  "随着": {
+   "city-state": 1
   },
   "随该": {
    "mesolithic": 2
@@ -30511,9 +33794,13 @@
   "雷出": {
    "ch01-fig01-undated": 8
   },
+  "需制": {
+   "ubaid": 2
+  },
   "需求": {
    "ch01-fig02-bce500000": 2,
-   "handaxe-bce1700000": 2
+   "handaxe-bce1700000": 2,
+   "wheeled-vehicle-bce3500": 3
   },
   "青铜": {
    "plow-6000bp": 5,
@@ -30622,7 +33909,8 @@
    "seal-undated": 2
   },
   "面的": {
-   "ch01-fig01-undated": 2
+   "ch01-fig01-undated": 2,
+   "uruk": 1
   },
   "面石": {
    "ch01-fig01-undated": 1,
@@ -30706,6 +33994,9 @@
   "项发": {
    "sumer": 1
   },
+  "项器": {
+   "ubaid": 1
+  },
   "项技": {
    "mode-1-to-mode-5": 2
   },
@@ -30779,11 +34070,17 @@
    "ch01-fig05-bce5000": 2,
    "pot-bce12000": 2
   },
+  "饰简": {
+   "uruk": 2
+  },
   "饰纹": {
    "pot-bce12000": 2
   },
   "饰绳": {
    "pot-bce12000": 2
+  },
+  "饰随": {
+   "uruk": 1
   },
   "馆任": {
    "thomsen": 2
@@ -30807,6 +34104,7 @@
    "national-museum-of-denmark": 3
   },
   "首个": {
+   "chariot-undated": 1,
    "sumer": 3
   },
   "首批": {
@@ -30818,8 +34116,14 @@
    "mesopotamia": 3,
    "olduvai-gorge": 2
   },
+  "马先": {
+   "wheeled-vehicle-bce3500": 3
+  },
   "马字": {
    "jomon": 2
+  },
+  "马经": {
+   "coin-undated": 2
   },
   "驯养": {
    "hunters-and-gatherers": 5,
@@ -30853,6 +34157,9 @@
   "高于": {
    "cave-painting-bce40000": 2
   },
+  "高加": {
+   "wheeled-vehicle-bce3500": 1
+  },
   "高原": {
    "cave-painting-bce40000": 5,
    "lascaux": 2,
@@ -30866,7 +34173,9 @@
   },
   "鲁克": {
    "potters-wheel-undated": 1,
-   "sumer": 2
+   "sumer": 2,
+   "ubaid": 2,
+   "uruk": 21
   },
   "鳞片": {
    "acheulean": 3,
@@ -30928,6 +34237,7 @@
    "ch01-fig05-bce5000": 9,
    "clay": 23,
    "cuneiform": 3,
+   "cylinder-seal-bce3400": 3,
    "jomon": 2,
    "mesopotamia": 3,
    "pot-bce12000": 9,

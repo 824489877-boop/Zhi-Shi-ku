@@ -6,11 +6,11 @@
 
 | 项 | 数 |
 |---|---|
-| 卡片 | 51 |
-| 陈述 | 441 |
+| 卡片 | 58 |
+| 陈述 | 484 |
 | 证据行 | 377 |
 | 关系边 | 116 |
-| 索引词 | 6666 |
+| 索引词 | 7390 |
 
 ## 类型分布
 
@@ -25,20 +25,20 @@
 | procedure | 1 | 9 | 9 | 2 | source_backed 1 |
 | publication | 3 | 7 | 7 | 1 | source_backed 3 |
 | taxon | 3 | 17 | 16 | 6 | source_backed 3 |
-| term | 13 | 133 | 118 | 39 | source_backed 11、unverified 2 |
-| work | 16 | 189 | 140 | 39 | source_backed 7、unverified 9 |
+| term | 16 | 153 | 118 | 39 | source_backed 11、unverified 5 |
+| work | 20 | 212 | 140 | 39 | source_backed 7、unverified 13 |
 
 ## 状态分布
 
 | confidence | 卡 |
 |---|---|
 | `medium` | 8 |
-| `low` | 43 |
+| `low` | 50 |
 
 | evidence_status | 卡 |
 |---|---|
 | `source_backed` | 39 |
-| `unverified` | 12 |
+| `unverified` | 19 |
 
 软缺口最多的 8 张（缺口只降 confidence，不是错误）：
 
@@ -59,28 +59,28 @@
 
 | 字段 | 卡 | 类型 |
 |---|---|---|
-| `boundary_note` | 32 | concept、group、institution、material、person、place、procedure、taxon、term |
-| `title_original` | 19 | publication、work |
-| `significance` | 18 | material、work |
-| `date` | 16 | work |
-| `format_structure` | 16 | work |
-| `instance_boundary` | 16 | work |
-| `function_use` | 15 | work |
-| `medium_material` | 15 | work |
-| `characteristics` | 13 | term |
-| `definition` | 13 | term |
+| `boundary_note` | 35 | concept、group、institution、material、person、place、procedure、taxon、term |
+| `title_original` | 23 | publication、work |
+| `date` | 20 | work |
+| `format_structure` | 20 | work |
+| `instance_boundary` | 20 | work |
+| `function_use` | 19 | work |
+| `significance` | 19 | material、work |
+| `medium_material` | 17 | work |
+| `characteristics` | 16 | term |
+| `distinctions` | 16 | term |
+| `term_zh` | 16 | term |
+| `definition` | 14 | term |
+| `usage_history` | 14 | term |
 | `design_analysis` | 13 | work |
-| `distinctions` | 13 | term |
 | `technique` | 13 | work |
-| `term_zh` | 13 | term |
+| `translation_note` | 13 | term |
 | `visual_features` | 13 | work |
 | `production_context` | 12 | work |
-| `translation_note` | 12 | term |
-| `usage_history` | 12 | term |
 | `scope_note` | 11 | term |
+| `time_range` | 10 | term |
+| `term_original` | 9 | term |
 | `attribution_status` | 8 | work |
-| `time_range` | 8 | term |
-| `term_original` | 7 | term |
 | `administrative_context` | 6 | place |
 | `collection_current` | 6 | work |
 | `dimensions` | 6 | work |
@@ -176,7 +176,7 @@
 
 ## 连接状况
 
-- 出边为 0 的卡：5 张（`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`world-history-a-new-perspective`、`world-history-roberts`）
+- 出边为 0 的卡：12 张（`chariot-undated`、`city-state`、`coin-undated`、`cylinder-seal-bce3400`、`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`ubaid`、`uruk`、`wheeled-vehicle-bce3500`、`world-history-a-new-perspective`、`world-history-roberts`）
 - 指向已建卡：96 条
 - 指向未建卡：20 条（标「待建」20 条，未标但无卡 **0 条**）
 - 未建端点的提及次数：石器的打磨与抛光×5、陶器制作×3、Mode 5 细石器工艺×1、两面对称打制×1、丹麦×1、制陶×1、圣阿舍利×1、复合工具装柄×1、奥瑞纳克村×1、文献综述所述岩画传统×1、木材削制与塑形×1、玛卡龚杜雷×1、精制岩心打片×1、阿杰尔高原×1

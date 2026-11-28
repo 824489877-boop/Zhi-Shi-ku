@@ -1,11 +1,11 @@
 {
  "note": "生成物：改卡片后重跑 `python graph.py`；空白节点是标了「待建」的端点，不是卡。",
  "stats": {
-  "nodes": 64,
-  "built": 51,
+  "nodes": 71,
+  "built": 58,
   "blank": 13,
   "edges": 116,
-  "components": 12,
+  "components": 19,
   "bridges": 3,
   "pairing": {
    "missing": 15,
@@ -138,6 +138,28 @@
    "component": "C3"
   },
   {
+   "ku": "units/works/chariot-undated",
+   "slug": "chariot-undated",
+   "built": true,
+   "title": "二轮战车（型制）",
+   "type": "work",
+   "sub_type": "vehicle",
+   "in": 0,
+   "out": 0,
+   "component": "C8"
+  },
+  {
+   "ku": "units/terms/city-state",
+   "slug": "city-state",
+   "built": true,
+   "title": "城邦",
+   "type": "term",
+   "sub_type": "social_form_name",
+   "in": 0,
+   "out": 0,
+   "component": "C9"
+  },
+  {
    "ku": "units/materials/clay",
    "slug": "clay",
    "built": true,
@@ -149,6 +171,17 @@
    "component": "C3"
   },
   {
+   "ku": "units/works/coin-undated",
+   "slug": "coin-undated",
+   "built": true,
+   "title": "硬币（型制）",
+   "type": "work",
+   "sub_type": "product",
+   "in": 0,
+   "out": 0,
+   "component": "C10"
+  },
+  {
    "ku": "units/terms/cuneiform",
    "slug": "cuneiform",
    "built": true,
@@ -158,6 +191,17 @@
    "in": 0,
    "out": 1,
    "component": "C4"
+  },
+  {
+   "ku": "units/works/cylinder-seal-bce3400",
+   "slug": "cylinder-seal-bce3400",
+   "built": true,
+   "title": "圆柱印章（型制）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 0,
+   "component": "C11"
   },
   {
    "ku": "units/persons/daniel-wilson",
@@ -443,7 +487,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C8"
+   "component": "C12"
   },
   {
    "ku": "units/works/pot-bce12000",
@@ -465,7 +509,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C9"
+   "component": "C13"
   },
   {
    "ku": "units/works/seal-undated",
@@ -476,7 +520,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C10"
+   "component": "C14"
   },
   {
    "ku": "units/works/sickle-18000bp",
@@ -556,6 +600,39 @@
    "component": "C5"
   },
   {
+   "ku": "units/terms/ubaid",
+   "slug": "ubaid",
+   "built": true,
+   "title": "奥贝德文明（Ubaid）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C15"
+  },
+  {
+   "ku": "units/terms/uruk",
+   "slug": "uruk",
+   "built": true,
+   "title": "乌鲁克文化（Uruk）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C16"
+  },
+  {
+   "ku": "units/works/wheeled-vehicle-bce3500",
+   "slug": "wheeled-vehicle-bce3500",
+   "built": true,
+   "title": "轮车（型制）",
+   "type": "work",
+   "sub_type": "vehicle",
+   "in": 0,
+   "out": 0,
+   "component": "C17"
+  },
+  {
    "ku": "units/publications/world-history-a-new-perspective",
    "slug": "world-history-a-new-perspective",
    "built": true,
@@ -564,7 +641,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C11"
+   "component": "C18"
   },
   {
    "ku": "units/publications/world-history-roberts",
@@ -575,7 +652,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C12"
+   "component": "C19"
   },
   {
    "ku": "units/places/aurignac",
@@ -1781,7 +1858,7 @@
   {
    "size": 1,
    "members": [
-    "plow-6000bp"
+    "chariot-undated"
    ],
    "types": {
     "work": 1
@@ -1791,17 +1868,17 @@
   {
    "size": 1,
    "members": [
-    "potters-wheel-undated"
+    "city-state"
    ],
    "types": {
-    "work": 1
+    "term": 1
    },
    "id": "C9"
   },
   {
    "size": 1,
    "members": [
-    "seal-undated"
+    "coin-undated"
    ],
    "types": {
     "work": 1
@@ -1811,12 +1888,82 @@
   {
    "size": 1,
    "members": [
+    "cylinder-seal-bce3400"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C11"
+  },
+  {
+   "size": 1,
+   "members": [
+    "plow-6000bp"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C12"
+  },
+  {
+   "size": 1,
+   "members": [
+    "potters-wheel-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C13"
+  },
+  {
+   "size": 1,
+   "members": [
+    "seal-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C14"
+  },
+  {
+   "size": 1,
+   "members": [
+    "ubaid"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C15"
+  },
+  {
+   "size": 1,
+   "members": [
+    "uruk"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C16"
+  },
+  {
+   "size": 1,
+   "members": [
+    "wheeled-vehicle-bce3500"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C17"
+  },
+  {
+   "size": 1,
+   "members": [
     "world-history-a-new-perspective"
    ],
    "types": {
     "publication": 1
    },
-   "id": "C11"
+   "id": "C18"
   },
   {
    "size": 1,
@@ -1826,7 +1973,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C12"
+   "id": "C19"
   }
  ],
  "pairing": [

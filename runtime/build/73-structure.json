@@ -16,15 +16,13 @@
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 51,
-  "placed": 50,
-  "unplaced": 1,
+  "ku": 58,
+  "placed": 56,
+  "unplaced": 2,
   "topics": 12,
   "themes": 4,
   "dimensions": 7,
-  "topics_single": [
-   "social-form"
-  ],
+  "topics_single": [],
   "uncovered_fields": 24
  },
  "chapters": [
@@ -41,7 +39,7 @@
    "id": "ch02",
    "zh": "第2章 早期文明",
    "declared": true,
-   "n": 6,
+   "n": 13,
    "docs": [
     "ch02"
    ]
@@ -72,7 +70,9 @@
     "ch01-fig03-bce37000",
     "ch01-fig04-bce3500",
     "ch01-fig05-bce5000",
+    "chariot-undated",
     "clay",
+    "cylinder-seal-bce3400",
     "dugout-canoe-bce9000",
     "greenstone",
     "handaxe-bce1700000",
@@ -88,9 +88,12 @@
     "seal-undated",
     "sickle-18000bp",
     "sumer",
-    "tassili-rock-art-bce2500"
+    "tassili-rock-art-bce2500",
+    "ubaid",
+    "uruk",
+    "wheeled-vehicle-bce3500"
    ],
-   "n": 27
+   "n": 32
   },
   {
    "id": "time-and-agent",
@@ -102,6 +105,7 @@
     "hominin"
    ],
    "cards": [
+    "city-state",
     "homo-habilis",
     "homo-neanderthalensis",
     "homo-sapiens",
@@ -112,7 +116,7 @@
     "stone-age",
     "three-age-system"
    ],
-   "n": 9
+   "n": 10
   },
   {
    "id": "space",
@@ -166,12 +170,14 @@
     "mode-1-to-mode-5",
     "mousterian",
     "oldowan",
-    "sumer"
+    "sumer",
+    "ubaid",
+    "uruk"
    ],
-   "n": 8,
+   "n": 10,
    "types": {
     "procedure": 1,
-    "term": 7
+    "term": 9
    }
   },
   {
@@ -198,11 +204,12 @@
    "theme": "time-and-agent",
    "note": "只有狩猎采集者一张。单卡成簇是实况：本章只给了这一个社会形态名。",
    "cards": [
+    "city-state",
     "hunters-and-gatherers"
    ],
-   "n": 1,
+   "n": 2,
    "types": {
-    "term": 1
+    "term": 2
    }
   },
   {
@@ -216,15 +223,16 @@
     "ch01-fig02-bce500000",
     "ch01-fig03-bce37000",
     "ch01-fig04-bce3500",
+    "cylinder-seal-bce3400",
     "handaxe-bce1700000",
     "plow-6000bp",
     "potters-wheel-undated",
     "seal-undated",
     "sickle-18000bp"
    ],
-   "n": 10,
+   "n": 11,
    "types": {
-    "work": 10
+    "work": 11
    }
   },
   {
@@ -263,12 +271,14 @@
    "theme": "making",
    "note": "独木舟与候姆皋弓：本章唯一两件以木材为主体、且需要复合工序的器物。",
    "cards": [
+    "chariot-undated",
     "dugout-canoe-bce9000",
-    "holmgaard-bow-bce9000"
+    "holmgaard-bow-bce9000",
+    "wheeled-vehicle-bce3500"
    ],
-   "n": 2,
+   "n": 4,
    "types": {
-    "work": 2
+    "work": 4
    }
   },
   {
@@ -367,7 +377,7 @@
     "properties",
     "representation"
    ],
-   "cards": 32
+   "cards": 39
   },
   {
    "id": "material",
@@ -379,7 +389,7 @@
     "inputs",
     "constraints"
    ],
-   "cards": 18
+   "cards": 20
   },
   {
    "id": "technique",
@@ -407,7 +417,7 @@
     "purpose",
     "outputs"
    ],
-   "cards": 18
+   "cards": 22
   },
   {
    "id": "time",
@@ -423,7 +433,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 39
+   "cards": 45
   },
   {
    "id": "context",
@@ -461,27 +471,27 @@
     "definition",
     "scope_note"
    ],
-   "cards": 44
+   "cards": 48
   }
  ],
  "matrix": {
   "making": {
-   "form": 26,
-   "material": 18,
+   "form": 31,
+   "material": 20,
    "technique": 16,
-   "function": 18,
-   "time": 21,
+   "function": 21,
+   "time": 26,
    "context": 14,
-   "meaning": 25
+   "meaning": 27
   },
   "time-and-agent": {
-   "form": 5,
+   "form": 6,
    "material": 0,
    "technique": 4,
    "function": 0,
    "time": 9,
    "context": 4,
-   "meaning": 7
+   "meaning": 8
   },
   "space": {
    "form": 0,
@@ -504,13 +514,13 @@
  },
  "topic_matrix": {
   "lithic-industry": {
-   "form": 7,
+   "form": 9,
    "material": 1,
    "technique": 1,
    "function": 1,
-   "time": 5,
+   "time": 7,
    "context": 0,
-   "meaning": 7
+   "meaning": 9
   },
   "periodization": {
    "form": 4,
@@ -522,20 +532,20 @@
    "meaning": 5
   },
   "social-form": {
-   "form": 1,
+   "form": 2,
    "material": 0,
    "technique": 0,
    "function": 0,
    "time": 1,
    "context": 0,
-   "meaning": 1
+   "meaning": 2
   },
   "lithic-objects": {
-   "form": 10,
-   "material": 9,
+   "form": 11,
+   "material": 10,
    "technique": 7,
-   "function": 10,
-   "time": 10,
+   "function": 11,
+   "time": 11,
    "context": 7,
    "meaning": 10
   },
@@ -558,11 +568,11 @@
    "meaning": 2
   },
   "woodcraft": {
-   "form": 2,
-   "material": 2,
+   "form": 4,
+   "material": 3,
    "technique": 2,
-   "function": 2,
-   "time": 2,
+   "function": 4,
+   "time": 4,
    "context": 2,
    "meaning": 2
   },
@@ -618,6 +628,14 @@
    "title": "楔形文字",
    "type": "term",
    "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "coin-undated",
+   "title": "硬币（型制）",
+   "type": "work",
+   "sub_type": "product",
    "doc_id": "ch02",
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   }
