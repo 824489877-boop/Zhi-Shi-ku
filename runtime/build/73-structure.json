@@ -16,14 +16,14 @@
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 70,
-  "placed": 65,
-  "unplaced": 5,
+  "ku": 83,
+  "placed": 75,
+  "unplaced": 8,
   "topics": 12,
   "themes": 4,
   "dimensions": 7,
   "topics_single": [],
-  "uncovered_fields": 27
+  "uncovered_fields": 29
  },
  "chapters": [
   {
@@ -39,7 +39,7 @@
    "id": "ch02",
    "zh": "第2章 早期文明",
    "declared": true,
-   "n": 25,
+   "n": 38,
    "docs": [
     "ch02"
    ]
@@ -65,6 +65,7 @@
     "arnhem-land-aboriginal-artists",
     "assyrians",
     "aurignacian",
+    "bireme-undated",
     "bronze",
     "cave-painting-bce40000",
     "ch01-fig01-undated",
@@ -77,6 +78,7 @@
     "clay",
     "cylinder-seal-bce3400",
     "dugout-canoe-bce9000",
+    "glass-blowing",
     "greenstone",
     "handaxe-bce1700000",
     "hittites",
@@ -88,6 +90,7 @@
     "mousterian",
     "oldowan",
     "persians",
+    "phoenicians",
     "plow-6000bp",
     "pot-bce12000",
     "potters-wheel-undated",
@@ -95,11 +98,13 @@
     "sickle-18000bp",
     "sumer",
     "tassili-rock-art-bce2500",
+    "trireme-undated",
+    "tyrian-purple",
     "ubaid",
     "uruk",
     "wheeled-vehicle-bce3500"
    ],
-   "n": 38
+   "n": 43
   },
   {
    "id": "time-and-agent",
@@ -133,14 +138,18 @@
    ],
    "cards": [
     "arnhem-land",
+    "byblos",
+    "carthage",
     "english-lake-district",
+    "fertile-crescent",
     "langdale-pike-axe-factory",
     "lascaux",
     "lydia",
     "mesopotamia",
-    "olduvai-gorge"
+    "olduvai-gorge",
+    "phoenicia"
    ],
-   "n": 7
+   "n": 11
   },
   {
    "id": "knowledge",
@@ -151,6 +160,7 @@
     "publications"
    ],
    "cards": [
+    "ahiram",
     "croesus",
     "cyrus-the-great",
     "daniel-wilson",
@@ -162,7 +172,7 @@
     "world-history-a-new-perspective",
     "world-history-roberts"
    ],
-   "n": 10
+   "n": 11
   }
  ],
  "topics": [
@@ -174,6 +184,7 @@
    "cards": [
     "acheulean",
     "aurignacian",
+    "glass-blowing",
     "jomon",
     "levallois",
     "mode-1-to-mode-5",
@@ -183,9 +194,9 @@
     "ubaid",
     "uruk"
    ],
-   "n": 10,
+   "n": 11,
    "types": {
-    "procedure": 1,
+    "procedure": 2,
     "term": 9
    }
   },
@@ -270,11 +281,12 @@
     "cave-painting-bce40000",
     "hittites",
     "persians",
+    "phoenicians",
     "tassili-rock-art-bce2500"
    ],
-   "n": 6,
+   "n": 7,
    "types": {
-    "group": 4,
+    "group": 5,
     "work": 2
    }
   },
@@ -284,14 +296,16 @@
    "theme": "making",
    "note": "独木舟与候姆皋弓：本章唯一两件以木材为主体、且需要复合工序的器物。",
    "cards": [
+    "bireme-undated",
     "chariot-undated",
     "dugout-canoe-bce9000",
     "holmgaard-bow-bce9000",
+    "trireme-undated",
     "wheeled-vehicle-bce3500"
    ],
-   "n": 4,
+   "n": 6,
    "types": {
-    "work": 4
+    "work": 6
    }
   },
   {
@@ -301,16 +315,20 @@
    "note": "5 处遗址／区域。按「地方」成簇，不按主题拆散：它们在本章的作用是给器物与岩画定位。",
    "cards": [
     "arnhem-land",
+    "byblos",
+    "carthage",
     "english-lake-district",
+    "fertile-crescent",
     "langdale-pike-axe-factory",
     "lascaux",
     "lydia",
     "mesopotamia",
-    "olduvai-gorge"
+    "olduvai-gorge",
+    "phoenicia"
    ],
-   "n": 7,
+   "n": 11,
    "types": {
-    "place": 7
+    "place": 11
    }
   },
   {
@@ -322,11 +340,12 @@
     "bronze",
     "clay",
     "greenstone",
-    "iron"
+    "iron",
+    "tyrian-purple"
    ],
-   "n": 4,
+   "n": 5,
    "types": {
-    "material": 4
+    "material": 5
    }
   },
   {
@@ -350,6 +369,7 @@
    "theme": "knowledge",
    "note": "利基、托姆森、威尔逊、芒福德与丹麦国家博物馆：本章的学科史线。",
    "cards": [
+    "ahiram",
     "croesus",
     "cyrus-the-great",
     "daniel-wilson",
@@ -358,10 +378,10 @@
     "national-museum-of-denmark",
     "thomsen"
    ],
-   "n": 7,
+   "n": 8,
    "types": {
     "institution": 1,
-    "person": 6
+    "person": 7
    }
   },
   {
@@ -395,7 +415,7 @@
     "properties",
     "representation"
    ],
-   "cards": 46
+   "cards": 52
   },
   {
    "id": "material",
@@ -407,7 +427,7 @@
     "inputs",
     "constraints"
    ],
-   "cards": 23
+   "cards": 25
   },
   {
    "id": "technique",
@@ -435,7 +455,7 @@
     "purpose",
     "outputs"
    ],
-   "cards": 27
+   "cards": 32
   },
   {
    "id": "time",
@@ -451,7 +471,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 51
+   "cards": 58
   },
   {
    "id": "context",
@@ -469,7 +489,7 @@
     "membership_rule",
     "context"
    ],
-   "cards": 29
+   "cards": 36
   },
   {
    "id": "meaning",
@@ -489,18 +509,18 @@
     "definition",
     "scope_note"
    ],
-   "cards": 50
+   "cards": 54
   }
  ],
  "matrix": {
   "making": {
-   "form": 36,
-   "material": 23,
+   "form": 39,
+   "material": 24,
    "technique": 16,
-   "function": 24,
-   "time": 27,
-   "context": 16,
-   "meaning": 27
+   "function": 27,
+   "time": 28,
+   "context": 17,
+   "meaning": 28
   },
   "time-and-agent": {
    "form": 6,
@@ -516,8 +536,8 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 7,
-   "context": 7,
+   "time": 10,
+   "context": 11,
    "meaning": 5
   },
   "knowledge": {
@@ -527,7 +547,7 @@
    "function": 0,
    "time": 5,
    "context": 0,
-   "meaning": 8
+   "meaning": 9
   }
  },
  "topic_matrix": {
@@ -577,37 +597,37 @@
    "meaning": 2
   },
   "rock-art": {
-   "form": 6,
+   "form": 7,
    "material": 2,
    "technique": 2,
    "function": 1,
    "time": 2,
-   "context": 4,
+   "context": 5,
    "meaning": 2
   },
   "woodcraft": {
-   "form": 4,
+   "form": 6,
    "material": 3,
    "technique": 2,
-   "function": 4,
-   "time": 4,
+   "function": 6,
+   "time": 5,
    "context": 2,
-   "meaning": 2
+   "meaning": 3
   },
   "places": {
    "form": 0,
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 7,
-   "context": 7,
+   "time": 10,
+   "context": 11,
    "meaning": 5
   },
   "materials": {
    "form": 3,
-   "material": 4,
+   "material": 5,
    "technique": 2,
-   "function": 4,
+   "function": 5,
    "time": 0,
    "context": 0,
    "meaning": 2
@@ -628,7 +648,7 @@
    "function": 0,
    "time": 5,
    "context": 0,
-   "meaning": 7
+   "meaning": 8
   },
   "publications": {
    "form": 0,
@@ -658,8 +678,32 @@
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
   {
+   "slug": "phoenician-alphabet",
+   "title": "腓尼基字母（Phoenician alphabet）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
    "slug": "ch02-fig02-bce0400",
    "title": "图2.02 苏美尔文与阿卡德文双语楔形铭文",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "ch02-fig05-bce0400",
+   "title": "图2.05 雅典三排桨座战船",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "ch02-fig06-bce1000",
+   "title": "图2.06 阿希雷姆石棺",
    "type": "work",
    "sub_type": "other",
    "doc_id": "ch02",
@@ -688,6 +732,7 @@
   "bibliographic_boundary",
   "birth_death",
   "boundary_note",
+  "composition",
   "concept_zh",
   "constituent_terms",
   "etymology",
@@ -701,8 +746,9 @@
   "nationality",
   "occupation",
   "official_name",
+  "period_active",
+  "period_developed",
   "process",
-  "resources",
   "taxon_name_original",
   "taxon_name_zh",
   "term_original",

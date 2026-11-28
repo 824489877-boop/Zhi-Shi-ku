@@ -867,6 +867,136 @@
       "title": "青铜（Bronze）",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "phoenicians",
+      "path": "step3/build/units/groups/phoenicians.md",
+      "ku_id": "units/groups/phoenicians",
+      "type": "group",
+      "doc_id": "ch02",
+      "title": "腓尼基人（Phoenicians）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "phoenicia",
+      "path": "step3/build/units/places/phoenicia.md",
+      "ku_id": "units/places/phoenicia",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "腓尼基（Phoenicia）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "byblos",
+      "path": "step3/build/units/places/byblos.md",
+      "ku_id": "units/places/byblos",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "比布鲁斯（Byblos）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "carthage",
+      "path": "step3/build/units/places/carthage.md",
+      "ku_id": "units/places/carthage",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "迦太基（Carthage）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tyrian-purple",
+      "path": "step3/build/units/materials/tyrian-purple.md",
+      "ku_id": "units/materials/tyrian-purple",
+      "type": "material",
+      "doc_id": "ch02",
+      "title": "叙利亚紫（Tyrian purple）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "glass-blowing",
+      "path": "step3/build/units/procedures/glass-blowing.md",
+      "ku_id": "units/procedures/glass-blowing",
+      "type": "procedure",
+      "doc_id": "ch02",
+      "title": "吹制玻璃（glass blowing）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bireme-undated",
+      "path": "step3/build/units/works/bireme-undated.md",
+      "ku_id": "units/works/bireme-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "双排桨快艇（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "trireme-undated",
+      "path": "step3/build/units/works/trireme-undated.md",
+      "ku_id": "units/works/trireme-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "三排桨座战船（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig05-bce0400",
+      "path": "step3/build/units/works/ch02-fig05-bce0400.md",
+      "ku_id": "units/works/ch02-fig05-bce0400",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.05 雅典三排桨座战船",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "phoenician-alphabet",
+      "path": "step3/build/units/terms/phoenician-alphabet.md",
+      "ku_id": "units/terms/phoenician-alphabet",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "腓尼基字母（Phoenician alphabet）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ahiram",
+      "path": "step3/build/units/persons/ahiram.md",
+      "ku_id": "units/persons/ahiram",
+      "type": "person",
+      "doc_id": "ch02",
+      "title": "阿希雷姆（Ahiram）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig06-bce1000",
+      "path": "step3/build/units/works/ch02-fig06-bce1000.md",
+      "ku_id": "units/works/ch02-fig06-bce1000",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.06 阿希雷姆石棺",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "fertile-crescent",
+      "path": "step3/build/units/places/fertile-crescent.md",
+      "ku_id": "units/places/fertile-crescent",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "新月沃地（Fertile Crescent）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [

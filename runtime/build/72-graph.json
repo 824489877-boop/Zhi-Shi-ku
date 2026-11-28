@@ -1,11 +1,11 @@
 {
  "note": "生成物：改卡片后重跑 `python graph.py`；空白节点是标了「待建」的端点，不是卡。",
  "stats": {
-  "nodes": 83,
-  "built": 70,
+  "nodes": 96,
+  "built": 83,
   "blank": 13,
   "edges": 116,
-  "components": 31,
+  "components": 44,
   "bridges": 3,
   "pairing": {
    "missing": 15,
@@ -39,6 +39,17 @@
    "component": "C1"
   },
   {
+   "ku": "units/persons/ahiram",
+   "slug": "ahiram",
+   "built": true,
+   "title": "阿希雷姆（Ahiram）",
+   "type": "person",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C8"
+  },
+  {
    "ku": "units/places/arnhem-land",
    "slug": "arnhem-land",
    "built": true,
@@ -69,7 +80,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C8"
+   "component": "C9"
   },
   {
    "ku": "units/terms/aurignacian",
@@ -91,7 +102,18 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C9"
+   "component": "C10"
+  },
+  {
+   "ku": "units/works/bireme-undated",
+   "slug": "bireme-undated",
+   "built": true,
+   "title": "双排桨快艇（型制）",
+   "type": "work",
+   "sub_type": "vehicle",
+   "in": 0,
+   "out": 0,
+   "component": "C11"
   },
   {
    "ku": "units/materials/bronze",
@@ -102,7 +124,29 @@
    "sub_type": "metal",
    "in": 0,
    "out": 0,
-   "component": "C10"
+   "component": "C12"
+  },
+  {
+   "ku": "units/places/byblos",
+   "slug": "byblos",
+   "built": true,
+   "title": "比布鲁斯（Byblos）",
+   "type": "place",
+   "sub_type": "city",
+   "in": 0,
+   "out": 0,
+   "component": "C13"
+  },
+  {
+   "ku": "units/places/carthage",
+   "slug": "carthage",
+   "built": true,
+   "title": "迦太基（Carthage）",
+   "type": "place",
+   "sub_type": "city",
+   "in": 0,
+   "out": 0,
+   "component": "C14"
   },
   {
    "ku": "units/works/cave-painting-bce40000",
@@ -179,7 +223,7 @@
    "sub_type": "ceramics",
    "in": 0,
    "out": 0,
-   "component": "C11"
+   "component": "C15"
   },
   {
    "ku": "units/works/ch02-fig02-bce0400",
@@ -190,7 +234,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C12"
+   "component": "C16"
   },
   {
    "ku": "units/works/ch02-fig04-bce0560",
@@ -201,7 +245,29 @@
    "sub_type": "product",
    "in": 0,
    "out": 0,
-   "component": "C13"
+   "component": "C17"
+  },
+  {
+   "ku": "units/works/ch02-fig05-bce0400",
+   "slug": "ch02-fig05-bce0400",
+   "built": true,
+   "title": "图2.05 雅典三排桨座战船",
+   "type": "work",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C18"
+  },
+  {
+   "ku": "units/works/ch02-fig06-bce1000",
+   "slug": "ch02-fig06-bce1000",
+   "built": true,
+   "title": "图2.06 阿希雷姆石棺",
+   "type": "work",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C19"
   },
   {
    "ku": "units/works/chariot-undated",
@@ -212,7 +278,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C14"
+   "component": "C20"
   },
   {
    "ku": "units/terms/city-state",
@@ -223,7 +289,7 @@
    "sub_type": "social_form_name",
    "in": 0,
    "out": 0,
-   "component": "C15"
+   "component": "C21"
   },
   {
    "ku": "units/materials/clay",
@@ -245,7 +311,7 @@
    "sub_type": "product",
    "in": 0,
    "out": 0,
-   "component": "C16"
+   "component": "C22"
   },
   {
    "ku": "units/persons/croesus",
@@ -256,7 +322,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C17"
+   "component": "C23"
   },
   {
    "ku": "units/terms/cuneiform",
@@ -278,7 +344,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C18"
+   "component": "C24"
   },
   {
    "ku": "units/persons/cyrus-the-great",
@@ -289,7 +355,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C19"
+   "component": "C25"
   },
   {
    "ku": "units/persons/daniel-wilson",
@@ -325,6 +391,28 @@
    "component": "C1"
   },
   {
+   "ku": "units/places/fertile-crescent",
+   "slug": "fertile-crescent",
+   "built": true,
+   "title": "新月沃地（Fertile Crescent）",
+   "type": "place",
+   "sub_type": "region",
+   "in": 0,
+   "out": 0,
+   "component": "C26"
+  },
+  {
+   "ku": "units/procedures/glass-blowing",
+   "slug": "glass-blowing",
+   "built": true,
+   "title": "吹制玻璃（glass blowing）",
+   "type": "procedure",
+   "sub_type": "craft_technique",
+   "in": 0,
+   "out": 0,
+   "component": "C27"
+  },
+  {
    "ku": "units/materials/greenstone",
    "slug": "greenstone",
    "built": true,
@@ -355,7 +443,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C20"
+   "component": "C28"
   },
   {
    "ku": "units/works/holmgaard-bow-bce9000",
@@ -421,7 +509,7 @@
    "sub_type": "metal",
    "in": 0,
    "out": 0,
-   "component": "C21"
+   "component": "C29"
   },
   {
    "ku": "units/terms/jomon",
@@ -487,7 +575,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C22"
+   "component": "C30"
   },
   {
    "ku": "units/terms/mesolithic",
@@ -608,7 +696,40 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C23"
+   "component": "C31"
+  },
+  {
+   "ku": "units/places/phoenicia",
+   "slug": "phoenicia",
+   "built": true,
+   "title": "腓尼基（Phoenicia）",
+   "type": "place",
+   "sub_type": "region",
+   "in": 0,
+   "out": 0,
+   "component": "C32"
+  },
+  {
+   "ku": "units/terms/phoenician-alphabet",
+   "slug": "phoenician-alphabet",
+   "built": true,
+   "title": "腓尼基字母（Phoenician alphabet）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "in": 0,
+   "out": 0,
+   "component": "C33"
+  },
+  {
+   "ku": "units/groups/phoenicians",
+   "slug": "phoenicians",
+   "built": true,
+   "title": "腓尼基人（Phoenicians）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 0,
+   "out": 0,
+   "component": "C34"
   },
   {
    "ku": "units/works/plow-6000bp",
@@ -619,7 +740,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C24"
+   "component": "C35"
   },
   {
    "ku": "units/works/pot-bce12000",
@@ -641,7 +762,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C25"
+   "component": "C36"
   },
   {
    "ku": "units/works/seal-undated",
@@ -652,7 +773,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C26"
+   "component": "C37"
   },
   {
    "ku": "units/works/sickle-18000bp",
@@ -732,6 +853,28 @@
    "component": "C5"
   },
   {
+   "ku": "units/works/trireme-undated",
+   "slug": "trireme-undated",
+   "built": true,
+   "title": "三排桨座战船（型制）",
+   "type": "work",
+   "sub_type": "vehicle",
+   "in": 0,
+   "out": 0,
+   "component": "C38"
+  },
+  {
+   "ku": "units/materials/tyrian-purple",
+   "slug": "tyrian-purple",
+   "built": true,
+   "title": "叙利亚紫（Tyrian purple）",
+   "type": "material",
+   "sub_type": "textile",
+   "in": 0,
+   "out": 0,
+   "component": "C39"
+  },
+  {
    "ku": "units/terms/ubaid",
    "slug": "ubaid",
    "built": true,
@@ -740,7 +883,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C27"
+   "component": "C40"
   },
   {
    "ku": "units/terms/uruk",
@@ -751,7 +894,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C28"
+   "component": "C41"
   },
   {
    "ku": "units/works/wheeled-vehicle-bce3500",
@@ -762,7 +905,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C29"
+   "component": "C42"
   },
   {
    "ku": "units/publications/world-history-a-new-perspective",
@@ -773,7 +916,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C30"
+   "component": "C43"
   },
   {
    "ku": "units/publications/world-history-roberts",
@@ -784,7 +927,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C31"
+   "component": "C44"
   },
   {
    "ku": "units/places/aurignac",
@@ -1990,12 +2133,22 @@
   {
    "size": 1,
    "members": [
+    "ahiram"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C8"
+  },
+  {
+   "size": 1,
+   "members": [
     "assyrians"
    ],
    "types": {
     "group": 1
    },
-   "id": "C8"
+   "id": "C9"
   },
   {
    "size": 1,
@@ -2005,22 +2158,12 @@
    "types": {
     "event": 1
    },
-   "id": "C9"
-  },
-  {
-   "size": 1,
-   "members": [
-    "bronze"
-   ],
-   "types": {
-    "material": 1
-   },
    "id": "C10"
   },
   {
    "size": 1,
    "members": [
-    "ch02-fig01-bce4500"
+    "bireme-undated"
    ],
    "types": {
     "work": 1
@@ -2030,47 +2173,47 @@
   {
    "size": 1,
    "members": [
-    "ch02-fig02-bce0400"
+    "bronze"
    ],
    "types": {
-    "work": 1
+    "material": 1
    },
    "id": "C12"
   },
   {
    "size": 1,
    "members": [
-    "ch02-fig04-bce0560"
+    "byblos"
    ],
    "types": {
-    "work": 1
+    "place": 1
    },
    "id": "C13"
   },
   {
    "size": 1,
    "members": [
-    "chariot-undated"
+    "carthage"
    ],
    "types": {
-    "work": 1
+    "place": 1
    },
    "id": "C14"
   },
   {
    "size": 1,
    "members": [
-    "city-state"
+    "ch02-fig01-bce4500"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C15"
   },
   {
    "size": 1,
    "members": [
-    "coin-undated"
+    "ch02-fig02-bce0400"
    ],
    "types": {
     "work": 1
@@ -2080,17 +2223,17 @@
   {
    "size": 1,
    "members": [
-    "croesus"
+    "ch02-fig04-bce0560"
    ],
    "types": {
-    "person": 1
+    "work": 1
    },
    "id": "C17"
   },
   {
    "size": 1,
    "members": [
-    "cylinder-seal-bce3400"
+    "ch02-fig05-bce0400"
    ],
    "types": {
     "work": 1
@@ -2100,57 +2243,57 @@
   {
    "size": 1,
    "members": [
-    "cyrus-the-great"
+    "ch02-fig06-bce1000"
    ],
    "types": {
-    "person": 1
+    "work": 1
    },
    "id": "C19"
   },
   {
    "size": 1,
    "members": [
-    "hittites"
+    "chariot-undated"
    ],
    "types": {
-    "group": 1
+    "work": 1
    },
    "id": "C20"
   },
   {
    "size": 1,
    "members": [
-    "iron"
+    "city-state"
    ],
    "types": {
-    "material": 1
+    "term": 1
    },
    "id": "C21"
   },
   {
    "size": 1,
    "members": [
-    "lydia"
+    "coin-undated"
    ],
    "types": {
-    "place": 1
+    "work": 1
    },
    "id": "C22"
   },
   {
    "size": 1,
    "members": [
-    "persians"
+    "croesus"
    ],
    "types": {
-    "group": 1
+    "person": 1
    },
    "id": "C23"
   },
   {
    "size": 1,
    "members": [
-    "plow-6000bp"
+    "cylinder-seal-bce3400"
    ],
    "types": {
     "work": 1
@@ -2160,12 +2303,122 @@
   {
    "size": 1,
    "members": [
+    "cyrus-the-great"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C25"
+  },
+  {
+   "size": 1,
+   "members": [
+    "fertile-crescent"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C26"
+  },
+  {
+   "size": 1,
+   "members": [
+    "glass-blowing"
+   ],
+   "types": {
+    "procedure": 1
+   },
+   "id": "C27"
+  },
+  {
+   "size": 1,
+   "members": [
+    "hittites"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C28"
+  },
+  {
+   "size": 1,
+   "members": [
+    "iron"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C29"
+  },
+  {
+   "size": 1,
+   "members": [
+    "lydia"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C30"
+  },
+  {
+   "size": 1,
+   "members": [
+    "persians"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C31"
+  },
+  {
+   "size": 1,
+   "members": [
+    "phoenicia"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C32"
+  },
+  {
+   "size": 1,
+   "members": [
+    "phoenician-alphabet"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C33"
+  },
+  {
+   "size": 1,
+   "members": [
+    "phoenicians"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C34"
+  },
+  {
+   "size": 1,
+   "members": [
+    "plow-6000bp"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C35"
+  },
+  {
+   "size": 1,
+   "members": [
     "potters-wheel-undated"
    ],
    "types": {
     "work": 1
    },
-   "id": "C25"
+   "id": "C36"
   },
   {
    "size": 1,
@@ -2175,7 +2428,27 @@
    "types": {
     "work": 1
    },
-   "id": "C26"
+   "id": "C37"
+  },
+  {
+   "size": 1,
+   "members": [
+    "trireme-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C38"
+  },
+  {
+   "size": 1,
+   "members": [
+    "tyrian-purple"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C39"
   },
   {
    "size": 1,
@@ -2185,7 +2458,7 @@
    "types": {
     "term": 1
    },
-   "id": "C27"
+   "id": "C40"
   },
   {
    "size": 1,
@@ -2195,7 +2468,7 @@
    "types": {
     "term": 1
    },
-   "id": "C28"
+   "id": "C41"
   },
   {
    "size": 1,
@@ -2205,7 +2478,7 @@
    "types": {
     "work": 1
    },
-   "id": "C29"
+   "id": "C42"
   },
   {
    "size": 1,
@@ -2215,7 +2488,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C30"
+   "id": "C43"
   },
   {
    "size": 1,
@@ -2225,7 +2498,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C31"
+   "id": "C44"
   }
  ],
  "pairing": [

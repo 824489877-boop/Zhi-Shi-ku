@@ -1,24 +1,24 @@
 {
  "note": "生成物：改卡片或 step6 输入后重跑 `python index.py`；本文件不含判读，只做定位。",
  "stats": {
-  "cards": 70,
-  "claims": 544,
+  "cards": 83,
+  "claims": 605,
   "evidence": 377,
   "relations": 116,
-  "terms": 7823,
+  "terms": 8464,
   "types": {
    "concept": 1,
    "event": 1,
-   "group": 4,
+   "group": 5,
    "institution": 1,
-   "material": 4,
-   "person": 6,
-   "place": 7,
-   "procedure": 1,
+   "material": 5,
+   "person": 7,
+   "place": 11,
+   "procedure": 2,
    "publication": 3,
    "taxon": 3,
-   "term": 16,
-   "work": 23
+   "term": 17,
+   "work": 27
   }
  },
  "cards": [
@@ -75,6 +75,32 @@
    "evidence": 10,
    "relations": 3,
    "tokens": 288
+  },
+  {
+   "slug": "ahiram",
+   "ku_id": "units/persons/ahiram",
+   "path": "step3/build/units/persons/ahiram.md",
+   "type": "person",
+   "sub_type": "other",
+   "role": "actor",
+   "title": "阿希雷姆（Ahiram）",
+   "name_en": "Ahiram",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "比布鲁斯",
+    "国王"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 77
   },
   {
    "slug": "arnhem-land",
@@ -212,6 +238,34 @@
    "tokens": 93
   },
   {
+   "slug": "bireme-undated",
+   "ku_id": "units/works/bireme-undated",
+   "path": "step3/build/units/works/bireme-undated.md",
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "title": "双排桨快艇（型制）",
+   "name_en": "bireme",
+   "aliases": [
+    "双排桨战船"
+   ],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "船舶",
+    "型制"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 159
+  },
+  {
    "slug": "bronze",
    "ku_id": "units/materials/bronze",
    "path": "step3/build/units/materials/bronze.md",
@@ -236,6 +290,57 @@
    "evidence": 0,
    "relations": 0,
    "tokens": 136
+  },
+  {
+   "slug": "byblos",
+   "ku_id": "units/places/byblos",
+   "path": "step3/build/units/places/byblos.md",
+   "type": "place",
+   "sub_type": "city",
+   "role": "subject",
+   "title": "比布鲁斯（Byblos）",
+   "name_en": "Byblos",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "城市"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 3,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 91
+  },
+  {
+   "slug": "carthage",
+   "ku_id": "units/places/carthage",
+   "path": "step3/build/units/places/carthage.md",
+   "type": "place",
+   "sub_type": "city",
+   "role": "subject",
+   "title": "迦太基（Carthage）",
+   "name_en": "Carthage",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "北非",
+    "城市"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 3,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 101
   },
   {
    "slug": "cave-painting-bce40000",
@@ -494,6 +599,66 @@
    "evidence": 0,
    "relations": 0,
    "tokens": 142
+  },
+  {
+   "slug": "ch02-fig05-bce0400",
+   "ku_id": "units/works/ch02-fig05-bce0400",
+   "path": "step3/build/units/works/ch02-fig05-bce0400.md",
+   "type": "work",
+   "sub_type": "other",
+   "role": "subject",
+   "title": "图2.05 雅典三排桨座战船",
+   "name_en": "Athenian trireme relief",
+   "aliases": [
+    "图2.05",
+    "三排桨座战船浅浮雕"
+   ],
+   "tags": [
+    "早期文明",
+    "希腊",
+    "战船",
+    "浮雕",
+    "图版"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 8,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 72
+  },
+  {
+   "slug": "ch02-fig06-bce1000",
+   "ku_id": "units/works/ch02-fig06-bce1000",
+   "path": "step3/build/units/works/ch02-fig06-bce1000.md",
+   "type": "work",
+   "sub_type": "other",
+   "role": "subject",
+   "title": "图2.06 阿希雷姆石棺",
+   "name_en": "Sarcophagus of Ahiram",
+   "aliases": [
+    "图2.06",
+    "阿希雷姆石棺"
+   ],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "石棺",
+    "铭文",
+    "图版"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 10,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 114
   },
   {
    "slug": "chariot-undated",
@@ -800,6 +965,61 @@
    "evidence": 5,
    "relations": 3,
    "tokens": 165
+  },
+  {
+   "slug": "fertile-crescent",
+   "ku_id": "units/places/fertile-crescent",
+   "path": "step3/build/units/places/fertile-crescent.md",
+   "type": "place",
+   "sub_type": "region",
+   "role": "subject",
+   "title": "新月沃地（Fertile Crescent）",
+   "name_en": "Fertile Crescent",
+   "aliases": [
+    "肥沃新月"
+   ],
+   "tags": [
+    "早期文明",
+    "新月沃地",
+    "区域"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 2,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 62
+  },
+  {
+   "slug": "glass-blowing",
+   "ku_id": "units/procedures/glass-blowing",
+   "path": "step3/build/units/procedures/glass-blowing.md",
+   "type": "procedure",
+   "sub_type": "craft_technique",
+   "role": "subject",
+   "title": "吹制玻璃（glass blowing）",
+   "name_en": "glass blowing",
+   "aliases": [
+    "吹制玻璃技术"
+   ],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "玻璃",
+    "工艺"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 3,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 71
   },
   {
    "slug": "greenstone",
@@ -1257,7 +1477,7 @@
    "confidence": "low",
    "derived": true,
    "soft_gaps": 2,
-   "claims": 5,
+   "claims": 4,
    "evidence": 0,
    "relations": 1,
    "tokens": 173
@@ -1498,6 +1718,85 @@
    "evidence": 0,
    "relations": 0,
    "tokens": 108
+  },
+  {
+   "slug": "phoenicia",
+   "ku_id": "units/places/phoenicia",
+   "path": "step3/build/units/places/phoenicia.md",
+   "type": "place",
+   "sub_type": "region",
+   "role": "subject",
+   "title": "腓尼基（Phoenicia）",
+   "name_en": "Phoenicia",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "区域"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 101
+  },
+  {
+   "slug": "phoenician-alphabet",
+   "ku_id": "units/terms/phoenician-alphabet",
+   "path": "step3/build/units/terms/phoenician-alphabet.md",
+   "type": "term",
+   "sub_type": "technical_term",
+   "role": "subject",
+   "title": "腓尼基字母（Phoenician alphabet）",
+   "name_en": "Phoenician alphabet",
+   "aliases": [
+    "腓尼基字母文字系统"
+   ],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "字母",
+    "文字"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 6,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 212
+  },
+  {
+   "slug": "phoenicians",
+   "ku_id": "units/groups/phoenicians",
+   "path": "step3/build/units/groups/phoenicians.md",
+   "type": "group",
+   "sub_type": "people",
+   "role": "actor",
+   "title": "腓尼基人（Phoenicians）",
+   "name_en": "Phoenicians",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "造船",
+    "字母"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 5,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 176
   },
   {
    "slug": "plow-6000bp",
@@ -1804,6 +2103,63 @@
    "tokens": 189
   },
   {
+   "slug": "trireme-undated",
+   "ku_id": "units/works/trireme-undated",
+   "path": "step3/build/units/works/trireme-undated.md",
+   "type": "work",
+   "sub_type": "vehicle",
+   "role": "subject",
+   "title": "三排桨座战船（型制）",
+   "name_en": "trireme",
+   "aliases": [
+    "三排桨战船"
+   ],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "船舶",
+    "型制"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 6,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 232
+  },
+  {
+   "slug": "tyrian-purple",
+   "ku_id": "units/materials/tyrian-purple",
+   "path": "step3/build/units/materials/tyrian-purple.md",
+   "type": "material",
+   "sub_type": "textile",
+   "role": "subject",
+   "title": "叙利亚紫（Tyrian purple）",
+   "name_en": "Tyrian purple",
+   "aliases": [
+    "泰尔紫",
+    "推罗紫"
+   ],
+   "tags": [
+    "早期文明",
+    "腓尼基",
+    "染料",
+    "材料"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 88
+  },
+  {
    "slug": "ubaid",
    "ku_id": "units/terms/ubaid",
    "path": "step3/build/units/terms/ubaid.md",
@@ -1945,6 +2301,11 @@
  "fields": {
   "action_name": [
    {
+    "card": "glass-blowing",
+    "type": "procedure",
+    "value": "吹制玻璃"
+   },
+   {
     "card": "levallois",
     "type": "procedure",
     "value": "勒瓦卢瓦技术（Levallois technique）"
@@ -2012,6 +2373,11 @@
     "card": "olduvai-gorge",
     "type": "place",
     "value": "坦桑尼亚"
+   },
+   {
+    "card": "phoenicia",
+    "type": "place",
+    "value": "西部地区，今黎巴嫩及叙利亚和以色列部分地区"
    }
   ],
   "applications": [
@@ -2034,6 +2400,11 @@
     "card": "iron",
     "type": "material",
     "value": "制作武器：赫梯人可能第一个用铁制武器，亚述人最有效用于军事（武器、战车、盔甲）"
+   },
+   {
+    "card": "tyrian-purple",
+    "type": "material",
+    "value": "用于紫色印染布匹，是腓尼基人的出口产品"
    }
   ],
   "attribution_status": [
@@ -2131,6 +2502,11 @@
     "value": "本卡是工业／文化名，不是地点——圣阿舍利是地点，另建 place；也不是单件手斧，具体出土件另建 work"
    },
    {
+    "card": "ahiram",
+    "type": "person",
+    "value": "本卡是阿希雷姆本人，不是阿希雷姆石棺（work 另建卡），不是比布鲁斯（place 另建卡）"
+   },
+   {
     "card": "arnhem-land",
     "type": "place",
     "value": "本卡是区域级空间单元，不是其中任一遗址（源内未点名，故不建 site 卡），也不是某幅具体岩画（不另建 work 卡）。「数百处遗迹」是区域内的计数，不拆分"
@@ -2159,6 +2535,16 @@
     "card": "bronze",
     "type": "material",
     "value": "本卡是青铜这一材料，不是铁（material 另建卡）；「铜」是源内与之对照的较软金属，不并入本卡"
+   },
+   {
+    "card": "byblos",
+    "type": "place",
+    "value": "本卡是城市，不是阿希雷姆（person 另建卡），不是阿希雷姆石棺（work 另建卡）"
+   },
+   {
+    "card": "carthage",
+    "type": "place",
+    "value": "本卡是北非的迦太基，「迦太基人」按裁定并入本卡，不另建 group 卡"
    },
    {
     "card": "city-state",
@@ -2194,6 +2580,16 @@
     "card": "english-lake-district",
     "type": "place",
     "value": "本卡是区域级空间单元，不是其境内的生产点（兰代尔派克斧头工场另建 place 卡）；也不是绿岩这一材料（另建 material 卡）。区域给的是「诸多地区之一」这一层，工场给的是具体产出"
+   },
+   {
+    "card": "fertile-crescent",
+    "type": "place",
+    "value": "本卡是新月沃地这一区域，不是美索不达米亚（place 另建卡），不是腓尼基（place 另建卡）"
+   },
+   {
+    "card": "glass-blowing",
+    "type": "procedure",
+    "value": "本卡是吹制玻璃工艺，不是腓尼基人（group 另建卡），不是玻璃材料（material 另建卡）"
    },
    {
     "card": "greenstone",
@@ -2316,6 +2712,21 @@
     "value": "本卡是波斯人族群，不是居鲁士大帝（person 另建卡），不是硬币（work 另建卡）"
    },
    {
+    "card": "phoenicia",
+    "type": "place",
+    "value": "本卡是地区，不是腓尼基人（group 另建卡），不是比布鲁斯等城市（place 另建卡）"
+   },
+   {
+    "card": "phoenician-alphabet",
+    "type": "term",
+    "value": "本卡是字母文字系统（term），不是阿希雷姆石棺（work 另建卡），不是楔形文字（term 另建卡）"
+   },
+   {
+    "card": "phoenicians",
+    "type": "group",
+    "value": "本卡是腓尼基人族群，不是腓尼基地区（place 另建卡），不是腓尼基字母（term 另建卡）"
+   },
+   {
     "card": "stone-age",
     "type": "term",
     "value": "本卡是时代总名，三个子时段各建卡；它也不是「史前」这一更大范畴，后者还含青铜与铁器时代"
@@ -2334,6 +2745,11 @@
     "card": "three-age-system",
     "type": "concept",
     "value": "本卡是分期体系，不是石器时代本身（term 另建卡），也不是「史前」这一范畴；石器时代内部再分旧、中、新三段，属该体系的下一层划分，另见石器时代卡"
+   },
+   {
+    "card": "tyrian-purple",
+    "type": "material",
+    "value": "本卡是染料这一材料，不是腓尼基人（group 另建卡），也不是印染布匹成品"
    },
    {
     "card": "ubaid",
@@ -2408,6 +2824,11 @@
     "value": "内部再分早期、中期与晚期三个相位"
    },
    {
+    "card": "phoenician-alphabet",
+    "type": "term",
+    "value": "经腓尼基商人传播至地中海，是该时期应用最广泛的文字系统"
+   },
+   {
     "card": "stone-age",
     "type": "term",
     "value": "以石制工具为标志；持续时间比其后两个时代长很多"
@@ -2470,9 +2891,26 @@
     "value": "未核"
    },
    {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
+    "type": "work",
+    "value": "未核"
+   },
+   {
     "card": "holmgaard-bow-bce9000",
     "type": "work",
     "value": "未核"
+   }
+  ],
+  "composition": [
+   {
+    "card": "tyrian-purple",
+    "type": "material",
+    "value": "从海螺中提取的独有染料"
    }
   ],
   "concept_zh": [
@@ -2584,6 +3022,16 @@
     "value": "公元前560—公元前546年"
    },
    {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "公元前 400 年"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
+    "type": "work",
+    "value": "公元前 10 世纪（图注）；正文称可追溯到公元前11世纪"
+   },
+   {
     "card": "chariot-undated",
     "type": "work",
     "value": "公元前2000年后由苏美尔人创造更轻便的两轮推车，后发展为军用二轮战车"
@@ -2642,6 +3090,11 @@
     "card": "tassili-rock-art-bce2500",
     "type": "work",
     "value": "公元前 2500 至前 1500 年"
+   },
+   {
+    "card": "trireme-undated",
+    "type": "work",
+    "value": "公元前6世纪结束前取代双排桨快艇"
    },
    {
     "card": "wheeled-vehicle-bce3500",
@@ -2709,6 +3162,11 @@
     "card": "paleolithic",
     "type": "term",
     "value": "石器时代三段中的第一段，内部又分为早期、中期和晚期"
+   },
+   {
+    "card": "phoenician-alphabet",
+    "type": "term",
+    "value": "腓尼基人在叙利亚北闪米特字母基础上发明的音标字母系统，被认为是首个字母文字系统"
    },
    {
     "card": "stone-age",
@@ -2838,6 +3296,16 @@
    },
    {
     "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
     "type": "work",
     "value": "未核"
    },
@@ -3023,6 +3491,11 @@
     "value": "带横向石片的斧子；典型为复合型：石制斧头加木杆"
    },
    {
+    "card": "bireme-undated",
+    "type": "work",
+    "value": "每边 15 到 25 个桨手；船首配锋利金属尖钉；配有桅杆和船帆"
+   },
+   {
     "card": "cave-painting-bce40000",
     "type": "work",
     "value": "叙事性画面，多绘鸟、动物与狩猎场景；风格化大于写实"
@@ -3118,6 +3591,11 @@
     "value": "人与动物同处的场面；表现畜牧情景而非狩猎情景"
    },
    {
+    "card": "trireme-undated",
+    "type": "work",
+    "value": "三层桨手位；单层甲板错层设计；桨手坐皮垫、身体来回滑动"
+   },
+   {
     "card": "wheeled-vehicle-bce3500",
     "type": "work",
     "value": "轮子中间有可供车轴穿过的孔洞"
@@ -3128,6 +3606,11 @@
     "card": "adze-bce7000",
     "type": "work",
     "value": "磨平或雕刻纹路粗糙的木头；砍伐森林植被、创建耕地与放牧地、制造房屋和船舶所用木材"
+   },
+   {
+    "card": "bireme-undated",
+    "type": "work",
+    "value": "战船；有限空间内把桨手数量增加为二倍以增航速；无风时命桨手划船"
    },
    {
     "card": "cave-painting-bce40000",
@@ -3171,6 +3654,16 @@
    },
    {
     "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
     "type": "work",
     "value": "未核"
    },
@@ -3230,6 +3723,11 @@
     "value": "割草或谷物；使用时依靠拉锯动作"
    },
    {
+    "card": "trireme-undated",
+    "type": "work",
+    "value": "战船；结合船帆与桨手两种推进方式；轻便易操纵，用于岛屿海岬间短途航行"
+   },
+   {
     "card": "wheeled-vehicle-bce3500",
     "type": "work",
     "value": "满足城市生活与建筑规划带来的人力和材料运输需求；牛和马先后作为拉车牲畜"
@@ -3262,6 +3760,11 @@
     "card": "persians",
     "type": "group",
     "value": "波斯人"
+   },
+   {
+    "card": "phoenicians",
+    "type": "group",
+    "value": "腓尼基人"
    }
   ],
   "historical_context": [
@@ -3318,6 +3821,16 @@
     "card": "ch02-fig04-bce0560",
     "type": "work",
     "value": "images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg；图2.04；版权信息 The Metropolitan Museum of Art, Gift of the American Society for the Excavation of Sardis, 1926 (26.59.2)；图像文件缺失"
+   },
+   {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "images/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg；图2.05；版权信息 Universal Images Group/SuperStock；图像文件缺失"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
+    "type": "work",
+    "value": "images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg；图2.06；版权信息 The Art Archive/Alamy；图像文件缺失"
    }
   ],
   "impact": [
@@ -3356,6 +3869,11 @@
     "card": "adze-bce7000",
     "type": "work",
     "value": "本卡是扁斧器类的型制，不是斧（图1.04 的绿岩斧为斧，另建卡）；两者以石片横向与否、装柄方式区分，不合并"
+   },
+   {
+    "card": "bireme-undated",
+    "type": "work",
+    "value": "本卡是双排桨快艇型制，不是三排桨座战船（work 另建卡），不是腓尼基人（group 另建卡）"
    },
    {
     "card": "cave-painting-bce40000",
@@ -3401,6 +3919,16 @@
     "card": "ch02-fig04-bce0560",
     "type": "work",
     "value": "本卡是图2.04 所示一枚金币，不是硬币型制（work 另建卡），不是克利萨斯王（person 另建卡）"
+   },
+   {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "本卡是图2.05 所示雅典三排桨座战船的浅浮雕，不是三排桨座战船这一船型（work 另建卡）"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
+    "type": "work",
+    "value": "本卡是图2.06 所示阿希雷姆石棺，不是阿希雷姆（person 另建卡），不是腓尼基字母（term 另建卡）"
    },
    {
     "card": "chariot-undated",
@@ -3463,6 +3991,11 @@
     "value": "本卡是阿杰尔高原这一批同产地、同题材的岩画，不逐幅建卡；与洞穴壁画型制卡以产地、年代与题材区分，不合并"
    },
    {
+    "card": "trireme-undated",
+    "type": "work",
+    "value": "本卡是三排桨座战船型制，不是双排桨快艇（work 另建卡），不是图2.05 雅典三排桨座战船（work 另建卡）"
+   },
+   {
     "card": "wheeled-vehicle-bce3500",
     "type": "work",
     "value": "本卡是轮车型制，不是双轮战车（另建卡），也不是带辐条的轮子（源内归入战车演变）"
@@ -3476,6 +4009,11 @@
    }
   ],
   "major_contributions": [
+   {
+    "card": "ahiram",
+    "type": "person",
+    "value": "其石棺刻有现存最早的腓尼基字母，可追溯到公元前11世纪"
+   },
    {
     "card": "croesus",
     "type": "person",
@@ -3527,6 +4065,11 @@
     "card": "iron",
     "type": "material",
     "value": "铁"
+   },
+   {
+    "card": "tyrian-purple",
+    "type": "material",
+    "value": "叙利亚紫"
    }
   ],
   "medium_material": [
@@ -3569,6 +4112,11 @@
     "card": "ch02-fig01-bce4500",
     "type": "work",
     "value": "彩陶（奥贝德时期工匠创造）"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
+    "type": "work",
+    "value": "石灰岩"
    },
    {
     "card": "cylinder-seal-bce3400",
@@ -3631,6 +4179,11 @@
     "card": "hittites",
     "type": "group",
     "value": "定居在安纳托利亚"
+   },
+   {
+    "card": "phoenicians",
+    "type": "group",
+    "value": "定居于新月沃地、占领西部地区（今黎巴嫩及叙利亚和以色列部分地区）"
    }
   ],
   "modern_name": [
@@ -3640,9 +4193,24 @@
     "value": "阿纳姆地（Arnhem Land），位于澳大利亚北部"
    },
    {
+    "card": "byblos",
+    "type": "place",
+    "value": "比布鲁斯，腓尼基的主要城市之一"
+   },
+   {
+    "card": "carthage",
+    "type": "place",
+    "value": "迦太基，腓尼基在北非的殖民地"
+   },
+   {
     "card": "english-lake-district",
     "type": "place",
     "value": "英国湖区"
+   },
+   {
+    "card": "fertile-crescent",
+    "type": "place",
+    "value": "新月沃地，包括美索不达米亚"
    },
    {
     "card": "langdale-pike-axe-factory",
@@ -3668,9 +4236,19 @@
     "card": "olduvai-gorge",
     "type": "place",
     "value": "奥杜韦峡谷，位于坦桑尼亚"
+   },
+   {
+    "card": "phoenicia",
+    "type": "place",
+    "value": "腓尼基，即如今的黎巴嫩以及叙利亚和以色列部分地区"
    }
   ],
   "name_original": [
+   {
+    "card": "ahiram",
+    "type": "person",
+    "value": "Ahiram"
+   },
    {
     "card": "croesus",
     "type": "person",
@@ -3705,6 +4283,11 @@
    }
   ],
   "occupation": [
+   {
+    "card": "ahiram",
+    "type": "person",
+    "value": "比布鲁斯国王"
+   },
    {
     "card": "croesus",
     "type": "person",
@@ -3754,11 +4337,35 @@
     "value": "19 世纪初由托姆森系统总结"
    }
   ],
+  "period_active": [
+   {
+    "card": "phoenicians",
+    "type": "group",
+    "value": "公元前1550年左右开始活跃；文化高峰公元前1200年到公元前800年"
+   }
+  ],
+  "period_developed": [
+   {
+    "card": "glass-blowing",
+    "type": "procedure",
+    "value": "公元前50年左右（源内「一些学者认为」）"
+   }
+  ],
   "period_role": [
    {
     "card": "arnhem-land",
     "type": "place",
     "value": "岩石艺术极丰富：原住民艺术家创造的遗迹有数百处，图画上千幅，其中大多数为绘画；与中央邦礼堂洞穴石刻、欧莱里地区石刻同列于源内的早期岩石艺术举例"
+   },
+   {
+    "card": "byblos",
+    "type": "place",
+    "value": "腓尼基主要城市；现存最早腓尼基字母（阿希雷姆石棺）出土地，公元前11世纪"
+   },
+   {
+    "card": "carthage",
+    "type": "place",
+    "value": "成为主要的商业力量；迦太基人与雅典人发明更大的四排桨和五排桨座帆船"
    },
    {
     "card": "english-lake-district",
@@ -3783,12 +4390,17 @@
    {
     "card": "mesopotamia",
     "type": "place",
-    "value": "「文明」概念下的生活方式首次出现的地区"
+    "value": "「文明」概念下的生活方式首次出现的地区；黏土资源非常丰富，而石头、木材、金属则较为稀缺"
    },
    {
     "card": "olduvai-gorge",
     "type": "place",
     "value": "20 世纪 30 年代，路易斯·利基在此发现第一批奥杜韦类型的工具；奥杜韦文化由此得名，源内称这批样品是现存最早可辨识的工具"
+   },
+   {
+    "card": "phoenicia",
+    "type": "place",
+    "value": "腓尼基人的占领地；主要城市有比布鲁斯、西顿、泰尔及北非殖民地等"
    }
   ],
   "process": [
@@ -3964,13 +4576,11 @@
     "card": "persians",
     "type": "group",
     "value": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像"
-   }
-  ],
-  "resources": [
+   },
    {
-    "card": "mesopotamia",
-    "type": "place",
-    "value": "黏土资源非常丰富，而石头、木材、金属则较为稀缺"
+    "card": "phoenicians",
+    "type": "group",
+    "value": "作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统"
    }
   ],
   "roles": [
@@ -4074,6 +4684,11 @@
     "value": "早期绳文陶器的实例；绳文陶器样本被普遍认为是世界上最古老的陶器之一"
    },
    {
+    "card": "ch02-fig06-bce1000",
+    "type": "work",
+    "value": "刻有现存最早的腓尼基字母，可追溯到公元前11世纪"
+   },
+   {
     "card": "clay",
     "type": "material",
     "value": "对黏土的成功运用使器皿获得了恒定形态，这一形态自发明以来数世纪未变，陶罐因此可能仍是广泛应用的最古老的人工制品之一；源内据此把绳文陶罐判为早期工艺而非工具制造"
@@ -4132,6 +4747,11 @@
     "card": "tassili-rock-art-bce2500",
     "type": "work",
     "value": "被原文称为欧洲旧石器时代洞穴壁画之后此类绘画的最好例子"
+   },
+   {
+    "card": "trireme-undated",
+    "type": "work",
+    "value": "腓尼基船舶中最高效者，因其结合船帆与桨手进行整体系统构思"
    }
   ],
   "taxon_name_original": [
@@ -4368,6 +4988,11 @@
     "value": "旧石器时代"
    },
    {
+    "card": "phoenician-alphabet",
+    "type": "term",
+    "value": "腓尼基字母"
+   },
+   {
     "card": "stone-age",
     "type": "term",
     "value": "石器时代"
@@ -4425,6 +5050,11 @@
     "value": "200 万年前至公元前 10000 年"
    },
    {
+    "card": "phoenician-alphabet",
+    "type": "term",
+    "value": "现存最早样例可追溯到公元前11世纪"
+   },
+   {
     "card": "stone-age",
     "type": "term",
     "value": "内部三分：旧石器时代 200 万年前至公元前 10000 年；中石器时代 公元前 10000 至前 7000 年；新石器时代 公元前 7000 至前 2300 年"
@@ -4445,6 +5075,11 @@
     "card": "adze-bce7000",
     "type": "work",
     "value": "扁斧"
+   },
+   {
+    "card": "bireme-undated",
+    "type": "work",
+    "value": "双排桨快艇"
    },
    {
     "card": "cave-painting-bce40000",
@@ -4490,6 +5125,16 @@
     "card": "ch02-fig04-bce0560",
     "type": "work",
     "value": "吕底亚金币"
+   },
+   {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "雅典三排桨座战船，浅浮雕，希腊"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
+    "type": "work",
+    "value": "比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文"
    },
    {
     "card": "chariot-undated",
@@ -4555,6 +5200,11 @@
     "card": "transformations-of-man",
     "type": "publication",
     "value": "The Transformations of Man"
+   },
+   {
+    "card": "trireme-undated",
+    "type": "work",
+    "value": "三排桨座战船"
    },
    {
     "card": "wheeled-vehicle-bce3500",
@@ -4728,6 +5378,11 @@
     "value": "旧石器时代晚期已经存在一些分散的定居者，故第一个定居社会不始于新石器时代"
    },
    {
+    "card": "phoenician-alphabet",
+    "type": "term",
+    "value": "是多种字母文字系统直接或间接的源头；直接促进希腊和罗马字母，后形成阿拉伯、希伯来及可能的印度婆罗米字母（后者有争议）"
+   },
+   {
     "card": "stone-age",
     "type": "term",
     "value": "托姆森用它为不同地区、不同时代制造的史前古器物分类，并依年代顺序排列群组"
@@ -4791,6 +5446,16 @@
    },
    {
     "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig05-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig06-bce1000",
     "type": "work",
     "value": "未核"
    },
@@ -6281,6 +6946,7 @@
   },
   "10": {
    "cave-painting-bce40000": 1,
+   "ch02-fig06-bce1000": 3,
    "homo-neanderthalensis": 3,
    "homo-sapiens": 2,
    "lascaux": 1,
@@ -6297,10 +6963,28 @@
    "paleolithic": 5,
    "stone-age": 4
   },
+  "10th": {
+   "ch02-fig06-bce1000": 1
+  },
+  "11": {
+   "ahiram": 3,
+   "byblos": 3,
+   "ch02-fig06-bce1000": 5,
+   "phoenician-alphabet": 3
+  },
+  "11th": {
+   "ahiram": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 1,
+   "phoenician-alphabet": 1
+  },
   "12": {
    "city-state": 3,
    "jomon": 1,
    "sumer": 3
+  },
+  "1200": {
+   "phoenicians": 4
   },
   "12000": {
    "ch01-fig05-bce5000": 2,
@@ -6312,8 +6996,14 @@
    "chariot-undated": 2,
    "hittites": 2
   },
+  "15": {
+   "bireme-undated": 4
+  },
   "1500": {
    "tassili-rock-art-bce2500": 4
+  },
+  "1550": {
+   "phoenicians": 4
   },
   "170": {
    "acheulean": 4,
@@ -6388,6 +7078,13 @@
    "ch02-fig04-bce0560": 21,
    "coin-undated": 3
   },
+  "2.05": {
+   "ch02-fig05-bce0400": 21,
+   "trireme-undated": 3
+  },
+  "2.06": {
+   "ch02-fig06-bce1000": 21
+  },
   "2.6": {
    "homo-habilis": 1
   },
@@ -6422,6 +7119,9 @@
   },
   "2350": {
    "cylinder-seal-bce3400": 4
+  },
+  "25": {
+   "bireme-undated": 4
   },
   "2500": {
    "tassili-rock-art-bce2500": 4
@@ -6508,6 +7208,9 @@
    "cave-painting-bce40000": 1,
    "lascaux": 1
   },
+  "400": {
+   "ch02-fig05-bce0400": 4
+  },
   "4000": {
    "potters-wheel-undated": 2,
    "ubaid": 4,
@@ -6544,7 +7247,8 @@
    "oldowan": 2
   },
   "50": {
-   "ch01-fig02-bce500000": 1
+   "ch01-fig02-bce500000": 1,
+   "glass-blowing": 4
   },
   "500": {
    "ch01-fig02-bce500000": 1
@@ -6585,7 +7289,8 @@
    "battle-of-kadesh-bce1274": 1,
    "chariot-undated": 1,
    "hittites": 1,
-   "plow-6000bp": 1
+   "plow-6000bp": 1,
+   "trireme-undated": 3
   },
   "60": {
    "homo-neanderthalensis": 3
@@ -6598,6 +7303,9 @@
    "chariot-undated": 3,
    "hittites": 3,
    "plow-6000bp": 3
+  },
+  "6th": {
+   "trireme-undated": 1
   },
   "7": {
    "coin-undated": 3,
@@ -6617,6 +7325,9 @@
   "74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg": {
    "ch01-fig05-bce5000": 2
   },
+  "75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg": {
+   "ch02-fig05-bce0400": 2
+  },
   "7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg": {
    "ch02-fig04-bce0560": 2
   },
@@ -6627,6 +7338,9 @@
   "8": {
    "sickle-18000bp": 4
   },
+  "800": {
+   "phoenicians": 4
+  },
   "82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg": {
    "ch02-fig01-bce4500": 2
   },
@@ -6636,6 +7350,12 @@
   "9000": {
    "dugout-canoe-bce9000": 2,
    "holmgaard-bow-bce9000": 4
+  },
+  "9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg": {
+   "ch02-fig06-bce1000": 2
+  },
+  "abdomen": {
+   "trireme-undated": 1
   },
   "aboriginal": {
    "arnhem-land": 1,
@@ -6648,6 +7368,7 @@
    "homo-sapiens": 1,
    "mesolithic": 1,
    "national-museum-of-denmark": 1,
+   "phoenicians": 1,
    "ubaid": 1
   },
   "above": {
@@ -6688,10 +7409,14 @@
   },
   "across": {
    "ch02-fig01-bce4500": 1,
-   "homo-sapiens": 1
+   "homo-sapiens": 1,
+   "phoenician-alphabet": 1
   },
   "action": {
    "pot-bce12000": 1
+  },
+  "active": {
+   "phoenicians": 1
   },
   "activities": {
    "mumford": 1,
@@ -6722,7 +7447,9 @@
    "english-lake-district": 1
   },
   "africa": {
+   "carthage": 1,
    "homo-sapiens": 1,
+   "phoenicia": 1,
    "tassili-rock-art-bce2500": 1
   },
   "african": {
@@ -6772,11 +7499,18 @@
   "agriculture": {
    "ubaid": 1
   },
+  "ahiram": {
+   "ahiram": 14,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 5,
+   "phoenician-alphabet": 1
+  },
   "akkadian": {
    "ch02-fig02-bce0400": 4
   },
   "alamy": {
-   "ch02-fig01-bce4500": 2
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig06-bce1000": 2
   },
   "all": {
    "cave-painting-bce40000": 2,
@@ -6788,8 +7522,23 @@
   "alongside": {
    "world-history-roberts": 1
   },
+  "alphabet": {
+   "ahiram": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 1,
+   "phoenician-alphabet": 13,
+   "phoenicians": 1
+  },
+  "alphabetic": {
+   "phoenician-alphabet": 2,
+   "phoenicians": 1
+  },
+  "alphabets": {
+   "phoenician-alphabet": 1
+  },
   "also": {
    "adze-bce7000": 1,
+   "bireme-undated": 1,
    "ch01-fig05-bce5000": 1,
    "chariot-undated": 1,
    "cuneiform": 1,
@@ -6811,6 +7560,7 @@
    "acheulean": 1
   },
   "among": {
+   "fertile-crescent": 1,
    "jomon": 1,
    "lascaux": 1
   },
@@ -6850,6 +7600,9 @@
    "homo-neanderthalensis": 1,
    "wheeled-vehicle-bce3500": 1
   },
+  "arabic": {
+   "phoenician-alphabet": 1
+  },
   "archaeological": {
    "aurignacian": 1
   },
@@ -6865,7 +7618,8 @@
    "homo-neanderthalensis": 1
   },
   "archive": {
-   "ch02-fig01-bce4500": 2
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig06-bce1000": 2
   },
   "archivists": {
    "cylinder-seal-bce3400": 1
@@ -6895,7 +7649,9 @@
   },
   "around": {
    "cylinder-seal-bce3400": 1,
-   "seal-undated": 1
+   "glass-blowing": 1,
+   "seal-undated": 1,
+   "trireme-undated": 1
   },
   "arrangement": {
    "daniel-wilson": 1,
@@ -6910,6 +7666,7 @@
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
    "ch02-fig04-bce0560": 2,
+   "ch02-fig06-bce1000": 2,
    "lascaux": 3,
    "tassili-rock-art-bce2500": 1
   },
@@ -6939,6 +7696,12 @@
    "assyrians": 12,
    "chariot-undated": 1,
    "iron": 1
+  },
+  "athenian": {
+   "ch02-fig05-bce0400": 5
+  },
+  "athenians": {
+   "carthage": 1
   },
   "attack": {
    "battle-of-kadesh-bce1274": 1
@@ -6999,7 +7762,14 @@
    "persians": 1
   },
   "back": {
-   "plow-6000bp": 1
+   "plow-6000bp": 1,
+   "trireme-undated": 1
+  },
+  "banks": {
+   "trireme-undated": 1
+  },
+  "bas-relief": {
+   "ch02-fig05-bce0400": 1
   },
   "basalt": {
    "greenstone": 1
@@ -7010,14 +7780,20 @@
   "basic": {
    "pot-bce12000": 2
   },
+  "basis": {
+   "phoenician-alphabet": 1,
+   "phoenicians": 1
+  },
   "battle": {
    "battle-of-kadesh-bce1274": 13,
    "chariot-undated": 1,
    "hittites": 1
   },
   "bce": {
+   "ahiram": 1,
    "battle-of-kadesh-bce1274": 1,
    "bronze": 1,
+   "byblos": 1,
    "cave-painting-bce40000": 1,
    "ch01-fig02-bce500000": 1,
    "ch01-fig03-bce37000": 1,
@@ -7026,12 +7802,15 @@
    "ch02-fig01-bce4500": 1,
    "ch02-fig02-bce0400": 1,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig05-bce0400": 1,
+   "ch02-fig06-bce1000": 2,
    "chariot-undated": 2,
    "coin-undated": 2,
    "croesus": 1,
    "cuneiform": 1,
    "cylinder-seal-bce3400": 2,
    "cyrus-the-great": 1,
+   "glass-blowing": 1,
    "hittites": 1,
    "holmgaard-bow-bce9000": 1,
    "jomon": 1,
@@ -7042,8 +7821,11 @@
    "neolithic": 1,
    "paleolithic": 1,
    "persians": 1,
+   "phoenician-alphabet": 1,
+   "phoenicians": 2,
    "plow-6000bp": 1,
    "tassili-rock-art-bce2500": 1,
+   "trireme-undated": 1,
    "ubaid": 1,
    "uruk": 1,
    "wheeled-vehicle-bce3500": 1
@@ -7054,14 +7836,19 @@
   "bearing": {
    "seal-undated": 1
   },
+  "became": {
+   "phoenician-alphabet": 1
+  },
   "becoming": {
+   "carthage": 1,
    "cuneiform": 1
   },
   "before": {
    "clay": 1,
    "cuneiform": 1,
    "hunters-and-gatherers": 1,
-   "pot-bce12000": 1
+   "pot-bce12000": 1,
+   "trireme-undated": 1
   },
   "began": {
    "greenstone": 1,
@@ -7094,7 +7881,9 @@
   "between": {
    "aurignacian": 1,
    "battle-of-kadesh-bce1274": 1,
-   "potters-wheel-undated": 1
+   "phoenicians": 1,
+   "potters-wheel-undated": 1,
+   "trireme-undated": 1
   },
   "bevelled-rim": {
    "uruk": 1
@@ -7112,6 +7901,10 @@
   "birds": {
    "cave-painting-bce40000": 1
   },
+  "bireme": {
+   "bireme-undated": 5,
+   "trireme-undated": 1
+  },
   "blade": {
    "adze-bce7000": 1,
    "bronze": 1,
@@ -7126,6 +7919,9 @@
   },
   "block": {
    "holmgaard-bow-bce9000": 1
+  },
+  "blowing": {
+   "glass-blowing": 12
   },
   "boat": {
    "dugout-canoe-bce9000": 1
@@ -7163,6 +7959,9 @@
   "bows": {
    "holmgaard-bow-bce9000": 1
   },
+  "brahmi": {
+   "phoenician-alphabet": 1
+  },
   "brick": {
    "seal-undated": 1
   },
@@ -7193,17 +7992,29 @@
    "ch02-fig04-bce0560": 1,
    "croesus": 1
   },
+  "byblos": {
+   "ahiram": 1,
+   "byblos": 13,
+   "ch02-fig06-bce1000": 1,
+   "phoenicia": 1,
+   "phoenician-alphabet": 1
+  },
   "c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg": {
    "ch01-fig01-undated": 2
   },
   "called": {
+   "bireme-undated": 1,
    "city-state": 1,
    "homo-habilis": 1,
-   "oldowan": 1
+   "oldowan": 1,
+   "tyrian-purple": 1
   },
   "calls": {
    "holmgaard-bow-bce9000": 1,
    "tassili-rock-art-bce2500": 1
+  },
+  "calm": {
+   "bireme-undated": 1
   },
   "canal": {
    "city-state": 1
@@ -7220,15 +8031,31 @@
   "card": {
    "ch01-fig02-bce500000": 1
   },
+  "carried": {
+   "bireme-undated": 1
+  },
+  "carry": {
+   "trireme-undated": 1
+  },
   "carrying": {
    "seal-undated": 1
   },
   "cart": {
    "chariot-undated": 2
   },
+  "carthage": {
+   "carthage": 12
+  },
+  "carthaginians": {
+   "carthage": 1
+  },
   "carved": {
+   "ahiram": 1,
+   "byblos": 1,
    "cave-painting-bce40000": 1,
-   "cylinder-seal-bce3400": 2
+   "ch02-fig06-bce1000": 2,
+   "cylinder-seal-bce3400": 2,
+   "phoenician-alphabet": 1
   },
   "castillo": {
    "lascaux": 1
@@ -7252,12 +8079,17 @@
    "pot-bce12000": 1
   },
   "century": {
+   "ahiram": 1,
+   "byblos": 1,
    "ch02-fig02-bce0400": 1,
+   "ch02-fig06-bce1000": 2,
    "coin-undated": 1,
    "lydia": 1,
+   "phoenician-alphabet": 1,
    "stone-age": 1,
    "thomsen": 1,
-   "three-age-system": 1
+   "three-age-system": 1,
+   "trireme-undated": 1
   },
   "ceramic": {
    "ch01-fig05-bce5000": 5
@@ -7309,6 +8141,10 @@
    "chariot-undated": 2,
    "hittites": 1
   },
+  "chief": {
+   "byblos": 1,
+   "phoenicia": 1
+  },
   "chiefly": {
    "cuneiform": 1,
    "uruk": 1
@@ -7329,7 +8165,9 @@
    "world-history-roberts": 1
   },
   "cities": {
+   "byblos": 1,
    "city-state": 1,
+   "phoenicia": 1,
    "uruk": 1
   },
   "city": {
@@ -7378,6 +8216,9 @@
   "clive": {
    "world-history-a-new-perspective": 1
   },
+  "cloth": {
+   "tyrian-purple": 1
+  },
   "cobbles": {
    "handaxe-bce1700000": 1,
    "oldowan": 1
@@ -7405,6 +8246,15 @@
   "collections": {
    "national-museum-of-denmark": 1
   },
+  "colonies": {
+   "phoenicia": 1
+  },
+  "colonisers": {
+   "phoenicians": 1
+  },
+  "colony": {
+   "carthage": 1
+  },
   "combat": {
    "chariot-undated": 1,
    "cylinder-seal-bce3400": 1
@@ -7412,10 +8262,14 @@
   "combined": {
    "ch02-fig04-bce0560": 1
   },
+  "combining": {
+   "trireme-undated": 1
+  },
   "comes": {
    "ch01-fig04-bce3500": 1
   },
   "commercial": {
+   "carthage": 1,
    "cuneiform": 1
   },
   "commonly": {
@@ -7529,6 +8383,10 @@
   "create": {
    "thomsen": 1
   },
+  "crescent": {
+   "fertile-crescent": 13,
+   "phoenicians": 1
+  },
   "croesus": {
    "ch02-fig04-bce0560": 1,
    "coin-undated": 1,
@@ -7538,6 +8396,9 @@
   "cultivation": {
    "hunters-and-gatherers": 1,
    "neolithic": 1
+  },
+  "cultural": {
+   "phoenicians": 1
   },
   "culture": {
    "aurignacian": 1,
@@ -7564,6 +8425,9 @@
   "curved-blade": {
    "sickle-18000bp": 1
   },
+  "cushions": {
+   "trireme-undated": 1
+  },
   "cutting": {
    "ch01-fig01-undated": 1,
    "handaxe-bce1700000": 1,
@@ -7583,6 +8447,9 @@
   "daily": {
    "cave-painting-bce40000": 1
   },
+  "damage": {
+   "bireme-undated": 1
+  },
   "daniel": {
    "daniel-wilson": 14
   },
@@ -7593,6 +8460,12 @@
   },
   "darius": {
    "persians": 1
+  },
+  "datable": {
+   "ahiram": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 1,
+   "phoenician-alphabet": 1
   },
   "date": {
    "ch01-fig01-undated": 1,
@@ -7617,6 +8490,9 @@
   },
   "day": {
    "holmgaard-bow-bce9000": 1
+  },
+  "deck": {
+   "trireme-undated": 1
   },
   "decorated": {
    "ch01-fig05-bce5000": 1,
@@ -7667,12 +8543,14 @@
   },
   "described": {
    "assyrians": 1,
+   "carthage": 1,
    "homo-neanderthalensis": 1,
    "levallois": 1,
    "plow-6000bp": 1,
    "sumer": 1
   },
   "design": {
+   "bireme-undated": 1,
    "clay": 1,
    "holmgaard-bow-bce9000": 1,
    "seal-undated": 1,
@@ -7699,6 +8577,10 @@
   "device": {
    "potters-wheel-undated": 2
   },
+  "devised": {
+   "phoenician-alphabet": 1,
+   "phoenicians": 1
+  },
   "didier": {
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2
@@ -7717,6 +8599,12 @@
    "ch01-fig01-undated": 1,
    "ch01-fig05-bce5000": 1,
    "dugout-canoe-bce9000": 1
+  },
+  "direct": {
+   "phoenician-alphabet": 1
+  },
+  "directly": {
+   "phoenician-alphabet": 1
   },
   "disappeared": {
    "hunters-and-gatherers": 1
@@ -7776,6 +8664,9 @@
   "doors": {
    "seal-undated": 1
   },
+  "doubled": {
+   "bireme-undated": 1
+  },
   "drawn": {
    "lascaux": 1,
    "wheeled-vehicle-bce3500": 1,
@@ -7800,21 +8691,29 @@
   "dwellings": {
    "hunters-and-gatherers": 1
   },
+  "dye": {
+   "tyrian-purple": 1
+  },
   "each": {
    "city-state": 1,
    "cuneiform": 1,
    "sumer": 1
   },
   "earlier": {
+   "bireme-undated": 1,
    "plow-6000bp": 1
   },
   "earliest": {
+   "ahiram": 1,
+   "byblos": 1,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig06-bce1000": 1,
    "coin-undated": 1,
    "croesus": 1,
    "cuneiform": 1,
    "lydia": 1,
    "olduvai-gorge": 1,
+   "phoenician-alphabet": 1,
    "plow-6000bp": 1,
    "seal-undated": 1
   },
@@ -7856,6 +8755,9 @@
    "bronze": 1,
    "plow-6000bp": 1
   },
+  "efficient": {
+   "trireme-undated": 1
+  },
   "egyptians": {
    "battle-of-kadesh-bce1274": 1,
    "hittites": 1
@@ -7879,6 +8781,9 @@
   "enabling": {
    "coin-undated": 1
   },
+  "end": {
+   "trireme-undated": 1
+  },
   "ends": {
    "handaxe-bce1700000": 2
   },
@@ -7887,6 +8792,7 @@
    "hittites": 1
   },
   "enemy": {
+   "bireme-undated": 1,
    "chariot-undated": 1
   },
   "energy": {
@@ -7895,12 +8801,16 @@
   "english": {
    "acheulean": 1,
    "adze-bce7000": 1,
+   "ahiram": 1,
    "arnhem-land": 1,
    "arnhem-land-aboriginal-artists": 1,
    "assyrians": 1,
    "aurignacian": 1,
    "battle-of-kadesh-bce1274": 1,
+   "bireme-undated": 1,
    "bronze": 1,
+   "byblos": 1,
+   "carthage": 1,
    "cave-painting-bce40000": 1,
    "ch01-fig01-undated": 1,
    "ch01-fig02-bce500000": 2,
@@ -7910,6 +8820,8 @@
    "ch02-fig01-bce4500": 1,
    "ch02-fig02-bce0400": 1,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig05-bce0400": 1,
+   "ch02-fig06-bce1000": 1,
    "chariot-undated": 1,
    "city-state": 1,
    "clay": 1,
@@ -7921,6 +8833,8 @@
    "daniel-wilson": 1,
    "dugout-canoe-bce9000": 1,
    "english-lake-district": 9,
+   "fertile-crescent": 1,
+   "glass-blowing": 1,
    "greenstone": 2,
    "handaxe-bce1700000": 1,
    "hittites": 1,
@@ -7947,6 +8861,9 @@
    "olduvai-gorge": 1,
    "paleolithic": 1,
    "persians": 1,
+   "phoenicia": 1,
+   "phoenician-alphabet": 1,
+   "phoenicians": 1,
    "plow-6000bp": 1,
    "pot-bce12000": 1,
    "potters-wheel-undated": 1,
@@ -7958,6 +8875,8 @@
    "thomsen": 1,
    "three-age-system": 1,
    "transformations-of-man": 1,
+   "trireme-undated": 1,
+   "tyrian-purple": 1,
    "ubaid": 1,
    "uruk": 1,
    "wheeled-vehicle-bce3500": 1,
@@ -8016,6 +8935,7 @@
    "mousterian": 1
   },
   "example": {
+   "phoenician-alphabet": 1,
    "world-history-a-new-perspective": 1,
    "world-history-roberts": 1
   },
@@ -8027,6 +8947,9 @@
   },
   "excavation": {
    "ch02-fig04-bce0560": 2
+  },
+  "excelled": {
+   "phoenicians": 1
   },
   "exceptionally": {
    "arnhem-land": 1
@@ -8043,6 +8966,9 @@
   "existence": {
    "olduvai-gorge": 1
   },
+  "exported": {
+   "tyrian-purple": 1
+  },
   "expression": {
    "mumford": 1,
    "seal-undated": 1,
@@ -8052,7 +8978,8 @@
    "pot-bce12000": 1
   },
   "extracted": {
-   "english-lake-district": 1
+   "english-lake-district": 1,
+   "tyrian-purple": 1
   },
   "face": {
    "ch02-fig04-bce0560": 2,
@@ -8067,6 +8994,7 @@
    "langdale-pike-axe-factory": 4
   },
   "famed": {
+   "phoenicians": 1,
    "sumer": 1
   },
   "farming": {
@@ -8081,6 +9009,10 @@
   },
   "felling": {
    "handaxe-bce1700000": 1
+  },
+  "fertile": {
+   "fertile-crescent": 13,
+   "phoenicians": 1
   },
   "few": {
    "cave-painting-bce40000": 1
@@ -8097,6 +9029,8 @@
    "ch02-fig01-bce4500": 1,
    "ch02-fig02-bce0400": 1,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig05-bce0400": 1,
+   "ch02-fig06-bce1000": 1,
    "greenstone": 1,
    "langdale-pike-axe-factory": 2
   },
@@ -8120,6 +9054,8 @@
    "mesopotamia": 1,
    "olduvai-gorge": 1,
    "paleolithic": 2,
+   "phoenician-alphabet": 1,
+   "phoenicians": 1,
    "plow-6000bp": 1,
    "potters-wheel-undated": 2,
    "seal-undated": 1,
@@ -8193,6 +9129,12 @@
   "forms": {
    "acheulean": 1
   },
+  "forth": {
+   "trireme-undated": 1
+  },
+  "fostering": {
+   "phoenician-alphabet": 1
+  },
   "found": {
    "clay": 1,
    "leakey": 1,
@@ -8253,6 +9195,12 @@
   "giving": {
    "hittites": 1
   },
+  "glass": {
+   "glass-blowing": 12
+  },
+  "glass-making": {
+   "glass-blowing": 1
+  },
   "go": {
    "plow-6000bp": 1
   },
@@ -8277,9 +9225,22 @@
    "cyrus-the-great": 14,
    "persians": 1
   },
+  "greatest": {
+   "trireme-undated": 1
+  },
   "greatly": {
+   "bireme-undated": 1,
    "bronze": 1,
    "plow-6000bp": 1
+  },
+  "greece": {
+   "ch02-fig05-bce0400": 1
+  },
+  "greek": {
+   "phoenician-alphabet": 1
+  },
+  "greeks": {
+   "bireme-undated": 1
   },
   "greenstone": {
    "ch01-fig04-bce3500": 6,
@@ -8306,8 +9267,14 @@
   },
   "group": {
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
+   "carthage": 3,
+   "ch02-fig05-bce0400": 2,
    "cyrus-the-great": 3,
-   "hunters-and-gatherers": 2
+   "glass-blowing": 3,
+   "hunters-and-gatherers": 2,
+   "phoenicia": 3,
+   "tyrian-purple": 3
   },
   "groups": {
    "hunters-and-gatherers": 2,
@@ -8369,13 +9336,21 @@
   "head": {
    "adze-bce7000": 1
   },
+  "headlands": {
+   "trireme-undated": 1
+  },
   "heated": {
    "iron": 1
+  },
+  "hebrew": {
+   "phoenician-alphabet": 1
   },
   "held": {
    "cave-painting-bce40000": 1,
    "cuneiform": 1,
-   "dugout-canoe-bce9000": 1
+   "dugout-canoe-bce9000": 1,
+   "phoenician-alphabet": 1,
+   "phoenicians": 1
   },
   "hence": {
    "handaxe-bce1700000": 1
@@ -8389,7 +9364,11 @@
   "himself": {
    "croesus": 1
   },
+  "hips": {
+   "trireme-undated": 1
+  },
   "his": {
+   "ahiram": 1,
    "croesus": 1
   },
   "history": {
@@ -8404,6 +9383,9 @@
    "chariot-undated": 1,
    "hittites": 12,
    "iron": 1
+  },
+  "hold": {
+   "glass-blowing": 1
   },
   "hole": {
    "wheeled-vehicle-bce3500": 1
@@ -8487,6 +9469,8 @@
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
    "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 4,
+   "ch02-fig06-bce1000": 2,
    "seal-undated": 1
   },
   "imitated": {
@@ -8510,12 +9494,24 @@
   "included": {
    "ch02-fig01-bce4500": 1
   },
+  "includes": {
+   "fertile-crescent": 1
+  },
   "including": {
    "greenstone": 1,
    "ubaid": 1
   },
+  "increasing": {
+   "bireme-undated": 1
+  },
   "increasingly": {
    "cuneiform": 1
+  },
+  "indian": {
+   "phoenician-alphabet": 1
+  },
+  "indirect": {
+   "phoenician-alphabet": 1
   },
   "indus": {
    "seal-undated": 1
@@ -8540,7 +9536,8 @@
    "plow-6000bp": 1
   },
   "inscription": {
-   "ch02-fig02-bce0400": 5
+   "ch02-fig02-bce0400": 5,
+   "ch02-fig06-bce1000": 1
   },
   "instance": {
    "battle-of-kadesh-bce1274": 1,
@@ -8551,6 +9548,9 @@
   },
   "institution": {
    "langdale-pike-axe-factory": 2
+  },
+  "integrated": {
+   "trireme-undated": 1
   },
   "internal": {
    "three-age-system": 1
@@ -8585,7 +9585,12 @@
    "uruk": 1
   },
   "invented": {
+   "carthage": 1,
+   "glass-blowing": 1,
    "plow-6000bp": 1
+  },
+  "inventing": {
+   "phoenicians": 1
   },
   "invention": {
    "cuneiform": 1
@@ -8607,6 +9612,13 @@
    "stone-age": 1,
    "thomsen": 1,
    "three-age-system": 1
+  },
+  "islands": {
+   "trireme-undated": 1
+  },
+  "israel": {
+   "phoenicia": 1,
+   "phoenicians": 1
   },
   "itself": {
    "ch01-fig01-undated": 1,
@@ -8641,14 +9653,19 @@
    "cuneiform": 1
   },
   "kind": {
-   "greenstone": 1
+   "greenstone": 1,
+   "phoenicians": 1
   },
   "king": {
+   "ahiram": 1,
+   "byblos": 1,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig06-bce1000": 1,
    "city-state": 1,
    "coin-undated": 1,
    "croesus": 1,
-   "lydia": 1
+   "lydia": 1,
+   "phoenician-alphabet": 1
   },
   "king's": {
    "persians": 1
@@ -8678,6 +9695,9 @@
   "large": {
    "holmgaard-bow-bce9000": 1
   },
+  "larger": {
+   "carthage": 1
+  },
   "lascaux": {
    "lascaux": 14,
    "tassili-rock-art-bce2500": 1
@@ -8687,8 +9707,10 @@
   },
   "later": {
    "adze-bce7000": 1,
+   "carthage": 1,
    "chariot-undated": 1,
    "cuneiform": 1,
+   "phoenician-alphabet": 1,
    "sickle-18000bp": 1,
    "wheeled-vehicle-bce3500": 1
   },
@@ -8698,6 +9720,9 @@
   "lay": {
    "potters-wheel-undated": 1
   },
+  "layout": {
+   "trireme-undated": 1
+  },
   "leakey": {
    "leakey": 14,
    "olduvai-gorge": 1
@@ -8705,11 +9730,18 @@
   "learned": {
    "homo-sapiens": 1
   },
+  "leather": {
+   "trireme-undated": 1
+  },
   "leatherwork": {
    "ubaid": 1
   },
   "leaving": {
    "ch01-fig01-undated": 1
+  },
+  "lebanon": {
+   "phoenicia": 1,
+   "phoenicians": 1
   },
   "left": {
    "seal-undated": 1
@@ -8741,6 +9773,9 @@
    "transformations-of-man": 1,
    "wheeled-vehicle-bce3500": 1
   },
+  "light": {
+   "trireme-undated": 1
+  },
   "lighter": {
    "chariot-undated": 1
   },
@@ -8748,6 +9783,12 @@
    "levallois": 1,
    "mousterian": 1,
    "tassili-rock-art-bce2500": 1
+  },
+  "limestone": {
+   "ch02-fig06-bce1000": 1
+  },
+  "limited": {
+   "bireme-undated": 1
   },
   "line": {
    "clay": 1
@@ -8757,7 +9798,8 @@
    "croesus": 2
   },
   "little": {
-   "mesolithic": 1
+   "mesolithic": 1,
+   "trireme-undated": 1
   },
   "lived": {
    "paleolithic": 1
@@ -8820,6 +9862,9 @@
    "mesolithic": 1,
    "pot-bce12000": 1
   },
+  "major": {
+   "carthage": 1
+  },
   "make": {
    "english-lake-district": 1,
    "hittites": 1,
@@ -8837,8 +9882,12 @@
    "mumford": 1,
    "transformations-of-man": 14
   },
+  "manoeuvrable": {
+   "trireme-undated": 1
+  },
   "many": {
    "handaxe-bce1700000": 1,
+   "phoenician-alphabet": 1,
    "sumer": 1
   },
   "mark": {
@@ -8848,6 +9897,9 @@
    "acheulean": 1,
    "jomon": 1
   },
+  "mast": {
+   "bireme-undated": 1
+  },
   "material": {
    "assyrians": 4,
    "bronze": 3,
@@ -8855,6 +9907,7 @@
    "ch01-fig05-bce5000": 2,
    "clay": 2,
    "english-lake-district": 3,
+   "glass-blowing": 3,
    "greenstone": 1,
    "hittites": 3,
    "iron": 2,
@@ -8876,6 +9929,9 @@
   },
   "mechanical": {
    "potters-wheel-undated": 1
+  },
+  "mediterranean": {
+   "phoenician-alphabet": 1
   },
   "meet": {
    "wheeled-vehicle-bce3500": 1
@@ -8901,6 +9957,7 @@
   "mesopotamia": {
    "assyrians": 1,
    "ch02-fig02-bce0400": 1,
+   "fertile-crescent": 1,
    "mesopotamia": 4,
    "persians": 1,
    "sumer": 1,
@@ -8909,6 +9966,7 @@
    "wheeled-vehicle-bce3500": 1
   },
   "metal": {
+   "bireme-undated": 1,
    "bronze": 2,
    "iron": 1,
    "mesopotamia": 1,
@@ -9004,10 +10062,13 @@
    "assyrians": 1,
    "cuneiform": 1,
    "iron": 1,
-   "lascaux": 1
+   "lascaux": 1,
+   "phoenician-alphabet": 1,
+   "trireme-undated": 1
   },
   "mostly": {
-   "handaxe-bce1700000": 1
+   "handaxe-bce1700000": 1,
+   "trireme-undated": 1
   },
   "motifs": {
    "seal-undated": 1
@@ -9030,6 +10091,9 @@
   },
   "mumford's": {
    "hunters-and-gatherers": 1
+  },
+  "muscles": {
+   "trireme-undated": 1
   },
   "museum": {
    "ch01-fig05-bce5000": 2,
@@ -9119,6 +10183,10 @@
    "neolithic": 1
   },
   "north": {
+   "carthage": 1,
+   "phoenicia": 1,
+   "phoenician-alphabet": 2,
+   "phoenicians": 1,
    "tassili-rock-art-bce2500": 1
   },
   "northern": {
@@ -9135,7 +10203,8 @@
    "national-museum-of-denmark": 1
   },
   "number": {
-   "ch01-fig05-bce5000": 1
+   "ch01-fig05-bce5000": 1,
+   "trireme-undated": 1
   },
   "numbered": {
    "mode-1-to-mode-5": 1
@@ -9146,12 +10215,24 @@
   "numerous": {
    "uruk": 1
   },
+  "oar": {
+   "trireme-undated": 1
+  },
+  "oars": {
+   "bireme-undated": 1
+  },
   "object": {
    "ch01-fig02-bce500000": 1,
    "holmgaard-bow-bce9000": 1
   },
   "objects": {
    "seal-undated": 1
+  },
+  "occupied": {
+   "phoenicia": 1
+  },
+  "occupying": {
+   "phoenicians": 1
   },
   "ocr": {
    "mode-1-to-mode-5": 2
@@ -9187,6 +10268,7 @@
    "national-museum-of-denmark": 1
   },
   "one": {
+   "byblos": 1,
    "ch01-fig04-bce3500": 1,
    "ch02-fig04-bce0560": 1,
    "coin-undated": 2,
@@ -9200,6 +10282,7 @@
    "transformations-of-man": 1
   },
   "only": {
+   "bireme-undated": 1,
    "dugout-canoe-bce9000": 1,
    "langdale-pike-axe-factory": 1,
    "wheeled-vehicle-bce3500": 1
@@ -9229,6 +10312,9 @@
   },
   "originating": {
    "homo-sapiens": 1
+  },
+  "other": {
+   "fertile-crescent": 1
   },
   "out": {
    "cuneiform": 1
@@ -9303,6 +10389,8 @@
    "cylinder-seal-bce3400": 1
   },
   "parts": {
+   "phoenicia": 1,
+   "phoenicians": 1,
    "potters-wheel-undated": 1
   },
   "patron": {
@@ -9316,6 +10404,9 @@
    "jomon": 1,
    "pot-bce12000": 1
   },
+  "peak": {
+   "phoenicians": 1
+  },
   "pebbles": {
    "handaxe-bce1700000": 1
   },
@@ -9326,9 +10417,16 @@
    "assyrians": 1,
    "hittites": 1,
    "persians": 1,
+   "phoenicians": 1,
    "plow-6000bp": 1,
    "potters-wheel-undated": 1,
    "ubaid": 1
+  },
+  "peoples": {
+   "fertile-crescent": 1
+  },
+  "per": {
+   "bireme-undated": 1
   },
   "perhaps": {
    "croesus": 1
@@ -9340,7 +10438,8 @@
    "jomon": 2,
    "mesolithic": 1,
    "neolithic": 1,
-   "olduvai-gorge": 2
+   "olduvai-gorge": 2,
+   "phoenician-alphabet": 1
   },
   "period-specific": {
    "mode-1-to-mode-5": 1
@@ -9358,7 +10457,9 @@
   },
   "person": {
    "arnhem-land-aboriginal-artists": 2,
+   "byblos": 3,
    "ch02-fig04-bce0560": 2,
+   "ch02-fig06-bce1000": 3,
    "cylinder-seal-bce3400": 1,
    "homo-habilis": 2,
    "lydia": 3,
@@ -9375,8 +10476,30 @@
   "phases": {
    "paleolithic": 1
   },
+  "phoenicia": {
+   "phoenicia": 12
+  },
+  "phoenician": {
+   "ahiram": 1,
+   "bireme-undated": 1,
+   "byblos": 2,
+   "carthage": 1,
+   "ch02-fig06-bce1000": 2,
+   "phoenician-alphabet": 13,
+   "trireme-undated": 2
+  },
+  "phoenicians": {
+   "fertile-crescent": 1,
+   "glass-blowing": 1,
+   "phoenicia": 1,
+   "phoenician-alphabet": 1,
+   "phoenicians": 12,
+   "tyrian-purple": 1
+  },
   "phonetic": {
-   "cuneiform": 1
+   "cuneiform": 1,
+   "phoenician-alphabet": 1,
+   "phoenicians": 1
   },
   "phrase": {
    "hunters-and-gatherers": 1
@@ -9396,15 +10519,20 @@
   },
   "place": {
    "acheulean": 2,
+   "ahiram": 3,
    "arnhem-land-aboriginal-artists": 2,
+   "carthage": 1,
    "cave-painting-bce40000": 2,
    "ch01-fig04-bce3500": 2,
    "city-state": 2,
    "croesus": 3,
    "english-lake-district": 2,
+   "fertile-crescent": 6,
    "greenstone": 3,
    "langdale-pike-axe-factory": 2,
    "oldowan": 2,
+   "phoenicia": 2,
+   "phoenicians": 3,
    "sumer": 2
   },
   "plastic": {
@@ -9449,6 +10577,7 @@
   "possibly": {
    "hittites": 1,
    "iron": 1,
+   "phoenician-alphabet": 1,
    "ubaid": 1
   },
   "pot": {
@@ -9474,6 +10603,7 @@
    "uruk": 1
   },
   "power": {
+   "carthage": 1,
    "potters-wheel-undated": 1
   },
   "practising": {
@@ -9505,7 +10635,9 @@
    "ch01-fig01-undated": 1
   },
   "present-day": {
-   "mesopotamia": 1
+   "mesopotamia": 1,
+   "phoenicia": 1,
+   "phoenicians": 1
   },
   "presented": {
    "homo-habilis": 1
@@ -9562,6 +10694,9 @@
   "proved": {
    "cylinder-seal-bce3400": 1
   },
+  "prow": {
+   "bireme-undated": 1
+  },
   "public": {
    "daniel-wilson": 1,
    "seal-undated": 1
@@ -9580,14 +10715,26 @@
   "purchase": {
    "ch02-fig02-bce0400": 2
   },
+  "purple": {
+   "tyrian-purple": 13
+  },
+  "purple-dyed": {
+   "tyrian-purple": 1
+  },
   "purposes": {
    "iron": 1
+  },
+  "quadriremes": {
+   "carthage": 1
   },
   "quarried": {
    "ch01-fig04-bce3500": 1
   },
   "quartz": {
    "handaxe-bce1700000": 1
+  },
+  "quinqueremes": {
+   "carthage": 1
   },
   "raised": {
    "bronze": 1,
@@ -9643,9 +10790,11 @@
    "arnhem-land": 1,
    "ch02-fig01-bce4500": 1,
    "english-lake-district": 1,
+   "fertile-crescent": 1,
    "lydia": 1,
    "mesopotamia": 1,
    "persians": 1,
+   "phoenicia": 1,
    "plow-6000bp": 1
   },
   "region's": {
@@ -9667,6 +10816,7 @@
    "potters-wheel-undated": 1
   },
   "relief": {
+   "ch02-fig05-bce0400": 4,
    "cylinder-seal-bce3400": 1
   },
   "reliefs": {
@@ -9679,6 +10829,10 @@
    "ch02-fig04-bce0560": 1,
    "uruk": 1
   },
+  "replaced": {
+   "bireme-undated": 1,
+   "trireme-undated": 1
+  },
   "represented": {
    "aurignacian": 1
   },
@@ -9690,6 +10844,9 @@
   },
   "resembled": {
    "cuneiform": 1
+  },
+  "resorting": {
+   "bireme-undated": 1
   },
   "resting": {
    "plow-6000bp": 1
@@ -9723,6 +10880,9 @@
   "rolled": {
    "cylinder-seal-bce3400": 1
   },
+  "roman": {
+   "phoenician-alphabet": 1
+  },
   "rotate": {
    "potters-wheel-undated": 1
   },
@@ -9743,6 +10903,10 @@
    "lascaux": 1,
    "uruk": 1
   },
+  "rowers": {
+   "bireme-undated": 2,
+   "trireme-undated": 2
+  },
   "ruler": {
    "cyrus-the-great": 1
   },
@@ -9752,11 +10916,18 @@
   "running": {
    "paleolithic": 1
   },
+  "runs": {
+   "trireme-undated": 1
+  },
   "sahara": {
    "tassili-rock-art-bce2500": 1
   },
   "said": {
    "national-museum-of-denmark": 1
+  },
+  "sail": {
+   "bireme-undated": 1,
+   "trireme-undated": 1
   },
   "saint-acheul": {
    "acheulean": 1
@@ -9776,8 +10947,17 @@
    "homo-neanderthalensis": 2,
    "homo-sapiens": 12
   },
+  "sarcophagus": {
+   "ahiram": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 5,
+   "phoenician-alphabet": 1
+  },
   "sardis": {
    "ch02-fig04-bce0560": 2
+  },
+  "sat": {
+   "trireme-undated": 1
   },
   "sawing": {
    "sickle-18000bp": 1
@@ -9804,6 +10984,7 @@
   "scholars": {
    "cuneiform": 1,
    "dugout-canoe-bce9000": 1,
+   "glass-blowing": 1,
    "potters-wheel-undated": 1
   },
   "school": {
@@ -9818,6 +10999,15 @@
   "scribes": {
    "cuneiform": 1
   },
+  "scripts": {
+   "phoenician-alphabet": 1
+  },
+  "sea": {
+   "tyrian-purple": 1
+  },
+  "seafarers": {
+   "phoenicians": 1
+  },
   "seal": {
    "coin-undated": 2,
    "cylinder-seal-bce3400": 6,
@@ -9826,6 +11016,10 @@
   "seals": {
    "seal-undated": 2,
    "sumer": 1
+  },
+  "semitic": {
+   "phoenician-alphabet": 2,
+   "phoenicians": 1
   },
   "sentence": {
    "dugout-canoe-bce9000": 1,
@@ -9867,9 +11061,11 @@
   },
   "settled": {
    "adze-bce7000": 1,
+   "fertile-crescent": 1,
    "hittites": 1,
    "hunters-and-gatherers": 2,
    "neolithic": 1,
+   "phoenicians": 1,
    "ubaid": 1
   },
   "settlement": {
@@ -9879,7 +11075,8 @@
    "arnhem-land": 1,
    "arnhem-land-aboriginal-artists": 1,
    "ch01-fig04-bce3500": 1,
-   "english-lake-district": 1
+   "english-lake-district": 1,
+   "phoenicians": 1
   },
   "shape": {
    "coin-undated": 1,
@@ -9891,6 +11088,9 @@
   },
   "shapes": {
    "handaxe-bce1700000": 1
+  },
+  "sharp": {
+   "bireme-undated": 1
   },
   "shaved": {
    "holmgaard-bow-bce9000": 1
@@ -9906,6 +11106,16 @@
   "ship": {
    "dugout-canoe-bce9000": 1
   },
+  "shipbuilding": {
+   "phoenicians": 1
+  },
+  "ships": {
+   "bireme-undated": 1,
+   "trireme-undated": 1
+  },
+  "short": {
+   "trireme-undated": 1
+  },
   "shown": {
    "ch01-fig01-undated": 1,
    "ch01-fig02-bce500000": 1,
@@ -9914,13 +11124,21 @@
    "ch01-fig05-bce5000": 1,
    "ch02-fig01-bce4500": 1,
    "ch02-fig02-bce0400": 1,
-   "ch02-fig04-bce0560": 1
+   "ch02-fig04-bce0560": 1,
+   "ch02-fig05-bce0400": 1,
+   "ch02-fig06-bce1000": 1
   },
   "sickle": {
    "sickle-18000bp": 4
   },
   "sickles": {
    "sickle-18000bp": 2
+  },
+  "side": {
+   "bireme-undated": 1
+  },
+  "sidon": {
+   "phoenicia": 1
   },
   "sign": {
    "coin-undated": 1,
@@ -9939,7 +11157,11 @@
   },
   "single": {
    "ch01-fig02-bce500000": 1,
-   "clay": 1
+   "clay": 1,
+   "trireme-undated": 1
+  },
+  "single-banked": {
+   "bireme-undated": 1
   },
   "site": {
    "arnhem-land": 2,
@@ -9950,6 +11172,9 @@
    "arnhem-land-aboriginal-artists": 1,
    "lascaux": 1
   },
+  "slid": {
+   "trireme-undated": 1
+  },
   "slowly": {
    "potters-wheel-undated": 1
   },
@@ -9958,6 +11183,9 @@
   },
   "smooth": {
    "adze-bce7000": 1
+  },
+  "snails": {
+   "tyrian-purple": 1
   },
   "so": {
    "ch01-fig04-bce3500": 1,
@@ -9989,6 +11217,7 @@
   "some": {
    "cave-painting-bce40000": 1,
    "city-state": 1,
+   "glass-blowing": 1,
    "handaxe-bce1700000": 1,
    "potters-wheel-undated": 1,
    "sumer": 1
@@ -9999,13 +11228,16 @@
   "source": {
    "assyrians": 1,
    "bronze": 1,
+   "carthage": 1,
    "ch01-fig02-bce500000": 1,
    "ch02-fig01-bce4500": 1,
    "dugout-canoe-bce9000": 1,
    "holmgaard-bow-bce9000": 1,
+   "phoenician-alphabet": 1,
    "plow-6000bp": 1,
    "sumer": 1,
    "tassili-rock-art-bce2500": 1,
+   "tyrian-purple": 1,
    "ubaid": 1
   },
   "source's": {
@@ -10027,6 +11259,10 @@
   "sowing": {
    "plow-6000bp": 1
   },
+  "space": {
+   "bireme-undated": 1,
+   "trireme-undated": 1
+  },
   "spain": {
    "cave-painting-bce40000": 1,
    "lascaux": 1
@@ -10041,11 +11277,17 @@
   "specific": {
    "seal-undated": 1
   },
+  "speed": {
+   "bireme-undated": 1
+  },
   "speeding": {
    "plow-6000bp": 1
   },
   "spherical": {
    "ch01-fig01-undated": 1
+  },
+  "spike": {
+   "bireme-undated": 1
   },
   "spoked": {
    "chariot-undated": 1
@@ -10054,13 +11296,17 @@
    "dugout-canoe-bce9000": 1
   },
   "spread": {
-   "homo-sapiens": 1
+   "homo-sapiens": 1,
+   "phoenician-alphabet": 1
   },
   "stable": {
    "ubaid": 1
   },
   "stages": {
    "homo-sapiens": 1
+  },
+  "staggered": {
+   "trireme-undated": 1
   },
   "stake": {
    "plow-6000bp": 1
@@ -10121,6 +11367,9 @@
   },
   "storeroom": {
    "seal-undated": 1
+  },
+  "stores": {
+   "trireme-undated": 1
   },
   "stratified": {
    "city-state": 1,
@@ -10206,12 +11455,19 @@
    "bronze": 1,
    "hittites": 1
   },
+  "superstock": {
+   "ch02-fig05-bce0400": 2
+  },
   "supplied": {
    "english-lake-district": 1,
    "greenstone": 1
   },
   "surviving": {
-   "holmgaard-bow-bce9000": 1
+   "ahiram": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 1,
+   "holmgaard-bow-bce9000": 1,
+   "phoenician-alphabet": 1
   },
   "sweeping": {
    "sickle-18000bp": 1
@@ -10228,15 +11484,23 @@
   },
   "syria": {
    "ch02-fig01-bce4500": 1,
-   "mesopotamia": 1
+   "mesopotamia": 1,
+   "phoenicia": 1,
+   "phoenicians": 1
+  },
+  "syrian": {
+   "tyrian-purple": 1
   },
   "system": {
    "coin-undated": 1,
    "cuneiform": 1,
    "daniel-wilson": 1,
    "national-museum-of-denmark": 1,
+   "phoenician-alphabet": 3,
+   "phoenicians": 1,
    "thomsen": 1,
-   "three-age-system": 12
+   "three-age-system": 12,
+   "trireme-undated": 1
   },
   "systematic": {
    "levallois": 1
@@ -10273,6 +11537,7 @@
   },
   "technique": {
    "clay": 1,
+   "glass-blowing": 1,
    "homo-neanderthalensis": 1,
    "levallois": 14,
    "mousterian": 2,
@@ -10298,6 +11563,7 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "city-state": 2,
    "cuneiform": 1,
    "homo-habilis": 2,
@@ -10312,6 +11578,8 @@
    "neolithic": 4,
    "olduvai-gorge": 2,
    "paleolithic": 2,
+   "phoenician-alphabet": 5,
+   "phoenicians": 3,
    "pot-bce12000": 2,
    "stone-age": 2,
    "three-age-system": 3
@@ -10326,7 +11594,8 @@
    "chariot-undated": 1,
    "hittites": 1,
    "seal-undated": 1,
-   "sumer": 1
+   "sumer": 1,
+   "trireme-undated": 1
   },
   "them": {
    "arnhem-land": 1,
@@ -10342,9 +11611,13 @@
   },
   "they": {
    "hittites": 1,
+   "phoenicians": 2,
    "seal-undated": 1,
    "tassili-rock-art-bce2500": 1,
    "ubaid": 1
+  },
+  "thigh": {
+   "trireme-undated": 1
   },
   "thin": {
    "ch01-fig01-undated": 1
@@ -10374,7 +11647,8 @@
    "neolithic": 1,
    "paleolithic": 1,
    "stone-age": 1,
-   "thomsen": 1
+   "thomsen": 1,
+   "trireme-undated": 1
   },
   "three-age": {
    "daniel-wilson": 1,
@@ -10384,6 +11658,9 @@
   "through": {
    "cyrus-the-great": 1,
    "persians": 1
+  },
+  "tied": {
+   "trireme-undated": 1
   },
   "tigris": {
    "mesopotamia": 1
@@ -10431,6 +11708,13 @@
    "ubaid": 1,
    "uruk": 1
   },
+  "traders": {
+   "phoenician-alphabet": 1,
+   "phoenicians": 1
+  },
+  "traditional": {
+   "trireme-undated": 1
+  },
   "transformations": {
    "mumford": 1,
    "transformations-of-man": 14
@@ -10457,6 +11741,10 @@
   },
   "tripartite": {
    "three-age-system": 1
+  },
+  "trireme": {
+   "ch02-fig05-bce0400": 5,
+   "trireme-undated": 5
   },
   "troops": {
    "chariot-undated": 1
@@ -10499,6 +11787,12 @@
   "typical": {
    "adze-bce7000": 1
   },
+  "tyre": {
+   "phoenicia": 1
+  },
+  "tyrian": {
+   "tyrian-purple": 12
+  },
   "ubaid": {
    "ch02-fig01-bce4500": 6,
    "plow-6000bp": 1,
@@ -10521,6 +11815,12 @@
    "lydia": 1,
    "mesopotamia": 1,
    "potters-wheel-undated": 1
+  },
+  "unique": {
+   "tyrian-purple": 1
+  },
+  "universal": {
+   "ch02-fig05-bce0400": 2
   },
   "unknown": {
    "uruk": 1
@@ -10560,6 +11860,7 @@
    "pot-bce12000": 1,
    "stone-age": 1,
    "three-age-system": 1,
+   "trireme-undated": 1,
    "uruk": 1
   },
   "used": {
@@ -10567,9 +11868,12 @@
    "ch01-fig05-bce5000": 1,
    "cuneiform": 1,
    "iron": 1,
+   "phoenician-alphabet": 1,
    "potters-wheel-undated": 2,
    "seal-undated": 2,
-   "sickle-18000bp": 1
+   "sickle-18000bp": 1,
+   "trireme-undated": 2,
+   "tyrian-purple": 1
   },
   "users": {
    "assyrians": 1,
@@ -10611,7 +11915,8 @@
    "plow-6000bp": 1
   },
   "very": {
-   "cave-painting-bce40000": 1
+   "cave-painting-bce40000": 1,
+   "trireme-undated": 1
   },
   "vessel": {
    "ch01-fig05-bce5000": 5,
@@ -10619,6 +11924,8 @@
    "pot-bce12000": 1
   },
   "vessels": {
+   "bireme-undated": 1,
+   "phoenicians": 1,
    "potters-wheel-undated": 1
   },
   "village": {
@@ -10644,6 +11951,10 @@
   "ward": {
    "chariot-undated": 1
   },
+  "warship": {
+   "bireme-undated": 1,
+   "trireme-undated": 1
+  },
   "wax": {
    "cave-painting-bce40000": 1
   },
@@ -10664,6 +11975,9 @@
    "hittites": 2,
    "iron": 1
   },
+  "weather": {
+   "bireme-undated": 1
+  },
   "weaving": {
    "ubaid": 1
   },
@@ -10676,9 +11990,13 @@
   "went": {
    "city-state": 1
   },
+  "west": {
+   "phoenicians": 1
+  },
   "western": {
    "coin-undated": 1,
-   "lydia": 1
+   "lydia": 1,
+   "phoenicia": 1
   },
   "wet": {
    "cuneiform": 1,
@@ -10725,7 +12043,8 @@
    "mumford": 1,
    "persians": 1,
    "potters-wheel-undated": 1,
-   "thomsen": 1
+   "thomsen": 1,
+   "trireme-undated": 1
   },
   "whoever": {
    "cylinder-seal-bce3400": 1
@@ -10740,6 +12059,7 @@
   "whose": {
    "ch02-fig04-bce0560": 1,
    "jomon": 1,
+   "phoenicia": 1,
    "plow-6000bp": 1,
    "uruk": 1,
    "world-history-a-new-perspective": 1
@@ -10749,7 +12069,8 @@
   },
   "widely": {
    "ch02-fig01-bce4500": 1,
-   "jomon": 1
+   "jomon": 1,
+   "phoenician-alphabet": 1
   },
   "wider": {
    "coin-undated": 1
@@ -10763,6 +12084,7 @@
    "national-museum-of-denmark": 1
   },
   "within": {
+   "bireme-undated": 1,
    "english-lake-district": 1,
    "langdale-pike-axe-factory": 1,
    "three-age-system": 1
@@ -10782,12 +12104,16 @@
   },
   "work": {
    "acheulean": 2,
+   "ahiram": 3,
    "arnhem-land": 2,
    "assyrians": 3,
    "aurignacian": 2,
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
+   "byblos": 3,
    "ch01-fig04-bce3500": 2,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
    "clay": 5,
    "croesus": 3,
    "cuneiform": 2,
@@ -10800,7 +12126,9 @@
    "lydia": 2,
    "oldowan": 2,
    "persians": 2,
+   "phoenician-alphabet": 3,
    "sumer": 2,
+   "trireme-undated": 6,
    "ubaid": 2
   },
   "worked": {
@@ -10838,6 +12166,7 @@
   },
   "writing": {
    "cuneiform": 1,
+   "phoenician-alphabet": 2,
    "seal-undated": 1,
    "sumer": 1
   },
@@ -10884,8 +12213,12 @@
    "olduvai-gorge": 2
   },
   "一些": {
+   "glass-blowing": 3,
    "paleolithic": 2,
    "potters-wheel-undated": 3
+  },
+  "一些学者认为": {
+   "glass-blowing": 2
   },
   "一件": {
    "ch01-fig01-undated": 6,
@@ -10909,6 +12242,7 @@
   },
   "一区": {
    "arnhem-land-aboriginal-artists": 2,
+   "fertile-crescent": 3,
    "sumer": 3
   },
   "一叙": {
@@ -10951,7 +12285,9 @@
    "wheeled-vehicle-bce3500": 1
   },
   "一地": {
-   "arnhem-land-aboriginal-artists": 3
+   "arnhem-land-aboriginal-artists": 3,
+   "phoenicia": 1,
+   "phoenicians": 1
   },
   "一型": {
    "cave-painting-bce40000": 3,
@@ -10959,7 +12295,8 @@
    "ch02-fig04-bce0560": 1
   },
   "一城": {
-   "mesopotamia": 1
+   "mesopotamia": 1,
+   "phoenicia": 1
   },
   "一处": {
    "arnhem-land": 2,
@@ -10990,7 +12327,8 @@
    "three-age-system": 2
   },
   "一工": {
-   "clay": 2
+   "clay": 2,
+   "glass-blowing": 1
   },
   "一幅": {
    "arnhem-land-aboriginal-artists": 2
@@ -11032,7 +12370,8 @@
    "clay": 1,
    "english-lake-district": 2,
    "iron": 3,
-   "jomon": 2
+   "jomon": 2,
+   "tyrian-purple": 3
   },
   "一条": {
    "greenstone": 2
@@ -11111,6 +12450,11 @@
    "ch01-fig03-bce37000": 1,
    "stone-age": 2
   },
+  "一船": {
+   "bireme-undated": 1,
+   "ch02-fig05-bce0400": 3,
+   "trireme-undated": 1
+  },
   "一艘": {
    "dugout-canoe-bce9000": 11
   },
@@ -11137,6 +12481,9 @@
   },
   "一进": {
    "arnhem-land": 2
+  },
+  "一道": {
+   "carthage": 1
   },
   "一遗": {
    "arnhem-land": 2,
@@ -11220,6 +12567,23 @@
    "paleolithic": 2,
    "stone-age": 2
   },
+  "三层": {
+   "trireme-undated": 3
+  },
+  "三层桨手位": {
+   "trireme-undated": 2
+  },
+  "三排": {
+   "bireme-undated": 3,
+   "ch02-fig05-bce0400": 23,
+   "trireme-undated": 23
+  },
+  "三排桨座战船": {
+   "trireme-undated": 10
+  },
+  "三排桨战船": {
+   "trireme-undated": 6
+  },
   "三时": {
    "daniel-wilson": 6,
    "mode-1-to-mode-5": 2,
@@ -11282,6 +12646,10 @@
   },
   "上即": {
    "cylinder-seal-bce3400": 1
+  },
+  "上发": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 1
   },
   "上大": {
    "stone-age": 2
@@ -11404,6 +12772,7 @@
   },
   "不另": {
    "arnhem-land": 2,
+   "carthage": 2,
    "cylinder-seal-bce3400": 3,
    "greenstone": 2,
    "homo-sapiens": 2,
@@ -11412,6 +12781,7 @@
   },
   "不另建": {
    "arnhem-land": 2,
+   "carthage": 2,
    "olduvai-gorge": 2
   },
   "不另建单件卡": {
@@ -11546,6 +12916,9 @@
   "不整": {
    "mumford": 2
   },
+  "不是三排桨座战船": {
+   "bireme-undated": 3
+  },
   "不是三时代体系": {
    "daniel-wilson": 1
   },
@@ -11561,6 +12934,9 @@
   "不是克利萨斯王": {
    "ch02-fig04-bce0560": 2,
    "lydia": 2
+  },
+  "不是其中任一城市": {
+   "phoenicia": 1
   },
   "不是其中任一文明": {
    "mesopotamia": 1
@@ -11587,6 +12963,9 @@
   "不是印章": {
    "cylinder-seal-bce3400": 3
   },
+  "不是双排桨快艇": {
+   "trireme-undated": 3
+  },
   "不是双轮战车": {
    "wheeled-vehicle-bce3500": 3
   },
@@ -11608,7 +12987,8 @@
   "不是图": {
    "coin-undated": 3,
    "pot-bce12000": 3,
-   "seal-undated": 3
+   "seal-undated": 3,
+   "trireme-undated": 3
   },
   "不是地层": {
    "oldowan": 2
@@ -11688,13 +13068,20 @@
    "homo-habilis": 2
   },
   "不是楔形文字": {
+   "phoenician-alphabet": 3,
    "sumer": 2
+  },
+  "不是比布鲁斯": {
+   "ahiram": 3
   },
   "不是波斯人群体": {
    "cyrus-the-great": 2
   },
   "不是洞内壁画": {
    "lascaux": 3
+  },
+  "不是玻璃材料": {
+   "glass-blowing": 2
   },
   "不是石器时代本身": {
    "three-age-system": 3
@@ -11714,6 +13101,27 @@
   },
   "不是绳文文化": {
    "ch01-fig05-bce5000": 3
+  },
+  "不是美索不达米亚": {
+   "fertile-crescent": 3
+  },
+  "不是腓尼基": {
+   "carthage": 1,
+   "fertile-crescent": 3
+  },
+  "不是腓尼基人": {
+   "bireme-undated": 2,
+   "carthage": 1,
+   "glass-blowing": 3,
+   "phoenicia": 3,
+   "tyrian-purple": 3
+  },
+  "不是腓尼基地区": {
+   "phoenicians": 2
+  },
+  "不是腓尼基字母": {
+   "ch02-fig06-bce1000": 3,
+   "phoenicians": 2
   },
   "不是芒福德本人": {
    "transformations-of-man": 1
@@ -11754,6 +13162,15 @@
   },
   "不是铜": {
    "bronze": 1
+  },
+  "不是阿希雷姆": {
+   "byblos": 2,
+   "ch02-fig06-bce1000": 3
+  },
+  "不是阿希雷姆石棺": {
+   "ahiram": 3,
+   "byblos": 3,
+   "phoenician-alphabet": 3
   },
   "不是陶罐这一器物": {
    "clay": 1
@@ -11818,6 +13235,7 @@
    "assyrians": 1,
    "ch02-fig02-bce0400": 3,
    "city-state": 3,
+   "fertile-crescent": 6,
    "mesopotamia": 12,
    "persians": 1,
    "sumer": 14,
@@ -12130,6 +13548,9 @@
   "与木": {
    "adze-bce7000": 2
   },
+  "与桨": {
+   "trireme-undated": 5
+  },
   "与欧": {
    "acheulean": 4,
    "oldowan": 2,
@@ -12290,6 +13711,9 @@
    "mousterian": 2,
    "oldowan": 2
   },
+  "与雅": {
+   "carthage": 3
+  },
   "与青": {
    "stone-age": 2
   },
@@ -12347,9 +13771,12 @@
   },
   "世纪": {
    "acheulean": 2,
+   "ahiram": 6,
+   "byblos": 6,
    "ch01-fig01-undated": 4,
    "ch01-fig05-bce5000": 2,
    "ch02-fig02-bce0400": 9,
+   "ch02-fig06-bce1000": 16,
    "clay": 2,
    "coin-undated": 3,
    "daniel-wilson": 2,
@@ -12357,10 +13784,12 @@
    "lydia": 4,
    "national-museum-of-denmark": 2,
    "olduvai-gorge": 6,
+   "phoenician-alphabet": 6,
    "pot-bce12000": 3,
    "stone-age": 1,
    "thomsen": 3,
-   "three-age-system": 3
+   "three-age-system": 3,
+   "trireme-undated": 3
   },
   "世纪中叶": {
    "daniel-wilson": 2,
@@ -12386,6 +13815,9 @@
   },
   "业中": {
    "handaxe-bce1700000": 1
+  },
+  "业力": {
+   "carthage": 4
   },
   "业名": {
    "aurignacian": 2,
@@ -12467,6 +13899,9 @@
   },
   "两河流域": {
    "mesopotamia": 9
+  },
+  "两种": {
+   "trireme-undated": 3
   },
   "两端": {
    "acheulean": 4,
@@ -12575,6 +14010,10 @@
   "个子": {
    "stone-age": 2
   },
+  "个字": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 3
+  },
   "个定": {
    "neolithic": 2,
    "paleolithic": 2
@@ -12591,6 +14030,12 @@
   },
   "个机": {
    "potters-wheel-undated": 3
+  },
+  "个桨": {
+   "bireme-undated": 3
+  },
+  "个桨手": {
+   "bireme-undated": 3
   },
   "个犁": {
    "plow-6000bp": 3
@@ -12648,7 +14093,11 @@
   "中任": {
    "arnhem-land": 2,
    "mesopotamia": 1,
-   "mode-1-to-mode-5": 1
+   "mode-1-to-mode-5": 1,
+   "phoenicia": 1
+  },
+  "中包": {
+   "fertile-crescent": 1
   },
   "中叶": {
    "daniel-wilson": 2,
@@ -12694,15 +14143,22 @@
   "中把": {
    "mumford": 3
   },
+  "中提": {
+   "tyrian-purple": 3
+  },
   "中文": {
    "acheulean": 4,
    "adze-bce7000": 2,
+   "ahiram": 2,
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 2,
    "assyrians": 2,
    "aurignacian": 4,
    "battle-of-kadesh-bce1274": 2,
+   "bireme-undated": 2,
    "bronze": 2,
+   "byblos": 2,
+   "carthage": 2,
    "cave-painting-bce40000": 2,
    "ch01-fig01-undated": 2,
    "ch01-fig02-bce500000": 2,
@@ -12712,6 +14168,8 @@
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
    "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2,
    "chariot-undated": 2,
    "city-state": 2,
    "clay": 2,
@@ -12723,6 +14181,8 @@
    "daniel-wilson": 2,
    "dugout-canoe-bce9000": 2,
    "english-lake-district": 2,
+   "fertile-crescent": 2,
+   "glass-blowing": 2,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
    "hittites": 2,
@@ -12749,6 +14209,9 @@
    "olduvai-gorge": 2,
    "paleolithic": 4,
    "persians": 2,
+   "phoenicia": 2,
+   "phoenician-alphabet": 2,
+   "phoenicians": 2,
    "plow-6000bp": 2,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
@@ -12760,6 +14223,8 @@
    "thomsen": 2,
    "three-age-system": 2,
    "transformations-of-man": 2,
+   "trireme-undated": 2,
+   "tyrian-purple": 2,
    "ubaid": 2,
    "uruk": 2,
    "wheeled-vehicle-bce3500": 2,
@@ -12771,7 +14236,8 @@
   },
   "中最": {
    "paleolithic": 2,
-   "sumer": 1
+   "sumer": 1,
+   "trireme-undated": 3
   },
   "中期": {
    "paleolithic": 9
@@ -12792,6 +14258,9 @@
   "中段": {
    "langdale-pike-axe-factory": 2,
    "mesolithic": 1
+  },
+  "中海": {
+   "phoenician-alphabet": 3
   },
   "中用": {
    "adze-bce7000": 1
@@ -12877,12 +14346,19 @@
    "world-history-roberts": 2
   },
   "为主": {
+   "carthage": 3,
    "cave-painting-bce40000": 3,
    "ch01-fig05-bce5000": 1,
    "neolithic": 2,
    "oldowan": 2,
    "pot-bce12000": 2,
    "tassili-rock-art-bce2500": 2
+  },
+  "为二": {
+   "bireme-undated": 2
+  },
+  "为人": {
+   "phoenicians": 3
   },
   "为依": {
    "daniel-wilson": 3,
@@ -12915,11 +14391,18 @@
    "tassili-rock-art-bce2500": 2
   },
   "为原": {
+   "bireme-undated": 1,
    "langdale-pike-axe-factory": 2,
    "oldowan": 1
   },
+  "为双": {
+   "bireme-undated": 1
+  },
   "为取": {
    "ch01-fig01-undated": 2
+  },
+  "为叙": {
+   "tyrian-purple": 1
   },
   "为可": {
    "coin-undated": 1,
@@ -12959,7 +14442,8 @@
    "oldowan": 2
   },
   "为它": {
-   "dugout-canoe-bce9000": 3
+   "dugout-canoe-bce9000": 3,
+   "trireme-undated": 1
   },
   "为定": {
    "sickle-18000bp": 2
@@ -13131,6 +14615,12 @@
   "为能": {
    "handaxe-bce1700000": 2
   },
+  "为腓": {
+   "glass-blowing": 1
+  },
+  "为船": {
+   "phoenicians": 3
+  },
   "为苏": {
    "cylinder-seal-bce3400": 1
   },
@@ -13149,6 +14639,9 @@
   "为许": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 3
+  },
+  "为该": {
+   "phoenician-alphabet": 1
   },
   "为起": {
    "neolithic": 3
@@ -13206,10 +14699,13 @@
   },
   "主要": {
    "adze-bce7000": 2,
+   "byblos": 5,
+   "carthage": 3,
    "ch01-fig05-bce5000": 2,
    "clay": 2,
    "cuneiform": 3,
    "neolithic": 2,
+   "phoenicia": 3,
    "pot-bce12000": 1,
    "potters-wheel-undated": 1,
    "sickle-18000bp": 2,
@@ -13250,6 +14746,7 @@
   "之一": {
    "adze-bce7000": 2,
    "arnhem-land": 2,
+   "byblos": 3,
    "ch01-fig02-bce500000": 2,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 2,
@@ -13373,17 +14870,29 @@
   "也不是物种名": {
    "hunters-and-gatherers": 3
   },
+  "也不是玻璃": {
+   "glass-blowing": 1
+  },
   "也不是穴居人": {
    "mousterian": 2
   },
   "也不是绳文文化": {
    "pot-bce12000": 2
   },
+  "也不是腓尼基人": {
+   "bireme-undated": 1
+  },
+  "也不是腓尼基字母": {
+   "phoenicians": 1
+  },
   "也不是轮子本身": {
    "wheeled-vehicle-bce3500": 1
   },
   "也不是铁": {
    "hittites": 1
+  },
+  "也不是阿希雷姆": {
+   "byblos": 1
   },
   "也不是陶罐型制": {
    "ch01-fig05-bce5000": 1
@@ -13486,6 +14995,9 @@
   "了加": {
    "greenstone": 2
   },
+  "了原": {
+   "bireme-undated": 1
+  },
   "了奥": {
    "homo-sapiens": 1
   },
@@ -13508,6 +15020,7 @@
    "arnhem-land": 1
   },
   "了更": {
+   "carthage": 1,
    "chariot-undated": 1
   },
   "了犁": {
@@ -13522,6 +15035,9 @@
   },
   "了苏": {
    "uruk": 1
+  },
+  "了被": {
+   "phoenicians": 1
   },
   "了货": {
    "coin-undated": 2
@@ -13539,6 +15055,7 @@
   },
   "争议": {
    "cave-painting-bce40000": 2,
+   "phoenician-alphabet": 2,
    "potters-wheel-undated": 2
   },
   "争论": {
@@ -13587,6 +15104,9 @@
   },
   "二世": {
    "cyrus-the-great": 6
+  },
+  "二倍": {
+   "bireme-undated": 3
   },
   "二段": {
    "mesolithic": 2
@@ -13686,6 +15206,9 @@
   "于安": {
    "lydia": 2
   },
+  "于岛": {
+   "trireme-undated": 3
+  },
   "于峡": {
    "leakey": 2
   },
@@ -13714,10 +15237,15 @@
   "于拥": {
    "cylinder-seal-bce3400": 3
   },
+  "于操": {
+   "trireme-undated": 1
+  },
   "于新": {
    "cave-painting-bce40000": 2,
+   "fertile-crescent": 1,
    "lascaux": 2,
-   "paleolithic": 2
+   "paleolithic": 2,
+   "phoenicians": 3
   },
   "于旧": {
    "mesolithic": 2
@@ -13779,6 +15307,9 @@
   "于签": {
    "seal-undated": 1
   },
+  "于紫": {
+   "tyrian-purple": 2
+  },
   "于约": {
    "homo-sapiens": 3
   },
@@ -13811,6 +15342,9 @@
   "五个": {
    "mode-1-to-mode-5": 3
   },
+  "五排": {
+   "carthage": 3
+  },
   "五阶": {
    "aurignacian": 2,
    "levallois": 2,
@@ -13835,7 +15369,9 @@
   },
   "亚北": {
    "arnhem-land": 6,
-   "arnhem-land-aboriginal-artists": 5
+   "arnhem-land-aboriginal-artists": 5,
+   "phoenician-alphabet": 3,
+   "phoenicians": 1
   },
   "亚南": {
    "mesopotamia": 2,
@@ -13843,13 +15379,18 @@
    "uruk": 1
   },
   "亚和": {
-   "mesopotamia": 3
+   "mesopotamia": 3,
+   "phoenicia": 5,
+   "phoenicians": 3
   },
   "亚国": {
    "ch02-fig04-bce0560": 1,
    "coin-undated": 1,
    "croesus": 4,
    "lydia": 3
+  },
+  "亚在": {
+   "fertile-crescent": 1
   },
   "亚地": {
    "croesus": 1,
@@ -13895,6 +15436,9 @@
    "homo-neanderthalensis": 9,
    "homo-sapiens": 2
   },
+  "亚紫": {
+   "tyrian-purple": 11
+  },
   "亚西": {
    "coin-undated": 1,
    "lydia": 6
@@ -13919,6 +15463,7 @@
    "paleolithic": 2
   },
   "些学": {
+   "glass-blowing": 3,
    "potters-wheel-undated": 3
   },
   "些小": {
@@ -13981,7 +15526,8 @@
   },
   "产品": {
    "ch01-fig04-bce3500": 13,
-   "langdale-pike-axe-factory": 4
+   "langdale-pike-axe-factory": 4,
+   "tyrian-purple": 2
   },
   "产地": {
    "cave-painting-bce40000": 4,
@@ -14026,10 +15572,12 @@
    "greenstone": 2
   },
   "人一": {
+   "carthage": 1,
    "homo-neanderthalensis": 1
   },
   "人与": {
    "aurignacian": 2,
+   "carthage": 2,
    "ch01-fig03-bce37000": 2,
    "tassili-rock-art-bce2500": 5
   },
@@ -14056,11 +15604,15 @@
    "three-age-system": 2
   },
   "人传": {
+   "phoenician-alphabet": 3,
    "thomsen": 2
   },
   "人共": {
    "homo-neanderthalensis": 3,
    "homo-sapiens": 2
+  },
+  "人出": {
+   "tyrian-purple": 1
   },
   "人分": {
    "homo-neanderthalensis": 2
@@ -14083,8 +15635,14 @@
    "potters-wheel-undated": 3,
    "wheeled-vehicle-bce3500": 3
   },
+  "人占": {
+   "phoenicia": 1
+  },
   "人及": {
    "oldowan": 1
+  },
+  "人发": {
+   "carthage": 2
   },
   "人另": {
    "hunters-and-gatherers": 2,
@@ -14094,8 +15652,14 @@
    "iron": 3,
    "potters-wheel-undated": 3
   },
+  "人后": {
+   "carthage": 1
+  },
   "人在": {
+   "carthage": 1,
    "chariot-undated": 2,
+   "glass-blowing": 1,
+   "phoenician-alphabet": 3,
    "thomsen": 2
   },
   "人对": {
@@ -14136,7 +15700,8 @@
   "人族": {
    "assyrians": 3,
    "hittites": 3,
-   "persians": 3
+   "persians": 3,
+   "phoenicians": 3
   },
   "人是": {
    "chariot-undated": 1
@@ -14152,13 +15717,19 @@
   "人消": {
    "homo-sapiens": 2
   },
+  "人熟": {
+   "phoenicians": 3
+  },
   "人用": {
    "bronze": 1
   },
   "人的": {
    "battle-of-kadesh-bce1274": 1,
+   "bireme-undated": 1,
    "hittites": 1,
-   "homo-neanderthalensis": 4
+   "homo-neanderthalensis": 4,
+   "phoenicia": 2,
+   "tyrian-purple": 2
   },
   "人相": {
    "homo-habilis": 1,
@@ -14172,6 +15743,9 @@
    "homo-habilis": 7,
    "homo-neanderthalensis": 6,
    "homo-sapiens": 6
+  },
+  "人称": {
+   "bireme-undated": 1
   },
   "人类": {
    "cave-painting-bce40000": 3,
@@ -14238,6 +15812,13 @@
   "今未": {
    "uruk": 1
   },
+  "今的": {
+   "phoenicia": 3
+  },
+  "今黎": {
+   "phoenicia": 2,
+   "phoenicians": 3
+  },
   "介于": {
    "mesolithic": 2
   },
@@ -14289,6 +15870,12 @@
    "potters-wheel-undated": 2,
    "uruk": 2
   },
+  "从海": {
+   "tyrian-purple": 3
+  },
+  "从海螺中提取": {
+   "tyrian-purple": 1
+  },
   "从清": {
    "adze-bce7000": 2
   },
@@ -14322,10 +15909,14 @@
   "他本": {
    "thomsen": 2
   },
+  "他民": {
+   "fertile-crescent": 1
+  },
   "他用": {
    "ch01-fig02-bce500000": 2
   },
   "他的": {
+   "ahiram": 1,
    "leakey": 2,
    "mumford": 2,
    "thomsen": 2
@@ -14352,6 +15943,9 @@
   "代之": {
    "mesolithic": 2,
    "stone-age": 2
+  },
+  "代了": {
+   "bireme-undated": 1
   },
   "代人": {
    "homo-neanderthalensis": 5,
@@ -14388,6 +15982,9 @@
   },
   "代卡": {
    "three-age-system": 2
+  },
+  "代双": {
+   "trireme-undated": 3
   },
   "代合": {
    "paleolithic": 2
@@ -14574,6 +16171,9 @@
   "以创": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "以利": {
+   "trireme-undated": 1
+  },
   "以削": {
    "holmgaard-bow-bce9000": 1
   },
@@ -14598,6 +16198,9 @@
   },
   "以塑": {
    "cave-painting-bce40000": 1
+  },
+  "以增": {
+   "bireme-undated": 2
   },
   "以备": {
    "ch01-fig02-bce500000": 2
@@ -14626,8 +16229,14 @@
   "以打": {
    "ch01-fig04-bce3500": 1
   },
+  "以承": {
+   "trireme-undated": 1
+  },
   "以按": {
    "thomsen": 2
+  },
+  "以损": {
+   "bireme-undated": 1
   },
   "以整": {
    "dugout-canoe-bce9000": 2
@@ -14696,6 +16305,10 @@
   },
   "以耕": {
    "neolithic": 2
+  },
+  "以色": {
+   "phoenicia": 5,
+   "phoenicians": 3
   },
   "以英": {
    "daniel-wilson": 1,
@@ -14835,7 +16448,9 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
-   "ch02-fig04-bce0560": 2
+   "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2
   },
   "件铭": {
    "ch02-fig02-bce0400": 2
@@ -14864,7 +16479,8 @@
    "arnhem-land": 2,
    "leakey": 2,
    "mesopotamia": 2,
-   "mode-1-to-mode-5": 3
+   "mode-1-to-mode-5": 3,
+   "phoenicia": 1
   },
   "任何": {
    "arnhem-land-aboriginal-artists": 6,
@@ -14989,10 +16605,12 @@
   "传播": {
    "acheulean": 2,
    "handaxe-bce1700000": 2,
-   "oldowan": 4
+   "oldowan": 4,
+   "phoenician-alphabet": 3
   },
   "传统": {
-   "tassili-rock-art-bce2500": 2
+   "tassili-rock-art-bce2500": 2,
+   "trireme-undated": 1
   },
   "传至": {
    "acheulean": 2
@@ -15000,8 +16618,17 @@
   "传记": {
    "thomsen": 2
   },
+  "伤敌": {
+   "bireme-undated": 1
+  },
   "伦的": {
    "cyrus-the-great": 1
+  },
+  "伯和": {
+   "phoenician-alphabet": 1
+  },
+  "伯来": {
+   "phoenician-alphabet": 3
   },
   "伯茨": {
    "world-history-a-new-perspective": 3,
@@ -15052,6 +16679,12 @@
   "但未展开": {
    "greenstone": 2
   },
+  "但补": {
+   "trireme-undated": 1
+  },
+  "但补给品空间小": {
+   "trireme-undated": 1
+  },
   "但题": {
    "tassili-rock-art-bce2500": 1
   },
@@ -15078,6 +16711,9 @@
   "位于英国湖区": {
    "langdale-pike-axe-factory": 2
   },
+  "位的": {
+   "trireme-undated": 1
+  },
   "位置": {
    "cave-painting-bce40000": 2
   },
@@ -15085,6 +16721,9 @@
    "arnhem-land": 5,
    "arnhem-land-aboriginal-artists": 25,
    "hunters-and-gatherers": 2
+  },
+  "住臀": {
+   "trireme-undated": 1
   },
   "体不": {
    "mumford": 2
@@ -15152,6 +16791,9 @@
   "体族": {
    "hunters-and-gatherers": 3
   },
+  "体来": {
+   "trireme-undated": 3
+  },
   "体现": {
    "handaxe-bce1700000": 2,
    "seal-undated": 2
@@ -15175,7 +16817,8 @@
    "national-museum-of-denmark": 3,
    "stone-age": 3,
    "thomsen": 13,
-   "three-age-system": 17
+   "three-age-system": 17,
+   "trireme-undated": 3
   },
   "体艺": {
    "cave-painting-bce40000": 3
@@ -15255,9 +16898,13 @@
    "english-lake-district": 2,
    "lascaux": 2,
    "oldowan": 2,
+   "phoenicians": 3,
    "pot-bce12000": 2,
    "wheeled-vehicle-bce3500": 3,
    "world-history-roberts": 1
+  },
+  "作为船员": {
+   "phoenicians": 3
   },
   "作为装盛器皿": {
    "pot-bce12000": 2
@@ -15320,6 +16967,9 @@
   },
   "作战": {
    "chariot-undated": 3
+  },
+  "作技": {
+   "glass-blowing": 1
   },
   "作效": {
    "bronze": 1,
@@ -15466,6 +17116,9 @@
   "例为": {
    "cylinder-seal-bce3400": 2
   },
+  "例可": {
+   "phoenician-alphabet": 2
+  },
   "例地": {
    "langdale-pike-axe-factory": 2
   },
@@ -15516,11 +17169,15 @@
   "便刻": {
    "persians": 1
   },
+  "便易": {
+   "trireme-undated": 2
+  },
   "便的": {
    "chariot-undated": 3
   },
   "促进": {
-   "coin-undated": 3
+   "coin-undated": 3,
+   "phoenician-alphabet": 3
   },
   "俄比": {
    "ch01-fig01-undated": 6
@@ -15551,6 +17208,8 @@
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
    "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2,
    "national-museum-of-denmark": 2
   },
   "修整": {
@@ -15558,6 +17217,9 @@
   },
   "修理": {
    "levallois": 4
+  },
+  "倍以": {
+   "bireme-undated": 2
   },
   "候姆": {
    "dugout-canoe-bce9000": 7,
@@ -15625,7 +17287,9 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
-   "ch02-fig04-bce0560": 2
+   "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2
   },
   "像的": {
    "cylinder-seal-bce3400": 3
@@ -15641,8 +17305,10 @@
    "mousterian": 3
   },
   "元前": {
+   "ahiram": 3,
    "battle-of-kadesh-bce1274": 3,
    "bronze": 3,
+   "byblos": 3,
    "cave-painting-bce40000": 5,
    "ch01-fig02-bce500000": 3,
    "ch01-fig03-bce37000": 3,
@@ -15651,6 +17317,8 @@
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 6,
    "ch02-fig04-bce0560": 6,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 8,
    "chariot-undated": 4,
    "coin-undated": 9,
    "croesus": 6,
@@ -15658,6 +17326,7 @@
    "cylinder-seal-bce3400": 9,
    "cyrus-the-great": 5,
    "dugout-canoe-bce9000": 2,
+   "glass-blowing": 3,
    "greenstone": 4,
    "hittites": 1,
    "holmgaard-bow-bce9000": 3,
@@ -15669,12 +17338,15 @@
    "neolithic": 8,
    "paleolithic": 5,
    "persians": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 9,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
    "stone-age": 6,
    "sumer": 2,
    "tassili-rock-art-bce2500": 3,
+   "trireme-undated": 3,
    "ubaid": 6,
    "uruk": 6,
    "wheeled-vehicle-bce3500": 3
@@ -15701,6 +17373,9 @@
   "先把": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "先的": {
+   "bireme-undated": 2
   },
   "先经": {
    "homo-sapiens": 1
@@ -15817,6 +17492,7 @@
   },
   "入本": {
    "bronze": 2,
+   "carthage": 2,
    "cuneiform": 2,
    "cylinder-seal-bce3400": 2,
    "daniel-wilson": 2,
@@ -15859,8 +17535,10 @@
    "seal-undated": 3
   },
   "公元": {
+   "ahiram": 3,
    "battle-of-kadesh-bce1274": 3,
    "bronze": 3,
+   "byblos": 3,
    "cave-painting-bce40000": 5,
    "ch01-fig02-bce500000": 3,
    "ch01-fig03-bce37000": 3,
@@ -15869,6 +17547,8 @@
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 6,
    "ch02-fig04-bce0560": 6,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 8,
    "chariot-undated": 4,
    "coin-undated": 9,
    "croesus": 6,
@@ -15876,6 +17556,7 @@
    "cylinder-seal-bce3400": 9,
    "cyrus-the-great": 5,
    "dugout-canoe-bce9000": 2,
+   "glass-blowing": 3,
    "greenstone": 4,
    "hittites": 1,
    "holmgaard-bow-bce9000": 3,
@@ -15887,12 +17568,15 @@
    "neolithic": 8,
    "paleolithic": 5,
    "persians": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 9,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
    "stone-age": 6,
    "sumer": 2,
    "tassili-rock-art-bce2500": 3,
+   "trireme-undated": 3,
    "ubaid": 6,
    "uruk": 6,
    "wheeled-vehicle-bce3500": 3
@@ -15900,23 +17584,29 @@
   "公元前": {
    "battle-of-kadesh-bce1274": 3,
    "bronze": 2,
+   "byblos": 2,
    "ch01-fig04-bce3500": 3,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 6,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "chariot-undated": 4,
    "coin-undated": 3,
    "croesus": 3,
    "cylinder-seal-bce3400": 4,
    "cyrus-the-great": 5,
+   "glass-blowing": 2,
    "greenstone": 2,
    "langdale-pike-axe-factory": 2,
    "lydia": 5,
    "mesolithic": 3,
    "neolithic": 3,
    "persians": 3,
+   "phoenicians": 3,
    "stone-age": 4,
    "tassili-rock-art-bce2500": 2,
+   "trireme-undated": 2,
    "wheeled-vehicle-bce3500": 3
   },
   "兰代": {
@@ -15975,6 +17665,9 @@
   "其一": {
    "mesopotamia": 1
   },
+  "其上": {
+   "ch02-fig06-bce1000": 1
+  },
   "其个": {
    "leakey": 2
   },
@@ -15992,6 +17685,7 @@
    "langdale-pike-axe-factory": 4
   },
   "其他": {
+   "fertile-crescent": 1,
    "leakey": 5,
    "mode-1-to-mode-5": 2,
    "three-age-system": 2,
@@ -16077,6 +17771,7 @@
    "cave-painting-bce40000": 2
   },
   "其成": {
+   "carthage": 1,
    "greenstone": 1
   },
   "其技": {
@@ -16125,6 +17820,9 @@
   "其看": {
    "potters-wheel-undated": 3
   },
+  "其石": {
+   "ahiram": 2
+  },
   "其社": {
    "seal-undated": 1
   },
@@ -16133,7 +17831,8 @@
    "three-age-system": 2
   },
   "其结": {
-   "stone-age": 2
+   "stone-age": 2,
+   "trireme-undated": 2
   },
   "其统": {
    "croesus": 3
@@ -16259,6 +17958,13 @@
   "具象": {
    "handaxe-bce1700000": 5
   },
+  "典三": {
+   "ch02-fig05-bce0400": 14,
+   "trireme-undated": 3
+  },
+  "典人": {
+   "carthage": 3
+  },
   "典型": {
    "adze-bce7000": 5,
    "neolithic": 2
@@ -16382,6 +18088,7 @@
    "lascaux": 2
   },
   "内把": {
+   "bireme-undated": 3,
    "lascaux": 2,
    "leakey": 2,
    "levallois": 2
@@ -16427,17 +18134,20 @@
   "内的": {
    "arnhem-land": 6,
    "english-lake-district": 4,
+   "fertile-crescent": 1,
    "langdale-pike-axe-factory": 1,
    "mesopotamia": 2,
    "olduvai-gorge": 1
   },
   "内称": {
    "assyrians": 1,
+   "carthage": 1,
    "ch02-fig01-bce4500": 1,
    "levallois": 1,
    "olduvai-gorge": 2,
    "plow-6000bp": 1,
    "sumer": 1,
+   "tyrian-purple": 1,
    "ubaid": 1
   },
   "内给": {
@@ -16607,12 +18317,19 @@
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
   },
+  "出口": {
+   "tyrian-purple": 3
+  },
   "出土": {
    "acheulean": 2,
+   "byblos": 2,
    "ch01-fig01-undated": 15,
    "ch02-fig02-bce0400": 1,
    "dugout-canoe-bce9000": 6,
    "sickle-18000bp": 5
+  },
+  "出土地": {
+   "byblos": 2
   },
   "出工": {
    "ch01-fig04-bce3500": 2
@@ -16682,10 +18399,14 @@
   "出自": {
    "arnhem-land-aboriginal-artists": 2,
    "ch01-fig04-bce3500": 3,
-   "ch02-fig01-bce4500": 5
+   "ch02-fig01-bce4500": 5,
+   "ch02-fig05-bce0400": 1
   },
   "出自叙利亚": {
    "ch02-fig01-bce4500": 1
+  },
+  "出自希腊": {
+   "ch02-fig05-bce0400": 1
   },
   "出英": {
    "greenstone": 2
@@ -16799,7 +18520,9 @@
    "handaxe-bce1700000": 2
   },
   "分地": {
-   "mesopotamia": 3
+   "mesopotamia": 3,
+   "phoenicia": 5,
+   "phoenicians": 3
   },
   "分如": {
    "holmgaard-bow-bce9000": 2
@@ -16926,6 +18649,9 @@
   "划带": {
    "wheeled-vehicle-bce3500": 3
   },
+  "划船": {
+   "bireme-undated": 3
+  },
   "列为": {
    "world-history-a-new-perspective": 1,
    "world-history-roberts": 2
@@ -16963,6 +18689,10 @@
   },
   "列获": {
    "lascaux": 2
+  },
+  "列部": {
+   "phoenicia": 5,
+   "phoenicians": 3
   },
   "刘易": {
    "hunters-and-gatherers": 2,
@@ -17054,7 +18784,11 @@
    "coin-undated": 1,
    "hittites": 4,
    "lydia": 9,
-   "mesopotamia": 3
+   "mesopotamia": 3,
+   "phoenicia": 5,
+   "phoenician-alphabet": 3,
+   "phoenicians": 4,
+   "tyrian-purple": 11
   },
   "利以": {
    "oldowan": 2
@@ -17101,8 +18835,12 @@
   "利演": {
    "mode-1-to-mode-5": 2
   },
+  "利用": {
+   "trireme-undated": 1
+  },
   "利的": {
    "acheulean": 2,
+   "bireme-undated": 1,
    "ch01-fig01-undated": 2
   },
   "利石": {
@@ -17120,6 +18858,9 @@
   "利边": {
    "ch01-fig01-undated": 2,
    "oldowan": 2
+  },
+  "利金": {
+   "bireme-undated": 2
   },
   "别于": {
    "levallois": 2
@@ -17158,6 +18899,7 @@
   },
   "到": {
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
    "chariot-undated": 3,
    "hittites": 3,
    "sickle-18000bp": 3
@@ -17173,9 +18915,14 @@
    "neolithic": 2
   },
   "到公": {
+   "ahiram": 3,
    "bronze": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 5,
    "cuneiform": 3,
    "paleolithic": 1,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "plow-6000bp": 3,
    "sumer": 2,
    "tassili-rock-art-bce2500": 1,
@@ -17244,6 +18991,7 @@
    "ch01-fig04-bce3500": 4,
    "ch01-fig05-bce5000": 5,
    "dugout-canoe-bce9000": 1,
+   "glass-blowing": 1,
    "handaxe-bce1700000": 8,
    "hittites": 3,
    "holmgaard-bow-bce9000": 2,
@@ -17335,6 +19083,9 @@
    "jomon": 2,
    "pot-bce12000": 2
   },
+  "制玻": {
+   "glass-blowing": 19
+  },
   "制盾": {
    "bronze": 1,
    "hittites": 1
@@ -17393,6 +19144,9 @@
   "制陶轮盘": {
    "potters-wheel-undated": 6
   },
+  "刻其": {
+   "ch02-fig06-bce1000": 1
+  },
   "刻写": {
    "cuneiform": 3
   },
@@ -17409,9 +19163,19 @@
   "刻国": {
    "persians": 2
   },
+  "刻在": {
+   "ahiram": 1,
+   "byblos": 1,
+   "phoenician-alphabet": 1
+  },
   "刻有": {
+   "ahiram": 2,
+   "ch02-fig06-bce1000": 5,
    "persians": 1,
    "seal-undated": 3
+  },
+  "刻有腓尼基铭文": {
+   "ch02-fig06-bce1000": 3
   },
   "刻纹": {
    "adze-bce7000": 3
@@ -17436,6 +19200,9 @@
   },
   "前人": {
    "mode-1-to-mode-5": 2
+  },
+  "前取": {
+   "trireme-undated": 3
   },
   "前古": {
    "stone-age": 2,
@@ -17557,6 +19324,10 @@
   "力说": {
    "cave-painting-bce40000": 2
   },
+  "力量": {
+   "carthage": 4,
+   "trireme-undated": 1
+  },
   "力驱": {
    "potters-wheel-undated": 3
   },
@@ -17577,6 +19348,9 @@
    "clay": 3,
    "hittites": 3,
    "jomon": 2
+  },
+  "加为": {
+   "bireme-undated": 3
   },
   "加使": {
    "uruk": 2
@@ -17613,6 +19387,9 @@
   "加索": {
    "wheeled-vehicle-bce3500": 1
   },
+  "加航": {
+   "bireme-undated": 1
+  },
   "务或": {
    "langdale-pike-axe-factory": 2
   },
@@ -17621,6 +19398,9 @@
   },
   "动之": {
    "sickle-18000bp": 2
+  },
+  "动以": {
+   "trireme-undated": 1
   },
   "动作": {
    "sickle-18000bp": 7
@@ -17692,7 +19472,11 @@
    "arnhem-land": 1
   },
   "包括": {
-   "ch02-fig01-bce4500": 1
+   "ch02-fig01-bce4500": 1,
+   "fertile-crescent": 4
+  },
+  "包括美索不达米亚": {
+   "fertile-crescent": 2
   },
   "化与": {
    "jomon": 2,
@@ -17814,13 +19598,22 @@
    "mumford": 8,
    "transformations-of-man": 14
   },
+  "化高": {
+   "phoenicians": 3
+  },
   "北部": {
    "arnhem-land": 6,
    "arnhem-land-aboriginal-artists": 5,
    "cave-painting-bce40000": 3,
    "lascaux": 1
   },
+  "北闪": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 1
+  },
   "北非": {
+   "carthage": 12,
+   "phoenicia": 3,
    "tassili-rock-art-bce2500": 5
   },
   "北高": {
@@ -17837,6 +19630,12 @@
   },
   "匠身": {
    "levallois": 2
+  },
+  "匹成": {
+   "tyrian-purple": 2
+  },
+  "匹所": {
+   "tyrian-purple": 1
   },
   "区一": {
    "greenstone": 2
@@ -17888,8 +19687,10 @@
    "arnhem-land": 14,
    "arnhem-land-aboriginal-artists": 5,
    "english-lake-district": 12,
+   "fertile-crescent": 10,
    "langdale-pike-axe-factory": 3,
    "mesopotamia": 10,
+   "phoenicia": 6,
    "sumer": 3
   },
   "区域另建卡": {
@@ -17986,8 +19787,17 @@
   "单字": {
    "cuneiform": 3
   },
+  "单层": {
+   "trireme-undated": 3
+  },
+  "单层甲板错层设计": {
+   "trireme-undated": 2
+  },
   "单指": {
    "clay": 2
+  },
+  "单排": {
+   "bireme-undated": 1
   },
   "单独": {
    "arnhem-land-aboriginal-artists": 2,
@@ -18025,10 +19835,21 @@
   "博物馆": {
    "national-museum-of-denmark": 3
   },
+  "占领": {
+   "phoenicia": 3,
+   "phoenicians": 3
+  },
+  "占领西部": {
+   "phoenicians": 1
+  },
+  "占领西部地区": {
+   "phoenicians": 2
+  },
   "卡": {
    "arnhem-land": 4,
    "arnhem-land-aboriginal-artists": 4,
    "aurignacian": 2,
+   "carthage": 2,
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 4,
@@ -18099,12 +19920,16 @@
   "卡是": {
    "acheulean": 2,
    "adze-bce7000": 3,
+   "ahiram": 3,
    "arnhem-land": 3,
    "arnhem-land-aboriginal-artists": 3,
    "assyrians": 3,
    "aurignacian": 2,
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
    "bronze": 3,
+   "byblos": 3,
+   "carthage": 3,
    "cave-painting-bce40000": 3,
    "ch01-fig01-undated": 3,
    "ch01-fig02-bce500000": 2,
@@ -18114,6 +19939,8 @@
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "clay": 3,
@@ -18125,6 +19952,8 @@
    "daniel-wilson": 3,
    "dugout-canoe-bce9000": 3,
    "english-lake-district": 3,
+   "fertile-crescent": 3,
+   "glass-blowing": 3,
    "greenstone": 3,
    "handaxe-bce1700000": 3,
    "hittites": 3,
@@ -18151,6 +19980,9 @@
    "olduvai-gorge": 3,
    "paleolithic": 2,
    "persians": 3,
+   "phoenicia": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "plow-6000bp": 3,
    "pot-bce12000": 3,
    "potters-wheel-undated": 3,
@@ -18162,6 +19994,8 @@
    "thomsen": 3,
    "three-age-system": 3,
    "transformations-of-man": 1,
+   "trireme-undated": 3,
+   "tyrian-purple": 3,
    "ubaid": 3,
    "uruk": 3,
    "wheeled-vehicle-bce3500": 3,
@@ -18205,10 +20039,14 @@
    "cylinder-seal-bce3400": 3
   },
   "印度": {
+   "phoenician-alphabet": 3,
    "seal-undated": 3
   },
   "印时": {
    "cylinder-seal-bce3400": 1
+  },
+  "印染": {
+   "tyrian-purple": 5
   },
   "印模": {
    "cylinder-seal-bce3400": 12,
@@ -18252,6 +20090,9 @@
   "即奥": {
    "mode-1-to-mode-5": 2
   },
+  "即如": {
+   "phoenicia": 3
+  },
   "即属": {
    "levallois": 2
   },
@@ -18290,6 +20131,9 @@
   },
   "即阿舍利石器": {
    "mode-1-to-mode-5": 2
+  },
+  "即雕": {
+   "ch02-fig06-bce1000": 1
   },
   "却之": {
    "iron": 1
@@ -18340,6 +20184,9 @@
   },
   "原住民艺术家们": {
    "arnhem-land-aboriginal-artists": 4
+  },
+  "原先": {
+   "bireme-undated": 2
   },
   "原句": {
    "clay": 2,
@@ -18480,6 +20327,16 @@
   "及勒": {
    "homo-neanderthalensis": 1
   },
+  "及北": {
+   "phoenicia": 3
+  },
+  "及叙": {
+   "phoenicia": 5,
+   "phoenicians": 3
+  },
+  "及可": {
+   "phoenician-alphabet": 3
+  },
   "及奥": {
    "mode-1-to-mode-5": 3
   },
@@ -18501,6 +20358,16 @@
   "及骨": {
    "aurignacian": 2,
    "mode-1-to-mode-5": 2
+  },
+  "双排": {
+   "bireme-undated": 20,
+   "trireme-undated": 6
+  },
+  "双排桨快艇": {
+   "bireme-undated": 10
+  },
+  "双排桨战船": {
+   "bireme-undated": 6
   },
   "双语": {
    "ch02-fig02-bce0400": 18
@@ -18537,15 +20404,22 @@
    "leakey": 3
   },
   "发明": {
+   "carthage": 3,
    "ch01-fig05-bce5000": 2,
    "clay": 4,
    "cuneiform": 3,
+   "glass-blowing": 1,
    "mode-1-to-mode-5": 2,
    "mumford": 2,
+   "phoenician-alphabet": 3,
+   "phoenicians": 6,
    "plow-6000bp": 3,
    "pot-bce12000": 3,
    "sumer": 4,
    "ubaid": 3
+  },
+  "发明多种船舶": {
+   "phoenicians": 3
   },
   "发条": {
    "potters-wheel-undated": 3
@@ -18586,7 +20460,9 @@
   },
   "取代": {
    "aurignacian": 2,
-   "ch01-fig03-bce37000": 2
+   "bireme-undated": 1,
+   "ch01-fig03-bce37000": 2,
+   "trireme-undated": 3
   },
   "取得": {
    "ch01-fig01-undated": 2,
@@ -18596,6 +20472,9 @@
    "adze-bce7000": 2,
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 3
+  },
+  "取的": {
+   "tyrian-purple": 2
   },
   "取硬": {
    "ch01-fig04-bce3500": 3,
@@ -18653,10 +20532,17 @@
   },
   "叙利": {
    "ch02-fig01-bce4500": 3,
-   "mesopotamia": 3
+   "mesopotamia": 3,
+   "phoenicia": 5,
+   "phoenician-alphabet": 3,
+   "phoenicians": 4,
+   "tyrian-purple": 11
   },
   "叙利亚": {
    "ch02-fig01-bce4500": 2
+  },
+  "叙利亚紫": {
+   "tyrian-purple": 10
   },
   "叙述": {
    "arnhem-land": 2,
@@ -18676,8 +20562,14 @@
   "口为": {
    "sickle-18000bp": 2
   },
+  "口产": {
+   "tyrian-purple": 2
+  },
   "口瓶": {
    "cylinder-seal-bce3400": 3
+  },
+  "口的": {
+   "tyrian-purple": 1
   },
   "古人": {
    "homo-neanderthalensis": 1
@@ -18758,6 +20650,9 @@
    "clay": 2,
    "three-age-system": 2
   },
+  "另在": {
+   "phoenicians": 1
+  },
   "另处": {
    "aurignacian": 2
   },
@@ -18770,18 +20665,24 @@
   "另建": {
    "acheulean": 6,
    "adze-bce7000": 2,
+   "ahiram": 6,
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 4,
    "assyrians": 6,
    "aurignacian": 4,
    "battle-of-kadesh-bce1274": 6,
+   "bireme-undated": 6,
    "bronze": 3,
+   "byblos": 6,
+   "carthage": 4,
    "cave-painting-bce40000": 6,
    "ch01-fig04-bce3500": 6,
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 5,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 6,
    "chariot-undated": 5,
    "city-state": 2,
    "clay": 6,
@@ -18792,6 +20693,8 @@
    "cyrus-the-great": 3,
    "daniel-wilson": 2,
    "english-lake-district": 6,
+   "fertile-crescent": 6,
+   "glass-blowing": 6,
    "greenstone": 5,
    "handaxe-bce1700000": 3,
    "hittites": 6,
@@ -18813,24 +20716,35 @@
    "olduvai-gorge": 10,
    "paleolithic": 2,
    "persians": 5,
+   "phoenicia": 6,
+   "phoenician-alphabet": 6,
+   "phoenicians": 6,
    "seal-undated": 5,
    "sumer": 4,
    "thomsen": 4,
    "three-age-system": 3,
    "transformations-of-man": 2,
+   "trireme-undated": 6,
+   "tyrian-purple": 3,
    "ubaid": 2,
    "uruk": 2,
    "wheeled-vehicle-bce3500": 3
   },
   "另建卡": {
    "adze-bce7000": 2,
+   "ahiram": 6,
    "assyrians": 6,
    "battle-of-kadesh-bce1274": 6,
+   "bireme-undated": 6,
    "bronze": 3,
+   "byblos": 6,
+   "carthage": 2,
    "cave-painting-bce40000": 2,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 5,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 6,
    "chariot-undated": 5,
    "city-state": 2,
    "coin-undated": 3,
@@ -18838,15 +20752,22 @@
    "cuneiform": 2,
    "cylinder-seal-bce3400": 3,
    "cyrus-the-great": 3,
+   "fertile-crescent": 6,
+   "glass-blowing": 6,
    "hittites": 6,
    "iron": 2,
    "jomon": 2,
    "lydia": 5,
    "mousterian": 4,
    "persians": 5,
+   "phoenicia": 5,
+   "phoenician-alphabet": 6,
+   "phoenicians": 6,
    "seal-undated": 5,
    "sumer": 4,
    "three-age-system": 3,
+   "trireme-undated": 6,
+   "tyrian-purple": 3,
    "ubaid": 2,
    "uruk": 2,
    "wheeled-vehicle-bce3500": 3
@@ -19005,6 +20926,7 @@
    "iron": 3,
    "jomon": 2,
    "oldowan": 2,
+   "phoenician-alphabet": 3,
    "plow-6000bp": 7,
    "pot-bce12000": 6,
    "potters-wheel-undated": 5,
@@ -19030,16 +20952,24 @@
    "cave-painting-bce40000": 2
   },
   "可追": {
+   "ahiram": 3,
+   "byblos": 1,
    "ch01-fig04-bce3500": 2,
+   "ch02-fig06-bce1000": 5,
    "cuneiform": 3,
    "holmgaard-bow-bce9000": 1,
+   "phoenician-alphabet": 3,
    "sickle-18000bp": 3,
    "sumer": 2,
    "tassili-rock-art-bce2500": 1,
    "ubaid": 3
   },
   "可追溯到公元前": {
+   "ahiram": 3,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 3,
    "cuneiform": 3,
+   "phoenician-alphabet": 1,
    "tassili-rock-art-bce2500": 1
   },
   "可追溯到约公元前": {
@@ -19121,6 +21051,12 @@
   "史的": {
    "arnhem-land": 2,
    "lascaux": 2
+  },
+  "右发": {
+   "glass-blowing": 1
+  },
+  "右开": {
+   "phoenicians": 3
   },
   "号不": {
    "mode-1-to-mode-5": 2
@@ -19255,6 +21191,9 @@
   "合结": {
    "adze-bce7000": 2,
    "sickle-18000bp": 2
+  },
+  "合船": {
+   "trireme-undated": 5
   },
   "同一": {
    "dugout-canoe-bce9000": 1,
@@ -19441,6 +21380,12 @@
   "后塑": {
    "holmgaard-bow-bce9000": 2
   },
+  "后形": {
+   "phoenician-alphabet": 3
+  },
+  "后形成阿拉伯": {
+   "phoenician-alphabet": 2
+  },
   "后所": {
    "levallois": 2
   },
@@ -19455,6 +21400,7 @@
    "iron": 1
   },
   "后来": {
+   "carthage": 1,
    "chariot-undated": 1,
    "neolithic": 2,
    "sickle-18000bp": 3
@@ -19495,10 +21441,14 @@
    "ch01-fig01-undated": 2,
    "hunters-and-gatherers": 2,
    "mode-1-to-mode-5": 2,
+   "phoenician-alphabet": 2,
    "stone-age": 2
   },
   "后者按旧": {
    "mode-1-to-mode-5": 2
+  },
+  "后者有争议": {
+   "phoenician-alphabet": 2
   },
   "后者耕作粮食": {
    "hunters-and-gatherers": 2
@@ -19615,6 +21565,15 @@
   "含青": {
    "stone-age": 2
   },
+  "吹制": {
+   "glass-blowing": 19
+  },
+  "吹制玻璃": {
+   "glass-blowing": 10
+  },
+  "吹制玻璃技术": {
+   "glass-blowing": 6
+  },
   "呈斜": {
    "uruk": 1
   },
@@ -19631,9 +21590,15 @@
    "oldowan": 1,
    "olduvai-gorge": 4
   },
+  "命桨": {
+   "bireme-undated": 3
+  },
   "和一": {
    "ch02-fig04-bce0560": 3,
    "croesus": 1
+  },
+  "和五": {
+   "carthage": 3
   },
   "和人": {
    "three-age-system": 2
@@ -19653,6 +21618,9 @@
   },
   "和岩": {
    "cave-painting-bce40000": 1
+  },
+  "和希": {
+   "phoenician-alphabet": 1
   },
   "和幼": {
    "mesopotamia": 3
@@ -19692,6 +21660,12 @@
    "bronze": 1,
    "hittites": 1
   },
+  "和殖": {
+   "phoenicians": 3
+  },
+  "和海": {
+   "trireme-undated": 1
+  },
   "和狩": {
    "cave-painting-bce40000": 2
   },
@@ -19699,13 +21673,15 @@
    "greenstone": 1
   },
   "和罗": {
-   "coin-undated": 2
+   "coin-undated": 2,
+   "phoenician-alphabet": 3
   },
   "和耐": {
    "assyrians": 3
   },
   "和船": {
-   "adze-bce7000": 2
+   "adze-bce7000": 2,
+   "bireme-undated": 3
   },
   "和西": {
    "aurignacian": 1,
@@ -19755,6 +21731,9 @@
   "品牌": {
    "seal-undated": 2
   },
+  "品空": {
+   "trireme-undated": 1
+  },
   "品绿": {
    "langdale-pike-axe-factory": 1
   },
@@ -19778,7 +21757,17 @@
    "mesolithic": 2
   },
   "商业": {
+   "carthage": 4,
    "cuneiform": 3
+  },
+  "商业力量": {
+   "carthage": 1
+  },
+  "商人": {
+   "phoenician-alphabet": 3
+  },
+  "商和": {
+   "phoenicians": 3
   },
   "器三": {
    "stone-age": 1
@@ -19990,12 +21979,18 @@
   "器革": {
    "neolithic": 2
   },
+  "四排": {
+   "carthage": 3
+  },
   "回填": {
    "hunters-and-gatherers": 2,
    "mesolithic": 2,
    "neolithic": 2,
    "paleolithic": 2,
    "stone-age": 2
+  },
+  "回滑": {
+   "trireme-undated": 3
   },
   "因两": {
    "world-history-roberts": 2
@@ -20008,6 +22003,9 @@
   },
   "因于": {
    "leakey": 2
+  },
+  "因其": {
+   "trireme-undated": 2
   },
   "因混": {
    "homo-sapiens": 2
@@ -20058,12 +22056,16 @@
    "langdale-pike-axe-factory": 10
   },
   "国王": {
+   "ahiram": 10,
+   "byblos": 1,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig06-bce1000": 3,
    "city-state": 3,
    "coin-undated": 1,
    "croesus": 10,
    "lydia": 3,
    "persians": 3,
+   "phoenician-alphabet": 1,
    "sumer": 2
   },
   "国的": {
@@ -20087,6 +22089,8 @@
    "ch02-fig01-bce4500": 17,
    "ch02-fig02-bce0400": 17,
    "ch02-fig04-bce0560": 17,
+   "ch02-fig05-bce0400": 17,
+   "ch02-fig06-bce1000": 17,
    "clay": 2,
    "cylinder-seal-bce3400": 6,
    "english-lake-district": 2,
@@ -20108,6 +22112,8 @@
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
    "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2,
    "cylinder-seal-bce3400": 3,
    "lascaux": 2,
    "seal-undated": 5
@@ -20120,7 +22126,9 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
-   "ch02-fig04-bce0560": 2
+   "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2
   },
   "图形": {
    "jomon": 2,
@@ -20138,6 +22146,7 @@
    "ch01-fig03-bce37000": 5,
    "ch01-fig04-bce3500": 4,
    "ch01-fig05-bce5000": 1,
+   "ch02-fig06-bce1000": 4,
    "langdale-pike-axe-factory": 1,
    "sumer": 2
   },
@@ -20165,7 +22174,9 @@
   "图版": {
    "ch02-fig01-bce4500": 6,
    "ch02-fig02-bce0400": 6,
-   "ch02-fig04-bce0560": 6
+   "ch02-fig04-bce0560": 6,
+   "ch02-fig05-bce0400": 6,
+   "ch02-fig06-bce1000": 6
   },
   "图画": {
    "arnhem-land": 5,
@@ -20231,6 +22242,7 @@
    "seal-undated": 1
   },
   "土地": {
+   "byblos": 2,
    "ch02-fig02-bce0400": 1,
    "dugout-canoe-bce9000": 3
   },
@@ -20307,15 +22319,25 @@
   "在人": {
    "potters-wheel-undated": 3
   },
+  "在他": {
+   "ahiram": 1
+  },
   "在公": {
    "ch01-fig02-bce500000": 1,
-   "hittites": 1
+   "glass-blowing": 1,
+   "hittites": 1,
+   "phoenicians": 1,
+   "trireme-undated": 1
   },
   "在公元前": {
-   "hittites": 1
+   "hittites": 1,
+   "trireme-undated": 1
   },
   "在关": {
    "homo-neanderthalensis": 2
+  },
+  "在内": {
+   "fertile-crescent": 1
   },
   "在凹": {
    "holmgaard-bow-bce9000": 2
@@ -20324,6 +22346,7 @@
    "levallois": 2
   },
   "在北": {
+   "carthage": 3,
    "wheeled-vehicle-bce3500": 1
   },
   "在卡": {
@@ -20332,6 +22355,10 @@
   "在原": {
    "clay": 2,
    "levallois": 2
+  },
+  "在叙": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 1
   },
   "在史": {
    "arnhem-land": 2
@@ -20380,6 +22407,9 @@
   "在拉": {
    "plow-6000bp": 2
   },
+  "在捆": {
+   "trireme-undated": 1
+  },
   "在整": {
    "ch02-fig01-bce4500": 1
   },
@@ -20418,6 +22448,10 @@
   },
   "在此指生产地点": {
    "langdale-pike-axe-factory": 2
+  },
+  "在比": {
+   "byblos": 1,
+   "phoenician-alphabet": 1
   },
   "在洞": {
    "cave-painting-bce40000": 1
@@ -20466,6 +22500,9 @@
    "ch01-fig04-bce3500": 2,
    "dugout-canoe-bce9000": 2
   },
+  "地中": {
+   "phoenician-alphabet": 3
+  },
   "地为": {
    "ch02-fig02-bce0400": 1
   },
@@ -20489,6 +22526,8 @@
    "lydia": 4,
    "mesopotamia": 6,
    "persians": 3,
+   "phoenicia": 11,
+   "phoenicians": 8,
    "plow-6000bp": 1,
    "seal-undated": 1,
    "stone-age": 2,
@@ -20540,10 +22579,15 @@
    "three-age-system": 2
   },
   "地的": {
-   "arnhem-land-aboriginal-artists": 3
+   "arnhem-land-aboriginal-artists": 3,
+   "fertile-crescent": 1
+  },
+  "地等": {
+   "phoenicia": 3
   },
   "地这": {
-   "arnhem-land-aboriginal-artists": 3
+   "arnhem-land-aboriginal-artists": 3,
+   "fertile-crescent": 3
   },
   "地进": {
    "english-lake-district": 2
@@ -20609,6 +22653,12 @@
   "均被": {
    "cave-painting-bce40000": 2
   },
+  "坐在": {
+   "trireme-undated": 1
+  },
+  "坐皮": {
+   "trireme-undated": 2
+  },
   "块制": {
    "seal-undated": 3
   },
@@ -20642,6 +22692,7 @@
   },
   "型制": {
    "adze-bce7000": 31,
+   "bireme-undated": 24,
    "cave-painting-bce40000": 25,
    "ch01-fig01-undated": 6,
    "ch01-fig03-bce37000": 2,
@@ -20659,6 +22710,7 @@
    "seal-undated": 25,
    "sickle-18000bp": 31,
    "tassili-rock-art-bce2500": 2,
+   "trireme-undated": 24,
    "wheeled-vehicle-bce3500": 25
   },
   "型制另建": {
@@ -20702,6 +22754,9 @@
   "型相": {
    "homo-neanderthalensis": 2
   },
+  "垫上": {
+   "trireme-undated": 1
+  },
   "埃及": {
    "battle-of-kadesh-bce1274": 9,
    "city-state": 2,
@@ -20715,9 +22770,12 @@
    "ch01-fig01-undated": 3
   },
   "城市": {
+   "byblos": 14,
+   "carthage": 8,
    "city-state": 4,
    "national-museum-of-denmark": 1,
    "neolithic": 2,
+   "phoenicia": 6,
    "seal-undated": 2,
    "uruk": 6,
    "wheeled-vehicle-bce3500": 3
@@ -20758,8 +22816,14 @@
   "域计": {
    "arnhem-land-aboriginal-artists": 4
   },
+  "基三": {
+   "trireme-undated": 1
+  },
   "基个": {
    "leakey": 3
+  },
+  "基主": {
+   "byblos": 2
   },
   "基于": {
    "chariot-undated": 1
@@ -20767,12 +22831,39 @@
   "基于作战目的": {
    "chariot-undated": 1
   },
+  "基人": {
+   "bireme-undated": 4,
+   "carthage": 7,
+   "fertile-crescent": 1,
+   "glass-blowing": 4,
+   "phoenicia": 6,
+   "phoenician-alphabet": 3,
+   "phoenicians": 13,
+   "tyrian-purple": 6
+  },
+  "基商": {
+   "phoenician-alphabet": 3
+  },
   "基因": {
    "homo-sapiens": 2
   },
   "基在": {
+   "carthage": 2,
    "ch01-fig01-undated": 2,
    "olduvai-gorge": 3
+  },
+  "基地": {
+   "phoenicians": 2
+  },
+  "基城": {
+   "byblos": 1
+  },
+  "基字": {
+   "ahiram": 3,
+   "byblos": 3,
+   "ch02-fig06-bce1000": 6,
+   "phoenician-alphabet": 17,
+   "phoenicians": 3
   },
   "基本": {
    "ch01-fig05-bce5000": 4,
@@ -20780,9 +22871,26 @@
    "jomon": 2,
    "pot-bce12000": 4
   },
+  "基的": {
+   "byblos": 3,
+   "phoenician-alphabet": 1,
+   "tyrian-purple": 1
+  },
   "基础": {
    "holmgaard-bow-bce9000": 2,
+   "phoenician-alphabet": 3,
+   "phoenicians": 1,
    "plow-6000bp": 3
+  },
+  "基船": {
+   "trireme-undated": 3
+  },
+  "基这": {
+   "phoenicia": 1,
+   "phoenicians": 1
+  },
+  "基铭": {
+   "ch02-fig06-bce1000": 3
   },
   "堂洞": {
    "arnhem-land": 2
@@ -20820,7 +22928,11 @@
    "sickle-18000bp": 2
   },
   "增加": {
+   "bireme-undated": 4,
    "uruk": 3
+  },
+  "增航": {
+   "bireme-undated": 2
   },
   "增长": {
    "city-state": 3,
@@ -21035,11 +23147,14 @@
    "pot-bce12000": 2
   },
   "多用": {
-   "ch01-fig02-bce500000": 2
+   "ch01-fig02-bce500000": 2,
+   "trireme-undated": 1
   },
   "多种": {
    "ch01-fig02-bce500000": 2,
-   "handaxe-bce1700000": 2
+   "handaxe-bce1700000": 2,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3
   },
   "多种用途并存": {
    "ch01-fig02-bce500000": 2,
@@ -21077,6 +23192,9 @@
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
   },
+  "大增": {
+   "bireme-undated": 1
+  },
   "大多": {
    "acheulean": 2,
    "arnhem-land": 3,
@@ -21084,8 +23202,12 @@
    "handaxe-bce1700000": 2
   },
   "大大": {
+   "bireme-undated": 1,
    "bronze": 1,
    "plow-6000bp": 1
+  },
+  "大大增加航速": {
+   "bireme-undated": 1
   },
   "大帝": {
    "cyrus-the-great": 11,
@@ -21095,6 +23217,9 @@
    "bronze": 1,
    "plow-6000bp": 1
   },
+  "大数": {
+   "trireme-undated": 1
+  },
   "大木": {
    "holmgaard-bow-bce9000": 3
   },
@@ -21103,6 +23228,9 @@
   },
   "大流": {
    "persians": 3
+  },
+  "大的": {
+   "carthage": 3
   },
   "大约": {
    "city-state": 3,
@@ -21135,6 +23263,9 @@
    "acheulean": 2,
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 3
+  },
+  "太基": {
+   "carthage": 18
   },
   "央邦": {
    "arnhem-land": 2
@@ -21323,6 +23454,9 @@
    "holmgaard-bow-bce9000": 3,
    "tassili-rock-art-bce2500": 1
   },
+  "如今": {
+   "phoenicia": 3
+  },
   "如何": {
    "holmgaard-bow-bce9000": 2
   },
@@ -21340,6 +23474,9 @@
    "arnhem-land-aboriginal-artists": 18,
    "hunters-and-gatherers": 2
   },
+  "姆本": {
+   "ahiram": 2
+  },
   "姆森": {
    "daniel-wilson": 5,
    "national-museum-of-denmark": 8,
@@ -21350,9 +23487,19 @@
   "姆洞": {
    "lascaux": 1
   },
+  "姆的": {
+   "byblos": 1,
+   "phoenician-alphabet": 1
+  },
   "姆皋": {
    "dugout-canoe-bce9000": 7,
    "holmgaard-bow-bce9000": 11
+  },
+  "姆石": {
+   "ahiram": 3,
+   "byblos": 5,
+   "ch02-fig06-bce1000": 20,
+   "phoenician-alphabet": 3
   },
   "始之": {
    "hunters-and-gatherers": 4
@@ -21377,6 +23524,9 @@
   },
   "始对": {
    "greenstone": 1
+  },
+  "始活": {
+   "phoenicians": 3
   },
   "始硬": {
    "persians": 2
@@ -21408,6 +23558,16 @@
   },
   "威性": {
    "seal-undated": 3
+  },
+  "婆罗": {
+   "phoenician-alphabet": 3
+  },
+  "嫩以": {
+   "phoenicia": 3
+  },
+  "嫩及": {
+   "phoenicia": 2,
+   "phoenicians": 3
   },
   "子中": {
    "wheeled-vehicle-bce3500": 2
@@ -21463,11 +23623,20 @@
   "字是": {
    "cuneiform": 2
   },
+  "字母": {
+   "ahiram": 3,
+   "byblos": 3,
+   "ch02-fig06-bce1000": 6,
+   "phoenician-alphabet": 45,
+   "phoenicians": 16
+  },
   "字的": {
    "sumer": 3
   },
   "字系": {
-   "cuneiform": 7
+   "cuneiform": 7,
+   "phoenician-alphabet": 18,
+   "phoenicians": 3
   },
   "字记": {
    "seal-undated": 3
@@ -21499,10 +23668,14 @@
    "potters-wheel-undated": 3
   },
   "存最": {
+   "ahiram": 3,
+   "byblos": 3,
    "ch01-fig01-undated": 2,
+   "ch02-fig06-bce1000": 3,
    "holmgaard-bow-bce9000": 3,
    "oldowan": 2,
-   "olduvai-gorge": 3
+   "olduvai-gorge": 3,
+   "phoenician-alphabet": 3
   },
   "学会": {
    "homo-sapiens": 3
@@ -21551,6 +23724,7 @@
    "cave-painting-bce40000": 2,
    "cuneiform": 3,
    "dugout-canoe-bce9000": 3,
+   "glass-blowing": 3,
    "potters-wheel-undated": 3
   },
   "学者推断可达": {
@@ -21627,6 +23801,9 @@
    "transformations-of-man": 3,
    "world-history-a-new-perspective": 1
   },
+  "它结": {
+   "trireme-undated": 1
+  },
   "它说": {
    "arnhem-land": 2
   },
@@ -21693,22 +23870,28 @@
   "定居": {
    "adze-bce7000": 5,
    "cave-painting-bce40000": 2,
+   "fertile-crescent": 1,
    "hittites": 4,
    "hunters-and-gatherers": 21,
    "lascaux": 2,
    "mumford": 2,
    "neolithic": 19,
    "paleolithic": 4,
+   "phoenicians": 3,
    "sickle-18000bp": 4,
    "transformations-of-man": 2
   },
   "定居与农业": {
    "neolithic": 3
   },
+  "定居于新月沃地": {
+   "phoenicians": 3
+  },
   "定居在安纳托利亚": {
    "hittites": 2
   },
   "定并": {
+   "carthage": 2,
    "cuneiform": 2,
    "lydia": 3,
    "ubaid": 3
@@ -21998,6 +24181,9 @@
    "coin-undated": 4,
    "seal-undated": 1
   },
+  "尔及": {
+   "phoenicia": 3
+  },
   "尔圆": {
    "cylinder-seal-bce3400": 1
   },
@@ -22043,6 +24229,9 @@
    "cuneiform": 1,
    "uruk": 1
   },
+  "尔紫": {
+   "tyrian-purple": 6
+  },
   "尔统": {
    "seal-undated": 1
   },
@@ -22064,6 +24253,9 @@
   },
   "尖端": {
    "mode-1-to-mode-5": 2
+  },
+  "尖钉": {
+   "bireme-undated": 3
   },
   "尚未": {
    "ch02-fig04-bce0560": 1,
@@ -22100,6 +24292,20 @@
    "oldowan": 3,
    "olduvai-gorge": 6
   },
+  "尼基": {
+   "ahiram": 6,
+   "bireme-undated": 7,
+   "byblos": 12,
+   "carthage": 8,
+   "ch02-fig06-bce1000": 12,
+   "fertile-crescent": 4,
+   "glass-blowing": 7,
+   "phoenicia": 20,
+   "phoenician-alphabet": 27,
+   "phoenicians": 22,
+   "trireme-undated": 7,
+   "tyrian-purple": 10
+  },
   "尼安": {
    "homo-neanderthalensis": 6
   },
@@ -22129,6 +24335,15 @@
   "层或": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "层桨": {
+   "trireme-undated": 3
+  },
+  "层甲": {
+   "trireme-undated": 3
+  },
+  "层设": {
+   "trireme-undated": 3
+  },
   "居与": {
    "neolithic": 5
   },
@@ -22136,7 +24351,9 @@
    "hunters-and-gatherers": 1
   },
   "居于": {
-   "arnhem-land-aboriginal-artists": 2
+   "arnhem-land-aboriginal-artists": 2,
+   "fertile-crescent": 1,
+   "phoenicians": 3
   },
   "居人": {
    "homo-neanderthalensis": 10,
@@ -22262,6 +24479,9 @@
   "属奥贝德时期彩陶": {
    "ch02-fig01-bce4500": 1
   },
+  "属尖": {
+   "bireme-undated": 3
+  },
   "属手": {
    "ch01-fig02-bce500000": 2
   },
@@ -22325,6 +24545,15 @@
   "属阿舍利": {
    "handaxe-bce1700000": 2
   },
+  "屿和": {
+   "trireme-undated": 1
+  },
+  "屿海": {
+   "trireme-undated": 2
+  },
+  "岛屿": {
+   "trireme-undated": 3
+  },
   "岩一": {
    "adze-bce7000": 3
   },
@@ -22339,6 +24568,7 @@
    "cave-painting-bce40000": 3
   },
   "岩制": {
+   "ch02-fig06-bce1000": 3,
    "langdale-pike-axe-factory": 1
   },
   "岩同": {
@@ -22423,12 +24653,21 @@
   "岩面绘画": {
    "tassili-rock-art-bce2500": 2
   },
+  "岬间": {
+   "trireme-undated": 3
+  },
   "峡谷": {
    "ch01-fig01-undated": 2,
    "homo-habilis": 2,
    "leakey": 11,
    "oldowan": 7,
    "olduvai-gorge": 14
+  },
+  "峰公": {
+   "phoenicians": 2
+  },
+  "峰在": {
+   "phoenicians": 1
   },
   "工与": {
    "handaxe-bce1700000": 2
@@ -22555,6 +24794,7 @@
    "ch01-fig04-bce3500": 2,
    "clay": 5,
    "dugout-canoe-bce9000": 2,
+   "glass-blowing": 9,
    "greenstone": 2,
    "jomon": 2,
    "langdale-pike-axe-factory": 2,
@@ -22567,6 +24807,10 @@
   },
   "工路": {
    "greenstone": 2
+  },
+  "左右": {
+   "glass-blowing": 3,
+   "phoenicians": 3
   },
   "差别": {
    "hunters-and-gatherers": 1
@@ -22597,6 +24841,10 @@
   },
   "巴勒": {
    "sickle-18000bp": 4
+  },
+  "巴嫩": {
+   "phoenicia": 5,
+   "phoenicians": 3
   },
   "巴比": {
    "ch02-fig02-bce0400": 6,
@@ -22644,6 +24892,9 @@
   "市与": {
    "uruk": 3
   },
+  "市之": {
+   "byblos": 3
+  },
   "市兴": {
    "city-state": 3
   },
@@ -22652,6 +24903,12 @@
   },
   "市徽": {
    "seal-undated": 2
+  },
+  "市有": {
+   "phoenicia": 3
+  },
+  "市比": {
+   "byblos": 1
   },
   "市生": {
    "city-state": 1,
@@ -22663,11 +24920,39 @@
   "布于": {
    "aurignacian": 3
   },
+  "布匹": {
+   "tyrian-purple": 5
+  },
   "布在": {
    "ch02-fig01-bce4500": 1
   },
+  "布鲁": {
+   "ahiram": 10,
+   "byblos": 12,
+   "ch02-fig06-bce1000": 3,
+   "phoenicia": 6,
+   "phoenician-alphabet": 1
+  },
+  "帆与": {
+   "trireme-undated": 5
+  },
+  "帆船": {
+   "carthage": 3
+  },
+  "希伯": {
+   "phoenician-alphabet": 3
+  },
   "希腊": {
-   "coin-undated": 2
+   "bireme-undated": 1,
+   "ch02-fig05-bce0400": 11,
+   "coin-undated": 2,
+   "phoenician-alphabet": 3
+  },
+  "希雷": {
+   "ahiram": 14,
+   "byblos": 9,
+   "ch02-fig06-bce1000": 23,
+   "phoenician-alphabet": 4
   },
   "帝发": {
    "persians": 1
@@ -22720,6 +25005,9 @@
   "常见": {
    "jomon": 1
   },
+  "常轻": {
+   "trireme-undated": 1
+  },
   "幅具": {
    "arnhem-land": 2
   },
@@ -22767,6 +25055,7 @@
    "ch01-fig05-bce5000": 3,
    "ch02-fig01-bce4500": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
    "coin-undated": 2,
    "croesus": 1,
    "cylinder-seal-bce3400": 4,
@@ -22780,6 +25069,7 @@
    "mesolithic": 3,
    "neolithic": 3,
    "paleolithic": 3,
+   "phoenicians": 2,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
@@ -22852,6 +25142,12 @@
   "年出现的轮动车辆": {
    "wheeled-vehicle-bce3500": 1
   },
+  "年到": {
+   "phoenicians": 3
+  },
+  "年到公元前": {
+   "phoenicians": 3
+  },
   "年前": {
    "acheulean": 4,
    "aurignacian": 5,
@@ -22907,6 +25203,16 @@
   },
   "年居": {
    "persians": 1
+  },
+  "年左": {
+   "glass-blowing": 3,
+   "phoenicians": 3
+  },
+  "年左右": {
+   "glass-blowing": 2
+  },
+  "年左右开始活跃": {
+   "phoenicians": 3
   },
   "年延": {
    "uruk": 3
@@ -22966,6 +25272,9 @@
   "年赫": {
    "battle-of-kadesh-bce1274": 1
   },
+  "年间": {
+   "phoenicians": 2
+  },
   "并与": {
    "mode-1-to-mode-5": 2
   },
@@ -22989,6 +25298,7 @@
   },
   "并入": {
    "bronze": 2,
+   "carthage": 2,
    "clay": 2,
    "cuneiform": 2,
    "cylinder-seal-bce3400": 2,
@@ -23080,6 +25390,7 @@
    "arnhem-land": 2,
    "ch02-fig01-bce4500": 1,
    "clay": 2,
+   "phoenician-alphabet": 3,
    "pot-bce12000": 2,
    "ubaid": 3
   },
@@ -23147,6 +25458,7 @@
   },
   "应用": {
    "clay": 2,
+   "phoenician-alphabet": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 3,
    "uruk": 3
@@ -23179,6 +25491,9 @@
   "度各": {
    "ch02-fig01-bce4500": 1
   },
+  "度婆": {
+   "phoenician-alphabet": 3
+  },
   "度提": {
    "iron": 3
   },
@@ -23193,6 +25508,14 @@
   },
   "度高": {
    "cave-painting-bce40000": 2
+  },
+  "座帆": {
+   "carthage": 3
+  },
+  "座战": {
+   "bireme-undated": 3,
+   "ch02-fig05-bce0400": 23,
+   "trireme-undated": 17
   },
   "廓完": {
    "handaxe-bce1700000": 2
@@ -23225,15 +25548,21 @@
   },
   "建卡": {
    "adze-bce7000": 2,
+   "ahiram": 6,
    "assyrians": 6,
    "battle-of-kadesh-bce1274": 6,
+   "bireme-undated": 6,
    "bronze": 3,
+   "byblos": 6,
+   "carthage": 2,
    "cave-painting-bce40000": 4,
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 5,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 6,
    "chariot-undated": 5,
    "city-state": 2,
    "coin-undated": 3,
@@ -23241,6 +25570,8 @@
    "cuneiform": 4,
    "cylinder-seal-bce3400": 3,
    "cyrus-the-great": 5,
+   "fertile-crescent": 6,
+   "glass-blowing": 6,
    "greenstone": 2,
    "handaxe-bce1700000": 3,
    "hittites": 6,
@@ -23253,6 +25584,9 @@
    "mousterian": 4,
    "paleolithic": 2,
    "persians": 5,
+   "phoenicia": 6,
+   "phoenician-alphabet": 6,
+   "phoenicians": 6,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
    "seal-undated": 5,
@@ -23261,6 +25595,8 @@
    "sumer": 4,
    "tassili-rock-art-bce2500": 3,
    "three-age-system": 3,
+   "trireme-undated": 6,
+   "tyrian-purple": 3,
    "ubaid": 2,
    "uruk": 4,
    "wheeled-vehicle-bce3500": 3
@@ -23302,6 +25638,7 @@
    "hunters-and-gatherers": 7,
    "lascaux": 2,
    "mumford": 2,
+   "phoenicians": 3,
    "transformations-of-man": 2
   },
   "开采": {
@@ -23353,6 +25690,9 @@
   },
   "式自": {
    "clay": 2
+  },
+  "式进": {
+   "trireme-undated": 1
   },
   "式重": {
    "cylinder-seal-bce3400": 3
@@ -23580,6 +25920,7 @@
    "greenstone": 2,
    "homo-neanderthalensis": 2,
    "jomon": 3,
+   "phoenician-alphabet": 4,
    "pot-bce12000": 5
   },
   "形成对照": {
@@ -23588,6 +25929,7 @@
   "形文": {
    "ch02-fig02-bce0400": 6,
    "cuneiform": 24,
+   "phoenician-alphabet": 3,
    "sumer": 6
   },
   "形浑": {
@@ -23827,6 +26169,10 @@
   "快播": {
    "plow-6000bp": 3
   },
+  "快艇": {
+   "bireme-undated": 14,
+   "trireme-undated": 6
+  },
   "快轮": {
    "potters-wheel-undated": 8,
    "ubaid": 2,
@@ -23974,11 +26320,13 @@
    "potters-wheel-undated": 1
   },
   "成为": {
+   "carthage": 3,
    "coin-undated": 3,
    "english-lake-district": 2,
    "iron": 1,
    "langdale-pike-axe-factory": 2,
    "neolithic": 2,
+   "phoenician-alphabet": 1,
    "sickle-18000bp": 2,
    "tassili-rock-art-bce2500": 2
   },
@@ -24016,7 +26364,8 @@
    "english-lake-district": 2,
    "greenstone": 1,
    "handaxe-bce1700000": 2,
-   "langdale-pike-axe-factory": 4
+   "langdale-pike-axe-factory": 4,
+   "tyrian-purple": 2
   },
   "成器": {
    "ch01-fig01-undated": 2,
@@ -24115,6 +26464,9 @@
   },
   "成通": {
    "thomsen": 2
+  },
+  "成阿": {
+   "phoenician-alphabet": 3
   },
   "我意": {
    "aurignacian": 2,
@@ -24221,6 +26573,9 @@
   "或铜": {
    "hittites": 2
   },
+  "或间": {
+   "phoenician-alphabet": 3
+  },
   "或雇": {
    "langdale-pike-axe-factory": 2
   },
@@ -24251,6 +26606,11 @@
   },
   "战目": {
    "chariot-undated": 1
+  },
+  "战船": {
+   "bireme-undated": 14,
+   "ch02-fig05-bce0400": 29,
+   "trireme-undated": 28
   },
   "战车": {
    "assyrians": 6,
@@ -24324,7 +26684,8 @@
   },
   "所用": {
    "adze-bce7000": 2,
-   "clay": 1
+   "clay": 1,
+   "tyrian-purple": 1
   },
   "所的": {
    "cave-painting-bce40000": 2,
@@ -24340,6 +26701,8 @@
    "ch02-fig01-bce4500": 4,
    "ch02-fig02-bce0400": 4,
    "ch02-fig04-bce0560": 4,
+   "ch02-fig05-bce0400": 4,
+   "ch02-fig06-bce1000": 4,
    "handaxe-bce1700000": 3,
    "pot-bce12000": 3,
    "seal-undated": 1
@@ -24392,6 +26755,9 @@
   "所示的苏美尔文": {
    "ch02-fig02-bce0400": 1
   },
+  "所示阿希雷姆石棺": {
+   "ch02-fig06-bce1000": 3
+  },
   "所表": {
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
@@ -24419,8 +26785,23 @@
   "扁斧型制": {
    "adze-bce7000": 6
   },
+  "手两": {
+   "trireme-undated": 3
+  },
+  "手位": {
+   "trireme-undated": 3
+  },
+  "手划": {
+   "bireme-undated": 3
+  },
+  "手坐": {
+   "trireme-undated": 3
+  },
   "手或": {
    "potters-wheel-undated": 3
+  },
+  "手数": {
+   "bireme-undated": 3
   },
   "手敲": {
    "levallois": 2
@@ -24438,6 +26819,9 @@
   "手无": {
    "acheulean": 2,
    "ch01-fig02-bce500000": 2
+  },
+  "手进": {
+   "trireme-undated": 2
   },
   "手镯": {
    "aurignacian": 2,
@@ -24563,7 +26947,8 @@
    "coin-undated": 3
   },
   "承载": {
-   "cuneiform": 3
+   "cuneiform": 3,
+   "trireme-undated": 1
   },
   "技巧": {
    "ch01-fig02-bce500000": 2,
@@ -24573,6 +26958,7 @@
    "acheulean": 2,
    "clay": 7,
    "dugout-canoe-bce9000": 2,
+   "glass-blowing": 7,
    "handaxe-bce1700000": 2,
    "homo-neanderthalensis": 5,
    "jomon": 2,
@@ -24625,6 +27011,9 @@
   "把早": {
    "mumford": 3,
    "transformations-of-man": 3
+  },
+  "把桨": {
+   "bireme-undated": 3
   },
   "把狩": {
    "tassili-rock-art-bce2500": 2
@@ -24688,6 +27077,9 @@
   },
   "拉丁": {
    "cuneiform": 3
+  },
+  "拉伯": {
+   "phoenician-alphabet": 3
   },
   "拉伸": {
    "holmgaard-bow-bce9000": 4
@@ -24760,6 +27152,12 @@
    "mumford": 2,
    "oldowan": 6,
    "thomsen": 2
+  },
+  "括美": {
+   "fertile-crescent": 3
+  },
+  "括腓": {
+   "fertile-crescent": 1
   },
   "拼作": {
    "thomsen": 2
@@ -24886,6 +27284,7 @@
    "stone-age": 2
   },
   "按裁": {
+   "carthage": 2,
    "cuneiform": 2,
    "iron": 3,
    "lydia": 3,
@@ -24895,11 +27294,18 @@
    "iron": 3
   },
   "按裁定并入本卡": {
+   "carthage": 2,
    "lydia": 3,
    "ubaid": 3
   },
   "挖凿": {
    "dugout-canoe-bce9000": 2
+  },
+  "捆住": {
+   "trireme-undated": 1
+  },
+  "损伤": {
+   "bireme-undated": 1
   },
   "换前": {
    "hunters-and-gatherers": 2
@@ -24983,8 +27389,17 @@
   "排序": {
    "mode-1-to-mode-5": 1
   },
+  "排桨": {
+   "bireme-undated": 24,
+   "carthage": 6,
+   "ch02-fig05-bce0400": 23,
+   "trireme-undated": 29
+  },
   "掘与": {
    "leakey": 2
+  },
+  "接促": {
+   "phoenician-alphabet": 3
   },
   "接关": {
    "mesolithic": 2
@@ -24993,7 +27408,8 @@
    "dugout-canoe-bce9000": 2
   },
   "接或": {
-   "dugout-canoe-bce9000": 2
+   "dugout-canoe-bce9000": 2,
+   "phoenician-alphabet": 3
   },
   "接新": {
    "mesolithic": 1
@@ -25006,6 +27422,9 @@
   },
   "接特": {
    "mesolithic": 2
+  },
+  "接的": {
+   "phoenician-alphabet": 3
   },
   "接纳": {
    "seal-undated": 1
@@ -25028,8 +27447,17 @@
    "ch01-fig02-bce500000": 4,
    "handaxe-bce1700000": 3
   },
+  "推罗": {
+   "tyrian-purple": 6
+  },
+  "推罗紫": {
+   "tyrian-purple": 6
+  },
   "推车": {
    "chariot-undated": 3
+  },
+  "推进": {
+   "trireme-undated": 3
   },
   "描绘": {
    "cave-painting-bce40000": 1,
@@ -25067,7 +27495,8 @@
   },
   "提取": {
    "ch01-fig04-bce3500": 3,
-   "english-lake-district": 3
+   "english-lake-district": 3,
+   "tyrian-purple": 3
   },
   "提炼": {
    "cave-painting-bce40000": 2
@@ -25112,11 +27541,23 @@
   "播种": {
    "plow-6000bp": 3
   },
+  "播至": {
+   "phoenician-alphabet": 3
+  },
+  "擅长": {
+   "phoenicians": 3
+  },
+  "擅长造船": {
+   "phoenicians": 3
+  },
   "操作": {
    "levallois": 2
   },
   "操作者为穴居人": {
    "levallois": 2
+  },
+  "操纵": {
+   "trireme-undated": 3
   },
   "收割": {
    "sickle-18000bp": 3
@@ -25229,12 +27670,21 @@
   "效用": {
    "iron": 2
   },
+  "效的": {
+   "trireme-undated": 1
+  },
+  "效者": {
+   "trireme-undated": 2
+  },
   "敌人": {
    "chariot-undated": 3
   },
   "敌军": {
    "bronze": 1,
    "hittites": 1
+  },
+  "敌船": {
+   "bireme-undated": 1
   },
   "教宣": {
    "cuneiform": 3
@@ -25286,7 +27736,9 @@
    "arnhem-land-aboriginal-artists": 2
   },
   "数量": {
-   "cuneiform": 3
+   "bireme-undated": 3,
+   "cuneiform": 3,
+   "trireme-undated": 1
   },
   "敲下": {
    "levallois": 2
@@ -25299,7 +27751,8 @@
    "persians": 3
   },
   "整体": {
-   "cuneiform": 2
+   "cuneiform": 2,
+   "trireme-undated": 3
   },
   "整体愈发音韵化": {
    "cuneiform": 2
@@ -25332,6 +27785,8 @@
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
    "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2,
    "seal-undated": 6
   },
   "文作": {
@@ -25359,6 +27814,7 @@
    "neolithic": 2,
    "oldowan": 17,
    "olduvai-gorge": 12,
+   "phoenicians": 3,
    "pot-bce12000": 4,
    "potters-wheel-undated": 1,
    "sumer": 4,
@@ -25376,6 +27832,12 @@
   },
   "文化得名于峡谷": {
    "leakey": 2
+  },
+  "文化高峰公元前": {
+   "phoenicians": 2
+  },
+  "文化高峰在公元前": {
+   "phoenicians": 1
   },
   "文双": {
    "ch02-fig02-bce0400": 8
@@ -25412,6 +27874,8 @@
   "文字": {
    "ch02-fig02-bce0400": 6,
    "cuneiform": 35,
+   "phoenician-alphabet": 27,
+   "phoenicians": 3,
    "seal-undated": 3,
    "sumer": 15
   },
@@ -25429,12 +27893,18 @@
    "jomon": 10
   },
   "文明": {
+   "ahiram": 3,
    "assyrians": 3,
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
    "bronze": 3,
+   "byblos": 3,
+   "carthage": 3,
    "ch02-fig01-bce4500": 6,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "chariot-undated": 3,
    "city-state": 11,
    "coin-undated": 3,
@@ -25442,18 +27912,25 @@
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
    "cyrus-the-great": 3,
+   "fertile-crescent": 3,
+   "glass-blowing": 3,
    "hittites": 3,
    "iron": 3,
    "lydia": 3,
    "mesopotamia": 14,
    "mumford": 15,
    "persians": 3,
+   "phoenicia": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 5,
    "seal-undated": 4,
    "stone-age": 4,
    "sumer": 20,
    "transformations-of-man": 11,
+   "trireme-undated": 3,
+   "tyrian-purple": 3,
    "ubaid": 15,
    "uruk": 10,
    "wheeled-vehicle-bce3500": 3
@@ -25462,6 +27939,7 @@
    "tassili-rock-art-bce2500": 2
   },
   "文称": {
+   "ch02-fig06-bce1000": 2,
    "holmgaard-bow-bce9000": 3,
    "tassili-rock-art-bce2500": 3
   },
@@ -25542,6 +28020,9 @@
   },
   "料运": {
    "wheeled-vehicle-bce3500": 3
+  },
+  "料这": {
+   "tyrian-purple": 3
   },
   "斜缘": {
    "uruk": 5
@@ -25693,6 +28174,12 @@
    "cyrus-the-great": 6,
    "persians": 14
   },
+  "斯国": {
+   "ahiram": 4,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 3,
+   "phoenician-alphabet": 1
+  },
   "斯坦": {
    "sickle-18000bp": 4
   },
@@ -25725,6 +28212,9 @@
    "lascaux": 16,
    "tassili-rock-art-bce2500": 5
   },
+  "斯等": {
+   "phoenicia": 3
+  },
   "斯蒂": {
    "lascaux": 1,
    "thomsen": 8
@@ -25741,6 +28231,13 @@
   "新式": {
    "acheulean": 3,
    "oldowan": 2
+  },
+  "新月": {
+   "fertile-crescent": 23,
+   "phoenicians": 3
+  },
+  "新月沃地": {
+   "fertile-crescent": 13
   },
   "新石": {
    "adze-bce7000": 3,
@@ -25813,7 +28310,8 @@
    "sickle-18000bp": 2,
    "thomsen": 2,
    "three-age-system": 2,
-   "transformations-of-man": 5
+   "transformations-of-man": 5,
+   "trireme-undated": 3
   },
   "方性": {
    "seal-undated": 3
@@ -25830,6 +28328,9 @@
   "旋转": {
    "potters-wheel-undated": 3
   },
+  "族中": {
+   "fertile-crescent": 1
+  },
   "族其": {
    "leakey": 3
   },
@@ -25840,7 +28341,8 @@
    "assyrians": 4,
    "hittites": 4,
    "hunters-and-gatherers": 3,
-   "persians": 6
+   "persians": 6,
+   "phoenicians": 3
   },
   "旗帜": {
    "seal-undated": 4
@@ -25873,6 +28375,12 @@
   },
   "无题名": {
    "daniel-wilson": 2
+  },
+  "无风": {
+   "bireme-undated": 3
+  },
+  "无风时命桨手划船": {
+   "bireme-undated": 3
   },
   "既是": {
    "olduvai-gorge": 2
@@ -25952,16 +28460,22 @@
   },
   "早期": {
    "adze-bce7000": 3,
+   "ahiram": 3,
    "arnhem-land": 2,
    "assyrians": 3,
    "aurignacian": 2,
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
    "bronze": 3,
+   "byblos": 3,
+   "carthage": 3,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 7,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "chariot-undated": 3,
    "city-state": 4,
    "clay": 2,
@@ -25970,6 +28484,8 @@
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
    "cyrus-the-great": 3,
+   "fertile-crescent": 3,
+   "glass-blowing": 3,
    "hittites": 3,
    "homo-habilis": 3,
    "homo-sapiens": 4,
@@ -25980,6 +28496,9 @@
    "mumford": 3,
    "paleolithic": 12,
    "persians": 3,
+   "phoenicia": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 3,
@@ -25988,17 +28507,25 @@
    "sumer": 13,
    "three-age-system": 2,
    "transformations-of-man": 3,
+   "trireme-undated": 3,
+   "tyrian-purple": 3,
    "ubaid": 4,
    "uruk": 6,
    "wheeled-vehicle-bce3500": 3
   },
   "早期文明": {
+   "ahiram": 3,
    "assyrians": 3,
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
    "bronze": 3,
+   "byblos": 3,
+   "carthage": 3,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "coin-undated": 3,
@@ -26006,15 +28533,22 @@
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
    "cyrus-the-great": 3,
+   "fertile-crescent": 3,
+   "glass-blowing": 3,
    "hittites": 3,
    "iron": 3,
    "lydia": 3,
    "mesopotamia": 3,
    "persians": 3,
+   "phoenicia": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 3,
    "seal-undated": 3,
    "sumer": 3,
+   "trireme-undated": 3,
+   "tyrian-purple": 3,
    "ubaid": 3,
    "uruk": 3,
    "wheeled-vehicle-bce3500": 3
@@ -26022,17 +28556,27 @@
   "早期绳文文化时期": {
    "ch01-fig05-bce5000": 3
   },
+  "早样": {
+   "phoenician-alphabet": 2
+  },
   "早物": {
    "homo-sapiens": 2
   },
   "早的": {
+   "ahiram": 3,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 3,
    "coin-undated": 3,
    "croesus": 3,
    "lydia": 3,
+   "phoenician-alphabet": 1,
    "plow-6000bp": 3
   },
   "早硬": {
    "ch02-fig04-bce0560": 1
+  },
+  "早腓": {
+   "byblos": 2
   },
   "时产": {
    "cylinder-seal-bce3400": 1
@@ -26082,6 +28626,9 @@
   "时剥": {
    "ch01-fig01-undated": 2
   },
+  "时命": {
+   "bireme-undated": 3
+  },
   "时才": {
    "holmgaard-bow-bce9000": 2
   },
@@ -26102,6 +28649,7 @@
    "lydia": 3,
    "neolithic": 5,
    "oldowan": 2,
+   "phoenician-alphabet": 3,
    "tassili-rock-art-bce2500": 2,
    "three-age-system": 3
   },
@@ -26143,6 +28691,8 @@
    "mumford": 2
   },
   "明了": {
+   "carthage": 1,
+   "phoenicians": 1,
    "ubaid": 2
   },
   "明以": {
@@ -26173,6 +28723,9 @@
   "明地": {
    "sumer": 3
   },
+  "明多": {
+   "phoenicians": 3
+  },
   "明它": {
    "world-history-a-new-perspective": 2
   },
@@ -26186,6 +28739,9 @@
    "acheulean": 2,
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "明更": {
+   "carthage": 2
   },
   "明有": {
    "uruk": 1
@@ -26201,7 +28757,9 @@
   },
   "明的": {
    "city-state": 3,
+   "glass-blowing": 1,
    "mumford": 3,
+   "phoenician-alphabet": 3,
    "plow-6000bp": 1,
    "transformations-of-man": 5,
    "uruk": 3
@@ -26225,9 +28783,24 @@
   "明闻": {
    "sumer": 1
   },
+  "明首": {
+   "phoenicians": 2
+  },
+  "易于": {
+   "trireme-undated": 1
+  },
+  "易于操纵": {
+   "trireme-undated": 1
+  },
+  "易商": {
+   "phoenicians": 3
+  },
   "易增": {
    "city-state": 3,
    "uruk": 3
+  },
+  "易操": {
+   "trireme-undated": 2
   },
   "易斯": {
    "ch01-fig01-undated": 2,
@@ -26253,10 +28826,13 @@
    "seal-undated": 1
   },
   "是三": {
+   "bireme-undated": 3,
+   "ch02-fig05-bce0400": 3,
    "daniel-wilson": 1,
    "mesolithic": 2,
    "paleolithic": 2,
-   "thomsen": 1
+   "thomsen": 1,
+   "trireme-undated": 3
   },
   "是世": {
    "ch01-fig05-bce5000": 2,
@@ -26361,6 +28937,7 @@
    "mousterian": 2
   },
   "是北": {
+   "carthage": 3,
    "tassili-rock-art-bce2500": 1
   },
   "是区": {
@@ -26390,9 +28967,12 @@
   "是印": {
    "cuneiform": 2,
    "cylinder-seal-bce3400": 3,
-   "seal-undated": 4
+   "seal-undated": 4,
+   "tyrian-purple": 2
   },
   "是双": {
+   "bireme-undated": 3,
+   "trireme-undated": 3,
    "wheeled-vehicle-bce3500": 3
   },
   "是发": {
@@ -26415,6 +28995,9 @@
    "ubaid": 2,
    "uruk": 2
   },
+  "是吹": {
+   "glass-blowing": 3
+  },
   "是器": {
    "clay": 2
   },
@@ -26427,9 +29010,12 @@
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "coin-undated": 3,
    "pot-bce12000": 3,
-   "seal-undated": 3
+   "seal-undated": 3,
+   "trireme-undated": 3
   },
   "是圆": {
    "cylinder-seal-bce3400": 3
@@ -26437,7 +29023,8 @@
   "是地": {
    "acheulean": 4,
    "lydia": 2,
-   "oldowan": 2
+   "oldowan": 2,
+   "phoenicia": 2
   },
   "是坦": {
    "olduvai-gorge": 1
@@ -26446,11 +29033,15 @@
    "cuneiform": 3
   },
   "是城": {
+   "byblos": 2,
    "city-state": 1
   },
   "是复": {
    "adze-bce7000": 1,
    "sickle-18000bp": 3
+  },
+  "是多": {
+   "phoenician-alphabet": 3
   },
   "是奥": {
    "ch01-fig01-undated": 3,
@@ -26465,6 +29056,9 @@
   },
   "是威": {
    "daniel-wilson": 2
+  },
+  "是字": {
+   "phoenician-alphabet": 2
   },
   "是它": {
    "levallois": 2
@@ -26579,6 +29173,7 @@
   },
   "是新": {
    "ch01-fig04-bce3500": 2,
+   "fertile-crescent": 3,
    "levallois": 2
   },
   "是时": {
@@ -26607,12 +29202,20 @@
    "potters-wheel-undated": 1,
    "sickle-18000bp": 3
   },
+  "是染": {
+   "tyrian-purple": 2
+  },
   "是楔": {
    "ch02-fig02-bce0400": 3,
+   "phoenician-alphabet": 3,
    "sumer": 4
   },
   "是欧": {
    "tassili-rock-art-bce2500": 1
+  },
+  "是比": {
+   "ahiram": 4,
+   "phoenicia": 2
   },
   "是波": {
    "cyrus-the-great": 3,
@@ -26656,6 +29259,9 @@
    "holmgaard-bow-bce9000": 1,
    "oldowan": 2,
    "olduvai-gorge": 3
+  },
+  "是玻": {
+   "glass-blowing": 3
   },
   "是生": {
    "langdale-pike-axe-factory": 1
@@ -26725,6 +29331,7 @@
    "world-history-roberts": 1
   },
   "是美": {
+   "fertile-crescent": 3,
    "sumer": 4,
    "ubaid": 1,
    "uruk": 1
@@ -26739,6 +29346,18 @@
   },
   "是聚": {
    "adze-bce7000": 2
+  },
+  "是腓": {
+   "bireme-undated": 3,
+   "byblos": 1,
+   "carthage": 2,
+   "ch02-fig06-bce1000": 3,
+   "fertile-crescent": 3,
+   "glass-blowing": 3,
+   "phoenicia": 4,
+   "phoenician-alphabet": 1,
+   "phoenicians": 9,
+   "tyrian-purple": 6
   },
   "是芒": {
    "mumford": 2,
@@ -26776,7 +29395,8 @@
   },
   "是该": {
    "neolithic": 2,
-   "olduvai-gorge": 2
+   "olduvai-gorge": 2,
+   "phoenician-alphabet": 2
   },
   "是赫": {
    "battle-of-kadesh-bce1274": 3,
@@ -26820,10 +29440,14 @@
    "sickle-18000bp": 3
   },
   "是阿": {
+   "ahiram": 5,
    "arnhem-land-aboriginal-artists": 3,
+   "byblos": 6,
    "cave-painting-bce40000": 3,
+   "ch02-fig06-bce1000": 3,
    "handaxe-bce1700000": 2,
    "mode-1-to-mode-5": 1,
+   "phoenician-alphabet": 3,
    "tassili-rock-art-bce2500": 4
   },
   "是阿舍利石器": {
@@ -26849,6 +29473,8 @@
   "是首": {
    "chariot-undated": 1,
    "hittites": 1,
+   "phoenician-alphabet": 3,
+   "phoenicians": 1,
    "sumer": 2
   },
   "显区": {
@@ -26945,6 +29571,7 @@
    "ch01-fig03-bce37000": 2
   },
   "更大": {
+   "carthage": 3,
    "stone-age": 2
   },
   "更好": {
@@ -26996,13 +29623,22 @@
   "最多": {
    "lascaux": 3
   },
+  "最大": {
+   "trireme-undated": 1
+  },
   "最好": {
    "tassili-rock-art-bce2500": 3
   },
+  "最广": {
+   "phoenician-alphabet": 3
+  },
   "最早": {
+   "ahiram": 3,
    "aurignacian": 2,
+   "byblos": 3,
    "ch01-fig01-undated": 2,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig06-bce1000": 3,
    "coin-undated": 3,
    "croesus": 3,
    "cuneiform": 3,
@@ -27011,6 +29647,7 @@
    "oldowan": 2,
    "olduvai-gorge": 3,
    "paleolithic": 2,
+   "phoenician-alphabet": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 3,
    "ubaid": 3
@@ -27034,14 +29671,23 @@
    "paleolithic": 2
   },
   "最高": {
-   "arnhem-land": 2
+   "arnhem-land": 2,
+   "trireme-undated": 3
+  },
+  "月沃": {
+   "fertile-crescent": 17,
+   "phoenicians": 3
   },
   "有一": {
    "homo-neanderthalensis": 2,
    "national-museum-of-denmark": 3
   },
+  "有三": {
+   "trireme-undated": 1
+  },
   "有争": {
-   "cave-painting-bce40000": 2
+   "cave-painting-bce40000": 2,
+   "phoenician-alphabet": 2
   },
   "有些": {
    "pot-bce12000": 2
@@ -27114,11 +29760,24 @@
   "有权": {
    "seal-undated": 6
   },
+  "有染": {
+   "tyrian-purple": 3
+  },
+  "有桅": {
+   "bireme-undated": 3
+  },
   "有横": {
    "adze-bce7000": 1
   },
+  "有比": {
+   "phoenicia": 3
+  },
   "有火": {
    "handaxe-bce1700000": 1
+  },
+  "有现": {
+   "ahiram": 2,
+   "ch02-fig06-bce1000": 2
   },
   "有用": {
    "ch01-fig03-bce37000": 2
@@ -27132,6 +29791,9 @@
   "有神": {
    "city-state": 3,
    "sumer": 1
+  },
+  "有腓": {
+   "ch02-fig06-bce1000": 3
   },
   "有装": {
    "jomon": 2,
@@ -27150,6 +29812,7 @@
    "uruk": 1
   },
   "有限": {
+   "bireme-undated": 3,
    "greenstone": 2
   },
   "有骨": {
@@ -27225,16 +29888,25 @@
   "期并": {
    "mesolithic": 2
   },
+  "期应": {
+   "phoenician-alphabet": 3
+  },
   "期彩": {
    "ch02-fig01-bce4500": 1
   },
   "期文": {
+   "ahiram": 3,
    "assyrians": 3,
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
    "bronze": 3,
+   "byblos": 3,
+   "carthage": 3,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "coin-undated": 3,
@@ -27242,6 +29914,8 @@
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
    "cyrus-the-great": 3,
+   "fertile-crescent": 3,
+   "glass-blowing": 3,
    "hittites": 3,
    "iron": 3,
    "jomon": 3,
@@ -27249,11 +29923,16 @@
    "mesopotamia": 3,
    "mumford": 3,
    "persians": 3,
+   "phoenicia": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 3,
    "seal-undated": 3,
    "sumer": 12,
    "transformations-of-man": 3,
+   "trireme-undated": 3,
+   "tyrian-purple": 3,
    "ubaid": 4,
    "uruk": 3,
    "wheeled-vehicle-bce3500": 3
@@ -27408,6 +30087,8 @@
    "ch02-fig01-bce4500": 16,
    "ch02-fig02-bce0400": 16,
    "ch02-fig04-bce0560": 16,
+   "ch02-fig05-bce0400": 16,
+   "ch02-fig06-bce1000": 16,
    "holmgaard-bow-bce9000": 16
   },
   "未点": {
@@ -27504,6 +30185,7 @@
    "world-history-roberts": 1
   },
   "本人": {
+   "ahiram": 2,
    "croesus": 2,
    "cyrus-the-great": 3,
    "thomsen": 4,
@@ -27522,12 +30204,16 @@
   "本卡": {
    "acheulean": 4,
    "adze-bce7000": 3,
+   "ahiram": 3,
    "arnhem-land": 3,
    "arnhem-land-aboriginal-artists": 3,
    "assyrians": 3,
    "aurignacian": 2,
    "battle-of-kadesh-bce1274": 3,
+   "bireme-undated": 3,
    "bronze": 5,
+   "byblos": 3,
+   "carthage": 5,
    "cave-painting-bce40000": 3,
    "ch01-fig01-undated": 3,
    "ch01-fig02-bce500000": 4,
@@ -27537,6 +30223,8 @@
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
    "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "clay": 5,
@@ -27548,6 +30236,8 @@
    "daniel-wilson": 7,
    "dugout-canoe-bce9000": 3,
    "english-lake-district": 3,
+   "fertile-crescent": 3,
+   "glass-blowing": 3,
    "greenstone": 3,
    "handaxe-bce1700000": 3,
    "hittites": 3,
@@ -27574,6 +30264,9 @@
    "olduvai-gorge": 3,
    "paleolithic": 4,
    "persians": 3,
+   "phoenicia": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "plow-6000bp": 5,
    "pot-bce12000": 3,
    "potters-wheel-undated": 6,
@@ -27585,6 +30278,8 @@
    "thomsen": 5,
    "three-age-system": 3,
    "transformations-of-man": 3,
+   "trireme-undated": 3,
+   "tyrian-purple": 3,
    "ubaid": 6,
    "uruk": 3,
    "wheeled-vehicle-bce3500": 3,
@@ -27642,10 +30337,16 @@
    "ch01-fig05-bce5000": 3,
    "ch02-fig01-bce4500": 3,
    "ch02-fig02-bce0400": 3,
-   "ch02-fig04-bce0560": 3
+   "ch02-fig04-bce0560": 3,
+   "ch02-fig05-bce0400": 3,
+   "ch02-fig06-bce1000": 3
   },
   "本卡是地区": {
-   "lydia": 2
+   "lydia": 2,
+   "phoenicia": 2
+  },
+  "本卡是城市": {
+   "byblos": 2
   },
   "本卡是威尔逊个人": {
    "daniel-wilson": 2
@@ -27911,7 +30612,9 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
-   "ch02-fig04-bce0560": 2
+   "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2
   },
   "权威": {
    "seal-undated": 3
@@ -27924,6 +30627,9 @@
   },
   "杆取": {
    "adze-bce7000": 2
+  },
+  "杆和": {
+   "bireme-undated": 3
   },
   "杆构": {
    "adze-bce7000": 2
@@ -27962,10 +30668,12 @@
    "cylinder-seal-bce3400": 1,
    "dugout-canoe-bce9000": 4,
    "english-lake-district": 5,
+   "glass-blowing": 2,
    "greenstone": 7,
    "iron": 4,
    "jomon": 2,
    "three-age-system": 3,
+   "tyrian-purple": 9,
    "wheeled-vehicle-bce3500": 3
   },
   "材料本身即器形": {
@@ -27999,6 +30707,9 @@
    "mousterian": 2,
    "oldowan": 27,
    "olduvai-gorge": 29
+  },
+  "束前": {
+   "trireme-undated": 3
   },
   "束在": {
    "stone-age": 2
@@ -28044,6 +30755,9 @@
   "条间": {
    "mesolithic": 2
   },
+  "来与": {
+   "carthage": 1
+  },
   "来做": {
    "ch01-fig05-bce5000": 2,
    "clay": 2,
@@ -28064,14 +30778,23 @@
    "ch01-fig03-bce37000": 2,
    "homo-sapiens": 2
   },
+  "来及": {
+   "phoenician-alphabet": 2
+  },
   "来发": {
    "chariot-undated": 1
+  },
+  "来回": {
+   "trireme-undated": 3
   },
   "来城": {
    "neolithic": 2
   },
   "来始": {
    "clay": 2
+  },
+  "来字": {
+   "phoenician-alphabet": 1
   },
   "来数": {
    "clay": 2
@@ -28117,6 +30840,12 @@
   "板文": {
    "cuneiform": 3
   },
+  "板采": {
+   "trireme-undated": 1
+  },
+  "板错": {
+   "trireme-undated": 2
+  },
   "极丰": {
    "arnhem-land": 2
   },
@@ -28128,6 +30857,9 @@
   },
   "构关": {
    "thomsen": 2
+  },
+  "构思": {
+   "trireme-undated": 3
   },
   "构想": {
    "clay": 1,
@@ -28204,6 +30936,12 @@
   "某幅": {
    "arnhem-land": 3
   },
+  "染布": {
+   "tyrian-purple": 5
+  },
+  "染料": {
+   "tyrian-purple": 12
+  },
   "柱体": {
    "cylinder-seal-bce3400": 7
   },
@@ -28221,6 +30959,10 @@
   },
   "标出": {
    "ch01-fig04-bce3500": 2
+  },
+  "标字": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 3
   },
   "标志": {
    "acheulean": 1,
@@ -28255,7 +30997,8 @@
    "tassili-rock-art-bce2500": 2
   },
   "样例": {
-   "cylinder-seal-bce3400": 5
+   "cylinder-seal-bce3400": 5,
+   "phoenician-alphabet": 2
   },
   "样例为公元前": {
    "cylinder-seal-bce3400": 2
@@ -28306,6 +31049,9 @@
   "格里": {
    "mesopotamia": 4
   },
+  "桅杆": {
+   "bireme-undated": 3
+  },
   "框架": {
    "plow-6000bp": 6,
    "three-age-system": 1,
@@ -28333,6 +31079,33 @@
   },
   "档案": {
    "cylinder-seal-bce3400": 1
+  },
+  "桨和": {
+   "carthage": 3
+  },
+  "桨座": {
+   "bireme-undated": 3,
+   "carthage": 3,
+   "ch02-fig05-bce0400": 23,
+   "trireme-undated": 17
+  },
+  "桨快": {
+   "bireme-undated": 14,
+   "trireme-undated": 6
+  },
+  "桨战": {
+   "bireme-undated": 6,
+   "trireme-undated": 6
+  },
+  "桨手": {
+   "bireme-undated": 9,
+   "trireme-undated": 12
+  },
+  "桨手坐皮垫": {
+   "trireme-undated": 2
+  },
+  "桨船": {
+   "bireme-undated": 1
   },
   "桩在": {
    "plow-6000bp": 2
@@ -28385,12 +31158,21 @@
   "森认": {
    "ch01-fig02-bce500000": 2
   },
+  "棺上": {
+   "ahiram": 1,
+   "byblos": 1,
+   "phoenician-alphabet": 1
+  },
+  "棺刻": {
+   "ahiram": 2
+  },
   "植被": {
    "adze-bce7000": 2
   },
   "楔形": {
    "ch02-fig02-bce0400": 24,
    "cuneiform": 17,
+   "phoenician-alphabet": 3,
    "sumer": 6
   },
   "楔形文字": {
@@ -28479,6 +31261,7 @@
   },
   "正文": {
    "ch01-fig03-bce37000": 3,
+   "ch02-fig06-bce1000": 2,
    "sumer": 2,
    "three-age-system": 2
   },
@@ -28593,6 +31376,11 @@
   "残余": {
    "sickle-18000bp": 4
   },
+  "殖民": {
+   "carthage": 3,
+   "phoenicia": 3,
+   "phoenicians": 3
+  },
   "段中": {
    "mesolithic": 5,
    "neolithic": 1,
@@ -28651,10 +31439,36 @@
   "段进": {
    "homo-sapiens": 1
   },
+  "母以": {
+   "phoenician-alphabet": 1
+  },
+  "母即": {
+   "ch02-fig06-bce1000": 1
+  },
+  "母基": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 1
+  },
+  "母文": {
+   "phoenician-alphabet": 15,
+   "phoenicians": 3
+  },
+  "母的": {
+   "phoenician-alphabet": 1
+  },
+  "母系": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 3
+  },
   "母语": {
    "daniel-wilson": 5,
    "national-museum-of-denmark": 1,
    "three-age-system": 2
+  },
+  "母雕": {
+   "ahiram": 1,
+   "byblos": 1,
+   "phoenician-alphabet": 1
   },
   "每个": {
    "city-state": 3,
@@ -28664,6 +31478,12 @@
   "每个城邦各有神庙": {
    "city-state": 3,
    "sumer": 1
+  },
+  "每边": {
+   "bireme-undated": 5
+  },
+  "每边设": {
+   "bireme-undated": 1
   },
   "比亚": {
    "ch01-fig01-undated": 6
@@ -28685,8 +31505,36 @@
   "比奥": {
    "handaxe-bce1700000": 2
   },
+  "比布": {
+   "ahiram": 10,
+   "byblos": 12,
+   "ch02-fig06-bce1000": 3,
+   "phoenicia": 6,
+   "phoenician-alphabet": 1
+  },
+  "比布鲁斯": {
+   "ahiram": 3,
+   "byblos": 10
+  },
+  "比布鲁斯国王": {
+   "ahiram": 3
+  },
+  "比布鲁斯等另建卡": {
+   "phoenicia": 1
+  },
+  "民地": {
+   "carthage": 3,
+   "phoenicia": 3
+  },
   "民很": {
    "plow-6000bp": 1
+  },
+  "民族": {
+   "fertile-crescent": 1,
+   "phoenicians": 1
+  },
+  "民者": {
+   "phoenicians": 3
   },
   "民能": {
    "seal-undated": 3
@@ -28716,6 +31564,13 @@
   },
   "求弹": {
    "holmgaard-bow-bce9000": 2
+  },
+  "沃地": {
+   "fertile-crescent": 17,
+   "phoenicians": 3
+  },
+  "沃新": {
+   "fertile-crescent": 6
   },
   "沙漠": {
    "tassili-rock-art-bce2500": 3
@@ -28806,6 +31661,9 @@
    "clay": 2,
    "pot-bce12000": 2
   },
+  "泛的": {
+   "phoenician-alphabet": 3
+  },
   "泛称": {
    "cuneiform": 2,
    "hunters-and-gatherers": 6
@@ -28879,6 +31737,13 @@
   },
   "注里": {
    "mumford": 2
+  },
+  "泰尔": {
+   "phoenicia": 3,
+   "tyrian-purple": 6
+  },
+  "泰尔紫": {
+   "tyrian-purple": 6
   },
   "泰恩": {
    "thomsen": 8
@@ -28977,6 +31842,9 @@
    "neolithic": 2,
    "transformations-of-man": 3
   },
+  "活跃": {
+   "phoenicians": 3
+  },
   "派克": {
    "ch01-fig04-bce3500": 18,
    "english-lake-district": 5,
@@ -28997,6 +31865,12 @@
    "ch01-fig01-undated": 2,
    "oldowan": 2
   },
+  "浅浮": {
+   "ch02-fig05-bce0400": 12
+  },
+  "浅浮雕": {
+   "ch02-fig05-bce0400": 2
+  },
   "济与": {
    "coin-undated": 2
   },
@@ -29016,7 +31890,14 @@
   },
   "浮雕": {
    "cave-painting-bce40000": 5,
+   "ch02-fig05-bce0400": 18,
    "cylinder-seal-bce3400": 3
+  },
+  "海岬": {
+   "trireme-undated": 3
+  },
+  "海螺": {
+   "tyrian-purple": 3
   },
   "涂在": {
    "cave-painting-bce40000": 2
@@ -29098,6 +31979,7 @@
    "aurignacian": 2,
    "battle-of-kadesh-bce1274": 1,
    "bronze": 4,
+   "carthage": 1,
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 1,
    "city-state": 5,
@@ -29106,6 +31988,7 @@
    "cyrus-the-great": 2,
    "daniel-wilson": 5,
    "dugout-canoe-bce9000": 5,
+   "glass-blowing": 4,
    "greenstone": 4,
    "homo-neanderthalensis": 2,
    "homo-sapiens": 2,
@@ -29135,6 +32018,7 @@
    "tassili-rock-art-bce2500": 2,
    "thomsen": 2,
    "transformations-of-man": 2,
+   "tyrian-purple": 1,
    "ubaid": 3,
    "uruk": 2,
    "wheeled-vehicle-bce3500": 2,
@@ -29250,6 +32134,9 @@
   "源地": {
    "potters-wheel-undated": 2
   },
+  "源头": {
+   "phoenician-alphabet": 3
+  },
   "源的": {
    "ch01-fig02-bce500000": 2
   },
@@ -29262,8 +32149,12 @@
    "oldowan": 2
   },
   "溯到": {
+   "ahiram": 3,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 5,
    "cuneiform": 3,
    "holmgaard-bow-bce9000": 1,
+   "phoenician-alphabet": 3,
    "sumer": 2,
    "tassili-rock-art-bce2500": 1,
    "ubaid": 3
@@ -29273,6 +32164,9 @@
    "paleolithic": 2,
    "plow-6000bp": 3,
    "sickle-18000bp": 3
+  },
+  "滑动": {
+   "trireme-undated": 3
   },
   "滑岩": {
    "ch01-fig01-undated": 2,
@@ -29314,6 +32208,9 @@
   },
   "火石镰刀": {
    "sickle-18000bp": 6
+  },
+  "灰岩": {
+   "ch02-fig06-bce1000": 5
   },
   "炊具": {
    "ch01-fig05-bce5000": 18,
@@ -29385,6 +32282,9 @@
   },
   "熟悉": {
    "holmgaard-bow-bce9000": 2
+  },
+  "熟知": {
+   "phoenicians": 3
   },
   "片为": {
    "oldowan": 2
@@ -29465,7 +32365,9 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
-   "ch02-fig04-bce0560": 2
+   "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2
   },
   "版权信息": {
    "ch01-fig01-undated": 2,
@@ -29474,7 +32376,9 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
-   "ch02-fig04-bce0560": 2
+   "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2
   },
   "版权行未见": {
    "ch01-fig02-bce500000": 2
@@ -29686,6 +32590,10 @@
   "特另": {
    "levallois": 2
   },
+  "特字": {
+   "phoenician-alphabet": 2,
+   "phoenicians": 1
+  },
   "特定": {
    "cylinder-seal-bce3400": 1,
    "seal-undated": 3
@@ -29767,6 +32675,9 @@
   },
   "独建": {
    "sickle-18000bp": 2
+  },
+  "独有": {
+   "tyrian-purple": 3
   },
   "独木": {
    "dugout-canoe-bce9000": 22,
@@ -29854,6 +32765,12 @@
   "王自": {
    "croesus": 1
   },
+  "王阿": {
+   "ahiram": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 3,
+   "phoenician-alphabet": 1
+  },
   "玛卡": {
    "ch01-fig01-undated": 15
   },
@@ -29901,10 +32818,14 @@
    "olduvai-gorge": 2
   },
   "现存": {
+   "ahiram": 3,
+   "byblos": 3,
    "ch01-fig01-undated": 2,
+   "ch02-fig06-bce1000": 3,
    "holmgaard-bow-bce9000": 3,
    "oldowan": 2,
-   "olduvai-gorge": 3
+   "olduvai-gorge": 3,
+   "phoenician-alphabet": 3
   },
   "现当": {
    "seal-undated": 2
@@ -29949,6 +32870,9 @@
    "acheulean": 2,
    "oldowan": 2,
    "olduvai-gorge": 2
+  },
+  "玻璃": {
+   "glass-blowing": 29
   },
   "班牙": {
    "cave-painting-bce40000": 3,
@@ -29997,6 +32921,21 @@
    "levallois": 2,
    "mode-1-to-mode-5": 12,
    "mousterian": 4
+  },
+  "璃制": {
+   "glass-blowing": 1
+  },
+  "璃工": {
+   "glass-blowing": 2
+  },
+  "璃技": {
+   "glass-blowing": 6
+  },
+  "璃材": {
+   "glass-blowing": 2
+  },
+  "璃这": {
+   "glass-blowing": 1
   },
   "瓦卢": {
    "acheulean": 2,
@@ -30107,6 +33046,8 @@
    "sumer": 2,
    "tassili-rock-art-bce2500": 2,
    "three-age-system": 1,
+   "trireme-undated": 3,
+   "tyrian-purple": 2,
    "wheeled-vehicle-bce3500": 1
   },
   "用于把不同地区": {
@@ -30114,6 +33055,9 @@
   },
   "用于签署文件": {
    "seal-undated": 1
+  },
+  "用于紫色印染布匹": {
+   "tyrian-purple": 2
   },
   "用以": {
    "city-state": 2,
@@ -30167,6 +33111,9 @@
   "用普": {
    "coin-undated": 2
   },
+  "用最": {
+   "phoenician-alphabet": 3
+  },
   "用木": {
    "adze-bce7000": 2
   },
@@ -30201,7 +33148,8 @@
   },
   "用的": {
    "clay": 3,
-   "pot-bce12000": 2
+   "pot-bce12000": 2,
+   "tyrian-purple": 1
   },
   "用石": {
    "oldowan": 1
@@ -30227,6 +33175,9 @@
   },
   "用者": {
    "levallois": 5
+  },
+  "用腹": {
+   "trireme-undated": 1
   },
   "用芦": {
    "cuneiform": 3
@@ -30276,6 +33227,9 @@
   "用铜": {
    "bronze": 1,
    "hittites": 1
+  },
+  "用错": {
+   "trireme-undated": 1
   },
   "用锤": {
    "handaxe-bce1700000": 2
@@ -30401,6 +33355,9 @@
   "甲一": {
    "levallois": 1,
    "mousterian": 3
+  },
+  "甲板": {
+   "trireme-undated": 3
   },
   "男性": {
    "handaxe-bce1700000": 2
@@ -30539,6 +33496,8 @@
    "paleolithic": 2,
    "seal-undated": 1,
    "transformations-of-man": 1,
+   "trireme-undated": 1,
+   "tyrian-purple": 1,
    "world-history-a-new-perspective": 3,
    "world-history-roberts": 2
   },
@@ -30572,6 +33531,7 @@
   },
   "的主": {
    "adze-bce7000": 2,
+   "byblos": 3,
    "potters-wheel-undated": 1,
    "uruk": 3
   },
@@ -30588,6 +33548,7 @@
    "three-age-system": 2
   },
   "的二": {
+   "bireme-undated": 1,
    "chariot-undated": 1
   },
   "的五": {
@@ -30680,7 +33641,8 @@
    "pot-bce12000": 4
   },
   "的出": {
-   "stone-age": 2
+   "stone-age": 2,
+   "tyrian-purple": 2
   },
   "的分": {
    "mumford": 5,
@@ -30703,6 +33665,7 @@
   "的区": {
    "arnhem-land": 3,
    "english-lake-district": 1,
+   "fertile-crescent": 1,
    "handaxe-bce1700000": 2,
    "langdale-pike-axe-factory": 2,
    "mesopotamia": 2,
@@ -30713,6 +33676,7 @@
    "handaxe-bce1700000": 2
   },
   "的单": {
+   "bireme-undated": 1,
    "mesolithic": 3,
    "neolithic": 3,
    "paleolithic": 3,
@@ -30721,11 +33685,15 @@
   "的博": {
    "national-museum-of-denmark": 1
   },
+  "的占": {
+   "phoenicia": 2
+  },
   "的卡": {
    "hittites": 1
   },
   "的印": {
-   "cylinder-seal-bce3400": 1
+   "cylinder-seal-bce3400": 1,
+   "phoenician-alphabet": 3
   },
   "的原": {
    "acheulean": 2,
@@ -30791,11 +33759,17 @@
    "leakey": 2,
    "olduvai-gorge": 2
   },
+  "的商": {
+   "carthage": 3
+  },
   "的器": {
    "ch01-fig02-bce500000": 1,
    "clay": 1,
    "greenstone": 2,
    "mesolithic": 2
+  },
+  "的四": {
+   "carthage": 3
   },
   "的图": {
    "arnhem-land": 2,
@@ -30874,7 +33848,8 @@
    "wheeled-vehicle-bce3500": 3
   },
   "的字": {
-   "cuneiform": 2
+   "cuneiform": 2,
+   "phoenician-alphabet": 1
   },
   "的宗": {
    "cave-painting-bce40000": 2
@@ -30954,7 +33929,8 @@
   "的形": {
    "clay": 2,
    "cylinder-seal-bce3400": 1,
-   "handaxe-bce1700000": 2
+   "handaxe-bce1700000": 2,
+   "phoenician-alphabet": 1
   },
   "的性": {
    "ch01-fig01-undated": 2,
@@ -30980,7 +33956,9 @@
    "jomon": 2
   },
   "的战": {
-   "battle-of-kadesh-bce1274": 1
+   "battle-of-kadesh-bce1274": 1,
+   "bireme-undated": 1,
+   "trireme-undated": 1
   },
   "的扁": {
    "adze-bce7000": 1,
@@ -31032,6 +34010,7 @@
    "cuneiform": 5,
    "hunters-and-gatherers": 2,
    "mesopotamia": 2,
+   "phoenician-alphabet": 3,
    "uruk": 1
   },
   "的斧": {
@@ -31115,6 +34094,19 @@
   "的残": {
    "sickle-18000bp": 2
   },
+  "的殖": {
+   "carthage": 3,
+   "phoenicia": 1
+  },
+  "的比": {
+   "ch02-fig06-bce1000": 1
+  },
+  "的民": {
+   "phoenicians": 1
+  },
+  "的民族": {
+   "phoenicians": 1
+  },
   "的泥": {
    "cuneiform": 3
   },
@@ -31125,6 +34117,9 @@
    "mumford": 3,
    "transformations-of-man": 3
   },
+  "的浅": {
+   "ch02-fig05-bce0400": 3
+  },
   "的浮": {
    "cave-painting-bce40000": 3,
    "cylinder-seal-bce3400": 1
@@ -31132,6 +34127,9 @@
   "的游": {
    "hunters-and-gatherers": 6,
    "neolithic": 3
+  },
+  "的源": {
+   "phoenician-alphabet": 3
   },
   "的物": {
    "homo-sapiens": 1,
@@ -31147,8 +34145,14 @@
   "的犁": {
    "plow-6000bp": 2
   },
+  "的独": {
+   "tyrian-purple": 3
+  },
   "的玛": {
    "ch01-fig01-undated": 3
+  },
+  "的玻": {
+   "glass-blowing": 1
   },
   "的生": {
    "english-lake-district": 2,
@@ -31161,6 +34165,9 @@
   },
   "的界": {
    "coin-undated": 2
+  },
+  "的皮": {
+   "trireme-undated": 1
   },
   "的盔": {
    "assyrians": 3
@@ -31179,6 +34186,8 @@
    "daniel-wilson": 2
   },
   "的石": {
+   "ahiram": 1,
+   "byblos": 1,
    "ch01-fig01-undated": 2,
    "greenstone": 3,
    "handaxe-bce1700000": 2,
@@ -31188,7 +34197,8 @@
    "levallois": 6,
    "mousterian": 3,
    "neolithic": 2,
-   "oldowan": 3
+   "oldowan": 3,
+   "phoenician-alphabet": 1
   },
   "的砍": {
    "handaxe-bce1700000": 1
@@ -31242,6 +34252,9 @@
   },
   "的系": {
    "three-age-system": 2
+  },
+  "的紫": {
+   "tyrian-purple": 1
   },
   "的组": {
    "city-state": 3
@@ -31299,6 +34312,13 @@
   "的聚": {
    "city-state": 1
   },
+  "的腓": {
+   "ahiram": 3,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 3,
+   "phoenician-alphabet": 1,
+   "trireme-undated": 1
+  },
   "的自": {
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
@@ -31325,6 +34345,9 @@
   },
   "的装": {
    "pot-bce12000": 1
+  },
+  "的西": {
+   "phoenicia": 1
   },
   "的要": {
    "levallois": 2
@@ -31364,6 +34387,9 @@
   "的较": {
    "bronze": 2
   },
+  "的迦": {
+   "carthage": 3
+  },
   "的造": {
    "lascaux": 2
   },
@@ -31377,6 +34403,9 @@
    "cave-painting-bce40000": 2,
    "plow-6000bp": 3,
    "tassili-rock-art-bce2500": 1
+  },
+  "的金": {
+   "bireme-undated": 1
   },
   "的长": {
    "aurignacian": 3,
@@ -31394,8 +34423,16 @@
    "clay": 2,
    "jomon": 5
   },
+  "的雅": {
+   "ch02-fig05-bce0400": 1,
+   "trireme-undated": 1
+  },
   "的青": {
    "plow-6000bp": 2
+  },
+  "的音": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 3
   },
   "的首": {
    "cave-painting-bce40000": 3,
@@ -31412,6 +34449,9 @@
    "acheulean": 3,
    "ch01-fig01-undated": 2
   },
+  "的黎": {
+   "phoenicia": 3
+  },
   "的黏": {
    "seal-undated": 1
   },
@@ -31421,6 +34461,9 @@
   "皋弓": {
    "dugout-canoe-bce9000": 7,
    "holmgaard-bow-bce9000": 11
+  },
+  "皮垫": {
+   "trireme-undated": 3
   },
   "皮革": {
    "ubaid": 6
@@ -31477,7 +34520,8 @@
   },
   "直接": {
    "clay": 1,
-   "dugout-canoe-bce9000": 2
+   "dugout-canoe-bce9000": 2,
+   "phoenician-alphabet": 6
   },
   "直木": {
    "plow-6000bp": 3
@@ -31613,6 +34657,9 @@
   },
   "短于": {
    "ch01-fig01-undated": 2
+  },
+  "短途": {
+   "trireme-undated": 3
   },
   "石上": {
    "cave-painting-bce40000": 1
@@ -31785,6 +34832,21 @@
   "石核": {
    "levallois": 2
   },
+  "石棺": {
+   "ahiram": 6,
+   "byblos": 6,
+   "ch02-fig06-bce1000": 26,
+   "phoenician-alphabet": 4
+  },
+  "石灰": {
+   "ch02-fig06-bce1000": 5
+  },
+  "石灰岩": {
+   "ch02-fig06-bce1000": 2
+  },
+  "石灰岩制": {
+   "ch02-fig06-bce1000": 3
+  },
   "石片": {
    "adze-bce7000": 7
   },
@@ -31876,6 +34938,8 @@
    "seal-undated": 3
   },
   "础上": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 1,
    "plow-6000bp": 3
   },
   "础木": {
@@ -32017,10 +35081,18 @@
    "ch02-fig01-bce4500": 1,
    "ch02-fig02-bce0400": 1,
    "ch02-fig04-bce0560": 1,
+   "ch02-fig05-bce0400": 1,
+   "ch02-fig06-bce1000": 1,
    "seal-undated": 1
   },
   "示经": {
    "cave-painting-bce40000": 2
+  },
+  "示阿": {
+   "ch02-fig06-bce1000": 3
+  },
+  "示雅": {
+   "ch02-fig05-bce0400": 3
   },
   "礼堂": {
    "arnhem-land": 2
@@ -32123,6 +35195,9 @@
   "种外": {
    "plow-6000bp": 1
   },
+  "种字": {
+   "phoenician-alphabet": 3
+  },
   "种定": {
    "handaxe-bce1700000": 2
   },
@@ -32139,6 +35214,9 @@
   "种技": {
    "levallois": 2,
    "mode-1-to-mode-5": 2
+  },
+  "种推": {
+   "trireme-undated": 3
   },
   "种族": {
    "chariot-undated": 1,
@@ -32164,6 +35242,9 @@
   "种系": {
    "mousterian": 2
   },
+  "种紫": {
+   "tyrian-purple": 1
+  },
   "种组": {
    "mumford": 2,
    "transformations-of-man": 2
@@ -32173,6 +35254,9 @@
    "ch01-fig03-bce37000": 2,
    "homo-neanderthalensis": 5,
    "homo-sapiens": 2
+  },
+  "种船": {
+   "phoenicians": 3
   },
   "种设": {
    "holmgaard-bow-bce9000": 1
@@ -32217,10 +35301,13 @@
    "tassili-rock-art-bce2500": 2
   },
   "称之": {
-   "pot-bce12000": 4
+   "bireme-undated": 1,
+   "pot-bce12000": 4,
+   "tyrian-purple": 1
   },
   "称其": {
    "assyrians": 1,
+   "carthage": 1,
    "holmgaard-bow-bce9000": 2,
    "hunters-and-gatherers": 1,
    "levallois": 1,
@@ -32231,6 +35318,9 @@
   "称加": {
    "ch01-fig01-undated": 2,
    "handaxe-bce1700000": 4
+  },
+  "称可": {
+   "ch02-fig06-bce1000": 2
   },
   "称处": {
    "acheulean": 2,
@@ -32344,9 +35434,11 @@
   },
   "空间": {
    "arnhem-land": 2,
+   "bireme-undated": 3,
    "english-lake-district": 2,
    "lascaux": 3,
-   "neolithic": 2
+   "neolithic": 2,
+   "trireme-undated": 1
   },
   "穿过": {
    "wheeled-vehicle-bce3500": 3
@@ -32566,7 +35658,11 @@
   },
   "等另": {
    "mesopotamia": 1,
-   "neolithic": 2
+   "neolithic": 2,
+   "phoenicia": 1
+  },
+  "等城": {
+   "phoenicia": 2
   },
   "等复": {
    "holmgaard-bow-bce9000": 2
@@ -32648,12 +35744,16 @@
    "assyrians": 1,
    "ch02-fig02-bce0400": 3,
    "city-state": 3,
+   "fertile-crescent": 6,
    "mesopotamia": 12,
    "persians": 1,
    "sumer": 14,
    "ubaid": 7,
    "uruk": 5,
    "wheeled-vehicle-bce3500": 1
+  },
+  "米字": {
+   "phoenician-alphabet": 3
   },
   "米拉": {
    "lascaux": 5,
@@ -32662,6 +35762,10 @@
   "米森": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "米特": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 1
   },
   "类与": {
    "cylinder-seal-bce3400": 3
@@ -32834,9 +35938,12 @@
    "levallois": 3,
    "mousterian": 2,
    "national-museum-of-denmark": 3,
+   "phoenician-alphabet": 21,
+   "phoenicians": 6,
    "stone-age": 3,
    "thomsen": 3,
-   "three-age-system": 8
+   "three-age-system": 8,
+   "trireme-undated": 3
   },
   "系统总结石器": {
    "thomsen": 2
@@ -32851,6 +35958,7 @@
    "assyrians": 1,
    "ch02-fig02-bce0400": 3,
    "city-state": 3,
+   "fertile-crescent": 6,
    "mesopotamia": 12,
    "persians": 1,
    "sumer": 14,
@@ -32867,6 +35975,9 @@
   "紧密": {
    "clay": 2,
    "mesolithic": 2
+  },
+  "紫色": {
+   "tyrian-purple": 4
   },
   "累财": {
    "coin-undated": 3
@@ -32953,6 +36064,9 @@
   },
   "纪由": {
    "coin-undated": 2
+  },
+  "纪结": {
+   "trireme-undated": 3
   },
   "纪至": {
    "ch02-fig02-bce0400": 3
@@ -33092,6 +36206,9 @@
   "经石": {
    "homo-sapiens": 1
   },
+  "经腓": {
+   "phoenician-alphabet": 3
+  },
   "经验": {
    "cave-painting-bce40000": 2
   },
@@ -33099,11 +36216,13 @@
    "thomsen": 1
   },
   "结合": {
-   "holmgaard-bow-bce9000": 2
+   "holmgaard-bow-bce9000": 2,
+   "trireme-undated": 5
   },
   "结束": {
    "mesolithic": 2,
-   "stone-age": 2
+   "stone-age": 2,
+   "trireme-undated": 3
   },
   "结构": {
    "adze-bce7000": 2,
@@ -33194,6 +36313,9 @@
   "给发": {
    "daniel-wilson": 2
   },
+  "给品": {
+   "trireme-undated": 1
+  },
   "给学": {
    "homo-neanderthalensis": 2
   },
@@ -33234,6 +36356,9 @@
    "thomsen": 3,
    "three-age-system": 3
   },
+  "统构": {
+   "trireme-undated": 3
+  },
   "统治": {
    "ch02-fig04-bce0560": 1,
    "coin-undated": 1,
@@ -33245,7 +36370,12 @@
   },
   "统的": {
    "levallois": 3,
-   "mousterian": 2
+   "mousterian": 2,
+   "phoenicians": 3,
+   "trireme-undated": 1
+  },
+  "统直": {
+   "phoenician-alphabet": 3
   },
   "继与": {
    "cuneiform": 2
@@ -33378,7 +36508,9 @@
    "ch01-fig05-bce5000": 2,
    "ch02-fig01-bce4500": 2,
    "ch02-fig02-bce0400": 2,
-   "ch02-fig04-bce0560": 2
+   "ch02-fig04-bce0560": 2,
+   "ch02-fig05-bce0400": 2,
+   "ch02-fig06-bce1000": 2
   },
   "罐不": {
    "jomon": 2,
@@ -33430,9 +36562,16 @@
   "罗伯茨的专著": {
    "world-history-roberts": 1
   },
+  "罗米": {
+   "phoenician-alphabet": 3
+  },
+  "罗紫": {
+   "tyrian-purple": 6
+  },
   "罗马": {
    "coin-undated": 2,
-   "jomon": 2
+   "jomon": 2,
+   "phoenician-alphabet": 3
   },
   "罗马字": {
    "jomon": 2
@@ -33470,6 +36609,7 @@
    "assyrians": 1,
    "ch02-fig02-bce0400": 3,
    "city-state": 3,
+   "fertile-crescent": 6,
    "mesopotamia": 12,
    "persians": 1,
    "sumer": 14,
@@ -33597,7 +36737,8 @@
    "ch01-fig03-bce37000": 1,
    "hunters-and-gatherers": 2,
    "levallois": 5,
-   "mousterian": 2
+   "mousterian": 2,
+   "phoenicians": 3
   },
   "者主": {
    "ch01-fig02-bce500000": 2
@@ -33644,6 +36785,9 @@
   "者更": {
    "cave-painting-bce40000": 2
   },
+  "者有": {
+   "phoenician-alphabet": 2
+  },
   "者物": {
    "ubaid": 2
   },
@@ -33670,6 +36814,7 @@
   "者认": {
    "cuneiform": 3,
    "dugout-canoe-bce9000": 2,
+   "glass-blowing": 3,
    "handaxe-bce1700000": 1
   },
   "者路": {
@@ -33788,8 +36933,20 @@
   "肉刀": {
    "acheulean": 3
   },
+  "肉力": {
+   "trireme-undated": 1
+  },
+  "肌肉": {
+   "trireme-undated": 1
+  },
   "肖像": {
    "persians": 3
+  },
+  "肥沃": {
+   "fertile-crescent": 6
+  },
+  "肥沃新月": {
+   "fertile-crescent": 6
   },
   "能人": {
    "homo-habilis": 20,
@@ -33858,6 +37015,9 @@
   "能用": {
    "greenstone": 2
   },
+  "能的": {
+   "phoenician-alphabet": 3
+  },
   "能第": {
    "iron": 2
   },
@@ -33884,8 +37044,63 @@
   "脚慢": {
    "potters-wheel-undated": 3
   },
+  "腊人": {
+   "bireme-undated": 1
+  },
   "腊和": {
-   "coin-undated": 2
+   "coin-undated": 2,
+   "phoenician-alphabet": 3
+  },
+  "腓尼": {
+   "ahiram": 6,
+   "bireme-undated": 7,
+   "byblos": 12,
+   "carthage": 8,
+   "ch02-fig06-bce1000": 12,
+   "fertile-crescent": 4,
+   "glass-blowing": 7,
+   "phoenicia": 20,
+   "phoenician-alphabet": 27,
+   "phoenicians": 22,
+   "trireme-undated": 7,
+   "tyrian-purple": 10
+  },
+  "腓尼基": {
+   "ahiram": 3,
+   "bireme-undated": 3,
+   "byblos": 3,
+   "carthage": 3,
+   "ch02-fig06-bce1000": 3,
+   "glass-blowing": 3,
+   "phoenicia": 13,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
+   "trireme-undated": 3,
+   "tyrian-purple": 3
+  },
+  "腓尼基主要城市": {
+   "byblos": 2
+  },
+  "腓尼基人": {
+   "phoenicians": 10
+  },
+  "腓尼基人的占领地": {
+   "phoenicia": 2
+  },
+  "腓尼基人的战船": {
+   "bireme-undated": 1
+  },
+  "腓尼基字母": {
+   "phoenician-alphabet": 10
+  },
+  "腹腿": {
+   "trireme-undated": 1
+  },
+  "腿肌": {
+   "trireme-undated": 1
+  },
+  "臀部": {
+   "trireme-undated": 1
   },
   "自中": {
    "adze-bce7000": 5,
@@ -33907,6 +37122,9 @@
   },
   "自己": {
    "croesus": 3
+  },
+  "自希": {
+   "ch02-fig05-bce0400": 1
   },
   "自我": {
    "aurignacian": 2,
@@ -33986,6 +37204,9 @@
    "stone-age": 8,
    "tassili-rock-art-bce2500": 6
   },
+  "至地": {
+   "phoenician-alphabet": 3
+  },
   "至欧": {
    "aurignacian": 3
   },
@@ -34019,20 +37240,79 @@
   "舟这": {
    "dugout-canoe-bce9000": 3
   },
+  "航行": {
+   "trireme-undated": 3
+  },
+  "航速": {
+   "bireme-undated": 3
+  },
+  "舶中": {
+   "trireme-undated": 3
+  },
   "舶所": {
    "adze-bce7000": 2
   },
   "船": {
    "dugout-canoe-bce9000": 3
   },
+  "船只": {
+   "bireme-undated": 1
+  },
+  "船员": {
+   "phoenicians": 3
+  },
+  "船型": {
+   "bireme-undated": 1,
+   "ch02-fig05-bce0400": 3,
+   "trireme-undated": 3
+  },
+  "船帆": {
+   "bireme-undated": 3,
+   "trireme-undated": 5
+  },
+  "船浅": {
+   "ch02-fig05-bce0400": 7
+  },
+  "船的": {
+   "ch02-fig05-bce0400": 3
+  },
   "船舶": {
-   "adze-bce7000": 2
+   "adze-bce7000": 2,
+   "bireme-undated": 6,
+   "phoenicians": 3,
+   "trireme-undated": 9
+  },
+  "船这": {
+   "ch02-fig05-bce0400": 3,
+   "trireme-undated": 1
+  },
+  "船非": {
+   "trireme-undated": 1
+  },
+  "船首": {
+   "bireme-undated": 3
+  },
+  "艇型": {
+   "bireme-undated": 2
+  },
+  "艇这": {
+   "bireme-undated": 1
   },
   "艘船": {
    "dugout-canoe-bce9000": 11
   },
   "良多": {
    "potters-wheel-undated": 2
+  },
+  "色列": {
+   "phoenicia": 5,
+   "phoenicians": 3
+  },
+  "色印": {
+   "tyrian-purple": 3
+  },
+  "色染": {
+   "tyrian-purple": 1
   },
   "艺工": {
    "potters-wheel-undated": 1
@@ -34305,6 +37585,9 @@
   "蜡涂": {
    "cave-painting-bce40000": 2
   },
+  "螺中": {
+   "tyrian-purple": 3
+  },
   "行": {
    "mumford": 2
   },
@@ -34328,6 +37611,9 @@
   "行政": {
    "cuneiform": 3
   },
+  "行整": {
+   "trireme-undated": 3
+  },
   "行未": {
    "ch01-fig02-bce500000": 2
   },
@@ -34345,6 +37631,9 @@
   },
   "补出": {
    "leakey": 2
+  },
+  "补给": {
+   "trireme-undated": 1
   },
   "表一": {
    "daniel-wilson": 2
@@ -34467,6 +37756,8 @@
    "cave-painting-bce40000": 3,
    "dugout-canoe-bce9000": 2,
    "handaxe-bce1700000": 2,
+   "phoenician-alphabet": 3,
+   "phoenicians": 1,
    "potters-wheel-undated": 2
   },
   "被认为是第一艘船": {
@@ -34479,6 +37770,7 @@
    "greenstone": 2
   },
   "裁定": {
+   "carthage": 2,
    "cuneiform": 2,
    "iron": 3,
    "lydia": 3,
@@ -34532,7 +37824,15 @@
   },
   "西部": {
    "coin-undated": 1,
-   "lydia": 6
+   "lydia": 6,
+   "phoenicia": 3,
+   "phoenicians": 3
+  },
+  "西部地区": {
+   "phoenicia": 2
+  },
+  "西顿": {
+   "phoenicia": 6
   },
   "要先": {
    "iron": 1
@@ -34546,6 +37846,10 @@
   },
   "要原": {
    "three-age-system": 2
+  },
+  "要城": {
+   "byblos": 5,
+   "phoenicia": 3
   },
   "要工": {
    "adze-bce7000": 2
@@ -34576,6 +37880,7 @@
    "pot-bce12000": 1
   },
   "要的": {
+   "carthage": 3,
    "cuneiform": 3,
    "sumer": 3
   },
@@ -34650,6 +37955,9 @@
   "计人": {
    "holmgaard-bow-bce9000": 2
   },
+  "计以": {
+   "trireme-undated": 1
+  },
   "计制": {
    "holmgaard-bow-bce9000": 2
   },
@@ -34659,6 +37967,9 @@
   "计史": {
    "arnhem-land": 2,
    "lascaux": 2
+  },
+  "计在": {
+   "bireme-undated": 1
   },
   "计数": {
    "arnhem-land": 2,
@@ -34690,9 +38001,12 @@
    "ch01-fig05-bce5000": 2,
    "cuneiform": 3,
    "dugout-canoe-bce9000": 5,
+   "glass-blowing": 3,
    "handaxe-bce1700000": 5,
    "jomon": 5,
    "oldowan": 2,
+   "phoenician-alphabet": 3,
+   "phoenicians": 1,
    "potters-wheel-undated": 2
   },
   "讨论": {
@@ -34761,6 +38075,7 @@
   },
   "设计": {
    "arnhem-land": 2,
+   "bireme-undated": 1,
    "ch01-fig02-bce500000": 2,
    "ch01-fig05-bce5000": 2,
    "clay": 1,
@@ -34771,7 +38086,8 @@
    "lascaux": 4,
    "pot-bce12000": 4,
    "seal-undated": 3,
-   "sumer": 1
+   "sumer": 1,
+   "trireme-undated": 3
   },
   "证明": {
    "cylinder-seal-bce3400": 3,
@@ -34859,7 +38175,8 @@
    "olduvai-gorge": 2
   },
   "该时": {
-   "mesolithic": 2
+   "mesolithic": 2,
+   "phoenician-alphabet": 3
   },
   "该段": {
    "mesolithic": 3,
@@ -34876,6 +38193,9 @@
   },
   "该类工具自": {
    "handaxe-bce1700000": 2
+  },
+  "该设": {
+   "bireme-undated": 1
   },
   "该链": {
    "english-lake-district": 2
@@ -35047,6 +38367,7 @@
   },
   "贸易": {
    "city-state": 3,
+   "phoenicians": 3,
    "sumer": 2,
    "ubaid": 3,
    "uruk": 3
@@ -35164,6 +38485,12 @@
    "levallois": 2,
    "world-history-a-new-perspective": 2,
    "world-history-roberts": 2
+  },
+  "身体": {
+   "trireme-undated": 3
+  },
+  "身体来回滑动": {
+   "trireme-undated": 2
   },
   "身即": {
    "ch01-fig01-undated": 2,
@@ -35327,7 +38654,11 @@
    "wheeled-vehicle-bce3500": 3
   },
   "轻便": {
-   "chariot-undated": 3
+   "chariot-undated": 3,
+   "trireme-undated": 2
+  },
+  "轻便易操纵": {
+   "trireme-undated": 2
   },
   "载其": {
    "leakey": 2
@@ -35337,6 +38668,9 @@
   },
   "载工": {
    "dugout-canoe-bce9000": 3
+  },
+  "载最": {
+   "trireme-undated": 1
   },
   "载的": {
    "cuneiform": 3
@@ -35389,6 +38723,9 @@
    "oldowan": 2,
    "uruk": 1
   },
+  "边设": {
+   "bireme-undated": 1
+  },
   "达的": {
    "seal-undated": 1
   },
@@ -35396,6 +38733,7 @@
    "assyrians": 1,
    "ch02-fig02-bce0400": 3,
    "city-state": 3,
+   "fertile-crescent": 6,
    "mesopotamia": 12,
    "persians": 1,
    "sumer": 14,
@@ -35469,6 +38807,12 @@
   },
   "还说": {
    "national-museum-of-denmark": 1
+  },
+  "还配": {
+   "bireme-undated": 1
+  },
+  "还配有桅杆和船帆": {
+   "bireme-undated": 1
   },
   "这一区域计数出现": {
    "arnhem-land-aboriginal-artists": 2
@@ -35561,11 +38905,17 @@
    "mumford": 8,
    "transformations-of-man": 14
   },
+  "进希": {
+   "phoenician-alphabet": 3
+  },
   "进带": {
    "chariot-undated": 3
   },
   "进攻": {
    "battle-of-kadesh-bce1274": 3
+  },
+  "进方": {
+   "trireme-undated": 3
   },
   "进物": {
    "holmgaard-bow-bce9000": 3
@@ -35576,7 +38926,8 @@
   "进行": {
    "greenstone": 1,
    "neolithic": 2,
-   "three-age-system": 3
+   "three-age-system": 3,
+   "trireme-undated": 3
   },
   "进货": {
    "coin-undated": 2
@@ -35595,6 +38946,15 @@
   "连接": {
    "cave-painting-bce40000": 4,
    "ch01-fig04-bce3500": 4
+  },
+  "迦太": {
+   "carthage": 18
+  },
+  "迦太基": {
+   "carthage": 10
+  },
+  "迦太基人": {
+   "carthage": 2
   },
   "迭石": {
    "battle-of-kadesh-bce1274": 13,
@@ -35655,9 +39015,13 @@
    "arnhem-land": 2
   },
   "追溯": {
+   "ahiram": 3,
+   "byblos": 1,
    "ch01-fig04-bce3500": 2,
+   "ch02-fig06-bce1000": 5,
    "cuneiform": 3,
    "holmgaard-bow-bce9000": 1,
+   "phoenician-alphabet": 3,
    "plow-6000bp": 3,
    "sickle-18000bp": 3,
    "sumer": 2,
@@ -35736,6 +39100,9 @@
   },
   "途至": {
    "uruk": 1
+  },
+  "途航": {
+   "trireme-undated": 3
   },
   "通体": {
    "levallois": 11,
@@ -35858,7 +39225,8 @@
    "paleolithic": 3
   },
   "造船": {
-   "adze-bce7000": 2
+   "adze-bce7000": 2,
+   "phoenicians": 9
   },
   "造被": {
    "homo-habilis": 3
@@ -35869,6 +39237,9 @@
   "遍认": {
    "ch01-fig05-bce5000": 2,
    "jomon": 5
+  },
+  "道发": {
+   "carthage": 1
   },
   "道工": {
    "ubaid": 2
@@ -35964,13 +39335,19 @@
    "arnhem-land-aboriginal-artists": 2,
    "coin-undated": 2,
    "holmgaard-bow-bce9000": 4,
-   "mesopotamia": 6
+   "mesopotamia": 6,
+   "phoenicia": 5,
+   "phoenicians": 3
   },
   "部划": {
    "mode-1-to-mode-5": 2
   },
   "部又": {
    "paleolithic": 3
+  },
+  "部地": {
+   "phoenicia": 3,
+   "phoenicians": 2
   },
   "部时": {
    "sumer": 2
@@ -35989,7 +39366,8 @@
    "lascaux": 2,
    "lydia": 2,
    "mode-1-to-mode-5": 2,
-   "sumer": 4
+   "sumer": 4,
+   "trireme-undated": 1
   },
   "部相": {
    "paleolithic": 2
@@ -36026,11 +39404,21 @@
   "配合": {
    "sickle-18000bp": 2
   },
+  "配有": {
+   "bireme-undated": 3
+  },
+  "配有桅杆和船帆": {
+   "bireme-undated": 2
+  },
+  "配锋": {
+   "bireme-undated": 3
+  },
   "采与": {
    "greenstone": 2
   },
   "采用": {
-   "ch01-fig04-bce3500": 2
+   "ch01-fig04-bce3500": 2,
+   "trireme-undated": 1
   },
   "采集": {
    "hunters-and-gatherers": 22,
@@ -36105,7 +39493,11 @@
    "potters-wheel-undated": 2
   },
   "量增": {
+   "bireme-undated": 3,
    "uruk": 3
+  },
+  "量桨": {
+   "trireme-undated": 1
   },
   "量的": {
    "coin-undated": 3,
@@ -36121,6 +39513,7 @@
    "uruk": 2
   },
   "金属": {
+   "bireme-undated": 3,
    "bronze": 11,
    "iron": 9,
    "mesopotamia": 3,
@@ -36146,6 +39539,9 @@
   },
   "针对": {
    "ch01-fig04-bce3500": 2
+  },
+  "钉以": {
+   "bireme-undated": 1
   },
   "钱币": {
    "coin-undated": 14
@@ -36215,7 +39611,8 @@
    "bronze": 3
   },
   "铭文": {
-   "ch02-fig02-bce0400": 26
+   "ch02-fig02-bce0400": 26,
+   "ch02-fig06-bce1000": 9
   },
   "铸于": {
    "ch02-fig04-bce0560": 1,
@@ -36240,8 +39637,12 @@
    "langdale-pike-axe-factory": 2
   },
   "锋利": {
+   "bireme-undated": 3,
    "ch01-fig01-undated": 2,
    "oldowan": 2
+  },
+  "错层": {
+   "trireme-undated": 3
   },
   "锚点": {
    "olduvai-gorge": 2
@@ -36301,17 +39702,27 @@
   "长的": {
    "paleolithic": 2
   },
+  "长造": {
+   "phoenicians": 3
+  },
   "门上": {
    "cylinder-seal-bce3400": 3
   },
   "门廊": {
    "seal-undated": 3
   },
+  "闪米": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 1
+  },
   "间上": {
    "stone-age": 2
   },
   "间与": {
    "olduvai-gorge": 2
+  },
+  "间内": {
+   "bireme-undated": 3
   },
   "间单": {
    "arnhem-land": 2,
@@ -36320,11 +39731,15 @@
   "间实": {
    "lascaux": 3
   },
+  "间小": {
+   "trireme-undated": 1
+  },
   "间抽": {
    "cuneiform": 2
   },
   "间接": {
-   "mesolithic": 4
+   "mesolithic": 4,
+   "phoenician-alphabet": 3
   },
   "间无": {
    "handaxe-bce1700000": 2
@@ -36340,6 +39755,9 @@
   },
   "间的": {
    "mesopotamia": 1
+  },
+  "间短": {
+   "trireme-undated": 3
   },
   "间组": {
    "neolithic": 2
@@ -36393,6 +39811,22 @@
   "阿尔": {
    "lascaux": 5,
    "tassili-rock-art-bce2500": 3
+  },
+  "阿希": {
+   "ahiram": 14,
+   "byblos": 9,
+   "ch02-fig06-bce1000": 23,
+   "phoenician-alphabet": 4
+  },
+  "阿希雷姆": {
+   "ahiram": 8
+  },
+  "阿希雷姆石棺": {
+   "byblos": 2,
+   "ch02-fig06-bce1000": 14
+  },
+  "阿拉": {
+   "phoenician-alphabet": 3
   },
   "阿杰": {
    "cave-painting-bce40000": 5,
@@ -36472,6 +39906,9 @@
   "陈述": {
    "langdale-pike-axe-factory": 2,
    "mesolithic": 1
+  },
+  "限空": {
+   "bireme-undated": 3
   },
   "除其": {
    "ch01-fig01-undated": 2
@@ -36624,6 +40061,15 @@
   "随该": {
    "mesolithic": 2
   },
+  "雅典": {
+   "carthage": 3,
+   "ch02-fig05-bce0400": 14,
+   "trireme-undated": 3
+  },
+  "雅典三排桨座战船": {
+   "ch02-fig05-bce0400": 10,
+   "trireme-undated": 2
+  },
   "集为": {
    "hunters-and-gatherers": 5
   },
@@ -36642,10 +40088,20 @@
   },
   "雕刻": {
    "adze-bce7000": 3,
-   "holmgaard-bow-bce9000": 2
+   "ahiram": 1,
+   "byblos": 1,
+   "ch02-fig06-bce1000": 1,
+   "holmgaard-bow-bce9000": 2,
+   "phoenician-alphabet": 1
   },
   "雷出": {
    "ch01-fig01-undated": 8
+  },
+  "雷姆": {
+   "ahiram": 14,
+   "byblos": 9,
+   "ch02-fig06-bce1000": 23,
+   "phoenician-alphabet": 4
   },
   "需先": {
    "iron": 2
@@ -36699,7 +40155,11 @@
    "pot-bce12000": 2
   },
   "非常": {
-   "mesopotamia": 3
+   "mesopotamia": 3,
+   "trireme-undated": 1
+  },
+  "非殖": {
+   "phoenicia": 2
   },
   "非洲": {
    "acheulean": 6,
@@ -36708,6 +40168,10 @@
   },
   "非狩": {
    "tassili-rock-art-bce2500": 3
+  },
+  "非的": {
+   "carthage": 6,
+   "phoenicia": 1
   },
   "非直": {
    "homo-habilis": 1,
@@ -36847,6 +40311,10 @@
    "leakey": 5,
    "olduvai-gorge": 3
   },
+  "音标": {
+   "phoenician-alphabet": 3,
+   "phoenicians": 3
+  },
   "音韵": {
    "cuneiform": 3
   },
@@ -36890,6 +40358,15 @@
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 4
   },
+  "领地": {
+   "phoenicia": 2
+  },
+  "领的": {
+   "phoenicia": 1
+  },
+  "领西": {
+   "phoenicians": 3
+  },
   "题名": {
    "daniel-wilson": 3,
    "world-history-a-new-perspective": 2,
@@ -36905,6 +40382,9 @@
   "颜料": {
    "cave-painting-bce40000": 2,
    "tassili-rock-art-bce2500": 2
+  },
+  "风时": {
+   "bireme-undated": 3
   },
   "风格": {
    "cave-painting-bce40000": 5
@@ -36975,6 +40455,8 @@
    "battle-of-kadesh-bce1274": 1,
    "chariot-undated": 1,
    "hittites": 3,
+   "phoenician-alphabet": 3,
+   "phoenicians": 3,
    "sumer": 3
   },
   "首批": {
@@ -36986,11 +40468,15 @@
    "mesopotamia": 3,
    "olduvai-gorge": 2
   },
+  "首配": {
+   "bireme-undated": 3
+  },
   "马先": {
    "wheeled-vehicle-bce3500": 3
   },
   "马字": {
-   "jomon": 2
+   "jomon": 2,
+   "phoenician-alphabet": 3
   },
   "马经": {
    "coin-undated": 2
@@ -37036,6 +40522,12 @@
    "lascaux": 2,
    "tassili-rock-art-bce2500": 22
   },
+  "高峰": {
+   "phoenicians": 3
+  },
+  "高效": {
+   "trireme-undated": 3
+  },
   "高犁": {
    "bronze": 2
   },
@@ -37054,6 +40546,13 @@
   "鲁士": {
    "cyrus-the-great": 20,
    "persians": 4
+  },
+  "鲁斯": {
+   "ahiram": 10,
+   "byblos": 12,
+   "ch02-fig06-bce1000": 3,
+   "phoenicia": 6,
+   "phoenician-alphabet": 1
   },
   "鳞片": {
    "acheulean": 3,
@@ -37110,6 +40609,10 @@
    "stone-age": 1,
    "thomsen": 2,
    "three-age-system": 1
+  },
+  "黎巴": {
+   "phoenicia": 5,
+   "phoenicians": 3
   },
   "黏土": {
    "ch01-fig05-bce5000": 9,
