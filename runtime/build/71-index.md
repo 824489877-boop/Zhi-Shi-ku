@@ -6,11 +6,11 @@
 
 | 项 | 数 |
 |---|---|
-| 卡片 | 83 |
-| 陈述 | 605 |
+| 卡片 | 99 |
+| 陈述 | 689 |
 | 证据行 | 377 |
 | 关系边 | 116 |
-| 索引词 | 8464 |
+| 索引词 | 9533 |
 
 ## 类型分布
 
@@ -20,26 +20,26 @@
 | event | 1 | 4 | 0 | 0 | unverified 1 |
 | group | 5 | 20 | 5 | 1 | source_backed 1、unverified 4 |
 | institution | 1 | 3 | 3 | 2 | source_backed 1 |
-| material | 5 | 24 | 14 | 5 | source_backed 2、unverified 3 |
-| person | 7 | 40 | 27 | 8 | source_backed 4、unverified 3 |
-| place | 11 | 45 | 27 | 11 | source_backed 5、unverified 6 |
+| material | 7 | 33 | 14 | 5 | source_backed 2、unverified 5 |
+| person | 10 | 53 | 27 | 8 | source_backed 4、unverified 6 |
+| place | 12 | 49 | 27 | 11 | source_backed 5、unverified 7 |
 | procedure | 2 | 12 | 9 | 2 | source_backed 1、unverified 1 |
 | publication | 3 | 7 | 7 | 1 | source_backed 3 |
 | taxon | 3 | 17 | 16 | 6 | source_backed 3 |
-| term | 17 | 159 | 118 | 39 | source_backed 11、unverified 6 |
-| work | 27 | 266 | 140 | 39 | source_backed 7、unverified 20 |
+| term | 21 | 180 | 118 | 39 | source_backed 11、unverified 10 |
+| work | 33 | 303 | 140 | 39 | source_backed 7、unverified 26 |
 
 ## 状态分布
 
 | confidence | 卡 |
 |---|---|
 | `medium` | 8 |
-| `low` | 75 |
+| `low` | 91 |
 
 | evidence_status | 卡 |
 |---|---|
 | `source_backed` | 39 |
-| `unverified` | 44 |
+| `unverified` | 60 |
 
 软缺口最多的 8 张（缺口只降 confidence，不是错误）：
 
@@ -60,47 +60,48 @@
 
 | 字段 | 卡 | 类型 |
 |---|---|---|
-| `boundary_note` | 53 | concept、event、group、institution、material、person、place、procedure、taxon、term |
-| `title_original` | 30 | publication、work |
-| `instance_boundary` | 27 | work |
-| `date` | 26 | work |
-| `function_use` | 26 | work |
-| `format_structure` | 23 | work |
-| `significance` | 21 | material、work |
-| `medium_material` | 19 | work |
-| `visual_features` | 18 | work |
-| `characteristics` | 17 | term |
-| `term_zh` | 17 | term |
-| `distinctions` | 16 | term |
-| `definition` | 15 | term |
+| `boundary_note` | 63 | concept、event、group、institution、material、person、place、procedure、taxon、term |
+| `title_original` | 36 | publication、work |
+| `instance_boundary` | 33 | work |
+| `function_use` | 30 | work |
+| `date` | 28 | work |
+| `format_structure` | 28 | work |
+| `significance` | 25 | material、work |
+| `medium_material` | 23 | work |
+| `term_zh` | 21 | term |
+| `definition` | 19 | term |
+| `visual_features` | 19 | work |
+| `characteristics` | 18 | term |
+| `distinctions` | 17 | term |
 | `usage_history` | 15 | term |
+| `production_context` | 14 | work |
 | `design_analysis` | 13 | work |
 | `technique` | 13 | work |
+| `time_range` | 13 | term |
 | `translation_note` | 13 | term |
-| `production_context` | 12 | work |
-| `collection_current` | 11 | work |
-| `dimensions` | 11 | work |
-| `modern_name` | 11 | place |
+| `collection_current` | 12 | work |
+| `dimensions` | 12 | work |
+| `modern_name` | 12 | place |
+| `term_original` | 12 | term |
+| `image_assets` | 11 | work |
+| `period_role` | 11 | place |
 | `scope_note` | 11 | term |
-| `time_range` | 11 | term |
-| `image_assets` | 10 | work |
-| `period_role` | 10 | place |
-| `term_original` | 9 | term |
-| `administrative_context` | 8 | place |
+| `major_contributions` | 10 | person |
+| `administrative_context` | 9 | place |
+| `name_original` | 9 | person |
 | `attribution_status` | 8 | work |
-| `major_contributions` | 7 | person |
-| `name_original` | 6 | person |
+| `occupation` | 8 | person |
+| `applications` | 7 | material |
+| `material_name_zh` | 7 | material |
+| `active_period` | 6 | person |
+| `etymology` | 6 | term |
 | `translation_status` | 6 | term |
-| `active_period` | 5 | person |
-| `applications` | 5 | material |
 | `group_name_zh` | 5 | group |
-| `material_name_zh` | 5 | material |
-| `occupation` | 5 | person |
 | `relation_to_design` | 5 | place |
 | `representation` | 5 | group |
 | `term_original_language` | 5 | term |
 | `contribution_scope` | 4 | person |
-| `etymology` | 4 | term |
+| `properties` | 4 | material |
 | `behavior_evidence` | 3 | taxon |
 | `bibliographic_boundary` | 3 | publication |
 | `earliest_use` | 3 | term |
@@ -108,13 +109,12 @@
 | `expertise` | 3 | person |
 | `information_encoding` | 3 | work |
 | `membership_rule` | 3 | group |
-| `properties` | 3 | material |
 | `taxon_name_zh` | 3 | taxon |
 | `action_name` | 2 | procedure |
 | `birth_death` | 2 | person |
+| `composition` | 2 | material |
 | `development_period` | 2 | material |
 | `rank` | 2 | taxon |
-| `composition` | 1 | material |
 | `concept_zh` | 1 | concept |
 | `constituent_terms` | 1 | concept |
 | `constraints` | 1 | material |
@@ -128,6 +128,7 @@
 | `impact` | 1 | concept |
 | `inputs` | 1 | procedure |
 | `key_dates` | 1 | event |
+| `material_name_original` | 1 | material |
 | `nationality` | 1 | person |
 | `official_name` | 1 | institution |
 | `operating_mechanism` | 1 | procedure |
@@ -182,7 +183,7 @@
 
 ## 连接状况
 
-- 出边为 0 的卡：37 张（`ahiram`、`assyrians`、`battle-of-kadesh-bce1274`、`bireme-undated`、`bronze`、`byblos`、`carthage`、`ch02-fig01-bce4500`、`ch02-fig02-bce0400`、`ch02-fig04-bce0560`、`ch02-fig05-bce0400`、`ch02-fig06-bce1000`、`chariot-undated`、`city-state`、`coin-undated`、`croesus`、`cylinder-seal-bce3400`、`cyrus-the-great`、`fertile-crescent`、`glass-blowing`、`hittites`、`iron`、`lydia`、`persians`、`phoenicia`、`phoenician-alphabet`、`phoenicians`、`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`trireme-undated`、`tyrian-purple`、`ubaid`、`uruk`、`wheeled-vehicle-bce3500`、`world-history-a-new-perspective`、`world-history-roberts`）
+- 出边为 0 的卡：53 张（`ahiram`、`assyrians`、`battle-of-kadesh-bce1274`、`bireme-undated`、`book-of-the-dead-undated`、`book-undated`、`bronze`、`byblos`、`carthage`、`ch02-fig01-bce4500`、`ch02-fig02-bce0400`、`ch02-fig04-bce0560`、`ch02-fig05-bce0400`、`ch02-fig06-bce1000`、`ch02-fig07-bce1333`、`chariot-undated`、`cheops`、`city-state`、`coin-undated`、`croesus`、`cylinder-seal-bce3400`、`cyrus-the-great`、`demotic`、`egypt`、`egyptian-dynasties`、`egyptian-furniture-undated`、`egyptian-hieroglyphs`、`fertile-crescent`、`glass`、`glass-blowing`、`glass-vessel-bce1500`、`hetepheres`、`hieratic`、`hittites`、`iron`、`lydia`、`papyrus`、`persians`、`phoenicia`、`phoenician-alphabet`、`phoenicians`、`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`trireme-undated`、`tutankhamen`、`tutankhamen-throne-undated`、`tyrian-purple`、`ubaid`、`uruk`、`wheeled-vehicle-bce3500`、`world-history-a-new-perspective`、`world-history-roberts`）
 - 指向已建卡：96 条
 - 指向未建卡：20 条（标「待建」20 条，未标但无卡 **0 条**）
 - 未建端点的提及次数：石器的打磨与抛光×5、陶器制作×3、Mode 5 细石器工艺×1、两面对称打制×1、丹麦×1、制陶×1、圣阿舍利×1、复合工具装柄×1、奥瑞纳克村×1、文献综述所述岩画传统×1、木材削制与塑形×1、玛卡龚杜雷×1、精制岩心打片×1、阿杰尔高原×1

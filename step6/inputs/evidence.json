@@ -997,6 +997,166 @@
       "title": "新月沃地（Fertile Crescent）",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "egypt",
+      "path": "step3/build/units/places/egypt.md",
+      "ku_id": "units/places/egypt",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "埃及（Egypt）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "egyptian-dynasties",
+      "path": "step3/build/units/terms/egyptian-dynasties.md",
+      "ku_id": "units/terms/egyptian-dynasties",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "埃及王朝分期",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "egyptian-hieroglyphs",
+      "path": "step3/build/units/terms/egyptian-hieroglyphs.md",
+      "ku_id": "units/terms/egyptian-hieroglyphs",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "埃及象形文字（hieroglyphs）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "papyrus",
+      "path": "step3/build/units/materials/papyrus.md",
+      "ku_id": "units/materials/papyrus",
+      "type": "material",
+      "doc_id": "ch02",
+      "title": "纸莎草纸（papyrus）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "book-undated",
+      "path": "step3/build/units/works/book-undated.md",
+      "ku_id": "units/works/book-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "书（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "hieratic",
+      "path": "step3/build/units/terms/hieratic.md",
+      "ku_id": "units/terms/hieratic",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "祭祀体（hieratic）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "demotic",
+      "path": "step3/build/units/terms/demotic.md",
+      "ku_id": "units/terms/demotic",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "世俗体（demotic）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "book-of-the-dead-undated",
+      "path": "step3/build/units/works/book-of-the-dead-undated.md",
+      "ku_id": "units/works/book-of-the-dead-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "《死亡之书》（Book of the Dead）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "glass",
+      "path": "step3/build/units/materials/glass.md",
+      "ku_id": "units/materials/glass",
+      "type": "material",
+      "doc_id": "ch02",
+      "title": "玻璃（glass）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "glass-vessel-bce1500",
+      "path": "step3/build/units/works/glass-vessel-bce1500.md",
+      "ku_id": "units/works/glass-vessel-bce1500",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "玻璃壶（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "egyptian-furniture-undated",
+      "path": "step3/build/units/works/egyptian-furniture-undated.md",
+      "ku_id": "units/works/egyptian-furniture-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "埃及家具（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "hetepheres",
+      "path": "step3/build/units/persons/hetepheres.md",
+      "ku_id": "units/persons/hetepheres",
+      "type": "person",
+      "doc_id": "ch02",
+      "title": "赫特弗瑞丝（Hetepheres）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cheops",
+      "path": "step3/build/units/persons/cheops.md",
+      "ku_id": "units/persons/cheops",
+      "type": "person",
+      "doc_id": "ch02",
+      "title": "基奥普斯（Cheops）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tutankhamen",
+      "path": "step3/build/units/persons/tutankhamen.md",
+      "ku_id": "units/persons/tutankhamen",
+      "type": "person",
+      "doc_id": "ch02",
+      "title": "图坦卡蒙（Tutankhamen）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tutankhamen-throne-undated",
+      "path": "step3/build/units/works/tutankhamen-throne-undated.md",
+      "ku_id": "units/works/tutankhamen-throne-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图坦卡蒙王座",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig07-bce1333",
+      "path": "step3/build/units/works/ch02-fig07-bce1333.md",
+      "ku_id": "units/works/ch02-fig07-bce1333",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.07 图坦卡蒙墓出土折叠椅",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [

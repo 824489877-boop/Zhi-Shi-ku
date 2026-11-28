@@ -16,14 +16,14 @@
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 83,
-  "placed": 75,
-  "unplaced": 8,
+  "ku": 99,
+  "placed": 82,
+  "unplaced": 17,
   "topics": 12,
   "themes": 4,
   "dimensions": 7,
   "topics_single": [],
-  "uncovered_fields": 29
+  "uncovered_fields": 30
  },
  "chapters": [
   {
@@ -39,7 +39,7 @@
    "id": "ch02",
    "zh": "第2章 早期文明",
    "declared": true,
-   "n": 38,
+   "n": 54,
    "docs": [
     "ch02"
    ]
@@ -78,6 +78,7 @@
     "clay",
     "cylinder-seal-bce3400",
     "dugout-canoe-bce9000",
+    "glass",
     "glass-blowing",
     "greenstone",
     "handaxe-bce1700000",
@@ -89,6 +90,7 @@
     "mode-1-to-mode-5",
     "mousterian",
     "oldowan",
+    "papyrus",
     "persians",
     "phoenicians",
     "plow-6000bp",
@@ -104,7 +106,7 @@
     "uruk",
     "wheeled-vehicle-bce3500"
    ],
-   "n": 43
+   "n": 45
   },
   {
    "id": "time-and-agent",
@@ -117,6 +119,7 @@
    ],
    "cards": [
     "city-state",
+    "egyptian-dynasties",
     "homo-habilis",
     "homo-neanderthalensis",
     "homo-sapiens",
@@ -127,7 +130,7 @@
     "stone-age",
     "three-age-system"
    ],
-   "n": 10
+   "n": 11
   },
   {
    "id": "space",
@@ -140,6 +143,7 @@
     "arnhem-land",
     "byblos",
     "carthage",
+    "egypt",
     "english-lake-district",
     "fertile-crescent",
     "langdale-pike-axe-factory",
@@ -149,7 +153,7 @@
     "olduvai-gorge",
     "phoenicia"
    ],
-   "n": 11
+   "n": 12
   },
   {
    "id": "knowledge",
@@ -161,18 +165,21 @@
    ],
    "cards": [
     "ahiram",
+    "cheops",
     "croesus",
     "cyrus-the-great",
     "daniel-wilson",
+    "hetepheres",
     "leakey",
     "mumford",
     "national-museum-of-denmark",
     "thomsen",
     "transformations-of-man",
+    "tutankhamen",
     "world-history-a-new-perspective",
     "world-history-roberts"
    ],
-   "n": 11
+   "n": 14
   }
  ],
  "topics": [
@@ -206,16 +213,17 @@
    "theme": "time-and-agent",
    "note": "旧／中／新石器与石器时代，以及托姆森的三时代体系——分期单位与分期学说放在一起，因为它们互相定义。",
    "cards": [
+    "egyptian-dynasties",
     "mesolithic",
     "neolithic",
     "paleolithic",
     "stone-age",
     "three-age-system"
    ],
-   "n": 5,
+   "n": 6,
    "types": {
     "concept": 1,
-    "term": 4
+    "term": 5
    }
   },
   {
@@ -317,6 +325,7 @@
     "arnhem-land",
     "byblos",
     "carthage",
+    "egypt",
     "english-lake-district",
     "fertile-crescent",
     "langdale-pike-axe-factory",
@@ -326,9 +335,9 @@
     "olduvai-gorge",
     "phoenicia"
    ],
-   "n": 11,
+   "n": 12,
    "types": {
-    "place": 11
+    "place": 12
    }
   },
   {
@@ -339,13 +348,15 @@
    "cards": [
     "bronze",
     "clay",
+    "glass",
     "greenstone",
     "iron",
+    "papyrus",
     "tyrian-purple"
    ],
-   "n": 5,
+   "n": 7,
    "types": {
-    "material": 5
+    "material": 7
    }
   },
   {
@@ -370,18 +381,21 @@
    "note": "利基、托姆森、威尔逊、芒福德与丹麦国家博物馆：本章的学科史线。",
    "cards": [
     "ahiram",
+    "cheops",
     "croesus",
     "cyrus-the-great",
     "daniel-wilson",
+    "hetepheres",
     "leakey",
     "mumford",
     "national-museum-of-denmark",
-    "thomsen"
+    "thomsen",
+    "tutankhamen"
    ],
-   "n": 8,
+   "n": 11,
    "types": {
     "institution": 1,
-    "person": 7
+    "person": 10
    }
   },
   {
@@ -415,7 +429,7 @@
     "properties",
     "representation"
    ],
-   "cards": 52
+   "cards": 59
   },
   {
    "id": "material",
@@ -427,7 +441,7 @@
     "inputs",
     "constraints"
    ],
-   "cards": 25
+   "cards": 31
   },
   {
    "id": "technique",
@@ -455,7 +469,7 @@
     "purpose",
     "outputs"
    ],
-   "cards": 32
+   "cards": 38
   },
   {
    "id": "time",
@@ -471,7 +485,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 58
+   "cards": 64
   },
   {
    "id": "context",
@@ -489,7 +503,7 @@
     "membership_rule",
     "context"
    ],
-   "cards": 36
+   "cards": 40
   },
   {
    "id": "meaning",
@@ -509,15 +523,15 @@
     "definition",
     "scope_note"
    ],
-   "cards": 54
+   "cards": 65
   }
  ],
  "matrix": {
   "making": {
-   "form": 39,
-   "material": 24,
+   "form": 40,
+   "material": 26,
    "technique": 16,
-   "function": 27,
+   "function": 29,
    "time": 28,
    "context": 17,
    "meaning": 28
@@ -527,17 +541,17 @@
    "material": 0,
    "technique": 4,
    "function": 0,
-   "time": 9,
+   "time": 10,
    "context": 4,
-   "meaning": 8
+   "meaning": 9
   },
   "space": {
    "form": 0,
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 10,
-   "context": 11,
+   "time": 11,
+   "context": 12,
    "meaning": 5
   },
   "knowledge": {
@@ -545,9 +559,9 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 5,
+   "time": 6,
    "context": 0,
-   "meaning": 9
+   "meaning": 12
   }
  },
  "topic_matrix": {
@@ -565,9 +579,9 @@
    "material": 0,
    "technique": 1,
    "function": 0,
-   "time": 5,
+   "time": 6,
    "context": 1,
-   "meaning": 5
+   "meaning": 6
   },
   "social-form": {
    "form": 2,
@@ -619,15 +633,15 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 10,
-   "context": 11,
+   "time": 11,
+   "context": 12,
    "meaning": 5
   },
   "materials": {
-   "form": 3,
-   "material": 5,
+   "form": 4,
+   "material": 7,
    "technique": 2,
-   "function": 5,
+   "function": 7,
    "time": 0,
    "context": 0,
    "meaning": 2
@@ -646,9 +660,9 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 5,
+   "time": 6,
    "context": 0,
-   "meaning": 8
+   "meaning": 11
   },
   "publications": {
    "form": 0,
@@ -678,10 +692,74 @@
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
   {
+   "slug": "demotic",
+   "title": "世俗体（demotic）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "egyptian-hieroglyphs",
+   "title": "埃及象形文字（hieroglyphs）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "hieratic",
+   "title": "祭祀体（hieratic）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
    "slug": "phoenician-alphabet",
    "title": "腓尼基字母（Phoenician alphabet）",
    "type": "term",
    "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "ch02-fig07-bce1333",
+   "title": "图2.07 图坦卡蒙墓出土折叠椅",
+   "type": "work",
+   "sub_type": "furniture",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "egyptian-furniture-undated",
+   "title": "埃及家具（型制）",
+   "type": "work",
+   "sub_type": "furniture",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "tutankhamen-throne-undated",
+   "title": "图坦卡蒙王座",
+   "type": "work",
+   "sub_type": "furniture",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "book-of-the-dead-undated",
+   "title": "《死亡之书》（Book of the Dead）",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "book-undated",
+   "title": "书（型制）",
+   "type": "work",
+   "sub_type": "other",
    "doc_id": "ch02",
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
@@ -704,6 +782,14 @@
   {
    "slug": "ch02-fig06-bce1000",
    "title": "图2.06 阿希雷姆石棺",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "glass-vessel-bce1500",
+   "title": "玻璃壶（型制）",
    "type": "work",
    "sub_type": "other",
    "doc_id": "ch02",
@@ -742,6 +828,7 @@
   "image_assets",
   "instance_boundary",
   "key_dates",
+  "material_name_original",
   "name_original",
   "nationality",
   "occupation",

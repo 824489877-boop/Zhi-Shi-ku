@@ -1,4 +1,4 @@
-# 72 关系图（第 1 章 · 96 个节点）
+# 72 关系图（第 1 章 · 112 个节点）
 
 生成物：改卡片后重跑 `python graph.py`。空节点（`built: false`）是卡片里标了「待建」的端点，不是卡，只画出来看缺口，不算内容。
 
@@ -6,10 +6,10 @@
 
 | 项 | 数 |
 |---|---|
-| 节点（已建卡） | 83 |
+| 节点（已建卡） | 99 |
 | 空节点（未建端点） | 13 |
 | 边 | 116 |
-| 连通块 | 44 |
+| 连通块 | 60 |
 | 桥边 | 3 |
 
 ## 连通块
@@ -27,39 +27,55 @@
 | C9 | 1 | group 1 |
 | C10 | 1 | event 1 |
 | C11 | 1 | work 1 |
-| C12 | 1 | material 1 |
-| C13 | 1 | place 1 |
-| C14 | 1 | place 1 |
-| C15 | 1 | work 1 |
-| C16 | 1 | work 1 |
+| C12 | 1 | work 1 |
+| C13 | 1 | work 1 |
+| C14 | 1 | material 1 |
+| C15 | 1 | place 1 |
+| C16 | 1 | place 1 |
 | C17 | 1 | work 1 |
 | C18 | 1 | work 1 |
 | C19 | 1 | work 1 |
 | C20 | 1 | work 1 |
-| C21 | 1 | term 1 |
+| C21 | 1 | work 1 |
 | C22 | 1 | work 1 |
-| C23 | 1 | person 1 |
-| C24 | 1 | work 1 |
-| C25 | 1 | person 1 |
-| C26 | 1 | place 1 |
-| C27 | 1 | procedure 1 |
-| C28 | 1 | group 1 |
-| C29 | 1 | material 1 |
-| C30 | 1 | place 1 |
-| C31 | 1 | group 1 |
-| C32 | 1 | place 1 |
-| C33 | 1 | term 1 |
-| C34 | 1 | group 1 |
-| C35 | 1 | work 1 |
-| C36 | 1 | work 1 |
-| C37 | 1 | work 1 |
+| C23 | 1 | work 1 |
+| C24 | 1 | person 1 |
+| C25 | 1 | term 1 |
+| C26 | 1 | work 1 |
+| C27 | 1 | person 1 |
+| C28 | 1 | work 1 |
+| C29 | 1 | person 1 |
+| C30 | 1 | term 1 |
+| C31 | 1 | place 1 |
+| C32 | 1 | term 1 |
+| C33 | 1 | work 1 |
+| C34 | 1 | term 1 |
+| C35 | 1 | place 1 |
+| C36 | 1 | material 1 |
+| C37 | 1 | procedure 1 |
 | C38 | 1 | work 1 |
-| C39 | 1 | material 1 |
+| C39 | 1 | person 1 |
 | C40 | 1 | term 1 |
-| C41 | 1 | term 1 |
-| C42 | 1 | work 1 |
-| C43 | 1 | publication 1 |
-| C44 | 1 | publication 1 |
+| C41 | 1 | group 1 |
+| C42 | 1 | material 1 |
+| C43 | 1 | place 1 |
+| C44 | 1 | material 1 |
+| C45 | 1 | group 1 |
+| C46 | 1 | place 1 |
+| C47 | 1 | term 1 |
+| C48 | 1 | group 1 |
+| C49 | 1 | work 1 |
+| C50 | 1 | work 1 |
+| C51 | 1 | work 1 |
+| C52 | 1 | work 1 |
+| C53 | 1 | person 1 |
+| C54 | 1 | work 1 |
+| C55 | 1 | material 1 |
+| C56 | 1 | term 1 |
+| C57 | 1 | term 1 |
+| C58 | 1 | work 1 |
+| C59 | 1 | publication 1 |
+| C60 | 1 | publication 1 |
 
 各块成员：
 
@@ -74,39 +90,55 @@
 - **C9**（1）：`assyrians`
 - **C10**（1）：`battle-of-kadesh-bce1274`
 - **C11**（1）：`bireme-undated`
-- **C12**（1）：`bronze`
-- **C13**（1）：`byblos`
-- **C14**（1）：`carthage`
-- **C15**（1）：`ch02-fig01-bce4500`
-- **C16**（1）：`ch02-fig02-bce0400`
-- **C17**（1）：`ch02-fig04-bce0560`
-- **C18**（1）：`ch02-fig05-bce0400`
-- **C19**（1）：`ch02-fig06-bce1000`
-- **C20**（1）：`chariot-undated`
-- **C21**（1）：`city-state`
-- **C22**（1）：`coin-undated`
-- **C23**（1）：`croesus`
-- **C24**（1）：`cylinder-seal-bce3400`
-- **C25**（1）：`cyrus-the-great`
-- **C26**（1）：`fertile-crescent`
-- **C27**（1）：`glass-blowing`
-- **C28**（1）：`hittites`
-- **C29**（1）：`iron`
-- **C30**（1）：`lydia`
-- **C31**（1）：`persians`
-- **C32**（1）：`phoenicia`
-- **C33**（1）：`phoenician-alphabet`
-- **C34**（1）：`phoenicians`
-- **C35**（1）：`plow-6000bp`
-- **C36**（1）：`potters-wheel-undated`
-- **C37**（1）：`seal-undated`
-- **C38**（1）：`trireme-undated`
-- **C39**（1）：`tyrian-purple`
-- **C40**（1）：`ubaid`
-- **C41**（1）：`uruk`
-- **C42**（1）：`wheeled-vehicle-bce3500`
-- **C43**（1）：`world-history-a-new-perspective`
-- **C44**（1）：`world-history-roberts`
+- **C12**（1）：`book-of-the-dead-undated`
+- **C13**（1）：`book-undated`
+- **C14**（1）：`bronze`
+- **C15**（1）：`byblos`
+- **C16**（1）：`carthage`
+- **C17**（1）：`ch02-fig01-bce4500`
+- **C18**（1）：`ch02-fig02-bce0400`
+- **C19**（1）：`ch02-fig04-bce0560`
+- **C20**（1）：`ch02-fig05-bce0400`
+- **C21**（1）：`ch02-fig06-bce1000`
+- **C22**（1）：`ch02-fig07-bce1333`
+- **C23**（1）：`chariot-undated`
+- **C24**（1）：`cheops`
+- **C25**（1）：`city-state`
+- **C26**（1）：`coin-undated`
+- **C27**（1）：`croesus`
+- **C28**（1）：`cylinder-seal-bce3400`
+- **C29**（1）：`cyrus-the-great`
+- **C30**（1）：`demotic`
+- **C31**（1）：`egypt`
+- **C32**（1）：`egyptian-dynasties`
+- **C33**（1）：`egyptian-furniture-undated`
+- **C34**（1）：`egyptian-hieroglyphs`
+- **C35**（1）：`fertile-crescent`
+- **C36**（1）：`glass`
+- **C37**（1）：`glass-blowing`
+- **C38**（1）：`glass-vessel-bce1500`
+- **C39**（1）：`hetepheres`
+- **C40**（1）：`hieratic`
+- **C41**（1）：`hittites`
+- **C42**（1）：`iron`
+- **C43**（1）：`lydia`
+- **C44**（1）：`papyrus`
+- **C45**（1）：`persians`
+- **C46**（1）：`phoenicia`
+- **C47**（1）：`phoenician-alphabet`
+- **C48**（1）：`phoenicians`
+- **C49**（1）：`plow-6000bp`
+- **C50**（1）：`potters-wheel-undated`
+- **C51**（1）：`seal-undated`
+- **C52**（1）：`trireme-undated`
+- **C53**（1）：`tutankhamen`
+- **C54**（1）：`tutankhamen-throne-undated`
+- **C55**（1）：`tyrian-purple`
+- **C56**（1）：`ubaid`
+- **C57**（1）：`uruk`
+- **C58**（1）：`wheeled-vehicle-bce3500`
+- **C59**（1）：`world-history-a-new-perspective`
+- **C60**（1）：`world-history-roberts`
 
 ## 双向配对
 
@@ -176,7 +208,7 @@
 | `homo-sapiens` | 4 | 2 | taxon |
 | `leakey` | 3 | 3 | person |
 
-- 不出不进：37 张（`ahiram`、`assyrians`、`battle-of-kadesh-bce1274`、`bireme-undated`、`bronze`、`byblos`、`carthage`、`ch02-fig01-bce4500`、`ch02-fig02-bce0400`、`ch02-fig04-bce0560`、`ch02-fig05-bce0400`、`ch02-fig06-bce1000`、`chariot-undated`、`city-state`、`coin-undated`、`croesus`、`cylinder-seal-bce3400`、`cyrus-the-great`、`fertile-crescent`、`glass-blowing`、`hittites`、`iron`、`lydia`、`persians`、`phoenicia`、`phoenician-alphabet`、`phoenicians`、`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`trireme-undated`、`tyrian-purple`、`ubaid`、`uruk`、`wheeled-vehicle-bce3500`、`world-history-a-new-perspective`、`world-history-roberts`）
+- 不出不进：53 张（`ahiram`、`assyrians`、`battle-of-kadesh-bce1274`、`bireme-undated`、`book-of-the-dead-undated`、`book-undated`、`bronze`、`byblos`、`carthage`、`ch02-fig01-bce4500`、`ch02-fig02-bce0400`、`ch02-fig04-bce0560`、`ch02-fig05-bce0400`、`ch02-fig06-bce1000`、`ch02-fig07-bce1333`、`chariot-undated`、`cheops`、`city-state`、`coin-undated`、`croesus`、`cylinder-seal-bce3400`、`cyrus-the-great`、`demotic`、`egypt`、`egyptian-dynasties`、`egyptian-furniture-undated`、`egyptian-hieroglyphs`、`fertile-crescent`、`glass`、`glass-blowing`、`glass-vessel-bce1500`、`hetepheres`、`hieratic`、`hittites`、`iron`、`lydia`、`papyrus`、`persians`、`phoenicia`、`phoenician-alphabet`、`phoenicians`、`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`trireme-undated`、`tutankhamen`、`tutankhamen-throne-undated`、`tyrian-purple`、`ubaid`、`uruk`、`wheeled-vehicle-bce3500`、`world-history-a-new-perspective`、`world-history-roberts`）
 - 只有一条边：1 张（`cuneiform`）
 
 ## 查法
