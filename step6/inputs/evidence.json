@@ -747,6 +747,126 @@
       "title": "圆柱印章（型制）",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig01-bce4500",
+      "path": "step3/build/units/works/ch02-fig01-bce4500.md",
+      "ku_id": "units/works/ch02-fig01-bce4500",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.01 奥贝德碗",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig02-bce0400",
+      "path": "step3/build/units/works/ch02-fig02-bce0400.md",
+      "ku_id": "units/works/ch02-fig02-bce0400",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.02 苏美尔文与阿卡德文双语楔形铭文",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig04-bce0560",
+      "path": "step3/build/units/works/ch02-fig04-bce0560.md",
+      "ku_id": "units/works/ch02-fig04-bce0560",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.04 吕底亚金币",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lydia",
+      "path": "step3/build/units/places/lydia.md",
+      "ku_id": "units/places/lydia",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "吕底亚（Lydia）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "croesus",
+      "path": "step3/build/units/persons/croesus.md",
+      "ku_id": "units/persons/croesus",
+      "type": "person",
+      "doc_id": "ch02",
+      "title": "克利萨斯王（Croesus）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cyrus-the-great",
+      "path": "step3/build/units/persons/cyrus-the-great.md",
+      "ku_id": "units/persons/cyrus-the-great",
+      "type": "person",
+      "doc_id": "ch02",
+      "title": "居鲁士大帝（Cyrus the Great）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "hittites",
+      "path": "step3/build/units/groups/hittites.md",
+      "ku_id": "units/groups/hittites",
+      "type": "group",
+      "doc_id": "ch02",
+      "title": "赫梯人（Hittites）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "assyrians",
+      "path": "step3/build/units/groups/assyrians.md",
+      "ku_id": "units/groups/assyrians",
+      "type": "group",
+      "doc_id": "ch02",
+      "title": "亚述人（Assyrians）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "persians",
+      "path": "step3/build/units/groups/persians.md",
+      "ku_id": "units/groups/persians",
+      "type": "group",
+      "doc_id": "ch02",
+      "title": "波斯人（Persians）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "battle-of-kadesh-bce1274",
+      "path": "step3/build/units/events/battle-of-kadesh-bce1274.md",
+      "ku_id": "units/events/battle-of-kadesh-bce1274",
+      "type": "event",
+      "doc_id": "ch02",
+      "title": "卡迭石之战（Battle of Kadesh）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "iron",
+      "path": "step3/build/units/materials/iron.md",
+      "ku_id": "units/materials/iron",
+      "type": "material",
+      "doc_id": "ch02",
+      "title": "铁（Iron）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bronze",
+      "path": "step3/build/units/materials/bronze.md",
+      "ku_id": "units/materials/bronze",
+      "type": "material",
+      "doc_id": "ch02",
+      "title": "青铜（Bronze）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [

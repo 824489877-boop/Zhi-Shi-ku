@@ -16,14 +16,14 @@
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 58,
-  "placed": 56,
-  "unplaced": 2,
+  "ku": 70,
+  "placed": 65,
+  "unplaced": 5,
   "topics": 12,
   "themes": 4,
   "dimensions": 7,
   "topics_single": [],
-  "uncovered_fields": 24
+  "uncovered_fields": 27
  },
  "chapters": [
   {
@@ -39,7 +39,7 @@
    "id": "ch02",
    "zh": "第2章 早期文明",
    "declared": true,
-   "n": 13,
+   "n": 25,
    "docs": [
     "ch02"
    ]
@@ -63,25 +63,31 @@
     "acheulean",
     "adze-bce7000",
     "arnhem-land-aboriginal-artists",
+    "assyrians",
     "aurignacian",
+    "bronze",
     "cave-painting-bce40000",
     "ch01-fig01-undated",
     "ch01-fig02-bce500000",
     "ch01-fig03-bce37000",
     "ch01-fig04-bce3500",
     "ch01-fig05-bce5000",
+    "ch02-fig01-bce4500",
     "chariot-undated",
     "clay",
     "cylinder-seal-bce3400",
     "dugout-canoe-bce9000",
     "greenstone",
     "handaxe-bce1700000",
+    "hittites",
     "holmgaard-bow-bce9000",
+    "iron",
     "jomon",
     "levallois",
     "mode-1-to-mode-5",
     "mousterian",
     "oldowan",
+    "persians",
     "plow-6000bp",
     "pot-bce12000",
     "potters-wheel-undated",
@@ -93,7 +99,7 @@
     "uruk",
     "wheeled-vehicle-bce3500"
    ],
-   "n": 32
+   "n": 38
   },
   {
    "id": "time-and-agent",
@@ -130,10 +136,11 @@
     "english-lake-district",
     "langdale-pike-axe-factory",
     "lascaux",
+    "lydia",
     "mesopotamia",
     "olduvai-gorge"
    ],
-   "n": 6
+   "n": 7
   },
   {
    "id": "knowledge",
@@ -144,6 +151,8 @@
     "publications"
    ],
    "cards": [
+    "croesus",
+    "cyrus-the-great",
     "daniel-wilson",
     "leakey",
     "mumford",
@@ -153,7 +162,7 @@
     "world-history-a-new-perspective",
     "world-history-roberts"
    ],
-   "n": 8
+   "n": 10
   }
  ],
  "topics": [
@@ -242,11 +251,12 @@
    "note": "陶罐与图1.05 陶制炊具。",
    "cards": [
     "ch01-fig05-bce5000",
+    "ch02-fig01-bce4500",
     "pot-bce12000"
    ],
-   "n": 2,
+   "n": 3,
    "types": {
-    "work": 2
+    "work": 3
    }
   },
   {
@@ -256,12 +266,15 @@
    "note": "洞穴壁画与塔西利岩画；阿纳姆地原住民艺术家（group）也归此簇——它在本章只以岩画作者的身份出现。",
    "cards": [
     "arnhem-land-aboriginal-artists",
+    "assyrians",
     "cave-painting-bce40000",
+    "hittites",
+    "persians",
     "tassili-rock-art-bce2500"
    ],
-   "n": 3,
+   "n": 6,
    "types": {
-    "group": 1,
+    "group": 4,
     "work": 2
    }
   },
@@ -291,12 +304,13 @@
     "english-lake-district",
     "langdale-pike-axe-factory",
     "lascaux",
+    "lydia",
     "mesopotamia",
     "olduvai-gorge"
    ],
-   "n": 6,
+   "n": 7,
    "types": {
-    "place": 6
+    "place": 7
    }
   },
   {
@@ -305,12 +319,14 @@
    "theme": "making",
    "note": "黏土与绿岩。",
    "cards": [
+    "bronze",
     "clay",
-    "greenstone"
+    "greenstone",
+    "iron"
    ],
-   "n": 2,
+   "n": 4,
    "types": {
-    "material": 2
+    "material": 4
    }
   },
   {
@@ -334,16 +350,18 @@
    "theme": "knowledge",
    "note": "利基、托姆森、威尔逊、芒福德与丹麦国家博物馆：本章的学科史线。",
    "cards": [
+    "croesus",
+    "cyrus-the-great",
     "daniel-wilson",
     "leakey",
     "mumford",
     "national-museum-of-denmark",
     "thomsen"
    ],
-   "n": 5,
+   "n": 7,
    "types": {
     "institution": 1,
-    "person": 4
+    "person": 6
    }
   },
   {
@@ -377,7 +395,7 @@
     "properties",
     "representation"
    ],
-   "cards": 39
+   "cards": 46
   },
   {
    "id": "material",
@@ -389,7 +407,7 @@
     "inputs",
     "constraints"
    ],
-   "cards": 20
+   "cards": 23
   },
   {
    "id": "technique",
@@ -417,7 +435,7 @@
     "purpose",
     "outputs"
    ],
-   "cards": 22
+   "cards": 27
   },
   {
    "id": "time",
@@ -433,7 +451,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 45
+   "cards": 51
   },
   {
    "id": "context",
@@ -451,7 +469,7 @@
     "membership_rule",
     "context"
    ],
-   "cards": 24
+   "cards": 29
   },
   {
    "id": "meaning",
@@ -471,17 +489,17 @@
     "definition",
     "scope_note"
    ],
-   "cards": 48
+   "cards": 50
   }
  ],
  "matrix": {
   "making": {
-   "form": 31,
-   "material": 20,
+   "form": 36,
+   "material": 23,
    "technique": 16,
-   "function": 21,
-   "time": 26,
-   "context": 14,
+   "function": 24,
+   "time": 27,
+   "context": 16,
    "meaning": 27
   },
   "time-and-agent": {
@@ -498,8 +516,8 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 6,
-   "context": 6,
+   "time": 7,
+   "context": 7,
    "meaning": 5
   },
   "knowledge": {
@@ -507,9 +525,9 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 3,
+   "time": 5,
    "context": 0,
-   "meaning": 6
+   "meaning": 8
   }
  },
  "topic_matrix": {
@@ -550,21 +568,21 @@
    "meaning": 10
   },
   "ceramics": {
-   "form": 2,
-   "material": 2,
+   "form": 3,
+   "material": 3,
    "technique": 2,
-   "function": 2,
-   "time": 2,
-   "context": 2,
+   "function": 3,
+   "time": 3,
+   "context": 3,
    "meaning": 2
   },
   "rock-art": {
-   "form": 3,
+   "form": 6,
    "material": 2,
    "technique": 2,
    "function": 1,
    "time": 2,
-   "context": 3,
+   "context": 4,
    "meaning": 2
   },
   "woodcraft": {
@@ -581,15 +599,15 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 6,
-   "context": 6,
+   "time": 7,
+   "context": 7,
    "meaning": 5
   },
   "materials": {
-   "form": 2,
-   "material": 2,
+   "form": 3,
+   "material": 4,
    "technique": 2,
-   "function": 2,
+   "function": 4,
    "time": 0,
    "context": 0,
    "meaning": 2
@@ -608,9 +626,9 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 3,
+   "time": 5,
    "context": 0,
-   "meaning": 5
+   "meaning": 7
   },
   "publications": {
    "form": 0,
@@ -624,10 +642,34 @@
  },
  "unplaced": [
   {
+   "slug": "battle-of-kadesh-bce1274",
+   "title": "卡迭石之战（Battle of Kadesh）",
+   "type": "event",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
    "slug": "cuneiform",
    "title": "楔形文字",
    "type": "term",
    "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "ch02-fig02-bce0400",
+   "title": "图2.02 苏美尔文与阿卡德文双语楔形铭文",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "ch02-fig04-bce0560",
+   "title": "图2.04 吕底亚金币",
+   "type": "work",
+   "sub_type": "product",
    "doc_id": "ch02",
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
@@ -649,14 +691,17 @@
   "concept_zh",
   "constituent_terms",
   "etymology",
+  "event_zh",
   "expertise",
   "group_name_zh",
   "image_assets",
   "instance_boundary",
+  "key_dates",
   "name_original",
   "nationality",
   "occupation",
   "official_name",
+  "process",
   "resources",
   "taxon_name_original",
   "taxon_name_zh",

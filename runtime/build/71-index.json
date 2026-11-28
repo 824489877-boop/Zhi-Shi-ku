@@ -1,23 +1,24 @@
 {
  "note": "生成物：改卡片或 step6 输入后重跑 `python index.py`；本文件不含判读，只做定位。",
  "stats": {
-  "cards": 58,
-  "claims": 484,
+  "cards": 70,
+  "claims": 544,
   "evidence": 377,
   "relations": 116,
-  "terms": 7390,
+  "terms": 7823,
   "types": {
    "concept": 1,
-   "group": 1,
+   "event": 1,
+   "group": 4,
    "institution": 1,
-   "material": 2,
-   "person": 4,
-   "place": 6,
+   "material": 4,
+   "person": 6,
+   "place": 7,
    "procedure": 1,
    "publication": 3,
    "taxon": 3,
    "term": 16,
-   "work": 20
+   "work": 23
   }
  },
  "cards": [
@@ -131,6 +132,32 @@
    "tokens": 200
   },
   {
+   "slug": "assyrians",
+   "ku_id": "units/groups/assyrians",
+   "path": "step3/build/units/groups/assyrians.md",
+   "type": "group",
+   "sub_type": "people",
+   "role": "actor",
+   "title": "亚述人（Assyrians）",
+   "name_en": "Assyrians",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "亚述",
+    "铁器",
+    "军事"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 3,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 85
+  },
+  {
    "slug": "aurignacian",
    "ku_id": "units/terms/aurignacian",
    "path": "step3/build/units/terms/aurignacian.md",
@@ -157,6 +184,58 @@
    "evidence": 11,
    "relations": 5,
    "tokens": 266
+  },
+  {
+   "slug": "battle-of-kadesh-bce1274",
+   "ku_id": "units/events/battle-of-kadesh-bce1274",
+   "path": "step3/build/units/events/battle-of-kadesh-bce1274.md",
+   "type": "event",
+   "sub_type": "other",
+   "role": "subject",
+   "title": "卡迭石之战（Battle of Kadesh）",
+   "name_en": "Battle of Kadesh",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "赫梯",
+    "埃及",
+    "战役"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 93
+  },
+  {
+   "slug": "bronze",
+   "ku_id": "units/materials/bronze",
+   "path": "step3/build/units/materials/bronze.md",
+   "type": "material",
+   "sub_type": "metal",
+   "role": "subject",
+   "title": "青铜（Bronze）",
+   "name_en": "bronze",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "青铜",
+    "金属",
+    "工具"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 3,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 136
   },
   {
    "slug": "cave-painting-bce40000",
@@ -328,6 +407,95 @@
    "tokens": 265
   },
   {
+   "slug": "ch02-fig01-bce4500",
+   "ku_id": "units/works/ch02-fig01-bce4500",
+   "path": "step3/build/units/works/ch02-fig01-bce4500.md",
+   "type": "work",
+   "sub_type": "ceramics",
+   "role": "subject",
+   "title": "图2.01 奥贝德碗",
+   "name_en": "Ubaid bowl",
+   "aliases": [
+    "图2.01",
+    "奥贝德彩陶碗"
+   ],
+   "tags": [
+    "早期文明",
+    "奥贝德",
+    "彩陶",
+    "碗",
+    "图版"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 9,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 121
+  },
+  {
+   "slug": "ch02-fig02-bce0400",
+   "ku_id": "units/works/ch02-fig02-bce0400",
+   "path": "step3/build/units/works/ch02-fig02-bce0400.md",
+   "type": "work",
+   "sub_type": "other",
+   "role": "subject",
+   "title": "图2.02 苏美尔文与阿卡德文双语楔形铭文",
+   "name_en": "Bilingual Sumerian-Akkadian cuneiform inscription",
+   "aliases": [
+    "图2.02",
+    "双语楔形铭文"
+   ],
+   "tags": [
+    "早期文明",
+    "楔形文字",
+    "铭文",
+    "巴比伦",
+    "图版"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 8,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 111
+  },
+  {
+   "slug": "ch02-fig04-bce0560",
+   "ku_id": "units/works/ch02-fig04-bce0560",
+   "path": "step3/build/units/works/ch02-fig04-bce0560.md",
+   "type": "work",
+   "sub_type": "product",
+   "role": "subject",
+   "title": "图2.04 吕底亚金币",
+   "name_en": "Lydian coin",
+   "aliases": [
+    "图2.04",
+    "克利萨斯金币"
+   ],
+   "tags": [
+    "早期文明",
+    "吕底亚",
+    "硬币",
+    "图版"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 9,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 142
+  },
+  {
    "slug": "chariot-undated",
    "ku_id": "units/works/chariot-undated",
    "path": "step3/build/units/works/chariot-undated.md",
@@ -440,6 +608,34 @@
    "tokens": 234
   },
   {
+   "slug": "croesus",
+   "ku_id": "units/persons/croesus",
+   "path": "step3/build/units/persons/croesus.md",
+   "type": "person",
+   "sub_type": "other",
+   "role": "actor",
+   "title": "克利萨斯王（Croesus）",
+   "name_en": "Croesus",
+   "aliases": [
+    "克罗伊斯"
+   ],
+   "tags": [
+    "早期文明",
+    "吕底亚",
+    "国王",
+    "硬币"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 5,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 112
+  },
+  {
    "slug": "cuneiform",
    "ku_id": "units/terms/cuneiform",
    "path": "step3/build/units/terms/cuneiform.md",
@@ -492,6 +688,34 @@
    "evidence": 0,
    "relations": 0,
    "tokens": 193
+  },
+  {
+   "slug": "cyrus-the-great",
+   "ku_id": "units/persons/cyrus-the-great",
+   "path": "step3/build/units/persons/cyrus-the-great.md",
+   "type": "person",
+   "sub_type": "other",
+   "role": "actor",
+   "title": "居鲁士大帝（Cyrus the Great）",
+   "name_en": "Cyrus the Great",
+   "aliases": [
+    "居鲁士二世"
+   ],
+   "tags": [
+    "早期文明",
+    "波斯",
+    "居鲁士",
+    "征服"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 72
   },
   {
    "slug": "daniel-wilson",
@@ -636,6 +860,32 @@
    "tokens": 418
   },
   {
+   "slug": "hittites",
+   "ku_id": "units/groups/hittites",
+   "path": "step3/build/units/groups/hittites.md",
+   "type": "group",
+   "sub_type": "people",
+   "role": "actor",
+   "title": "赫梯人（Hittites）",
+   "name_en": "Hittites",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "赫梯",
+    "铁器",
+    "战车"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 150
+  },
+  {
    "slug": "holmgaard-bow-bce9000",
    "ku_id": "units/works/holmgaard-bow-bce9000",
    "path": "step3/build/units/works/holmgaard-bow-bce9000.md",
@@ -766,6 +1016,32 @@
    "evidence": 12,
    "relations": 1,
    "tokens": 263
+  },
+  {
+   "slug": "iron",
+   "ku_id": "units/materials/iron",
+   "path": "step3/build/units/materials/iron.md",
+   "type": "material",
+   "sub_type": "metal",
+   "role": "subject",
+   "title": "铁（Iron）",
+   "name_en": "iron",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "铁器时代",
+    "金属",
+    "军事"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 135
   },
   {
    "slug": "jomon",
@@ -906,6 +1182,34 @@
    "evidence": 9,
    "relations": 2,
    "tokens": 281
+  },
+  {
+   "slug": "lydia",
+   "ku_id": "units/places/lydia",
+   "path": "step3/build/units/places/lydia.md",
+   "type": "place",
+   "sub_type": "region",
+   "role": "subject",
+   "title": "吕底亚（Lydia）",
+   "name_en": "Lydia",
+   "aliases": [
+    "吕底亚王国"
+   ],
+   "tags": [
+    "早期文明",
+    "吕底亚",
+    "安纳托利亚",
+    "硬币"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 4,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 111
   },
   {
    "slug": "mesolithic",
@@ -1168,6 +1472,32 @@
    "evidence": 8,
    "relations": 2,
    "tokens": 203
+  },
+  {
+   "slug": "persians",
+   "ku_id": "units/groups/persians",
+   "path": "step3/build/units/groups/persians.md",
+   "type": "group",
+   "sub_type": "people",
+   "role": "actor",
+   "title": "波斯人（Persians）",
+   "name_en": "Persians",
+   "aliases": [],
+   "tags": [
+    "早期文明",
+    "波斯",
+    "征服",
+    "货币"
+   ],
+   "doc_id": "ch02",
+   "evidence_status": "unverified",
+   "confidence": "low",
+   "derived": false,
+   "soft_gaps": 0,
+   "claims": 3,
+   "evidence": 0,
+   "relations": 0,
+   "tokens": 108
   },
   {
    "slug": "plow-6000bp",
@@ -1622,6 +1952,16 @@
   ],
   "active_period": [
    {
+    "card": "croesus",
+    "type": "person",
+    "value": "公元前560年至公元前546年统治时期"
+   },
+   {
+    "card": "cyrus-the-great",
+    "type": "person",
+    "value": "公元前539年发动战争"
+   },
+   {
     "card": "daniel-wilson",
     "type": "person",
     "value": "19 世纪中叶"
@@ -1659,6 +1999,11 @@
     "value": "法国西南部"
    },
    {
+    "card": "lydia",
+    "type": "place",
+    "value": "安纳托利亚西部"
+   },
+   {
     "card": "mesopotamia",
     "type": "place",
     "value": "即现今叙利亚和土耳其的一部分以及伊拉克的大部分地区"
@@ -1671,6 +2016,11 @@
   ],
   "applications": [
    {
+    "card": "bronze",
+    "type": "material",
+    "value": "公元前3000年苏美尔人引进青铜刀片，提高犁的效率"
+   },
+   {
     "card": "clay",
     "type": "material",
     "value": "制陶，主要用来做饭和贮存东西"
@@ -1679,6 +2029,11 @@
     "card": "greenstone",
     "type": "material",
     "value": "制造兰代尔斧子；与玄武岩同类，用于抛光斧头和扁斧"
+   },
+   {
+    "card": "iron",
+    "type": "material",
+    "value": "制作武器：赫梯人可能第一个用铁制武器，亚述人最有效用于军事（武器、战车、盔甲）"
    }
   ],
   "attribution_status": [
@@ -1786,9 +2141,24 @@
     "value": "本卡是按地域与创作身份界定的群体：不是单个艺术家（另属 person 层），不是阿纳姆地这一地区（另建 place 卡），也不是岩画作品本身——源内未单独命名任何一处遗址或一幅图画，故无对应的 works 卡；「数百处遗迹、上千幅图画」是区域计数，不据此估算人数或户数"
    },
    {
+    "card": "assyrians",
+    "type": "group",
+    "value": "本卡是亚述人族群，不是铁（material 另建卡），不是战车（work 另建卡）"
+   },
+   {
     "card": "aurignacian",
     "type": "term",
     "value": "本卡是考古学文化／工业名，不是单件器物（图1.03 另建 work 卡），也不是「奥瑞纳期」这一时段名"
+   },
+   {
+    "card": "battle-of-kadesh-bce1274",
+    "type": "event",
+    "value": "本卡是卡迭石之战这一事件，不是赫梯人（group 另建卡），不是战车（work 另建卡）"
+   },
+   {
+    "card": "bronze",
+    "type": "material",
+    "value": "本卡是青铜这一材料，不是铁（material 另建卡）；「铜」是源内与之对照的较软金属，不并入本卡"
    },
    {
     "card": "city-state",
@@ -1801,9 +2171,19 @@
     "value": "本卡是材料，不是器物（陶罐另建 work 卡，图1.05 陶制炊具另建 work 卡），也不是制陶这一工艺（procedure 待建）。「泥土制造技术」在原句里指制陶技术，不单指材料本身，故本卡不把技术内容并入"
    },
    {
+    "card": "croesus",
+    "type": "person",
+    "value": "本卡是克利萨斯王本人，不是吕底亚（place 另建卡），不是吕底亚金币（work 另建卡）"
+   },
+   {
     "card": "cuneiform",
     "type": "term",
     "value": "本卡是书写系统，不是承载它的泥板（源内作泛称，不建卡），不是印章这一可视化表达（work 另建卡），也不是埃及象形文字"
+   },
+   {
+    "card": "cyrus-the-great",
+    "type": "person",
+    "value": "本卡是居鲁士大帝本人，不是波斯人群体（group 另建卡），不是巴比伦（源内未单列建卡）"
    },
    {
     "card": "daniel-wilson",
@@ -1819,6 +2199,11 @@
     "card": "greenstone",
     "type": "material",
     "value": "本卡是石料，不是产地（英国湖区与兰代尔派克工场各建 place 卡），也不是由其制成的器物（图1.04 绿岩斧另建 work 卡）。玄武岩在源内与绿岩并提，但未展开，故不另建卡，只在此记其同类关系"
+   },
+   {
+    "card": "hittites",
+    "type": "group",
+    "value": "本卡是赫梯人族群，不是卡迭石之战（event 另建卡），不是铁或铜（material 另建卡）"
    },
    {
     "card": "homo-habilis",
@@ -1839,6 +2224,11 @@
     "card": "hunters-and-gatherers",
     "type": "term",
     "value": "本卡是社会形态名（泛称），不是某一具体族群或艺术家群体（阿纳姆地原住民艺术家另建 group 卡），也不是物种名（智人、穴居人另建 taxon 卡），更不是「文化」这一更宽的范畴"
+   },
+   {
+    "card": "iron",
+    "type": "material",
+    "value": "本卡是铁这一材料，不是铁匠（通用角色，按裁定不建卡），不是青铜（material 另建卡）"
    },
    {
     "card": "jomon",
@@ -1864,6 +2254,11 @@
     "card": "levallois",
     "type": "procedure",
     "value": "本卡是工序，不是石器类型（莫斯特另建 term 卡），也不是使用者（穴居人另建 taxon 卡），亦非石料（鳞片石在源内未作独立对象，故不建 material 卡）。「通体磨光」在原句里是对石芯修理程度的描述，不是新石器时代的「磨制」工艺，两者不合并"
+   },
+   {
+    "card": "lydia",
+    "type": "place",
+    "value": "本卡是地区，不是吕底亚人（按裁定并入本卡），不是克利萨斯王（person 另建卡），不是硬币（work 另建卡）"
    },
    {
     "card": "mesolithic",
@@ -1914,6 +2309,11 @@
     "card": "paleolithic",
     "type": "term",
     "value": "本卡是石器时代三段中的第一段，不是整个石器时代；早期／中期／晚期是其内部相位，不另建卡"
+   },
+   {
+    "card": "persians",
+    "type": "group",
+    "value": "本卡是波斯人族群，不是居鲁士大帝（person 另建卡），不是硬币（work 另建卡）"
    },
    {
     "card": "stone-age",
@@ -2055,6 +2455,21 @@
     "value": "未核"
    },
    {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "未核"
+   },
+   {
     "card": "holmgaard-bow-bce9000",
     "type": "work",
     "value": "未核"
@@ -2152,6 +2567,21 @@
     "card": "ch01-fig05-bce5000",
     "type": "work",
     "value": "约公元前 5000 年，早期绳文文化时期"
+   },
+   {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "公元前 4500 年"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "公元前4世纪至公元前1世纪"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "公元前560—公元前546年"
    },
    {
     "card": "chariot-undated",
@@ -2397,6 +2827,21 @@
     "value": "未核"
    },
    {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "未核"
+   },
+   {
     "card": "holmgaard-bow-bce9000",
     "type": "work",
     "value": "未核"
@@ -2523,6 +2968,13 @@
     "value": "得名于坦桑尼亚的奥杜韦峡谷"
    }
   ],
+  "event_zh": [
+   {
+    "card": "battle-of-kadesh-bce1274",
+    "type": "event",
+    "value": "卡迭石之战"
+   }
+  ],
   "evolution": [
    {
     "card": "three-age-system",
@@ -2599,6 +3051,11 @@
     "card": "ch01-fig05-bce5000",
     "type": "work",
     "value": "直立罐形；罐的基本形式保持直立而表现形式多样"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "描绘一头牛和一头狮子面对面的情景"
    },
    {
     "card": "chariot-undated",
@@ -2703,6 +3160,21 @@
     "value": "主要用来做饭（炊具）；陶器亦用于贮存东西"
    },
    {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "未核"
+   },
+   {
     "card": "chariot-undated",
     "type": "work",
     "value": "军事作战；赫梯人在卡迭石之战部署5000到6000辆，亚述人为士兵装备战车"
@@ -2775,6 +3247,21 @@
     "card": "arnhem-land-aboriginal-artists",
     "type": "group",
     "value": "原住民艺术家（源内作「原住民艺术家们」）"
+   },
+   {
+    "card": "assyrians",
+    "type": "group",
+    "value": "亚述人"
+   },
+   {
+    "card": "hittites",
+    "type": "group",
+    "value": "赫梯人"
+   },
+   {
+    "card": "persians",
+    "type": "group",
+    "value": "波斯人"
    }
   ],
   "historical_context": [
@@ -2816,6 +3303,21 @@
     "card": "ch01-fig05-bce5000",
     "type": "work",
     "value": "images/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg；图1.05；版权信息 The Trustees of the British Museum；图像文件缺失"
+   },
+   {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "images/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg；图2.01；版权信息 The Art Archive/Alamy；图像文件缺失"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "images/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg；图2.02；版权信息 The Metropolitan Museum of Art, Purchase, 1886 (86.11.286a)；图像文件缺失"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg；图2.04；版权信息 The Metropolitan Museum of Art, Gift of the American Society for the Excavation of Sardis, 1926 (26.59.2)；图像文件缺失"
    }
   ],
   "impact": [
@@ -2886,6 +3388,21 @@
     "value": "本卡是图1.05 所示一件炊具，不是绳文文化（term 卡），也不是陶罐型制卡；黏土作为材料另建 material 卡"
    },
    {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "本卡是图2.01 所示一件奥贝德碗，不是奥贝德文明（term 另建卡），不是彩陶型制"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "本卡是图2.02 所示一件铭文，不是楔形文字书写系统（term 另建卡）"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "本卡是图2.04 所示一枚金币，不是硬币型制（work 另建卡），不是克利萨斯王（person 另建卡）"
+   },
+   {
     "card": "chariot-undated",
     "type": "work",
     "value": "本卡是二轮战车型制，不是轮车（另建卡），不是卡迭石之战（event 另建卡）"
@@ -2951,7 +3468,24 @@
     "value": "本卡是轮车型制，不是双轮战车（另建卡），也不是带辐条的轮子（源内归入战车演变）"
    }
   ],
+  "key_dates": [
+   {
+    "card": "battle-of-kadesh-bce1274",
+    "type": "event",
+    "value": "公元前1274年"
+   }
+  ],
   "major_contributions": [
+   {
+    "card": "croesus",
+    "type": "person",
+    "value": "其统治时期铸造最早的硬币之一，描绘牛与狮面对面；狮子可能代表他自己"
+   },
+   {
+    "card": "cyrus-the-great",
+    "type": "person",
+    "value": "公元前539年发动战争，波斯人征服巴比伦"
+   },
    {
     "card": "daniel-wilson",
     "type": "person",
@@ -2975,6 +3509,11 @@
   ],
   "material_name_zh": [
    {
+    "card": "bronze",
+    "type": "material",
+    "value": "青铜"
+   },
+   {
     "card": "clay",
     "type": "material",
     "value": "黏土（源内另作「泥土」）"
@@ -2983,6 +3522,11 @@
     "card": "greenstone",
     "type": "material",
     "value": "绿岩"
+   },
+   {
+    "card": "iron",
+    "type": "material",
+    "value": "铁"
    }
   ],
   "medium_material": [
@@ -3020,6 +3564,11 @@
     "card": "ch01-fig05-bce5000",
     "type": "work",
     "value": "黏土"
+   },
+   {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "彩陶（奥贝德时期工匠创造）"
    },
    {
     "card": "cylinder-seal-bce3400",
@@ -3077,6 +3626,11 @@
     "card": "arnhem-land-aboriginal-artists",
     "type": "group",
     "value": "居于澳大利亚北部阿纳姆地的原住民，且以创作岩画为身份标记；源内只用「原住民艺术家们」这一合称，未给任何内部分层或入组标准"
+   },
+   {
+    "card": "hittites",
+    "type": "group",
+    "value": "定居在安纳托利亚"
    }
   ],
   "modern_name": [
@@ -3101,6 +3655,11 @@
     "value": "拉斯科（Lascaux），位于法国西南部"
    },
    {
+    "card": "lydia",
+    "type": "place",
+    "value": "吕底亚，位于安纳托利亚西部"
+   },
+   {
     "card": "mesopotamia",
     "type": "place",
     "value": "美索不达米亚，位于底格里斯河和幼发拉底河附近"
@@ -3112,6 +3671,16 @@
    }
   ],
   "name_original": [
+   {
+    "card": "croesus",
+    "type": "person",
+    "value": "Croesus"
+   },
+   {
+    "card": "cyrus-the-great",
+    "type": "person",
+    "value": "Cyrus the Great"
+   },
    {
     "card": "daniel-wilson",
     "type": "person",
@@ -3136,6 +3705,11 @@
    }
   ],
   "occupation": [
+   {
+    "card": "croesus",
+    "type": "person",
+    "value": "吕底亚国王"
+   },
    {
     "card": "daniel-wilson",
     "type": "person",
@@ -3202,6 +3776,11 @@
     "value": "洞内壁画属旧石器时代晚期，约公元前 40000 至公元前 10000 年，远早于新石器时代定居文化的开始；是源内所列获得最多关注的首批岩画地点之一"
    },
    {
+    "card": "lydia",
+    "type": "place",
+    "value": "公元前7世纪吕底亚人制造标准重量的硬币；吕底亚国王克利萨斯王统治时期（公元前560—546）铸出最早的硬币之一"
+   },
+   {
     "card": "mesopotamia",
     "type": "place",
     "value": "「文明」概念下的生活方式首次出现的地区"
@@ -3210,6 +3789,13 @@
     "card": "olduvai-gorge",
     "type": "place",
     "value": "20 世纪 30 年代，路易斯·利基在此发现第一批奥杜韦类型的工具；奥杜韦文化由此得名，源内称这批样品是现存最早可辨识的工具"
+   }
+  ],
+  "process": [
+   {
+    "card": "battle-of-kadesh-bce1274",
+    "type": "event",
+    "value": "赫梯人对抗埃及人，部署5000到6000辆战车用于进攻"
    }
   ],
   "process_steps": [
@@ -3291,6 +3877,11 @@
     "card": "greenstone",
     "type": "material",
     "value": "不适合做片刀，故不走打片路线，而用打磨和抛光成形"
+   },
+   {
+    "card": "iron",
+    "type": "material",
+    "value": "硬金属；需先加热软化再打造形状，冷却后硬度提升"
    }
   ],
   "proposition": [
@@ -3358,6 +3949,21 @@
     "card": "arnhem-land-aboriginal-artists",
     "type": "group",
     "value": "以「原住民艺术家们创造的数百处遗迹、上千幅图画」这一区域计数出现，出自本章作者对考古发现的转述；未见其自称、族名、语言名或任何组织名称"
+   },
+   {
+    "card": "assyrians",
+    "type": "group",
+    "value": "最有效地将铁用于军事用途；为士兵装备武器、战车和耐久材料制成的盔甲"
+   },
+   {
+    "card": "hittites",
+    "type": "group",
+    "value": "可能是第一个用铁制作武器的种族；首个在战争中成功运用战车的种族，卡迭石之战部署5000到6000辆战车"
+   },
+   {
+    "card": "persians",
+    "type": "group",
+    "value": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像"
    }
   ],
   "resources": [
@@ -3871,6 +4477,21 @@
     "value": "陶制炊具"
    },
    {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "奥贝德碗，出自《Tell Abr》，叙利亚"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文，美索不达米亚，巴比伦"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
+    "type": "work",
+    "value": "吕底亚金币"
+   },
+   {
     "card": "chariot-undated",
     "type": "work",
     "value": "二轮战车"
@@ -4155,6 +4776,21 @@
    },
    {
     "card": "ch01-fig05-bce5000",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig01-bce4500",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig02-bce0400",
+    "type": "work",
+    "value": "未核"
+   },
+   {
+    "card": "ch02-fig04-bce0560",
     "type": "work",
     "value": "未核"
    },
@@ -5587,10 +6223,12 @@
  "postings": {
   "000": {
    "aurignacian": 8,
+   "battle-of-kadesh-bce1274": 2,
    "cave-painting-bce40000": 6,
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 20,
    "chariot-undated": 2,
+   "hittites": 2,
    "homo-neanderthalensis": 4,
    "homo-sapiens": 1,
    "jomon": 1,
@@ -5601,10 +6239,14 @@
    "plow-6000bp": 1,
    "sickle-18000bp": 8
   },
+  "0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg": {
+   "ch02-fig02-bce0400": 2
+  },
   "1": {
    "acheulean": 4,
    "aurignacian": 4,
    "ch01-fig01-undated": 2,
+   "ch02-fig02-bce0400": 3,
    "handaxe-bce1700000": 2,
    "mode-1-to-mode-5": 28,
    "mousterian": 4,
@@ -5666,7 +6308,9 @@
    "pot-bce12000": 2
   },
   "1274": {
-   "chariot-undated": 2
+   "battle-of-kadesh-bce1274": 4,
+   "chariot-undated": 2,
+   "hittites": 2
   },
   "1500": {
    "tassili-rock-art-bce2500": 4
@@ -5696,6 +6340,9 @@
   "1865": {
    "thomsen": 2
   },
+  "1886": {
+   "ch02-fig02-bce0400": 2
+  },
   "1892": {
    "daniel-wilson": 2
   },
@@ -5707,9 +6354,15 @@
    "thomsen": 3,
    "three-age-system": 3
   },
+  "1926": {
+   "ch02-fig04-bce0560": 2
+  },
   "1930s": {
    "leakey": 1,
    "olduvai-gorge": 1
+  },
+  "1st": {
+   "ch02-fig02-bce0400": 1
   },
   "2": {
    "acheulean": 4,
@@ -5720,7 +6373,11 @@
    "neolithic": 1,
    "oldowan": 2
   },
+  "2.01": {
+   "ch02-fig01-bce4500": 21
+  },
   "2.02": {
+   "ch02-fig02-bce0400": 21,
    "sumer": 2
   },
   "2.03": {
@@ -5728,6 +6385,7 @@
    "seal-undated": 3
   },
   "2.04": {
+   "ch02-fig04-bce0560": 21,
    "coin-undated": 3
   },
   "2.6": {
@@ -5768,6 +6426,9 @@
   "2500": {
    "tassili-rock-art-bce2500": 4
   },
+  "26.59.2": {
+   "ch02-fig04-bce0560": 2
+  },
   "260": {
    "homo-habilis": 3
   },
@@ -5802,6 +6463,7 @@
    "pot-bce12000": 2
   },
   "3000": {
+   "bronze": 4,
    "cuneiform": 4,
    "plow-6000bp": 4,
    "sumer": 2
@@ -5836,6 +6498,7 @@
   "4": {
    "aurignacian": 8,
    "ch01-fig03-bce37000": 21,
+   "ch02-fig02-bce0400": 3,
    "homo-sapiens": 2,
    "levallois": 2,
    "mode-1-to-mode-5": 12,
@@ -5858,15 +6521,23 @@
    "aurignacian": 4,
    "ch01-fig03-bce37000": 6
   },
+  "4500": {
+   "ch02-fig01-bce4500": 4
+  },
   "47": {
    "aurignacian": 4,
    "ch01-fig03-bce37000": 6
   },
+  "4th": {
+   "ch02-fig02-bce0400": 1
+  },
   "5": {
    "acheulean": 2,
    "aurignacian": 4,
+   "battle-of-kadesh-bce1274": 1,
    "chariot-undated": 1,
    "dugout-canoe-bce9000": 8,
+   "hittites": 1,
    "homo-sapiens": 2,
    "mode-1-to-mode-5": 32,
    "mousterian": 2,
@@ -5879,8 +6550,10 @@
    "ch01-fig02-bce500000": 1
   },
   "5000": {
+   "battle-of-kadesh-bce1274": 3,
    "ch01-fig05-bce5000": 4,
-   "chariot-undated": 3
+   "chariot-undated": 3,
+   "hittites": 3
   },
   "500000": {
    "ch01-fig02-bce500000": 2
@@ -5889,17 +6562,29 @@
    "potters-wheel-undated": 2,
    "ubaid": 4
   },
+  "539": {
+   "cyrus-the-great": 6,
+   "persians": 4
+  },
   "546": {
-   "coin-undated": 4
+   "ch02-fig04-bce0560": 4,
+   "coin-undated": 4,
+   "croesus": 4,
+   "lydia": 4
   },
   "560": {
-   "coin-undated": 4
+   "ch02-fig04-bce0560": 4,
+   "coin-undated": 4,
+   "croesus": 4,
+   "lydia": 4
   },
   "5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg": {
    "ch01-fig03-bce37000": 2
   },
   "6": {
+   "battle-of-kadesh-bce1274": 1,
    "chariot-undated": 1,
+   "hittites": 1,
    "plow-6000bp": 1
   },
   "60": {
@@ -5909,11 +6594,14 @@
    "homo-neanderthalensis": 1
   },
   "6000": {
+   "battle-of-kadesh-bce1274": 3,
    "chariot-undated": 3,
+   "hittites": 3,
    "plow-6000bp": 3
   },
   "7": {
    "coin-undated": 3,
+   "lydia": 3,
    "mesolithic": 1,
    "mode-1-to-mode-5": 2,
    "neolithic": 1
@@ -5929,11 +6617,21 @@
   "74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg": {
    "ch01-fig05-bce5000": 2
   },
+  "7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg": {
+   "ch02-fig04-bce0560": 2
+  },
   "7th": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "lydia": 1
   },
   "8": {
    "sickle-18000bp": 4
+  },
+  "82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg": {
+   "ch02-fig01-bce4500": 2
+  },
+  "86.11.286a": {
+   "ch02-fig02-bce0400": 2
   },
   "9000": {
    "dugout-canoe-bce9000": 2,
@@ -5956,6 +6654,9 @@
    "cave-painting-bce40000": 1,
    "sumer": 1,
    "tassili-rock-art-bce2500": 1
+  },
+  "abr": {
+   "ch02-fig01-bce4500": 4
   },
   "abstract": {
    "cuneiform": 1
@@ -5986,6 +6687,7 @@
    "mousterian": 1
   },
   "across": {
+   "ch02-fig01-bce4500": 1,
    "homo-sapiens": 1
   },
   "action": {
@@ -6035,11 +6737,13 @@
    "tassili-rock-art-bce2500": 1
   },
   "against": {
-   "ch01-fig01-undated": 1
+   "ch01-fig01-undated": 1,
+   "hittites": 1
   },
   "age": {
    "homo-sapiens": 1,
    "hunters-and-gatherers": 1,
+   "iron": 1,
    "mesolithic": 1,
    "neolithic": 1,
    "paleolithic": 1,
@@ -6068,6 +6772,12 @@
   "agriculture": {
    "ubaid": 1
   },
+  "akkadian": {
+   "ch02-fig02-bce0400": 4
+  },
+  "alamy": {
+   "ch02-fig01-bce4500": 2
+  },
   "all": {
    "cave-painting-bce40000": 2,
    "levallois": 1,
@@ -6083,6 +6793,7 @@
    "ch01-fig05-bce5000": 1,
    "chariot-undated": 1,
    "cuneiform": 1,
+   "hittites": 1,
    "oldowan": 1,
    "wheeled-vehicle-bce3500": 1
   },
@@ -6093,6 +6804,9 @@
   "ambitious": {
    "city-state": 1
   },
+  "american": {
+   "ch02-fig04-bce0560": 2
+  },
   "amiens": {
    "acheulean": 1
   },
@@ -6101,7 +6815,9 @@
    "lascaux": 1
   },
   "anatolia": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "hittites": 1,
+   "lydia": 1
   },
   "ancestors": {
    "homo-sapiens": 1
@@ -6148,6 +6864,9 @@
   "archaic": {
    "homo-neanderthalensis": 1
   },
+  "archive": {
+   "ch02-fig01-bce4500": 2
+  },
   "archivists": {
    "cylinder-seal-bce3400": 1
   },
@@ -6159,6 +6878,13 @@
   },
   "argue": {
    "handaxe-bce1700000": 1
+  },
+  "armour": {
+   "assyrians": 1
+  },
+  "army": {
+   "bronze": 1,
+   "hittites": 1
   },
   "arnhem": {
    "arnhem-land": 14,
@@ -6181,6 +6907,9 @@
   "art": {
    "arnhem-land": 1,
    "cave-painting-bce40000": 1,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2,
    "lascaux": 3,
    "tassili-rock-art-bce2500": 1
   },
@@ -6207,7 +6936,12 @@
    "transformations-of-man": 1
   },
   "assyrians": {
-   "chariot-undated": 1
+   "assyrians": 12,
+   "chariot-undated": 1,
+   "iron": 1
+  },
+  "attack": {
+   "battle-of-kadesh-bce1274": 1
   },
   "attention": {
    "lascaux": 1
@@ -6259,6 +6993,11 @@
   "b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg": {
    "ch01-fig02-bce500000": 2
   },
+  "babylon": {
+   "ch02-fig02-bce0400": 1,
+   "cyrus-the-great": 1,
+   "persians": 1
+  },
   "back": {
    "plow-6000bp": 1
   },
@@ -6272,25 +7011,37 @@
    "pot-bce12000": 2
   },
   "battle": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 13,
+   "chariot-undated": 1,
+   "hittites": 1
   },
   "bce": {
+   "battle-of-kadesh-bce1274": 1,
+   "bronze": 1,
    "cave-painting-bce40000": 1,
    "ch01-fig02-bce500000": 1,
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 1,
    "ch01-fig05-bce5000": 1,
+   "ch02-fig01-bce4500": 1,
+   "ch02-fig02-bce0400": 1,
+   "ch02-fig04-bce0560": 1,
    "chariot-undated": 2,
    "coin-undated": 2,
+   "croesus": 1,
    "cuneiform": 1,
    "cylinder-seal-bce3400": 2,
+   "cyrus-the-great": 1,
+   "hittites": 1,
    "holmgaard-bow-bce9000": 1,
    "jomon": 1,
    "langdale-pike-axe-factory": 1,
    "lascaux": 1,
+   "lydia": 2,
    "mesolithic": 1,
    "neolithic": 1,
    "paleolithic": 1,
+   "persians": 1,
    "plow-6000bp": 1,
    "tassili-rock-art-bce2500": 1,
    "ubaid": 1,
@@ -6331,6 +7082,7 @@
   },
   "belongs": {
    "ch01-fig01-undated": 1,
+   "ch02-fig01-bce4500": 1,
    "three-age-system": 1
   },
   "besides": {
@@ -6341,6 +7093,7 @@
   },
   "between": {
    "aurignacian": 1,
+   "battle-of-kadesh-bce1274": 1,
    "potters-wheel-undated": 1
   },
   "bevelled-rim": {
@@ -6353,11 +7106,15 @@
    "acheulean": 1,
    "ch01-fig02-bce500000": 1
   },
+  "bilingual": {
+   "ch02-fig02-bce0400": 5
+  },
   "birds": {
    "cave-painting-bce40000": 1
   },
   "blade": {
    "adze-bce7000": 1,
+   "bronze": 1,
    "ch01-fig03-bce37000": 5,
    "plow-6000bp": 1,
    "sickle-18000bp": 1
@@ -6383,6 +7140,9 @@
   "book": {
    "world-history-roberts": 1
   },
+  "bore": {
+   "persians": 1
+  },
   "both": {
    "ch01-fig02-bce500000": 1,
    "handaxe-bce1700000": 1
@@ -6393,7 +7153,11 @@
    "plow-6000bp": 1,
    "pot-bce12000": 1
   },
+  "bowl": {
+   "ch02-fig01-bce4500": 5
+  },
   "bowls": {
+   "ch02-fig01-bce4500": 1,
    "uruk": 1
   },
   "bows": {
@@ -6409,6 +7173,7 @@
    "ch01-fig05-bce5000": 2
   },
   "bronze": {
+   "bronze": 13,
    "plow-6000bp": 1,
    "stone-age": 1,
    "thomsen": 1,
@@ -6423,6 +7188,10 @@
   },
   "built": {
    "ubaid": 1
+  },
+  "bull": {
+   "ch02-fig04-bce0560": 1,
+   "croesus": 1
   },
   "c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg": {
    "ch01-fig01-undated": 2
@@ -6483,7 +7252,9 @@
    "pot-bce12000": 1
   },
   "century": {
+   "ch02-fig02-bce0400": 1,
    "coin-undated": 1,
+   "lydia": 1,
    "stone-age": 1,
    "thomsen": 1,
    "three-age-system": 1
@@ -6533,7 +7304,10 @@
    "chariot-undated": 5
   },
   "chariots": {
-   "chariot-undated": 2
+   "assyrians": 1,
+   "battle-of-kadesh-bce1274": 2,
+   "chariot-undated": 2,
+   "hittites": 1
   },
   "chiefly": {
    "cuneiform": 1,
@@ -6615,13 +7389,18 @@
    "potters-wheel-undated": 1
   },
   "coin": {
+   "ch02-fig04-bce0560": 5,
    "coin-undated": 5
   },
   "coinage": {
    "sumer": 1
   },
   "coins": {
-   "coin-undated": 2
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 2,
+   "croesus": 1,
+   "lydia": 2,
+   "persians": 1
   },
   "collections": {
    "national-museum-of-denmark": 1
@@ -6629,6 +7408,9 @@
   "combat": {
    "chariot-undated": 1,
    "cylinder-seal-bce3400": 1
+  },
+  "combined": {
+   "ch02-fig04-bce0560": 1
   },
   "comes": {
    "ch01-fig04-bce3500": 1
@@ -6683,6 +7465,10 @@
   "connection": {
    "mesolithic": 1
   },
+  "conquered": {
+   "cyrus-the-great": 1,
+   "persians": 2
+  },
   "consisted": {
    "plow-6000bp": 1
   },
@@ -6702,12 +7488,22 @@
   "contemporaneous": {
    "cave-painting-bce40000": 1
   },
+  "contrasts": {
+   "bronze": 1
+  },
   "controlled": {
    "cylinder-seal-bce3400": 1
   },
   "cooking": {
    "ch01-fig05-bce5000": 6,
    "pot-bce12000": 1
+  },
+  "cooled": {
+   "iron": 1
+  },
+  "copper": {
+   "bronze": 2,
+   "hittites": 1
   },
   "cord": {
    "ch01-fig05-bce5000": 1,
@@ -6734,7 +7530,10 @@
    "thomsen": 1
   },
   "croesus": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 1,
+   "croesus": 15,
+   "lydia": 1
   },
   "cultivation": {
    "hunters-and-gatherers": 1,
@@ -6753,6 +7552,7 @@
    "mode-1-to-mode-5": 1
   },
   "cuneiform": {
+   "ch02-fig02-bce0400": 5,
    "cuneiform": 7,
    "sumer": 1
   },
@@ -6776,6 +7576,10 @@
   "cylindrical": {
    "cylinder-seal-bce3400": 1
   },
+  "cyrus": {
+   "cyrus-the-great": 14,
+   "persians": 1
+  },
   "daily": {
    "cave-painting-bce40000": 1
   },
@@ -6786,6 +7590,9 @@
    "stone-age": 1,
    "thomsen": 1,
    "three-age-system": 1
+  },
+  "darius": {
+   "persians": 1
   },
   "date": {
    "ch01-fig01-undated": 1,
@@ -6837,8 +7644,19 @@
   "depict": {
    "tassili-rock-art-bce2500": 1
   },
+  "depicting": {
+   "ch02-fig04-bce0560": 1,
+   "croesus": 1
+  },
+  "deployed": {
+   "battle-of-kadesh-bce1274": 1
+  },
   "deploying": {
-   "chariot-undated": 1
+   "chariot-undated": 1,
+   "hittites": 1
+  },
+  "depth": {
+   "ch02-fig01-bce4500": 1
   },
   "derives": {
    "cuneiform": 1
@@ -6848,6 +7666,7 @@
    "ch01-fig03-bce37000": 2
   },
   "described": {
+   "assyrians": 1,
    "homo-neanderthalensis": 1,
    "levallois": 1,
    "plow-6000bp": 1,
@@ -6914,6 +7733,9 @@
   "distinguished": {
    "stone-age": 1
   },
+  "distributed": {
+   "ch02-fig01-bce4500": 1
+  },
   "district": {
    "ch01-fig04-bce3500": 1,
    "english-lake-district": 12,
@@ -6972,6 +7794,9 @@
   "dugout": {
    "dugout-canoe-bce9000": 4
   },
+  "durable": {
+   "assyrians": 1
+  },
   "dwellings": {
    "hunters-and-gatherers": 1
   },
@@ -6984,8 +7809,11 @@
    "plow-6000bp": 1
   },
   "earliest": {
+   "ch02-fig04-bce0560": 1,
    "coin-undated": 1,
+   "croesus": 1,
    "cuneiform": 1,
+   "lydia": 1,
    "olduvai-gorge": 1,
    "plow-6000bp": 1,
    "seal-undated": 1
@@ -7018,8 +7846,19 @@
   "economic": {
    "coin-undated": 1
   },
+  "effective": {
+   "assyrians": 1
+  },
+  "effectively": {
+   "iron": 1
+  },
   "efficiency": {
+   "bronze": 1,
    "plow-6000bp": 1
+  },
+  "egyptians": {
+   "battle-of-kadesh-bce1274": 1,
+   "hittites": 1
   },
   "el": {
    "lascaux": 1
@@ -7043,6 +7882,10 @@
   "ends": {
    "handaxe-bce1700000": 2
   },
+  "enemies": {
+   "bronze": 1,
+   "hittites": 1
+  },
   "enemy": {
    "chariot-undated": 1
   },
@@ -7054,34 +7897,45 @@
    "adze-bce7000": 1,
    "arnhem-land": 1,
    "arnhem-land-aboriginal-artists": 1,
+   "assyrians": 1,
    "aurignacian": 1,
+   "battle-of-kadesh-bce1274": 1,
+   "bronze": 1,
    "cave-painting-bce40000": 1,
    "ch01-fig01-undated": 1,
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 1,
+   "ch02-fig01-bce4500": 1,
+   "ch02-fig02-bce0400": 1,
+   "ch02-fig04-bce0560": 1,
    "chariot-undated": 1,
    "city-state": 1,
    "clay": 1,
    "coin-undated": 1,
+   "croesus": 1,
    "cuneiform": 1,
    "cylinder-seal-bce3400": 1,
+   "cyrus-the-great": 1,
    "daniel-wilson": 1,
    "dugout-canoe-bce9000": 1,
    "english-lake-district": 9,
    "greenstone": 2,
    "handaxe-bce1700000": 1,
+   "hittites": 1,
    "holmgaard-bow-bce9000": 1,
    "homo-habilis": 1,
    "homo-neanderthalensis": 1,
    "homo-sapiens": 1,
    "hunters-and-gatherers": 1,
+   "iron": 1,
    "jomon": 1,
    "langdale-pike-axe-factory": 2,
    "lascaux": 1,
    "leakey": 1,
    "levallois": 1,
+   "lydia": 1,
    "mesolithic": 1,
    "mesopotamia": 1,
    "mode-1-to-mode-5": 1,
@@ -7092,6 +7946,7 @@
    "oldowan": 1,
    "olduvai-gorge": 1,
    "paleolithic": 1,
+   "persians": 1,
    "plow-6000bp": 1,
    "pot-bce12000": 1,
    "potters-wheel-undated": 1,
@@ -7118,6 +7973,9 @@
   },
   "equipped": {
    "chariot-undated": 1
+  },
+  "equipping": {
+   "assyrians": 1
   },
   "erectus": {
    "homo-habilis": 1
@@ -7150,6 +8008,7 @@
   },
   "event": {
    "chariot-undated": 2,
+   "hittites": 3,
    "olduvai-gorge": 2
   },
   "evolved": {
@@ -7165,6 +8024,9 @@
   },
   "excavated": {
    "ch01-fig01-undated": 1
+  },
+  "excavation": {
+   "ch02-fig04-bce0560": 2
   },
   "exceptionally": {
    "arnhem-land": 1
@@ -7193,6 +8055,8 @@
    "english-lake-district": 1
   },
   "face": {
+   "ch02-fig04-bce0560": 2,
+   "croesus": 2,
    "seal-undated": 1
   },
   "faces": {
@@ -7230,6 +8094,9 @@
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 1,
    "ch01-fig05-bce5000": 1,
+   "ch02-fig01-bce4500": 1,
+   "ch02-fig02-bce0400": 1,
+   "ch02-fig04-bce0560": 1,
    "greenstone": 1,
    "langdale-pike-axe-factory": 2
   },
@@ -7240,11 +8107,14 @@
    "seal-undated": 1
   },
   "first": {
+   "battle-of-kadesh-bce1274": 1,
    "cave-painting-bce40000": 1,
    "chariot-undated": 1,
    "dugout-canoe-bce9000": 1,
+   "hittites": 2,
    "homo-habilis": 1,
    "homo-neanderthalensis": 1,
+   "iron": 1,
    "lascaux": 1,
    "leakey": 1,
    "mesopotamia": 1,
@@ -7365,6 +8235,12 @@
   "gathering": {
    "hunters-and-gatherers": 1
   },
+  "gave": {
+   "bronze": 1
+  },
+  "gift": {
+   "ch02-fig04-bce0560": 2
+  },
   "given": {
    "ch01-fig02-bce500000": 1,
    "langdale-pike-axe-factory": 1
@@ -7374,8 +8250,14 @@
    "ch01-fig03-bce37000": 1,
    "ch01-fig05-bce5000": 1
   },
+  "giving": {
+   "hittites": 1
+  },
   "go": {
    "plow-6000bp": 1
+  },
+  "gold": {
+   "ch02-fig04-bce0560": 1
   },
   "goods": {
    "coin-undated": 2
@@ -7391,7 +8273,12 @@
   "grass": {
    "sickle-18000bp": 1
   },
+  "great": {
+   "cyrus-the-great": 14,
+   "persians": 1
+  },
   "greatly": {
+   "bronze": 1,
    "plow-6000bp": 1
   },
   "greenstone": {
@@ -7418,6 +8305,8 @@
    "adze-bce7000": 1
   },
   "group": {
+   "battle-of-kadesh-bce1274": 3,
+   "cyrus-the-great": 3,
    "hunters-and-gatherers": 2
   },
   "groups": {
@@ -7431,10 +8320,14 @@
   },
   "had": {
    "clay": 1,
-   "hunters-and-gatherers": 1
+   "hunters-and-gatherers": 1,
+   "iron": 1
   },
   "haft": {
    "adze-bce7000": 1
+  },
+  "hammered": {
+   "iron": 1
   },
   "hammerstone": {
    "ch01-fig01-undated": 1,
@@ -7454,7 +8347,11 @@
   "hard": {
    "ch01-fig04-bce3500": 2,
    "cylinder-seal-bce3400": 1,
-   "english-lake-district": 1
+   "english-lake-district": 1,
+   "iron": 1
+  },
+  "hardening": {
+   "iron": 1
   },
   "harnessed": {
    "plow-6000bp": 1
@@ -7472,6 +8369,9 @@
   "head": {
    "adze-bce7000": 1
   },
+  "heated": {
+   "iron": 1
+  },
   "held": {
    "cave-painting-bce40000": 1,
    "cuneiform": 1,
@@ -7486,12 +8386,24 @@
   "hides": {
    "handaxe-bce1700000": 1
   },
+  "himself": {
+   "croesus": 1
+  },
+  "his": {
+   "croesus": 1
+  },
   "history": {
    "world-history-a-new-perspective": 14,
    "world-history-roberts": 14
   },
+  "hittite": {
+   "bronze": 1
+  },
   "hittites": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 2,
+   "chariot-undated": 1,
+   "hittites": 12,
+   "iron": 1
   },
   "hole": {
    "wheeled-vehicle-bce3500": 1
@@ -7572,6 +8484,9 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2,
    "seal-undated": 1
   },
   "imitated": {
@@ -7591,6 +8506,9 @@
   },
   "impressed": {
    "cylinder-seal-bce3400": 1
+  },
+  "included": {
+   "ch02-fig01-bce4500": 1
   },
   "including": {
    "greenstone": 1,
@@ -7621,7 +8539,11 @@
   "inhabitants": {
    "plow-6000bp": 1
   },
+  "inscription": {
+   "ch02-fig02-bce0400": 5
+  },
   "instance": {
+   "battle-of-kadesh-bce1274": 1,
    "seal-undated": 1
   },
   "instead": {
@@ -7642,6 +8564,7 @@
    "chariot-undated": 1,
    "handaxe-bce1700000": 1,
    "homo-sapiens": 1,
+   "iron": 1,
    "langdale-pike-axe-factory": 1,
    "paleolithic": 1,
    "seal-undated": 1,
@@ -7650,6 +8573,7 @@
    "three-age-system": 1
   },
   "introduced": {
+   "bronze": 1,
    "plow-6000bp": 1
   },
   "introducing": {
@@ -7676,6 +8600,10 @@
    "mesopotamia": 1
   },
   "iron": {
+   "assyrians": 1,
+   "bronze": 1,
+   "hittites": 1,
+   "iron": 15,
    "stone-age": 1,
    "thomsen": 1,
    "three-age-system": 1
@@ -7705,7 +8633,9 @@
    "thomsen": 16
   },
   "kadesh": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 12,
+   "chariot-undated": 1,
+   "hittites": 1
   },
   "kiln-fired": {
    "cuneiform": 1
@@ -7714,8 +8644,14 @@
    "greenstone": 1
   },
   "king": {
+   "ch02-fig04-bce0560": 1,
    "city-state": 1,
-   "coin-undated": 1
+   "coin-undated": 1,
+   "croesus": 1,
+   "lydia": 1
+  },
+  "king's": {
+   "persians": 1
   },
   "kunrure": {
    "ch01-fig01-undated": 8
@@ -7816,6 +8752,10 @@
   "line": {
    "clay": 1
   },
+  "lion": {
+   "ch02-fig04-bce0560": 1,
+   "croesus": 2
+  },
   "little": {
    "mesolithic": 1
   },
@@ -7844,10 +8784,17 @@
    "paleolithic": 2
   },
   "lydia": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 1,
+   "croesus": 1,
+   "lydia": 13
+  },
+  "lydian": {
+   "ch02-fig04-bce0560": 5
   },
   "lydians": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "lydia": 1
   },
   "made": {
    "aurignacian": 1,
@@ -7858,6 +8805,7 @@
    "coin-undated": 1,
    "dugout-canoe-bce9000": 1,
    "levallois": 1,
+   "lydia": 1,
    "seal-undated": 2,
    "thomsen": 1,
    "three-age-system": 1,
@@ -7874,7 +8822,9 @@
   },
   "make": {
    "english-lake-district": 1,
-   "homo-sapiens": 1
+   "hittites": 1,
+   "homo-sapiens": 1,
+   "iron": 1
   },
   "maker": {
    "ch01-fig05-bce5000": 1
@@ -7899,11 +8849,15 @@
    "jomon": 1
   },
   "material": {
+   "assyrians": 4,
+   "bronze": 3,
    "ch01-fig04-bce3500": 1,
    "ch01-fig05-bce5000": 2,
    "clay": 2,
    "english-lake-district": 3,
    "greenstone": 1,
+   "hittites": 3,
+   "iron": 2,
    "levallois": 2,
    "potters-wheel-undated": 1,
    "uruk": 1
@@ -7913,6 +8867,9 @@
   },
   "may": {
    "plow-6000bp": 2
+  },
+  "meaning": {
+   "ch02-fig04-bce0560": 1
   },
   "meat": {
    "handaxe-bce1700000": 1
@@ -7942,13 +8899,18 @@
    "three-age-system": 1
   },
   "mesopotamia": {
+   "assyrians": 1,
+   "ch02-fig02-bce0400": 1,
    "mesopotamia": 4,
+   "persians": 1,
    "sumer": 1,
    "ubaid": 1,
    "uruk": 1,
    "wheeled-vehicle-bce3500": 1
   },
   "metal": {
+   "bronze": 2,
+   "iron": 1,
    "mesopotamia": 1,
    "sickle-18000bp": 1
   },
@@ -7957,6 +8919,10 @@
   },
   "method": {
    "levallois": 2
+  },
+  "metropolitan": {
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
   },
   "microlithic": {
    "homo-sapiens": 1
@@ -7974,14 +8940,20 @@
    "ch01-fig03-bce37000": 1
   },
   "military": {
-   "chariot-undated": 1
+   "assyrians": 1,
+   "chariot-undated": 1,
+   "hittites": 1,
+   "iron": 1
   },
   "million": {
    "homo-habilis": 1,
    "paleolithic": 1
   },
   "minted": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 1,
+   "croesus": 1,
+   "lydia": 1
   },
   "mode": {
    "acheulean": 12,
@@ -8029,7 +9001,9 @@
   "most": {
    "arnhem-land": 1,
    "arnhem-land-aboriginal-artists": 1,
+   "assyrians": 1,
    "cuneiform": 1,
+   "iron": 1,
    "lascaux": 1
   },
   "mostly": {
@@ -8059,6 +9033,8 @@
   },
   "museum": {
    "ch01-fig05-bce5000": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2,
    "daniel-wilson": 1,
    "national-museum-of-denmark": 13
   },
@@ -8212,10 +9188,13 @@
   },
   "one": {
    "ch01-fig04-bce3500": 1,
+   "ch02-fig04-bce0560": 1,
    "coin-undated": 2,
+   "croesus": 1,
    "dugout-canoe-bce9000": 1,
    "english-lake-district": 1,
    "langdale-pike-axe-factory": 1,
+   "lydia": 1,
    "seal-undated": 1,
    "three-age-system": 1,
    "transformations-of-man": 1
@@ -8265,6 +9244,8 @@
    "handaxe-bce1700000": 1
   },
   "over": {
+   "bronze": 1,
+   "hittites": 1,
    "homo-neanderthalensis": 1,
    "homo-sapiens": 1,
    "levallois": 1,
@@ -8288,6 +9269,7 @@
   },
   "painted": {
    "cave-painting-bce40000": 1,
+   "ch02-fig01-bce4500": 1,
    "ubaid": 1
   },
   "painting": {
@@ -8341,12 +9323,19 @@
    "lascaux": 1
   },
   "people": {
+   "assyrians": 1,
+   "hittites": 1,
+   "persians": 1,
    "plow-6000bp": 1,
    "potters-wheel-undated": 1,
    "ubaid": 1
   },
+  "perhaps": {
+   "croesus": 1
+  },
   "period": {
    "ch01-fig05-bce5000": 1,
+   "ch02-fig01-bce4500": 1,
    "dugout-canoe-bce9000": 1,
    "jomon": 2,
    "mesolithic": 1,
@@ -8360,11 +9349,21 @@
    "thomsen": 1,
    "three-age-system": 1
   },
+  "persia": {
+   "persians": 1
+  },
+  "persians": {
+   "cyrus-the-great": 1,
+   "persians": 13
+  },
   "person": {
    "arnhem-land-aboriginal-artists": 2,
+   "ch02-fig04-bce0560": 2,
    "cylinder-seal-bce3400": 1,
    "homo-habilis": 2,
+   "lydia": 3,
    "olduvai-gorge": 2,
+   "persians": 3,
    "transformations-of-man": 1
   },
   "perspective": {
@@ -8401,6 +9400,7 @@
    "cave-painting-bce40000": 2,
    "ch01-fig04-bce3500": 2,
    "city-state": 2,
+   "croesus": 3,
    "english-lake-district": 2,
    "greenstone": 3,
    "langdale-pike-axe-factory": 2,
@@ -8413,6 +9413,9 @@
   "plough": {
    "plow-6000bp": 1,
    "ubaid": 1
+  },
+  "plough's": {
+   "bronze": 1
   },
   "plow": {
    "plow-6000bp": 4
@@ -8440,7 +9443,12 @@
   "portable": {
    "ch01-fig04-bce3500": 2
   },
+  "portrait": {
+   "persians": 1
+  },
   "possibly": {
+   "hittites": 1,
+   "iron": 1,
    "ubaid": 1
   },
   "pot": {
@@ -8457,6 +9465,7 @@
    "ubaid": 1
   },
   "pottery": {
+   "ch02-fig01-bce4500": 1,
    "clay": 1,
    "jomon": 1,
    "mesolithic": 1,
@@ -8568,6 +9577,12 @@
   "pulled": {
    "plow-6000bp": 1
   },
+  "purchase": {
+   "ch02-fig02-bce0400": 2
+  },
+  "purposes": {
+   "iron": 1
+  },
   "quarried": {
    "ch01-fig04-bce3500": 1
   },
@@ -8575,6 +9590,7 @@
    "handaxe-bce1700000": 1
   },
   "raised": {
+   "bronze": 1,
    "plow-6000bp": 1
   },
   "range": {
@@ -8625,8 +9641,11 @@
   },
   "region": {
    "arnhem-land": 1,
+   "ch02-fig01-bce4500": 1,
    "english-lake-district": 1,
+   "lydia": 1,
    "mesopotamia": 1,
+   "persians": 1,
    "plow-6000bp": 1
   },
   "region's": {
@@ -8636,6 +9655,10 @@
    "ch01-fig04-bce3500": 1,
    "thomsen": 1,
    "three-age-system": 1
+  },
+  "reign": {
+   "croesus": 1,
+   "persians": 1
   },
   "related": {
    "oldowan": 1
@@ -8653,10 +9676,14 @@
    "cuneiform": 1
   },
   "remains": {
+   "ch02-fig04-bce0560": 1,
    "uruk": 1
   },
   "represented": {
    "aurignacian": 1
+  },
+  "representing": {
+   "croesus": 1
   },
   "researchers": {
    "handaxe-bce1700000": 1
@@ -8716,6 +9743,9 @@
    "lascaux": 1,
    "uruk": 1
   },
+  "ruler": {
+   "cyrus-the-great": 1
+  },
   "rulers": {
    "seal-undated": 1
   },
@@ -8746,10 +9776,14 @@
    "homo-neanderthalensis": 2,
    "homo-sapiens": 12
   },
+  "sardis": {
+   "ch02-fig04-bce0560": 2
+  },
   "sawing": {
    "sickle-18000bp": 1
   },
   "says": {
+   "ch02-fig01-bce4500": 1,
    "mesolithic": 1
   },
   "scarce": {
@@ -8833,6 +9867,7 @@
   },
   "settled": {
    "adze-bce7000": 1,
+   "hittites": 1,
    "hunters-and-gatherers": 2,
    "neolithic": 1,
    "ubaid": 1
@@ -8848,6 +9883,7 @@
   },
   "shape": {
    "coin-undated": 1,
+   "iron": 1,
    "potters-wheel-undated": 1
   },
   "shaped": {
@@ -8863,6 +9899,10 @@
    "levallois": 1,
    "mousterian": 1
   },
+  "shields": {
+   "bronze": 1,
+   "hittites": 1
+  },
   "ship": {
    "dugout-canoe-bce9000": 1
   },
@@ -8871,7 +9911,10 @@
    "ch01-fig02-bce500000": 1,
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 1,
-   "ch01-fig05-bce5000": 1
+   "ch01-fig05-bce5000": 1,
+   "ch02-fig01-bce4500": 1,
+   "ch02-fig02-bce0400": 1,
+   "ch02-fig04-bce0560": 1
   },
   "sickle": {
    "sickle-18000bp": 4
@@ -8931,7 +9974,17 @@
    "hunters-and-gatherers": 2
   },
   "society": {
+   "ch02-fig04-bce0560": 2,
    "ubaid": 1
+  },
+  "soften": {
+   "iron": 1
+  },
+  "softer": {
+   "bronze": 1
+  },
+  "soldiers": {
+   "assyrians": 1
   },
   "some": {
    "cave-painting-bce40000": 1,
@@ -8944,13 +9997,19 @@
    "handaxe-bce1700000": 1
   },
   "source": {
+   "assyrians": 1,
+   "bronze": 1,
    "ch01-fig02-bce500000": 1,
+   "ch02-fig01-bce4500": 1,
    "dugout-canoe-bce9000": 1,
    "holmgaard-bow-bce9000": 1,
    "plow-6000bp": 1,
    "sumer": 1,
    "tassili-rock-art-bce2500": 1,
    "ubaid": 1
+  },
+  "source's": {
+   "battle-of-kadesh-bce1274": 1
   },
   "southeast": {
    "adze-bce7000": 1
@@ -9013,7 +10072,11 @@
    "seal-undated": 1
   },
   "standard-weight": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "lydia": 1
+  },
+  "start": {
+   "persians": 1
   },
   "stave": {
    "holmgaard-bow-bce9000": 2
@@ -9098,10 +10161,12 @@
    "homo-neanderthalensis": 1
   },
   "successful": {
+   "battle-of-kadesh-bce1274": 1,
    "clay": 1
   },
   "successfully": {
-   "chariot-undated": 1
+   "chariot-undated": 1,
+   "hittites": 1
   },
   "successive": {
    "mode-1-to-mode-5": 1
@@ -9116,6 +10181,7 @@
    "ubaid": 1
   },
   "sumerian": {
+   "ch02-fig02-bce0400": 4,
    "city-state": 2,
    "coin-undated": 2,
    "cylinder-seal-bce3400": 1,
@@ -9123,7 +10189,11 @@
    "sumer": 4,
    "uruk": 2
   },
+  "sumerian-akkadian": {
+   "ch02-fig02-bce0400": 4
+  },
   "sumerians": {
+   "bronze": 1,
    "chariot-undated": 1,
    "cuneiform": 1,
    "plow-6000bp": 1,
@@ -9131,6 +10201,10 @@
   },
   "sun-dried": {
    "cuneiform": 1
+  },
+  "superiority": {
+   "bronze": 1,
+   "hittites": 1
   },
   "supplied": {
    "english-lake-district": 1,
@@ -9153,6 +10227,7 @@
    "handaxe-bce1700000": 1
   },
   "syria": {
+   "ch02-fig01-bce4500": 1,
    "mesopotamia": 1
   },
   "system": {
@@ -9206,6 +10281,9 @@
   "technologies": {
    "mode-1-to-mode-5": 1
   },
+  "tell": {
+   "ch02-fig01-bce4500": 4
+  },
   "temple": {
    "city-state": 1,
    "cylinder-seal-bce3400": 1,
@@ -9218,6 +10296,8 @@
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
    "city-state": 2,
    "cuneiform": 1,
    "homo-habilis": 2,
@@ -9240,8 +10320,11 @@
    "ch01-fig03-bce37000": 1
   },
   "their": {
+   "assyrians": 1,
+   "bronze": 1,
    "cave-painting-bce40000": 1,
    "chariot-undated": 1,
+   "hittites": 1,
    "seal-undated": 1,
    "sumer": 1
   },
@@ -9258,6 +10341,7 @@
    "city-state": 1
   },
   "they": {
+   "hittites": 1,
    "seal-undated": 1,
    "tassili-rock-art-bce2500": 1,
    "ubaid": 1
@@ -9296,6 +10380,10 @@
    "daniel-wilson": 1,
    "national-museum-of-denmark": 1,
    "three-age-system": 12
+  },
+  "through": {
+   "cyrus-the-great": 1,
+   "persians": 1
   },
   "tigris": {
    "mesopotamia": 1
@@ -9412,16 +10500,25 @@
    "adze-bce7000": 1
   },
   "ubaid": {
+   "ch02-fig01-bce4500": 6,
    "plow-6000bp": 1,
    "potters-wheel-undated": 2,
    "ubaid": 15,
    "uruk": 1
   },
+  "ultimately": {
+   "persians": 1
+  },
+  "unclear": {
+   "ch02-fig04-bce0560": 1
+  },
   "undecorated": {
    "uruk": 1
   },
   "under": {
+   "ch02-fig04-bce0560": 1,
    "coin-undated": 1,
+   "lydia": 1,
    "mesopotamia": 1,
    "potters-wheel-undated": 1
   },
@@ -9455,9 +10552,11 @@
    "uruk": 15
   },
   "use": {
+   "battle-of-kadesh-bce1274": 1,
    "chariot-undated": 1,
    "clay": 2,
    "handaxe-bce1700000": 1,
+   "hittites": 1,
    "pot-bce12000": 1,
    "stone-age": 1,
    "three-age-system": 1,
@@ -9467,17 +10566,21 @@
    "adze-bce7000": 2,
    "ch01-fig05-bce5000": 1,
    "cuneiform": 1,
+   "iron": 1,
    "potters-wheel-undated": 2,
    "seal-undated": 2,
    "sickle-18000bp": 1
   },
   "users": {
+   "assyrians": 1,
    "ubaid": 1
   },
   "uses": {
    "hunters-and-gatherers": 1
   },
   "using": {
+   "bronze": 1,
+   "hittites": 1,
    "potters-wheel-undated": 1,
    "uruk": 1
   },
@@ -9492,6 +10595,9 @@
   },
   "value": {
    "coin-undated": 2
+  },
+  "varying": {
+   "ch02-fig01-bce4500": 1
   },
   "vehicle": {
    "chariot-undated": 1,
@@ -9521,11 +10627,19 @@
   "visual": {
    "seal-undated": 1
   },
+  "waged": {
+   "cyrus-the-great": 1,
+   "persians": 1
+  },
   "walls": {
    "cave-painting-bce40000": 1
   },
   "war": {
-   "chariot-undated": 2
+   "battle-of-kadesh-bce1274": 1,
+   "chariot-undated": 2,
+   "cyrus-the-great": 1,
+   "hittites": 1,
+   "persians": 1
   },
   "ward": {
    "chariot-undated": 1
@@ -9544,6 +10658,12 @@
   "wealth": {
    "coin-undated": 1
   },
+  "weapons": {
+   "assyrians": 1,
+   "bronze": 2,
+   "hittites": 2,
+   "iron": 1
+  },
   "weaving": {
    "ubaid": 1
   },
@@ -9557,7 +10677,8 @@
    "city-state": 1
   },
   "western": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "lydia": 1
   },
   "wet": {
    "cuneiform": 1,
@@ -9598,9 +10719,11 @@
    "transformations-of-man": 1
   },
   "who": {
+   "cyrus-the-great": 1,
    "daniel-wilson": 1,
    "leakey": 1,
    "mumford": 1,
+   "persians": 1,
    "potters-wheel-undated": 1,
    "thomsen": 1
   },
@@ -9608,12 +10731,14 @@
    "cylinder-seal-bce3400": 1
   },
   "whole": {
-   "ch01-fig02-bce500000": 1
+   "ch01-fig02-bce500000": 1,
+   "persians": 1
   },
   "whom": {
    "arnhem-land-aboriginal-artists": 1
   },
   "whose": {
+   "ch02-fig04-bce0560": 1,
    "jomon": 1,
    "plow-6000bp": 1,
    "uruk": 1,
@@ -9623,6 +10748,7 @@
    "ubaid": 1
   },
   "widely": {
+   "ch02-fig01-bce4500": 1,
    "jomon": 1
   },
   "wider": {
@@ -9657,16 +10783,23 @@
   "work": {
    "acheulean": 2,
    "arnhem-land": 2,
+   "assyrians": 3,
    "aurignacian": 2,
+   "battle-of-kadesh-bce1274": 3,
    "ch01-fig04-bce3500": 2,
+   "ch02-fig04-bce0560": 3,
    "clay": 5,
+   "croesus": 3,
    "cuneiform": 2,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
+   "iron": 1,
    "jomon": 2,
    "langdale-pike-axe-factory": 2,
    "lascaux": 3,
+   "lydia": 2,
    "oldowan": 2,
+   "persians": 2,
    "sumer": 2,
    "ubaid": 2
   },
@@ -9674,6 +10807,7 @@
    "acheulean": 1,
    "aurignacian": 1,
    "handaxe-bce1700000": 1,
+   "iron": 1,
    "langdale-pike-axe-factory": 1
   },
   "working": {
@@ -9733,14 +10867,19 @@
    "aurignacian": 2,
    "oldowan": 2
   },
+  "一世": {
+   "persians": 3
+  },
   "一两": {
    "mesolithic": 2
   },
   "一书": {
+   "ch02-fig02-bce0400": 1,
    "cuneiform": 1,
    "mumford": 1
   },
   "一事": {
+   "battle-of-kadesh-bce1274": 3,
    "chariot-undated": 1,
    "olduvai-gorge": 2
   },
@@ -9754,6 +10893,8 @@
    "ch01-fig03-bce37000": 4,
    "ch01-fig04-bce3500": 6,
    "ch01-fig05-bce5000": 4,
+   "ch02-fig01-bce4500": 4,
+   "ch02-fig02-bce0400": 3,
    "dugout-canoe-bce9000": 3,
    "handaxe-bce1700000": 3,
    "holmgaard-bow-bce9000": 3,
@@ -9813,7 +10954,9 @@
    "arnhem-land-aboriginal-artists": 3
   },
   "一型": {
-   "cave-painting-bce40000": 3
+   "cave-painting-bce40000": 3,
+   "ch02-fig01-bce4500": 1,
+   "ch02-fig04-bce0560": 1
   },
   "一城": {
    "mesopotamia": 1
@@ -9829,6 +10972,10 @@
    "mumford": 4,
    "olduvai-gorge": 1,
    "transformations-of-man": 3
+  },
+  "一头": {
+   "ch02-fig04-bce0560": 6,
+   "croesus": 2
   },
   "一套": {
    "thomsen": 3
@@ -9880,13 +11027,18 @@
    "world-history-roberts": 1
   },
   "一材": {
+   "bronze": 3,
    "ch01-fig05-bce5000": 2,
    "clay": 1,
    "english-lake-district": 2,
+   "iron": 3,
    "jomon": 2
   },
   "一条": {
    "greenstone": 2
+  },
+  "一枚": {
+   "ch02-fig04-bce0560": 3
   },
   "一样": {
    "levallois": 1,
@@ -9925,11 +11077,17 @@
   "一种复杂工序": {
    "levallois": 1
   },
+  "一种硬金属": {
+   "iron": 1
+  },
   "一种系统的方法": {
    "mousterian": 2
   },
   "一种译法": {
    "oldowan": 2
+  },
+  "一种金属": {
+   "bronze": 1
   },
   "一空": {
    "lascaux": 3
@@ -9945,6 +11103,7 @@
    "neolithic": 2
   },
   "一群": {
+   "cyrus-the-great": 1,
    "sumer": 2,
    "ubaid": 1
   },
@@ -9988,7 +11147,9 @@
    "mesopotamia": 3
   },
   "一铸": {
-   "coin-undated": 3
+   "coin-undated": 3,
+   "croesus": 1,
+   "lydia": 1
   },
   "一面": {
    "seal-undated": 3
@@ -10105,8 +11266,12 @@
   "三者以原料划分": {
    "stone-age": 2
   },
+  "上便": {
+   "persians": 1
+  },
   "上刻": {
-   "cuneiform": 3
+   "cuneiform": 3,
+   "persians": 2
   },
   "上千": {
    "arnhem-land": 3,
@@ -10310,10 +11475,12 @@
    "greenstone": 2
   },
   "不并": {
+   "bronze": 2,
    "daniel-wilson": 2,
    "mesopotamia": 2
   },
   "不并入本卡": {
+   "bronze": 2,
    "mesopotamia": 2
   },
   "不建": {
@@ -10321,6 +11488,7 @@
    "city-state": 4,
    "cuneiform": 2,
    "daniel-wilson": 2,
+   "iron": 3,
    "levallois": 2
   },
   "不建卡": {
@@ -10390,6 +11558,10 @@
   "不是任何一件手斧": {
    "handaxe-bce1700000": 3
   },
+  "不是克利萨斯王": {
+   "ch02-fig04-bce0560": 2,
+   "lydia": 2
+  },
   "不是其中任一文明": {
    "mesopotamia": 1
   },
@@ -10409,13 +11581,26 @@
    "aurignacian": 2
   },
   "不是卡迭石之战": {
-   "chariot-undated": 2
+   "chariot-undated": 2,
+   "hittites": 3
   },
   "不是印章": {
    "cylinder-seal-bce3400": 3
   },
   "不是双轮战车": {
    "wheeled-vehicle-bce3500": 3
+  },
+  "不是吕底亚": {
+   "croesus": 2
+  },
+  "不是吕底亚人": {
+   "lydia": 3
+  },
+  "不是吕底亚地区": {
+   "croesus": 1
+  },
+  "不是吕底亚金币": {
+   "croesus": 3
   },
   "不是器物": {
    "clay": 2
@@ -10440,11 +11625,28 @@
   "不是奥贝德人群体": {
    "ubaid": 2
   },
+  "不是奥贝德文明": {
+   "ch02-fig01-bce4500": 3
+  },
+  "不是居鲁士大帝": {
+   "persians": 3
+  },
   "不是已证结论": {
    "ch01-fig02-bce500000": 2
   },
+  "不是巴比伦": {
+   "cyrus-the-great": 2,
+   "persians": 1
+  },
   "不是彩陶": {
    "ubaid": 2
+  },
+  "不是彩陶型制": {
+   "ch02-fig01-bce4500": 2
+  },
+  "不是战车": {
+   "assyrians": 2,
+   "battle-of-kadesh-bce1274": 3
   },
   "不是所在的区域": {
    "langdale-pike-axe-factory": 2
@@ -10488,6 +11690,9 @@
   "不是楔形文字": {
    "sumer": 2
   },
+  "不是波斯人群体": {
+   "cyrus-the-great": 2
+  },
   "不是洞内壁画": {
    "lascaux": 3
   },
@@ -10496,6 +11701,16 @@
   },
   "不是石器类型": {
    "levallois": 2
+  },
+  "不是硬币": {
+   "lydia": 2,
+   "persians": 2
+  },
+  "不是硬币型制": {
+   "ch02-fig04-bce0560": 2
+  },
+  "不是硬币这一型制": {
+   "ch02-fig04-bce0560": 1
   },
   "不是绳文文化": {
    "ch01-fig05-bce5000": 3
@@ -10515,14 +11730,36 @@
   "不是译名": {
    "mousterian": 2
   },
+  "不是赫梯人": {
+   "battle-of-kadesh-bce1274": 3
+  },
   "不是轮车": {
    "chariot-undated": 3
   },
   "不是遗址": {
    "oldowan": 2
   },
+  "不是铁": {
+   "assyrians": 3,
+   "bronze": 3
+  },
+  "不是铁制武器": {
+   "iron": 1
+  },
+  "不是铁匠": {
+   "iron": 3
+  },
+  "不是铁或铜": {
+   "hittites": 2
+  },
+  "不是铜": {
+   "bronze": 1
+  },
   "不是陶罐这一器物": {
    "clay": 1
+  },
+  "不是青铜": {
+   "iron": 2
   },
   "不是馆舍建筑": {
    "national-museum-of-denmark": 2
@@ -10578,8 +11815,11 @@
    "greenstone": 2
   },
   "不达": {
+   "assyrians": 1,
+   "ch02-fig02-bce0400": 3,
    "city-state": 3,
    "mesopotamia": 12,
+   "persians": 1,
    "sumer": 14,
    "ubaid": 7,
    "uruk": 5,
@@ -10905,6 +12145,9 @@
   "与狩": {
    "cave-painting-bce40000": 3
   },
+  "与狮": {
+   "croesus": 2
+  },
   "与玄": {
    "greenstone": 2
   },
@@ -11037,6 +12280,7 @@
    "stone-age": 2
   },
   "与阿": {
+   "ch02-fig02-bce0400": 8,
    "lascaux": 4,
    "mode-1-to-mode-5": 5,
    "mousterian": 2,
@@ -11105,10 +12349,12 @@
    "acheulean": 2,
    "ch01-fig01-undated": 4,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig02-bce0400": 9,
    "clay": 2,
    "coin-undated": 3,
    "daniel-wilson": 2,
    "leakey": 10,
+   "lydia": 4,
    "national-museum-of-denmark": 2,
    "olduvai-gorge": 6,
    "pot-bce12000": 3,
@@ -11126,6 +12372,12 @@
   "世纪初系统总结": {
    "stone-age": 1,
    "three-age-system": 1
+  },
+  "世纪至公元前": {
+   "ch02-fig02-bce0400": 3
+  },
+  "世统": {
+   "persians": 3
   },
   "业与": {
    "cuneiform": 1,
@@ -11193,6 +12445,9 @@
   "两处": {
    "daniel-wilson": 2,
    "hunters-and-gatherers": 5
+  },
+  "两头": {
+   "ch02-fig04-bce0560": 1
   },
   "两套": {
    "cuneiform": 2
@@ -11301,7 +12556,13 @@
    "oldowan": 2
   },
   "个在": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 1,
+   "chariot-undated": 1,
+   "hittites": 3
+  },
+  "个地": {
+   "ch02-fig01-bce4500": 1,
+   "persians": 2
   },
   "个城": {
    "city-state": 6,
@@ -11334,6 +12595,10 @@
   "个犁": {
    "plow-6000bp": 3
   },
+  "个用": {
+   "hittites": 3,
+   "iron": 3
+  },
   "个由": {
    "plow-6000bp": 3
   },
@@ -11347,6 +12612,9 @@
   },
   "个编": {
    "mode-1-to-mode-5": 3
+  },
+  "个美": {
+   "persians": 1
   },
   "个艺": {
    "arnhem-land-aboriginal-artists": 3
@@ -11416,7 +12684,9 @@
    "three-age-system": 2
   },
   "中成": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 1,
+   "chariot-undated": 1,
+   "hittites": 3
   },
   "中找": {
    "ch01-fig01-undated": 2
@@ -11429,34 +12699,45 @@
    "adze-bce7000": 2,
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 2,
+   "assyrians": 2,
    "aurignacian": 4,
+   "battle-of-kadesh-bce1274": 2,
+   "bronze": 2,
    "cave-painting-bce40000": 2,
    "ch01-fig01-undated": 2,
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2,
    "chariot-undated": 2,
    "city-state": 2,
    "clay": 2,
    "coin-undated": 2,
+   "croesus": 2,
    "cuneiform": 2,
    "cylinder-seal-bce3400": 2,
+   "cyrus-the-great": 2,
    "daniel-wilson": 2,
    "dugout-canoe-bce9000": 2,
    "english-lake-district": 2,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
+   "hittites": 2,
    "holmgaard-bow-bce9000": 2,
    "homo-habilis": 2,
    "homo-neanderthalensis": 2,
    "homo-sapiens": 2,
    "hunters-and-gatherers": 4,
+   "iron": 2,
    "jomon": 2,
    "langdale-pike-axe-factory": 2,
    "lascaux": 2,
    "leakey": 2,
    "levallois": 2,
+   "lydia": 2,
    "mesolithic": 4,
    "mesopotamia": 2,
    "mode-1-to-mode-5": 2,
@@ -11467,6 +12748,7 @@
    "oldowan": 2,
    "olduvai-gorge": 2,
    "paleolithic": 4,
+   "persians": 2,
    "plow-6000bp": 2,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
@@ -11553,6 +12835,7 @@
    "mesolithic": 1
   },
   "中部": {
+   "hittites": 1,
    "wheeled-vehicle-bce3500": 1
   },
   "中间": {
@@ -11625,6 +12908,9 @@
   "为到": {
    "tassili-rock-art-bce2500": 1
   },
+  "为加": {
+   "iron": 1
+  },
   "为北": {
    "tassili-rock-art-bce2500": 2
   },
@@ -11658,7 +12944,11 @@
    "cave-painting-bce40000": 2
   },
   "为士": {
+   "assyrians": 3,
    "chariot-undated": 3
+  },
+  "为士兵装备武器": {
+   "assyrians": 2
   },
   "为复": {
    "adze-bce7000": 4,
@@ -11829,6 +13119,9 @@
    "jomon": 1,
    "pot-bce12000": 1
   },
+  "为美": {
+   "ch02-fig02-bce0400": 1
+  },
   "为群": {
    "sumer": 2
   },
@@ -11932,12 +13225,18 @@
   "举出": {
    "greenstone": 2
   },
+  "久材": {
+   "assyrians": 3
+  },
   "义为": {
    "mumford": 5,
    "transformations-of-man": 3
   },
   "义写": {
    "jomon": 2
+  },
+  "义尚": {
+   "ch02-fig04-bce0560": 1
   },
   "义编": {
    "mousterian": 2
@@ -11954,11 +13253,14 @@
    "ch01-fig02-bce500000": 2,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig04-bce0560": 1,
    "clay": 2,
    "coin-undated": 4,
+   "croesus": 3,
    "english-lake-district": 5,
    "jomon": 5,
    "lascaux": 3,
+   "lydia": 3,
    "oldowan": 2,
    "pot-bce12000": 2,
    "stone-age": 2
@@ -11966,11 +13268,16 @@
   "之二": {
    "cuneiform": 3
   },
+  "之对": {
+   "bronze": 2
+  },
   "之得": {
    "olduvai-gorge": 1
   },
   "之战": {
-   "chariot-undated": 6
+   "battle-of-kadesh-bce1274": 13,
+   "chariot-undated": 6,
+   "hittites": 6
   },
   "之用": {
    "handaxe-bce1700000": 2
@@ -12020,6 +13327,10 @@
   "也不是使用者": {
    "levallois": 2
   },
+  "也不是克利萨斯王": {
+   "ch02-fig04-bce0560": 1,
+   "lydia": 1
+  },
   "也不是其产品": {
    "langdale-pike-axe-factory": 2
   },
@@ -12041,8 +13352,14 @@
   "也不是图": {
    "adze-bce7000": 1
   },
+  "也不是巴比伦": {
+   "cyrus-the-great": 1
+  },
   "也不是彩陶": {
    "ubaid": 1
+  },
+  "也不是战车": {
+   "assyrians": 1
   },
   "也不是扁斧": {
    "ch01-fig04-bce3500": 2
@@ -12064,6 +13381,9 @@
   },
   "也不是轮子本身": {
    "wheeled-vehicle-bce3500": 1
+  },
+  "也不是铁": {
+   "hittites": 1
   },
   "也不是陶罐型制": {
    "ch01-fig05-bce5000": 1
@@ -12127,6 +13447,7 @@
    "cuneiform": 1
   },
   "书写": {
+   "ch02-fig02-bce0400": 3,
    "cuneiform": 5,
    "mode-1-to-mode-5": 2
   },
@@ -12174,6 +13495,9 @@
   "了工": {
    "plow-6000bp": 1
   },
+  "了巴": {
+   "persians": 1
+  },
   "了彩": {
    "ubaid": 1
   },
@@ -12187,6 +13511,7 @@
    "chariot-undated": 1
   },
   "了犁": {
+   "bronze": 1,
    "ubaid": 2
   },
   "了畜": {
@@ -12205,7 +13530,9 @@
    "holmgaard-bow-bce9000": 4
   },
   "争中": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 1,
+   "chariot-undated": 1,
+   "hittites": 3
   },
   "争的": {
    "cylinder-seal-bce3400": 3
@@ -12221,9 +13548,14 @@
    "three-age-system": 2
   },
   "事件": {
+   "battle-of-kadesh-bce1274": 3,
    "cave-painting-bce40000": 2,
    "chariot-undated": 1,
    "olduvai-gorge": 2
+  },
+  "事优": {
+   "bronze": 1,
+   "hittites": 1
   },
   "事作": {
    "chariot-undated": 2
@@ -12241,6 +13573,10 @@
   "事物": {
    "ch01-fig02-bce500000": 2
   },
+  "事用": {
+   "assyrians": 3,
+   "iron": 1
+  },
   "事的": {
    "chariot-undated": 1,
    "world-history-a-new-perspective": 3,
@@ -12248,6 +13584,9 @@
   },
   "事范": {
    "world-history-roberts": 1
+  },
+  "二世": {
+   "cyrus-the-great": 6
   },
   "二段": {
    "mesolithic": 2
@@ -12282,16 +13621,20 @@
    "chariot-undated": 1
   },
   "于公": {
-   "coin-undated": 3
+   "coin-undated": 3,
+   "lydia": 1
   },
   "于其": {
-   "aurignacian": 2
+   "aurignacian": 2,
+   "croesus": 1
   },
   "于写": {
    "cave-painting-bce40000": 5
   },
   "于军": {
-   "chariot-undated": 1
+   "assyrians": 3,
+   "chariot-undated": 1,
+   "iron": 3
   },
   "于农": {
    "sickle-18000bp": 4
@@ -12319,6 +13662,9 @@
    "ch01-fig01-undated": 2,
    "sickle-18000bp": 1
   },
+  "于吕": {
+   "ch02-fig04-bce0560": 1
+  },
   "于商": {
    "cuneiform": 3
   },
@@ -12336,6 +13682,9 @@
   },
   "于学": {
    "cuneiform": 1
+  },
+  "于安": {
+   "lydia": 2
   },
   "于峡": {
    "leakey": 2
@@ -12449,6 +13798,9 @@
   "于贮": {
    "ch01-fig05-bce5000": 2
   },
+  "于进": {
+   "battle-of-kadesh-bce1274": 3
+  },
   "于阿": {
    "ch01-fig01-undated": 2,
    "ch01-fig02-bce500000": 2
@@ -12475,7 +13827,8 @@
    "oldowan": 2
   },
   "亚人": {
-   "coin-undated": 3
+   "coin-undated": 3,
+   "lydia": 6
   },
   "亚出": {
    "ubaid": 1
@@ -12493,7 +13846,15 @@
    "mesopotamia": 3
   },
   "亚国": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 1,
+   "croesus": 4,
+   "lydia": 3
+  },
+  "亚地": {
+   "croesus": 1,
+   "lydia": 1,
+   "persians": 1
   },
   "亚境": {
    "olduvai-gorge": 1
@@ -12509,9 +13870,15 @@
    "acheulean": 4,
    "handaxe-bce1700000": 2
   },
+  "亚王": {
+   "lydia": 6
+  },
   "亚的": {
+   "assyrians": 1,
    "ch01-fig01-undated": 3,
    "ch01-fig03-bce37000": 2,
+   "ch02-fig02-bce0400": 1,
+   "hittites": 2,
    "homo-habilis": 2,
    "leakey": 3,
    "oldowan": 3,
@@ -12529,16 +13896,24 @@
    "homo-sapiens": 2
   },
   "亚西": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "lydia": 6
   },
   "亚这": {
    "sumer": 3
   },
   "亚述": {
-   "chariot-undated": 3
+   "assyrians": 19,
+   "chariot-undated": 3,
+   "iron": 3
+  },
+  "亚述人": {
+   "assyrians": 10
   },
   "亚金": {
-   "coin-undated": 3
+   "ch02-fig04-bce0560": 12,
+   "coin-undated": 3,
+   "croesus": 3
   },
   "些分": {
    "paleolithic": 2
@@ -12698,7 +14073,8 @@
   "人制": {
    "aurignacian": 5,
    "ch01-fig03-bce37000": 2,
-   "coin-undated": 3
+   "coin-undated": 3,
+   "lydia": 3
   },
   "人刻": {
    "cuneiform": 2
@@ -12715,11 +14091,15 @@
    "levallois": 2
   },
   "人可": {
+   "iron": 3,
    "potters-wheel-undated": 3
   },
   "人在": {
    "chariot-undated": 2,
    "thomsen": 2
+  },
+  "人对": {
+   "battle-of-kadesh-bce1274": 3
   },
   "人工": {
    "clay": 2,
@@ -12729,7 +14109,12 @@
    "ubaid": 1
   },
   "人引": {
+   "bronze": 3,
    "plow-6000bp": 5
+  },
+  "人征": {
+   "cyrus-the-great": 3,
+   "persians": 1
   },
   "人成": {
    "leakey": 2
@@ -12748,11 +14133,17 @@
   "人数": {
    "arnhem-land-aboriginal-artists": 2
   },
+  "人族": {
+   "assyrians": 3,
+   "hittites": 3,
+   "persians": 3
+  },
   "人是": {
    "chariot-undated": 1
   },
   "人最": {
-   "cuneiform": 3
+   "cuneiform": 3,
+   "iron": 3
   },
   "人有": {
    "levallois": 2,
@@ -12761,7 +14152,12 @@
   "人消": {
    "homo-sapiens": 2
   },
+  "人用": {
+   "bronze": 1
+  },
   "人的": {
+   "battle-of-kadesh-bce1274": 1,
+   "hittites": 1,
    "homo-neanderthalensis": 4
   },
   "人相": {
@@ -12800,11 +14196,16 @@
    "transformations-of-man": 14
   },
   "人群": {
+   "cyrus-the-great": 2,
    "ubaid": 2
   },
   "人这": {
+   "cyrus-the-great": 1,
    "sumer": 2,
    "ubaid": 1
+  },
+  "人部": {
+   "battle-of-kadesh-bce1274": 1
   },
   "人释": {
    "potters-wheel-undated": 1
@@ -12929,6 +14330,9 @@
    "mumford": 2,
    "thomsen": 2
   },
+  "他自": {
+   "croesus": 2
+  },
   "他著": {
    "transformations-of-man": 2
   },
@@ -13035,6 +14439,9 @@
   "代感": {
    "mode-1-to-mode-5": 5
   },
+  "代成": {
+   "iron": 1
+  },
   "代早": {
    "homo-habilis": 3,
    "paleolithic": 2
@@ -13101,6 +14508,7 @@
    "aurignacian": 3,
    "ch01-fig02-bce500000": 1,
    "ch01-fig03-bce37000": 4,
+   "croesus": 3,
    "handaxe-bce1700000": 2,
    "jomon": 2,
    "lascaux": 2,
@@ -13368,6 +14776,9 @@
    "cylinder-seal-bce3400": 1,
    "dugout-canoe-bce9000": 2
   },
+  "件双": {
+   "ch02-fig02-bce0400": 1
+  },
   "件另": {
    "acheulean": 2,
    "handaxe-bce1700000": 3
@@ -13383,7 +14794,8 @@
   },
   "件奥": {
    "ch01-fig01-undated": 1,
-   "ch01-fig03-bce37000": 1
+   "ch01-fig03-bce37000": 1,
+   "ch02-fig01-bce4500": 4
   },
   "件实": {
    "ch01-fig04-bce3500": 2
@@ -13420,7 +14832,13 @@
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
+  },
+  "件铭": {
+   "ch02-fig02-bce0400": 2
   },
   "件长": {
    "ch01-fig03-bce37000": 3
@@ -13479,8 +14897,14 @@
    "national-museum-of-denmark": 3,
    "three-age-system": 2
   },
+  "伊始": {
+   "persians": 3
+  },
   "伊拉": {
    "mesopotamia": 3
+  },
+  "伊斯": {
+   "croesus": 6
   },
   "伐取": {
    "ch01-fig02-bce500000": 2,
@@ -13505,6 +14929,10 @@
   },
   "优劣": {
    "oldowan": 2
+  },
+  "优越": {
+   "bronze": 1,
+   "hittites": 1
   },
   "会不": {
    "paleolithic": 2
@@ -13572,6 +15000,9 @@
   "传记": {
    "thomsen": 2
   },
+  "伦的": {
+   "cyrus-the-great": 1
+  },
   "伯茨": {
    "world-history-a-new-perspective": 3,
    "world-history-roberts": 2
@@ -13631,6 +15062,7 @@
    "arnhem-land": 2,
    "langdale-pike-axe-factory": 2,
    "lascaux": 2,
+   "lydia": 2,
    "mesopotamia": 3,
    "olduvai-gorge": 2
   },
@@ -13845,6 +15277,9 @@
   "作别": {
    "homo-sapiens": 2
   },
+  "作另": {
+   "bronze": 1
+  },
   "作合": {
    "transformations-of-man": 2
   },
@@ -13887,6 +15322,7 @@
    "chariot-undated": 3
   },
   "作效": {
+   "bronze": 1,
    "plow-6000bp": 1
   },
   "作文": {
@@ -13902,6 +15338,10 @@
   },
   "作朝": {
    "cave-painting-bce40000": 2
+  },
+  "作武": {
+   "hittites": 3,
+   "iron": 3
   },
   "作泛": {
    "cuneiform": 2
@@ -13949,6 +15389,12 @@
   "作身": {
    "arnhem-land-aboriginal-artists": 3
   },
+  "作较": {
+   "bronze": 1
+  },
+  "作较软金属的对照": {
+   "bronze": 1
+  },
   "作通": {
    "levallois": 4
   },
@@ -13968,6 +15414,8 @@
    "coin-undated": 1
   },
   "使其": {
+   "bronze": 1,
+   "hittites": 1,
    "levallois": 2
   },
   "使其外形如龟甲": {
@@ -13980,12 +15428,17 @@
   "使它": {
    "adze-bce7000": 2
   },
+  "使波": {
+   "cyrus-the-great": 1
+  },
   "使用": {
    "adze-bce7000": 4,
+   "bronze": 1,
    "ch01-fig02-bce500000": 2,
    "coin-undated": 2,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
+   "hittites": 1,
    "levallois": 6,
    "mesolithic": 4,
    "mousterian": 2,
@@ -14017,6 +15470,7 @@
    "langdale-pike-axe-factory": 2
   },
   "例子": {
+   "battle-of-kadesh-bce1274": 1,
    "seal-undated": 3,
    "sickle-18000bp": 2,
    "tassili-rock-art-bce2500": 3
@@ -14059,6 +15513,9 @@
   "依靠": {
    "sickle-18000bp": 2
   },
+  "便刻": {
+   "persians": 1
+  },
   "便的": {
    "chariot-undated": 3
   },
@@ -14091,6 +15548,9 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2,
    "national-museum-of-denmark": 2
   },
   "修整": {
@@ -14162,7 +15622,10 @@
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
   },
   "像的": {
    "cylinder-seal-bce3400": 3
@@ -14178,24 +15641,34 @@
    "mousterian": 3
   },
   "元前": {
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 3,
    "cave-painting-bce40000": 5,
    "ch01-fig02-bce500000": 3,
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 5,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 6,
+   "ch02-fig04-bce0560": 6,
    "chariot-undated": 4,
    "coin-undated": 9,
+   "croesus": 6,
    "cuneiform": 3,
    "cylinder-seal-bce3400": 9,
+   "cyrus-the-great": 5,
    "dugout-canoe-bce9000": 2,
    "greenstone": 4,
+   "hittites": 1,
    "holmgaard-bow-bce9000": 3,
    "jomon": 6,
    "langdale-pike-axe-factory": 6,
    "lascaux": 6,
+   "lydia": 7,
    "mesolithic": 10,
    "neolithic": 8,
    "paleolithic": 5,
+   "persians": 3,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
@@ -14217,6 +15690,9 @@
   },
   "先例": {
    "neolithic": 2
+  },
+  "先加": {
+   "iron": 3
   },
   "先后": {
    "oldowan": 2,
@@ -14258,7 +15734,16 @@
    "neolithic": 2
   },
   "克利": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 10,
+   "coin-undated": 1,
+   "croesus": 12,
+   "lydia": 6
+  },
+  "克利萨斯王": {
+   "croesus": 8
+  },
+  "克利萨斯金币": {
+   "ch02-fig04-bce0560": 6
   },
   "克大": {
    "mesopotamia": 1
@@ -14285,6 +15770,12 @@
   },
   "克的": {
    "mesopotamia": 2
+  },
+  "克罗": {
+   "croesus": 6
+  },
+  "克罗伊斯": {
+   "croesus": 6
   },
   "克莱": {
    "world-history-a-new-perspective": 1
@@ -14325,9 +15816,11 @@
    "wheeled-vehicle-bce3500": 2
   },
   "入本": {
+   "bronze": 2,
    "cuneiform": 2,
    "cylinder-seal-bce3400": 2,
    "daniel-wilson": 2,
+   "lydia": 3,
    "mesopotamia": 2,
    "mumford": 2,
    "plow-6000bp": 2,
@@ -14366,24 +15859,34 @@
    "seal-undated": 3
   },
   "公元": {
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 3,
    "cave-painting-bce40000": 5,
    "ch01-fig02-bce500000": 3,
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 5,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 6,
+   "ch02-fig04-bce0560": 6,
    "chariot-undated": 4,
    "coin-undated": 9,
+   "croesus": 6,
    "cuneiform": 3,
    "cylinder-seal-bce3400": 9,
+   "cyrus-the-great": 5,
    "dugout-canoe-bce9000": 2,
    "greenstone": 4,
+   "hittites": 1,
    "holmgaard-bow-bce9000": 3,
    "jomon": 6,
    "langdale-pike-axe-factory": 6,
    "lascaux": 6,
+   "lydia": 7,
    "mesolithic": 10,
    "neolithic": 8,
    "paleolithic": 5,
+   "persians": 3,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
@@ -14395,14 +15898,23 @@
    "wheeled-vehicle-bce3500": 3
   },
   "公元前": {
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 2,
    "ch01-fig04-bce3500": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 6,
    "chariot-undated": 4,
    "coin-undated": 3,
+   "croesus": 3,
    "cylinder-seal-bce3400": 4,
+   "cyrus-the-great": 5,
    "greenstone": 2,
    "langdale-pike-axe-factory": 2,
+   "lydia": 5,
    "mesolithic": 3,
    "neolithic": 3,
+   "persians": 3,
    "stone-age": 4,
    "tassili-rock-art-bce2500": 2,
    "wheeled-vehicle-bce3500": 3
@@ -14457,6 +15969,7 @@
    "city-state": 3
   },
   "兵装": {
+   "assyrians": 3,
    "chariot-undated": 3
   },
   "其一": {
@@ -14501,6 +16014,10 @@
   },
   "其内": {
    "paleolithic": 2
+  },
+  "其军": {
+   "bronze": 1,
+   "hittites": 1
   },
   "其分": {
    "world-history-a-new-perspective": 2,
@@ -14576,6 +16093,7 @@
    "handaxe-bce1700000": 2
   },
   "其最": {
+   "assyrians": 1,
    "aurignacian": 2
   },
   "其样": {
@@ -14616,6 +16134,9 @@
   },
   "其结": {
    "stone-age": 2
+  },
+  "其统": {
+   "croesus": 3
   },
   "其自": {
    "arnhem-land-aboriginal-artists": 2
@@ -14660,6 +16181,9 @@
   },
   "具体制作者不详": {
    "handaxe-bce1700000": 2
+  },
+  "具军": {
+   "bronze": 1
   },
   "具制": {
    "aurignacian": 2,
@@ -14710,7 +16234,8 @@
    "mode-1-to-mode-5": 3
   },
   "具有": {
-   "ch01-fig02-bce500000": 2
+   "ch01-fig02-bce500000": 2,
+   "hittites": 1
   },
   "具的": {
    "acheulean": 2,
@@ -14772,6 +16297,7 @@
    "handaxe-bce1700000": 3
   },
   "内与": {
+   "bronze": 2,
    "greenstone": 2
   },
   "内两": {
@@ -14788,6 +16314,7 @@
   "内作": {
    "arnhem-land-aboriginal-artists": 2,
    "aurignacian": 2,
+   "bronze": 1,
    "cuneiform": 2,
    "jomon": 2,
    "mousterian": 2
@@ -14802,6 +16329,7 @@
    "sickle-18000bp": 2
   },
   "内另": {
+   "bronze": 1,
    "clay": 2,
    "homo-sapiens": 2
   },
@@ -14850,6 +16378,7 @@
    "wheeled-vehicle-bce3500": 2
   },
   "内所": {
+   "battle-of-kadesh-bce1274": 1,
    "lascaux": 2
   },
   "内把": {
@@ -14870,6 +16399,7 @@
    "arnhem-land-aboriginal-artists": 2,
    "ch01-fig05-bce5000": 2,
    "city-state": 3,
+   "cyrus-the-great": 2,
    "dugout-canoe-bce9000": 2,
    "homo-neanderthalensis": 2,
    "leakey": 2,
@@ -14902,6 +16432,8 @@
    "olduvai-gorge": 1
   },
   "内称": {
+   "assyrians": 1,
+   "ch02-fig01-bce4500": 1,
    "levallois": 1,
    "olduvai-gorge": 2,
    "plow-6000bp": 1,
@@ -14953,6 +16485,12 @@
   "再建": {
    "dugout-canoe-bce9000": 2
   },
+  "再打": {
+   "iron": 3
+  },
+  "再打造出形状": {
+   "iron": 1
+  },
   "再由": {
    "potters-wheel-undated": 1
   },
@@ -14979,6 +16517,7 @@
    "thomsen": 2
   },
   "写系": {
+   "ch02-fig02-bce0400": 3,
    "cuneiform": 3
   },
   "写练": {
@@ -14991,13 +16530,27 @@
    "jomon": 2
   },
   "军事": {
-   "chariot-undated": 9
+   "assyrians": 9,
+   "bronze": 1,
+   "chariot-undated": 9,
+   "hittites": 1,
+   "iron": 9
   },
   "军事作战": {
    "chariot-undated": 2
   },
+  "军具": {
+   "hittites": 1
+  },
+  "军更": {
+   "bronze": 1
+  },
   "军用": {
    "chariot-undated": 3
+  },
+  "军队": {
+   "bronze": 1,
+   "hittites": 1
   },
   "农业": {
    "neolithic": 7,
@@ -15018,8 +16571,15 @@
    "greenstone": 2,
    "holmgaard-bow-bce9000": 2
   },
+  "冷却": {
+   "iron": 3
+  },
+  "冷却后硬度提升": {
+   "iron": 2
+  },
   "准重": {
-   "coin-undated": 5
+   "coin-undated": 5,
+   "lydia": 3
   },
   "减近": {
    "cuneiform": 3
@@ -15050,14 +16610,24 @@
   "出土": {
    "acheulean": 2,
    "ch01-fig01-undated": 15,
+   "ch02-fig02-bce0400": 1,
    "dugout-canoe-bce9000": 6,
    "sickle-18000bp": 5
   },
   "出工": {
    "ch01-fig04-bce3500": 2
   },
+  "出形": {
+   "iron": 1
+  },
   "出文": {
    "mumford": 2
+  },
+  "出最": {
+   "lydia": 2
+  },
+  "出标": {
+   "lydia": 1
   },
   "出版": {
    "daniel-wilson": 2,
@@ -15111,7 +16681,11 @@
   },
   "出自": {
    "arnhem-land-aboriginal-artists": 2,
-   "ch01-fig04-bce3500": 3
+   "ch01-fig04-bce3500": 3,
+   "ch02-fig01-bce4500": 5
+  },
+  "出自叙利亚": {
+   "ch02-fig01-bce4500": 1
   },
   "出英": {
    "greenstone": 2
@@ -15153,6 +16727,7 @@
    "sickle-18000bp": 1
   },
   "刀片": {
+   "bronze": 3,
    "plow-6000bp": 5,
    "sickle-18000bp": 10
   },
@@ -15241,7 +16816,8 @@
   },
   "分布": {
    "arnhem-land": 2,
-   "aurignacian": 3
+   "aurignacian": 3,
+   "ch02-fig01-bce4500": 1
   },
   "分布于": {
    "aurignacian": 1
@@ -15362,6 +16938,7 @@
    "world-history-a-new-perspective": 2
   },
   "列建": {
+   "cyrus-the-great": 2,
    "uruk": 2
   },
   "列方": {
@@ -15428,6 +17005,7 @@
    "acheulean": 2,
    "arnhem-land": 3,
    "arnhem-land-aboriginal-artists": 2,
+   "ch02-fig01-bce4500": 2,
    "chariot-undated": 3,
    "handaxe-bce1700000": 2,
    "homo-sapiens": 3,
@@ -15472,7 +17050,10 @@
   "利亚": {
    "arnhem-land": 9,
    "arnhem-land-aboriginal-artists": 5,
+   "ch02-fig01-bce4500": 3,
    "coin-undated": 1,
+   "hittites": 4,
+   "lydia": 9,
    "mesopotamia": 3
   },
   "利以": {
@@ -15531,7 +17112,10 @@
    "mousterian": 5
   },
   "利萨": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 10,
+   "coin-undated": 1,
+   "croesus": 12,
+   "lydia": 6
   },
   "利边": {
    "ch01-fig01-undated": 2,
@@ -15573,7 +17157,9 @@
    "handaxe-bce1700000": 3
   },
   "到": {
+   "battle-of-kadesh-bce1274": 3,
    "chariot-undated": 3,
+   "hittites": 3,
    "sickle-18000bp": 3
   },
   "到一": {
@@ -15587,6 +17173,7 @@
    "neolithic": 2
   },
   "到公": {
+   "bronze": 1,
    "cuneiform": 3,
    "paleolithic": 1,
    "plow-6000bp": 3,
@@ -15595,6 +17182,7 @@
    "ubaid": 3
   },
   "到公元前": {
+   "bronze": 1,
    "plow-6000bp": 3
   },
   "到南": {
@@ -15657,14 +17245,19 @@
    "ch01-fig05-bce5000": 5,
    "dugout-canoe-bce9000": 1,
    "handaxe-bce1700000": 8,
+   "hittites": 3,
    "holmgaard-bow-bce9000": 2,
    "homo-neanderthalensis": 2,
    "homo-sapiens": 3,
+   "iron": 3,
    "jomon": 2,
    "levallois": 5,
    "mode-1-to-mode-5": 2,
    "mousterian": 4,
    "pot-bce12000": 4
+  },
+  "制作武器": {
+   "iron": 2
   },
   "制作者为穴居人": {
    "mousterian": 2
@@ -15720,6 +17313,7 @@
   },
   "制成": {
    "adze-bce7000": 3,
+   "assyrians": 3,
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
    "dugout-canoe-bce9000": 3,
@@ -15731,11 +17325,19 @@
   "制斧": {
    "adze-bce7000": 4
   },
+  "制武": {
+   "bronze": 1,
+   "iron": 3
+  },
   "制炊": {
    "ch01-fig05-bce5000": 12,
    "clay": 2,
    "jomon": 2,
    "pot-bce12000": 2
+  },
+  "制盾": {
+   "bronze": 1,
+   "hittites": 1
   },
   "制石": {
    "adze-bce7000": 9,
@@ -15760,6 +17362,7 @@
    "homo-sapiens": 5,
    "jomon": 4,
    "langdale-pike-axe-factory": 3,
+   "lydia": 3,
    "mode-1-to-mode-5": 5,
    "oldowan": 3,
    "paleolithic": 3,
@@ -15803,7 +17406,11 @@
   "刻同": {
    "arnhem-land": 2
   },
+  "刻国": {
+   "persians": 2
+  },
   "刻有": {
+   "persians": 1,
    "seal-undated": 3
   },
   "刻纹": {
@@ -15964,9 +17571,11 @@
    "pot-bce12000": 5
   },
   "功运": {
+   "battle-of-kadesh-bce1274": 1,
    "ch01-fig05-bce5000": 2,
    "chariot-undated": 1,
    "clay": 3,
+   "hittites": 3,
    "jomon": 2
   },
   "加使": {
@@ -15978,6 +17587,7 @@
    "ch01-fig02-bce500000": 2,
    "greenstone": 4,
    "handaxe-bce1700000": 4,
+   "iron": 1,
    "langdale-pike-axe-factory": 2,
    "oldowan": 4,
    "uruk": 3
@@ -15997,6 +17607,9 @@
   "加柄": {
    "sickle-18000bp": 2
   },
+  "加热": {
+   "iron": 3
+  },
   "加索": {
    "wheeled-vehicle-bce3500": 1
   },
@@ -16012,11 +17625,16 @@
   "动作": {
    "sickle-18000bp": 7
   },
+  "动战": {
+   "cyrus-the-great": 5,
+   "persians": 1
+  },
   "动时": {
    "plow-6000bp": 1
   },
   "动物": {
    "cave-painting-bce40000": 5,
+   "ch02-fig04-bce0560": 1,
    "cylinder-seal-bce3400": 3,
    "hunters-and-gatherers": 4,
    "neolithic": 2,
@@ -16073,6 +17691,9 @@
   "包含上千幅图画": {
    "arnhem-land": 1
   },
+  "包括": {
+   "ch02-fig01-bce4500": 1
+  },
   "化与": {
    "jomon": 2,
    "mumford": 3,
@@ -16089,6 +17710,9 @@
   },
   "化亦": {
    "adze-bce7000": 2
+  },
+  "化再": {
+   "iron": 2
   },
   "化区": {
    "mode-1-to-mode-5": 1
@@ -16202,6 +17826,9 @@
   "北高": {
    "wheeled-vehicle-bce3500": 1
   },
+  "匠创": {
+   "ch02-fig01-bce4500": 2
+  },
   "匠合": {
    "ubaid": 2
   },
@@ -16286,6 +17913,7 @@
   "区的": {
    "greenstone": 1,
    "mesopotamia": 1,
+   "persians": 3,
    "tassili-rock-art-bce2500": 3
   },
   "区石": {
@@ -16351,6 +17979,7 @@
    "homo-sapiens": 3
   },
   "单列": {
+   "cyrus-the-great": 2,
    "sumer": 2,
    "uruk": 2
   },
@@ -16455,6 +18084,9 @@
   "卡待": {
    "mode-1-to-mode-5": 2
   },
+  "卡德": {
+   "ch02-fig02-bce0400": 11
+  },
   "卡指": {
    "ch01-fig02-bce500000": 1
   },
@@ -16469,34 +18101,45 @@
    "adze-bce7000": 3,
    "arnhem-land": 3,
    "arnhem-land-aboriginal-artists": 3,
+   "assyrians": 3,
    "aurignacian": 2,
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 3,
    "cave-painting-bce40000": 3,
    "ch01-fig01-undated": 3,
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "clay": 3,
    "coin-undated": 3,
+   "croesus": 3,
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
+   "cyrus-the-great": 3,
    "daniel-wilson": 3,
    "dugout-canoe-bce9000": 3,
    "english-lake-district": 3,
    "greenstone": 3,
    "handaxe-bce1700000": 3,
+   "hittites": 3,
    "holmgaard-bow-bce9000": 3,
    "homo-habilis": 2,
    "homo-neanderthalensis": 2,
    "homo-sapiens": 2,
    "hunters-and-gatherers": 3,
+   "iron": 3,
    "jomon": 2,
    "langdale-pike-axe-factory": 3,
    "lascaux": 3,
    "leakey": 3,
    "levallois": 3,
+   "lydia": 3,
    "mesolithic": 2,
    "mesopotamia": 3,
    "mode-1-to-mode-5": 3,
@@ -16507,6 +18150,7 @@
    "oldowan": 2,
    "olduvai-gorge": 3,
    "paleolithic": 2,
+   "persians": 3,
    "plow-6000bp": 3,
    "pot-bce12000": 3,
    "potters-wheel-undated": 3,
@@ -16528,7 +18172,15 @@
    "thomsen": 2
   },
   "卡迭": {
-   "chariot-undated": 6
+   "battle-of-kadesh-bce1274": 13,
+   "chariot-undated": 6,
+   "hittites": 6
+  },
+  "卡迭石之战": {
+   "battle-of-kadesh-bce1274": 10
+  },
+  "卡迭石之战部署": {
+   "hittites": 2
   },
   "卡龚": {
    "ch01-fig01-undated": 15
@@ -16638,6 +18290,12 @@
   },
   "即阿舍利石器": {
    "mode-1-to-mode-5": 2
+  },
+  "却之": {
+   "iron": 1
+  },
+  "却后": {
+   "iron": 2
   },
   "卵形": {
    "acheulean": 7,
@@ -16812,6 +18470,10 @@
    "handaxe-bce1700000": 2,
    "homo-sapiens": 2
   },
+  "及人": {
+   "battle-of-kadesh-bce1274": 3,
+   "hittites": 1
+  },
   "及伊": {
    "mesopotamia": 3
   },
@@ -16840,6 +18502,12 @@
    "aurignacian": 2,
    "mode-1-to-mode-5": 2
   },
+  "双语": {
+   "ch02-fig02-bce0400": 18
+  },
+  "双语楔形铭文": {
+   "ch02-fig02-bce0400": 9
+  },
   "双轮": {
    "chariot-undated": 6,
    "sumer": 2,
@@ -16850,6 +18518,10 @@
   },
   "反向": {
    "seal-undated": 3
+  },
+  "发动": {
+   "cyrus-the-great": 5,
+   "persians": 1
   },
   "发展": {
    "acheulean": 4,
@@ -16980,7 +18652,11 @@
    "cave-painting-bce40000": 2
   },
   "叙利": {
+   "ch02-fig01-bce4500": 3,
    "mesopotamia": 3
+  },
+  "叙利亚": {
+   "ch02-fig01-bce4500": 2
   },
   "叙述": {
    "arnhem-land": 2,
@@ -17065,6 +18741,7 @@
    "levallois": 2
   },
   "另一": {
+   "bronze": 1,
    "oldowan": 2
   },
   "另一个名称是": {
@@ -17074,6 +18751,7 @@
    "stone-age": 2
   },
   "另以": {
+   "bronze": 1,
    "mode-1-to-mode-5": 4
   },
   "另作": {
@@ -17094,28 +18772,39 @@
    "adze-bce7000": 2,
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 4,
+   "assyrians": 6,
    "aurignacian": 4,
+   "battle-of-kadesh-bce1274": 6,
+   "bronze": 3,
    "cave-painting-bce40000": 6,
    "ch01-fig04-bce3500": 6,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 5,
    "chariot-undated": 5,
    "city-state": 2,
    "clay": 6,
    "coin-undated": 3,
+   "croesus": 6,
    "cuneiform": 2,
    "cylinder-seal-bce3400": 6,
+   "cyrus-the-great": 3,
    "daniel-wilson": 2,
    "english-lake-district": 6,
    "greenstone": 5,
    "handaxe-bce1700000": 3,
+   "hittites": 6,
    "holmgaard-bow-bce9000": 2,
    "homo-sapiens": 6,
    "hunters-and-gatherers": 4,
+   "iron": 4,
    "jomon": 6,
    "langdale-pike-axe-factory": 5,
    "lascaux": 4,
    "leakey": 4,
    "levallois": 4,
+   "lydia": 5,
    "mesopotamia": 5,
    "mousterian": 4,
    "mumford": 6,
@@ -17123,6 +18812,7 @@
    "oldowan": 4,
    "olduvai-gorge": 10,
    "paleolithic": 2,
+   "persians": 5,
    "seal-undated": 5,
    "sumer": 4,
    "thomsen": 4,
@@ -17134,14 +18824,26 @@
   },
   "另建卡": {
    "adze-bce7000": 2,
+   "assyrians": 6,
+   "battle-of-kadesh-bce1274": 6,
+   "bronze": 3,
    "cave-painting-bce40000": 2,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 5,
    "chariot-undated": 5,
    "city-state": 2,
    "coin-undated": 3,
+   "croesus": 6,
    "cuneiform": 2,
    "cylinder-seal-bce3400": 3,
+   "cyrus-the-great": 3,
+   "hittites": 6,
+   "iron": 2,
    "jomon": 2,
+   "lydia": 5,
    "mousterian": 4,
+   "persians": 5,
    "seal-undated": 5,
    "sumer": 4,
    "three-age-system": 3,
@@ -17297,7 +18999,10 @@
   "可能": {
    "clay": 2,
    "coin-undated": 1,
+   "croesus": 3,
    "handaxe-bce1700000": 2,
+   "hittites": 3,
+   "iron": 3,
    "jomon": 2,
    "oldowan": 2,
    "plow-6000bp": 7,
@@ -17483,6 +19188,9 @@
    "homo-neanderthalensis": 2,
    "mode-1-to-mode-5": 2,
    "stone-age": 2
+  },
+  "各异": {
+   "ch02-fig01-bce4500": 1
   },
   "各有": {
    "city-state": 3,
@@ -17743,6 +19451,9 @@
    "adze-bce7000": 5,
    "mesolithic": 6
   },
+  "后材": {
+   "iron": 1
+  },
   "后来": {
    "chariot-undated": 1,
    "neolithic": 2,
@@ -17760,6 +19471,9 @@
   "后的": {
    "acheulean": 3,
    "mode-1-to-mode-5": 7
+  },
+  "后硬": {
+   "iron": 2
   },
   "后移": {
    "homo-sapiens": 2
@@ -17839,7 +19553,24 @@
    "cave-painting-bce40000": 2
   },
   "吕底": {
-   "coin-undated": 7
+   "ch02-fig04-bce0560": 16,
+   "coin-undated": 7,
+   "croesus": 13,
+   "lydia": 29
+  },
+  "吕底亚": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 3,
+   "lydia": 13
+  },
+  "吕底亚国王": {
+   "croesus": 3
+  },
+  "吕底亚王国": {
+   "lydia": 6
+  },
+  "吕底亚金币": {
+   "ch02-fig04-bce0560": 10
   },
   "吕底亚金币单件": {
    "coin-undated": 2
@@ -17862,6 +19593,7 @@
    "arnhem-land": 1
   },
   "含义": {
+   "ch02-fig04-bce0560": 1,
    "cuneiform": 2,
    "pot-bce12000": 4
   },
@@ -17898,6 +19630,10 @@
    "leakey": 4,
    "oldowan": 1,
    "olduvai-gorge": 4
+  },
+  "和一": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1
   },
   "和人": {
    "three-age-system": 2
@@ -17952,6 +19688,10 @@
   "和欧": {
    "wheeled-vehicle-bce3500": 1
   },
+  "和武": {
+   "bronze": 1,
+   "hittites": 1
+  },
   "和狩": {
    "cave-painting-bce40000": 2
   },
@@ -17960,6 +19700,9 @@
   },
   "和罗": {
    "coin-undated": 2
+  },
+  "和耐": {
+   "assyrians": 3
   },
   "和船": {
    "adze-bce7000": 2
@@ -17984,6 +19727,12 @@
   },
   "和铁": {
    "stone-age": 2
+  },
+  "和阿": {
+   "ch02-fig02-bce0400": 3
+  },
+  "和阿卡德文": {
+   "ch02-fig02-bce0400": 3
   },
   "和马": {
    "wheeled-vehicle-bce3500": 3
@@ -18136,6 +19885,7 @@
    "homo-habilis": 3,
    "homo-sapiens": 1,
    "hunters-and-gatherers": 10,
+   "iron": 4,
    "langdale-pike-axe-factory": 3,
    "lascaux": 5,
    "levallois": 2,
@@ -18193,10 +19943,13 @@
   },
   "器的": {
    "adze-bce7000": 2,
+   "bronze": 1,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
    "english-lake-district": 2,
    "greenstone": 2,
+   "hittites": 4,
+   "iron": 1,
    "mesolithic": 1,
    "mode-1-to-mode-5": 4,
    "neolithic": 2,
@@ -18305,8 +20058,12 @@
    "langdale-pike-axe-factory": 10
   },
   "国王": {
+   "ch02-fig04-bce0560": 1,
    "city-state": 3,
    "coin-undated": 1,
+   "croesus": 10,
+   "lydia": 3,
+   "persians": 3,
    "sumer": 2
   },
   "国的": {
@@ -18327,6 +20084,9 @@
    "ch01-fig03-bce37000": 17,
    "ch01-fig04-bce3500": 17,
    "ch01-fig05-bce5000": 17,
+   "ch02-fig01-bce4500": 17,
+   "ch02-fig02-bce0400": 17,
+   "ch02-fig04-bce0560": 17,
    "clay": 2,
    "cylinder-seal-bce3400": 6,
    "english-lake-district": 2,
@@ -18345,6 +20105,9 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2,
    "cylinder-seal-bce3400": 3,
    "lascaux": 2,
    "seal-undated": 5
@@ -18354,7 +20117,10 @@
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
   },
   "图形": {
    "jomon": 2,
@@ -18395,6 +20161,11 @@
   },
   "图注标出工场归属": {
    "ch01-fig04-bce3500": 2
+  },
+  "图版": {
+   "ch02-fig01-bce4500": 6,
+   "ch02-fig02-bce0400": 6,
+   "ch02-fig04-bce0560": 6
   },
   "图画": {
    "arnhem-land": 5,
@@ -18460,6 +20231,7 @@
    "seal-undated": 1
   },
   "土地": {
+   "ch02-fig02-bce0400": 1,
    "dugout-canoe-bce9000": 3
   },
   "土壤": {
@@ -18536,7 +20308,11 @@
    "potters-wheel-undated": 3
   },
   "在公": {
-   "ch01-fig02-bce500000": 1
+   "ch01-fig02-bce500000": 1,
+   "hittites": 1
+  },
+  "在公元前": {
+   "hittites": 1
   },
   "在关": {
    "homo-neanderthalensis": 2
@@ -18567,6 +20343,9 @@
    "ch01-fig01-undated": 2,
    "leakey": 2
   },
+  "在安": {
+   "hittites": 3
+  },
   "在定": {
    "adze-bce7000": 5
   },
@@ -18589,7 +20368,9 @@
    "tassili-rock-art-bce2500": 2
   },
   "在战": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 1,
+   "chariot-undated": 1,
+   "hittites": 3
   },
   "在找": {
    "clay": 1,
@@ -18598,6 +20379,9 @@
   },
   "在拉": {
    "plow-6000bp": 2
+  },
+  "在整": {
+   "ch02-fig01-bce4500": 1
   },
   "在旧": {
    "paleolithic": 2
@@ -18682,6 +20466,9 @@
    "ch01-fig04-bce3500": 2,
    "dugout-canoe-bce9000": 2
   },
+  "地为": {
+   "ch02-fig02-bce0400": 1
+  },
   "地之": {
    "lascaux": 1
   },
@@ -18695,9 +20482,13 @@
    "arnhem-land": 2,
    "arnhem-land-aboriginal-artists": 3,
    "ch01-fig04-bce3500": 3,
+   "ch02-fig01-bce4500": 1,
    "city-state": 3,
+   "croesus": 1,
    "english-lake-district": 5,
+   "lydia": 4,
    "mesopotamia": 6,
+   "persians": 3,
    "plow-6000bp": 1,
    "seal-undated": 1,
    "stone-age": 2,
@@ -18715,6 +20506,10 @@
   },
   "地域": {
    "arnhem-land-aboriginal-artists": 3
+  },
+  "地将": {
+   "assyrians": 3,
+   "iron": 1
   },
   "地层": {
    "oldowan": 2
@@ -18852,6 +20647,8 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig04-bce0560": 3,
    "chariot-undated": 25,
    "coin-undated": 25,
    "cylinder-seal-bce3400": 25,
@@ -18906,8 +20703,10 @@
    "homo-neanderthalensis": 2
   },
   "埃及": {
+   "battle-of-kadesh-bce1274": 9,
    "city-state": 2,
-   "cuneiform": 5
+   "cuneiform": 5,
+   "hittites": 1
   },
   "埃塞": {
    "ch01-fig01-undated": 6
@@ -19038,8 +20837,19 @@
   "壁面": {
    "cave-painting-bce40000": 2
   },
+  "士一": {
+   "persians": 3
+  },
+  "士二": {
+   "cyrus-the-great": 6
+  },
   "士兵": {
+   "assyrians": 3,
    "chariot-undated": 3
+  },
+  "士大": {
+   "cyrus-the-great": 11,
+   "persians": 4
   },
   "壶时": {
    "potters-wheel-undated": 3
@@ -19121,6 +20931,9 @@
   },
   "备战": {
    "chariot-undated": 3
+  },
+  "备武": {
+   "assyrians": 3
   },
   "备用": {
    "handaxe-bce1700000": 2
@@ -19271,9 +21084,15 @@
    "handaxe-bce1700000": 2
   },
   "大大": {
+   "bronze": 1,
    "plow-6000bp": 1
   },
+  "大帝": {
+   "cyrus-the-great": 11,
+   "persians": 4
+  },
   "大提": {
+   "bronze": 1,
    "plow-6000bp": 1
   },
   "大木": {
@@ -19281,6 +21100,9 @@
   },
   "大概": {
    "seal-undated": 2
+  },
+  "大流": {
+   "persians": 3
   },
   "大约": {
    "city-state": 3,
@@ -19330,6 +21152,9 @@
   "头加": {
    "adze-bce7000": 2
   },
+  "头动": {
+   "ch02-fig04-bce0560": 1
+  },
   "头取": {
    "adze-bce7000": 2
   },
@@ -19355,6 +21180,14 @@
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
    "sickle-18000bp": 5
+  },
+  "头牛": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1
+  },
+  "头狮": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1
   },
   "头生": {
    "langdale-pike-axe-factory": 1
@@ -19449,6 +21282,7 @@
    "aurignacian": 10
   },
   "奥贝": {
+   "ch02-fig01-bce4500": 29,
    "mesopotamia": 3,
    "plow-6000bp": 1,
    "potters-wheel-undated": 6,
@@ -19457,10 +21291,17 @@
    "uruk": 3
   },
   "奥贝德": {
+   "ch02-fig01-bce4500": 3,
    "ubaid": 9
+  },
+  "奥贝德彩陶碗": {
+   "ch02-fig01-bce4500": 6
   },
   "奥贝德文明": {
    "ubaid": 10
+  },
+  "奥贝德碗": {
+   "ch02-fig01-bce4500": 10
   },
   "奥贝德等另建": {
    "mesopotamia": 1
@@ -19537,6 +21378,9 @@
   "始对": {
    "greenstone": 1
   },
+  "始硬": {
+   "persians": 2
+  },
   "始终": {
    "clay": 2
   },
@@ -19571,6 +21415,9 @@
   "子制": {
    "english-lake-district": 3
   },
+  "子可": {
+   "croesus": 3
+  },
   "子和": {
    "seal-undated": 3
   },
@@ -19594,8 +21441,15 @@
    "english-lake-district": 2,
    "greenstone": 1
   },
+  "子面": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1
+  },
   "孔洞": {
    "wheeled-vehicle-bce3500": 3
+  },
+  "字书": {
+   "ch02-fig02-bce0400": 2
   },
   "字可": {
    "sumer": 2
@@ -19622,6 +21476,7 @@
    "acheulean": 2
   },
   "字这": {
+   "ch02-fig02-bce0400": 1,
    "cuneiform": 1
   },
   "字都": {
@@ -19782,7 +21637,15 @@
    "thomsen": 8
   },
   "安纳": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "hittites": 4,
+   "lydia": 9
+  },
+  "安纳托利亚": {
+   "lydia": 3
+  },
+  "安纳托利亚西部": {
+   "lydia": 2
   },
   "完全": {
    "homo-neanderthalensis": 2
@@ -19808,6 +21671,9 @@
   "官方": {
    "seal-undated": 3
   },
+  "定不": {
+   "iron": 3
+  },
   "定与": {
    "hunters-and-gatherers": 2
   },
@@ -19827,6 +21693,7 @@
   "定居": {
    "adze-bce7000": 5,
    "cave-painting-bce40000": 2,
+   "hittites": 4,
    "hunters-and-gatherers": 21,
    "lascaux": 2,
    "mumford": 2,
@@ -19838,8 +21705,12 @@
   "定居与农业": {
    "neolithic": 3
   },
+  "定居在安纳托利亚": {
+   "hittites": 2
+  },
   "定并": {
    "cuneiform": 2,
+   "lydia": 3,
    "ubaid": 3
   },
   "定形": {
@@ -20000,6 +21871,9 @@
   "对不": {
    "ch01-fig04-bce3500": 4
   },
+  "对使": {
+   "hittites": 1
+  },
   "对农": {
    "plow-6000bp": 3
   },
@@ -20013,6 +21887,10 @@
    "oldowan": 2,
    "tassili-rock-art-bce2500": 2
   },
+  "对抗": {
+   "battle-of-kadesh-bce1274": 3,
+   "hittites": 1
+  },
   "对整": {
    "levallois": 2
   },
@@ -20023,6 +21901,7 @@
    "national-museum-of-denmark": 2
   },
   "对照": {
+   "bronze": 3,
    "city-state": 2
   },
   "对狩": {
@@ -20050,10 +21929,15 @@
   },
   "对象": {
    "homo-sapiens": 2,
+   "iron": 1,
    "leakey": 2,
    "levallois": 2,
    "mousterian": 2,
    "sumer": 2
+  },
+  "对面": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 3
   },
   "对鳞": {
    "levallois": 2
@@ -20078,6 +21962,10 @@
   "将财": {
    "coin-undated": 1
   },
+  "将铁": {
+   "assyrians": 3,
+   "iron": 1
+  },
   "小到": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
@@ -20100,6 +21988,7 @@
    "ubaid": 1
   },
   "尔人": {
+   "bronze": 3,
    "chariot-undated": 3,
    "cuneiform": 3,
    "plow-6000bp": 5,
@@ -20124,6 +22013,7 @@
    "tassili-rock-art-bce2500": 3
   },
   "尔文": {
+   "ch02-fig02-bce0400": 11,
    "city-state": 8,
    "sumer": 8,
    "uruk": 5
@@ -20176,6 +22066,7 @@
    "mode-1-to-mode-5": 2
   },
   "尚未": {
+   "ch02-fig04-bce0560": 1,
    "hunters-and-gatherers": 3
   },
   "尤其": {
@@ -20255,11 +22146,17 @@
    "mode-1-to-mode-5": 2,
    "mousterian": 7
   },
+  "居在": {
+   "hittites": 3
+  },
   "居奥": {
    "mousterian": 2
   },
   "居奥杜韦": {
    "mousterian": 2
+  },
+  "居安": {
+   "hittites": 1
   },
   "居所": {
    "hunters-and-gatherers": 4,
@@ -20294,6 +22191,19 @@
   },
   "居首": {
    "stone-age": 2
+  },
+  "居鲁": {
+   "cyrus-the-great": 20,
+   "persians": 4
+  },
+  "居鲁士": {
+   "cyrus-the-great": 3
+  },
+  "居鲁士二世": {
+   "cyrus-the-great": 6
+  },
+  "居鲁士大帝": {
+   "cyrus-the-great": 8
   },
   "屋和": {
    "adze-bce7000": 2
@@ -20346,8 +22256,17 @@
   "属只": {
    "homo-neanderthalensis": 2
   },
+  "属奥": {
+   "ch02-fig01-bce4500": 1
+  },
+  "属奥贝德时期彩陶": {
+   "ch02-fig01-bce4500": 1
+  },
   "属手": {
    "ch01-fig02-bce500000": 2
+  },
+  "属提": {
+   "bronze": 1
   },
   "属新": {
    "greenstone": 2
@@ -20367,6 +22286,9 @@
   },
   "属来": {
    "ch01-fig02-bce500000": 2
+  },
+  "属的": {
+   "bronze": 1
   },
   "属硬": {
    "ch01-fig04-bce3500": 2
@@ -20532,6 +22454,7 @@
    "potters-wheel-undated": 1
   },
   "工作": {
+   "bronze": 1,
    "leakey": 2,
    "plow-6000bp": 1
   },
@@ -20539,6 +22462,7 @@
    "acheulean": 6,
    "adze-bce7000": 7,
    "aurignacian": 12,
+   "bronze": 6,
    "ch01-fig01-undated": 4,
    "ch01-fig03-bce37000": 10,
    "ch01-fig04-bce3500": 1,
@@ -20575,6 +22499,7 @@
    "pot-bce12000": 2
   },
   "工匠": {
+   "ch02-fig01-bce4500": 2,
    "levallois": 2,
    "sumer": 2,
    "ubaid": 2
@@ -20590,6 +22515,9 @@
   },
   "工场制作": {
    "ch01-fig04-bce3500": 2
+  },
+  "工对": {
+   "iron": 1
   },
   "工序": {
    "ch01-fig01-undated": 2,
@@ -20670,8 +22598,22 @@
   "巴勒": {
    "sickle-18000bp": 4
   },
+  "巴比": {
+   "ch02-fig02-bce0400": 6,
+   "cyrus-the-great": 6,
+   "persians": 4
+  },
+  "巴比伦": {
+   "ch02-fig02-bce0400": 5
+  },
+  "币上": {
+   "persians": 3
+  },
   "币之": {
-   "coin-undated": 3
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 3,
+   "croesus": 3,
+   "lydia": 3
   },
   "币作": {
    "coin-undated": 2
@@ -20683,6 +22625,7 @@
    "coin-undated": 3
   },
   "币型": {
+   "ch02-fig04-bce0560": 2,
    "coin-undated": 2
   },
   "币是": {
@@ -20695,6 +22638,7 @@
    "coin-undated": 2
   },
   "币这": {
+   "ch02-fig04-bce0560": 1,
    "coin-undated": 1
   },
   "市与": {
@@ -20719,8 +22663,17 @@
   "布于": {
    "aurignacian": 3
   },
+  "布在": {
+   "ch02-fig01-bce4500": 1
+  },
   "希腊": {
    "coin-undated": 2
+  },
+  "帝发": {
+   "persians": 1
+  },
+  "帝本": {
+   "cyrus-the-great": 3
   },
   "带圆": {
    "acheulean": 2,
@@ -20806,11 +22759,16 @@
    "homo-sapiens": 2
   },
   "年": {
+   "battle-of-kadesh-bce1274": 2,
+   "bronze": 1,
    "cave-painting-bce40000": 7,
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig04-bce0560": 3,
    "coin-undated": 2,
+   "croesus": 1,
    "cylinder-seal-bce3400": 4,
    "daniel-wilson": 2,
    "dugout-canoe-bce9000": 2,
@@ -20918,9 +22876,13 @@
    "chariot-undated": 1
   },
   "年发": {
+   "cyrus-the-great": 5,
    "daniel-wilson": 5,
    "national-museum-of-denmark": 1,
    "three-age-system": 2
+  },
+  "年发动战争": {
+   "cyrus-the-great": 5
   },
   "年发表一本专著": {
    "daniel-wilson": 2
@@ -20934,16 +22896,29 @@
    "chariot-undated": 4
   },
   "年吕": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "lydia": 1
   },
   "年均": {
    "cave-painting-bce40000": 2
+  },
+  "年对": {
+   "hittites": 1
+  },
+  "年居": {
+   "persians": 1
   },
   "年延": {
    "uruk": 3
   },
   "年延续至公元前": {
    "uruk": 3
+  },
+  "年征": {
+   "persians": 2
+  },
+  "年征服巴比伦": {
+   "persians": 2
   },
   "年性": {
    "ubaid": 3
@@ -20962,18 +22937,34 @@
   "年的那本专著": {
    "daniel-wilson": 1
   },
+  "年统": {
+   "croesus": 2
+  },
+  "年统治时期": {
+   "croesus": 2
+  },
   "年至": {
    "ch01-fig02-bce500000": 1,
    "coin-undated": 3,
+   "croesus": 3,
    "jomon": 2,
+   "lydia": 1,
    "mesolithic": 3,
    "neolithic": 3
   },
   "年至公元前": {
    "coin-undated": 3,
+   "croesus": 3,
    "jomon": 2,
+   "lydia": 1,
    "mesolithic": 3,
    "neolithic": 3
+  },
+  "年苏": {
+   "bronze": 2
+  },
+  "年赫": {
+   "battle-of-kadesh-bce1274": 1
   },
   "并与": {
    "mode-1-to-mode-5": 2
@@ -20997,10 +22988,12 @@
    "stone-age": 2
   },
   "并入": {
+   "bronze": 2,
    "clay": 2,
    "cuneiform": 2,
    "cylinder-seal-bce3400": 2,
    "daniel-wilson": 2,
+   "lydia": 3,
    "mesopotamia": 2,
    "mumford": 2,
    "plow-6000bp": 2,
@@ -21085,6 +23078,7 @@
   },
   "广泛": {
    "arnhem-land": 2,
+   "ch02-fig01-bce4500": 1,
    "clay": 2,
    "pot-bce12000": 2,
    "ubaid": 3
@@ -21161,7 +23155,10 @@
    "arnhem-land-aboriginal-artists": 2
   },
   "底亚": {
-   "coin-undated": 7
+   "ch02-fig04-bce0560": 16,
+   "coin-undated": 7,
+   "croesus": 13,
+   "lydia": 29
   },
   "底格": {
    "mesopotamia": 4
@@ -21178,6 +23175,12 @@
   },
   "庞廷的专著": {
    "world-history-a-new-perspective": 1
+  },
+  "度各": {
+   "ch02-fig01-bce4500": 1
+  },
+  "度提": {
+   "iron": 3
   },
   "度最": {
    "arnhem-land": 2
@@ -21222,22 +23225,34 @@
   },
   "建卡": {
    "adze-bce7000": 2,
+   "assyrians": 6,
+   "battle-of-kadesh-bce1274": 6,
+   "bronze": 3,
    "cave-painting-bce40000": 4,
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 5,
    "chariot-undated": 5,
    "city-state": 2,
    "coin-undated": 3,
+   "croesus": 6,
    "cuneiform": 4,
    "cylinder-seal-bce3400": 3,
+   "cyrus-the-great": 5,
    "greenstone": 2,
    "handaxe-bce1700000": 3,
+   "hittites": 6,
    "holmgaard-bow-bce9000": 2,
    "homo-sapiens": 2,
+   "iron": 5,
    "jomon": 2,
    "langdale-pike-axe-factory": 5,
+   "lydia": 5,
    "mousterian": 4,
    "paleolithic": 2,
+   "persians": 5,
    "pot-bce12000": 2,
    "potters-wheel-undated": 2,
    "seal-undated": 5,
@@ -21292,6 +23307,9 @@
   "开采": {
    "english-lake-district": 3,
    "greenstone": 2
+  },
+  "异的": {
+   "ch02-fig01-bce4500": 1
   },
   "式与": {
    "oldowan": 2
@@ -21390,6 +23408,7 @@
    "mode-1-to-mode-5": 2
   },
   "引进": {
+   "bronze": 3,
    "chariot-undated": 3,
    "plow-6000bp": 5
   },
@@ -21567,6 +23586,7 @@
    "city-state": 2
   },
   "形文": {
+   "ch02-fig02-bce0400": 6,
    "cuneiform": 24,
    "sumer": 6
   },
@@ -21578,7 +23598,8 @@
   },
   "形状": {
    "acheulean": 2,
-   "handaxe-bce1700000": 3
+   "handaxe-bce1700000": 3,
+   "iron": 3
   },
   "形的": {
    "ch01-fig01-undated": 2,
@@ -21599,7 +23620,11 @@
   "形赋": {
    "holmgaard-bow-bce9000": 2
   },
+  "形铭": {
+   "ch02-fig02-bce0400": 18
+  },
   "彩陶": {
+   "ch02-fig01-bce4500": 21,
    "ubaid": 14
   },
   "影响": {
@@ -21614,6 +23639,10 @@
   "征归": {
    "thomsen": 2,
    "three-age-system": 2
+  },
+  "征服": {
+   "cyrus-the-great": 9,
+   "persians": 12
   },
   "征的": {
    "pot-bce12000": 1
@@ -21701,11 +23730,19 @@
   "德以": {
    "hunters-and-gatherers": 2
   },
+  "德彩": {
+   "ch02-fig01-bce4500": 6
+  },
   "德文": {
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 11,
    "potters-wheel-undated": 2,
    "sumer": 2,
    "ubaid": 11,
    "uruk": 2
+  },
+  "德时": {
+   "ch02-fig01-bce4500": 3
   },
   "德本": {
    "transformations-of-man": 1
@@ -21718,6 +23755,9 @@
   },
   "德的": {
    "transformations-of-man": 4
+  },
+  "德碗": {
+   "ch02-fig01-bce4500": 14
   },
   "德等": {
    "mesopotamia": 3
@@ -21885,6 +23925,8 @@
    "holmgaard-bow-bce9000": 2
   },
   "情景": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1,
    "tassili-rock-art-bce2500": 4
   },
   "想好": {
@@ -21934,6 +23976,7 @@
   "成为": {
    "coin-undated": 3,
    "english-lake-district": 2,
+   "iron": 1,
    "langdale-pike-axe-factory": 2,
    "neolithic": 2,
    "sickle-18000bp": 2,
@@ -21951,9 +23994,11 @@
    "mumford": 2
   },
   "成功": {
+   "battle-of-kadesh-bce1274": 1,
    "ch01-fig05-bce5000": 2,
    "chariot-undated": 1,
    "clay": 3,
+   "hittites": 3,
    "jomon": 2
   },
   "成可": {
@@ -22038,6 +24083,7 @@
    "greenstone": 2
   },
   "成的": {
+   "assyrians": 3,
    "aurignacian": 2,
    "cave-painting-bce40000": 2,
    "ch01-fig03-bce37000": 2,
@@ -22172,6 +24218,9 @@
   "或遗": {
    "mesopotamia": 2
   },
+  "或铜": {
+   "hittites": 2
+  },
   "或雇": {
    "langdale-pike-axe-factory": 2
   },
@@ -22186,23 +24235,39 @@
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2
   },
+  "战中": {
+   "hittites": 1
+  },
   "战争": {
+   "battle-of-kadesh-bce1274": 1,
    "chariot-undated": 1,
+   "cyrus-the-great": 5,
+   "hittites": 3,
+   "persians": 1,
    "sumer": 4
+  },
+  "战役": {
+   "battle-of-kadesh-bce1274": 7
   },
   "战目": {
    "chariot-undated": 1
   },
   "战车": {
+   "assyrians": 6,
+   "battle-of-kadesh-bce1274": 7,
    "chariot-undated": 33,
+   "hittites": 12,
+   "iron": 4,
    "sumer": 2,
    "wheeled-vehicle-bce3500": 5
   },
   "战这": {
+   "battle-of-kadesh-bce1274": 3,
    "chariot-undated": 1
   },
   "战部": {
-   "chariot-undated": 3
+   "chariot-undated": 3,
+   "hittites": 2
   },
   "户数": {
    "arnhem-land-aboriginal-artists": 2
@@ -22215,6 +24280,9 @@
   },
   "房门": {
    "cylinder-seal-bce3400": 3
+  },
+  "所举": {
+   "battle-of-kadesh-bce1274": 1
   },
   "所借": {
    "world-history-roberts": 1
@@ -22269,9 +24337,15 @@
    "ch01-fig03-bce37000": 4,
    "ch01-fig04-bce3500": 4,
    "ch01-fig05-bce5000": 4,
+   "ch02-fig01-bce4500": 4,
+   "ch02-fig02-bce0400": 4,
+   "ch02-fig04-bce0560": 4,
    "handaxe-bce1700000": 3,
    "pot-bce12000": 3,
    "seal-undated": 1
+  },
+  "所示一件奥贝德碗": {
+   "ch02-fig01-bce4500": 3
   },
   "所示一件手斧": {
    "ch01-fig02-bce500000": 1
@@ -22285,11 +24359,17 @@
   "所示一件绿岩斧": {
    "ch01-fig04-bce3500": 3
   },
+  "所示一件铭文": {
+   "ch02-fig02-bce0400": 2
+  },
   "所示一件长火石刀": {
    "ch01-fig03-bce37000": 3
   },
   "所示一件陶制炊具": {
    "ch01-fig05-bce5000": 1
+  },
+  "所示一枚金币": {
+   "ch02-fig04-bce0560": 2
   },
   "所示单件": {
    "pot-bce12000": 3
@@ -22305,6 +24385,12 @@
   },
   "所示的一件绿岩斧": {
    "ch01-fig04-bce3500": 1
+  },
+  "所示的吕底亚金币": {
+   "ch02-fig04-bce0560": 1
+  },
+  "所示的苏美尔文": {
+   "ch02-fig02-bce0400": 1
   },
   "所表": {
    "aurignacian": 2,
@@ -22403,10 +24489,13 @@
   "打造": {
    "aurignacian": 5,
    "ch01-fig03-bce37000": 3,
+   "iron": 3,
    "mode-1-to-mode-5": 2
   },
   "托利": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "hittites": 4,
+   "lydia": 9
   },
   "托姆": {
    "daniel-wilson": 5,
@@ -22560,6 +24649,10 @@
   "投石": {
    "chariot-undated": 3
   },
+  "抗埃": {
+   "battle-of-kadesh-bce1274": 3,
+   "hittites": 1
+  },
   "抛光": {
    "adze-bce7000": 2,
    "ch01-fig04-bce3500": 12,
@@ -22655,6 +24748,9 @@
   },
   "拥有": {
    "cylinder-seal-bce3400": 3
+  },
+  "括广": {
+   "ch02-fig01-bce4500": 1
   },
   "括注": {
    "acheulean": 6,
@@ -22791,9 +24887,15 @@
   },
   "按裁": {
    "cuneiform": 2,
+   "iron": 3,
+   "lydia": 3,
    "ubaid": 3
   },
+  "按裁定不建卡": {
+   "iron": 3
+  },
   "按裁定并入本卡": {
+   "lydia": 3,
    "ubaid": 3
   },
   "挖凿": {
@@ -22931,10 +25033,15 @@
   },
   "描绘": {
    "cave-painting-bce40000": 1,
+   "ch02-fig04-bce0560": 3,
+   "croesus": 3,
    "tassili-rock-art-bce2500": 3
   },
   "描绘人类和动物": {
    "tassili-rock-art-bce2500": 2
+  },
+  "描绘牛与狮面对面": {
+   "croesus": 2
   },
   "描述": {
    "cave-painting-bce40000": 4,
@@ -22950,7 +25057,11 @@
   "提出": {
    "mumford": 2
   },
+  "提升": {
+   "iron": 3
+  },
   "提及": {
+   "bronze": 1,
    "mesolithic": 1,
    "national-museum-of-denmark": 3
   },
@@ -22962,7 +25073,11 @@
    "cave-painting-bce40000": 2
   },
   "提高": {
+   "bronze": 3,
    "plow-6000bp": 1
+  },
+  "提高犁的效率": {
+   "bronze": 2
   },
   "插入": {
    "sickle-18000bp": 2
@@ -23103,11 +25218,23 @@
    "neolithic": 2,
    "paleolithic": 2
   },
+  "效地": {
+   "assyrians": 3,
+   "iron": 1
+  },
   "效率": {
+   "bronze": 3,
    "plow-6000bp": 1
+  },
+  "效用": {
+   "iron": 2
   },
   "敌人": {
    "chariot-undated": 3
+  },
+  "敌军": {
+   "bronze": 1,
+   "hittites": 1
   },
   "教宣": {
    "cuneiform": 3
@@ -23166,8 +25293,10 @@
   },
   "整个": {
    "acheulean": 2,
+   "ch02-fig01-bce4500": 1,
    "levallois": 2,
-   "paleolithic": 2
+   "paleolithic": 2,
+   "persians": 3
   },
   "整体": {
    "cuneiform": 2
@@ -23185,6 +25314,9 @@
   "文一": {
    "aurignacian": 2
   },
+  "文与": {
+   "ch02-fig02-bce0400": 8
+  },
   "文书": {
    "cuneiform": 3
   },
@@ -23197,6 +25329,9 @@
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2,
    "seal-undated": 6
   },
   "文作": {
@@ -23242,6 +25377,9 @@
   "文化得名于峡谷": {
    "leakey": 2
   },
+  "文双": {
+   "ch02-fig02-bce0400": 8
+  },
   "文另": {
    "three-age-system": 2
   },
@@ -23272,6 +25410,7 @@
    "national-museum-of-denmark": 1
   },
   "文字": {
+   "ch02-fig02-bce0400": 6,
    "cuneiform": 35,
    "seal-undated": 3,
    "sumer": 15
@@ -23290,13 +25429,25 @@
    "jomon": 10
   },
   "文明": {
+   "assyrians": 3,
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 3,
+   "ch02-fig01-bce4500": 6,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3,
    "chariot-undated": 3,
    "city-state": 11,
    "coin-undated": 3,
+   "croesus": 3,
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
+   "cyrus-the-great": 3,
+   "hittites": 3,
+   "iron": 3,
+   "lydia": 3,
    "mesopotamia": 14,
    "mumford": 15,
+   "persians": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 5,
    "seal-undated": 4,
@@ -23349,6 +25500,7 @@
    "stone-age": 3
   },
   "料制": {
+   "assyrians": 3,
    "langdale-pike-axe-factory": 2
   },
   "料另": {
@@ -23377,6 +25529,9 @@
    "english-lake-district": 2,
    "jomon": 2,
    "three-age-system": 1
+  },
+  "料硬": {
+   "iron": 1
   },
   "料绘": {
    "cave-painting-bce40000": 2
@@ -23534,8 +25689,15 @@
   "断面": {
    "holmgaard-bow-bce9000": 2
   },
+  "斯人": {
+   "cyrus-the-great": 6,
+   "persians": 14
+  },
   "斯坦": {
    "sickle-18000bp": 4
+  },
+  "斯大": {
+   "persians": 1
   },
   "斯河": {
    "mesopotamia": 4
@@ -23553,7 +25715,10 @@
    "olduvai-gorge": 2
   },
   "斯王": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 4,
+   "coin-undated": 1,
+   "croesus": 12,
+   "lydia": 6
   },
   "斯科": {
    "cave-painting-bce40000": 2,
@@ -23563,6 +25728,9 @@
   "斯蒂": {
    "lascaux": 1,
    "thomsen": 8
+  },
+  "斯金": {
+   "ch02-fig04-bce0560": 6
   },
   "新三": {
    "three-age-system": 3
@@ -23669,7 +25837,10 @@
    "arnhem-land-aboriginal-artists": 4
   },
   "族群": {
-   "hunters-and-gatherers": 3
+   "assyrians": 4,
+   "hittites": 4,
+   "hunters-and-gatherers": 3,
+   "persians": 6
   },
   "旗帜": {
    "seal-undated": 4
@@ -23782,21 +25953,33 @@
   "早期": {
    "adze-bce7000": 3,
    "arnhem-land": 2,
+   "assyrians": 3,
    "aurignacian": 2,
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 3,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 7,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3,
    "chariot-undated": 3,
    "city-state": 4,
    "clay": 2,
    "coin-undated": 3,
+   "croesus": 3,
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
+   "cyrus-the-great": 3,
+   "hittites": 3,
    "homo-habilis": 3,
    "homo-sapiens": 4,
+   "iron": 3,
    "jomon": 10,
+   "lydia": 3,
    "mesopotamia": 3,
    "mumford": 3,
    "paleolithic": 12,
+   "persians": 3,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 3,
@@ -23810,12 +25993,24 @@
    "wheeled-vehicle-bce3500": 3
   },
   "早期文明": {
+   "assyrians": 3,
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "coin-undated": 3,
+   "croesus": 3,
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
+   "cyrus-the-great": 3,
+   "hittites": 3,
+   "iron": 3,
+   "lydia": 3,
    "mesopotamia": 3,
+   "persians": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 3,
    "seal-undated": 3,
@@ -23832,7 +26027,12 @@
   },
   "早的": {
    "coin-undated": 3,
+   "croesus": 3,
+   "lydia": 3,
    "plow-6000bp": 3
+  },
+  "早硬": {
+   "ch02-fig04-bce0560": 1
   },
   "时产": {
    "cylinder-seal-bce3400": 1
@@ -23851,6 +26051,7 @@
    "homo-habilis": 3,
    "homo-sapiens": 1,
    "hunters-and-gatherers": 10,
+   "iron": 4,
    "jomon": 14,
    "langdale-pike-axe-factory": 3,
    "lascaux": 5,
@@ -23891,10 +26092,14 @@
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig05-bce5000": 5,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig04-bce0560": 1,
    "coin-undated": 1,
+   "croesus": 5,
    "dugout-canoe-bce9000": 5,
    "handaxe-bce1700000": 2,
    "jomon": 6,
+   "lydia": 3,
    "neolithic": 5,
    "oldowan": 2,
    "tassili-rock-art-bce2500": 2,
@@ -24005,6 +26210,9 @@
    "mumford": 3,
    "transformations-of-man": 3
   },
+  "明确": {
+   "ch02-fig04-bce0560": 1
+  },
   "明约": {
    "potters-wheel-undated": 2
   },
@@ -24075,6 +26283,9 @@
   "是二": {
    "chariot-undated": 3
   },
+  "是亚": {
+   "assyrians": 3
+  },
   "是产": {
    "greenstone": 3
   },
@@ -24111,6 +26322,11 @@
   },
   "是候": {
    "holmgaard-bow-bce9000": 3
+  },
+  "是克": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 2,
+   "lydia": 3
   },
   "是兰": {
    "ch01-fig04-bce3500": 3
@@ -24167,7 +26383,9 @@
    "oldowan": 2
   },
   "是卡": {
-   "chariot-undated": 3
+   "battle-of-kadesh-bce1274": 3,
+   "chariot-undated": 3,
+   "hittites": 3
   },
   "是印": {
    "cuneiform": 2,
@@ -24186,6 +26404,10 @@
   "是同": {
    "homo-sapiens": 2
   },
+  "是吕": {
+   "croesus": 7,
+   "lydia": 3
+  },
   "是否": {
    "handaxe-bce1700000": 2,
    "homo-neanderthalensis": 2,
@@ -24202,6 +26424,9 @@
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3,
    "coin-undated": 3,
    "pot-bce12000": 3,
    "seal-undated": 3
@@ -24211,6 +26436,7 @@
   },
   "是地": {
    "acheulean": 4,
+   "lydia": 2,
    "oldowan": 2
   },
   "是坦": {
@@ -24229,6 +26455,7 @@
   "是奥": {
    "ch01-fig01-undated": 3,
    "ch01-fig03-bce37000": 3,
+   "ch02-fig01-bce4500": 3,
    "mode-1-to-mode-5": 3,
    "olduvai-gorge": 2,
    "ubaid": 3
@@ -24242,7 +26469,11 @@
   "是它": {
    "levallois": 2
   },
+  "是安": {
+   "lydia": 1
+  },
   "是定": {
+   "hittites": 1,
    "neolithic": 2
   },
   "是对": {
@@ -24250,6 +26481,10 @@
    "clay": 1,
    "jomon": 2,
    "levallois": 2
+  },
+  "是居": {
+   "cyrus-the-great": 3,
+   "persians": 3
   },
   "是岩": {
    "arnhem-land-aboriginal-artists": 2
@@ -24264,6 +26499,10 @@
   },
   "是已": {
    "ch01-fig02-bce500000": 2
+  },
+  "是巴": {
+   "cyrus-the-great": 3,
+   "persians": 1
   },
   "是带": {
    "wheeled-vehicle-bce3500": 2
@@ -24284,7 +26523,12 @@
    "sumer": 2
   },
   "是彩": {
+   "ch02-fig01-bce4500": 3,
    "ubaid": 3
+  },
+  "是战": {
+   "assyrians": 3,
+   "battle-of-kadesh-bce1274": 3
   },
   "是所": {
    "langdale-pike-axe-factory": 3
@@ -24364,18 +26608,28 @@
    "sickle-18000bp": 3
   },
   "是楔": {
+   "ch02-fig02-bce0400": 3,
    "sumer": 4
   },
   "是欧": {
    "tassili-rock-art-bce2500": 1
+  },
+  "是波": {
+   "cyrus-the-great": 3,
+   "persians": 3
   },
   "是洞": {
    "cave-painting-bce40000": 3,
    "lascaux": 8
   },
   "是源": {
+   "battle-of-kadesh-bce1274": 1,
+   "bronze": 2,
    "langdale-pike-axe-factory": 2,
    "lascaux": 2
+  },
+  "是源内所举": {
+   "battle-of-kadesh-bce1274": 1
   },
   "是溪": {
    "ch01-fig01-undated": 2
@@ -24427,7 +26681,10 @@
    "ch01-fig02-bce500000": 2
   },
   "是硬": {
-   "coin-undated": 3
+   "ch02-fig04-bce0560": 3,
+   "coin-undated": 3,
+   "lydia": 2,
+   "persians": 2
   },
   "是社": {
    "city-state": 2,
@@ -24439,6 +26696,8 @@
   },
   "是第": {
    "dugout-canoe-bce9000": 5,
+   "hittites": 3,
+   "iron": 1,
    "plow-6000bp": 3
   },
   "是细": {
@@ -24519,6 +26778,10 @@
    "neolithic": 2,
    "olduvai-gorge": 2
   },
+  "是赫": {
+   "battle-of-kadesh-bce1274": 3,
+   "hittites": 2
+  },
   "是路": {
    "leakey": 2
   },
@@ -24537,6 +26800,18 @@
   },
   "是重": {
    "tassili-rock-art-bce2500": 2
+  },
+  "是铁": {
+   "assyrians": 3,
+   "bronze": 3,
+   "hittites": 3,
+   "iron": 7
+  },
+  "是铜": {
+   "bronze": 1
+  },
+  "是铸": {
+   "ch02-fig04-bce0560": 1
   },
   "是链": {
    "langdale-pike-axe-factory": 2
@@ -24564,6 +26839,8 @@
    "levallois": 2
   },
   "是青": {
+   "bronze": 3,
+   "iron": 2,
    "stone-age": 2
   },
   "是馆": {
@@ -24571,6 +26848,7 @@
   },
   "是首": {
    "chariot-undated": 1,
+   "hittites": 1,
    "sumer": 2
   },
   "显区": {
@@ -24652,6 +26930,7 @@
    "cave-painting-bce40000": 2
   },
   "更具": {
+   "bronze": 1,
    "handaxe-bce1700000": 2,
    "mode-1-to-mode-5": 5
   },
@@ -24723,9 +27002,12 @@
   "最早": {
    "aurignacian": 2,
    "ch01-fig01-undated": 2,
+   "ch02-fig04-bce0560": 1,
    "coin-undated": 3,
+   "croesus": 3,
    "cuneiform": 3,
    "dugout-canoe-bce9000": 3,
+   "lydia": 3,
    "oldowan": 2,
    "olduvai-gorge": 3,
    "paleolithic": 2,
@@ -24736,8 +27018,13 @@
   "最早可能追溯至": {
    "plow-6000bp": 1
   },
+  "最有": {
+   "assyrians": 3,
+   "iron": 3
+  },
   "最终": {
-   "coin-undated": 2
+   "coin-undated": 2,
+   "persians": 3
   },
   "最重": {
    "cuneiform": 3,
@@ -24770,6 +27057,9 @@
    "mode-1-to-mode-5": 4,
    "mousterian": 1
   },
+  "有军": {
+   "hittites": 1
+  },
   "有凹": {
    "holmgaard-bow-bce9000": 2
   },
@@ -24791,6 +27081,9 @@
   "有各": {
    "sumer": 2
   },
+  "有国": {
+   "persians": 1
+  },
   "有城": {
    "city-state": 2
   },
@@ -24807,6 +27100,10 @@
    "ch01-fig05-bce5000": 2,
    "clay": 2,
    "pot-bce12000": 2
+  },
+  "有效": {
+   "assyrians": 3,
+   "iron": 3
   },
   "有数": {
    "arnhem-land": 2
@@ -24858,8 +27155,18 @@
   "有骨": {
    "aurignacian": 2
   },
+  "服了": {
+   "persians": 1
+  },
   "服务": {
    "coin-undated": 3
+  },
+  "服巴": {
+   "cyrus-the-great": 3,
+   "persians": 2
+  },
+  "服整": {
+   "persians": 3
   },
   "朝拜": {
    "cave-painting-bce40000": 2
@@ -24907,6 +27214,7 @@
    "cave-painting-bce40000": 3
   },
   "期工": {
+   "ch02-fig01-bce4500": 2,
    "clay": 2,
    "jomon": 2,
    "pot-bce12000": 2
@@ -24917,15 +27225,30 @@
   "期并": {
    "mesolithic": 2
   },
+  "期彩": {
+   "ch02-fig01-bce4500": 1
+  },
   "期文": {
+   "assyrians": 3,
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "coin-undated": 3,
+   "croesus": 3,
    "cuneiform": 3,
    "cylinder-seal-bce3400": 3,
+   "cyrus-the-great": 3,
+   "hittites": 3,
+   "iron": 3,
    "jomon": 3,
+   "lydia": 3,
    "mesopotamia": 3,
    "mumford": 3,
+   "persians": 3,
    "plow-6000bp": 3,
    "potters-wheel-undated": 3,
    "seal-undated": 3,
@@ -24952,6 +27275,7 @@
   },
   "期的": {
    "ch01-fig03-bce37000": 2,
+   "ch02-fig04-bce0560": 1,
    "city-state": 1,
    "dugout-canoe-bce9000": 2,
    "handaxe-bce1700000": 2,
@@ -24974,6 +27298,9 @@
   "期迁": {
    "aurignacian": 2,
    "ch01-fig03-bce37000": 2
+  },
+  "期铸": {
+   "croesus": 2
   },
   "期陶": {
    "jomon": 5
@@ -25045,6 +27372,7 @@
   },
   "未单": {
    "arnhem-land-aboriginal-artists": 2,
+   "cyrus-the-great": 2,
    "sumer": 2,
    "uruk": 2
   },
@@ -25068,12 +27396,18 @@
   "未建": {
    "daniel-wilson": 2
   },
+  "未明": {
+   "ch02-fig04-bce0560": 1
+  },
   "未核": {
    "ch01-fig01-undated": 24,
    "ch01-fig02-bce500000": 40,
    "ch01-fig03-bce37000": 16,
    "ch01-fig04-bce3500": 16,
    "ch01-fig05-bce5000": 16,
+   "ch02-fig01-bce4500": 16,
+   "ch02-fig02-bce0400": 16,
+   "ch02-fig04-bce0560": 16,
    "holmgaard-bow-bce9000": 16
   },
   "未点": {
@@ -25170,6 +27504,8 @@
    "world-history-roberts": 1
   },
   "本人": {
+   "croesus": 2,
+   "cyrus-the-great": 3,
    "thomsen": 4,
    "transformations-of-man": 1
   },
@@ -25188,34 +27524,45 @@
    "adze-bce7000": 3,
    "arnhem-land": 3,
    "arnhem-land-aboriginal-artists": 3,
+   "assyrians": 3,
    "aurignacian": 2,
+   "battle-of-kadesh-bce1274": 3,
+   "bronze": 5,
    "cave-painting-bce40000": 3,
    "ch01-fig01-undated": 3,
    "ch01-fig02-bce500000": 4,
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3,
    "chariot-undated": 3,
    "city-state": 3,
    "clay": 5,
    "coin-undated": 3,
+   "croesus": 3,
    "cuneiform": 5,
    "cylinder-seal-bce3400": 5,
+   "cyrus-the-great": 3,
    "daniel-wilson": 7,
    "dugout-canoe-bce9000": 3,
    "english-lake-district": 3,
    "greenstone": 3,
    "handaxe-bce1700000": 3,
+   "hittites": 3,
    "holmgaard-bow-bce9000": 3,
    "homo-habilis": 2,
    "homo-neanderthalensis": 2,
    "homo-sapiens": 2,
    "hunters-and-gatherers": 5,
+   "iron": 3,
    "jomon": 4,
    "langdale-pike-axe-factory": 3,
    "lascaux": 3,
    "leakey": 5,
    "levallois": 3,
+   "lydia": 6,
    "mesolithic": 4,
    "mesopotamia": 5,
    "mode-1-to-mode-5": 5,
@@ -25226,6 +27573,7 @@
    "oldowan": 2,
    "olduvai-gorge": 3,
    "paleolithic": 4,
+   "persians": 3,
    "plow-6000bp": 5,
    "pot-bce12000": 3,
    "potters-wheel-undated": 6,
@@ -25265,6 +27613,9 @@
   "本卡是书写系统": {
    "cuneiform": 2
   },
+  "本卡是亚述人族群": {
+   "assyrians": 3
+  },
   "本卡是具体生产点": {
    "langdale-pike-axe-factory": 2
   },
@@ -25288,7 +27639,13 @@
    "ch01-fig01-undated": 3,
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
-   "ch01-fig05-bce5000": 3
+   "ch01-fig05-bce5000": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3
+  },
+  "本卡是地区": {
+   "lydia": 2
   },
   "本卡是威尔逊个人": {
    "daniel-wilson": 2
@@ -25318,6 +27675,9 @@
   },
   "本卡是材料": {
    "clay": 3
+  },
+  "本卡是波斯人族群": {
+   "persians": 3
   },
   "本卡是物种": {
    "homo-sapiens": 2
@@ -25359,11 +27719,17 @@
   "本卡是英国的区域": {
    "english-lake-district": 1
   },
+  "本卡是赫梯人族群": {
+   "hittites": 2
+  },
   "本卡是路易斯": {
    "leakey": 2
   },
   "本卡是轮车型制": {
    "wheeled-vehicle-bce3500": 2
+  },
+  "本卡是铁这一材料": {
+   "iron": 3
   },
   "本卡是陶轮型制": {
    "potters-wheel-undated": 2
@@ -25542,7 +27908,10 @@
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
   },
   "权威": {
    "seal-undated": 3
@@ -25585,6 +27954,8 @@
   },
   "材料": {
    "acheulean": 2,
+   "assyrians": 3,
+   "bronze": 3,
    "ch01-fig04-bce3500": 2,
    "ch01-fig05-bce5000": 4,
    "clay": 13,
@@ -25592,6 +27963,7 @@
    "dugout-canoe-bce9000": 4,
    "english-lake-district": 5,
    "greenstone": 7,
+   "iron": 4,
    "jomon": 2,
    "three-age-system": 3,
    "wheeled-vehicle-bce3500": 3
@@ -25781,6 +28153,12 @@
   "林植": {
    "adze-bce7000": 2
   },
+  "枚吕": {
+   "ch02-fig04-bce0560": 1
+  },
+  "枚金": {
+   "ch02-fig04-bce0560": 2
+  },
   "果之": {
    "coin-undated": 1
   },
@@ -25835,7 +28213,8 @@
   },
   "标准": {
    "arnhem-land-aboriginal-artists": 2,
-   "coin-undated": 5
+   "coin-undated": 5,
+   "lydia": 3
   },
   "标准重量": {
    "coin-undated": 2
@@ -25965,7 +28344,11 @@
    "acheulean": 2
   },
   "梯人": {
-   "chariot-undated": 3
+   "battle-of-kadesh-bce1274": 7,
+   "bronze": 1,
+   "chariot-undated": 3,
+   "hittites": 13,
+   "iron": 3
   },
   "械装": {
    "potters-wheel-undated": 3
@@ -26006,10 +28389,12 @@
    "adze-bce7000": 2
   },
   "楔形": {
+   "ch02-fig02-bce0400": 24,
    "cuneiform": 17,
    "sumer": 6
   },
   "楔形文字": {
+   "ch02-fig02-bce0400": 3,
    "cuneiform": 13
   },
   "楔形的": {
@@ -26187,7 +28572,11 @@
    "handaxe-bce1700000": 4
   },
   "武器": {
+   "assyrians": 3,
+   "bronze": 2,
+   "hittites": 4,
    "holmgaard-bow-bce9000": 8,
+   "iron": 10,
    "mode-1-to-mode-5": 2
   },
   "武岩": {
@@ -26282,6 +28671,11 @@
   "比以": {
    "aurignacian": 2
   },
+  "比伦": {
+   "ch02-fig02-bce0400": 6,
+   "cyrus-the-great": 6,
+   "persians": 4
+  },
   "比其": {
    "stone-age": 2
   },
@@ -26351,8 +28745,14 @@
   "河附": {
    "mesopotamia": 3
   },
+  "治伊": {
+   "persians": 3
+  },
   "治时": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 1,
+   "croesus": 5,
+   "lydia": 3
   },
   "治模": {
    "uruk": 3
@@ -26361,6 +28761,7 @@
    "city-state": 3
   },
   "治者": {
+   "cyrus-the-great": 1,
    "seal-undated": 1
   },
   "沿用": {
@@ -26398,7 +28799,8 @@
    "pot-bce12000": 2
   },
   "泛分": {
-   "arnhem-land": 2
+   "arnhem-land": 2,
+   "ch02-fig01-bce4500": 1
   },
   "泛应": {
    "clay": 2,
@@ -26410,6 +28812,16 @@
   },
   "泛贸": {
    "ubaid": 3
+  },
+  "波斯": {
+   "cyrus-the-great": 12,
+   "persians": 21
+  },
+  "波斯人": {
+   "persians": 10
+  },
+  "波斯人征服巴比伦": {
+   "cyrus-the-great": 2
   },
   "泥制": {
    "potters-wheel-undated": 2
@@ -26578,6 +28990,9 @@
    "mesopotamia": 9,
    "seal-undated": 3
   },
+  "流士": {
+   "persians": 3
+  },
   "流或": {
    "ch01-fig01-undated": 2,
    "oldowan": 2
@@ -26617,6 +29032,12 @@
   },
   "涉拼": {
    "dugout-canoe-bce9000": 2
+  },
+  "深度": {
+   "ch02-fig01-bce4500": 1
+  },
+  "深度各异的碗": {
+   "ch02-fig01-bce4500": 1
   },
   "混合": {
    "homo-sapiens": 2
@@ -26673,11 +29094,16 @@
    "acheulean": 2,
    "arnhem-land": 6,
    "arnhem-land-aboriginal-artists": 6,
+   "assyrians": 1,
    "aurignacian": 2,
+   "battle-of-kadesh-bce1274": 1,
+   "bronze": 4,
    "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 1,
    "city-state": 5,
    "clay": 5,
    "cuneiform": 2,
+   "cyrus-the-great": 2,
    "daniel-wilson": 5,
    "dugout-canoe-bce9000": 5,
    "greenstone": 4,
@@ -26737,6 +29163,9 @@
   "源内先以": {
    "daniel-wilson": 2
   },
+  "源内另以": {
+   "bronze": 1
+  },
   "源内另作": {
    "clay": 2
   },
@@ -26795,6 +29224,7 @@
    "sumer": 2
   },
   "源内未单列建卡": {
+   "cyrus-the-great": 2,
    "uruk": 2
   },
   "源内未点名": {
@@ -26935,6 +29365,9 @@
    "ch01-fig05-bce5000": 2,
    "pot-bce12000": 2
   },
+  "热软": {
+   "iron": 3
+  },
   "然岩": {
    "acheulean": 2,
    "ch01-fig02-bce500000": 2,
@@ -26946,6 +29379,9 @@
   },
   "照点": {
    "lascaux": 2
+  },
+  "照的": {
+   "bronze": 2
   },
   "熟悉": {
    "holmgaard-bow-bce9000": 2
@@ -27026,13 +29462,19 @@
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
   },
   "版权信息": {
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
   },
   "版权行未见": {
    "ch01-fig02-bce500000": 2
@@ -27052,6 +29494,10 @@
    "world-history-a-new-perspective": 2,
    "world-history-roberts": 2
   },
+  "牌和": {
+   "bronze": 1,
+   "hittites": 1
+  },
   "牌标": {
    "seal-undated": 2
   },
@@ -27063,7 +29509,12 @@
    "aurignacian": 2,
    "homo-sapiens": 3
   },
+  "牛与": {
+   "croesus": 2
+  },
   "牛和": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1,
    "wheeled-vehicle-bce3500": 3
   },
   "牛的": {
@@ -27176,6 +29627,7 @@
   },
   "物的": {
    "ch01-fig05-bce5000": 2,
+   "ch02-fig04-bce0560": 1,
    "clay": 1,
    "cuneiform": 3,
    "jomon": 2,
@@ -27281,6 +29733,7 @@
    "plow-6000bp": 2
   },
   "犁的": {
+   "bronze": 3,
    "plow-6000bp": 4,
    "ubaid": 1
   },
@@ -27328,6 +29781,13 @@
    "levallois": 2,
    "mousterian": 2
   },
+  "狮子": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 4
+  },
+  "狮面": {
+   "croesus": 2
+  },
   "猎和": {
    "hunters-and-gatherers": 7,
    "neolithic": 2
@@ -27372,10 +29832,27 @@
    "neolithic": 2
   },
   "王克": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 1,
+   "croesus": 1,
+   "lydia": 3
+  },
+  "王国": {
+   "lydia": 6
+  },
+  "王本": {
+   "croesus": 2
   },
   "王统": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 1,
+   "lydia": 3
+  },
+  "王肖": {
+   "persians": 3
+  },
+  "王自": {
+   "croesus": 1
   },
   "玛卡": {
    "ch01-fig01-undated": 15
@@ -27614,6 +30091,8 @@
    "chariot-undated": 2
   },
   "用于": {
+   "assyrians": 3,
+   "battle-of-kadesh-bce1274": 3,
    "ch01-fig02-bce500000": 2,
    "ch01-fig05-bce5000": 2,
    "chariot-undated": 1,
@@ -27621,6 +30100,7 @@
    "cuneiform": 6,
    "greenstone": 2,
    "handaxe-bce1700000": 2,
+   "iron": 3,
    "mode-1-to-mode-5": 2,
    "oldowan": 4,
    "seal-undated": 1,
@@ -27673,7 +30153,9 @@
    "oldowan": 2
   },
   "用战": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 1,
+   "chariot-undated": 1,
+   "hittites": 3
   },
   "用打": {
    "ch01-fig04-bce3500": 2,
@@ -27753,16 +30235,21 @@
    "ch01-fig05-bce5000": 1,
    "pot-bce12000": 1
   },
+  "用角": {
+   "iron": 3
+  },
   "用车": {
    "chariot-undated": 1
   },
   "用途": {
    "adze-bce7000": 3,
+   "assyrians": 3,
    "ch01-fig02-bce500000": 4,
    "ch01-fig05-bce5000": 1,
    "clay": 1,
    "daniel-wilson": 2,
    "handaxe-bce1700000": 5,
+   "iron": 1,
    "jomon": 2,
    "pot-bce12000": 5,
    "sumer": 2,
@@ -27780,6 +30267,15 @@
   },
   "用途清单从清地": {
    "adze-bce7000": 2
+  },
+  "用铁": {
+   "bronze": 1,
+   "hittites": 3,
+   "iron": 3
+  },
+  "用铜": {
+   "bronze": 1,
+   "hittites": 1
   },
   "用锤": {
    "handaxe-bce1700000": 2
@@ -28031,6 +30527,7 @@
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 3,
    "ch01-fig05-bce5000": 1,
+   "ch02-fig01-bce4500": 1,
    "coin-undated": 2,
    "english-lake-district": 1,
    "homo-neanderthalensis": 4,
@@ -28135,8 +30632,12 @@
    "three-age-system": 1
   },
   "的例": {
+   "battle-of-kadesh-bce1274": 1,
    "greenstone": 2,
    "tassili-rock-art-bce2500": 1
+  },
+  "的例子": {
+   "battle-of-kadesh-bce1274": 1
   },
   "的保": {
    "city-state": 3,
@@ -28220,6 +30721,9 @@
   "的博": {
    "national-museum-of-denmark": 1
   },
+  "的卡": {
+   "hittites": 1
+  },
   "的印": {
    "cylinder-seal-bce3400": 1
   },
@@ -28273,10 +30777,15 @@
    "cuneiform": 2
   },
   "的吕": {
-   "coin-undated": 2
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 2,
+   "lydia": 1
   },
   "的吕底亚金币单件": {
    "coin-undated": 1
+  },
+  "的含": {
+   "ch02-fig04-bce0560": 1
   },
   "的命": {
    "leakey": 2,
@@ -28307,6 +30816,7 @@
    "acheulean": 1
   },
   "的地": {
+   "lydia": 1,
    "mesopotamia": 3
   },
   "的场": {
@@ -28381,6 +30891,9 @@
    "ch01-fig05-bce5000": 2,
    "langdale-pike-axe-factory": 2
   },
+  "的对": {
+   "bronze": 1
+  },
   "的小": {
    "hunters-and-gatherers": 3,
    "mumford": 2,
@@ -28397,6 +30910,7 @@
   },
   "的工": {
    "aurignacian": 2,
+   "bronze": 1,
    "ch01-fig01-undated": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 1,
@@ -28407,6 +30921,9 @@
    "olduvai-gorge": 8,
    "three-age-system": 2,
    "ubaid": 2
+  },
+  "的巴": {
+   "ch02-fig02-bce0400": 1
   },
   "的年": {
    "ch01-fig03-bce37000": 2,
@@ -28452,11 +30969,18 @@
    "jomon": 2,
    "pot-bce12000": 2
   },
+  "的情": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1
+  },
   "的成": {
    "ch01-fig05-bce5000": 2,
    "clay": 3,
    "english-lake-district": 2,
    "jomon": 2
+  },
+  "的战": {
+   "battle-of-kadesh-bce1274": 1
   },
   "的扁": {
    "adze-bce7000": 1,
@@ -28494,6 +31018,13 @@
   "的改": {
    "plow-6000bp": 2
   },
+  "的效": {
+   "bronze": 2
+  },
+  "的敌": {
+   "bronze": 1,
+   "hittites": 1
+  },
   "的数": {
    "arnhem-land-aboriginal-artists": 2
   },
@@ -28514,6 +31045,11 @@
    "levallois": 3,
    "mousterian": 2,
    "thomsen": 2
+  },
+  "的族": {
+   "assyrians": 1,
+   "hittites": 1,
+   "persians": 3
   },
   "的早": {
    "arnhem-land": 2,
@@ -28537,6 +31073,7 @@
    "tassili-rock-art-bce2500": 2
   },
   "的最": {
+   "ch02-fig04-bce0560": 1,
    "clay": 2,
    "dugout-canoe-bce9000": 3,
    "neolithic": 1,
@@ -28625,6 +31162,9 @@
   "的界": {
    "coin-undated": 2
   },
+  "的盔": {
+   "assyrians": 3
+  },
   "的目": {
    "ch01-fig01-undated": 2,
    "three-age-system": 2
@@ -28662,10 +31202,15 @@
   "的硬": {
    "ch01-fig04-bce3500": 5,
    "coin-undated": 6,
-   "langdale-pike-axe-factory": 2
+   "croesus": 3,
+   "langdale-pike-axe-factory": 2,
+   "lydia": 6
   },
   "的碎": {
    "ch01-fig01-undated": 2
+  },
+  "的碗": {
+   "ch02-fig01-bce4500": 1
   },
   "的示": {
    "langdale-pike-axe-factory": 2
@@ -28674,7 +31219,9 @@
    "sumer": 2
   },
   "的种": {
-   "chariot-undated": 1
+   "chariot-undated": 1,
+   "hittites": 6,
+   "iron": 1
   },
   "的穴": {
    "levallois": 1
@@ -28712,6 +31259,7 @@
    "tassili-rock-art-bce2500": 2
   },
   "的统": {
+   "cyrus-the-great": 1,
    "sumer": 2
   },
   "的绳": {
@@ -28760,6 +31308,7 @@
    "dugout-canoe-bce9000": 1
   },
   "的苏": {
+   "ch02-fig02-bce0400": 1,
    "city-state": 1,
    "mesopotamia": 2
   },
@@ -28795,6 +31344,9 @@
    "coin-undated": 3,
    "cuneiform": 3
   },
+  "的赫": {
+   "hittites": 1
+  },
   "的起": {
    "potters-wheel-undated": 2
   },
@@ -28808,6 +31360,9 @@
    "chariot-undated": 3,
    "potters-wheel-undated": 1,
    "wheeled-vehicle-bce3500": 6
+  },
+  "的较": {
+   "bronze": 2
   },
   "的造": {
    "lascaux": 2
@@ -28878,6 +31433,10 @@
    "clay": 1,
    "jomon": 2,
    "pot-bce12000": 2
+  },
+  "盔甲": {
+   "assyrians": 3,
+   "iron": 4
   },
   "盖子": {
    "seal-undated": 3
@@ -28979,6 +31538,7 @@
    "paleolithic": 2
   },
   "相对": {
+   "hittites": 1,
    "hunters-and-gatherers": 4
   },
   "相应": {
@@ -29003,6 +31563,10 @@
   },
   "盾照": {
    "daniel-wilson": 2
+  },
+  "盾牌": {
+   "bronze": 1,
+   "hittites": 1
   },
   "看作": {
    "potters-wheel-undated": 3
@@ -29063,7 +31627,9 @@
    "oldowan": 1
   },
   "石之": {
-   "chariot-undated": 6
+   "battle-of-kadesh-bce1274": 13,
+   "chariot-undated": 6,
+   "hittites": 6
   },
   "石以": {
    "ch01-fig01-undated": 2,
@@ -29319,10 +31885,17 @@
    "cylinder-seal-bce3400": 5
   },
   "硬币": {
-   "coin-undated": 30
+   "ch02-fig04-bce0560": 10,
+   "coin-undated": 30,
+   "croesus": 9,
+   "lydia": 14,
+   "persians": 5
   },
   "硬币是价值的象征": {
    "coin-undated": 1
+  },
+  "硬度": {
+   "iron": 3
   },
   "硬石": {
    "ch01-fig04-bce3500": 10,
@@ -29332,6 +31905,12 @@
   },
   "硬石开采": {
    "english-lake-district": 3
+  },
+  "硬金": {
+   "iron": 3
+  },
+  "硬金属": {
+   "iron": 2
   },
   "确保": {
    "seal-undated": 1
@@ -29352,6 +31931,9 @@
   "碎片": {
    "ch01-fig01-undated": 2,
    "levallois": 2
+  },
+  "碗": {
+   "ch02-fig01-bce4500": 3
   },
   "碗这": {
    "uruk": 1
@@ -29396,7 +31978,10 @@
    "ch01-fig02-bce500000": 1,
    "ch01-fig03-bce37000": 3,
    "ch01-fig04-bce3500": 3,
-   "ch01-fig05-bce5000": 3
+   "ch01-fig05-bce5000": 3,
+   "ch02-fig01-bce4500": 3,
+   "ch02-fig02-bce0400": 3,
+   "ch02-fig04-bce0560": 3
   },
   "示之": {
    "handaxe-bce1700000": 2
@@ -29429,6 +32014,9 @@
    "ch01-fig03-bce37000": 1,
    "ch01-fig04-bce3500": 1,
    "ch01-fig05-bce5000": 1,
+   "ch02-fig01-bce4500": 1,
+   "ch02-fig02-bce0400": 1,
+   "ch02-fig04-bce0560": 1,
    "seal-undated": 1
   },
   "示经": {
@@ -29553,7 +32141,9 @@
    "mode-1-to-mode-5": 2
   },
   "种族": {
-   "chariot-undated": 1
+   "chariot-undated": 1,
+   "hittites": 6,
+   "iron": 1
   },
   "种物": {
    "ch01-fig05-bce5000": 2,
@@ -29564,6 +32154,9 @@
   "种用": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "种硬": {
+   "iron": 1
   },
   "种种": {
    "city-state": 1
@@ -29587,6 +32180,12 @@
   "种译": {
    "aurignacian": 2,
    "oldowan": 2
+  },
+  "种较": {
+   "bronze": 1
+  },
+  "种金": {
+   "bronze": 1
   },
   "科恩": {
    "ch01-fig02-bce500000": 2,
@@ -29621,6 +32220,7 @@
    "pot-bce12000": 4
   },
   "称其": {
+   "assyrians": 1,
    "holmgaard-bow-bce9000": 2,
    "hunters-and-gatherers": 1,
    "levallois": 1,
@@ -29639,6 +32239,9 @@
   },
   "称它": {
    "holmgaard-bow-bce9000": 1
+  },
+  "称彩": {
+   "ch02-fig01-bce4500": 1
   },
   "称性": {
    "ch01-fig02-bce500000": 2,
@@ -29920,7 +32523,9 @@
   },
   "第一": {
    "dugout-canoe-bce9000": 11,
+   "hittites": 3,
    "homo-habilis": 3,
+   "iron": 3,
    "leakey": 5,
    "neolithic": 2,
    "olduvai-gorge": 3,
@@ -30040,8 +32645,11 @@
    "holmgaard-bow-bce9000": 2
   },
   "米亚": {
+   "assyrians": 1,
+   "ch02-fig02-bce0400": 3,
    "city-state": 3,
    "mesopotamia": 12,
+   "persians": 1,
    "sumer": 14,
    "ubaid": 7,
    "uruk": 5,
@@ -30219,6 +32827,7 @@
    "three-age-system": 2
   },
   "系统": {
+   "ch02-fig02-bce0400": 3,
    "coin-undated": 8,
    "cuneiform": 10,
    "daniel-wilson": 3,
@@ -30239,8 +32848,11 @@
    "three-age-system": 2
   },
   "索不": {
+   "assyrians": 1,
+   "ch02-fig02-bce0400": 3,
    "city-state": 3,
    "mesopotamia": 12,
+   "persians": 1,
    "sumer": 14,
    "ubaid": 7,
    "uruk": 5,
@@ -30325,6 +32937,9 @@
    "thomsen": 3,
    "three-age-system": 3
   },
+  "纪吕": {
+   "lydia": 2
+  },
   "纪安": {
    "coin-undated": 1
   },
@@ -30338,6 +32953,9 @@
   },
   "纪由": {
    "coin-undated": 2
+  },
+  "纪至": {
+   "ch02-fig02-bce0400": 3
   },
   "纳与": {
    "homo-sapiens": 1
@@ -30360,7 +32978,9 @@
    "seal-undated": 1
   },
   "纳托": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "hittites": 4,
+   "lydia": 9
   },
   "纳文": {
    "aurignacian": 6,
@@ -30448,6 +33068,9 @@
    "mumford": 2,
    "transformations-of-man": 2
   },
+  "终征": {
+   "persians": 3
+  },
   "终成": {
    "coin-undated": 2
   },
@@ -30500,6 +33123,10 @@
   "结论": {
    "ch01-fig02-bce500000": 2
   },
+  "绘一": {
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1
+  },
   "绘于": {
    "tassili-rock-art-bce2500": 2
   },
@@ -30512,6 +33139,9 @@
   },
   "绘日": {
    "cave-painting-bce40000": 1
+  },
+  "绘牛": {
+   "croesus": 2
   },
   "绘画": {
    "arnhem-land": 3,
@@ -30605,7 +33235,12 @@
    "three-age-system": 3
   },
   "统治": {
+   "ch02-fig04-bce0560": 1,
    "coin-undated": 1,
+   "croesus": 5,
+   "cyrus-the-great": 1,
+   "lydia": 3,
+   "persians": 3,
    "seal-undated": 1
   },
   "统的": {
@@ -30740,7 +33375,10 @@
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 2,
    "ch01-fig04-bce3500": 2,
-   "ch01-fig05-bce5000": 2
+   "ch01-fig05-bce5000": 2,
+   "ch02-fig01-bce4500": 2,
+   "ch02-fig02-bce0400": 2,
+   "ch02-fig04-bce0560": 2
   },
   "罐不": {
    "jomon": 2,
@@ -30782,6 +33420,9 @@
   "网络": {
    "ubaid": 3
   },
+  "罗伊": {
+   "croesus": 6
+  },
   "罗伯": {
    "world-history-a-new-perspective": 3,
    "world-history-roberts": 2
@@ -30803,12 +33444,16 @@
    "cave-painting-bce40000": 2
   },
   "署了": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 1,
+   "chariot-undated": 1,
+   "hittites": 1
   },
   "署文": {
    "seal-undated": 3
   },
   "美尔": {
+   "bronze": 3,
+   "ch02-fig02-bce0400": 11,
    "chariot-undated": 3,
    "city-state": 9,
    "coin-undated": 4,
@@ -30822,14 +33467,18 @@
    "uruk": 8
   },
   "美索": {
+   "assyrians": 1,
+   "ch02-fig02-bce0400": 3,
    "city-state": 3,
    "mesopotamia": 12,
+   "persians": 1,
    "sumer": 14,
    "ubaid": 7,
    "uruk": 5,
    "wheeled-vehicle-bce3500": 1
   },
   "美索不达米亚": {
+   "ch02-fig02-bce0400": 2,
    "city-state": 3,
    "mesopotamia": 10,
    "sumer": 5,
@@ -30844,6 +33493,7 @@
   },
   "群体": {
    "arnhem-land-aboriginal-artists": 10,
+   "cyrus-the-great": 3,
    "homo-neanderthalensis": 2,
    "hunters-and-gatherers": 14,
    "neolithic": 3,
@@ -31093,6 +33743,9 @@
    "stone-age": 2,
    "tassili-rock-art-bce2500": 3
   },
+  "耐久": {
+   "assyrians": 3
+  },
   "耕作": {
    "hunters-and-gatherers": 5,
    "neolithic": 3,
@@ -31135,6 +33788,9 @@
   "肉刀": {
    "acheulean": 3
   },
+  "肖像": {
+   "persians": 3
+  },
   "能人": {
    "homo-habilis": 20,
    "homo-sapiens": 4,
@@ -31152,6 +33808,9 @@
   },
   "能从": {
    "cave-painting-bce40000": 2
+  },
+  "能代": {
+   "croesus": 3
   },
   "能保": {
    "clay": 2
@@ -31186,6 +33845,8 @@
    "mousterian": 2
   },
   "能是": {
+   "hittites": 3,
+   "iron": 1,
    "plow-6000bp": 3,
    "pot-bce12000": 2,
    "potters-wheel-undated": 4,
@@ -31196,6 +33857,9 @@
   },
   "能用": {
    "greenstone": 2
+  },
+  "能第": {
+   "iron": 2
   },
   "能自": {
    "ch01-fig05-bce5000": 2,
@@ -31237,6 +33901,12 @@
    "ch01-fig05-bce5000": 2,
    "clay": 4,
    "pot-bce12000": 3
+  },
+  "自叙": {
+   "ch02-fig01-bce4500": 1
+  },
+  "自己": {
+   "croesus": 3
   },
   "自我": {
    "aurignacian": 2,
@@ -31286,11 +33956,14 @@
    "uruk": 1
   },
   "至公": {
+   "ch02-fig02-bce0400": 3,
    "coin-undated": 3,
+   "croesus": 3,
    "greenstone": 2,
    "jomon": 3,
    "langdale-pike-axe-factory": 3,
    "lascaux": 3,
+   "lydia": 1,
    "mesolithic": 3,
    "neolithic": 3,
    "paleolithic": 2,
@@ -31420,6 +34093,8 @@
    "daniel-wilson": 2
   },
   "苏美": {
+   "bronze": 3,
+   "ch02-fig02-bce0400": 11,
    "chariot-undated": 3,
    "city-state": 9,
    "coin-undated": 4,
@@ -31443,6 +34118,7 @@
    "sumer": 2
   },
   "苏美尔文": {
+   "ch02-fig02-bce0400": 2,
    "sumer": 2
   },
   "苏美尔文明": {
@@ -31568,7 +34244,10 @@
    "lascaux": 2
   },
   "萨斯": {
-   "coin-undated": 1
+   "ch02-fig04-bce0560": 10,
+   "coin-undated": 1,
+   "croesus": 12,
+   "lydia": 6
   },
   "落建": {
    "adze-bce7000": 2
@@ -31677,6 +34356,12 @@
   },
   "表为": {
    "mode-1-to-mode-5": 2
+  },
+  "表他": {
+   "croesus": 2
+  },
+  "表克": {
+   "croesus": 1
   },
   "表器": {
    "aurignacian": 3,
@@ -31795,6 +34480,8 @@
   },
   "裁定": {
    "cuneiform": 2,
+   "iron": 3,
+   "lydia": 3,
    "ubaid": 3
   },
   "裂处": {
@@ -31807,6 +34494,7 @@
    "adze-bce7000": 2
   },
   "装备": {
+   "assyrians": 3,
    "chariot-undated": 3
   },
   "装柄": {
@@ -31843,7 +34531,11 @@
    "lascaux": 1
   },
   "西部": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "lydia": 6
+  },
+  "要先": {
+   "iron": 1
   },
   "要关": {
    "cuneiform": 2
@@ -31938,7 +34630,8 @@
    "mode-1-to-mode-5": 2
   },
   "角色": {
-   "homo-habilis": 2
+   "homo-habilis": 2,
+   "iron": 3
   },
   "解制": {
    "thomsen": 2,
@@ -32199,6 +34892,9 @@
   "语层": {
    "daniel-wilson": 2
   },
+  "语楔": {
+   "ch02-fig02-bce0400": 18
+  },
   "语的": {
    "daniel-wilson": 5,
    "national-museum-of-denmark": 1,
@@ -32307,6 +35003,7 @@
    "homo-sapiens": 2
   },
   "贝德": {
+   "ch02-fig01-bce4500": 29,
    "mesopotamia": 3,
    "plow-6000bp": 1,
    "potters-wheel-undated": 6,
@@ -32326,6 +35023,7 @@
   },
   "货币": {
    "coin-undated": 25,
+   "persians": 6,
    "sumer": 2
   },
   "货物": {
@@ -32369,7 +35067,23 @@
    "holmgaard-bow-bce9000": 4
   },
   "赫梯": {
-   "chariot-undated": 3
+   "battle-of-kadesh-bce1274": 13,
+   "bronze": 1,
+   "chariot-undated": 3,
+   "hittites": 19,
+   "iron": 3
+  },
+  "赫梯人": {
+   "hittites": 10
+  },
+  "赫梯人对抗埃及人": {
+   "battle-of-kadesh-bce1274": 2
+  },
+  "赫梯人用铁制武器": {
+   "bronze": 1
+  },
+  "赫梯人部署了": {
+   "battle-of-kadesh-bce1274": 1
   },
   "走打": {
    "greenstone": 2
@@ -32411,6 +35125,10 @@
   "超出": {
    "ch01-fig02-bce500000": 2,
    "handaxe-bce1700000": 2
+  },
+  "越性": {
+   "bronze": 1,
+   "hittites": 1
   },
   "足城": {
    "wheeled-vehicle-bce3500": 3
@@ -32467,6 +35185,9 @@
   "车后": {
    "chariot-undated": 1
   },
+  "车和": {
+   "assyrians": 3
+  },
   "车型": {
    "chariot-undated": 2,
    "wheeled-vehicle-bce3500": 2
@@ -32480,8 +35201,12 @@
   "车牲": {
    "wheeled-vehicle-bce3500": 2
   },
+  "车用": {
+   "battle-of-kadesh-bce1274": 3
+  },
   "车的": {
    "chariot-undated": 1,
+   "hittites": 3,
    "wheeled-vehicle-bce3500": 1
   },
   "车等": {
@@ -32592,6 +35317,12 @@
   "轮这": {
    "potters-wheel-undated": 1
   },
+  "软化": {
+   "iron": 3
+  },
+  "软金": {
+   "bronze": 4
+  },
   "轴穿": {
    "wheeled-vehicle-bce3500": 3
   },
@@ -32613,14 +35344,26 @@
   "较为": {
    "mesopotamia": 3
   },
+  "较使": {
+   "bronze": 1
+  },
+  "较软": {
+   "bronze": 4
+  },
   "辆": {
    "chariot-undated": 2
   },
   "辆战": {
-   "chariot-undated": 1
+   "battle-of-kadesh-bce1274": 3,
+   "chariot-undated": 1,
+   "hittites": 3
   },
   "辆战车": {
-   "chariot-undated": 1
+   "chariot-undated": 1,
+   "hittites": 3
+  },
+  "辆战车用于进攻": {
+   "battle-of-kadesh-bce1274": 3
   },
   "辐条": {
    "chariot-undated": 3,
@@ -32650,8 +35393,11 @@
    "seal-undated": 1
   },
   "达米": {
+   "assyrians": 1,
+   "ch02-fig02-bce0400": 3,
    "city-state": 3,
    "mesopotamia": 12,
+   "persians": 1,
    "sumer": 14,
    "ubaid": 7,
    "uruk": 5,
@@ -32681,9 +35427,11 @@
    "city-state": 3
   },
   "运用": {
+   "battle-of-kadesh-bce1274": 1,
    "ch01-fig05-bce5000": 2,
    "chariot-undated": 1,
    "clay": 3,
+   "hittites": 3,
    "jomon": 2
   },
   "运载": {
@@ -32706,6 +35454,12 @@
   },
   "近年均被否定": {
    "cave-painting-bce40000": 2
+  },
+  "还为": {
+   "assyrians": 1
+  },
+  "还为士兵装备武器": {
+   "assyrians": 1
   },
   "还可": {
    "plow-6000bp": 3
@@ -32810,6 +35564,9 @@
   "进带": {
    "chariot-undated": 3
   },
+  "进攻": {
+   "battle-of-kadesh-bce1274": 3
+  },
   "进物": {
    "holmgaard-bow-bce9000": 3
   },
@@ -32828,6 +35585,7 @@
    "plow-6000bp": 2
   },
   "进青": {
+   "bronze": 3,
    "plow-6000bp": 3
   },
   "远早": {
@@ -32839,7 +35597,9 @@
    "ch01-fig04-bce3500": 4
   },
   "迭石": {
-   "chariot-undated": 6
+   "battle-of-kadesh-bce1274": 13,
+   "chariot-undated": 6,
+   "hittites": 6
   },
   "述为": {
    "homo-habilis": 1
@@ -32848,7 +35608,9 @@
    "sumer": 1
   },
   "述人": {
-   "chariot-undated": 3
+   "assyrians": 13,
+   "chariot-undated": 3,
+   "iron": 3
   },
   "述以": {
    "neolithic": 3
@@ -32982,6 +35744,12 @@
   "通体磨光": {
    "levallois": 2
   },
+  "通用": {
+   "iron": 3
+  },
+  "通用角色": {
+   "iron": 3
+  },
   "通行": {
    "city-state": 2,
    "hunters-and-gatherers": 2,
@@ -33009,7 +35777,9 @@
    "greenstone": 2
   },
   "造出": {
-   "coin-undated": 1
+   "coin-undated": 1,
+   "iron": 1,
+   "lydia": 1
   },
   "造分": {
    "three-age-system": 3
@@ -33026,6 +35796,9 @@
   },
   "造弓": {
    "holmgaard-bow-bce9000": 3
+  },
+  "造形": {
+   "iron": 2
   },
   "造彩": {
    "ubaid": 2
@@ -33053,8 +35826,12 @@
   "造更": {
    "chariot-undated": 2
   },
+  "造最": {
+   "croesus": 2
+  },
   "造标": {
-   "coin-undated": 2
+   "coin-undated": 2,
+   "lydia": 2
   },
   "造物": {
    "arnhem-land": 2,
@@ -33210,6 +35987,7 @@
    "cave-painting-bce40000": 3,
    "coin-undated": 1,
    "lascaux": 2,
+   "lydia": 2,
    "mode-1-to-mode-5": 2,
    "sumer": 4
   },
@@ -33217,7 +35995,9 @@
    "paleolithic": 2
   },
   "部署": {
-   "chariot-undated": 3
+   "battle-of-kadesh-bce1274": 5,
+   "chariot-undated": 3,
+   "hittites": 3
   },
   "部贸": {
    "uruk": 1
@@ -33318,7 +36098,8 @@
    "tassili-rock-art-bce2500": 5
   },
   "重量": {
-   "coin-undated": 5
+   "coin-undated": 5,
+   "lydia": 3
   },
   "量为": {
    "potters-wheel-undated": 2
@@ -33327,7 +36108,8 @@
    "uruk": 3
   },
   "量的": {
-   "coin-undated": 3
+   "coin-undated": 3,
+   "lydia": 3
   },
   "量社": {
    "uruk": 1
@@ -33339,6 +36121,8 @@
    "uruk": 2
   },
   "金属": {
+   "bronze": 11,
+   "iron": 9,
    "mesopotamia": 3,
    "sickle-18000bp": 3,
    "ubaid": 3
@@ -33350,7 +36134,9 @@
    "ubaid": 3
   },
   "金币": {
-   "coin-undated": 3
+   "ch02-fig04-bce0560": 20,
+   "coin-undated": 3,
+   "croesus": 3
   },
   "鉴了": {
    "world-history-a-new-perspective": 1
@@ -33364,6 +36150,9 @@
   "钱币": {
    "coin-undated": 14
   },
+  "铁": {
+   "iron": 10
+  },
   "铁三": {
    "stone-age": 1,
    "thomsen": 3,
@@ -33375,25 +36164,70 @@
   "铁三个相继的时代": {
    "three-age-system": 2
   },
+  "铁制": {
+   "bronze": 1,
+   "hittites": 3,
+   "iron": 4
+  },
+  "铁匠": {
+   "iron": 3
+  },
   "铁器": {
+   "assyrians": 6,
+   "hittites": 6,
+   "iron": 4,
    "stone-age": 6,
    "three-age-system": 2
   },
   "铁器时代": {
+   "iron": 3,
    "three-age-system": 2
+  },
+  "铁或": {
+   "hittites": 2
+  },
+  "铁用": {
+   "assyrians": 3,
+   "iron": 1
+  },
+  "铁这": {
+   "iron": 3
+  },
+  "铜": {
+   "bronze": 3
   },
   "铜与": {
    "stone-age": 2
   },
   "铜刀": {
+   "bronze": 3,
    "plow-6000bp": 5
+  },
+  "铜制": {
+   "bronze": 1,
+   "hittites": 1
   },
   "铜时": {
    "stone-age": 4,
    "three-age-system": 2
   },
+  "铜这": {
+   "bronze": 3
+  },
+  "铭文": {
+   "ch02-fig02-bce0400": 26
+  },
   "铸于": {
-   "coin-undated": 3
+   "ch02-fig04-bce0560": 1,
+   "coin-undated": 3,
+   "croesus": 1,
+   "lydia": 1
+  },
+  "铸出": {
+   "lydia": 2
+  },
+  "铸造": {
+   "croesus": 2
   },
   "链与": {
    "homo-sapiens": 1
@@ -33522,6 +36356,12 @@
   "队分": {
    "leakey": 2
   },
+  "队相": {
+   "hittites": 1
+  },
+  "队较": {
+   "bronze": 1
+  },
   "防御": {
    "chariot-undated": 3
   },
@@ -33546,6 +36386,9 @@
   },
   "阶段的产物": {
    "ch01-fig03-bce37000": 2
+  },
+  "阿卡": {
+   "ch02-fig02-bce0400": 11
   },
   "阿尔": {
    "lascaux": 5,
@@ -33668,6 +36511,9 @@
   "陶制炊具另建": {
    "clay": 2
   },
+  "陶包": {
+   "ch02-fig01-bce4500": 1
+  },
   "陶器": {
    "ch01-fig05-bce5000": 18,
    "clay": 10,
@@ -33688,6 +36534,9 @@
   },
   "陶土": {
    "clay": 12
+  },
+  "陶型": {
+   "ch02-fig01-bce4500": 2
   },
   "陶工": {
    "clay": 1
@@ -33715,6 +36564,9 @@
   "陶瓷": {
    "uruk": 3
   },
+  "陶碗": {
+   "ch02-fig01-bce4500": 6
+  },
   "陶罐": {
    "ch01-fig05-bce5000": 7,
    "clay": 13,
@@ -33739,6 +36591,7 @@
    "ubaid": 1
   },
   "陶这": {
+   "ch02-fig01-bce4500": 1,
    "clay": 2
   },
   "陶需": {
@@ -33794,6 +36647,9 @@
   "雷出": {
    "ch01-fig01-undated": 8
   },
+  "需先": {
+   "iron": 2
+  },
   "需制": {
    "ubaid": 2
   },
@@ -33802,7 +36658,15 @@
    "handaxe-bce1700000": 2,
    "wheeled-vehicle-bce3500": 3
   },
+  "需要": {
+   "iron": 1
+  },
+  "需要先加热软化": {
+   "iron": 1
+  },
   "青铜": {
+   "bronze": 32,
+   "iron": 2,
    "plow-6000bp": 5,
    "stone-age": 8,
    "thomsen": 6,
@@ -33897,6 +36761,8 @@
   },
   "面对": {
    "ch01-fig01-undated": 2,
+   "ch02-fig04-bce0560": 3,
+   "croesus": 3,
    "handaxe-bce1700000": 4
   },
   "面形": {
@@ -33910,6 +36776,8 @@
   },
   "面的": {
    "ch01-fig01-undated": 2,
+   "ch02-fig04-bce0560": 3,
+   "croesus": 1,
    "uruk": 1
   },
   "面石": {
@@ -34104,7 +36972,9 @@
    "national-museum-of-denmark": 3
   },
   "首个": {
+   "battle-of-kadesh-bce1274": 1,
    "chariot-undated": 1,
+   "hittites": 3,
    "sumer": 3
   },
   "首批": {
@@ -34152,6 +37022,7 @@
    "sickle-18000bp": 5
   },
   "高了": {
+   "bronze": 1,
    "plow-6000bp": 1
   },
   "高于": {
@@ -34165,6 +37036,9 @@
    "lascaux": 2,
    "tassili-rock-art-bce2500": 22
   },
+  "高犁": {
+   "bronze": 2
+  },
   "高的": {
    "arnhem-land": 2
   },
@@ -34176,6 +37050,10 @@
    "sumer": 2,
    "ubaid": 2,
    "uruk": 21
+  },
+  "鲁士": {
+   "cyrus-the-great": 20,
+   "persians": 4
   },
   "鳞片": {
    "acheulean": 3,

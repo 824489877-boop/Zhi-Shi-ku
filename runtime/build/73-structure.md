@@ -8,13 +8,13 @@
 
 | 层 | 单位 | 数 | 说明 |
 |---|---|---|---|
-| L1 KU | 卡片 | 58 | 知识元，事实层 |
+| L1 KU | 卡片 | 70 | 知识元，事实层 |
 | L2 Topic | 同质对象簇 | 12 | 按对象类型与子类归位，每卡恰好一簇 |
 | L3 Theme | 研究面向 | 4 | 若干 Topic 的上位并合 |
 | L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
 | L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明 |
 
-归位率 56/58：**2 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+归位率 65/70：**5 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
 
 ## 域
 
@@ -27,28 +27,28 @@
 | 章节 | doc_id | 卡 |
 |---|---|---|
 | 第1章 史前时代 | `ch01` | 45 |
-| 第2章 早期文明 | `ch02` | 13 |
-| **合计** | | 58 |
+| 第2章 早期文明 | `ch02` | 25 |
+| **合计** | | 70 |
 
 ## 树
 
 ```
-设计史 · 第1章 史前时代、第2章 早期文明（58 KU，其中 2 未挂载）
-├─ making 造物与技术（32）
+设计史 · 第1章 史前时代、第2章 早期文明（70 KU，其中 5 未挂载）
+├─ making 造物与技术（38）
 │  ├─ lithic-industry 石器工业（序列与工序）（10）：acheulean、aurignacian、jomon、levallois、mode-1-to-mode-5、mousterian、oldowan、sumer、ubaid、uruk
 │  ├─ lithic-objects 石器器物（11）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
-│  ├─ ceramics 陶器（2）：ch01-fig05-bce5000、pot-bce12000
-│  ├─ rock-art 岩画与图像（3）：arnhem-land-aboriginal-artists、cave-painting-bce40000、tassili-rock-art-bce2500
+│  ├─ ceramics 陶器（3）：ch01-fig05-bce5000、ch02-fig01-bce4500、pot-bce12000
+│  ├─ rock-art 岩画与图像（6）：arnhem-land-aboriginal-artists、assyrians、cave-painting-bce40000、hittites、persians、tassili-rock-art-bce2500
 │  ├─ woodcraft 木作与复合器具（4）：chariot-undated、dugout-canoe-bce9000、holmgaard-bow-bce9000、wheeled-vehicle-bce3500
-│  └─ materials 材料（2）：clay、greenstone
+│  └─ materials 材料（4）：bronze、clay、greenstone、iron
 ├─ time-and-agent 时间与主体（10）
 │  ├─ periodization 分期与三时代（5）：mesolithic、neolithic、paleolithic、stone-age、three-age-system
 │  ├─ social-form 社会形态（2）：city-state、hunters-and-gatherers
 │  └─ hominin 人科演化（3）：homo-habilis、homo-neanderthalensis、homo-sapiens
-├─ space 空间与地点（6）
-│  └─ places 遗址与地点（6）：arnhem-land、english-lake-district、langdale-pike-axe-factory、lascaux、mesopotamia、olduvai-gorge
-└─ knowledge 知识生产（8）
-   ├─ scholarship 学者与学科（5）：daniel-wilson、leakey、mumford、national-museum-of-denmark、thomsen
+├─ space 空间与地点（7）
+│  └─ places 遗址与地点（7）：arnhem-land、english-lake-district、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、olduvai-gorge
+└─ knowledge 知识生产（10）
+   ├─ scholarship 学者与学科（7）：croesus、cyrus-the-great、daniel-wilson、leakey、mumford、national-museum-of-denmark、thomsen
    └─ publications 文献（3）：transformations-of-man、world-history-a-new-perspective、world-history-roberts
 ```
 
@@ -58,21 +58,21 @@
 
 | Theme | 形态与结构 | 材料 | 技术与工序 | 功能与用途 | 时间 | 语境与归属 | 意义与解释 |
 |---|---|---|---|---|---|---|---|
-| 造物与技术（32） | 31/32 | 20/32 | 16/32 | 21/32 | 26/32 | 14/32 | 27/32 |
+| 造物与技术（38） | 36/38 | 23/38 | 16/38 | 24/38 | 27/38 | 16/38 | 27/38 |
 | 时间与主体（10） | 6/10 | — | 4/10 | — | 9/10 | 4/10 | 8/10 |
-| 空间与地点（6） | — | — | — | — | 6/6 | 6/6 | 5/6 |
-| 知识生产（8） | — | — | — | — | 3/8 | — | 6/8 |
-| **全库** | 39/58 | 20/58 | 20/58 | 22/58 | 45/58 | 24/58 | 48/58 |
+| 空间与地点（7） | — | — | — | — | 7/7 | 7/7 | 5/7 |
+| 知识生产（10） | — | — | — | — | 5/10 | — | 8/10 |
+| **全库** | 46/70 | 23/70 | 20/70 | 27/70 | 51/70 | 29/70 | 50/70 |
 
 ## 空在哪
 
-- **形态与结构**（全库 39/58，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **材料**（全库 20/58，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **技术与工序**（全库 20/58，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **功能与用途**（全库 22/58，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **时间**（全库 45/58，够）：四个主题都有材料
-- **语境与归属**（全库 24/58，薄）：1/4 个主题完全没有——缺 知识生产
-- **意义与解释**（全库 48/58，够）：四个主题都有材料
+- **形态与结构**（全库 46/70，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **材料**（全库 23/70，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **技术与工序**（全库 20/70，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **功能与用途**（全库 27/70，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **时间**（全库 51/70，够）：四个主题都有材料
+- **语境与归属**（全库 29/70，薄）：1/4 个主题完全没有——缺 知识生产
+- **意义与解释**（全库 50/70，够）：四个主题都有材料
 
 零覆盖组合共 11 个（共 28 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
 
@@ -80,23 +80,26 @@
 
 无。
 
-## 未挂载（2 张）
+## 未挂载（5 张）
 
 这些卡在库里、在图里，但还没有归到任何 Topic——因为 `structure.json` 里没有一条规则能命中它们的（类型／子类／标签）组合。**这是缺口，不是错误**：补一条规则或改一下卡的子类，重跑即可；不补就一直留在这里被看见。
 
 | 卡 | 类型／子类 | 章 | 原因 |
 |---|---|---|---|
+| `battle-of-kadesh-bce1274` 卡迭石之战（Battle of Kadesh） | event/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `cuneiform` 楔形文字 | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `ch02-fig02-bce0400` 图2.02 苏美尔文与阿卡德文双语楔形铭文 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `ch02-fig04-bce0560` 图2.04 吕底亚金币 | work/product | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `coin-undated` 硬币（型制） | work/product | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 
 最常见的成因是「新章节带来了新的子类」——第一章全是石器与陶器，第二章一讲建筑与平面，`work/building`、`work/poster` 就没有归处。此时该动的是规则，不是内容。
 
 
-## 没进维度的字段（24 个）
+## 没进维度的字段（27 个）
 
 以下是名称、身份、边界说明一类，不承担分析维度的角色：
 
-`action_name`、`bibliographic_boundary`、`birth_death`、`boundary_note`、`concept_zh`、`constituent_terms`、`etymology`、`expertise`、`group_name_zh`、`image_assets`、`instance_boundary`、`name_original`、`nationality`、`occupation`、`official_name`、`resources`、`taxon_name_original`、`taxon_name_zh`、`term_original`、`term_original_language`、`term_zh`、`title_original`、`translation_note`、`translation_status`
+`action_name`、`bibliographic_boundary`、`birth_death`、`boundary_note`、`concept_zh`、`constituent_terms`、`etymology`、`event_zh`、`expertise`、`group_name_zh`、`image_assets`、`instance_boundary`、`key_dates`、`name_original`、`nationality`、`occupation`、`official_name`、`process`、`resources`、`taxon_name_original`、`taxon_name_zh`、`term_original`、`term_original_language`、`term_zh`、`title_original`、`translation_note`、`translation_status`
 
 ## 口径
 

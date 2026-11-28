@@ -1,11 +1,11 @@
 {
  "note": "生成物：改卡片后重跑 `python graph.py`；空白节点是标了「待建」的端点，不是卡。",
  "stats": {
-  "nodes": 71,
-  "built": 58,
+  "nodes": 83,
+  "built": 70,
   "blank": 13,
   "edges": 116,
-  "components": 19,
+  "components": 31,
   "bridges": 3,
   "pairing": {
    "missing": 15,
@@ -61,6 +61,17 @@
    "component": "C6"
   },
   {
+   "ku": "units/groups/assyrians",
+   "slug": "assyrians",
+   "built": true,
+   "title": "亚述人（Assyrians）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 0,
+   "out": 0,
+   "component": "C8"
+  },
+  {
    "ku": "units/terms/aurignacian",
    "slug": "aurignacian",
    "built": true,
@@ -70,6 +81,28 @@
    "in": 4,
    "out": 5,
    "component": "C2"
+  },
+  {
+   "ku": "units/events/battle-of-kadesh-bce1274",
+   "slug": "battle-of-kadesh-bce1274",
+   "built": true,
+   "title": "卡迭石之战（Battle of Kadesh）",
+   "type": "event",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C9"
+  },
+  {
+   "ku": "units/materials/bronze",
+   "slug": "bronze",
+   "built": true,
+   "title": "青铜（Bronze）",
+   "type": "material",
+   "sub_type": "metal",
+   "in": 0,
+   "out": 0,
+   "component": "C10"
   },
   {
    "ku": "units/works/cave-painting-bce40000",
@@ -138,6 +171,39 @@
    "component": "C3"
   },
   {
+   "ku": "units/works/ch02-fig01-bce4500",
+   "slug": "ch02-fig01-bce4500",
+   "built": true,
+   "title": "图2.01 奥贝德碗",
+   "type": "work",
+   "sub_type": "ceramics",
+   "in": 0,
+   "out": 0,
+   "component": "C11"
+  },
+  {
+   "ku": "units/works/ch02-fig02-bce0400",
+   "slug": "ch02-fig02-bce0400",
+   "built": true,
+   "title": "图2.02 苏美尔文与阿卡德文双语楔形铭文",
+   "type": "work",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C12"
+  },
+  {
+   "ku": "units/works/ch02-fig04-bce0560",
+   "slug": "ch02-fig04-bce0560",
+   "built": true,
+   "title": "图2.04 吕底亚金币",
+   "type": "work",
+   "sub_type": "product",
+   "in": 0,
+   "out": 0,
+   "component": "C13"
+  },
+  {
    "ku": "units/works/chariot-undated",
    "slug": "chariot-undated",
    "built": true,
@@ -146,7 +212,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C8"
+   "component": "C14"
   },
   {
    "ku": "units/terms/city-state",
@@ -157,7 +223,7 @@
    "sub_type": "social_form_name",
    "in": 0,
    "out": 0,
-   "component": "C9"
+   "component": "C15"
   },
   {
    "ku": "units/materials/clay",
@@ -179,7 +245,18 @@
    "sub_type": "product",
    "in": 0,
    "out": 0,
-   "component": "C10"
+   "component": "C16"
+  },
+  {
+   "ku": "units/persons/croesus",
+   "slug": "croesus",
+   "built": true,
+   "title": "克利萨斯王（Croesus）",
+   "type": "person",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C17"
   },
   {
    "ku": "units/terms/cuneiform",
@@ -201,7 +278,18 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C11"
+   "component": "C18"
+  },
+  {
+   "ku": "units/persons/cyrus-the-great",
+   "slug": "cyrus-the-great",
+   "built": true,
+   "title": "居鲁士大帝（Cyrus the Great）",
+   "type": "person",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C19"
   },
   {
    "ku": "units/persons/daniel-wilson",
@@ -259,6 +347,17 @@
    "component": "C2"
   },
   {
+   "ku": "units/groups/hittites",
+   "slug": "hittites",
+   "built": true,
+   "title": "赫梯人（Hittites）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 0,
+   "out": 0,
+   "component": "C20"
+  },
+  {
    "ku": "units/works/holmgaard-bow-bce9000",
    "slug": "holmgaard-bow-bce9000",
    "built": true,
@@ -314,6 +413,17 @@
    "component": "C5"
   },
   {
+   "ku": "units/materials/iron",
+   "slug": "iron",
+   "built": true,
+   "title": "铁（Iron）",
+   "type": "material",
+   "sub_type": "metal",
+   "in": 0,
+   "out": 0,
+   "component": "C21"
+  },
+  {
    "ku": "units/terms/jomon",
    "slug": "jomon",
    "built": true,
@@ -367,6 +477,17 @@
    "in": 2,
    "out": 2,
    "component": "C2"
+  },
+  {
+   "ku": "units/places/lydia",
+   "slug": "lydia",
+   "built": true,
+   "title": "吕底亚（Lydia）",
+   "type": "place",
+   "sub_type": "region",
+   "in": 0,
+   "out": 0,
+   "component": "C22"
   },
   {
    "ku": "units/terms/mesolithic",
@@ -479,6 +600,17 @@
    "component": "C1"
   },
   {
+   "ku": "units/groups/persians",
+   "slug": "persians",
+   "built": true,
+   "title": "波斯人（Persians）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 0,
+   "out": 0,
+   "component": "C23"
+  },
+  {
    "ku": "units/works/plow-6000bp",
    "slug": "plow-6000bp",
    "built": true,
@@ -487,7 +619,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C12"
+   "component": "C24"
   },
   {
    "ku": "units/works/pot-bce12000",
@@ -509,7 +641,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C13"
+   "component": "C25"
   },
   {
    "ku": "units/works/seal-undated",
@@ -520,7 +652,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C14"
+   "component": "C26"
   },
   {
    "ku": "units/works/sickle-18000bp",
@@ -608,7 +740,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C15"
+   "component": "C27"
   },
   {
    "ku": "units/terms/uruk",
@@ -619,7 +751,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C16"
+   "component": "C28"
   },
   {
    "ku": "units/works/wheeled-vehicle-bce3500",
@@ -630,7 +762,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C17"
+   "component": "C29"
   },
   {
    "ku": "units/publications/world-history-a-new-perspective",
@@ -641,7 +773,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C18"
+   "component": "C30"
   },
   {
    "ku": "units/publications/world-history-roberts",
@@ -652,7 +784,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C19"
+   "component": "C31"
   },
   {
    "ku": "units/places/aurignac",
@@ -1858,37 +1990,37 @@
   {
    "size": 1,
    "members": [
-    "chariot-undated"
+    "assyrians"
    ],
    "types": {
-    "work": 1
+    "group": 1
    },
    "id": "C8"
   },
   {
    "size": 1,
    "members": [
-    "city-state"
+    "battle-of-kadesh-bce1274"
    ],
    "types": {
-    "term": 1
+    "event": 1
    },
    "id": "C9"
   },
   {
    "size": 1,
    "members": [
-    "coin-undated"
+    "bronze"
    ],
    "types": {
-    "work": 1
+    "material": 1
    },
    "id": "C10"
   },
   {
    "size": 1,
    "members": [
-    "cylinder-seal-bce3400"
+    "ch02-fig01-bce4500"
    ],
    "types": {
     "work": 1
@@ -1898,7 +2030,7 @@
   {
    "size": 1,
    "members": [
-    "plow-6000bp"
+    "ch02-fig02-bce0400"
    ],
    "types": {
     "work": 1
@@ -1908,7 +2040,7 @@
   {
    "size": 1,
    "members": [
-    "potters-wheel-undated"
+    "ch02-fig04-bce0560"
    ],
    "types": {
     "work": 1
@@ -1918,7 +2050,7 @@
   {
    "size": 1,
    "members": [
-    "seal-undated"
+    "chariot-undated"
    ],
    "types": {
     "work": 1
@@ -1928,7 +2060,7 @@
   {
    "size": 1,
    "members": [
-    "ubaid"
+    "city-state"
    ],
    "types": {
     "term": 1
@@ -1938,12 +2070,132 @@
   {
    "size": 1,
    "members": [
+    "coin-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C16"
+  },
+  {
+   "size": 1,
+   "members": [
+    "croesus"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C17"
+  },
+  {
+   "size": 1,
+   "members": [
+    "cylinder-seal-bce3400"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C18"
+  },
+  {
+   "size": 1,
+   "members": [
+    "cyrus-the-great"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C19"
+  },
+  {
+   "size": 1,
+   "members": [
+    "hittites"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C20"
+  },
+  {
+   "size": 1,
+   "members": [
+    "iron"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C21"
+  },
+  {
+   "size": 1,
+   "members": [
+    "lydia"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C22"
+  },
+  {
+   "size": 1,
+   "members": [
+    "persians"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C23"
+  },
+  {
+   "size": 1,
+   "members": [
+    "plow-6000bp"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C24"
+  },
+  {
+   "size": 1,
+   "members": [
+    "potters-wheel-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C25"
+  },
+  {
+   "size": 1,
+   "members": [
+    "seal-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C26"
+  },
+  {
+   "size": 1,
+   "members": [
+    "ubaid"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C27"
+  },
+  {
+   "size": 1,
+   "members": [
     "uruk"
    ],
    "types": {
     "term": 1
    },
-   "id": "C16"
+   "id": "C28"
   },
   {
    "size": 1,
@@ -1953,7 +2205,7 @@
    "types": {
     "work": 1
    },
-   "id": "C17"
+   "id": "C29"
   },
   {
    "size": 1,
@@ -1963,7 +2215,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C18"
+   "id": "C30"
   },
   {
    "size": 1,
@@ -1973,7 +2225,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C19"
+   "id": "C31"
   }
  ],
  "pairing": [
