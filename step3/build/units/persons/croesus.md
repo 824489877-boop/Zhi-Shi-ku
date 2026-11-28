@@ -3,7 +3,7 @@ title: 克利萨斯王（Croesus）
 name_en: Croesus
 type: person
 sub_type: other
-role: subject
+role: actor
 sources:
   - citation: 来源文件 MinerU_markdown_202611272128464_d61312c5.md，第2章 早期文明（书名与出版信息未载）
     location: §美索不达米亚 ¶20
