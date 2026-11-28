@@ -1447,6 +1447,336 @@
       "title": "秦朝（Qin dynasty）",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "ding-undated",
+      "path": "step3/build/units/works/ding-undated.md",
+      "ku_id": "units/works/ding-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "鼎（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig10-bce1600",
+      "path": "step3/build/units/works/ch02-fig10-bce1600.md",
+      "ku_id": "units/works/ch02-fig10-bce1600",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.10 青铜方鼎",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gui-undated",
+      "path": "step3/build/units/works/gui-undated.md",
+      "ku_id": "units/works/gui-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "簋（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "oracle-bone-script",
+      "path": "step3/build/units/terms/oracle-bone-script.md",
+      "ku_id": "units/terms/oracle-bone-script",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "甲骨文（oracle bone script）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig11-undated",
+      "path": "step3/build/units/works/ch02-fig11-undated.md",
+      "ku_id": "units/works/ch02-fig11-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.11 甲骨文",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bronze-script",
+      "path": "step3/build/units/terms/bronze-script.md",
+      "ku_id": "units/terms/bronze-script",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "金文（bronze script）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "guwen",
+      "path": "step3/build/units/terms/guwen.md",
+      "ku_id": "units/terms/guwen",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "古文（guwen）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "large-seal-script",
+      "path": "step3/build/units/terms/large-seal-script.md",
+      "ku_id": "units/terms/large-seal-script",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "大篆（large seal script）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "small-seal-script",
+      "path": "step3/build/units/terms/small-seal-script.md",
+      "ku_id": "units/terms/small-seal-script",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "小篆（small seal script）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "regular-script",
+      "path": "step3/build/units/terms/regular-script.md",
+      "ku_id": "units/terms/regular-script",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "楷书（regular script）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chinese-characters",
+      "path": "step3/build/units/terms/chinese-characters.md",
+      "ku_id": "units/terms/chinese-characters",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "汉字（Chinese characters）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kaogongji",
+      "path": "step3/build/units/publications/kaogongji.md",
+      "ku_id": "units/publications/kaogongji",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《考工记》（Kaogongji）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "piece-mold-casting",
+      "path": "step3/build/units/procedures/piece-mold-casting.md",
+      "ku_id": "units/procedures/piece-mold-casting",
+      "type": "procedure",
+      "doc_id": "ch02",
+      "title": "范铸法（piece-mold casting）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lacquerware-undated",
+      "path": "step3/build/units/works/lacquerware-undated.md",
+      "ku_id": "units/works/lacquerware-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "漆器（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sarah-allan",
+      "path": "step3/build/units/persons/sarah-allan.md",
+      "ku_id": "units/persons/sarah-allan",
+      "type": "person",
+      "doc_id": "ch02",
+      "title": "莎拉·艾兰（Sarah Allan）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "taotie",
+      "path": "step3/build/units/terms/taotie.md",
+      "ku_id": "units/terms/taotie",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "饕餮（taotie）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "writing-brush-undated",
+      "path": "step3/build/units/works/writing-brush-undated.md",
+      "ku_id": "units/works/writing-brush-undated",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "毛笔（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "olmec",
+      "path": "step3/build/units/terms/olmec.md",
+      "ku_id": "units/terms/olmec",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "奥尔梅克（Olmec）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "urnfield-culture",
+      "path": "step3/build/units/terms/urnfield-culture.md",
+      "ku_id": "units/terms/urnfield-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "瓮棺文化（Urnfield culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cornwall",
+      "path": "step3/build/units/places/cornwall.md",
+      "ku_id": "units/places/cornwall",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "康沃尔（Cornwall）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "northern-wales",
+      "path": "step3/build/units/places/northern-wales.md",
+      "ku_id": "units/places/northern-wales",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "北威尔士（northern Wales）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cambridgeshire",
+      "path": "step3/build/units/places/cambridgeshire.md",
+      "ku_id": "units/places/cambridgeshire",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "剑桥郡（Cambridgeshire）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "isleham",
+      "path": "step3/build/units/places/isleham.md",
+      "ku_id": "units/places/isleham",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "埃斯勒姆（Isleham）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "scandinavia",
+      "path": "step3/build/units/places/scandinavia.md",
+      "ku_id": "units/places/scandinavia",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "斯堪的纳维亚（Scandinavia）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "technology-in-the-ancient-world",
+      "path": "step3/build/units/publications/technology-in-the-ancient-world.md",
+      "ku_id": "units/publications/technology-in-the-ancient-world",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《古代世界的科技》（Technology in the Ancient World）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "the-visual-arts-a-history",
+      "path": "step3/build/units/publications/the-visual-arts-a-history.md",
+      "ku_id": "units/publications/the-visual-arts-a-history",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《视觉艺术史》（The Visual Arts: A History）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chinese-arts-and-crafts",
+      "path": "step3/build/units/publications/chinese-arts-and-crafts.md",
+      "ku_id": "units/publications/chinese-arts-and-crafts",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "furniture-a-concise-history",
+      "path": "step3/build/units/publications/furniture-a-concise-history.md",
+      "ku_id": "units/publications/furniture-a-concise-history",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《家具简史》（Furniture: A Concise History）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "a-short-history-of-africa",
+      "path": "step3/build/units/publications/a-short-history-of-africa.md",
+      "ku_id": "units/publications/a-short-history-of-africa",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《非洲简史》（A Short History of Africa）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "art-history",
+      "path": "step3/build/units/publications/art-history.md",
+      "ku_id": "units/publications/art-history",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《艺术史》（Art History）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "erlitou-formation-chinese-civilization",
+      "path": "step3/build/units/publications/erlitou-formation-chinese-civilization.md",
+      "ku_id": "units/publications/erlitou-formation-chinese-civilization",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《二里头和中国文明的形成：新的范例》（Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "iron-in-sub-saharan-africa",
+      "path": "step3/build/units/publications/iron-in-sub-saharan-africa.md",
+      "ku_id": "units/publications/iron-in-sub-saharan-africa",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《他们是否发明了它？撒哈拉以南的非洲地区的铁》（Did They or Didn't They Invent It? Iron in Sub-Saharan Africa）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bevelled-rim-bowls",
+      "path": "step3/build/units/publications/bevelled-rim-bowls.md",
+      "ku_id": "units/publications/bevelled-rim-bowls",
+      "type": "publication",
+      "doc_id": "ch02",
+      "title": "《斜缘碗及其对公元前4千纪晚期变化与经济组织的影响》（Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [

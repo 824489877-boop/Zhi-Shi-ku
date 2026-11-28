@@ -8,13 +8,13 @@
 
 | 层 | 单位 | 数 | 说明 |
 |---|---|---|---|
-| L1 KU | 卡片 | 128 | 知识元，事实层 |
+| L1 KU | 卡片 | 161 | 知识元，事实层 |
 | L2 Topic | 同质对象簇 | 12 | 按对象类型与子类归位，每卡恰好一簇 |
 | L3 Theme | 研究面向 | 4 | 若干 Topic 的上位并合 |
 | L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
 | L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明 |
 
-归位率 108/128：**20 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+归位率 127/161：**34 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
 
 ## 域
 
@@ -27,15 +27,15 @@
 | 章节 | doc_id | 卡 |
 |---|---|---|
 | 第1章 史前时代 | `ch01` | 45 |
-| 第2章 早期文明 | `ch02` | 83 |
-| **合计** | | 128 |
+| 第2章 早期文明 | `ch02` | 116 |
+| **合计** | | 161 |
 
 ## 树
 
 ```
-设计史 · 第1章 史前时代、第2章 早期文明（128 KU，其中 20 未挂载）
-├─ making 造物与技术（63）
-│  ├─ lithic-industry 石器工业（序列与工序）（24）：acheulean、aegean-civilization、aurignacian、cishan-culture、cycladic、dawenkou-culture、erligang-culture、erlitou-culture、glass-blowing、harappan-culture、indus-valley-civilization、jomon、levallois、longshan-culture、minoan-civilization、mode-1-to-mode-5、mousterian、mycenaean、oldowan、peiligang-culture、sumer、ubaid、uruk、yangshao-culture
+设计史 · 第1章 史前时代、第2章 早期文明（161 KU，其中 34 未挂载）
+├─ making 造物与技术（66）
+│  ├─ lithic-industry 石器工业（序列与工序）（27）：acheulean、aegean-civilization、aurignacian、cishan-culture、cycladic、dawenkou-culture、erligang-culture、erlitou-culture、glass-blowing、harappan-culture、indus-valley-civilization、jomon、levallois、longshan-culture、minoan-civilization、mode-1-to-mode-5、mousterian、mycenaean、oldowan、olmec、peiligang-culture、piece-mold-casting、sumer、ubaid、urnfield-culture、uruk、yangshao-culture
 │  ├─ lithic-objects 石器器物（12）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、ch02-fig08-bce2500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
 │  ├─ ceramics 陶器（4）：ch01-fig05-bce5000、ch02-fig01-bce4500、kamares-ware-bce2000、pot-bce12000
 │  ├─ rock-art 岩画与图像（7）：arnhem-land-aboriginal-artists、assyrians、cave-painting-bce40000、hittites、persians、phoenicians、tassili-rock-art-bce2500
@@ -45,11 +45,11 @@
 │  ├─ periodization 分期与三时代（10）：egyptian-dynasties、mesolithic、neolithic、paleolithic、qin-dynasty、shang-dynasty、stone-age、three-age-system、xia-dynasty、zhou-dynasty
 │  ├─ social-form 社会形态（2）：city-state、hunters-and-gatherers
 │  └─ hominin 人科演化（3）：homo-habilis、homo-neanderthalensis、homo-sapiens
-├─ space 空间与地点（16）
-│  └─ places 遗址与地点（16）：arnhem-land、banpo、byblos、carthage、egypt、english-lake-district、fertile-crescent、harappa、knossos、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、mohenjo-daro、olduvai-gorge、phoenicia
-└─ knowledge 知识生产（14）
-   ├─ scholarship 学者与学科（11）：ahiram、cheops、croesus、cyrus-the-great、daniel-wilson、hetepheres、leakey、mumford、national-museum-of-denmark、thomsen、tutankhamen
-   └─ publications 文献（3）：transformations-of-man、world-history-a-new-perspective、world-history-roberts
+├─ space 空间与地点（21）
+│  └─ places 遗址与地点（21）：arnhem-land、banpo、byblos、cambridgeshire、carthage、cornwall、egypt、english-lake-district、fertile-crescent、harappa、isleham、knossos、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、mohenjo-daro、northern-wales、olduvai-gorge、phoenicia、scandinavia
+└─ knowledge 知识生产（25）
+   ├─ scholarship 学者与学科（12）：ahiram、cheops、croesus、cyrus-the-great、daniel-wilson、hetepheres、leakey、mumford、national-museum-of-denmark、sarah-allan、thomsen、tutankhamen
+   └─ publications 文献（13）：a-short-history-of-africa、art-history、bevelled-rim-bowls、chinese-arts-and-crafts、erlitou-formation-chinese-civilization、furniture-a-concise-history、iron-in-sub-saharan-africa、kaogongji、technology-in-the-ancient-world、the-visual-arts-a-history、transformations-of-man、world-history-a-new-perspective、world-history-roberts
 ```
 
 ## 维度覆盖（Theme × Dimension）
@@ -58,21 +58,21 @@
 
 | Theme | 形态与结构 | 材料 | 技术与工序 | 功能与用途 | 时间 | 语境与归属 | 意义与解释 |
 |---|---|---|---|---|---|---|---|
-| 造物与技术（63） | 54/63 | 30/63 | 16/63 | 32/63 | 44/63 | 19/63 | 34/63 |
+| 造物与技术（66） | 56/66 | 30/66 | 17/66 | 33/66 | 47/66 | 19/66 | 34/66 |
 | 时间与主体（15） | 10/15 | — | 4/15 | — | 13/15 | 4/15 | 9/15 |
-| 空间与地点（16） | — | — | — | — | 15/16 | 16/16 | 6/16 |
-| 知识生产（14） | — | — | — | — | 6/14 | — | 12/14 |
-| **全库** | 79/128 | 36/128 | 20/128 | 41/128 | 90/128 | 46/128 | 75/128 |
+| 空间与地点（21） | — | — | — | — | 20/21 | 21/21 | 7/21 |
+| 知识生产（25） | — | — | — | — | 6/25 | — | 13/25 |
+| **全库** | 89/161 | 36/161 | 21/161 | 47/161 | 103/161 | 53/161 | 86/161 |
 
 ## 空在哪
 
-- **形态与结构**（全库 79/128，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **材料**（全库 36/128，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **技术与工序**（全库 20/128，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **功能与用途**（全库 41/128，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **时间**（全库 90/128，够）：四个主题都有材料
-- **语境与归属**（全库 46/128，薄）：1/4 个主题完全没有——缺 知识生产
-- **意义与解释**（全库 75/128，够）：四个主题都有材料
+- **形态与结构**（全库 89/161，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **材料**（全库 36/161，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **技术与工序**（全库 21/161，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **功能与用途**（全库 47/161，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **时间**（全库 103/161，够）：四个主题都有材料
+- **语境与归属**（全库 53/161，薄）：1/4 个主题完全没有——缺 知识生产
+- **意义与解释**（全库 86/161，够）：四个主题都有材料
 
 零覆盖组合共 11 个（共 28 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
 
@@ -80,20 +80,28 @@
 
 无。
 
-## 未挂载（20 张）
+## 未挂载（34 张）
 
 这些卡在库里、在图里，但还没有归到任何 Topic——因为 `structure.json` 里没有一条规则能命中它们的（类型／子类／标签）组合。**这是缺口，不是错误**：补一条规则或改一下卡的子类，重跑即可；不补就一直留在这里被看见。
 
 | 卡 | 类型／子类 | 章 | 原因 |
 |---|---|---|---|
 | `battle-of-kadesh-bce1274` 卡迭石之战（Battle of Kadesh） | event/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `taotie` 饕餮（taotie） | term/style_name | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `bronze-script` 金文（bronze script） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `chinese-characters` 汉字（Chinese characters） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `cuneiform` 楔形文字 | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `demotic` 世俗体（demotic） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `egyptian-hieroglyphs` 埃及象形文字（hieroglyphs） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `guwen` 古文（guwen） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `hieratic` 祭祀体（hieratic） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `large-seal-script` 大篆（large seal script） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `linear-a` 线形文字A（Linear A） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `linear-b` 线形文字B（Linear B） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `oracle-bone-script` 甲骨文（oracle bone script） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `phoenician-alphabet` 腓尼基字母（Phoenician alphabet） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `regular-script` 楷书（regular script） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `small-seal-script` 小篆（small seal script） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `ch02-fig07-bce1333` 图2.07 图坦卡蒙墓出土折叠椅 | work/furniture | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `egyptian-furniture-undated` 埃及家具（型制） | work/furniture | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `tutankhamen-throne-undated` 图坦卡蒙王座 | work/furniture | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
@@ -102,19 +110,25 @@
 | `ch02-fig02-bce0400` 图2.02 苏美尔文与阿卡德文双语楔形铭文 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `ch02-fig05-bce0400` 图2.05 雅典三排桨座战船 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `ch02-fig06-bce1000` 图2.06 阿希雷姆石棺 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `ch02-fig10-bce1600` 图2.10 青铜方鼎 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `ch02-fig11-undated` 图2.11 甲骨文 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `ding-undated` 鼎（型制） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `glass-vessel-bce1500` 玻璃壶（型制） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `gui-undated` 簋（型制） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `harvester-vase-bce1500` 丰收者陶罐（the Harvester Vase） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `lacquerware-undated` 漆器（型制） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `writing-brush-undated` 毛笔（型制） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `ch02-fig04-bce0560` 图2.04 吕底亚金币 | work/product | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `coin-undated` 硬币（型制） | work/product | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 
 最常见的成因是「新章节带来了新的子类」——第一章全是石器与陶器，第二章一讲建筑与平面，`work/building`、`work/poster` 就没有归处。此时该动的是规则，不是内容。
 
 
-## 没进维度的字段（30 个）
+## 没进维度的字段（36 个）
 
 以下是名称、身份、边界说明一类，不承担分析维度的角色：
 
-`action_name`、`bibliographic_boundary`、`birth_death`、`boundary_note`、`composition`、`concept_zh`、`constituent_terms`、`etymology`、`event_zh`、`expertise`、`group_name_zh`、`image_assets`、`instance_boundary`、`key_dates`、`material_name_original`、`name_original`、`nationality`、`occupation`、`official_name`、`period_active`、`period_developed`、`process`、`taxon_name_original`、`taxon_name_zh`、`term_original`、`term_original_language`、`term_zh`、`title_original`、`translation_note`、`translation_status`
+`action_name`、`bibliographic_boundary`、`birth_death`、`boundary_note`、`composition`、`concept_zh`、`constituent_terms`、`contents`、`edition`、`etymology`、`event_zh`、`expertise`、`group_name_zh`、`image_assets`、`instance_boundary`、`key_dates`、`material_name_original`、`name_original`、`nationality`、`occupation`、`official_name`、`period_active`、`period_developed`、`process`、`publication_place`、`publication_year`、`publisher`、`taxon_name_original`、`taxon_name_zh`、`term_original`、`term_original_language`、`term_zh`、`title_original`、`translation_note`、`translation_status`、`volume_issue`
 
 ## 口径
 

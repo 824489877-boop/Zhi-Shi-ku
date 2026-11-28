@@ -16,14 +16,14 @@
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 128,
-  "placed": 108,
-  "unplaced": 20,
+  "ku": 161,
+  "placed": 127,
+  "unplaced": 34,
   "topics": 12,
   "themes": 4,
   "dimensions": 7,
   "topics_single": [],
-  "uncovered_fields": 30
+  "uncovered_fields": 36
  },
  "chapters": [
   {
@@ -39,7 +39,7 @@
    "id": "ch02",
    "zh": "第2章 早期文明",
    "declared": true,
-   "n": 83,
+   "n": 116,
    "docs": [
     "ch02"
    ]
@@ -105,10 +105,12 @@
     "mycenaean",
     "mycenaean-dagger-bce1500",
     "oldowan",
+    "olmec",
     "papyrus",
     "peiligang-culture",
     "persians",
     "phoenicians",
+    "piece-mold-casting",
     "plow-6000bp",
     "pot-bce12000",
     "potters-wheel-undated",
@@ -120,11 +122,12 @@
     "trireme-undated",
     "tyrian-purple",
     "ubaid",
+    "urnfield-culture",
     "uruk",
     "wheeled-vehicle-bce3500",
     "yangshao-culture"
    ],
-   "n": 63
+   "n": 66
   },
   {
    "id": "time-and-agent",
@@ -165,21 +168,26 @@
     "arnhem-land",
     "banpo",
     "byblos",
+    "cambridgeshire",
     "carthage",
+    "cornwall",
     "egypt",
     "english-lake-district",
     "fertile-crescent",
     "harappa",
+    "isleham",
     "knossos",
     "langdale-pike-axe-factory",
     "lascaux",
     "lydia",
     "mesopotamia",
     "mohenjo-daro",
+    "northern-wales",
     "olduvai-gorge",
-    "phoenicia"
+    "phoenicia",
+    "scandinavia"
    ],
-   "n": 16
+   "n": 21
   },
   {
    "id": "knowledge",
@@ -190,22 +198,33 @@
     "publications"
    ],
    "cards": [
+    "a-short-history-of-africa",
     "ahiram",
+    "art-history",
+    "bevelled-rim-bowls",
     "cheops",
+    "chinese-arts-and-crafts",
     "croesus",
     "cyrus-the-great",
     "daniel-wilson",
+    "erlitou-formation-chinese-civilization",
+    "furniture-a-concise-history",
     "hetepheres",
+    "iron-in-sub-saharan-africa",
+    "kaogongji",
     "leakey",
     "mumford",
     "national-museum-of-denmark",
+    "sarah-allan",
+    "technology-in-the-ancient-world",
+    "the-visual-arts-a-history",
     "thomsen",
     "transformations-of-man",
     "tutankhamen",
     "world-history-a-new-perspective",
     "world-history-roberts"
    ],
-   "n": 14
+   "n": 25
   }
  ],
  "topics": [
@@ -234,16 +253,19 @@
     "mousterian",
     "mycenaean",
     "oldowan",
+    "olmec",
     "peiligang-culture",
+    "piece-mold-casting",
     "sumer",
     "ubaid",
+    "urnfield-culture",
     "uruk",
     "yangshao-culture"
    ],
-   "n": 24,
+   "n": 27,
    "types": {
-    "procedure": 2,
-    "term": 22
+    "procedure": 3,
+    "term": 24
    }
   },
   {
@@ -372,23 +394,28 @@
     "arnhem-land",
     "banpo",
     "byblos",
+    "cambridgeshire",
     "carthage",
+    "cornwall",
     "egypt",
     "english-lake-district",
     "fertile-crescent",
     "harappa",
+    "isleham",
     "knossos",
     "langdale-pike-axe-factory",
     "lascaux",
     "lydia",
     "mesopotamia",
     "mohenjo-daro",
+    "northern-wales",
     "olduvai-gorge",
-    "phoenicia"
+    "phoenicia",
+    "scandinavia"
    ],
-   "n": 16,
+   "n": 21,
    "types": {
-    "place": 16
+    "place": 21
    }
   },
   {
@@ -441,13 +468,14 @@
     "leakey",
     "mumford",
     "national-museum-of-denmark",
+    "sarah-allan",
     "thomsen",
     "tutankhamen"
    ],
-   "n": 11,
+   "n": 12,
    "types": {
     "institution": 1,
-    "person": 10
+    "person": 11
    }
   },
   {
@@ -456,13 +484,23 @@
    "theme": "knowledge",
    "note": "三本专著，只有书目身份，没有内容与接受史。",
    "cards": [
+    "a-short-history-of-africa",
+    "art-history",
+    "bevelled-rim-bowls",
+    "chinese-arts-and-crafts",
+    "erlitou-formation-chinese-civilization",
+    "furniture-a-concise-history",
+    "iron-in-sub-saharan-africa",
+    "kaogongji",
+    "technology-in-the-ancient-world",
+    "the-visual-arts-a-history",
     "transformations-of-man",
     "world-history-a-new-perspective",
     "world-history-roberts"
    ],
-   "n": 3,
+   "n": 13,
    "types": {
-    "publication": 3
+    "publication": 13
    }
   }
  ],
@@ -481,7 +519,7 @@
     "properties",
     "representation"
    ],
-   "cards": 79
+   "cards": 89
   },
   {
    "id": "material",
@@ -509,7 +547,7 @@
     "behavior_evidence",
     "information_encoding"
    ],
-   "cards": 20
+   "cards": 21
   },
   {
    "id": "function",
@@ -521,7 +559,7 @@
     "purpose",
     "outputs"
    ],
-   "cards": 41
+   "cards": 47
   },
   {
    "id": "time",
@@ -537,7 +575,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 90
+   "cards": 103
   },
   {
    "id": "context",
@@ -555,7 +593,7 @@
     "membership_rule",
     "context"
    ],
-   "cards": 46
+   "cards": 53
   },
   {
    "id": "meaning",
@@ -575,16 +613,16 @@
     "definition",
     "scope_note"
    ],
-   "cards": 75
+   "cards": 86
   }
  ],
  "matrix": {
   "making": {
-   "form": 54,
+   "form": 56,
    "material": 30,
-   "technique": 16,
-   "function": 32,
-   "time": 44,
+   "technique": 17,
+   "function": 33,
+   "time": 47,
    "context": 19,
    "meaning": 34
   },
@@ -602,9 +640,9 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 15,
-   "context": 16,
-   "meaning": 6
+   "time": 20,
+   "context": 21,
+   "meaning": 7
   },
   "knowledge": {
    "form": 0,
@@ -613,16 +651,16 @@
    "function": 0,
    "time": 6,
    "context": 0,
-   "meaning": 12
+   "meaning": 13
   }
  },
  "topic_matrix": {
   "lithic-industry": {
-   "form": 18,
+   "form": 20,
    "material": 1,
-   "technique": 1,
-   "function": 1,
-   "time": 19,
+   "technique": 2,
+   "function": 2,
+   "time": 22,
    "context": 0,
    "meaning": 12
   },
@@ -685,9 +723,9 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 15,
-   "context": 16,
-   "meaning": 6
+   "time": 20,
+   "context": 21,
+   "meaning": 7
   },
   "materials": {
    "form": 5,
@@ -714,7 +752,7 @@
    "function": 0,
    "time": 6,
    "context": 0,
-   "meaning": 11
+   "meaning": 12
   },
   "publications": {
    "form": 0,
@@ -732,6 +770,30 @@
    "title": "卡迭石之战（Battle of Kadesh）",
    "type": "event",
    "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "taotie",
+   "title": "饕餮（taotie）",
+   "type": "term",
+   "sub_type": "style_name",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "bronze-script",
+   "title": "金文（bronze script）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "chinese-characters",
+   "title": "汉字（Chinese characters）",
+   "type": "term",
+   "sub_type": "technical_term",
    "doc_id": "ch02",
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
@@ -760,8 +822,24 @@
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
   {
+   "slug": "guwen",
+   "title": "古文（guwen）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
    "slug": "hieratic",
    "title": "祭祀体（hieratic）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "large-seal-script",
+   "title": "大篆（large seal script）",
    "type": "term",
    "sub_type": "technical_term",
    "doc_id": "ch02",
@@ -784,8 +862,32 @@
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
   {
+   "slug": "oracle-bone-script",
+   "title": "甲骨文（oracle bone script）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
    "slug": "phoenician-alphabet",
    "title": "腓尼基字母（Phoenician alphabet）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "regular-script",
+   "title": "楷书（regular script）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "small-seal-script",
+   "title": "小篆（small seal script）",
    "type": "term",
    "sub_type": "technical_term",
    "doc_id": "ch02",
@@ -856,6 +958,30 @@
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
   {
+   "slug": "ch02-fig10-bce1600",
+   "title": "图2.10 青铜方鼎",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "ch02-fig11-undated",
+   "title": "图2.11 甲骨文",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "ding-undated",
+   "title": "鼎（型制）",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
    "slug": "glass-vessel-bce1500",
    "title": "玻璃壶（型制）",
    "type": "work",
@@ -864,8 +990,32 @@
    "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
   },
   {
+   "slug": "gui-undated",
+   "title": "簋（型制）",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
    "slug": "harvester-vase-bce1500",
    "title": "丰收者陶罐（the Harvester Vase）",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "lacquerware-undated",
+   "title": "漆器（型制）",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "writing-brush-undated",
+   "title": "毛笔（型制）",
    "type": "work",
    "sub_type": "other",
    "doc_id": "ch02",
@@ -897,6 +1047,8 @@
   "composition",
   "concept_zh",
   "constituent_terms",
+  "contents",
+  "edition",
   "etymology",
   "event_zh",
   "expertise",
@@ -912,6 +1064,9 @@
   "period_active",
   "period_developed",
   "process",
+  "publication_place",
+  "publication_year",
+  "publisher",
   "taxon_name_original",
   "taxon_name_zh",
   "term_original",
@@ -919,6 +1074,7 @@
   "term_zh",
   "title_original",
   "translation_note",
-  "translation_status"
+  "translation_status",
+  "volume_issue"
  ]
 }
