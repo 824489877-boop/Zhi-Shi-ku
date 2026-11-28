@@ -42,7 +42,6 @@ change_log:
 | 字段 | 值 | 证据 |
 |---|---|---|
 | `material_name_zh` | 叙利亚紫 | S1 §腓尼基 ¶1 |
-| `translation_note` | 源内作「叙利亚紫」；name_en 取通行英文名 Tyrian purple（泰尔紫） | S1 §腓尼基 ¶1 |
 
 **成分与性能**
 
