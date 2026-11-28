@@ -1157,6 +1157,176 @@
       "title": "图2.07 图坦卡蒙墓出土折叠椅",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "aegean-civilization",
+      "path": "step3/build/units/terms/aegean-civilization.md",
+      "ku_id": "units/terms/aegean-civilization",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "爱琴海文明（Aegean civilization）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cycladic",
+      "path": "step3/build/units/terms/cycladic.md",
+      "ku_id": "units/terms/cycladic",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "基克拉迪（Cycladic）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "minoan-civilization",
+      "path": "step3/build/units/terms/minoan-civilization.md",
+      "ku_id": "units/terms/minoan-civilization",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "克里特（米诺斯）文明（Crete / Minoan）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mycenaean",
+      "path": "step3/build/units/terms/mycenaean.md",
+      "ku_id": "units/terms/mycenaean",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "迈锡尼文明（Mycenaean）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "knossos",
+      "path": "step3/build/units/places/knossos.md",
+      "ku_id": "units/places/knossos",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "克诺索斯（Knossos）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "harvester-vase-bce1500",
+      "path": "step3/build/units/works/harvester-vase-bce1500.md",
+      "ku_id": "units/works/harvester-vase-bce1500",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "丰收者陶罐（the Harvester Vase）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kamares-ware-bce2000",
+      "path": "step3/build/units/works/kamares-ware-bce2000.md",
+      "ku_id": "units/works/kamares-ware-bce2000",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "卡马瑞斯陶罐（Kamares Ware）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "linear-a",
+      "path": "step3/build/units/terms/linear-a.md",
+      "ku_id": "units/terms/linear-a",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "线形文字A（Linear A）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "linear-b",
+      "path": "step3/build/units/terms/linear-b.md",
+      "ku_id": "units/terms/linear-b",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "线形文字B（Linear B）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mycenaean-dagger-bce1500",
+      "path": "step3/build/units/works/mycenaean-dagger-bce1500.md",
+      "ku_id": "units/works/mycenaean-dagger-bce1500",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "迈锡尼匕首（型制）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "indus-valley-civilization",
+      "path": "step3/build/units/terms/indus-valley-civilization.md",
+      "ku_id": "units/terms/indus-valley-civilization",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "印度河流域文明（Indus Valley civilization）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "harappan-culture",
+      "path": "step3/build/units/terms/harappan-culture.md",
+      "ku_id": "units/terms/harappan-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "哈拉帕文化（Harappan culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "harappa",
+      "path": "step3/build/units/places/harappa.md",
+      "ku_id": "units/places/harappa",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "哈拉帕（Harappa）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mohenjo-daro",
+      "path": "step3/build/units/places/mohenjo-daro.md",
+      "ku_id": "units/places/mohenjo-daro",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "摩亨佐达罗（Mohenjo-Daro）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig08-bce2500",
+      "path": "step3/build/units/works/ch02-fig08-bce2500.md",
+      "ku_id": "units/works/ch02-fig08-bce2500",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.08 印度河流域印模",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "soapstone",
+      "path": "step3/build/units/materials/soapstone.md",
+      "ku_id": "units/materials/soapstone",
+      "type": "material",
+      "doc_id": "ch02",
+      "title": "皂石（soapstone）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch02-fig09-bce2400",
+      "path": "step3/build/units/works/ch02-fig09-bce2400.md",
+      "ku_id": "units/works/ch02-fig09-bce2400",
+      "type": "work",
+      "doc_id": "ch02",
+      "title": "图2.09 黏土牛车模型",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [

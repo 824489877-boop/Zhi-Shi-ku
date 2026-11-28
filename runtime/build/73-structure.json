@@ -16,9 +16,9 @@
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 99,
-  "placed": 82,
-  "unplaced": 17,
+  "ku": 116,
+  "placed": 96,
+  "unplaced": 20,
   "topics": 12,
   "themes": 4,
   "dimensions": 7,
@@ -39,7 +39,7 @@
    "id": "ch02",
    "zh": "第2章 早期文明",
    "declared": true,
-   "n": 54,
+   "n": 71,
    "docs": [
     "ch02"
    ]
@@ -62,6 +62,7 @@
    "cards": [
     "acheulean",
     "adze-bce7000",
+    "aegean-civilization",
     "arnhem-land-aboriginal-artists",
     "assyrians",
     "aurignacian",
@@ -74,21 +75,30 @@
     "ch01-fig04-bce3500",
     "ch01-fig05-bce5000",
     "ch02-fig01-bce4500",
+    "ch02-fig08-bce2500",
+    "ch02-fig09-bce2400",
     "chariot-undated",
     "clay",
+    "cycladic",
     "cylinder-seal-bce3400",
     "dugout-canoe-bce9000",
     "glass",
     "glass-blowing",
     "greenstone",
     "handaxe-bce1700000",
+    "harappan-culture",
     "hittites",
     "holmgaard-bow-bce9000",
+    "indus-valley-civilization",
     "iron",
     "jomon",
+    "kamares-ware-bce2000",
     "levallois",
+    "minoan-civilization",
     "mode-1-to-mode-5",
     "mousterian",
+    "mycenaean",
+    "mycenaean-dagger-bce1500",
     "oldowan",
     "papyrus",
     "persians",
@@ -98,6 +108,7 @@
     "potters-wheel-undated",
     "seal-undated",
     "sickle-18000bp",
+    "soapstone",
     "sumer",
     "tassili-rock-art-bce2500",
     "trireme-undated",
@@ -106,7 +117,7 @@
     "uruk",
     "wheeled-vehicle-bce3500"
    ],
-   "n": 45
+   "n": 56
   },
   {
    "id": "time-and-agent",
@@ -146,14 +157,17 @@
     "egypt",
     "english-lake-district",
     "fertile-crescent",
+    "harappa",
+    "knossos",
     "langdale-pike-axe-factory",
     "lascaux",
     "lydia",
     "mesopotamia",
+    "mohenjo-daro",
     "olduvai-gorge",
     "phoenicia"
    ],
-   "n": 12
+   "n": 15
   },
   {
    "id": "knowledge",
@@ -190,21 +204,27 @@
    "note": "以工业名与技术编号为主的术语簇：奥杜韦、阿舍利、莫斯特、奥瑞纳、绳文，外加 Mode 1—5 的编号体系与勒瓦娄哇工序。",
    "cards": [
     "acheulean",
+    "aegean-civilization",
     "aurignacian",
+    "cycladic",
     "glass-blowing",
+    "harappan-culture",
+    "indus-valley-civilization",
     "jomon",
     "levallois",
+    "minoan-civilization",
     "mode-1-to-mode-5",
     "mousterian",
+    "mycenaean",
     "oldowan",
     "sumer",
     "ubaid",
     "uruk"
    ],
-   "n": 11,
+   "n": 17,
    "types": {
     "procedure": 2,
-    "term": 9
+    "term": 15
    }
   },
   {
@@ -251,6 +271,7 @@
     "ch01-fig02-bce500000",
     "ch01-fig03-bce37000",
     "ch01-fig04-bce3500",
+    "ch02-fig08-bce2500",
     "cylinder-seal-bce3400",
     "handaxe-bce1700000",
     "plow-6000bp",
@@ -258,9 +279,9 @@
     "seal-undated",
     "sickle-18000bp"
    ],
-   "n": 11,
+   "n": 12,
    "types": {
-    "work": 11
+    "work": 12
    }
   },
   {
@@ -271,11 +292,12 @@
    "cards": [
     "ch01-fig05-bce5000",
     "ch02-fig01-bce4500",
+    "kamares-ware-bce2000",
     "pot-bce12000"
    ],
-   "n": 3,
+   "n": 4,
    "types": {
-    "work": 3
+    "work": 4
    }
   },
   {
@@ -305,15 +327,17 @@
    "note": "独木舟与候姆皋弓：本章唯一两件以木材为主体、且需要复合工序的器物。",
    "cards": [
     "bireme-undated",
+    "ch02-fig09-bce2400",
     "chariot-undated",
     "dugout-canoe-bce9000",
     "holmgaard-bow-bce9000",
+    "mycenaean-dagger-bce1500",
     "trireme-undated",
     "wheeled-vehicle-bce3500"
    ],
-   "n": 6,
+   "n": 8,
    "types": {
-    "work": 6
+    "work": 8
    }
   },
   {
@@ -328,16 +352,19 @@
     "egypt",
     "english-lake-district",
     "fertile-crescent",
+    "harappa",
+    "knossos",
     "langdale-pike-axe-factory",
     "lascaux",
     "lydia",
     "mesopotamia",
+    "mohenjo-daro",
     "olduvai-gorge",
     "phoenicia"
    ],
-   "n": 12,
+   "n": 15,
    "types": {
-    "place": 12
+    "place": 15
    }
   },
   {
@@ -352,11 +379,12 @@
     "greenstone",
     "iron",
     "papyrus",
+    "soapstone",
     "tyrian-purple"
    ],
-   "n": 7,
+   "n": 8,
    "types": {
-    "material": 7
+    "material": 8
    }
   },
   {
@@ -429,7 +457,7 @@
     "properties",
     "representation"
    ],
-   "cards": 59
+   "cards": 69
   },
   {
    "id": "material",
@@ -441,7 +469,7 @@
     "inputs",
     "constraints"
    ],
-   "cards": 31
+   "cards": 36
   },
   {
    "id": "technique",
@@ -469,7 +497,7 @@
     "purpose",
     "outputs"
    ],
-   "cards": 38
+   "cards": 41
   },
   {
    "id": "time",
@@ -485,7 +513,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 64
+   "cards": 79
   },
   {
    "id": "context",
@@ -503,7 +531,7 @@
     "membership_rule",
     "context"
    ],
-   "cards": 40
+   "cards": 45
   },
   {
    "id": "meaning",
@@ -523,18 +551,18 @@
     "definition",
     "scope_note"
    ],
-   "cards": 65
+   "cards": 75
   }
  ],
  "matrix": {
   "making": {
-   "form": 40,
-   "material": 26,
+   "form": 48,
+   "material": 30,
    "technique": 16,
-   "function": 29,
-   "time": 28,
-   "context": 17,
-   "meaning": 28
+   "function": 32,
+   "time": 37,
+   "context": 19,
+   "meaning": 34
   },
   "time-and-agent": {
    "form": 6,
@@ -550,9 +578,9 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 11,
-   "context": 12,
-   "meaning": 5
+   "time": 14,
+   "context": 15,
+   "meaning": 6
   },
   "knowledge": {
    "form": 0,
@@ -566,13 +594,13 @@
  },
  "topic_matrix": {
   "lithic-industry": {
-   "form": 9,
+   "form": 12,
    "material": 1,
    "technique": 1,
    "function": 1,
-   "time": 7,
+   "time": 12,
    "context": 0,
-   "meaning": 9
+   "meaning": 12
   },
   "periodization": {
    "form": 4,
@@ -593,22 +621,22 @@
    "meaning": 2
   },
   "lithic-objects": {
-   "form": 11,
-   "material": 10,
+   "form": 12,
+   "material": 11,
    "technique": 7,
-   "function": 11,
-   "time": 11,
-   "context": 7,
+   "function": 12,
+   "time": 12,
+   "context": 8,
    "meaning": 10
   },
   "ceramics": {
-   "form": 3,
+   "form": 4,
    "material": 3,
    "technique": 2,
    "function": 3,
-   "time": 3,
+   "time": 4,
    "context": 3,
-   "meaning": 2
+   "meaning": 3
   },
   "rock-art": {
    "form": 7,
@@ -620,28 +648,28 @@
    "meaning": 2
   },
   "woodcraft": {
-   "form": 6,
-   "material": 3,
+   "form": 8,
+   "material": 5,
    "technique": 2,
-   "function": 6,
-   "time": 5,
-   "context": 2,
-   "meaning": 3
+   "function": 7,
+   "time": 7,
+   "context": 3,
+   "meaning": 5
   },
   "places": {
    "form": 0,
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 11,
-   "context": 12,
-   "meaning": 5
+   "time": 14,
+   "context": 15,
+   "meaning": 6
   },
   "materials": {
-   "form": 4,
-   "material": 7,
+   "form": 5,
+   "material": 8,
    "technique": 2,
-   "function": 7,
+   "function": 8,
    "time": 0,
    "context": 0,
    "meaning": 2
@@ -710,6 +738,22 @@
   {
    "slug": "hieratic",
    "title": "祭祀体（hieratic）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "linear-a",
+   "title": "线形文字A（Linear A）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "linear-b",
+   "title": "线形文字B（Linear B）",
    "type": "term",
    "sub_type": "technical_term",
    "doc_id": "ch02",
@@ -790,6 +834,14 @@
   {
    "slug": "glass-vessel-bce1500",
    "title": "玻璃壶（型制）",
+   "type": "work",
+   "sub_type": "other",
+   "doc_id": "ch02",
+   "reason": "没有 Topic 规则的（类型／子类／标签）组合命中"
+  },
+  {
+   "slug": "harvester-vase-bce1500",
+   "title": "丰收者陶罐（the Harvester Vase）",
    "type": "work",
    "sub_type": "other",
    "doc_id": "ch02",

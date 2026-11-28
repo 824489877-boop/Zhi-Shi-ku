@@ -8,13 +8,13 @@
 
 | 层 | 单位 | 数 | 说明 |
 |---|---|---|---|
-| L1 KU | 卡片 | 99 | 知识元，事实层 |
+| L1 KU | 卡片 | 116 | 知识元，事实层 |
 | L2 Topic | 同质对象簇 | 12 | 按对象类型与子类归位，每卡恰好一簇 |
 | L3 Theme | 研究面向 | 4 | 若干 Topic 的上位并合 |
 | L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
 | L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明 |
 
-归位率 82/99：**17 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+归位率 96/116：**20 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
 
 ## 域
 
@@ -27,26 +27,26 @@
 | 章节 | doc_id | 卡 |
 |---|---|---|
 | 第1章 史前时代 | `ch01` | 45 |
-| 第2章 早期文明 | `ch02` | 54 |
-| **合计** | | 99 |
+| 第2章 早期文明 | `ch02` | 71 |
+| **合计** | | 116 |
 
 ## 树
 
 ```
-设计史 · 第1章 史前时代、第2章 早期文明（99 KU，其中 17 未挂载）
-├─ making 造物与技术（45）
-│  ├─ lithic-industry 石器工业（序列与工序）（11）：acheulean、aurignacian、glass-blowing、jomon、levallois、mode-1-to-mode-5、mousterian、oldowan、sumer、ubaid、uruk
-│  ├─ lithic-objects 石器器物（11）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
-│  ├─ ceramics 陶器（3）：ch01-fig05-bce5000、ch02-fig01-bce4500、pot-bce12000
+设计史 · 第1章 史前时代、第2章 早期文明（116 KU，其中 20 未挂载）
+├─ making 造物与技术（56）
+│  ├─ lithic-industry 石器工业（序列与工序）（17）：acheulean、aegean-civilization、aurignacian、cycladic、glass-blowing、harappan-culture、indus-valley-civilization、jomon、levallois、minoan-civilization、mode-1-to-mode-5、mousterian、mycenaean、oldowan、sumer、ubaid、uruk
+│  ├─ lithic-objects 石器器物（12）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、ch02-fig08-bce2500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
+│  ├─ ceramics 陶器（4）：ch01-fig05-bce5000、ch02-fig01-bce4500、kamares-ware-bce2000、pot-bce12000
 │  ├─ rock-art 岩画与图像（7）：arnhem-land-aboriginal-artists、assyrians、cave-painting-bce40000、hittites、persians、phoenicians、tassili-rock-art-bce2500
-│  ├─ woodcraft 木作与复合器具（6）：bireme-undated、chariot-undated、dugout-canoe-bce9000、holmgaard-bow-bce9000、trireme-undated、wheeled-vehicle-bce3500
-│  └─ materials 材料（7）：bronze、clay、glass、greenstone、iron、papyrus、tyrian-purple
+│  ├─ woodcraft 木作与复合器具（8）：bireme-undated、ch02-fig09-bce2400、chariot-undated、dugout-canoe-bce9000、holmgaard-bow-bce9000、mycenaean-dagger-bce1500、trireme-undated、wheeled-vehicle-bce3500
+│  └─ materials 材料（8）：bronze、clay、glass、greenstone、iron、papyrus、soapstone、tyrian-purple
 ├─ time-and-agent 时间与主体（11）
 │  ├─ periodization 分期与三时代（6）：egyptian-dynasties、mesolithic、neolithic、paleolithic、stone-age、three-age-system
 │  ├─ social-form 社会形态（2）：city-state、hunters-and-gatherers
 │  └─ hominin 人科演化（3）：homo-habilis、homo-neanderthalensis、homo-sapiens
-├─ space 空间与地点（12）
-│  └─ places 遗址与地点（12）：arnhem-land、byblos、carthage、egypt、english-lake-district、fertile-crescent、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、olduvai-gorge、phoenicia
+├─ space 空间与地点（15）
+│  └─ places 遗址与地点（15）：arnhem-land、byblos、carthage、egypt、english-lake-district、fertile-crescent、harappa、knossos、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、mohenjo-daro、olduvai-gorge、phoenicia
 └─ knowledge 知识生产（14）
    ├─ scholarship 学者与学科（11）：ahiram、cheops、croesus、cyrus-the-great、daniel-wilson、hetepheres、leakey、mumford、national-museum-of-denmark、thomsen、tutankhamen
    └─ publications 文献（3）：transformations-of-man、world-history-a-new-perspective、world-history-roberts
@@ -58,21 +58,21 @@
 
 | Theme | 形态与结构 | 材料 | 技术与工序 | 功能与用途 | 时间 | 语境与归属 | 意义与解释 |
 |---|---|---|---|---|---|---|---|
-| 造物与技术（45） | 40/45 | 26/45 | 16/45 | 29/45 | 28/45 | 17/45 | 28/45 |
+| 造物与技术（56） | 48/56 | 30/56 | 16/56 | 32/56 | 37/56 | 19/56 | 34/56 |
 | 时间与主体（11） | 6/11 | — | 4/11 | — | 10/11 | 4/11 | 9/11 |
-| 空间与地点（12） | — | — | — | — | 11/12 | 12/12 | 5/12 |
+| 空间与地点（15） | — | — | — | — | 14/15 | 15/15 | 6/15 |
 | 知识生产（14） | — | — | — | — | 6/14 | — | 12/14 |
-| **全库** | 59/99 | 31/99 | 20/99 | 38/99 | 64/99 | 40/99 | 65/99 |
+| **全库** | 69/116 | 36/116 | 20/116 | 41/116 | 79/116 | 45/116 | 75/116 |
 
 ## 空在哪
 
-- **形态与结构**（全库 59/99，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **材料**（全库 31/99，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **技术与工序**（全库 20/99，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **功能与用途**（全库 38/99，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **时间**（全库 64/99，够）：四个主题都有材料
-- **语境与归属**（全库 40/99，薄）：1/4 个主题完全没有——缺 知识生产
-- **意义与解释**（全库 65/99，够）：四个主题都有材料
+- **形态与结构**（全库 69/116，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **材料**（全库 36/116，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **技术与工序**（全库 20/116，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **功能与用途**（全库 41/116，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **时间**（全库 79/116，够）：四个主题都有材料
+- **语境与归属**（全库 45/116，薄）：1/4 个主题完全没有——缺 知识生产
+- **意义与解释**（全库 75/116，够）：四个主题都有材料
 
 零覆盖组合共 11 个（共 28 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
 
@@ -80,7 +80,7 @@
 
 无。
 
-## 未挂载（17 张）
+## 未挂载（20 张）
 
 这些卡在库里、在图里，但还没有归到任何 Topic——因为 `structure.json` 里没有一条规则能命中它们的（类型／子类／标签）组合。**这是缺口，不是错误**：补一条规则或改一下卡的子类，重跑即可；不补就一直留在这里被看见。
 
@@ -91,6 +91,8 @@
 | `demotic` 世俗体（demotic） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `egyptian-hieroglyphs` 埃及象形文字（hieroglyphs） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `hieratic` 祭祀体（hieratic） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `linear-a` 线形文字A（Linear A） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `linear-b` 线形文字B（Linear B） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `phoenician-alphabet` 腓尼基字母（Phoenician alphabet） | term/technical_term | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `ch02-fig07-bce1333` 图2.07 图坦卡蒙墓出土折叠椅 | work/furniture | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `egyptian-furniture-undated` 埃及家具（型制） | work/furniture | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
@@ -101,6 +103,7 @@
 | `ch02-fig05-bce0400` 图2.05 雅典三排桨座战船 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `ch02-fig06-bce1000` 图2.06 阿希雷姆石棺 | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `glass-vessel-bce1500` 玻璃壶（型制） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
+| `harvester-vase-bce1500` 丰收者陶罐（the Harvester Vase） | work/other | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `ch02-fig04-bce0560` 图2.04 吕底亚金币 | work/product | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 | `coin-undated` 硬币（型制） | work/product | ch02 | 没有 Topic 规则的（类型／子类／标签）组合命中 |
 
