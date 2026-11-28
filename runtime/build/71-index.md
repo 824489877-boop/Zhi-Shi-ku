@@ -6,11 +6,11 @@
 
 | 项 | 数 |
 |---|---|
-| 卡片 | 116 |
-| 陈述 | 778 |
+| 卡片 | 128 |
+| 陈述 | 826 |
 | 证据行 | 377 |
 | 关系边 | 116 |
-| 索引词 | 10268 |
+| 索引词 | 11031 |
 
 ## 类型分布
 
@@ -22,11 +22,11 @@
 | institution | 1 | 3 | 3 | 2 | source_backed 1 |
 | material | 8 | 37 | 14 | 5 | source_backed 2、unverified 6 |
 | person | 10 | 53 | 27 | 8 | source_backed 4、unverified 6 |
-| place | 15 | 59 | 27 | 11 | source_backed 5、unverified 10 |
+| place | 16 | 62 | 27 | 11 | source_backed 5、unverified 11 |
 | procedure | 2 | 12 | 9 | 2 | source_backed 1、unverified 1 |
 | publication | 3 | 7 | 7 | 1 | source_backed 3 |
 | taxon | 3 | 17 | 16 | 6 | source_backed 3 |
-| term | 29 | 217 | 118 | 39 | source_backed 11、unverified 18 |
+| term | 40 | 262 | 118 | 39 | source_backed 11、unverified 29 |
 | work | 38 | 341 | 140 | 39 | source_backed 7、unverified 31 |
 
 ## 状态分布
@@ -34,12 +34,12 @@
 | confidence | 卡 |
 |---|---|
 | `medium` | 8 |
-| `low` | 108 |
+| `low` | 120 |
 
 | evidence_status | 卡 |
 |---|---|
 | `source_backed` | 39 |
-| `unverified` | 77 |
+| `unverified` | 89 |
 
 软缺口最多的 8 张（缺口只降 confidence，不是错误）：
 
@@ -60,25 +60,25 @@
 
 | 字段 | 卡 | 类型 |
 |---|---|---|
-| `boundary_note` | 75 | concept、event、group、institution、material、person、place、procedure、taxon、term |
+| `boundary_note` | 87 | concept、event、group、institution、material、person、place、procedure、taxon、term |
 | `title_original` | 41 | publication、work |
+| `term_zh` | 40 | term |
 | `instance_boundary` | 38 | work |
 | `date` | 33 | work |
 | `format_structure` | 33 | work |
 | `function_use` | 32 | work |
+| `characteristics` | 31 | term |
+| `time_range` | 30 | term |
 | `significance` | 29 | material、work |
-| `term_zh` | 29 | term |
 | `medium_material` | 27 | work |
 | `definition` | 23 | term |
-| `characteristics` | 21 | term |
+| `distinctions` | 21 | term |
 | `visual_features` | 21 | work |
-| `time_range` | 20 | term |
-| `distinctions` | 18 | term |
 | `usage_history` | 17 | term |
-| `modern_name` | 15 | place |
+| `modern_name` | 16 | place |
+| `period_role` | 15 | place |
 | `collection_current` | 14 | work |
 | `dimensions` | 14 | work |
-| `period_role` | 14 | place |
 | `production_context` | 14 | work |
 | `term_original` | 14 | term |
 | `translation_note` | 14 | term |
@@ -183,7 +183,7 @@
 
 ## 连接状况
 
-- 出边为 0 的卡：70 张（`aegean-civilization`、`ahiram`、`assyrians`、`battle-of-kadesh-bce1274`、`bireme-undated`、`book-of-the-dead-undated`、`book-undated`、`bronze`、`byblos`、`carthage`、`ch02-fig01-bce4500`、`ch02-fig02-bce0400`、`ch02-fig04-bce0560`、`ch02-fig05-bce0400`、`ch02-fig06-bce1000`、`ch02-fig07-bce1333`、`ch02-fig08-bce2500`、`ch02-fig09-bce2400`、`chariot-undated`、`cheops`、`city-state`、`coin-undated`、`croesus`、`cycladic`、`cylinder-seal-bce3400`、`cyrus-the-great`、`demotic`、`egypt`、`egyptian-dynasties`、`egyptian-furniture-undated`、`egyptian-hieroglyphs`、`fertile-crescent`、`glass`、`glass-blowing`、`glass-vessel-bce1500`、`harappa`、`harappan-culture`、`harvester-vase-bce1500`、`hetepheres`、`hieratic`、`hittites`、`indus-valley-civilization`、`iron`、`kamares-ware-bce2000`、`knossos`、`linear-a`、`linear-b`、`lydia`、`minoan-civilization`、`mohenjo-daro`、`mycenaean`、`mycenaean-dagger-bce1500`、`papyrus`、`persians`、`phoenicia`、`phoenician-alphabet`、`phoenicians`、`plow-6000bp`、`potters-wheel-undated`、`seal-undated`、`soapstone`、`trireme-undated`、`tutankhamen`、`tutankhamen-throne-undated`、`tyrian-purple`、`ubaid`、`uruk`、`wheeled-vehicle-bce3500`、`world-history-a-new-perspective`、`world-history-roberts`）
+- 出边为 0 的卡：82 张（`aegean-civilization`、`ahiram`、`assyrians`、`banpo`、`battle-of-kadesh-bce1274`、`bireme-undated`、`book-of-the-dead-undated`、`book-undated`、`bronze`、`byblos`、`carthage`、`ch02-fig01-bce4500`、`ch02-fig02-bce0400`、`ch02-fig04-bce0560`、`ch02-fig05-bce0400`、`ch02-fig06-bce1000`、`ch02-fig07-bce1333`、`ch02-fig08-bce2500`、`ch02-fig09-bce2400`、`chariot-undated`、`cheops`、`cishan-culture`、`city-state`、`coin-undated`、`croesus`、`cycladic`、`cylinder-seal-bce3400`、`cyrus-the-great`、`dawenkou-culture`、`demotic`、`egypt`、`egyptian-dynasties`、`egyptian-furniture-undated`、`egyptian-hieroglyphs`、`erligang-culture`、`erlitou-culture`、`fertile-crescent`、`glass`、`glass-blowing`、`glass-vessel-bce1500`、`harappa`、`harappan-culture`、`harvester-vase-bce1500`、`hetepheres`、`hieratic`、`hittites`、`indus-valley-civilization`、`iron`、`kamares-ware-bce2000`、`knossos`、`linear-a`、`linear-b`、`longshan-culture`、`lydia`、`minoan-civilization`、`mohenjo-daro`、`mycenaean`、`mycenaean-dagger-bce1500`、`papyrus`、`peiligang-culture`、`persians`、`phoenicia`、`phoenician-alphabet`、`phoenicians`、`plow-6000bp`、`potters-wheel-undated`、`qin-dynasty`、`seal-undated`、`shang-dynasty`、`soapstone`、`trireme-undated`、`tutankhamen`、`tutankhamen-throne-undated`、`tyrian-purple`、`ubaid`、`uruk`、`wheeled-vehicle-bce3500`、`world-history-a-new-perspective`、`world-history-roberts`、`xia-dynasty`、`yangshao-culture`、`zhou-dynasty`）
 - 指向已建卡：96 条
 - 指向未建卡：20 条（标「待建」20 条，未标但无卡 **0 条**）
 - 未建端点的提及次数：石器的打磨与抛光×5、陶器制作×3、Mode 5 细石器工艺×1、两面对称打制×1、丹麦×1、制陶×1、圣阿舍利×1、复合工具装柄×1、奥瑞纳克村×1、文献综述所述岩画传统×1、木材削制与塑形×1、玛卡龚杜雷×1、精制岩心打片×1、阿杰尔高原×1

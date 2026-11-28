@@ -1,11 +1,11 @@
 {
  "note": "生成物：改卡片后重跑 `python graph.py`；空白节点是标了「待建」的端点，不是卡。",
  "stats": {
-  "nodes": 129,
-  "built": 116,
+  "nodes": 141,
+  "built": 128,
   "blank": 13,
   "edges": 116,
-  "components": 77,
+  "components": 89,
   "bridges": 3,
   "pairing": {
    "missing": 15,
@@ -105,6 +105,17 @@
    "component": "C2"
   },
   {
+   "ku": "units/places/banpo",
+   "slug": "banpo",
+   "built": true,
+   "title": "半坡（Banpo）",
+   "type": "place",
+   "sub_type": "site",
+   "in": 0,
+   "out": 0,
+   "component": "C11"
+  },
+  {
    "ku": "units/events/battle-of-kadesh-bce1274",
    "slug": "battle-of-kadesh-bce1274",
    "built": true,
@@ -113,7 +124,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C11"
+   "component": "C12"
   },
   {
    "ku": "units/works/bireme-undated",
@@ -124,7 +135,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C12"
+   "component": "C13"
   },
   {
    "ku": "units/works/book-of-the-dead-undated",
@@ -135,7 +146,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C13"
+   "component": "C14"
   },
   {
    "ku": "units/works/book-undated",
@@ -146,7 +157,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C14"
+   "component": "C15"
   },
   {
    "ku": "units/materials/bronze",
@@ -157,7 +168,7 @@
    "sub_type": "metal",
    "in": 0,
    "out": 0,
-   "component": "C15"
+   "component": "C16"
   },
   {
    "ku": "units/places/byblos",
@@ -168,7 +179,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C16"
+   "component": "C17"
   },
   {
    "ku": "units/places/carthage",
@@ -179,7 +190,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C17"
+   "component": "C18"
   },
   {
    "ku": "units/works/cave-painting-bce40000",
@@ -256,7 +267,7 @@
    "sub_type": "ceramics",
    "in": 0,
    "out": 0,
-   "component": "C18"
+   "component": "C19"
   },
   {
    "ku": "units/works/ch02-fig02-bce0400",
@@ -267,7 +278,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C19"
+   "component": "C20"
   },
   {
    "ku": "units/works/ch02-fig04-bce0560",
@@ -278,7 +289,7 @@
    "sub_type": "product",
    "in": 0,
    "out": 0,
-   "component": "C20"
+   "component": "C21"
   },
   {
    "ku": "units/works/ch02-fig05-bce0400",
@@ -289,7 +300,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C21"
+   "component": "C22"
   },
   {
    "ku": "units/works/ch02-fig06-bce1000",
@@ -300,7 +311,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C22"
+   "component": "C23"
   },
   {
    "ku": "units/works/ch02-fig07-bce1333",
@@ -311,7 +322,7 @@
    "sub_type": "furniture",
    "in": 0,
    "out": 0,
-   "component": "C23"
+   "component": "C24"
   },
   {
    "ku": "units/works/ch02-fig08-bce2500",
@@ -322,7 +333,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C24"
+   "component": "C25"
   },
   {
    "ku": "units/works/ch02-fig09-bce2400",
@@ -333,7 +344,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C25"
+   "component": "C26"
   },
   {
    "ku": "units/works/chariot-undated",
@@ -344,7 +355,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C26"
+   "component": "C27"
   },
   {
    "ku": "units/persons/cheops",
@@ -355,7 +366,18 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C27"
+   "component": "C28"
+  },
+  {
+   "ku": "units/terms/cishan-culture",
+   "slug": "cishan-culture",
+   "built": true,
+   "title": "磁山文化（Cishan culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C29"
   },
   {
    "ku": "units/terms/city-state",
@@ -366,7 +388,7 @@
    "sub_type": "social_form_name",
    "in": 0,
    "out": 0,
-   "component": "C28"
+   "component": "C30"
   },
   {
    "ku": "units/materials/clay",
@@ -388,7 +410,7 @@
    "sub_type": "product",
    "in": 0,
    "out": 0,
-   "component": "C29"
+   "component": "C31"
   },
   {
    "ku": "units/persons/croesus",
@@ -399,7 +421,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C30"
+   "component": "C32"
   },
   {
    "ku": "units/terms/cuneiform",
@@ -421,7 +443,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C31"
+   "component": "C33"
   },
   {
    "ku": "units/works/cylinder-seal-bce3400",
@@ -432,7 +454,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C32"
+   "component": "C34"
   },
   {
    "ku": "units/persons/cyrus-the-great",
@@ -443,7 +465,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C33"
+   "component": "C35"
   },
   {
    "ku": "units/persons/daniel-wilson",
@@ -457,6 +479,17 @@
    "component": "C1"
   },
   {
+   "ku": "units/terms/dawenkou-culture",
+   "slug": "dawenkou-culture",
+   "built": true,
+   "title": "大汶口文化（Dawenkou culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C36"
+  },
+  {
    "ku": "units/terms/demotic",
    "slug": "demotic",
    "built": true,
@@ -465,7 +498,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C34"
+   "component": "C37"
   },
   {
    "ku": "units/works/dugout-canoe-bce9000",
@@ -487,7 +520,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C35"
+   "component": "C38"
   },
   {
    "ku": "units/terms/egyptian-dynasties",
@@ -498,7 +531,7 @@
    "sub_type": "period_name",
    "in": 0,
    "out": 0,
-   "component": "C36"
+   "component": "C39"
   },
   {
    "ku": "units/works/egyptian-furniture-undated",
@@ -509,7 +542,7 @@
    "sub_type": "furniture",
    "in": 0,
    "out": 0,
-   "component": "C37"
+   "component": "C40"
   },
   {
    "ku": "units/terms/egyptian-hieroglyphs",
@@ -520,7 +553,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C38"
+   "component": "C41"
   },
   {
    "ku": "units/places/english-lake-district",
@@ -534,6 +567,28 @@
    "component": "C1"
   },
   {
+   "ku": "units/terms/erligang-culture",
+   "slug": "erligang-culture",
+   "built": true,
+   "title": "二里岗文化（Erligang culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C42"
+  },
+  {
+   "ku": "units/terms/erlitou-culture",
+   "slug": "erlitou-culture",
+   "built": true,
+   "title": "二里头文化（Erlitou culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C43"
+  },
+  {
    "ku": "units/places/fertile-crescent",
    "slug": "fertile-crescent",
    "built": true,
@@ -542,7 +597,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C39"
+   "component": "C44"
   },
   {
    "ku": "units/materials/glass",
@@ -553,7 +608,7 @@
    "sub_type": "glass",
    "in": 0,
    "out": 0,
-   "component": "C40"
+   "component": "C45"
   },
   {
    "ku": "units/procedures/glass-blowing",
@@ -564,7 +619,7 @@
    "sub_type": "craft_technique",
    "in": 0,
    "out": 0,
-   "component": "C41"
+   "component": "C46"
   },
   {
    "ku": "units/works/glass-vessel-bce1500",
@@ -575,7 +630,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C42"
+   "component": "C47"
   },
   {
    "ku": "units/materials/greenstone",
@@ -608,7 +663,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C43"
+   "component": "C48"
   },
   {
    "ku": "units/terms/harappan-culture",
@@ -619,7 +674,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C44"
+   "component": "C49"
   },
   {
    "ku": "units/works/harvester-vase-bce1500",
@@ -630,7 +685,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C45"
+   "component": "C50"
   },
   {
    "ku": "units/persons/hetepheres",
@@ -641,7 +696,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C46"
+   "component": "C51"
   },
   {
    "ku": "units/terms/hieratic",
@@ -652,7 +707,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C47"
+   "component": "C52"
   },
   {
    "ku": "units/groups/hittites",
@@ -663,7 +718,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C48"
+   "component": "C53"
   },
   {
    "ku": "units/works/holmgaard-bow-bce9000",
@@ -729,7 +784,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C49"
+   "component": "C54"
   },
   {
    "ku": "units/materials/iron",
@@ -740,7 +795,7 @@
    "sub_type": "metal",
    "in": 0,
    "out": 0,
-   "component": "C50"
+   "component": "C55"
   },
   {
    "ku": "units/terms/jomon",
@@ -762,7 +817,7 @@
    "sub_type": "ceramics",
    "in": 0,
    "out": 0,
-   "component": "C51"
+   "component": "C56"
   },
   {
    "ku": "units/places/knossos",
@@ -773,7 +828,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C52"
+   "component": "C57"
   },
   {
    "ku": "units/places/langdale-pike-axe-factory",
@@ -828,7 +883,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C53"
+   "component": "C58"
   },
   {
    "ku": "units/terms/linear-b",
@@ -839,7 +894,18 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C54"
+   "component": "C59"
+  },
+  {
+   "ku": "units/terms/longshan-culture",
+   "slug": "longshan-culture",
+   "built": true,
+   "title": "龙山文化（Longshan culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C60"
   },
   {
    "ku": "units/places/lydia",
@@ -850,7 +916,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C55"
+   "component": "C61"
   },
   {
    "ku": "units/terms/mesolithic",
@@ -883,7 +949,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C56"
+   "component": "C62"
   },
   {
    "ku": "units/terms/mode-1-to-mode-5",
@@ -905,7 +971,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C57"
+   "component": "C63"
   },
   {
    "ku": "units/terms/mousterian",
@@ -938,7 +1004,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C58"
+   "component": "C64"
   },
   {
    "ku": "units/works/mycenaean-dagger-bce1500",
@@ -949,7 +1015,7 @@
    "sub_type": "weapon",
    "in": 0,
    "out": 0,
-   "component": "C59"
+   "component": "C65"
   },
   {
    "ku": "units/institutions/national-museum-of-denmark",
@@ -1015,7 +1081,18 @@
    "sub_type": "paper",
    "in": 0,
    "out": 0,
-   "component": "C60"
+   "component": "C66"
+  },
+  {
+   "ku": "units/terms/peiligang-culture",
+   "slug": "peiligang-culture",
+   "built": true,
+   "title": "裴李岗文化（Peiligang culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C67"
   },
   {
    "ku": "units/groups/persians",
@@ -1026,7 +1103,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C61"
+   "component": "C68"
   },
   {
    "ku": "units/places/phoenicia",
@@ -1037,7 +1114,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C62"
+   "component": "C69"
   },
   {
    "ku": "units/terms/phoenician-alphabet",
@@ -1048,7 +1125,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C63"
+   "component": "C70"
   },
   {
    "ku": "units/groups/phoenicians",
@@ -1059,7 +1136,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C64"
+   "component": "C71"
   },
   {
    "ku": "units/works/plow-6000bp",
@@ -1070,7 +1147,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C65"
+   "component": "C72"
   },
   {
    "ku": "units/works/pot-bce12000",
@@ -1092,7 +1169,18 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C66"
+   "component": "C73"
+  },
+  {
+   "ku": "units/terms/qin-dynasty",
+   "slug": "qin-dynasty",
+   "built": true,
+   "title": "秦朝（Qin dynasty）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 0,
+   "out": 0,
+   "component": "C74"
   },
   {
    "ku": "units/works/seal-undated",
@@ -1103,7 +1191,18 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C67"
+   "component": "C75"
+  },
+  {
+   "ku": "units/terms/shang-dynasty",
+   "slug": "shang-dynasty",
+   "built": true,
+   "title": "商朝（Shang dynasty）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 0,
+   "out": 0,
+   "component": "C76"
   },
   {
    "ku": "units/works/sickle-18000bp",
@@ -1125,7 +1224,7 @@
    "sub_type": "stone",
    "in": 0,
    "out": 0,
-   "component": "C68"
+   "component": "C77"
   },
   {
    "ku": "units/terms/stone-age",
@@ -1202,7 +1301,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C69"
+   "component": "C78"
   },
   {
    "ku": "units/persons/tutankhamen",
@@ -1213,7 +1312,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C70"
+   "component": "C79"
   },
   {
    "ku": "units/works/tutankhamen-throne-undated",
@@ -1224,7 +1323,7 @@
    "sub_type": "furniture",
    "in": 0,
    "out": 0,
-   "component": "C71"
+   "component": "C80"
   },
   {
    "ku": "units/materials/tyrian-purple",
@@ -1235,7 +1334,7 @@
    "sub_type": "textile",
    "in": 0,
    "out": 0,
-   "component": "C72"
+   "component": "C81"
   },
   {
    "ku": "units/terms/ubaid",
@@ -1246,7 +1345,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C73"
+   "component": "C82"
   },
   {
    "ku": "units/terms/uruk",
@@ -1257,7 +1356,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C74"
+   "component": "C83"
   },
   {
    "ku": "units/works/wheeled-vehicle-bce3500",
@@ -1268,7 +1367,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C75"
+   "component": "C84"
   },
   {
    "ku": "units/publications/world-history-a-new-perspective",
@@ -1279,7 +1378,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C76"
+   "component": "C85"
   },
   {
    "ku": "units/publications/world-history-roberts",
@@ -1290,7 +1389,40 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C77"
+   "component": "C86"
+  },
+  {
+   "ku": "units/terms/xia-dynasty",
+   "slug": "xia-dynasty",
+   "built": true,
+   "title": "夏朝（Xia dynasty）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 0,
+   "out": 0,
+   "component": "C87"
+  },
+  {
+   "ku": "units/terms/yangshao-culture",
+   "slug": "yangshao-culture",
+   "built": true,
+   "title": "仰韶文化（Yangshao culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C88"
+  },
+  {
+   "ku": "units/terms/zhou-dynasty",
+   "slug": "zhou-dynasty",
+   "built": true,
+   "title": "周朝（Zhou dynasty）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 0,
+   "out": 0,
+   "component": "C89"
   },
   {
    "ku": "units/places/aurignac",
@@ -2526,12 +2658,22 @@
   {
    "size": 1,
    "members": [
+    "banpo"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C11"
+  },
+  {
+   "size": 1,
+   "members": [
     "battle-of-kadesh-bce1274"
    ],
    "types": {
     "event": 1
    },
-   "id": "C11"
+   "id": "C12"
   },
   {
    "size": 1,
@@ -2541,7 +2683,7 @@
    "types": {
     "work": 1
    },
-   "id": "C12"
+   "id": "C13"
   },
   {
    "size": 1,
@@ -2551,7 +2693,7 @@
    "types": {
     "work": 1
    },
-   "id": "C13"
+   "id": "C14"
   },
   {
    "size": 1,
@@ -2561,7 +2703,7 @@
    "types": {
     "work": 1
    },
-   "id": "C14"
+   "id": "C15"
   },
   {
    "size": 1,
@@ -2571,7 +2713,7 @@
    "types": {
     "material": 1
    },
-   "id": "C15"
+   "id": "C16"
   },
   {
    "size": 1,
@@ -2581,7 +2723,7 @@
    "types": {
     "place": 1
    },
-   "id": "C16"
+   "id": "C17"
   },
   {
    "size": 1,
@@ -2591,7 +2733,7 @@
    "types": {
     "place": 1
    },
-   "id": "C17"
+   "id": "C18"
   },
   {
    "size": 1,
@@ -2601,7 +2743,7 @@
    "types": {
     "work": 1
    },
-   "id": "C18"
+   "id": "C19"
   },
   {
    "size": 1,
@@ -2611,7 +2753,7 @@
    "types": {
     "work": 1
    },
-   "id": "C19"
+   "id": "C20"
   },
   {
    "size": 1,
@@ -2621,7 +2763,7 @@
    "types": {
     "work": 1
    },
-   "id": "C20"
+   "id": "C21"
   },
   {
    "size": 1,
@@ -2631,7 +2773,7 @@
    "types": {
     "work": 1
    },
-   "id": "C21"
+   "id": "C22"
   },
   {
    "size": 1,
@@ -2641,7 +2783,7 @@
    "types": {
     "work": 1
    },
-   "id": "C22"
+   "id": "C23"
   },
   {
    "size": 1,
@@ -2651,7 +2793,7 @@
    "types": {
     "work": 1
    },
-   "id": "C23"
+   "id": "C24"
   },
   {
    "size": 1,
@@ -2661,7 +2803,7 @@
    "types": {
     "work": 1
    },
-   "id": "C24"
+   "id": "C25"
   },
   {
    "size": 1,
@@ -2671,7 +2813,7 @@
    "types": {
     "work": 1
    },
-   "id": "C25"
+   "id": "C26"
   },
   {
    "size": 1,
@@ -2681,7 +2823,7 @@
    "types": {
     "work": 1
    },
-   "id": "C26"
+   "id": "C27"
   },
   {
    "size": 1,
@@ -2691,7 +2833,17 @@
    "types": {
     "person": 1
    },
-   "id": "C27"
+   "id": "C28"
+  },
+  {
+   "size": 1,
+   "members": [
+    "cishan-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C29"
   },
   {
    "size": 1,
@@ -2701,7 +2853,7 @@
    "types": {
     "term": 1
    },
-   "id": "C28"
+   "id": "C30"
   },
   {
    "size": 1,
@@ -2711,7 +2863,7 @@
    "types": {
     "work": 1
    },
-   "id": "C29"
+   "id": "C31"
   },
   {
    "size": 1,
@@ -2721,7 +2873,7 @@
    "types": {
     "person": 1
    },
-   "id": "C30"
+   "id": "C32"
   },
   {
    "size": 1,
@@ -2731,7 +2883,7 @@
    "types": {
     "term": 1
    },
-   "id": "C31"
+   "id": "C33"
   },
   {
    "size": 1,
@@ -2741,7 +2893,7 @@
    "types": {
     "work": 1
    },
-   "id": "C32"
+   "id": "C34"
   },
   {
    "size": 1,
@@ -2751,32 +2903,12 @@
    "types": {
     "person": 1
    },
-   "id": "C33"
-  },
-  {
-   "size": 1,
-   "members": [
-    "demotic"
-   ],
-   "types": {
-    "term": 1
-   },
-   "id": "C34"
-  },
-  {
-   "size": 1,
-   "members": [
-    "egypt"
-   ],
-   "types": {
-    "place": 1
-   },
    "id": "C35"
   },
   {
    "size": 1,
    "members": [
-    "egyptian-dynasties"
+    "dawenkou-culture"
    ],
    "types": {
     "term": 1
@@ -2786,12 +2918,42 @@
   {
    "size": 1,
    "members": [
+    "demotic"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C37"
+  },
+  {
+   "size": 1,
+   "members": [
+    "egypt"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C38"
+  },
+  {
+   "size": 1,
+   "members": [
+    "egyptian-dynasties"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C39"
+  },
+  {
+   "size": 1,
+   "members": [
     "egyptian-furniture-undated"
    ],
    "types": {
     "work": 1
    },
-   "id": "C37"
+   "id": "C40"
   },
   {
    "size": 1,
@@ -2801,7 +2963,27 @@
    "types": {
     "term": 1
    },
-   "id": "C38"
+   "id": "C41"
+  },
+  {
+   "size": 1,
+   "members": [
+    "erligang-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C42"
+  },
+  {
+   "size": 1,
+   "members": [
+    "erlitou-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C43"
   },
   {
    "size": 1,
@@ -2811,7 +2993,7 @@
    "types": {
     "place": 1
    },
-   "id": "C39"
+   "id": "C44"
   },
   {
    "size": 1,
@@ -2821,7 +3003,7 @@
    "types": {
     "material": 1
    },
-   "id": "C40"
+   "id": "C45"
   },
   {
    "size": 1,
@@ -2831,7 +3013,7 @@
    "types": {
     "procedure": 1
    },
-   "id": "C41"
+   "id": "C46"
   },
   {
    "size": 1,
@@ -2841,7 +3023,7 @@
    "types": {
     "work": 1
    },
-   "id": "C42"
+   "id": "C47"
   },
   {
    "size": 1,
@@ -2851,7 +3033,7 @@
    "types": {
     "place": 1
    },
-   "id": "C43"
+   "id": "C48"
   },
   {
    "size": 1,
@@ -2861,7 +3043,7 @@
    "types": {
     "term": 1
    },
-   "id": "C44"
+   "id": "C49"
   },
   {
    "size": 1,
@@ -2871,7 +3053,7 @@
    "types": {
     "work": 1
    },
-   "id": "C45"
+   "id": "C50"
   },
   {
    "size": 1,
@@ -2881,7 +3063,7 @@
    "types": {
     "person": 1
    },
-   "id": "C46"
+   "id": "C51"
   },
   {
    "size": 1,
@@ -2891,7 +3073,7 @@
    "types": {
     "term": 1
    },
-   "id": "C47"
+   "id": "C52"
   },
   {
    "size": 1,
@@ -2901,7 +3083,7 @@
    "types": {
     "group": 1
    },
-   "id": "C48"
+   "id": "C53"
   },
   {
    "size": 1,
@@ -2911,7 +3093,7 @@
    "types": {
     "term": 1
    },
-   "id": "C49"
+   "id": "C54"
   },
   {
    "size": 1,
@@ -2921,7 +3103,7 @@
    "types": {
     "material": 1
    },
-   "id": "C50"
+   "id": "C55"
   },
   {
    "size": 1,
@@ -2931,7 +3113,7 @@
    "types": {
     "work": 1
    },
-   "id": "C51"
+   "id": "C56"
   },
   {
    "size": 1,
@@ -2941,7 +3123,7 @@
    "types": {
     "place": 1
    },
-   "id": "C52"
+   "id": "C57"
   },
   {
    "size": 1,
@@ -2951,7 +3133,7 @@
    "types": {
     "term": 1
    },
-   "id": "C53"
+   "id": "C58"
   },
   {
    "size": 1,
@@ -2961,7 +3143,17 @@
    "types": {
     "term": 1
    },
-   "id": "C54"
+   "id": "C59"
+  },
+  {
+   "size": 1,
+   "members": [
+    "longshan-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C60"
   },
   {
    "size": 1,
@@ -2971,7 +3163,7 @@
    "types": {
     "place": 1
    },
-   "id": "C55"
+   "id": "C61"
   },
   {
    "size": 1,
@@ -2981,7 +3173,7 @@
    "types": {
     "term": 1
    },
-   "id": "C56"
+   "id": "C62"
   },
   {
    "size": 1,
@@ -2991,7 +3183,7 @@
    "types": {
     "place": 1
    },
-   "id": "C57"
+   "id": "C63"
   },
   {
    "size": 1,
@@ -3001,7 +3193,7 @@
    "types": {
     "term": 1
    },
-   "id": "C58"
+   "id": "C64"
   },
   {
    "size": 1,
@@ -3011,7 +3203,7 @@
    "types": {
     "work": 1
    },
-   "id": "C59"
+   "id": "C65"
   },
   {
    "size": 1,
@@ -3021,7 +3213,17 @@
    "types": {
     "material": 1
    },
-   "id": "C60"
+   "id": "C66"
+  },
+  {
+   "size": 1,
+   "members": [
+    "peiligang-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C67"
   },
   {
    "size": 1,
@@ -3031,7 +3233,7 @@
    "types": {
     "group": 1
    },
-   "id": "C61"
+   "id": "C68"
   },
   {
    "size": 1,
@@ -3041,7 +3243,7 @@
    "types": {
     "place": 1
    },
-   "id": "C62"
+   "id": "C69"
   },
   {
    "size": 1,
@@ -3051,7 +3253,7 @@
    "types": {
     "term": 1
    },
-   "id": "C63"
+   "id": "C70"
   },
   {
    "size": 1,
@@ -3061,7 +3263,7 @@
    "types": {
     "group": 1
    },
-   "id": "C64"
+   "id": "C71"
   },
   {
    "size": 1,
@@ -3071,7 +3273,7 @@
    "types": {
     "work": 1
    },
-   "id": "C65"
+   "id": "C72"
   },
   {
    "size": 1,
@@ -3081,82 +3283,12 @@
    "types": {
     "work": 1
    },
-   "id": "C66"
-  },
-  {
-   "size": 1,
-   "members": [
-    "seal-undated"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C67"
-  },
-  {
-   "size": 1,
-   "members": [
-    "soapstone"
-   ],
-   "types": {
-    "material": 1
-   },
-   "id": "C68"
-  },
-  {
-   "size": 1,
-   "members": [
-    "trireme-undated"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C69"
-  },
-  {
-   "size": 1,
-   "members": [
-    "tutankhamen"
-   ],
-   "types": {
-    "person": 1
-   },
-   "id": "C70"
-  },
-  {
-   "size": 1,
-   "members": [
-    "tutankhamen-throne-undated"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C71"
-  },
-  {
-   "size": 1,
-   "members": [
-    "tyrian-purple"
-   ],
-   "types": {
-    "material": 1
-   },
-   "id": "C72"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ubaid"
-   ],
-   "types": {
-    "term": 1
-   },
    "id": "C73"
   },
   {
    "size": 1,
    "members": [
-    "uruk"
+    "qin-dynasty"
    ],
    "types": {
     "term": 1
@@ -3166,7 +3298,7 @@
   {
    "size": 1,
    "members": [
-    "wheeled-vehicle-bce3500"
+    "seal-undated"
    ],
    "types": {
     "work": 1
@@ -3176,12 +3308,102 @@
   {
    "size": 1,
    "members": [
+    "shang-dynasty"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C76"
+  },
+  {
+   "size": 1,
+   "members": [
+    "soapstone"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C77"
+  },
+  {
+   "size": 1,
+   "members": [
+    "trireme-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C78"
+  },
+  {
+   "size": 1,
+   "members": [
+    "tutankhamen"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C79"
+  },
+  {
+   "size": 1,
+   "members": [
+    "tutankhamen-throne-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C80"
+  },
+  {
+   "size": 1,
+   "members": [
+    "tyrian-purple"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C81"
+  },
+  {
+   "size": 1,
+   "members": [
+    "ubaid"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C82"
+  },
+  {
+   "size": 1,
+   "members": [
+    "uruk"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C83"
+  },
+  {
+   "size": 1,
+   "members": [
+    "wheeled-vehicle-bce3500"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C84"
+  },
+  {
+   "size": 1,
+   "members": [
     "world-history-a-new-perspective"
    ],
    "types": {
     "publication": 1
    },
-   "id": "C76"
+   "id": "C85"
   },
   {
    "size": 1,
@@ -3191,7 +3413,37 @@
    "types": {
     "publication": 1
    },
-   "id": "C77"
+   "id": "C86"
+  },
+  {
+   "size": 1,
+   "members": [
+    "xia-dynasty"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C87"
+  },
+  {
+   "size": 1,
+   "members": [
+    "yangshao-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C88"
+  },
+  {
+   "size": 1,
+   "members": [
+    "zhou-dynasty"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C89"
   }
  ],
  "pairing": [

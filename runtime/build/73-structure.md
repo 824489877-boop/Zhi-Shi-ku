@@ -8,13 +8,13 @@
 
 | 层 | 单位 | 数 | 说明 |
 |---|---|---|---|
-| L1 KU | 卡片 | 116 | 知识元，事实层 |
+| L1 KU | 卡片 | 128 | 知识元，事实层 |
 | L2 Topic | 同质对象簇 | 12 | 按对象类型与子类归位，每卡恰好一簇 |
 | L3 Theme | 研究面向 | 4 | 若干 Topic 的上位并合 |
 | L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
 | L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明 |
 
-归位率 96/116：**20 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+归位率 108/128：**20 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
 
 ## 域
 
@@ -27,26 +27,26 @@
 | 章节 | doc_id | 卡 |
 |---|---|---|
 | 第1章 史前时代 | `ch01` | 45 |
-| 第2章 早期文明 | `ch02` | 71 |
-| **合计** | | 116 |
+| 第2章 早期文明 | `ch02` | 83 |
+| **合计** | | 128 |
 
 ## 树
 
 ```
-设计史 · 第1章 史前时代、第2章 早期文明（116 KU，其中 20 未挂载）
-├─ making 造物与技术（56）
-│  ├─ lithic-industry 石器工业（序列与工序）（17）：acheulean、aegean-civilization、aurignacian、cycladic、glass-blowing、harappan-culture、indus-valley-civilization、jomon、levallois、minoan-civilization、mode-1-to-mode-5、mousterian、mycenaean、oldowan、sumer、ubaid、uruk
+设计史 · 第1章 史前时代、第2章 早期文明（128 KU，其中 20 未挂载）
+├─ making 造物与技术（63）
+│  ├─ lithic-industry 石器工业（序列与工序）（24）：acheulean、aegean-civilization、aurignacian、cishan-culture、cycladic、dawenkou-culture、erligang-culture、erlitou-culture、glass-blowing、harappan-culture、indus-valley-civilization、jomon、levallois、longshan-culture、minoan-civilization、mode-1-to-mode-5、mousterian、mycenaean、oldowan、peiligang-culture、sumer、ubaid、uruk、yangshao-culture
 │  ├─ lithic-objects 石器器物（12）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、ch02-fig08-bce2500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
 │  ├─ ceramics 陶器（4）：ch01-fig05-bce5000、ch02-fig01-bce4500、kamares-ware-bce2000、pot-bce12000
 │  ├─ rock-art 岩画与图像（7）：arnhem-land-aboriginal-artists、assyrians、cave-painting-bce40000、hittites、persians、phoenicians、tassili-rock-art-bce2500
 │  ├─ woodcraft 木作与复合器具（8）：bireme-undated、ch02-fig09-bce2400、chariot-undated、dugout-canoe-bce9000、holmgaard-bow-bce9000、mycenaean-dagger-bce1500、trireme-undated、wheeled-vehicle-bce3500
 │  └─ materials 材料（8）：bronze、clay、glass、greenstone、iron、papyrus、soapstone、tyrian-purple
-├─ time-and-agent 时间与主体（11）
-│  ├─ periodization 分期与三时代（6）：egyptian-dynasties、mesolithic、neolithic、paleolithic、stone-age、three-age-system
+├─ time-and-agent 时间与主体（15）
+│  ├─ periodization 分期与三时代（10）：egyptian-dynasties、mesolithic、neolithic、paleolithic、qin-dynasty、shang-dynasty、stone-age、three-age-system、xia-dynasty、zhou-dynasty
 │  ├─ social-form 社会形态（2）：city-state、hunters-and-gatherers
 │  └─ hominin 人科演化（3）：homo-habilis、homo-neanderthalensis、homo-sapiens
-├─ space 空间与地点（15）
-│  └─ places 遗址与地点（15）：arnhem-land、byblos、carthage、egypt、english-lake-district、fertile-crescent、harappa、knossos、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、mohenjo-daro、olduvai-gorge、phoenicia
+├─ space 空间与地点（16）
+│  └─ places 遗址与地点（16）：arnhem-land、banpo、byblos、carthage、egypt、english-lake-district、fertile-crescent、harappa、knossos、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、mohenjo-daro、olduvai-gorge、phoenicia
 └─ knowledge 知识生产（14）
    ├─ scholarship 学者与学科（11）：ahiram、cheops、croesus、cyrus-the-great、daniel-wilson、hetepheres、leakey、mumford、national-museum-of-denmark、thomsen、tutankhamen
    └─ publications 文献（3）：transformations-of-man、world-history-a-new-perspective、world-history-roberts
@@ -58,21 +58,21 @@
 
 | Theme | 形态与结构 | 材料 | 技术与工序 | 功能与用途 | 时间 | 语境与归属 | 意义与解释 |
 |---|---|---|---|---|---|---|---|
-| 造物与技术（56） | 48/56 | 30/56 | 16/56 | 32/56 | 37/56 | 19/56 | 34/56 |
-| 时间与主体（11） | 6/11 | — | 4/11 | — | 10/11 | 4/11 | 9/11 |
-| 空间与地点（15） | — | — | — | — | 14/15 | 15/15 | 6/15 |
+| 造物与技术（63） | 54/63 | 30/63 | 16/63 | 32/63 | 44/63 | 19/63 | 34/63 |
+| 时间与主体（15） | 10/15 | — | 4/15 | — | 13/15 | 4/15 | 9/15 |
+| 空间与地点（16） | — | — | — | — | 15/16 | 16/16 | 6/16 |
 | 知识生产（14） | — | — | — | — | 6/14 | — | 12/14 |
-| **全库** | 69/116 | 36/116 | 20/116 | 41/116 | 79/116 | 45/116 | 75/116 |
+| **全库** | 79/128 | 36/128 | 20/128 | 41/128 | 90/128 | 46/128 | 75/128 |
 
 ## 空在哪
 
-- **形态与结构**（全库 69/116，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **材料**（全库 36/116，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **技术与工序**（全库 20/116，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **功能与用途**（全库 41/116，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **时间**（全库 79/116，够）：四个主题都有材料
-- **语境与归属**（全库 45/116，薄）：1/4 个主题完全没有——缺 知识生产
-- **意义与解释**（全库 75/116，够）：四个主题都有材料
+- **形态与结构**（全库 79/128，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **材料**（全库 36/128，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **技术与工序**（全库 20/128，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
+- **功能与用途**（全库 41/128，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **时间**（全库 90/128，够）：四个主题都有材料
+- **语境与归属**（全库 46/128，薄）：1/4 个主题完全没有——缺 知识生产
+- **意义与解释**（全库 75/128，够）：四个主题都有材料
 
 零覆盖组合共 11 个（共 28 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
 

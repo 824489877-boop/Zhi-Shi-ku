@@ -16,8 +16,8 @@
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 116,
-  "placed": 96,
+  "ku": 128,
+  "placed": 108,
   "unplaced": 20,
   "topics": 12,
   "themes": 4,
@@ -39,7 +39,7 @@
    "id": "ch02",
    "zh": "第2章 早期文明",
    "declared": true,
-   "n": 71,
+   "n": 83,
    "docs": [
     "ch02"
    ]
@@ -78,10 +78,14 @@
     "ch02-fig08-bce2500",
     "ch02-fig09-bce2400",
     "chariot-undated",
+    "cishan-culture",
     "clay",
     "cycladic",
     "cylinder-seal-bce3400",
+    "dawenkou-culture",
     "dugout-canoe-bce9000",
+    "erligang-culture",
+    "erlitou-culture",
     "glass",
     "glass-blowing",
     "greenstone",
@@ -94,6 +98,7 @@
     "jomon",
     "kamares-ware-bce2000",
     "levallois",
+    "longshan-culture",
     "minoan-civilization",
     "mode-1-to-mode-5",
     "mousterian",
@@ -101,6 +106,7 @@
     "mycenaean-dagger-bce1500",
     "oldowan",
     "papyrus",
+    "peiligang-culture",
     "persians",
     "phoenicians",
     "plow-6000bp",
@@ -115,9 +121,10 @@
     "tyrian-purple",
     "ubaid",
     "uruk",
-    "wheeled-vehicle-bce3500"
+    "wheeled-vehicle-bce3500",
+    "yangshao-culture"
    ],
-   "n": 56
+   "n": 63
   },
   {
    "id": "time-and-agent",
@@ -138,10 +145,14 @@
     "mesolithic",
     "neolithic",
     "paleolithic",
+    "qin-dynasty",
+    "shang-dynasty",
     "stone-age",
-    "three-age-system"
+    "three-age-system",
+    "xia-dynasty",
+    "zhou-dynasty"
    ],
-   "n": 11
+   "n": 15
   },
   {
    "id": "space",
@@ -152,6 +163,7 @@
    ],
    "cards": [
     "arnhem-land",
+    "banpo",
     "byblos",
     "carthage",
     "egypt",
@@ -167,7 +179,7 @@
     "olduvai-gorge",
     "phoenicia"
    ],
-   "n": 15
+   "n": 16
   },
   {
    "id": "knowledge",
@@ -206,25 +218,32 @@
     "acheulean",
     "aegean-civilization",
     "aurignacian",
+    "cishan-culture",
     "cycladic",
+    "dawenkou-culture",
+    "erligang-culture",
+    "erlitou-culture",
     "glass-blowing",
     "harappan-culture",
     "indus-valley-civilization",
     "jomon",
     "levallois",
+    "longshan-culture",
     "minoan-civilization",
     "mode-1-to-mode-5",
     "mousterian",
     "mycenaean",
     "oldowan",
+    "peiligang-culture",
     "sumer",
     "ubaid",
-    "uruk"
+    "uruk",
+    "yangshao-culture"
    ],
-   "n": 17,
+   "n": 24,
    "types": {
     "procedure": 2,
-    "term": 15
+    "term": 22
    }
   },
   {
@@ -237,13 +256,17 @@
     "mesolithic",
     "neolithic",
     "paleolithic",
+    "qin-dynasty",
+    "shang-dynasty",
     "stone-age",
-    "three-age-system"
+    "three-age-system",
+    "xia-dynasty",
+    "zhou-dynasty"
    ],
-   "n": 6,
+   "n": 10,
    "types": {
     "concept": 1,
-    "term": 5
+    "term": 9
    }
   },
   {
@@ -347,6 +370,7 @@
    "note": "5 处遗址／区域。按「地方」成簇，不按主题拆散：它们在本章的作用是给器物与岩画定位。",
    "cards": [
     "arnhem-land",
+    "banpo",
     "byblos",
     "carthage",
     "egypt",
@@ -362,9 +386,9 @@
     "olduvai-gorge",
     "phoenicia"
    ],
-   "n": 15,
+   "n": 16,
    "types": {
-    "place": 15
+    "place": 16
    }
   },
   {
@@ -457,7 +481,7 @@
     "properties",
     "representation"
    ],
-   "cards": 69
+   "cards": 79
   },
   {
    "id": "material",
@@ -513,7 +537,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 79
+   "cards": 90
   },
   {
    "id": "context",
@@ -531,7 +555,7 @@
     "membership_rule",
     "context"
    ],
-   "cards": 45
+   "cards": 46
   },
   {
    "id": "meaning",
@@ -556,20 +580,20 @@
  ],
  "matrix": {
   "making": {
-   "form": 48,
+   "form": 54,
    "material": 30,
    "technique": 16,
    "function": 32,
-   "time": 37,
+   "time": 44,
    "context": 19,
    "meaning": 34
   },
   "time-and-agent": {
-   "form": 6,
+   "form": 10,
    "material": 0,
    "technique": 4,
    "function": 0,
-   "time": 10,
+   "time": 13,
    "context": 4,
    "meaning": 9
   },
@@ -578,8 +602,8 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 14,
-   "context": 15,
+   "time": 15,
+   "context": 16,
    "meaning": 6
   },
   "knowledge": {
@@ -594,20 +618,20 @@
  },
  "topic_matrix": {
   "lithic-industry": {
-   "form": 12,
+   "form": 18,
    "material": 1,
    "technique": 1,
    "function": 1,
-   "time": 12,
+   "time": 19,
    "context": 0,
    "meaning": 12
   },
   "periodization": {
-   "form": 4,
+   "form": 8,
    "material": 0,
    "technique": 1,
    "function": 0,
-   "time": 6,
+   "time": 9,
    "context": 1,
    "meaning": 6
   },
@@ -661,8 +685,8 @@
    "material": 0,
    "technique": 0,
    "function": 0,
-   "time": 14,
-   "context": 15,
+   "time": 15,
+   "context": 16,
    "meaning": 6
   },
   "materials": {

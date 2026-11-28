@@ -1327,6 +1327,126 @@
       "title": "图2.09 黏土牛车模型",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "cishan-culture",
+      "path": "step3/build/units/terms/cishan-culture.md",
+      "ku_id": "units/terms/cishan-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "磁山文化（Cishan culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "peiligang-culture",
+      "path": "step3/build/units/terms/peiligang-culture.md",
+      "ku_id": "units/terms/peiligang-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "裴李岗文化（Peiligang culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "yangshao-culture",
+      "path": "step3/build/units/terms/yangshao-culture.md",
+      "ku_id": "units/terms/yangshao-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "仰韶文化（Yangshao culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "banpo",
+      "path": "step3/build/units/places/banpo.md",
+      "ku_id": "units/places/banpo",
+      "type": "place",
+      "doc_id": "ch02",
+      "title": "半坡（Banpo）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "dawenkou-culture",
+      "path": "step3/build/units/terms/dawenkou-culture.md",
+      "ku_id": "units/terms/dawenkou-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "大汶口文化（Dawenkou culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "longshan-culture",
+      "path": "step3/build/units/terms/longshan-culture.md",
+      "ku_id": "units/terms/longshan-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "龙山文化（Longshan culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "xia-dynasty",
+      "path": "step3/build/units/terms/xia-dynasty.md",
+      "ku_id": "units/terms/xia-dynasty",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "夏朝（Xia dynasty）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "shang-dynasty",
+      "path": "step3/build/units/terms/shang-dynasty.md",
+      "ku_id": "units/terms/shang-dynasty",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "商朝（Shang dynasty）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "erlitou-culture",
+      "path": "step3/build/units/terms/erlitou-culture.md",
+      "ku_id": "units/terms/erlitou-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "二里头文化（Erlitou culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "erligang-culture",
+      "path": "step3/build/units/terms/erligang-culture.md",
+      "ku_id": "units/terms/erligang-culture",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "二里岗文化（Erligang culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "zhou-dynasty",
+      "path": "step3/build/units/terms/zhou-dynasty.md",
+      "ku_id": "units/terms/zhou-dynasty",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "周朝（Zhou dynasty）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "qin-dynasty",
+      "path": "step3/build/units/terms/qin-dynasty.md",
+      "ku_id": "units/terms/qin-dynasty",
+      "type": "term",
+      "doc_id": "ch02",
+      "title": "秦朝（Qin dynasty）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [
