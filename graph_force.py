@@ -328,6 +328,11 @@ def build_doc() -> dict:
         "nodes": nodes,
         "links": links,
         "layout": lg,
+        # 力参数随数据一起下发：页面里的「重新排布」用的就是这一组，
+        # 从此只有一处可改，不存在「Python 改了 JS 忘了改」这种分叉
+        "force": {"ITERS": ITERS, "GRAV": GRAV, "VDECAY": VDECAY, "ADECAY": ADECAY,
+                  "ANCHOR_K": ANCHOR_K, "RAD_K": RAD_K, "CUT": CUT,
+                  "CH_BASE": CH_BASE, "CH_K": CH_K},
         "relOf": {str(k): v for k, v in rel_of.items()},
         "types": [{"id": t, "zh": p["types"].get(t) or t, "n": c, "c": TYPE_COLOR.get(t, FALLBACK)}
                   for t, c in type_stats.most_common()],
@@ -382,7 +387,11 @@ button:hover{border-color:var(--blue-l);color:var(--blue)}
 button.on{background:#eef4f9;border-color:var(--blue-l);color:var(--blue)}
 a.switch{padding:6px 11px;border:1px solid #d5e0ea;border-radius:6px;font-size:12.5px;color:#33475b;text-decoration:none}
 a.switch:hover{border-color:var(--blue-l);color:var(--blue)}
-.legend{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);align-items:center}
+.legend{margin-top:8px;display:flex;gap:10px;font-size:12px;color:var(--muted);align-items:center;
+  flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding-bottom:2px;scrollbar-width:thin}
+.legend::-webkit-scrollbar{height:5px}
+.legend::-webkit-scrollbar-thumb{background:#d5e0ea;border-radius:3px}
+.legend>*{flex:0 0 auto}
 .chip{display:inline-flex;align-items:center;gap:5px;padding:1px 7px;border-radius:10px;border:1px solid transparent;cursor:pointer;font-size:11.5px;color:#3a4c60}
 .chip:hover{border-color:#d5e0ea;background:#f6fafd}
 .chip.off{opacity:.32}
@@ -421,7 +430,7 @@ aside .hint{font-size:12px;color:var(--faint);line-height:1.8}
 .tp .dot{fill:var(--blue-l)}
 .tp text{fill:#2c5a86;font-size:10.5px;font-weight:600}
 .card text{fill:#3a4c60;font-size:10.5px;opacity:0}
-.card.un .dot{fill:#e6edf4;stroke:#8fa2b4;stroke-width:1.2;stroke-dasharray:2.4 1.8}
+.card.un .dot{fill:#dde6ee;stroke:#7f93a6;stroke-width:1.2;stroke-dasharray:2.4 1.8}
 .blank .dot{fill:#fff;stroke:var(--faint);stroke-width:1.2;stroke-dasharray:2 1.6}
 .blank text{fill:var(--faint);font-size:10px;font-style:italic;opacity:0}
 .blank .dot{stroke-dasharray:2 1.6}
@@ -438,6 +447,13 @@ svg.focus .e-brg.lit{stroke:var(--amber)}
 .node.hit .dot{stroke:var(--amber);stroke-width:2.6}
 .node.hit text{opacity:1;fill:#8a5a12;font-weight:600}
 .hide-struct .e-struct,.hide-rel .e-rel,.hide-blank .e-blank,.hide-un .card.un{display:none}
+@media (max-width:1440px){
+  header{padding:10px 14px 6px}
+  input[type=search]{width:170px}
+  .tools{gap:9px}
+  button,a.switch{padding:5px 9px}
+  h1{font-size:17px}
+}
 #tip{position:absolute;pointer-events:none;background:#1f2d3d;color:#fff;padding:3px 8px;border-radius:5px;font-size:11.5px;opacity:0;transition:opacity .12s;white-space:nowrap;z-index:5}
 </style>
 </head>
@@ -490,9 +506,10 @@ const byI = i => D.nodes[i];
 // 不会一进来先抖三秒。只有拖拽与「重新排布」才在这里重算，两边用的是同一组
 // 常数与同一套公式，改一边必须改另一边。
 const GA = Math.PI * (3 - Math.sqrt(5));
-const ITERS = 400, GRAV = 0.015, VDECAY = 0.4, ADECAY = 0.99;
+const F = D.force, ITERS = F.ITERS, GRAV = F.GRAV, VDECAY = F.VDECAY, ADECAY = F.ADECAY;
+const CUT2 = F.CUT * F.CUT;
 let alpha = 0;
-D.nodes.forEach(n => { n.vx = 0; n.vy = 0; n.ch = -(30 + n.r * 8); });
+D.nodes.forEach(n => { n.vx = 0; n.vy = 0; n.ch = -(F.CH_BASE + n.r * F.CH_K); });
 
 function simulate(steps) {
   const N = D.nodes.length;
@@ -505,6 +522,7 @@ function simulate(steps) {
         const B = D.nodes[j];
         const dx = B.x - ax, dy = B.y - ay;
         let l2 = dx * dx + dy * dy;
+        if (l2 > CUT2) continue;
         if (l2 < 1) l2 = 1;
         const w = alpha / l2;
         va += dx * cha * w; vb += dy * cha * w;
@@ -522,9 +540,15 @@ function simulate(steps) {
       B.vx -= dx * k; B.vy -= dy * k;
     }
     for (const n of D.nodes) {
-      const g = GRAV * alpha * (n.un ? 0.25 : 1);
-      n.vx = (n.vx - n.x * g) * VDECAY;
-      n.vy = (n.vy - n.y * g) * VDECAY;
+      if (n.ax !== undefined && n.ax !== null) {
+        const k = (n.un ? F.RAD_K : F.ANCHOR_K) * alpha;   // 层级节点与未挂载卡：按在锚点上
+        n.vx = (n.vx + (n.ax - n.x) * k) * VDECAY;
+        n.vy = (n.vy + (n.ay - n.y) * k) * VDECAY;
+      } else {
+        const g = GRAV * alpha;                            // 只有卡片没有锚点
+        n.vx = (n.vx - n.x * g) * VDECAY;
+        n.vy = (n.vy - n.y * g) * VDECAY;
+      }
       n.x += n.vx; n.y += n.vy;
     }
     alpha *= ADECAY;
@@ -551,6 +575,7 @@ const groups = D.nodes.map((n, i) => {
 
 // ---------- 画一帧 ----------
 let view = {k: 1, x: 0, y: 0};
+let userMoved = false;   // 用户自己拖过／缩过，就别再替他重新构图
 function draw() {
   for (let i = 0; i < D.links.length; i++) {
     const l = D.links[i], A = byI(l.s), B = byI(l.t);
@@ -621,6 +646,7 @@ svg.addEventListener('pointermove', e => {
     dragNode.x = dragNode.fx = w.x; dragNode.y = dragNode.fy = w.y;
     alpha = Math.max(alpha, 0.3); draw();
   } else {
+    userMoved = true;
     view.x = panning.vx + dx; view.y = panning.vy + dy; apply();
   }
 });
@@ -636,7 +662,7 @@ svg.addEventListener('wheel', e => {
   const k2 = Math.max(0.06, Math.min(6, view.k * (e.deltaY < 0 ? 1.12 : 0.89)));
   view.x = e.clientX - svg.getBoundingClientRect().left - w.x * k2;
   view.y = e.clientY - svg.getBoundingClientRect().top - w.y * k2;
-  view.k = k2; apply();
+  userMoved = true; view.k = k2; apply();
 }, {passive: false});
 
 // ---------- 高亮 ----------
@@ -762,13 +788,20 @@ document.getElementById('c-rel').onchange = e => document.body.classList.toggle(
 document.getElementById('c-blank').onchange = e => document.body.classList.toggle('hide-blank', !e.target.checked);
 document.getElementById('c-un').onchange = e => document.body.classList.toggle('hide-un', !e.target.checked);
 document.getElementById('c-lab').onchange = e => svg.classList.toggle('lab', e.target.checked);
-document.getElementById('b-reset').onclick = () => { clearLit(); fit(); panel(null);
+document.getElementById('b-reset').onclick = () => { clearLit(); userMoved = false; fit(); panel(null);
   try { history.replaceState(null, '', location.pathname); } catch (err) {} };
 document.getElementById('b-shake').onclick = () => {
   // 重新排布：撒点重来一次，与 Python 那边同一套公式，所以收敛结果也是同一类图
-  D.nodes.forEach((n, i) => { const a = (i * GA) + 1.7, rad = 60 + Math.sqrt(i) * 26;
-    n.x = Math.cos(a) * rad; n.y = Math.sin(a) * rad; n.vx = n.vy = 0; });
-  alpha = 1; clearLit(); run(ITERS, () => fit());
+  D.nodes.forEach((n, i) => {
+    n.vx = n.vy = 0;
+    if (n.ax !== undefined && n.ax !== null) {
+      n.x = n.ax + (rnd() - .5) * 8; n.y = n.ay + (rnd() - .5) * 8;
+    } else {
+      const a = (i * GA) + 1.7, rad = 40 + Math.sqrt(i) * 26;
+      n.x = Math.cos(a) * rad; n.y = Math.sin(a) * rad;
+    }
+  });
+  alpha = 1; clearLit(); userMoved = false; run(ITERS, () => fit());
 };
 const bColor = document.getElementById('b-color');
 let byTheme = false;
@@ -835,9 +868,10 @@ panel(null);
   if (i >= 0) { select(i); view.x = stage.clientWidth / 2 - D.nodes[i].x * view.k;
     view.y = stage.clientHeight / 2 - D.nodes[i].y * view.k; apply(); }
 })();
-// 首帧的容器尺寸未必已经定下来（字体、滚动条都会改），等 load 再校一次
+// 首帧的容器尺寸未必已经定下来（字体、图例换行、滚动条都会改），等 load 再校一次；
+// 之后交给 ResizeObserver——窗口变窄时图例换行会让容器矮一截，只看 window.resize 抓不到
 window.addEventListener('load', () => fit(0.97));
-window.addEventListener('resize', () => fit(0.97));
+if (window.ResizeObserver) new ResizeObserver(() => { if (!userMoved) fit(0.97); }).observe(stage);
 </script>
 </body>
 </html>
