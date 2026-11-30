@@ -2,9 +2,15 @@
 # -*- coding: utf-8 -*-
 """知识库 → GitHub 实时同步（零依赖，轮询式）
 
-每 INTERVAL 秒查一次 git 改动，有改动就 commit + push；同时把
-runtime/build/74-graph.html 复制成根目录 index.html，保持 GitHub Pages 的
-在线图谱同步。源文件 step3/source/ 由 .gitignore 排除，不会被推上去。
+每 INTERVAL 秒查一次 git 改动，有改动就 commit + push；同时把两张图复制到根目录，
+保持 GitHub Pages 的在线图谱同步：
+
+    runtime/build/75-force.html   →  index.html      首页给力导版
+    runtime/build/75-force.html   →  75-force.html   让 74 的「力导图 →」链接可用
+    runtime/build/74-graph.html   →  74-graph.html   让 75 的「层级图 →」链接可用
+
+两张图互相链接，靠的是同目录下的文件名，所以要么都在 runtime/build/，要么都在根目录，
+不能一张在这儿一张在那儿。源文件 step3/source/ 由 .gitignore 排除，不会被推上去。
 
 用法：
     python sync.py                 # 前台常驻，Ctrl+C 停
@@ -24,8 +30,13 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-GRAPH = ROOT / "runtime" / "build" / "74-graph.html"
-INDEX = ROOT / "index.html"
+BUILD = ROOT / "runtime" / "build"
+# (源, 目标)：首页给力导版；另外两张同名副本，让页面之间的跳转在 Pages 上也能用
+COPIES = [
+    (BUILD / "75-force.html", ROOT / "index.html"),
+    (BUILD / "75-force.html", ROOT / "75-force.html"),
+    (BUILD / "74-graph.html", ROOT / "74-graph.html"),
+]
 INTERVAL = 20
 
 
@@ -35,10 +46,10 @@ def run(*args: str) -> subprocess.CompletedProcess:
 
 
 def sync_once() -> str | None:
-    # 1. 在线图谱快照：74-graph.html → index.html（字节不同才复制）
-    if GRAPH.exists():
-        if not INDEX.exists() or INDEX.read_bytes() != GRAPH.read_bytes():
-            shutil.copy2(GRAPH, INDEX)
+    # 1. 在线图谱快照（字节不同才复制，避免每次 sync 都产生改动）
+    for src, dst in COPIES:
+        if src.exists() and (not dst.exists() or dst.read_bytes() != src.read_bytes()):
+            shutil.copy2(src, dst)
 
     # 2. 有改动才提交，提交后推送
     run("git", "add", "-A")

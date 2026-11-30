@@ -23,6 +23,8 @@ label.chk{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:
 label.chk input{accent-color:var(--blue);margin:0}
 button{padding:6px 12px;border:1px solid #d5e0ea;border-radius:6px;background:#fff;font-size:12.5px;color:#33475b;cursor:pointer}
 button:hover{border-color:var(--blue-l);color:var(--blue)}
+a.switch{padding:6px 11px;border:1px solid #d5e0ea;border-radius:6px;font-size:12.5px;color:#33475b;text-decoration:none}
+a.switch:hover{border-color:var(--blue-l);color:var(--blue)}
 .legend{margin-top:9px;display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);align-items:center}
 .legend i{display:inline-block;width:26px;height:0;border-top:1.5px solid #a9bccd;vertical-align:middle;margin-right:6px}
 .legend i.rel{border-top:1.5px dashed #9db6cc}
@@ -111,6 +113,7 @@ button.active{border-color:var(--amber);color:var(--amber);background:#fdf6ec}
       <select id="fpred" title="按谓词过滤关系"><option value="">全部谓词</option></select>
       <button id="pathbtn" title="点两个知识元，找最短关系链">最短路径</button>
       <button id="reset">重置视图</button>
+      <a class="switch" href="75-force.html" title="同一份数据的力导图读法">力导图 →</a>
       <span class="count" id="count"></span>
     </div>
     <div class="legend">
