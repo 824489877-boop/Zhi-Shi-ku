@@ -51,6 +51,26 @@ def fm_get(fm: str, key: str) -> str:
     return (m.group(1).strip().strip('"').strip("'") if m else "")
 
 
+def fm_source_count(fm: str) -> int:
+    """frontmatter 里 sources 的条数。
+
+    只数缩进列表项，不引完整 YAML 解析：这里要的是「这张卡声明了几个来源」，
+    不是 sources 的语义。空列表 `sources: []` 记 0。
+    """
+    m = re.search(r"^sources:\s*$", fm, re.M)
+    if not m:
+        return 0
+    n = 0
+    for line in fm[m.end():].splitlines():
+        if not line.strip():
+            continue
+        if re.match(r"^\s+-\s", line):
+            n += 1
+        elif not line.startswith((" ", "\t")):
+            break
+    return n
+
+
 def fm_set(fm: str, key: str, value: str) -> str:
     """改一行；不存在则插在 confidence 之后（派生块内）。"""
     line = f"{key}: {value}"
@@ -84,6 +104,10 @@ def derive_all(ctx: dict) -> list[dict]:
         d = card_derive(claims, evs, ctx["review_by_ev"], ctx["claim_reviews"],
                         ctx["bundles"], soft)
         fm, body = split_card(Path(card["path"]))
+        # 没有证据行的卡（刚建、还没进第六步），evs 为空会让 source_count 派生为 0，
+        # 但这张卡明明声明了来源——0 是「没查过」，不是「没来源」。取声明的条数。
+        if not evs:
+            d["source_count"] = fm_source_count(fm)
         cur = {"evidence_status": fm_get(fm, "evidence_status"),
                "confidence": fm_get(fm, "confidence"),
                "source_count": fm_get(fm, "source_count")}
@@ -230,7 +254,7 @@ def render_contract(rows: list[dict]) -> str:
 |---|---|---|---|
 | `evidence_status` | 有没有证据、够不够独立 | 陈述级判读 + 证据判读 + 独立性分组 | `unverified` / `source_backed` / `partially_verified` / `externally_verified` |
 | `confidence` | 有没有缺口 | 未闭合字段 + 未录入字段 | `low` / `medium` / `high` |
-| `source_count` | 有几个来源 | 不同 `source_id` 计数 | 整数 |
+| `source_count` | 有几个来源 | 不同 `source_id` 计数；无证据行时取 frontmatter `sources` 条数 | 整数 |
 
 **两件事不合并**。一张卡可以 `source_backed` 而 `confidence: low`——证据成立，
 但还有字段没录。反过来 `unverified` + `high` 不存在：没证据就是有缺口。

@@ -12,7 +12,7 @@ created: 2026-11-28
 updated: 2026-11-28
 aliases: [腓尼基字母文字系统]
 status: active
-evidence_status: source_backed
+evidence_status: unverified
 confidence: low
 consensus: tentative
 source_count: 1

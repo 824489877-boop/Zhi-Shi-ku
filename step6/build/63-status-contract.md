@@ -10,7 +10,7 @@
 |---|---|---|---|
 | `evidence_status` | 有没有证据、够不够独立 | 陈述级判读 + 证据判读 + 独立性分组 | `unverified` / `source_backed` / `partially_verified` / `externally_verified` |
 | `confidence` | 有没有缺口 | 未闭合字段 + 未录入字段 | `low` / `medium` / `high` |
-| `source_count` | 有几个来源 | 不同 `source_id` 计数 | 整数 |
+| `source_count` | 有几个来源 | 不同 `source_id` 计数；无证据行时取 frontmatter `sources` 条数 | 整数 |
 
 **两件事不合并**。一张卡可以 `source_backed` 而 `confidence: low`——证据成立，
 但还有字段没录。反过来 `unverified` + `high` 不存在：没证据就是有缺口。
@@ -79,7 +79,7 @@
 
 | 项 | 值 |
 |---|---|
-| 卡 | 51 |
+| 卡 | 161 |
 | 当前与派生不一致 | 0 |
 | 可达最高状态 | `source_backed`（本批只有一个独立性分组） |
 

@@ -45,14 +45,14 @@
 
 | 卡 | 类型 | 软缺口 | confidence |
 |---|---|---|---|
-| `world-history-a-new-perspective` | publication | 7 | `low` |
-| `world-history-roberts` | publication | 7 | `low` |
-| `transformations-of-man` | publication | 6 | `low` |
-| `mumford` | person | 5 | `low` |
-| `potters-wheel-undated` | work | 5 | `low` |
-| `plow-6000bp` | work | 4 | `low` |
-| `seal-undated` | work | 4 | `low` |
-| `sumer` | term | 4 | `low` |
+| `cishan-culture` | term | 8 | `low` |
+| `glass-blowing` | procedure | 8 | `low` |
+| `writing-brush-undated` | work | 8 | `low` |
+| `bireme-undated` | work | 7 | `low` |
+| `ch02-fig11-undated` | work | 7 | `low` |
+| `chinese-characters` | term | 7 | `low` |
+| `cycladic` | term | 7 | `low` |
+| `dawenkou-culture` | term | 7 | `low` |
 
 ## 字段覆盖
 

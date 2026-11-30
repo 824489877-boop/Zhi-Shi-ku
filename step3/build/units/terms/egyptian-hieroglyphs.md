@@ -12,8 +12,8 @@ created: 2026-11-28
 updated: 2026-11-28
 aliases: [象形文字（埃及）]
 status: active
-evidence_status: source_backed
-confidence: medium
+evidence_status: unverified
+confidence: low
 consensus: tentative
 source_count: 1
 process_ref: null
