@@ -1,0 +1,1571 @@
+{
+  "chapter": 15,
+  "title": "第15章 其他各个地区的初步工业化",
+  "source": "step3/source/chapter-15.md",
+  "sha256": "f2dbe9ad61595d2b5c9e3fd97e823633d946a50251c7b714d1bc061b4716abd1",
+  "cards": [
+    {
+      "slug": "ch15-ku-5581cf3f",
+      "path": "step3/build/units/institutions/ch15-ku-5581cf3f.md",
+      "ku_id": "units/institutions/ch15-ku-5581cf3f",
+      "type": "institution",
+      "doc_id": "ch15",
+      "title": "奥斯曼帝国（第15章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch15-ku-3c42fa0b",
+      "path": "step3/build/units/publications/ch15-ku-3c42fa0b.md",
+      "ku_id": "units/publications/ch15-ku-3c42fa0b",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "图画周刊（第15章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch15-ku-833f44a5",
+      "path": "step3/build/units/publications/ch15-ku-833f44a5.md",
+      "ku_id": "units/publications/ch15-ku-833f44a5",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "南京条约（第15章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch15-ku-8f414d9a",
+      "path": "step3/build/units/publications/ch15-ku-8f414d9a.md",
+      "ku_id": "units/publications/ch15-ku-8f414d9a",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "申报（第15章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch15-ku-46137d7b",
+      "path": "step3/build/units/publications/ch15-ku-46137d7b.md",
+      "ku_id": "units/publications/ch15-ku-46137d7b",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "点石斋画报（第15章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "manilla",
+      "path": "step3/build/units/procedures/manilla.md",
+      "ku_id": "units/procedures/manilla",
+      "type": "procedure",
+      "doc_id": "ch15",
+      "title": "马尼拉（Manilla）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "muhammad-ali-pasha",
+      "path": "step3/build/units/persons/muhammad-ali-pasha.md",
+      "ku_id": "units/persons/muhammad-ali-pasha",
+      "type": "person",
+      "doc_id": "ch15",
+      "title": "穆罕默德·阿里帕夏（Muhammad Ali Pasha）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch15-ku-49be16b4",
+      "path": "step3/build/units/publications/ch15-ku-49be16b4.md",
+      "ku_id": "units/publications/ch15-ku-49be16b4",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "文艺复兴（第15章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch15-ku-c09a5cc5",
+      "path": "step3/build/units/publications/ch15-ku-c09a5cc5.md",
+      "ku_id": "units/publications/ch15-ku-c09a5cc5",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "伦敦新闻画报（第15章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch15-ku-3c39c542",
+      "path": "step3/build/units/publications/ch15-ku-3c39c542.md",
+      "ku_id": "units/publications/ch15-ku-3c39c542",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "图画评论（第15章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "watteau",
+      "path": "step3/build/units/institutions/watteau.md",
+      "ku_id": "units/institutions/watteau",
+      "type": "institution",
+      "doc_id": "ch15",
+      "title": "华托（Watteau）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "juliameech-pekarik",
+      "path": "step3/build/units/terms/juliameech-pekarik.md",
+      "ku_id": "units/terms/juliameech-pekarik",
+      "type": "term",
+      "doc_id": "ch15",
+      "title": "艺术史家朱莉娅·米奇·佩卡里克（JuliaMeech-Pekarik）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "fukuzawa-yukichi",
+      "path": "step3/build/units/persons/fukuzawa-yukichi.md",
+      "ku_id": "units/persons/fukuzawa-yukichi",
+      "type": "person",
+      "doc_id": "ch15",
+      "title": "西方现代化专家福泽谕吉（Fukuzawa Yukichi）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "abdulhamid-ii",
+      "path": "step3/build/units/persons/abdulhamid-ii.md",
+      "ku_id": "units/persons/abdulhamid-ii",
+      "type": "person",
+      "doc_id": "ch15",
+      "title": "阿卜杜拉哈米德二世（Abdulhamid II）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch15-ku-7932efca",
+      "path": "step3/build/units/publications/ch15-ku-7932efca.md",
+      "ku_id": "units/publications/ch15-ku-7932efca",
+      "type": "publication",
+      "doc_id": "ch15",
+      "title": "描述埃及（第15章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "card": "ch15-ku-49be16b4",
+      "field": "bibliographic_boundary",
+      "span": "S1 §墨西哥 ¶3",
+      "quote": "类似的受到文艺复兴或巴洛克风格启示的装饰手法在甘布里多其他的扉页设计中也非常明显。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-49be16b4",
+      "field": "publication_year",
+      "span": "S1 §墨西哥 ¶3",
+      "quote": "这种手法还出现在迪亚斯·德·莱昂内·怀特（Díaz de Leóny White）作于1869年的评论《文艺复兴》（El Renacimiento）的扉页上。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "manilla",
+      "field": "period_developed",
+      "span": "S1 §墨西哥 ¶6",
+      "quote": "在这里，波萨达从阿罗约手下的著名刻工曼努埃尔·马尼拉（Manuel Manilla，约1830—1895年）那里学到了锌版雕刻技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manilla",
+      "field": "historical_context",
+      "span": "S1 §墨西哥 ¶6",
+      "quote": "马尼拉也为这位出版商创作了许多通俗插图。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manilla",
+      "field": "historical_context",
+      "span": "S1 §墨西哥 ¶6",
+      "quote": "他与马尼拉（Manilla）和诗人康斯坦西奥·苏亚雷斯（Constancio Suárez）密切合作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-3c42fa0b",
+      "field": "publication_year",
+      "span": "S1 §巴西 ¶6",
+      "quote": "弗洛伊斯是一位才华横溢的漫画家，他的画常常出现在《图画周刊》（Semana Ilustrada）上，这家刊物是巴西首批重要的画报之一，创刊于1860年。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch15-ku-3c42fa0b",
+      "field": "core_arguments",
+      "span": "S1 §巴西 ¶6",
+      "quote": "按照某位评论家的观点，《图画周刊》是里约日常生活的博物馆，它记述着这座城市的发展及其居民的风俗习惯（图15.03）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch15-ku-3c42fa0b",
+      "field": "contents",
+      "span": "S1 §巴西 ¶7",
+      "quote": "继《图画周刊》之后，弗洛伊斯又启动了 其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracao Brasileira），以及他在1881年创办的《新图画周刊》（Nova Semana Ilustrada）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-3c42fa0b",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印刷、出版、广告 ¶4",
+      "quote": "和西方为图画周刊工作的画家一样，吴友如及其他《点石斋画报》画家描绘着当前事件以及日常生活的场景（图",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-c09a5cc5",
+      "field": "bibliographic_boundary",
+      "span": "S1 §巴西 ¶6",
+      "quote": "就像欧洲或其他地方的许多类似的杂志一样，它在很大程度上也是在步《伦敦新闻画报》的后尘。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-c09a5cc5",
+      "field": "contents",
+      "span": "S1 §印刷、出版、广告 ¶2",
+      "quote": "五年以后，他们发行了中国第一份画刊，即不定期发行的《寰瀛画报》，这很可能是受到了《伦敦新闻画报》的启示。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-3c39c542",
+      "field": "publication_year",
+      "span": "S1 §巴西 ¶7",
+      "quote": "这些刊物的主要竞争者是漫画家、记者和编辑安吉洛·阿格斯蒂尼（Ángelo Agostini, 1843—1910年）创办于1876年的《图画评论》（Revista Ilustrada）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch15-ku-3c39c542",
+      "field": "bibliographic_boundary",
+      "span": "S1 §巴西 ¶7",
+      "quote": "《图画评论》一共发行了20年，而阿格斯蒂尼一直是它的编辑。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "watteau",
+      "field": "historical_role",
+      "span": "S1 §古巴 ¶2",
+      "quote": "弗兰斯·哈尔斯（Franz Hals）、华托（Watteau）、提埃坡罗（Tiepolo）以及其他许多画家都成为图像来源，他们的画被用在精致的商标设计中，与富于装饰性的字体和丰裕的阿拉伯装饰图案合而为一。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "watteau",
+      "field": "functions",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶10",
+      "quote": "有时候人们也会抄袭杂志中的图画，而抄袭欧洲油画图像是很普遍的，尤以华托的画最为流行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "juliameech-pekarik",
+      "field": "definition",
+      "span": "S1 §版画和书籍 ¶5",
+      "quote": "艺术史家朱莉娅·米奇·佩卡里克（JuliaMeech-Pekarik）指出：这种版画实则是美国刊物《弗兰克·莱斯利新闻画报》（Frank Leslie's Illustrated Newspaper）上面两幅插图的拼合。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "juliameech-pekarik",
+      "field": "scope_note",
+      "span": "S1 §版画和书籍 ¶8",
+      "quote": "艺术史家朱莉娅·米奇·佩卡里克（Julia Meech-Pekarik）指出，大众性木版画对于日本的现代化起到了重要的作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fukuzawa-yukichi",
+      "field": "birth_death",
+      "span": "S1 §· 德川时代晚期和明治时代早期的日本 ¶3",
+      "quote": "新任的明治统治者们在西化运动中得到一些知识分子的支持，例如福泽谕吉（Fukuzawa Yukichi, 1835—1901年），此人之后成为西方文化权威，并出版了无数与此相关的书籍和文章。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "fukuzawa-yukichi",
+      "field": "occupation",
+      "span": "S1 §羽饰、招牌、招贴 ¶5",
+      "quote": "1884年，西方现代化专家福泽谕吉（Fukuzawa Yukichi）在报纸上发表了一篇文章，在文中他将传统的看板广告与现代的印刷传单区别开来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-833f44a5",
+      "field": "publication_year",
+      "span": "S1 §中国工业化之初 ¶3",
+      "quote": "这一行为引发了1840年至1842年之间的鸦片战争，并导致《南京条约》（1842年）的签订。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch15-ku-833f44a5",
+      "field": "bibliographic_boundary",
+      "span": "S1 §中国工业化之初 ¶6",
+      "quote": "鉴于中国在《南京条约》后不断对英法做出妥协，冯桂芬警示国人儒家世界有别于新的西方技术世界。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-833f44a5",
+      "field": "contents",
+      "span": "S1 §广告 ¶1",
+      "quote": "《南京条约》签订以后，各通商口岸的中国居民都不太愿意购买洋货，于是为中国市场量身定做的洋广告便应运而生了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-833f44a5",
+      "field": "contents",
+      "span": "S1 §·香港地区 ¶1",
+      "quote": "在1842年第一次鸦片战争之后，香港依照《南京条约》成为英国殖民地。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-8f414d9a",
+      "field": "publication_year",
+      "span": "S1 §印刷、出版、广告 ¶2",
+      "quote": "1872年，来自英国的弗雷德里克·梅杰(Frederick,生卒年不详)和欧内斯特·梅杰(Ernest Major,1841—1908年）兄弟与中国员工一同创立了《申报》（《上海新闻》），成为中国首屈一指的报纸。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch15-ku-8f414d9a",
+      "field": "bibliographic_boundary",
+      "span": "S1 §广告 ¶2",
+      "quote": "图像广告的发展得到新的大众传媒的支持，如《申报》和它那些画报，同时它们也促生了一种消费文化。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-8f414d9a",
+      "field": "contents",
+      "span": "S1 §广告 ¶2",
+      "quote": "中国报纸最早的广告只有文字，而《申报》却在1873年刊载了第一个带插图的上海报纸广告。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-8f414d9a",
+      "field": "contents",
+      "span": "S1 §广告 ¶3",
+      "quote": "1888年，《申报》刊印了一幅海报，其前身为灶君月份牌，充作酬谢读者的礼物，后来各种商业企业都开始为客户印制同样的海报（图15.08）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-46137d7b",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印刷、出版、广告 ¶3",
+      "quote": "后来，梅杰兄弟收购了几家中国书籍公司， 图 15.07:《点石斋画报》，封面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-46137d7b",
+      "field": "publication_year",
+      "span": "S1 §印刷、出版、广告 ¶4",
+      "quote": "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》，这是中国第一家旬刊画报，自1884年至1898年，每月出三期。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch15-ku-46137d7b",
+      "field": "contents",
+      "span": "S1 §印刷、出版、广告 ¶4",
+      "quote": "和西方为图画周刊工作的画家一样，吴友如及其他《点石斋画报》画家描绘着当前事件以及日常生活的场景（图",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-46137d7b",
+      "field": "contents",
+      "span": "S1 §印刷、出版、广告 ¶6",
+      "quote": "1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》，与前者形成竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "abdulhamid-ii",
+      "field": "occupation",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶4",
+      "quote": "项目启动很慢，但在80年代后期被苏丹阿卜杜拉哈米德二世提速，他到1907年已将铁道的长度增加了三倍。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "abdulhamid-ii",
+      "field": "contribution_scope",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶5",
+      "quote": "1881年，伊斯坦布尔设立了实验性电报机构，用作邮政服务，但由于阿卜杜拉哈米德二世（Abdulhamid II）怕电，私人企业被禁止使用电报，直至他的统治终结。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "muhammad-ali-pasha",
+      "field": "birth_death",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶2",
+      "quote": "在埃及，穆罕默德·阿里帕夏（Muhammad Ali Pasha, 1769—1849年）在1805年夺取了权力，他宣布脱离奥斯曼帝国正式独立，并领导了大规模的改革。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "muhammad-ali-pasha",
+      "field": "occupation",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶9",
+      "quote": "早在19世纪30年代，英国人瓦解了埃及穆罕默德·阿里帕夏（Muhammad Ali Pasha）举世瞩目的工业成就，因为他们会对其奥斯曼市场形 成威胁。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "muhammad-ali-pasha",
+      "field": "contribution_scope",
+      "span": "S1 §印刷、期刊和书法 ¶4",
+      "quote": "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所，这是他现代化计划的一部分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-7932efca",
+      "field": "contents",
+      "span": "S1 §印刷、期刊和书法 ¶1",
+      "quote": "他们的研究总共出版了20卷，名为《描述埃及》（Description de l'Égypte）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-7932efca",
+      "field": "publication_year",
+      "span": "S1 §印刷、期刊和书法 ¶1",
+      "quote": "埃及学院也 图 15.10：《描述埃及》，第 5 卷，狮身人面像和孟菲斯金字塔，1809 年。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch15-ku-5581cf3f",
+      "field": "functions",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶1",
+      "quote": "从奥斯曼帝国的角度看，在1750年至1820年这一段时间里，工业下降到了低点；之后有所恢复，本地厂商重新进入国际市场，并更有效地赢得了国内消费者的关注。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-5581cf3f",
+      "field": "founded",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶2",
+      "quote": "奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程，穆罕默德自1808年至1839年统治该国，他试图建立强有力的中央集权，尽管许多产业的成功创建都是个人创建的结果，例如丝绸织造厂、制毯厂以及棉纺厂。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch15-ku-5581cf3f",
+      "field": "organizational_scope",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶2",
+      "quote": "在埃及，穆罕默德·阿里帕夏（Muhammad Ali Pasha, 1769—1849年）在1805年夺取了权力，他宣布脱离奥斯曼帝国正式独立，并领导了大规模的改革。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-5581cf3f",
+      "field": "products_services",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶3",
+      "quote": "奥斯曼帝国的一个行业在不遗余力地吸取欧洲技术和生产实践经验，这个行业就是军事。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch15-ku-5581cf3f",
+      "field": "organizational_scope",
+      "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶4",
+      "quote": "1856年，克里米亚战争结束，奥斯曼帝国政府开始了野心勃勃的铁路建设，但这次仍然依赖外国生产商和金融家。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "ch15-ku-49be16b4",
+        "field": "bibliographic_boundary",
+        "span": "S1 §墨西哥 ¶3",
+        "claim": "类似的受到文艺复兴或巴洛克风格启示的装饰手法在甘布里多其他的扉页设计中也非常明显",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-49be16b4",
+        "field": "publication_year",
+        "span": "S1 §墨西哥 ¶3",
+        "claim": "这种手法还出现在迪亚斯·德·莱昂内·怀特作于1869年的评论《文艺复兴》的扉页上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manilla",
+        "field": "period_developed",
+        "span": "S1 §墨西哥 ¶6",
+        "claim": "波萨达从阿罗约手下的著名刻工曼努埃尔·马尼拉（Manuel Manilla",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manilla",
+        "field": "historical_context",
+        "span": "S1 §墨西哥 ¶6",
+        "claim": "马尼拉也为这位出版商创作了许多通俗插图",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manilla",
+        "field": "historical_context",
+        "span": "S1 §墨西哥 ¶6",
+        "claim": "他与马尼拉和诗人康斯坦西奥·苏亚雷斯密切合作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "publication_year",
+        "span": "S1 §巴西 ¶6",
+        "claim": "他的画常常出现在《图画周刊》上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "core_arguments",
+        "span": "S1 §巴西 ¶6",
+        "claim": "《图画周刊》是里约日常生活的博物馆",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "contents",
+        "span": "S1 §巴西 ¶7",
+        "claim": "以及他在1881年创办的《新图画周刊》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印刷、出版、广告 ¶4",
+        "claim": "和西方为图画周刊工作的画家一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-c09a5cc5",
+        "field": "bibliographic_boundary",
+        "span": "S1 §巴西 ¶6",
+        "claim": "它在很大程度上也是在步《伦敦新闻画报》的后尘",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-c09a5cc5",
+        "field": "contents",
+        "span": "S1 §印刷、出版、广告 ¶2",
+        "claim": "这很可能是受到了《伦敦新闻画报》的启示",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-3c39c542",
+        "field": "publication_year",
+        "span": "S1 §巴西 ¶7",
+        "claim": "这些刊物的主要竞争者是漫画家、记者和编辑安吉洛·阿格斯蒂尼（Ángelo Agostini, 1843—1910年）创办于1876年的《图画评论》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-3c39c542",
+        "field": "bibliographic_boundary",
+        "span": "S1 §巴西 ¶7",
+        "claim": "《图画评论》一共发行了20年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "watteau",
+        "field": "historical_role",
+        "span": "S1 §古巴 ¶2",
+        "claim": "弗兰斯·哈尔斯、华托、提埃坡罗以及其他许多画家都成为图像来源",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "watteau",
+        "field": "functions",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶10",
+        "claim": "尤以华托的画最为流行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "juliameech-pekarik",
+        "field": "definition",
+        "span": "S1 §版画和书籍 ¶5",
+        "claim": "艺术史家朱莉娅·米奇·佩卡里克指出：这种版画实则是美国刊物《弗兰克·莱斯利新闻画报》上面两幅插图的拼合",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "juliameech-pekarik",
+        "field": "scope_note",
+        "span": "S1 §版画和书籍 ¶8",
+        "claim": "艺术史家朱莉娅·米奇·佩卡里克指出",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fukuzawa-yukichi",
+        "field": "birth_death",
+        "span": "S1 §· 德川时代晚期和明治时代早期的日本 ¶3",
+        "claim": "例如福泽谕吉",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fukuzawa-yukichi",
+        "field": "occupation",
+        "span": "S1 §羽饰、招牌、招贴 ¶5",
+        "claim": "西方现代化专家福泽谕吉在报纸上发表了一篇文章",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "publication_year",
+        "span": "S1 §中国工业化之初 ¶3",
+        "claim": "并导致《南京条约》（1842年）的签订",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "bibliographic_boundary",
+        "span": "S1 §中国工业化之初 ¶6",
+        "claim": "鉴于中国在《南京条约》后不断对英法做出妥协",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "contents",
+        "span": "S1 §广告 ¶1",
+        "claim": "《南京条约》签订以后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "contents",
+        "span": "S1 §·香港地区 ¶1",
+        "claim": "香港依照《南京条约》成为英国殖民地",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "publication_year",
+        "span": "S1 §印刷、出版、广告 ¶2",
+        "claim": "来自英国的弗雷德里克·梅杰和欧内斯特·梅杰兄弟与中国员工一同创立了《申报》（《上海新闻》）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "bibliographic_boundary",
+        "span": "S1 §广告 ¶2",
+        "claim": "如《申报》和它那些画报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "contents",
+        "span": "S1 §广告 ¶2",
+        "claim": "而《申报》却在1873年刊载了第一个带插图的上海报纸广告",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "contents",
+        "span": "S1 §广告 ¶3",
+        "claim": "《申报》刊印了一幅海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印刷、出版、广告 ¶3",
+        "claim": "图 15.07:《点石斋画报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "publication_year",
+        "span": "S1 §印刷、出版、广告 ¶4",
+        "claim": "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "contents",
+        "span": "S1 §印刷、出版、广告 ¶4",
+        "claim": "吴友如及其他《点石斋画报》画家描绘着当前事件以及日常生活的场景（图",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "contents",
+        "span": "S1 §印刷、出版、广告 ¶6",
+        "claim": "吴友如离开《点石斋画报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "abdulhamid-ii",
+        "field": "occupation",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶4",
+        "claim": "但在80年代后期被苏丹阿卜杜拉哈米德二世提速",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "abdulhamid-ii",
+        "field": "contribution_scope",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶5",
+        "claim": "但由于阿卜杜拉哈米德二世怕电",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muhammad-ali-pasha",
+        "field": "birth_death",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶2",
+        "claim": "穆罕默德·阿里帕夏在1805年夺取了权力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muhammad-ali-pasha",
+        "field": "occupation",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶9",
+        "claim": "英国人瓦解了埃及穆罕默德·阿里帕夏举世瞩目的工业成就",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muhammad-ali-pasha",
+        "field": "contribution_scope",
+        "span": "S1 §印刷、期刊和书法 ¶4",
+        "claim": "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-7932efca",
+        "field": "contents",
+        "span": "S1 §印刷、期刊和书法 ¶1",
+        "claim": "名为《描述埃及》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-7932efca",
+        "field": "publication_year",
+        "span": "S1 §印刷、期刊和书法 ¶1",
+        "claim": "埃及学院也 图 15.10：《描述埃及》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "functions",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶1",
+        "claim": "从奥斯曼帝国的角度看",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "founded",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶2",
+        "claim": "奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "organizational_scope",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶2",
+        "claim": "他宣布脱离奥斯曼帝国正式独立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "products_services",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶3",
+        "claim": "奥斯曼帝国的一个行业在不遗余力地吸取欧洲技术和生产实践经验",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "organizational_scope",
+        "span": "S1 §·奥斯曼土耳其帝国和阿拉伯世界 ¶4",
+        "claim": "奥斯曼帝国政府开始了野心勃勃的铁路建设",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "ch15-ku-49be16b4",
+        "field": "bibliographic_boundary",
+        "claim": "类似的受到文艺复兴或巴洛克风格启示的装饰手法在甘布里多其他的扉页设计中也非常明显",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §墨西哥 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-49be16b4",
+        "field": "publication_year",
+        "claim": "这种手法还出现在迪亚斯·德·莱昂内·怀特作于1869年的评论《文艺复兴》的扉页上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §墨西哥 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manilla",
+        "field": "period_developed",
+        "claim": "波萨达从阿罗约手下的著名刻工曼努埃尔·马尼拉（Manuel Manilla",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §墨西哥 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manilla",
+        "field": "historical_context",
+        "claim": "马尼拉也为这位出版商创作了许多通俗插图",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §墨西哥 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manilla",
+        "field": "historical_context",
+        "claim": "他与马尼拉和诗人康斯坦西奥·苏亚雷斯密切合作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §墨西哥 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "publication_year",
+        "claim": "他的画常常出现在《图画周刊》上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §巴西 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "core_arguments",
+        "claim": "《图画周刊》是里约日常生活的博物馆",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §巴西 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "contents",
+        "claim": "以及他在1881年创办的《新图画周刊》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §巴西 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-3c42fa0b",
+        "field": "bibliographic_boundary",
+        "claim": "和西方为图画周刊工作的画家一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、出版、广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-c09a5cc5",
+        "field": "bibliographic_boundary",
+        "claim": "它在很大程度上也是在步《伦敦新闻画报》的后尘",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §巴西 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-c09a5cc5",
+        "field": "contents",
+        "claim": "这很可能是受到了《伦敦新闻画报》的启示",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "partial",
+            "reason": "S1 §印刷、出版、广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch15-ku-3c39c542",
+        "field": "publication_year",
+        "claim": "这些刊物的主要竞争者是漫画家、记者和编辑安吉洛·阿格斯蒂尼（Ángelo Agostini, 1843—1910年）创办于1876年的《图画评论》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §巴西 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-3c39c542",
+        "field": "bibliographic_boundary",
+        "claim": "《图画评论》一共发行了20年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §巴西 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "watteau",
+        "field": "historical_role",
+        "claim": "弗兰斯·哈尔斯、华托、提埃坡罗以及其他许多画家都成为图像来源",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §古巴 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "watteau",
+        "field": "functions",
+        "claim": "尤以华托的画最为流行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "juliameech-pekarik",
+        "field": "definition",
+        "claim": "艺术史家朱莉娅·米奇·佩卡里克指出：这种版画实则是美国刊物《弗兰克·莱斯利新闻画报》上面两幅插图的拼合",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §版画和书籍 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "juliameech-pekarik",
+        "field": "scope_note",
+        "claim": "艺术史家朱莉娅·米奇·佩卡里克指出",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §版画和书籍 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fukuzawa-yukichi",
+        "field": "birth_death",
+        "claim": "例如福泽谕吉",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §德川时代晚期和明治时代早期的日本 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fukuzawa-yukichi",
+        "field": "occupation",
+        "claim": "西方现代化专家福泽谕吉在报纸上发表了一篇文章",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §羽饰、招牌、招贴 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "publication_year",
+        "claim": "并导致《南京条约》（1842年）的签订",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §中国工业化之初 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "bibliographic_boundary",
+        "claim": "鉴于中国在《南京条约》后不断对英法做出妥协",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §中国工业化之初 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "contents",
+        "claim": "《南京条约》签订以后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-833f44a5",
+        "field": "contents",
+        "claim": "香港依照《南京条约》成为英国殖民地",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §香港地区 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "publication_year",
+        "claim": "来自英国的弗雷德里克·梅杰和欧内斯特·梅杰兄弟与中国员工一同创立了《申报》（《上海新闻》）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、出版、广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "bibliographic_boundary",
+        "claim": "如《申报》和它那些画报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "contents",
+        "claim": "而《申报》却在1873年刊载了第一个带插图的上海报纸广告",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-8f414d9a",
+        "field": "contents",
+        "claim": "《申报》刊印了一幅海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "bibliographic_boundary",
+        "claim": "图 15.07:《点石斋画报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、出版、广告 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "publication_year",
+        "claim": "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、出版、广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "contents",
+        "claim": "吴友如及其他《点石斋画报》画家描绘着当前事件以及日常生活的场景（图",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、出版、广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-46137d7b",
+        "field": "contents",
+        "claim": "吴友如离开《点石斋画报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、出版、广告 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "abdulhamid-ii",
+        "field": "occupation",
+        "claim": "但在80年代后期被苏丹阿卜杜拉哈米德二世提速",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "abdulhamid-ii",
+        "field": "contribution_scope",
+        "claim": "但由于阿卜杜拉哈米德二世怕电",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muhammad-ali-pasha",
+        "field": "birth_death",
+        "claim": "穆罕默德·阿里帕夏在1805年夺取了权力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muhammad-ali-pasha",
+        "field": "occupation",
+        "claim": "英国人瓦解了埃及穆罕默德·阿里帕夏举世瞩目的工业成就",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muhammad-ali-pasha",
+        "field": "contribution_scope",
+        "claim": "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、期刊和书法 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-7932efca",
+        "field": "contents",
+        "claim": "名为《描述埃及》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、期刊和书法 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-7932efca",
+        "field": "publication_year",
+        "claim": "埃及学院也 图 15.10：《描述埃及》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §印刷、期刊和书法 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "functions",
+        "claim": "从奥斯曼帝国的角度看",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "founded",
+        "claim": "奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "organizational_scope",
+        "claim": "他宣布脱离奥斯曼帝国正式独立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "products_services",
+        "claim": "奥斯曼帝国的一个行业在不遗余力地吸取欧洲技术和生产实践经验",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch15-ku-5581cf3f",
+        "field": "organizational_scope",
+        "claim": "奥斯曼帝国政府开始了野心勃勃的铁路建设",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch15",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼土耳其帝国和阿拉伯世界 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

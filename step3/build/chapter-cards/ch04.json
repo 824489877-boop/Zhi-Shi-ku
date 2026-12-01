@@ -1,0 +1,4163 @@
+{
+  "chapter": 4,
+  "title": "第4章 中世纪欧洲和伊斯兰世界",
+  "source": "step3/source/chapter-04.md",
+  "sha256": "dfc31c114cfc61c986407eaae935a8b845ec90d9e286af4e3831fd235b35c614",
+  "cards": [
+    {
+      "slug": "trebuchet-undated",
+      "path": "step3/build/units/works/trebuchet-undated.md",
+      "ku_id": "units/works/trebuchet-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "抛石机（trebuchet）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "water-mill-undated",
+      "path": "step3/build/units/works/water-mill-undated.md",
+      "ku_id": "units/works/water-mill-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "水磨（water mill）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "guild",
+      "path": "step3/build/units/institutions/guild.md",
+      "ku_id": "units/institutions/guild",
+      "type": "institution",
+      "doc_id": "ch04",
+      "title": "行会（guild）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chest-undated",
+      "path": "step3/build/units/works/chest-undated.md",
+      "ku_id": "units/works/chest-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "床头柜（chest）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "spectacles-undated",
+      "path": "step3/build/units/works/spectacles-undated.md",
+      "ku_id": "units/works/spectacles-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "眼镜（spectacles）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "apprentice",
+      "path": "step3/build/units/groups/apprentice.md",
+      "ku_id": "units/groups/apprentice",
+      "type": "group",
+      "doc_id": "ch04",
+      "title": "学徒（apprentice）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cupboard-undated",
+      "path": "step3/build/units/works/cupboard-undated.md",
+      "ku_id": "units/works/cupboard-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "橱柜（cupboard）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "arabic-calligraphy",
+      "path": "step3/build/units/procedures/arabic-calligraphy.md",
+      "ku_id": "units/procedures/arabic-calligraphy",
+      "type": "procedure",
+      "doc_id": "ch04",
+      "title": "阿拉伯书法（Arabic calligraphy）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "stirrup-undated",
+      "path": "step3/build/units/works/stirrup-undated.md",
+      "ku_id": "units/works/stirrup-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "马镫（stirrup）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chain-mail-undated",
+      "path": "step3/build/units/works/chain-mail-undated.md",
+      "ku_id": "units/works/chain-mail-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "锁子甲（chain mail）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sling-undated",
+      "path": "step3/build/units/works/sling-undated.md",
+      "ku_id": "units/works/sling-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "投石机（sling）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "journeyman",
+      "path": "step3/build/units/groups/journeyman.md",
+      "ku_id": "units/groups/journeyman",
+      "type": "group",
+      "doc_id": "ch04",
+      "title": "雇佣工（journeyman）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "horseshoe-undated",
+      "path": "step3/build/units/works/horseshoe-undated.md",
+      "ku_id": "units/works/horseshoe-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "马蹄铁（horseshoe）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ballista-undated",
+      "path": "step3/build/units/works/ballista-undated.md",
+      "ku_id": "units/works/ballista-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "弩炮（ballista）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kufic-undated",
+      "path": "step3/build/units/works/kufic-undated.md",
+      "ku_id": "units/works/kufic-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "库法体（Kufic）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lustreware-undated",
+      "path": "step3/build/units/works/lustreware-undated.md",
+      "ku_id": "units/works/lustreware-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "光瓷（lustreware）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "stanniferous-glaze",
+      "path": "step3/build/units/materials/stanniferous-glaze.md",
+      "ku_id": "units/materials/stanniferous-glaze",
+      "type": "material",
+      "doc_id": "ch04",
+      "title": "彩釉（stanniferous glaze）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "albarello-undated",
+      "path": "step3/build/units/works/albarello-undated.md",
+      "ku_id": "units/works/albarello-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "阿尔巴雷洛罐（albarello）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "water-clock-undated",
+      "path": "step3/build/units/works/water-clock-undated.md",
+      "ku_id": "units/works/water-clock-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "水钟（water clock）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "perpetual-motion-machine-undated",
+      "path": "step3/build/units/works/perpetual-motion-machine-undated.md",
+      "ku_id": "units/works/perpetual-motion-machine-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "永动机（perpetual motion machine）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch04-ku-e2a5ac7d",
+      "path": "step3/build/units/institutions/ch04-ku-e2a5ac7d.md",
+      "ku_id": "units/institutions/ch04-ku-e2a5ac7d",
+      "type": "institution",
+      "doc_id": "ch04",
+      "title": "泥金手抄本（第4章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "heavy-wheel-plough-undated",
+      "path": "step3/build/units/works/heavy-wheel-plough-undated.md",
+      "ku_id": "units/works/heavy-wheel-plough-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "重轮犁（heavy wheel plough）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mechanical-clock-undated",
+      "path": "step3/build/units/works/mechanical-clock-undated.md",
+      "ku_id": "units/works/mechanical-clock-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "机械钟表（mechanical clock）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "master-craftsman",
+      "path": "step3/build/units/groups/master-craftsman.md",
+      "ku_id": "units/groups/master-craftsman",
+      "type": "group",
+      "doc_id": "ch04",
+      "title": "行会大师（master craftsman）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mechanical-eagle-undated",
+      "path": "step3/build/units/works/mechanical-eagle-undated.md",
+      "ku_id": "units/works/mechanical-eagle-undated",
+      "type": "work",
+      "doc_id": "ch04",
+      "title": "机械鹰（mechanical eagle）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "koran",
+      "path": "step3/build/units/publications/koran.md",
+      "ku_id": "units/publications/koran",
+      "type": "publication",
+      "doc_id": "ch04",
+      "title": "古兰经（Koran）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "seljuk",
+      "path": "step3/build/units/institutions/seljuk.md",
+      "ku_id": "units/institutions/seljuk",
+      "type": "institution",
+      "doc_id": "ch04",
+      "title": "塞尔柱（Seljuk）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "charlemagne",
+      "path": "step3/build/units/persons/charlemagne.md",
+      "ku_id": "units/persons/charlemagne",
+      "type": "person",
+      "doc_id": "ch04",
+      "title": "查理曼大帝（Charlemagne）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "muhammad",
+      "path": "step3/build/units/institutions/muhammad.md",
+      "ku_id": "units/institutions/muhammad",
+      "type": "institution",
+      "doc_id": "ch04",
+      "title": "穆罕默德（Muhammad）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ibn-al-bawwab",
+      "path": "step3/build/units/persons/ibn-al-bawwab.md",
+      "ku_id": "units/persons/ibn-al-bawwab",
+      "type": "person",
+      "doc_id": "ch04",
+      "title": "伊本·巴瓦卜（Ibn al-Bawwab）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "scriptoria",
+      "path": "step3/build/units/institutions/scriptoria.md",
+      "ku_id": "units/institutions/scriptoria",
+      "type": "institution",
+      "doc_id": "ch04",
+      "title": "缮写室（scriptoria）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vikings",
+      "path": "step3/build/units/groups/vikings.md",
+      "ku_id": "units/groups/vikings",
+      "type": "group",
+      "doc_id": "ch04",
+      "title": "维京人（Vikings）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bellifortis",
+      "path": "step3/build/units/publications/bellifortis.md",
+      "ku_id": "units/publications/bellifortis",
+      "type": "publication",
+      "doc_id": "ch04",
+      "title": "战争防御工事（Bellifortis）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "adam-lucas-2",
+      "path": "step3/build/units/persons/adam-lucas-2.md",
+      "ku_id": "units/persons/adam-lucas-2",
+      "type": "person",
+      "doc_id": "ch04",
+      "title": "亚当·卢卡斯（Adam Lucas）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "jean-gimpel",
+      "path": "step3/build/units/persons/jean-gimpel.md",
+      "ku_id": "units/persons/jean-gimpel",
+      "type": "person",
+      "doc_id": "ch04",
+      "title": "吉姆·佩尔（Jean Gimpel）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cathedral-crusade",
+      "path": "step3/build/units/persons/cathedral-crusade.md",
+      "ku_id": "units/persons/cathedral-crusade",
+      "type": "person",
+      "doc_id": "ch04",
+      "title": "十字军东征（cathedral crusade）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "villard-de-honnecourt",
+      "path": "step3/build/units/persons/villard-de-honnecourt.md",
+      "ku_id": "units/persons/villard-de-honnecourt",
+      "type": "person",
+      "doc_id": "ch04",
+      "title": "艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch04-ku-1ae1169a",
+      "path": "step3/build/units/publications/ch04-ku-1ae1169a.md",
+      "ku_id": "units/publications/ch04-ku-1ae1169a",
+      "type": "publication",
+      "doc_id": "ch04",
+      "title": "凯尔经（第4章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch04-ku-2122c973",
+      "path": "step3/build/units/publications/ch04-ku-2122c973.md",
+      "ku_id": "units/publications/ch04-ku-2122c973",
+      "type": "publication",
+      "doc_id": "ch04",
+      "title": "豪华时祷书（第4章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch04-ku-dcc1eb54",
+      "path": "step3/build/units/publications/ch04-ku-dcc1eb54.md",
+      "ku_id": "units/publications/ch04-ku-dcc1eb54",
+      "type": "publication",
+      "doc_id": "ch04",
+      "title": "圣经（第4章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "miniscule",
+      "path": "step3/build/units/institutions/miniscule.md",
+      "ku_id": "units/institutions/miniscule",
+      "type": "institution",
+      "doc_id": "ch04",
+      "title": "小草书体（miniscule）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "limbourg",
+      "path": "step3/build/units/institutions/limbourg.md",
+      "ku_id": "units/institutions/limbourg",
+      "type": "institution",
+      "doc_id": "ch04",
+      "title": "林堡（Limbourg）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "vikings",
+      "field": "period_active",
+      "span": "S1 §手工艺与科技 ¶2",
+      "quote": "维京人（Vikings）就处于入侵者之列，公元800至1000年间，他们袭击了欧洲沿海地区。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "vikings",
+      "field": "membership_rule",
+      "span": "S1 §手工艺与科技 ¶2",
+      "quote": "维京人寻求的是征服而非贸易，因此帆船的设计、建造及装饰可能是维京手工艺人的首要任务。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "scriptoria",
+      "field": "functions",
+      "span": "S1 §手工艺与科技 ¶3",
+      "quote": "他们不仅擅长各种手工艺，还精通创作装饰精美的手稿，所有这些作品均来自被称为缮写室（scriptoria）的特殊工坊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "scriptoria",
+      "field": "organizational_scope",
+      "span": "S1 §泥金手抄本 ¶1",
+      "quote": "公元初年（Christian era），大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "scriptoria",
+      "field": "organizational_scope",
+      "span": "S1 §泥金手抄本 ¶3",
+      "quote": "为了满足人们日益增长的图书需求，修道院的缮写室开始雇佣大批非专业工匠。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bellifortis",
+      "field": "publication_year",
+      "span": "S1 §手工艺与科技 ¶10",
+      "quote": "15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事技术内容，其中叙述了枪支制造的问题。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "bellifortis",
+      "field": "contents",
+      "span": "S1 §手工艺与科技 ¶10",
+      "quote": "1540年设计的一套系统补充完善了《战争防御工事》中提出的标准化概念，这一系统根据标准内径及慕黎斯王子（Prince Maurice）手枪膛内的子弹数量为标准对枪支进行分类。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adam-lucas-2",
+      "field": "occupation",
+      "span": "S1 §手工艺与科技 ¶27",
+      "quote": "亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点，即中世纪水磨的使用被视为工业革命的一种早期形式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adam-lucas-2",
+      "field": "contribution_scope",
+      "span": "S1 §伊斯兰的工程建造 ¶1",
+      "quote": "历史学家亚当·卢卡斯曾写道，水磨最早于7世纪传入地中海地区。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jean-gimpel",
+      "field": "occupation",
+      "span": "S1 §手工艺与科技 ¶29",
+      "quote": "吉姆·佩尔（Jean Gimpel）曾明确指出，工业化的出现对西欧自然环境造成了破坏性的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jean-gimpel",
+      "field": "contribution_scope",
+      "span": "S1 §手工艺与科技 ¶33",
+      "quote": "历史学家吉姆·佩 尔称，事实上中世纪拥有自己的工业革命。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cathedral-crusade",
+      "field": "occupation",
+      "span": "S1 §艺术集大成之作——大教堂 ¶1",
+      "quote": "教堂建筑黄金时代，有时亦称为“教堂的十字军东征”（cathedral crusade），最早始于12世纪，持续时间超过150年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cathedral-crusade",
+      "field": "contribution_scope",
+      "span": "S1 §伊斯兰的工程建造 ¶1",
+      "quote": "11世纪十字军东征时期，伊斯兰世界各个地区都已经在使用水磨。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "villard-de-honnecourt",
+      "field": "birth_death",
+      "span": "S1 §手工艺与科技 ¶31",
+      "quote": "相比之下，艺术家维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）的视野更为开阔，而英国哲学家和方济会修士罗吉尔·培根（Roger Bacon，约1214—1294年）也是如此。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "villard-de-honnecourt",
+      "field": "occupation",
+      "span": "S1 §艺术集大成之作——大教堂 ¶5",
+      "quote": "一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集，他和几个世纪后的李奥纳多·达·芬奇（Leonardo da Vinci）一样兴趣广泛。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch04-ku-1ae1169a",
+      "field": "bibliographic_boundary",
+      "span": "S1 §泥金手抄本 ¶2",
+      "quote": "其中，令人印象最为深刻的一本图书是《凯尔经》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch04-ku-1ae1169a",
+      "field": "contents",
+      "span": "S1 §泥金手抄本 ¶2",
+      "quote": "在《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels）等其他凯尔特福音书中，饰稿员达到了他们艺术水平的顶峰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch04-ku-2122c973",
+      "field": "publication_year",
+      "span": "S1 §泥金手抄本 ¶5",
+      "quote": "1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）这一杰作，但不幸的是，他们没能在去世前完成该著作（图 4.05）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch04-ku-2122c973",
+      "field": "bibliographic_boundary",
+      "span": "S1 §泥金手抄本 ¶5",
+      "quote": "一些泥金手绘本，如《贝里公爵的豪华时祷书》，也像古腾堡版本的《圣经》一样成为首批印制书的模板，后者的印刷文本附以手绘装饰，后来人们运用木刻雕版技术将这些装饰物随文本一起印刷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch04-ku-dcc1eb54",
+      "field": "bibliographic_boundary",
+      "span": "S1 §泥金手抄本 ¶2",
+      "quote": "装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch04-ku-dcc1eb54",
+      "field": "contents",
+      "span": "S1 §泥金手抄本 ¶5",
+      "quote": "一些泥金手绘本，如《贝里公爵的豪华时祷书》，也像古腾堡版本的《圣经》一样成为首批印制书的模板，后者的印刷文本附以手绘装饰，后来人们运用木刻雕版技术将这些装饰物随文本一起印刷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "miniscule",
+      "field": "functions",
+      "span": "S1 §泥金手抄本 ¶6",
+      "quote": "现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule），这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "miniscule",
+      "field": "historical_role",
+      "span": "S1 §泥金手抄本 ¶6",
+      "quote": "卡洛林王朝的小草书体一度成为欧洲的书写规范，但和查理曼大帝改革之前的情况一样，最终书写还是受到了区域特点的影响。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "charlemagne",
+      "field": "occupation",
+      "span": "S1 §泥金手抄本 ¶6",
+      "quote": "现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule），这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "charlemagne",
+      "field": "contribution_scope",
+      "span": "S1 §泥金手抄本 ¶6",
+      "quote": "查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下，并试图重塑罗马帝国的辉煌与团结（图4.06）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "charlemagne",
+      "field": "contribution_scope",
+      "span": "S1 §泥金手抄本 ¶6",
+      "quote": "查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "charlemagne",
+      "field": "contribution_scope",
+      "span": "S1 §泥金手抄本 ¶6",
+      "quote": "卡洛林王朝的小草书体一度成为欧洲的书写规范，但和查理曼大帝改革之前的情况一样，最终书写还是受到了区域特点的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "muhammad",
+      "field": "functions",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1",
+      "quote": "世界主要宗教之一的伊斯兰教创始人是先知穆罕默德（Muhammad），他于610年昭示了宗教经典《古兰经》(Koran)。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "muhammad",
+      "field": "historical_role",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1",
+      "quote": "穆罕默德启示录以阿拉伯语记载，随后阿拉伯语成为伊斯兰教的正式语言。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "muhammad",
+      "field": "organizational_scope",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶3",
+      "quote": "书法家对穆斯林来说是一种神圣的职业，它的起源同穆罕默德获得《古兰经》联系在一起。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "muhammad",
+      "field": "organizational_scope",
+      "span": "S1 §伊斯兰的工程建造 ¶1",
+      "quote": "9世纪的巴努·穆萨兄弟——贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉（Jafar Muhammad ibn Musa ibn Shakir,约803—873年）、艾哈迈德·伊本·穆萨伊本·夏奇拉（Ahmad ibn Musa ibn Shakir,803—873年）和奥哈桑·伊本·穆萨伊本·夏奇拉（al-Hasan ibn Musa ibn",
+      "scope": "source_claim"
+    },
+    {
+      "card": "koran",
+      "field": "publication_year",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1",
+      "quote": "世界主要宗教之一的伊斯兰教创始人是先知穆罕默德（Muhammad），他于610年昭示了宗教经典《古兰经》(Koran)。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "koran",
+      "field": "bibliographic_boundary",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶3",
+      "quote": "书法家对穆斯林来说是一种神圣的职业，它的起源同穆罕默德获得《古兰经》联系在一起。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "koran",
+      "field": "contents",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶5",
+      "quote": "抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "koran",
+      "field": "contents",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6",
+      "quote": "同时，它也是最早被用于书写《古兰经》书稿的字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "koran",
+      "field": "contents",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+      "quote": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中，这要归功于学者体（muhaqqaq）和雷 哈尼体（rayhan）的发明，前者通常被用于抄写《古兰经》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ibn-al-bawwab",
+      "field": "occupation",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+      "quote": "伊本·穆格莱的主要成就在于创建了书写的规则化和装饰性的字体（图4.07），其书写规则的影响力持续了几个朝代，但这一书法规则在10世纪至11世纪早期受到来自伊本·巴瓦卜（Ibn al-Bawwab）的挑战（10世纪—1022年）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ibn-al-bawwab",
+      "field": "contribution_scope",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+      "quote": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中，这要归功于学者体（muhaqqaq）和雷 哈尼体（rayhan）的发明，前者通常被用于抄写《古兰经》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ibn-al-bawwab",
+      "field": "contribution_scope",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+      "quote": "他在遵循伊本·穆格莱的几何原理和伊本·巴瓦卜的优雅美学的基础上，对书写工具进行了改良，如缩短了盖兰（qalam，译者注：伊斯兰书法使用的蘸水笔）或书法笔的笔尖，从而可以写出更为精细且多变的线条。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ibn-al-bawwab",
+      "field": "contribution_scope",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+      "quote": "—1178年），这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家，据说其《古兰经》抄写复本达数千卷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "limbourg",
+      "field": "functions",
+      "span": "S1 §泥金手抄本 ¶5",
+      "quote": "贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "limbourg",
+      "field": "organizational_scope",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶8",
+      "quote": "伊斯兰教袖珍画绘制在诗歌集而非宗教手稿上，描绘了日常生活场景，类似林堡（Limbourg）兄弟绘制的更为逼真的袖珍画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "seljuk",
+      "field": "functions",
+      "span": "S1 §伊斯兰手工艺品 ¶1",
+      "quote": "从11世纪到13世纪的塞尔柱（Seljuk）统治时期，也被称为伊斯兰艺术的黄金时代，金属工匠有时把人或动物图案同铭文结合起来，而这是镶嵌匠人的专长。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "seljuk",
+      "field": "historical_role",
+      "span": "S1 §伊斯兰手工艺品 ¶4",
+      "quote": "750至1258年，包括塞尔柱帝国（1040—1157年）的阿拔斯王朝（the Abassid dynasty）同中国进行了大量贸易，这毫无疑问使其在一定程度上受到中国陶瓷的影响。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "seljuk",
+      "field": "organizational_scope",
+      "span": "S1 §伊斯兰手工艺品 ¶5",
+      "quote": "由于塞尔柱王朝的统治区域包含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚以及小亚细亚穆斯林地区，王朝吸引了这些地区的匠人和陶工，他们为陶瓷业带来了新的灵感。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "seljuk",
+      "field": "organizational_scope",
+      "span": "S1 §伊斯兰手工艺品 ¶5",
+      "quote": "受塞尔柱王朝民众青睐，伊朗陶工擅长制作廓形陶器、壶和碟子，这些器皿带有黑色条纹，用抽象装饰纹样和阿拉伯文字进行装饰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "seljuk",
+      "field": "organizational_scope",
+      "span": "S1 §伊斯兰手工艺品 ¶6",
+      "quote": "塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch04-ku-e2a5ac7d",
+      "field": "functions",
+      "span": "S1 §泥金手抄本 ¶6",
+      "quote": "泥金手抄本的抄写员需要统一字母样式， 以便于快速构建文本和提高书写流畅度。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "heavy-wheel-plough-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶7",
+      "quote": "农民充分利用了新型农具，特别是重轮犁。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "horseshoe-undated",
+      "field": "date",
+      "span": "S1 §手工艺与科技 ¶8",
+      "quote": "另一项改善马匹作为役畜效率的发明便是马蹄铁，这一发明在中世纪之前并未获得重视，但在10世纪左右得到广泛应用。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "horseshoe-undated",
+      "field": "medium_material",
+      "span": "S1 §手工艺与科技 ¶8",
+      "quote": "马蹄铁是指钉于马蹄上的承重铁片，用于防止因马蹄受伤而无法正常工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stirrup-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶8",
+      "quote": "马镫和马具可能也是从中国传入欧洲的。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "stirrup-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶8",
+      "quote": "历史学家小林恩·怀特（Lynn White Jr.）认为，中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "stirrup-undated",
+      "field": "function_use",
+      "span": "S1 §手工艺与科技 ¶8",
+      "quote": "马镫是悬挂在马鞍两侧的轻型框架或吊环，用于固定骑手脚部，使骑手能够在投掷物品或者挥舞刀剑时将身体稳定地倚靠在马匹上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chain-mail-undated",
+      "field": "medium_material",
+      "span": "S1 §手工艺与科技 ¶9",
+      "quote": "中世纪士兵最初受锁子甲的保护，这是一种由小铁环相连形成网格曲面所组成的盔甲。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chain-mail-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶9",
+      "quote": "锁子甲的发明归功于巴比伦人，随后被传至世界各地。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "chain-mail-undated",
+      "field": "date",
+      "span": "S1 §手工艺与科技 ¶9",
+      "quote": "在13世纪晚期或14世纪早期，锁子甲被胸部、腿部的板甲及头盔所取代。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "trebuchet-undated",
+      "field": "date",
+      "span": "S1 §手工艺与科技 ¶24",
+      "quote": "用于摆放食物的桌子也具有相 图 4.03：抛石机，约 15 世纪。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "trebuchet-undated",
+      "field": "medium_material",
+      "span": "S1 §手工艺与科技 ¶25",
+      "quote": "在使用火药之前，这些匠人建造了大型围攻机器，如抛石机、投石机和弩炮。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "trebuchet-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶26",
+      "quote": "抛石机可能是最为出名的了，它类似于弹射弹弓，通过投掷重石来摧毁城堡或城墙(图4.03)。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "trebuchet-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶26",
+      "quote": "抛石机的概念最早可追溯至中国周朝时期。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "trebuchet-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶26",
+      "quote": "法国早在公元500年就开始使用抛石机。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "sling-undated",
+      "field": "medium_material",
+      "span": "S1 §手工艺与科技 ¶25",
+      "quote": "在使用火药之前，这些匠人建造了大型围攻机器，如抛石机、投石机和弩炮。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sling-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶26",
+      "quote": "重型投石机是抛石机的一个变种，在低轨道上投掷高速弹丸，旨在摧毁城墙而非越过城墙。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "sling-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶26",
+      "quote": "与投石机不同，弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ballista-undated",
+      "field": "medium_material",
+      "span": "S1 §手工艺与科技 ¶25",
+      "quote": "在使用火药之前，这些匠人建造了大型围攻机器，如抛石机、投石机和弩炮。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ballista-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶26",
+      "quote": "与投石机不同，弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "water-mill-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶27",
+      "quote": "中世纪工程师还建造了水磨作为动力来源。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "water-mill-undated",
+      "field": "format_structure",
+      "span": "S1 §手工艺与科技 ¶27",
+      "quote": "亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点，即中世纪水磨的使用被视为工业革命的一种早期形式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "water-mill-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶27",
+      "quote": "卢卡斯指出这些水磨的数量不仅比此前宣称的少，而且这一工 具已经在希腊人、罗马人、中国人以及伊斯兰社会的民众中得到广泛应用。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "water-mill-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶27",
+      "quote": "然而，中世纪把水磨应用到日用消费品生产中，这促进了交换经济的产生，而在古典时期，这一经济结构尚未成形。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "water-mill-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶28",
+      "quote": "中世纪工程师进一步开发了罗马水磨的潜力，通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "spectacles-undated",
+      "field": "format_structure",
+      "span": "S1 §手工艺与科技 ¶32",
+      "quote": "中世纪最重要的一项发明是眼镜，它的设计基础是光学。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "spectacles-undated",
+      "field": "date",
+      "span": "S1 §手工艺与科技 ¶32",
+      "quote": "1286年左右，眼镜在意大利比萨已十分常见，但它的发明者无从知晓。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "spectacles-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶32",
+      "quote": "第一张人们佩戴眼镜的图像出现于1352年，图像表现的是普罗旺斯红衣主教休（Hugh）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "spectacles-undated",
+      "field": "significance",
+      "span": "S1 §手工艺与科技 ¶33",
+      "quote": "眼镜是新型消费品的一种，商人通过制造这一商品推动新式发明的市场化。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "mechanical-clock-undated",
+      "field": "date",
+      "span": "S1 §手工艺与科技 ¶5",
+      "quote": "他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "guild",
+      "field": "products_services",
+      "span": "S1 §手工艺与科技 ¶12",
+      "quote": "手工业行会严格管控着中世纪商品生产，但是这些设计者可能同手工业行会尚无联系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "guild",
+      "field": "functions",
+      "span": "S1 §手工艺与科技 ¶12",
+      "quote": "行会的兴起表明人们对手工产品的态度有所改观。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "guild",
+      "field": "organizational_scope",
+      "span": "S1 §手工艺与科技 ¶13",
+      "quote": "城镇内手工业行会成为工业生产的中心，它们也是中世纪的基础经营单元。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "guild",
+      "field": "organizational_scope",
+      "span": "S1 §手工艺与科技 ¶13",
+      "quote": "包括手工业行会在内的各种行会都制订了相应行业活动的具体规则。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "guild",
+      "field": "organizational_scope",
+      "span": "S1 §手工艺与科技 ¶13",
+      "quote": "这些规则限制了创新空间，也可以认为行会是导致中世纪经济停滞不前的原因。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "journeyman",
+      "field": "membership_rule",
+      "span": "S1 §手工艺与科技 ¶14",
+      "quote": "接下来是雇佣工，他们按日取酬；然后是10到12岁的学徒，他们依附于雇佣工并受其合法监护。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "journeyman",
+      "field": "composition_scale",
+      "span": "S1 §手工艺与科技 ¶14",
+      "quote": "当学徒完全掌握工作技能就能成为雇佣工；表面上雇佣工也可以成为大师，但这并不",
+      "scope": "source_claim"
+    },
+    {
+      "card": "journeyman",
+      "field": "period_active",
+      "span": "S1 §手工艺与科技 ¶17",
+      "quote": "到14 世纪晚期和15世纪早期，行会开始发展成为大师工匠运作的专门组织，这些大师工匠把绝大部分工作留给雇佣工完成，并且让雇佣工几乎无法在行会内部有所晋升。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "apprentice",
+      "field": "membership_rule",
+      "span": "S1 §手工艺与科技 ¶14",
+      "quote": "接下来是雇佣工，他们按日取酬；然后是10到12岁的学徒，他们依附于雇佣工并受其合法监护。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "apprentice",
+      "field": "composition_scale",
+      "span": "S1 §手工艺与科技 ¶14",
+      "quote": "当学徒完全掌握工作技能就能成为雇佣工；表面上雇佣工也可以成为大师，但这并不",
+      "scope": "source_claim"
+    },
+    {
+      "card": "apprentice",
+      "field": "composition_scale",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶4",
+      "quote": "学徒书写员会被传授关于墨和颜料的神秘配比，他们还需要学习如何端坐及呼吸，以便更好地掌握书写工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "apprentice",
+      "field": "composition_scale",
+      "span": "S1 §伊斯兰手工艺品 ¶2",
+      "quote": "有时，学徒从拜金属工匠大师为师即开始自己的职业生涯。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "master-craftsman",
+      "field": "membership_rule",
+      "span": "S1 §手工艺与科技 ¶14",
+      "quote": "行会大师在这些机构中起着举足轻重的作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chest-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶22",
+      "quote": "家具如床头柜、橱柜、餐桌和床等均由木头制成。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "chest-undated",
+      "field": "function_use",
+      "span": "S1 §手工艺与科技 ¶22",
+      "quote": "床头柜是可移动家具的经典之作，能够用于运输和储存物品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chest-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶23",
+      "quote": "正如爱德华·卢西·史密斯曾提到的，普通的床头柜有雕刻而成的柜脚和平坦的盖，而那些以移动为目的的床头柜则没有柜脚，盖设计成曲面用来防水。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "chest-undated",
+      "field": "medium_material",
+      "span": "S1 §手工艺与科技 ¶23",
+      "quote": "大部分床头柜由橡木制成，这种材料特别耐用（图4.02）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chest-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶23",
+      "quote": "床头柜通常带锁，这由行会里的金属匠制作。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "cupboard-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶22",
+      "quote": "家具如床头柜、橱柜、餐桌和床等均由木头制成。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "cupboard-undated",
+      "field": "design_analysis",
+      "span": "S1 §手工艺与科技 ¶22",
+      "quote": "与之形成对比的是内嵌式的橱柜、坐具及桌子，这些被认为是特殊建筑的一部分。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "cupboard-undated",
+      "field": "medium_material",
+      "span": "S1 §手工艺与科技 ¶23",
+      "quote": "另一种实用物件是可移动的橱柜或衣橱，它与床头柜不同，表面绘有丰富的图案，部分由金箔装饰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cupboard-undated",
+      "field": "function_use",
+      "span": "S1 §手工艺与科技 ¶24",
+      "quote": "爱德华·卢西·史密斯也曾表明，床头柜和橱柜是为数不多的几种不用于彰显社会地位的家具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kufic-undated",
+      "field": "design_analysis",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6",
+      "quote": "最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区），其行笔刚劲有力、棱角突出，并作为建筑碑文字体被广泛使用。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "kufic-undated",
+      "field": "date",
+      "span": "S1 §伊斯兰手工艺品 ¶1",
+      "quote": "例如13世纪出自波斯或阿富汗的金属笔盒，其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "arabic-calligraphy",
+      "field": "historical_context",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6",
+      "quote": "阿拉伯书法拥有悠久的历史，成百上千的字体因其名称或范例而被熟知。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arabic-calligraphy",
+      "field": "outputs",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+      "quote": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中，这要归功于学者体（muhaqqaq）和雷 哈尼体（rayhan）的发明，前者通常被用于抄写《古兰经》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arabic-calligraphy",
+      "field": "process_steps",
+      "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+      "quote": "在创建阿拉伯书法现代风格的过程中，第三个重要人物便是雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi，13世纪早期—1298年）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arabic-calligraphy",
+      "field": "historical_context",
+      "span": "S1 §伊斯兰手工艺品 ¶6",
+      "quote": "摩尔陶罐造型极其饱满，但仅采用阿拉伯书法进行装饰，而意大利样式的陶罐则装饰精致，图案色彩丰富，有时会让穆斯林教民想起这些器物的早期形态（彩图9）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lustreware-undated",
+      "field": "date",
+      "span": "S1 §伊斯兰手工艺品 ¶4",
+      "quote": "表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”，它在9世纪后十分流行。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "lustreware-undated",
+      "field": "medium_material",
+      "span": "S1 §伊斯兰手工艺品 ¶5",
+      "quote": "他们继续生产光瓷，并引入一种被称为“彩釉”的新型釉料。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stanniferous-glaze",
+      "field": "properties",
+      "span": "S1 §伊斯兰手工艺品 ¶5",
+      "quote": "他们继续生产光瓷，并引入一种被称为“彩釉”的新型釉料。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stanniferous-glaze",
+      "field": "composition",
+      "span": "S1 §伊斯兰手工艺品 ¶5",
+      "quote": "彩釉由一种覆盖碱釉的硬白膏体制成，容易与其亮色相互协调。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "albarello-undated",
+      "field": "medium_material",
+      "span": "S1 §伊斯兰手工艺品 ¶6",
+      "quote": "其典型作品是药罐（albarello，译者注：阿尔巴雷洛罐），这最初是一种药店用来装药膏和草药的马略卡陶罐（majolica）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "albarello-undated",
+      "field": "design_analysis",
+      "span": "S1 §伊斯兰手工艺品 ¶6",
+      "quote": "西班牙摩尔陶器商把阿尔巴雷洛罐带到了意大利。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "water-clock-undated",
+      "field": "format_structure",
+      "span": "S1 §伊斯兰的工程建造 ¶8",
+      "quote": "这本书详细介绍了各式装置，主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "water-clock-undated",
+      "field": "function_use",
+      "span": "S1 §伊斯兰的工程建造 ¶8",
+      "quote": "水钟是最实用的装置之一，尤其是城堡时钟，除了计时外还有其他功能。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mechanical-eagle-undated",
+      "field": "medium_material",
+      "span": "S1 §艺术集大成之作——大教堂 ¶5",
+      "quote": "他对机器十分感兴趣，并为安装在教堂内的装置绘制图纸，例如诵读福音书时头部会转向执事的机械鹰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "perpetual-motion-machine-undated",
+      "field": "design_analysis",
+      "span": "S1 §艺术集大成之作——大教堂 ¶5",
+      "quote": "他与后人一样，还设想出解放人力的永动机（图4.04）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "perpetual-motion-machine-undated",
+      "field": "design_analysis",
+      "span": "S1 §艺术集大成之作——大教堂 ¶6",
+      "quote": "从 图 4.04：维拉尔·德·奥内库尔永动机。",
+      "scope": "interpretive_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "vikings",
+        "field": "period_active",
+        "span": "S1 §手工艺与科技 ¶2",
+        "claim": "维京人就处于入侵者之列",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vikings",
+        "field": "membership_rule",
+        "span": "S1 §手工艺与科技 ¶2",
+        "claim": "维京人寻求的是征服而非贸易",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "scriptoria",
+        "field": "functions",
+        "span": "S1 §手工艺与科技 ¶3",
+        "claim": "所有这些作品均来自被称为缮写室的特殊工坊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "scriptoria",
+        "field": "organizational_scope",
+        "span": "S1 §泥金手抄本 ¶1",
+        "claim": "大部分书籍在修道院的写作室或缮写室中制作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "scriptoria",
+        "field": "organizational_scope",
+        "span": "S1 §泥金手抄本 ¶3",
+        "claim": "修道院的缮写室开始雇佣大批非专业工匠",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bellifortis",
+        "field": "publication_year",
+        "span": "S1 §手工艺与科技 ¶10",
+        "claim": "值得一提的是康拉德·凯泽的《战争防御工事》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bellifortis",
+        "field": "contents",
+        "span": "S1 §手工艺与科技 ¶10",
+        "claim": "1540年设计的一套系统补充完善了《战争防御工事》中提出的标准化概念",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "adam-lucas-2",
+        "field": "occupation",
+        "span": "S1 §手工艺与科技 ¶27",
+        "claim": "亚当·卢卡斯等学者曾质疑一些科技史学家提出的观点",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "adam-lucas-2",
+        "field": "contribution_scope",
+        "span": "S1 §伊斯兰的工程建造 ¶1",
+        "claim": "历史学家亚当·卢卡斯曾写道",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jean-gimpel",
+        "field": "occupation",
+        "span": "S1 §手工艺与科技 ¶29",
+        "claim": "吉姆·佩尔曾明确指出",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jean-gimpel",
+        "field": "contribution_scope",
+        "span": "S1 §手工艺与科技 ¶33",
+        "claim": "事实上中世纪拥有自己的工业革命",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cathedral-crusade",
+        "field": "occupation",
+        "span": "S1 §艺术集大成之作——大教堂 ¶1",
+        "claim": "有时亦称为“教堂的十字军东征”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cathedral-crusade",
+        "field": "contribution_scope",
+        "span": "S1 §伊斯兰的工程建造 ¶1",
+        "claim": "11世纪十字军东征时期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "villard-de-honnecourt",
+        "field": "birth_death",
+        "span": "S1 §手工艺与科技 ¶31",
+        "claim": "艺术家维拉尔·德·奥内库尔（Villard de Honnecourt",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "villard-de-honnecourt",
+        "field": "occupation",
+        "span": "S1 §艺术集大成之作——大教堂 ¶5",
+        "claim": "一个例子是13世纪艺术家维拉尔·德·奥内库尔的绘画集",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch04-ku-1ae1169a",
+        "field": "bibliographic_boundary",
+        "span": "S1 §泥金手抄本 ¶2",
+        "claim": "令人印象最为深刻的一本图书是《凯尔经》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch04-ku-1ae1169a",
+        "field": "contents",
+        "span": "S1 §泥金手抄本 ¶2",
+        "claim": "在《凯尔经》《杜若经》和《林迪斯法恩福音书》等其他凯尔特福音书中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch04-ku-2122c973",
+        "field": "publication_year",
+        "span": "S1 §泥金手抄本 ¶5",
+        "claim": "1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》这一杰作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch04-ku-2122c973",
+        "field": "bibliographic_boundary",
+        "span": "S1 §泥金手抄本 ¶5",
+        "claim": "如《贝里公爵的豪华时祷书》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch04-ku-dcc1eb54",
+        "field": "bibliographic_boundary",
+        "span": "S1 §泥金手抄本 ¶2",
+        "claim": "装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch04-ku-dcc1eb54",
+        "field": "contents",
+        "span": "S1 §泥金手抄本 ¶5",
+        "claim": "也像古腾堡版本的《圣经》一样成为首批印制书的模板",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "miniscule",
+        "field": "functions",
+        "span": "S1 §泥金手抄本 ¶6",
+        "claim": "现今小写字母的鼻祖便是卡洛林王朝的小草书体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "miniscule",
+        "field": "historical_role",
+        "span": "S1 §泥金手抄本 ¶6",
+        "claim": "卡洛林王朝的小草书体一度成为欧洲的书写规范",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "charlemagne",
+        "field": "occupation",
+        "span": "S1 §泥金手抄本 ¶6",
+        "claim": "这一字体是在法兰克国王查理曼大帝的支持下创造的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "charlemagne",
+        "field": "contribution_scope",
+        "span": "S1 §泥金手抄本 ¶6",
+        "claim": "查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "charlemagne",
+        "field": "contribution_scope",
+        "span": "S1 §泥金手抄本 ¶6",
+        "claim": "查理曼大帝推动了一种易读新型字体的发展",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "charlemagne",
+        "field": "contribution_scope",
+        "span": "S1 §泥金手抄本 ¶6",
+        "claim": "但和查理曼大帝改革之前的情况一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muhammad",
+        "field": "functions",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1",
+        "claim": "世界主要宗教之一的伊斯兰教创始人是先知穆罕默德",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muhammad",
+        "field": "historical_role",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1",
+        "claim": "穆罕默德启示录以阿拉伯语记载",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muhammad",
+        "field": "organizational_scope",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶3",
+        "claim": "它的起源同穆罕默德获得《古兰经》联系在一起",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muhammad",
+        "field": "organizational_scope",
+        "span": "S1 §伊斯兰的工程建造 ¶1",
+        "claim": "9世纪的巴努·穆萨兄弟——贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉、艾哈迈德·伊本·穆萨伊本·夏奇拉和奥哈桑·伊本·穆萨伊本·夏奇拉（al-Hasan ibn Musa ibn",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "koran",
+        "field": "publication_year",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1",
+        "claim": "他于610年昭示了宗教经典《古兰经》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "koran",
+        "field": "bibliographic_boundary",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶3",
+        "claim": "它的起源同穆罕默德获得《古兰经》联系在一起",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "koran",
+        "field": "contents",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶5",
+        "claim": "抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "koran",
+        "field": "contents",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6",
+        "claim": "它也是最早被用于书写《古兰经》书稿的字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "koran",
+        "field": "contents",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+        "claim": "前者通常被用于抄写《古兰经》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "occupation",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+        "claim": "但这一书法规则在10世纪至11世纪早期受到来自伊本·巴瓦卜的挑战（10世纪—1022年）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "contribution_scope",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+        "claim": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "contribution_scope",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+        "claim": "他在遵循伊本·穆格莱的几何原理和伊本·巴瓦卜的优雅美学的基础上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "contribution_scope",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+        "claim": "这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "limbourg",
+        "field": "functions",
+        "span": "S1 §泥金手抄本 ¶5",
+        "claim": "贝里公爵招募了来自荷兰林堡家的三兄弟在其书写室工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "limbourg",
+        "field": "organizational_scope",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶8",
+        "claim": "类似林堡兄弟绘制的更为逼真的袖珍画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seljuk",
+        "field": "functions",
+        "span": "S1 §伊斯兰手工艺品 ¶1",
+        "claim": "从11世纪到13世纪的塞尔柱统治时期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seljuk",
+        "field": "historical_role",
+        "span": "S1 §伊斯兰手工艺品 ¶4",
+        "claim": "包括塞尔柱帝国（1040—1157年）的阿拔斯王朝同中国进行了大量贸易",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seljuk",
+        "field": "organizational_scope",
+        "span": "S1 §伊斯兰手工艺品 ¶5",
+        "claim": "由于塞尔柱王朝的统治区域包含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚以及小亚细亚穆斯林地区",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seljuk",
+        "field": "organizational_scope",
+        "span": "S1 §伊斯兰手工艺品 ¶5",
+        "claim": "受塞尔柱王朝民众青睐",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seljuk",
+        "field": "organizational_scope",
+        "span": "S1 §伊斯兰手工艺品 ¶6",
+        "claim": "塞尔柱王朝之后的一段时间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch04-ku-e2a5ac7d",
+        "field": "functions",
+        "span": "S1 §泥金手抄本 ¶6",
+        "claim": "泥金手抄本的抄写员需要统一字母样式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "heavy-wheel-plough-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶7",
+        "claim": "农民充分利用了新型农具，特别是重轮犁",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "horseshoe-undated",
+        "field": "date",
+        "span": "S1 §手工艺与科技 ¶8",
+        "claim": "另一项改善马匹作为役畜效率的发明便是马蹄铁",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "horseshoe-undated",
+        "field": "medium_material",
+        "span": "S1 §手工艺与科技 ¶8",
+        "claim": "马蹄铁是指钉于马蹄上的承重铁片",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stirrup-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶8",
+        "claim": "马镫和马具可能也是从中国传入欧洲的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stirrup-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶8",
+        "claim": "中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stirrup-undated",
+        "field": "function_use",
+        "span": "S1 §手工艺与科技 ¶8",
+        "claim": "马镫是悬挂在马鞍两侧的轻型框架或吊环",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chain-mail-undated",
+        "field": "medium_material",
+        "span": "S1 §手工艺与科技 ¶9",
+        "claim": "中世纪士兵最初受锁子甲的保护",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chain-mail-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶9",
+        "claim": "锁子甲的发明归功于巴比伦人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chain-mail-undated",
+        "field": "date",
+        "span": "S1 §手工艺与科技 ¶9",
+        "claim": "锁子甲被胸部、腿部的板甲及头盔所取代",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "date",
+        "span": "S1 §手工艺与科技 ¶24",
+        "claim": "用于摆放食物的桌子也具有相 图 4.03：抛石机",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "medium_material",
+        "span": "S1 §手工艺与科技 ¶25",
+        "claim": "如抛石机、投石机和弩炮",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶26",
+        "claim": "抛石机可能是最为出名的了",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶26",
+        "claim": "抛石机的概念最早可追溯至中国周朝时期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶26",
+        "claim": "法国早在公元500年就开始使用抛石机",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sling-undated",
+        "field": "medium_material",
+        "span": "S1 §手工艺与科技 ¶25",
+        "claim": "如抛石机、投石机和弩炮",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sling-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶26",
+        "claim": "重型投石机是抛石机的一个变种",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sling-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶26",
+        "claim": "与投石机不同，弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ballista-undated",
+        "field": "medium_material",
+        "span": "S1 §手工艺与科技 ¶25",
+        "claim": "如抛石机、投石机和弩炮",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ballista-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶26",
+        "claim": "弩炮将弹丸置于一个碗形容器内",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶27",
+        "claim": "中世纪工程师还建造了水磨作为动力来源",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "format_structure",
+        "span": "S1 §手工艺与科技 ¶27",
+        "claim": "即中世纪水磨的使用被视为工业革命的一种早期形式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶27",
+        "claim": "卢卡斯指出这些水磨的数量不仅比此前宣称的少",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶27",
+        "claim": "中世纪把水磨应用到日用消费品生产中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶28",
+        "claim": "通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "format_structure",
+        "span": "S1 §手工艺与科技 ¶32",
+        "claim": "中世纪最重要的一项发明是眼镜",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "date",
+        "span": "S1 §手工艺与科技 ¶32",
+        "claim": "眼镜在意大利比萨已十分常见",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶32",
+        "claim": "第一张人们佩戴眼镜的图像出现于1352年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "significance",
+        "span": "S1 §手工艺与科技 ¶33",
+        "claim": "眼镜是新型消费品的一种",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mechanical-clock-undated",
+        "field": "date",
+        "span": "S1 §手工艺与科技 ¶5",
+        "claim": "他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guild",
+        "field": "products_services",
+        "span": "S1 §手工艺与科技 ¶12",
+        "claim": "但是这些设计者可能同手工业行会尚无联系",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guild",
+        "field": "functions",
+        "span": "S1 §手工艺与科技 ¶12",
+        "claim": "行会的兴起表明人们对手工产品的态度有所改观",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guild",
+        "field": "organizational_scope",
+        "span": "S1 §手工艺与科技 ¶13",
+        "claim": "城镇内手工业行会成为工业生产的中心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guild",
+        "field": "organizational_scope",
+        "span": "S1 §手工艺与科技 ¶13",
+        "claim": "包括手工业行会在内的各种行会都制订了相应行业活动的具体规则",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guild",
+        "field": "organizational_scope",
+        "span": "S1 §手工艺与科技 ¶13",
+        "claim": "也可以认为行会是导致中世纪经济停滞不前的原因",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "journeyman",
+        "field": "membership_rule",
+        "span": "S1 §手工艺与科技 ¶14",
+        "claim": "他们依附于雇佣工并受其合法监护",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "journeyman",
+        "field": "composition_scale",
+        "span": "S1 §手工艺与科技 ¶14",
+        "claim": "当学徒完全掌握工作技能就能成为雇佣工",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "journeyman",
+        "field": "period_active",
+        "span": "S1 §手工艺与科技 ¶17",
+        "claim": "这些大师工匠把绝大部分工作留给雇佣工完成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "apprentice",
+        "field": "membership_rule",
+        "span": "S1 §手工艺与科技 ¶14",
+        "claim": "然后是10到12岁的学徒",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "apprentice",
+        "field": "composition_scale",
+        "span": "S1 §手工艺与科技 ¶14",
+        "claim": "当学徒完全掌握工作技能就能成为雇佣工",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "apprentice",
+        "field": "composition_scale",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶4",
+        "claim": "学徒书写员会被传授关于墨和颜料的神秘配比",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "apprentice",
+        "field": "composition_scale",
+        "span": "S1 §伊斯兰手工艺品 ¶2",
+        "claim": "学徒从拜金属工匠大师为师即开始自己的职业生涯",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "master-craftsman",
+        "field": "membership_rule",
+        "span": "S1 §手工艺与科技 ¶14",
+        "claim": "行会大师在这些机构中起着举足轻重的作用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chest-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶22",
+        "claim": "家具如床头柜、橱柜、餐桌和床等均由木头制成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chest-undated",
+        "field": "function_use",
+        "span": "S1 §手工艺与科技 ¶22",
+        "claim": "床头柜是可移动家具的经典之作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chest-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶23",
+        "claim": "普通的床头柜有雕刻而成的柜脚和平坦的盖",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chest-undated",
+        "field": "medium_material",
+        "span": "S1 §手工艺与科技 ¶23",
+        "claim": "大部分床头柜由橡木制成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chest-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶23",
+        "claim": "床头柜通常带锁，这由行会里的金属匠制作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶22",
+        "claim": "家具如床头柜、橱柜、餐桌和床等均由木头制成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "design_analysis",
+        "span": "S1 §手工艺与科技 ¶22",
+        "claim": "与之形成对比的是内嵌式的橱柜、坐具及桌子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "medium_material",
+        "span": "S1 §手工艺与科技 ¶23",
+        "claim": "另一种实用物件是可移动的橱柜或衣橱",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "function_use",
+        "span": "S1 §手工艺与科技 ¶24",
+        "claim": "床头柜和橱柜是为数不多的几种不用于彰显社会地位的家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kufic-undated",
+        "field": "design_analysis",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6",
+        "claim": "最初的字体被称为库法体（Kufic",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kufic-undated",
+        "field": "date",
+        "span": "S1 §伊斯兰手工艺品 ¶1",
+        "claim": "其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "historical_context",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6",
+        "claim": "阿拉伯书法拥有悠久的历史",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "outputs",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+        "claim": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "process_steps",
+        "span": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7",
+        "claim": "在创建阿拉伯书法现代风格的过程中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "historical_context",
+        "span": "S1 §伊斯兰手工艺品 ¶6",
+        "claim": "但仅采用阿拉伯书法进行装饰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lustreware-undated",
+        "field": "date",
+        "span": "S1 §伊斯兰手工艺品 ¶4",
+        "claim": "表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”，它在9世纪后十分流行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lustreware-undated",
+        "field": "medium_material",
+        "span": "S1 §伊斯兰手工艺品 ¶5",
+        "claim": "他们继续生产光瓷",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stanniferous-glaze",
+        "field": "properties",
+        "span": "S1 §伊斯兰手工艺品 ¶5",
+        "claim": "并引入一种被称为“彩釉”的新型釉料",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stanniferous-glaze",
+        "field": "composition",
+        "span": "S1 §伊斯兰手工艺品 ¶5",
+        "claim": "彩釉由一种覆盖碱釉的硬白膏体制成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "albarello-undated",
+        "field": "medium_material",
+        "span": "S1 §伊斯兰手工艺品 ¶6",
+        "claim": "译者注：阿尔巴雷洛罐）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "albarello-undated",
+        "field": "design_analysis",
+        "span": "S1 §伊斯兰手工艺品 ¶6",
+        "claim": "西班牙摩尔陶器商把阿尔巴雷洛罐带到了意大利",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "water-clock-undated",
+        "field": "format_structure",
+        "span": "S1 §伊斯兰的工程建造 ¶8",
+        "claim": "主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "water-clock-undated",
+        "field": "function_use",
+        "span": "S1 §伊斯兰的工程建造 ¶8",
+        "claim": "水钟是最实用的装置之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mechanical-eagle-undated",
+        "field": "medium_material",
+        "span": "S1 §艺术集大成之作——大教堂 ¶5",
+        "claim": "例如诵读福音书时头部会转向执事的机械鹰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "perpetual-motion-machine-undated",
+        "field": "design_analysis",
+        "span": "S1 §艺术集大成之作——大教堂 ¶5",
+        "claim": "还设想出解放人力的永动机（图4.04）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "perpetual-motion-machine-undated",
+        "field": "design_analysis",
+        "span": "S1 §艺术集大成之作——大教堂 ¶6",
+        "claim": "从 图 4.04：维拉尔·德·奥内库尔永动机",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "vikings",
+        "field": "period_active",
+        "claim": "维京人就处于入侵者之列",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vikings",
+        "field": "membership_rule",
+        "claim": "维京人寻求的是征服而非贸易",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §手工艺与科技 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "scriptoria",
+        "field": "functions",
+        "claim": "所有这些作品均来自被称为缮写室的特殊工坊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "scriptoria",
+        "field": "organizational_scope",
+        "claim": "大部分书籍在修道院的写作室或缮写室中制作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "scriptoria",
+        "field": "organizational_scope",
+        "claim": "修道院的缮写室开始雇佣大批非专业工匠",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bellifortis",
+        "field": "publication_year",
+        "claim": "值得一提的是康拉德·凯泽的《战争防御工事》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bellifortis",
+        "field": "contents",
+        "claim": "1540年设计的一套系统补充完善了《战争防御工事》中提出的标准化概念",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "adam-lucas-2",
+        "field": "occupation",
+        "claim": "亚当·卢卡斯等学者曾质疑一些科技史学家提出的观点",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶27 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "adam-lucas-2",
+        "field": "contribution_scope",
+        "claim": "历史学家亚当·卢卡斯曾写道",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰的工程建造 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jean-gimpel",
+        "field": "occupation",
+        "claim": "吉姆·佩尔曾明确指出",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶29 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jean-gimpel",
+        "field": "contribution_scope",
+        "claim": "事实上中世纪拥有自己的工业革命",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶33 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cathedral-crusade",
+        "field": "occupation",
+        "claim": "有时亦称为“教堂的十字军东征”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §艺术集大成之作——大教堂 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cathedral-crusade",
+        "field": "contribution_scope",
+        "claim": "11世纪十字军东征时期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰的工程建造 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "villard-de-honnecourt",
+        "field": "birth_death",
+        "claim": "艺术家维拉尔·德·奥内库尔（Villard de Honnecourt",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶31 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "villard-de-honnecourt",
+        "field": "occupation",
+        "claim": "一个例子是13世纪艺术家维拉尔·德·奥内库尔的绘画集",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §艺术集大成之作——大教堂 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch04-ku-1ae1169a",
+        "field": "bibliographic_boundary",
+        "claim": "令人印象最为深刻的一本图书是《凯尔经》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch04-ku-1ae1169a",
+        "field": "contents",
+        "claim": "在《凯尔经》《杜若经》和《林迪斯法恩福音书》等其他凯尔特福音书中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch04-ku-2122c973",
+        "field": "publication_year",
+        "claim": "1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》这一杰作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch04-ku-2122c973",
+        "field": "bibliographic_boundary",
+        "claim": "如《贝里公爵的豪华时祷书》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch04-ku-dcc1eb54",
+        "field": "bibliographic_boundary",
+        "claim": "装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch04-ku-dcc1eb54",
+        "field": "contents",
+        "claim": "也像古腾堡版本的《圣经》一样成为首批印制书的模板",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "miniscule",
+        "field": "functions",
+        "claim": "现今小写字母的鼻祖便是卡洛林王朝的小草书体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "miniscule",
+        "field": "historical_role",
+        "claim": "卡洛林王朝的小草书体一度成为欧洲的书写规范",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "charlemagne",
+        "field": "occupation",
+        "claim": "这一字体是在法兰克国王查理曼大帝的支持下创造的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "charlemagne",
+        "field": "contribution_scope",
+        "claim": "查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "charlemagne",
+        "field": "contribution_scope",
+        "claim": "查理曼大帝推动了一种易读新型字体的发展",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "charlemagne",
+        "field": "contribution_scope",
+        "claim": "但和查理曼大帝改革之前的情况一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muhammad",
+        "field": "functions",
+        "claim": "世界主要宗教之一的伊斯兰教创始人是先知穆罕默德",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muhammad",
+        "field": "historical_role",
+        "claim": "穆罕默德启示录以阿拉伯语记载",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muhammad",
+        "field": "organizational_scope",
+        "claim": "它的起源同穆罕默德获得《古兰经》联系在一起",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muhammad",
+        "field": "organizational_scope",
+        "claim": "9世纪的巴努·穆萨兄弟——贾法尔·穆罕默德·伊本·穆萨伊本·夏奇拉、艾哈迈德·伊本·穆萨伊本·夏奇拉和奥哈桑·伊本·穆萨伊本·夏奇拉（al-Hasan ibn Musa ibn",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰的工程建造 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "koran",
+        "field": "publication_year",
+        "claim": "他于610年昭示了宗教经典《古兰经》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "koran",
+        "field": "bibliographic_boundary",
+        "claim": "它的起源同穆罕默德获得《古兰经》联系在一起",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "koran",
+        "field": "contents",
+        "claim": "抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "koran",
+        "field": "contents",
+        "claim": "它也是最早被用于书写《古兰经》书稿的字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "koran",
+        "field": "contents",
+        "claim": "前者通常被用于抄写《古兰经》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "occupation",
+        "claim": "但这一书法规则在10世纪至11世纪早期受到来自伊本·巴瓦卜的挑战（10世纪—1022年）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "contribution_scope",
+        "claim": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "contribution_scope",
+        "claim": "他在遵循伊本·穆格莱的几何原理和伊本·巴瓦卜的优雅美学的基础上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ibn-al-bawwab",
+        "field": "contribution_scope",
+        "claim": "这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "limbourg",
+        "field": "functions",
+        "claim": "贝里公爵招募了来自荷兰林堡家的三兄弟在其书写室工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "limbourg",
+        "field": "organizational_scope",
+        "claim": "类似林堡兄弟绘制的更为逼真的袖珍画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seljuk",
+        "field": "functions",
+        "claim": "从11世纪到13世纪的塞尔柱统治时期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seljuk",
+        "field": "historical_role",
+        "claim": "包括塞尔柱帝国（1040—1157年）的阿拔斯王朝同中国进行了大量贸易",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seljuk",
+        "field": "organizational_scope",
+        "claim": "由于塞尔柱王朝的统治区域包含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚以及小亚细亚穆斯林地区",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seljuk",
+        "field": "organizational_scope",
+        "claim": "受塞尔柱王朝民众青睐",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seljuk",
+        "field": "organizational_scope",
+        "claim": "塞尔柱王朝之后的一段时间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch04-ku-e2a5ac7d",
+        "field": "functions",
+        "claim": "泥金手抄本的抄写员需要统一字母样式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §泥金手抄本 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "heavy-wheel-plough-undated",
+        "field": "design_analysis",
+        "claim": "农民充分利用了新型农具，特别是重轮犁",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "horseshoe-undated",
+        "field": "date",
+        "claim": "另一项改善马匹作为役畜效率的发明便是马蹄铁",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "horseshoe-undated",
+        "field": "medium_material",
+        "claim": "马蹄铁是指钉于马蹄上的承重铁片",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stirrup-undated",
+        "field": "design_analysis",
+        "claim": "马镫和马具可能也是从中国传入欧洲的",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §手工艺与科技 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "stirrup-undated",
+        "field": "design_analysis",
+        "claim": "中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §手工艺与科技 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "stirrup-undated",
+        "field": "function_use",
+        "claim": "马镫是悬挂在马鞍两侧的轻型框架或吊环",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chain-mail-undated",
+        "field": "medium_material",
+        "claim": "中世纪士兵最初受锁子甲的保护",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chain-mail-undated",
+        "field": "design_analysis",
+        "claim": "锁子甲的发明归功于巴比伦人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chain-mail-undated",
+        "field": "date",
+        "claim": "锁子甲被胸部、腿部的板甲及头盔所取代",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "date",
+        "claim": "用于摆放食物的桌子也具有相 图 4.03：抛石机",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶24 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "medium_material",
+        "claim": "如抛石机、投石机和弩炮",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "design_analysis",
+        "claim": "抛石机可能是最为出名的了",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §手工艺与科技 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "design_analysis",
+        "claim": "抛石机的概念最早可追溯至中国周朝时期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "trebuchet-undated",
+        "field": "design_analysis",
+        "claim": "法国早在公元500年就开始使用抛石机",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sling-undated",
+        "field": "medium_material",
+        "claim": "如抛石机、投石机和弩炮",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sling-undated",
+        "field": "design_analysis",
+        "claim": "重型投石机是抛石机的一个变种",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sling-undated",
+        "field": "design_analysis",
+        "claim": "与投石机不同，弩炮将弹丸置于一个碗形容器内，可以一次投掷许多小弹丸，而不是单一的大型物体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ballista-undated",
+        "field": "medium_material",
+        "claim": "如抛石机、投石机和弩炮",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ballista-undated",
+        "field": "design_analysis",
+        "claim": "弩炮将弹丸置于一个碗形容器内",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "claim": "中世纪工程师还建造了水磨作为动力来源",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶27 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "format_structure",
+        "claim": "即中世纪水磨的使用被视为工业革命的一种早期形式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶27 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "claim": "卢卡斯指出这些水磨的数量不仅比此前宣称的少",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶27 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "claim": "中世纪把水磨应用到日用消费品生产中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶27 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "water-mill-undated",
+        "field": "design_analysis",
+        "claim": "通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶28 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "format_structure",
+        "claim": "中世纪最重要的一项发明是眼镜",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶32 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "date",
+        "claim": "眼镜在意大利比萨已十分常见",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶32 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "design_analysis",
+        "claim": "第一张人们佩戴眼镜的图像出现于1352年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶32 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "spectacles-undated",
+        "field": "significance",
+        "claim": "眼镜是新型消费品的一种",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶33 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mechanical-clock-undated",
+        "field": "date",
+        "claim": "他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guild",
+        "field": "products_services",
+        "claim": "但是这些设计者可能同手工业行会尚无联系",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §手工艺与科技 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "guild",
+        "field": "functions",
+        "claim": "行会的兴起表明人们对手工产品的态度有所改观",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guild",
+        "field": "organizational_scope",
+        "claim": "城镇内手工业行会成为工业生产的中心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guild",
+        "field": "organizational_scope",
+        "claim": "包括手工业行会在内的各种行会都制订了相应行业活动的具体规则",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guild",
+        "field": "organizational_scope",
+        "claim": "也可以认为行会是导致中世纪经济停滞不前的原因",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §手工艺与科技 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "journeyman",
+        "field": "membership_rule",
+        "claim": "他们依附于雇佣工并受其合法监护",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "journeyman",
+        "field": "composition_scale",
+        "claim": "当学徒完全掌握工作技能就能成为雇佣工",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "journeyman",
+        "field": "period_active",
+        "claim": "这些大师工匠把绝大部分工作留给雇佣工完成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "apprentice",
+        "field": "membership_rule",
+        "claim": "然后是10到12岁的学徒",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "apprentice",
+        "field": "composition_scale",
+        "claim": "当学徒完全掌握工作技能就能成为雇佣工",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "apprentice",
+        "field": "composition_scale",
+        "claim": "学徒书写员会被传授关于墨和颜料的神秘配比",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "apprentice",
+        "field": "composition_scale",
+        "claim": "学徒从拜金属工匠大师为师即开始自己的职业生涯",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "master-craftsman",
+        "field": "membership_rule",
+        "claim": "行会大师在这些机构中起着举足轻重的作用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chest-undated",
+        "field": "design_analysis",
+        "claim": "家具如床头柜、橱柜、餐桌和床等均由木头制成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chest-undated",
+        "field": "function_use",
+        "claim": "床头柜是可移动家具的经典之作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chest-undated",
+        "field": "design_analysis",
+        "claim": "普通的床头柜有雕刻而成的柜脚和平坦的盖",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chest-undated",
+        "field": "medium_material",
+        "claim": "大部分床头柜由橡木制成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chest-undated",
+        "field": "design_analysis",
+        "claim": "床头柜通常带锁，这由行会里的金属匠制作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "design_analysis",
+        "claim": "家具如床头柜、橱柜、餐桌和床等均由木头制成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "design_analysis",
+        "claim": "与之形成对比的是内嵌式的橱柜、坐具及桌子",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "partial",
+            "reason": "S1 §手工艺与科技 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "medium_material",
+        "claim": "另一种实用物件是可移动的橱柜或衣橱",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cupboard-undated",
+        "field": "function_use",
+        "claim": "床头柜和橱柜是为数不多的几种不用于彰显社会地位的家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与科技 ¶24 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kufic-undated",
+        "field": "design_analysis",
+        "claim": "最初的字体被称为库法体（Kufic",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kufic-undated",
+        "field": "date",
+        "claim": "其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "historical_context",
+        "claim": "阿拉伯书法拥有悠久的历史",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "outputs",
+        "claim": "伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "process_steps",
+        "claim": "在创建阿拉伯书法现代风格的过程中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰书写艺术、手工艺品和发明 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabic-calligraphy",
+        "field": "historical_context",
+        "claim": "但仅采用阿拉伯书法进行装饰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lustreware-undated",
+        "field": "date",
+        "claim": "表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”，它在9世纪后十分流行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lustreware-undated",
+        "field": "medium_material",
+        "claim": "他们继续生产光瓷",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stanniferous-glaze",
+        "field": "properties",
+        "claim": "并引入一种被称为“彩釉”的新型釉料",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stanniferous-glaze",
+        "field": "composition",
+        "claim": "彩釉由一种覆盖碱釉的硬白膏体制成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "albarello-undated",
+        "field": "medium_material",
+        "claim": "译者注：阿尔巴雷洛罐）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "albarello-undated",
+        "field": "design_analysis",
+        "claim": "西班牙摩尔陶器商把阿尔巴雷洛罐带到了意大利",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰手工艺品 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "water-clock-undated",
+        "field": "format_structure",
+        "claim": "主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰的工程建造 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "water-clock-undated",
+        "field": "function_use",
+        "claim": "水钟是最实用的装置之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §伊斯兰的工程建造 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mechanical-eagle-undated",
+        "field": "medium_material",
+        "claim": "例如诵读福音书时头部会转向执事的机械鹰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §艺术集大成之作——大教堂 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "perpetual-motion-machine-undated",
+        "field": "design_analysis",
+        "claim": "还设想出解放人力的永动机（图4.04）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §艺术集大成之作——大教堂 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "perpetual-motion-machine-undated",
+        "field": "design_analysis",
+        "claim": "从 图 4.04：维拉尔·德·奥内库尔永动机",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch04",
+            "verdict": "supported",
+            "reason": "S1 §艺术集大成之作——大教堂 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

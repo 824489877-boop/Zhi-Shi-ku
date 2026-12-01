@@ -1,0 +1,4239 @@
+{
+  "chapter": 14,
+  "title": "第14章 加拿大、澳大利亚和新西兰",
+  "source": "step3/source/chapter-14.md",
+  "sha256": "e4c01a0b4455bb2f875d3f0cd501169aec3fdfef0457c52e7eff6b2cbd0e879c",
+  "cards": [
+    {
+      "slug": "canadian-national-railways",
+      "path": "step3/build/units/persons/canadian-national-railways.md",
+      "ku_id": "units/persons/canadian-national-railways",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "铁路公司（Canadian National Railways）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-63708c7c",
+      "path": "step3/build/units/publications/ch14-ku-63708c7c.md",
+      "ku_id": "units/publications/ch14-ku-63708c7c",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "加拿大（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "grip-ltd",
+      "path": "step3/build/units/persons/grip-ltd.md",
+      "ku_id": "units/persons/grip-ltd",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "限公司（Grip Ltd）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cpr",
+      "path": "step3/build/units/institutions/cpr.md",
+      "ku_id": "units/institutions/cpr",
+      "type": "institution",
+      "doc_id": "ch14",
+      "title": "加拿大太平洋铁路公司（CPR）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-ed4e8468",
+      "path": "step3/build/units/publications/ch14-ku-ed4e8468.md",
+      "ku_id": "units/publications/ch14-ku-ed4e8468",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "工艺美术（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "australian",
+      "path": "step3/build/units/publications/australian.md",
+      "ku_id": "units/publications/australian",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "澳大利亚人（Australian）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch14-ku-2d919522",
+      "path": "step3/build/units/publications/ch14-ku-2d919522.md",
+      "ku_id": "units/publications/ch14-ku-2d919522",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "评论（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "oceania",
+      "path": "step3/build/units/places/oceania.md",
+      "ku_id": "units/places/oceania",
+      "type": "place",
+      "doc_id": "ch14",
+      "title": "澳洲（Oceania）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "great-western-railway",
+      "path": "step3/build/units/persons/great-western-railway.md",
+      "ku_id": "units/persons/great-western-railway",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "大西部铁路公司（Great Western Railway）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-8a14e821",
+      "path": "step3/build/units/publications/ch14-ku-8a14e821.md",
+      "ku_id": "units/publications/ch14-ku-8a14e821",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "加拿大新闻画报（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "grip",
+      "path": "step3/build/units/publications/grip.md",
+      "ku_id": "units/publications/grip",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "格里普（Grip）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "studio-2",
+      "path": "step3/build/units/publications/studio-2.md",
+      "ku_id": "units/publications/studio-2",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "工作室（Studio）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch14-ku-b4da6876",
+      "path": "step3/build/units/publications/ch14-ku-b4da6876.md",
+      "ku_id": "units/publications/ch14-ku-b4da6876",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "潘趣（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "john-a-macdonald",
+      "path": "step3/build/units/persons/john-a-macdonald.md",
+      "ku_id": "units/persons/john-a-macdonald",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "麦克唐纳（John A. MacDonald）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "laurier",
+      "path": "step3/build/units/institutions/laurier.md",
+      "ku_id": "units/institutions/laurier",
+      "type": "institution",
+      "doc_id": "ch14",
+      "title": "雷尔（Laurier）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-d43ed360",
+      "path": "step3/build/units/publications/ch14-ku-d43ed360.md",
+      "ku_id": "units/publications/ch14-ku-d43ed360",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "伦敦新闻画报（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "duncan-fraser",
+      "path": "step3/build/units/persons/duncan-fraser.md",
+      "ku_id": "units/persons/duncan-fraser",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "弗雷泽公司（Duncan& Fraser）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "daniel-white",
+      "path": "step3/build/units/persons/daniel-white.md",
+      "ku_id": "units/persons/daniel-white",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "丹尼尔·怀特（Daniel White）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-38658197",
+      "path": "step3/build/units/publications/ch14-ku-38658197.md",
+      "ku_id": "units/publications/ch14-ku-38658197",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "克拉里恩（第14章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "j-r-clarke",
+      "path": "step3/build/units/institutions/j-r-clarke.md",
+      "ku_id": "units/institutions/j-r-clarke",
+      "type": "institution",
+      "doc_id": "ch14",
+      "title": "克拉克（J.R.Clarke）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-ff9d48e3",
+      "path": "step3/build/units/publications/ch14-ku-ff9d48e3.md",
+      "ku_id": "units/publications/ch14-ku-ff9d48e3",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "排字工（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "cobourg-car-works",
+      "path": "step3/build/units/persons/cobourg-car-works.md",
+      "ku_id": "units/persons/cobourg-car-works",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "科堡车辆厂（Cobourg Car Works）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "paterson-wisner",
+      "path": "step3/build/units/institutions/paterson-wisner.md",
+      "ku_id": "units/institutions/paterson-wisner",
+      "type": "institution",
+      "doc_id": "ch14",
+      "title": "帕特森-威斯纳公司（Paterson-Wisner）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-3fea1ff1",
+      "path": "step3/build/units/publications/ch14-ku-3fea1ff1.md",
+      "ku_id": "units/publications/ch14-ku-3fea1ff1",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "赞美诗（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "frederick-brigden",
+      "path": "step3/build/units/persons/frederick-brigden.md",
+      "ku_id": "units/persons/frederick-brigden",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "弗雷德里克·布里格登（Frederick Brigden）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "toronto-lithographing-company",
+      "path": "step3/build/units/institutions/toronto-lithographing-company.md",
+      "ku_id": "units/institutions/toronto-lithographing-company",
+      "type": "institution",
+      "doc_id": "ch14",
+      "title": "多伦多平版印刷公司（Toronto Lithographing Company）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "will-bradley-6",
+      "path": "step3/build/units/persons/will-bradley-6.md",
+      "ku_id": "units/persons/will-bradley-6",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "威尔·布拉德利（Will Bradley）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "phoenix-foundry",
+      "path": "step3/build/units/persons/phoenix-foundry.md",
+      "ku_id": "units/persons/phoenix-foundry",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "凤凰铸铁厂（Phoenix Foundry）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "australian-art",
+      "path": "step3/build/units/publications/australian-art.md",
+      "ku_id": "units/publications/australian-art",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "澳大利亚艺术（Australian Art）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch14-ku-b5e08af6",
+      "path": "step3/build/units/publications/ch14-ku-b5e08af6.md",
+      "ku_id": "units/publications/ch14-ku-b5e08af6",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "澳大利亚杂志（第14章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "lucien-henry",
+      "path": "step3/build/units/persons/lucien-henry.md",
+      "ku_id": "units/persons/lucien-henry",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "吕西安·亨利（Lucien Henry）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-5c2cdcb7",
+      "path": "step3/build/units/publications/ch14-ku-5c2cdcb7.md",
+      "ku_id": "units/publications/ch14-ku-5c2cdcb7",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "怀唐伊条约（第14章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "tonson-garlick-company",
+      "path": "step3/build/units/persons/tonson-garlick-company.md",
+      "ku_id": "units/persons/tonson-garlick-company",
+      "type": "person",
+      "doc_id": "ch14",
+      "title": "汤森·加利克公司（Tonson Garlick Company）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch14-ku-9173064a",
+      "path": "step3/build/units/publications/ch14-ku-9173064a.md",
+      "ku_id": "units/publications/ch14-ku-9173064a",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "新西兰先驱报（第14章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch14-ku-895a8c44",
+      "path": "step3/build/units/publications/ch14-ku-895a8c44.md",
+      "ku_id": "units/publications/ch14-ku-895a8c44",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "南十字星报（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch14-ku-267f26eb",
+      "path": "step3/build/units/publications/ch14-ku-267f26eb.md",
+      "ku_id": "units/publications/ch14-ku-267f26eb",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "南十字星日报（第14章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch14-ku-de727422",
+      "path": "step3/build/units/publications/ch14-ku-de727422.md",
+      "ku_id": "units/publications/ch14-ku-de727422",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "新西兰图景（第14章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch14-ku-7c8e2ba3",
+      "path": "step3/build/units/publications/ch14-ku-7c8e2ba3.md",
+      "ku_id": "units/publications/ch14-ku-7c8e2ba3",
+      "type": "publication",
+      "doc_id": "ch14",
+      "title": "文学评论（第14章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "card": "canadian-national-railways",
+      "field": "occupation",
+      "span": "S1 §·加拿大 ¶8",
+      "quote": "为减少债务，加拿大太平洋铁路公司（Canadian Pacific Railway，简称CPR），开始考察其他赚取收入的方法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "canadian-national-railways",
+      "field": "contribution_scope",
+      "span": "S1 §·加拿大 ¶8",
+      "quote": "1883年，该铁路公司决定建造三艘客货两用船，并将项目交给苏格兰造船厂，它们比加拿大船厂在使用新的钢架结构技术方面条件更加成熟。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "canadian-national-railways",
+      "field": "contribution_scope",
+      "span": "S1 §·加拿大 ¶8",
+      "quote": "加拿大太平洋铁路公司建立了加拿大太平洋线，它始于五大湖区，但在数年之后，便可以驾船从加拿大驶往欧洲和亚洲了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "canadian-national-railways",
+      "field": "contribution_scope",
+      "span": "S1 §·加拿大 ¶8",
+      "quote": "一些路线有限、小的铁路公司开始与加拿大太平洋铁路公司竞争，到了1918年， 其中一些并入政府下属的加拿大国家铁路公司（Canadian National Railways），形成了第二条横贯大陆的铁路，与加拿大太平洋铁路公司形成竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "canadian-national-railways",
+      "field": "birth_death",
+      "span": "S1 §·加拿大 ¶9",
+      "quote": "J.J.布朗（J.J.Brown）宣称，第一台加拿大火车机车于1853年建造于杰姆斯·古德（James Goode，生卒年不详）的多伦多铸铁厂，而大西部铁路公司（Great Western Railway）在安大略省的汉密尔顿建起了一家主力火车机车和旅客车厢工厂，该厂机器车间在1854年生产出第一台大火车机车。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "great-western-railway",
+      "field": "birth_death",
+      "span": "S1 §·加拿大 ¶9",
+      "quote": "J.J.布朗（J.J.Brown）宣称，第一台加拿大火车机车于1853年建造于杰姆斯·古德（James Goode，生卒年不详）的多伦多铸铁厂，而大西部铁路公司（Great Western Railway）在安大略省的汉密尔顿建起了一家主力火车机车和旅客车厢工厂，该厂机器车间在1854年生产出第一台大火车机车。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "great-western-railway",
+      "field": "contribution_scope",
+      "span": "S1 §·加拿大 ¶9",
+      "quote": "大西部铁路公司也是机车刹车系统的早期产地，该系统由当时车间主管W.A.罗宾逊（W.A.Robinson，生卒年不详）设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "great-western-railway",
+      "field": "occupation",
+      "span": "S1 §·加拿大 ¶9",
+      "quote": "在19世纪60年代，大西部铁路公司生产卧铺车厢，尽管我们不清楚芝加哥的铂尔曼公司是否先于这个加拿大车间引入了这种车厢。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "great-western-railway",
+      "field": "contribution_scope",
+      "span": "S1 §·加拿大 ¶9",
+      "quote": "尽管大西部铁路公司并不是公认的火车机车或旅客车厢设计的先行者，但毫无疑问，这家公司成功拓展了加拿大铁路车辆的新观念。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cobourg-car-works",
+      "field": "occupation",
+      "span": "S1 §·加拿大 ¶10",
+      "quote": "到了1873年，克罗森的新企业——科堡车辆厂（Cobourg Car Works），已日渐成为加拿大最大型的木质客运 和货运车厢的生产商了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cobourg-car-works",
+      "field": "contribution_scope",
+      "span": "S1 §·加拿大 ¶10",
+      "quote": "1879年，在加拿大政府通过蒂利关税法案并由此限制进口之后，科堡车辆厂兴旺起来，因为它提供的产品可与美国竞争者的产品媲美，而价格却比他们的低。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "john-a-macdonald",
+      "field": "occupation",
+      "span": "S1 §·加拿大 ¶13",
+      "quote": "为促进加拿大的工业化，约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”，以发展加拿大的工业生产替代进口。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "john-a-macdonald",
+      "field": "birth_death",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶6",
+      "quote": "其他为公司工作的艺术家包括威廉·本戈（William Bengough, 1863—1932年）；J.D.凯利（J.D.Kelly, 1863—1932年），他以其加拿大历史场景的版画著称；C.W.杰弗里斯（C.W.Jefferys, 1869—1951年），他在1904年与人共创图形艺术俱乐部；J.E.H.麦 克唐纳（J. E. H. McDonald, 1873—1932 年），他成为风景画“七人集团”的成员以及优秀的平面设计师。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "john-a-macdonald",
+      "field": "contribution_scope",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+      "quote": "《格里普》在1873年至1894年之间出版，带有线刻插图，它刊载了本戈那辛辣的针对首相约翰·A.麦克唐纳（John A. McDonald）的讽刺画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paterson-wisner",
+      "field": "functions",
+      "span": "S1 §·加拿大 ¶18",
+      "quote": "1891年年末，在合并数月之后，梅西-哈里斯就收购了帕特森-威斯纳公司(Paterson-Wisner)。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paterson-wisner",
+      "field": "products_services",
+      "span": "S1 §·加拿大 ¶18",
+      "quote": "帕特森-威斯纳公司专事播种和耕耘机具，它使得新近扩张的梅西-哈里斯公司掌控了从播种到收获的全部农耕设备的生产。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "laurier",
+      "field": "products_services",
+      "span": "S1 §·加拿大 ¶14",
+      "quote": "在 1896 至 1911 年期间，加拿大首相，法裔加拿大人威尔弗里德·劳雷尔（Wilfrid Laurier）执政期间，经济的繁荣来自于各个方面，其中之一是小麦的生产。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "laurier",
+      "field": "functions",
+      "span": "S1 §·加拿大 ¶23",
+      "quote": "从1897年至1911年，在英国举行的一系列国会会议上，劳 雷尔（Laurier）首相不断反对加拿大自主权的减少，而他对于英帝国的贪欲的抵制也导致了“英联邦”这一概念的形成，它最终包括了澳大利亚、新西兰、南非以及加拿大。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "laurier",
+      "field": "organizational_scope",
+      "span": "S1 §·加拿大 ¶23",
+      "quote": "尽管劳雷尔成功地维护了加拿大的独立，但他还是没有能够在这个英语为主的国家为法国人划出一块令其满意的居住地，后来这在加拿大一直是个问题。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-3fea1ff1",
+      "field": "publication_year",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶1",
+      "quote": "尽管大多数印刷企业都因商而建，但其中也有些是为传播宗教教义的，如 《克里语音律的赞美诗》（Cree Syllabic Hymn Book），它由卫理公会派牧师詹姆斯·埃文斯（James Evans, 1801—1846 年）于 1841 年印刷出版。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-3fea1ff1",
+      "field": "bibliographic_boundary",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+      "quote": "早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-d43ed360",
+      "field": "publication_year",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶3",
+      "quote": "在为《伦敦新闻画报》（Illustrated London News）做了一段雕刻师后，布里格登和家人于1872年迁往加拿大，于1877年在那里建立了多伦多刻版公司。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-d43ed360",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶7",
+      "quote": "杂志的总部设在蒙特利尔，其格局追随先前的《伦敦新闻画报》（Illustrated LondonNews），但它是第一个带有 印刷照片的加拿大出版物。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-d43ed360",
+      "field": "contents",
+      "span": "S1 §报纸和期刊 ¶5",
+      "quote": "尽管《伦敦新闻画报》先于澳大利亚的图画刊物，后者的编辑们坚信他们有不同的追求——表现澳大利亚生活的方方面面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-63708c7c",
+      "field": "publication_year",
+      "span": "S1 §·加拿大 ¶1",
+      "quote": "17世纪70年代，英国在东北部领地建立了第一批定居点，后被称为加拿大。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-63708c7c",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·加拿大 ¶2",
+      "quote": "因纽特人自古生活在加拿大的北极和亚北极地区，以狩猎和捕鱼为生。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-63708c7c",
+      "field": "contents",
+      "span": "S1 §·加拿大 ¶5",
+      "quote": "1867年，联邦得以确立，它将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来，构成了加拿大自治领地。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-63708c7c",
+      "field": "contents",
+      "span": "S1 §·加拿大 ¶6",
+      "quote": "加拿大造船业的黄金时代出现在1849年至1895年之间，在这一时期，人们已经造出装备完整的木船。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-63708c7c",
+      "field": "contents",
+      "span": "S1 §·加拿大 ¶6",
+      "quote": "1878年，加拿大商业船队有7,196艘船只，这使得加拿大成为世界第四大船舶拥有国。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "frederick-brigden",
+      "field": "birth_death",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶3",
+      "quote": "另外一位英国木刻家是弗雷德里克·布里格登（Frederick Brigden Sr., 1841—1917年），他曾在伦敦师从比尤伊克的弟子W.J.林登（Bewick's disciple W.J. Linton），学到了白线雕技术。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "frederick-brigden",
+      "field": "occupation",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶5",
+      "quote": "随着多伦多刻版公司的拓展，弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "toronto-lithographing-company",
+      "field": "historical_role",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶6",
+      "quote": "最大的使用这种技术的公司是多伦多平版印刷公司（Toronto Lithographing Company），它到了19世纪90年代已成为北美最先进的平版印刷企业之一。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "toronto-lithographing-company",
+      "field": "products_services",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶11",
+      "quote": "多伦多平版印刷公司出版版画和杂志封面，除此之外，它也是一个重要的广告海报生产商。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-8a14e821",
+      "field": "publication_year",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶7",
+      "quote": "乔治·爱德华·德巴拉茨（Georges-Édouard Desbarats, 1838—1893年）与刻版师威廉·莱戈（William Leggo, 1830—1915年）合作，于1869年将网版插图引入他的杂志《加拿大新闻画报》（Canadian Illustrated News）（图14.06）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-8a14e821",
+      "field": "contents",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶7",
+      "quote": "在1871年，德巴拉茨开始出版《加拿大新闻画报》的法国版本《民意》（L'Opinion Publique）杂志。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-8a14e821",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶8",
+      "quote": "《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-8a14e821",
+      "field": "contents",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+      "quote": "有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是一种宽幅周报的《星期六夜报》（Saturday Night）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip-ltd",
+      "field": "occupation",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+      "quote": "到了90年代中期，《格里普》孕育了格里普有限公司（Grip Ltd），这是一家照相凸版印刷所，也是商业艺术工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip-ltd",
+      "field": "contribution_scope",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+      "quote": "有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip-ltd",
+      "field": "contribution_scope",
+      "span": "S1 §产品设计 ¶8",
+      "quote": "1889年，他将企业迁往英国伯明翰，那里建立起沃尔斯利剪毛机有限公司。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip-ltd",
+      "field": "contribution_scope",
+      "span": "S1 §家具和家居用品 ¶2",
+      "quote": "在悉尼，考斯梅克有限公司（Kosmic Co.）的“自由之屋”在展示着来自“自由之家”的产品以及查尔斯·罗伯特·阿什比的手工艺行会产品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip-ltd",
+      "field": "contribution_scope",
+      "span": "S1 §家具和家居用品 ¶7",
+      "quote": "罗斯的工厂在1894年拆毁，后来其他几家玻璃厂于1915年联营成立了澳大利亚玻璃制造有限公司（Australian Glass Manufacturers Company Ltd）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip",
+      "field": "publication_year",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+      "quote": "另外一家同时期出现的杂志是政治讽刺周报《格里普》（Grip），由漫画家约翰·本戈（John Bengough, 1851—1923年）创立。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "grip",
+      "field": "contents",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+      "quote": "《格里普》在1873年至1894年之间出版，带有线刻插图，它刊载了本戈那辛辣的针对首相约翰·A.麦克唐纳（John A. McDonald）的讽刺画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+      "quote": "到了90年代中期，《格里普》孕育了格里普有限公司（Grip Ltd），这是一家照相凸版印刷所，也是商业艺术工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "grip",
+      "field": "contents",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+      "quote": "有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "will-bradley-6",
+      "field": "occupation",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+      "quote": "一些成员对于沃尔特·克兰（Walter Crane）的《书籍装饰插图》（The Decorative Illustration of Books）之类的书籍驾轻就熟，他们也可能受到过一些期刊的影响，如《工作室》（The Studio），还可能有威尔·布拉德利（Will Bradley）和刘易斯·里德（Louis Rhead）等人的美国杂志的封面的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "will-bradley-6",
+      "field": "contribution_scope",
+      "span": "S1 §报纸和期刊 ¶4",
+      "quote": "这幅画使人想到美国同时代的“小杂志”的封面，它们的作者是约翰·斯隆（John Sloan）、威尔·布拉德利（Will Bradley），以及德华·潘菲尔德（Edward Penfield）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "studio-2",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+      "quote": "到了90年代中期，《格里普》孕育了格里普有限公司（Grip Ltd），这是一家照相凸版印刷所，也是商业艺术工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "studio-2",
+      "field": "contents",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+      "quote": "一些成员对于沃尔特·克兰（Walter Crane）的《书籍装饰插图》（The Decorative Illustration of Books）之类的书籍驾轻就熟，他们也可能受到过一些期刊的影响，如《工作室》（The Studio），还可能有威尔·布拉德利（Will Bradley）和刘易斯·里德（Louis Rhead）等人的美国杂志的封面的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "studio-2",
+      "field": "contents",
+      "span": "S1 §商业艺术 ¶3",
+      "quote": "尽管悉尼举办了海报展，但墨尔本却成为海报艺术中心，这在一定程度上是由于绰德尔有限公司的活动，这家公司制作平版印刷广告海报，同时也是由于一些艺术家在那里定居，并创立了艺术海报工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "studio-2",
+      "field": "publication_year",
+      "span": "S1 §商业艺术 ¶5",
+      "quote": "杨于1899年在墨尔本成立的海报工作室昙花一现，它包括另外三名艺术家——哈利·韦斯顿（Harry Weston, 1874—1938年）、诺尔曼·林赛（Norman Lindsay, 1879—1969年）以及他的哥哥莱昂内尔（Lionel, 1874—1961年）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "cpr",
+      "field": "functions",
+      "span": "S1 §·加拿大 ¶8",
+      "quote": "为减少债务，加拿大太平洋铁路公司（Canadian Pacific Railway，简称CPR），开始考察其他赚取收入的方法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cpr",
+      "field": "founded",
+      "span": "S1 §·加拿大 ¶8",
+      "quote": "加拿大太平洋铁路公司建立了加拿大太平洋线，它始于五大湖区，但在数年之后，便可以驾船从加拿大驶往欧洲和亚洲了。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "cpr",
+      "field": "organizational_scope",
+      "span": "S1 §·加拿大 ¶8",
+      "quote": "一些路线有限、小的铁路公司开始与加拿大太平洋铁路公司竞争，到了1918年， 其中一些并入政府下属的加拿大国家铁路公司（Canadian National Railways），形成了第二条横贯大陆的铁路，与加拿大太平洋铁路公司形成竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cpr",
+      "field": "organizational_scope",
+      "span": "S1 §·加拿大 ¶12",
+      "quote": "火车机车扶轮雪犁的基本专利是在1869年投入使用的，但安大略的莱斯利兄弟公司要造出CPR可以拿去测试的工作模型还得要经过几个周期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cpr",
+      "field": "organizational_scope",
+      "span": "S1 §·加拿大 ¶12",
+      "quote": "一种带有翻换式锄铲和排雪板或碎冰器的改进型模型首先试用于在美国的火车机车，此后，CPR建造了一些更大的扶轮雪犁，被用于加拿大东部的火车机车，但车轮直径和部件需要延长，这样它们才能在加拿大的落基山山脉破冰除雪。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-ed4e8468",
+      "field": "publication_year",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+      "quote": "有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-ed4e8468",
+      "field": "bibliographic_boundary",
+      "span": "S1 §家具和家居用品 ¶1",
+      "quote": "如同在新西兰一样，英国美学和工艺美术运动的影响也传至澳大利亚。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-ed4e8468",
+      "field": "contents",
+      "span": "S1 §家具和家居用品 ¶2",
+      "quote": "考斯梅克公司还用当地的木材以简约的工艺美术运动风格为客户制作家具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-ed4e8468",
+      "field": "contents",
+      "span": "S1 §家具和家居用品 ¶4",
+      "quote": "在1895年，他们创建了一份名为《工艺美术》（Arts and Crafts）的期刊，它一直持续到1898年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-ed4e8468",
+      "field": "contents",
+      "span": "S1 §家具和家居用品 ¶4",
+      "quote": "该期刊以英国1893年的刊物《工艺美术论集》（Arts and Crafts Essays）为蓝本，刊登各类文章，涉及金工、家具、彩色玻璃等主题。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "duncan-fraser",
+      "field": "occupation",
+      "span": "S1 §马车和铁路 ¶1",
+      "quote": "在澳大利亚的马车制造厂中，墨尔本的丹尼尔·怀特有限公司（Daniel White & Co. Ltd）以及阿德莱德的邓肯和弗雷泽公司（Duncan& Fraser）是领先者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "duncan-fraser",
+      "field": "contribution_scope",
+      "span": "S1 §马车和铁路 ¶2",
+      "quote": "邓肯和弗雷泽公司也制造马车，但增加了有轨车辆的生产，既有马拉的，也有电驱动的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "duncan-fraser",
+      "field": "contribution_scope",
+      "span": "S1 §马车和铁路 ¶2",
+      "quote": "新世纪伊始，丹尼尔·怀特公司和邓肯和弗雷泽公司都跨入了为进口汽车底盘生产车身的行列。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "daniel-white",
+      "field": "occupation",
+      "span": "S1 §马车和铁路 ¶1",
+      "quote": "在澳大利亚的马车制造厂中，墨尔本的丹尼尔·怀特有限公司（Daniel White & Co. Ltd）以及阿德莱德的邓肯和弗雷泽公司（Duncan& Fraser）是领先者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "daniel-white",
+      "field": "contribution_scope",
+      "span": "S1 §马车和铁路 ¶1",
+      "quote": "丹尼尔·怀特(Daniel White)专门生产马车，这些车辆工艺优良，装饰精美，有四轮游览轻便马车，也有更为讲究的带篷四轮小马车和维多利",
+      "scope": "source_claim"
+    },
+    {
+      "card": "daniel-white",
+      "field": "contribution_scope",
+      "span": "S1 §马车和铁路 ¶2",
+      "quote": "新世纪伊始，丹尼尔·怀特公司和邓肯和弗雷泽公司都跨入了为进口汽车底盘生产车身的行列。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "phoenix-foundry",
+      "field": "occupation",
+      "span": "S1 §马车和铁路 ¶4",
+      "quote": "火车机车的主要生产商是凤凰铸铁厂（Phoenix Foundry），它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单，并在两年后发送了他的第一辆机车。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "phoenix-foundry",
+      "field": "contribution_scope",
+      "span": "S1 §马车和铁路 ¶4",
+      "quote": "除了铁路机车，凤凰铸铁厂还为西澳采矿工业生产大型设备。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "australian-art",
+      "field": "publication_year",
+      "span": "S1 §家具和家居用品 ¶4",
+      "quote": "19世纪后期澳大利亚艺术与设计之争的核心内容。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "australian-art",
+      "field": "contents",
+      "span": "S1 §实用美术教育 ¶2",
+      "quote": "在作于1888年的文章《澳大利亚艺术》（Australian Art）中，亨利品鉴了各种本土植物、花卉和灌木，认为它们可以在澳大利亚民族装饰艺术的创造中取代希腊罗马式范例。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "australian",
+      "field": "bibliographic_boundary",
+      "span": "S1 §引言 ¶1",
+      "quote": "有些新来的澳大利亚人甚至相信原住民是一种卑下的种族，就该自生自灭。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "australian",
+      "field": "contents",
+      "span": "S1 §引言 ¶4",
+      "quote": "他也提到来自境外的产品的激烈竞争，尤其是英国以廉价劳动力生产的产品，他还指出，澳大利亚人口稀少，因而市场也比较有限。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "australian",
+      "field": "publication_year",
+      "span": "S1 §家具和家居用品 ¶7",
+      "quote": "附近的一个竞争对手是澳大利亚玻璃制品公司（Australian Glass Company），该公司建于1878年，生产玻璃杯、玻璃水瓶、玻璃灯罩以及玻璃糖罐。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "australian",
+      "field": "contents",
+      "span": "S1 §家具和家居用品 ¶7",
+      "quote": "罗斯的工厂在1894年拆毁，后来其他几家玻璃厂于1915年联营成立了澳大利亚玻璃制造有限公司（Australian Glass Manufacturers Company Ltd）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "australian",
+      "field": "contents",
+      "span": "S1 §实用美术教育 ¶2",
+      "quote": "在作于1888年的文章《澳大利亚艺术》（Australian Art）中，亨利品鉴了各种本土植物、花卉和灌木，认为它们可以在澳大利亚民族装饰艺术的创造中取代希腊罗马式范例。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-b4da6876",
+      "field": "publication_year",
+      "span": "S1 §报纸和期刊 ¶2",
+      "quote": "首批期刊包括始发于1855年的《墨尔本潘趣》（Melbourne Punch），它几乎是《伦敦先驱报》（London Forerunner）的翻版（图14.11）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-b4da6876",
+      "field": "contents",
+      "span": "S1 §报纸和期刊 ¶2",
+      "quote": "不同版本的《潘趣》出现在澳大利亚其他城市，包括《悉",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-b4da6876",
+      "field": "bibliographic_boundary",
+      "span": "S1 §报纸和期刊 ¶3",
+      "quote": "《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-b4da6876",
+      "field": "contents",
+      "span": "S1 §报纸和期刊 ¶8",
+      "quote": "像以前的各种《潘趣》一样，《公报》也培养了一批澳大利亚出版界首屈一指的漫画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-2d919522",
+      "field": "publication_year",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶1",
+      "quote": "1764年，第一份双语报纸《魁北克公报》（Quebec Gazette/Gazette de Québec）出版，最早的法语杂志《商业与文学公报》（Gazette du Commerce et Literature）出现在1778年，而第一个英语杂志范本出版于1789年，名为《新斯科舍杂志与比较文学评论》（Nova Scotia Magazine and Comparative Review of Literature）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-2d919522",
+      "field": "bibliographic_boundary",
+      "span": "S1 §实用美术教育 ¶5",
+      "quote": "克拉克来澳之前曾在印度孟买设计学院授课，他在那里不仅是一位艺术教育家，还是一位画家、艺术评论家以及杂志插画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-2d919522",
+      "field": "contents",
+      "span": "S1 §报纸和期刊 ¶3",
+      "quote": "这些杂志包括短命的《花招》（Humbug, 1869—1870年）；《席间闲谈》（Table Talk, 1885—1939年）；《牛蚁》（The Bull-Ant）， 后更名为《蚂蚁》(The Ant, 1890—1892年);《评论的评论》(Review of Reviews), 后更名为《斯特德评论》(Stead's Review, 1892—1934年);《克拉里恩》(The Clarion, 1897—1909年)以及《漫步者》(The Rambler, 1899年)。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-2d919522",
+      "field": "contents",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+      "quote": "这又导致了哈丁另一种刊物的产生，这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版（图14.18）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-2d919522",
+      "field": "contents",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶8",
+      "quote": "作为一位国际新字体批评家，他的评论是非常有影响力的，以至于芝加哥《内陆印刷商》（Inland Printer）在铸字商们的一再要求下停止发表这些评论。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-38658197",
+      "field": "publication_year",
+      "span": "S1 §报纸和期刊 ¶3",
+      "quote": "这些杂志包括短命的《花招》（Humbug, 1869—1870年）；《席间闲谈》（Table Talk, 1885—1939年）；《牛蚁》（The Bull-Ant）， 后更名为《蚂蚁》(The Ant, 1890—1892年);《评论的评论》(Review of Reviews), 后更名为《斯特德评论》(Stead's Review, 1892—1934年);《克拉里恩》(The Clarion, 1897—1909年)以及《漫步者》(The Rambler, 1899年)。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-38658197",
+      "field": "contents",
+      "span": "S1 §报纸和期刊 ¶4",
+      "quote": "封面大多是由男画家创作的，但嫁给了威尔·戴森的画家和自由插画家鲁比·琳达·内·林赛（Ruby Lind néeLindsay, 1885—1919年）还是为包括《牛虻》（The Gadfly）和《克拉里恩》在内的好几本杂志画过封面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-38658197",
+      "field": "contents",
+      "span": "S1 §报纸和期刊 ¶4",
+      "quote": "她在1897年为《克拉里恩》画的一幅封面与工艺美术运动和新艺术运动颇有渊源，它们那种对于女性的浪漫描绘在当时的欧洲十分盛行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-b5e08af6",
+      "field": "publication_year",
+      "span": "S1 §报纸和期刊 ¶3",
+      "quote": "《澳大利亚杂志》(Australian Journal, 1865—1962年)原本包括文学、科学以及艺术, 但后来逐渐开始强调澳大利亚作家的短篇小说。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-b5e08af6",
+      "field": "contents",
+      "span": "S1 §报纸和期刊 ¶4",
+      "quote": "《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-r-clarke",
+      "field": "historical_role",
+      "span": "S1 §实用美术教育 ¶5",
+      "quote": "在昆士兰，另一位名叫约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke, 1844—1890年），是南肯辛顿毕业生，在1881年成为布里斯班技术学院的院长。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "j-r-clarke",
+      "field": "functions",
+      "span": "S1 §实用美术教育 ¶5",
+      "quote": "克拉克来澳之前曾在印度孟买设计学院授课，他在那里不仅是一位艺术教育家，还是一位画家、艺术评论家以及杂志插画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-r-clarke",
+      "field": "products_services",
+      "span": "S1 §商业艺术 ¶6",
+      "quote": "吉尔在50年代后期一度移居悉尼，当时他为出版商J.R.克拉克（J.R.Clarke）工作，此人生产书籍、地图和活页乐谱。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lucien-henry",
+      "field": "birth_death",
+      "span": "S1 §实用美术教育 ¶2",
+      "quote": "学院里一位表现突出的教师是法国流亡者吕西安·亨利（Lucien Henry, 1850—1896年），他是从附近的法国流亡地加多利来到澳大利亚的。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "lucien-henry",
+      "field": "occupation",
+      "span": "S1 §商业艺术 ¶8",
+      "quote": "当然，有一种东西暗示了这种形象，那就是被称为“澳洲”（Oceania）的女子形象，她出现在吕西安·亨利（Lucien Henry）在1888年设计的悉尼市政厅的彩色玻璃窗上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oceania",
+      "field": "spatial_scope",
+      "span": "S1 §引言 ¶1",
+      "quote": "澳大利亚的先民，即澳洲原住民和托雷斯海峡岛民，已经在这块土地上居住了几千年，他们形成了丰富的生存技巧，这些东西最初被那些开拓者们大肆忽视或毁坏，当然他们也会欣赏原住民的某些工具，例如鱼饵。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oceania",
+      "field": "period_role",
+      "span": "S1 §引言 ¶1",
+      "quote": "随着开拓的继续，澳洲原 住民不断被新兴经济排除在外。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oceania",
+      "field": "period_role",
+      "span": "S1 §引言 ¶2",
+      "quote": "那时，澳洲原住民被剥夺了许多公民权利。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oceania",
+      "field": "period_role",
+      "span": "S1 §产品设计 ¶1",
+      "quote": "在第一批英国开拓者到达之时，北美大陆的印第安人就已经居住在那里了，同样，澳大利亚原住民实则是澳洲的初创者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oceania",
+      "field": "relation_to_design",
+      "span": "S1 §家具和家居用品 ¶7",
+      "quote": "在澳洲，这家公司是第一个雇佣工业设计师的企业。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch14-ku-5c2cdcb7",
+      "field": "publication_year",
+      "span": "S1 §· 新西兰 ¶2",
+      "quote": "1840年，英国王室和一些毛利酋长签署了《怀唐伊条约》（Treaty of Waitangi），这被看作是新西兰的建国文献。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-5c2cdcb7",
+      "field": "contents",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+      "quote": "在1840年《怀唐伊条约》（Treaty of Waitangi）签订后，一些报纸开始面世了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tonson-garlick-company",
+      "field": "occupation",
+      "span": "S1 §· 新西兰 ¶13",
+      "quote": "其中有奥克兰的汤森·加利克公司（Tonson Garlick Company），建于1876年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tonson-garlick-company",
+      "field": "contribution_scope",
+      "span": "S1 §· 新西兰 ¶13",
+      "quote": "他们生产的东西和汤森·加利克公司生产的没有太大区别。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-9173064a",
+      "field": "publication_year",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+      "quote": "最早的几家包括《新西兰先驱报》（The New Zealand Herald）和《奥克兰公报》（Auckland Gazette），它们首次出版于1841年。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-9173064a",
+      "field": "contents",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+      "quote": "1876年，《南十字星日报》与《新西兰先驱报》合并。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-895a8c44",
+      "field": "bibliographic_boundary",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+      "quote": "两年之后，《南十字星报》（The Southern Cross）开始在奥克兰发行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-895a8c44",
+      "field": "publication_year",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+      "quote": "1862年，《南十字星报》成为奥克兰第一份日报，并更名为《南十字星日报》（The Daily Southern Cross），而《新西兰人报》在数年之后也成为日报。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-267f26eb",
+      "field": "publication_year",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+      "quote": "1862年，《南十字星报》成为奥克兰第一份日报，并更名为《南十字星日报》（The Daily Southern Cross），而《新西兰人报》在数年之后也成为日报。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-267f26eb",
+      "field": "contents",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+      "quote": "1876年，《南十字星日报》与《新西兰先驱报》合并。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-de727422",
+      "field": "publication_year",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶3",
+      "quote": "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal），于1890年面世，一直持续到1908年（图14.17）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-de727422",
+      "field": "bibliographic_boundary",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶3",
+      "quote": "《新西兰图景》雇用了画家和摄影师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-7c8e2ba3",
+      "field": "publication_year",
+      "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶1",
+      "quote": "1764年，第一份双语报纸《魁北克公报》（Quebec Gazette/Gazette de Québec）出版，最早的法语杂志《商业与文学公报》（Gazette du Commerce et Literature）出现在1778年，而第一个英语杂志范本出版于1789年，名为《新斯科舍杂志与比较文学评论》（Nova Scotia Magazine and Comparative Review of Literature）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-7c8e2ba3",
+      "field": "contents",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+      "quote": "这又导致了哈丁另一种刊物的产生，这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版（图14.18）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-ff9d48e3",
+      "field": "publication_year",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+      "quote": "这又导致了哈丁另一种刊物的产生，这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版（图14.18）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch14-ku-ff9d48e3",
+      "field": "bibliographic_boundary",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+      "quote": "哈丁功不可没，他的《排字工》促进了印刷商协会在新西兰各主要城市的建立。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch14-ku-ff9d48e3",
+      "field": "contents",
+      "span": "S1 §早期的印刷业、出版业和广告业 ¶8",
+      "quote": "由于财政方面的原因，《排字工》在1897年年初停业，而哈丁做了惠灵顿的《晚邮报》（Evening Post）的记者和编辑，度过了他工作生涯的最后几年。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "canadian-national-railways",
+        "field": "occupation",
+        "span": "S1 §·加拿大 ¶8",
+        "claim": "加拿大太平洋铁路公司（Canadian Pacific Railway",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "contribution_scope",
+        "span": "S1 §·加拿大 ¶8",
+        "claim": "该铁路公司决定建造三艘客货两用船",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "contribution_scope",
+        "span": "S1 §·加拿大 ¶8",
+        "claim": "加拿大太平洋铁路公司建立了加拿大太平洋线",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "contribution_scope",
+        "span": "S1 §·加拿大 ¶8",
+        "claim": "其中一些并入政府下属的加拿大国家铁路公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "birth_death",
+        "span": "S1 §·加拿大 ¶9",
+        "claim": "而大西部铁路公司在安大略省的汉密尔顿建起了一家主力火车机车和旅客车厢工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "birth_death",
+        "span": "S1 §·加拿大 ¶9",
+        "claim": "而大西部铁路公司在安大略省的汉密尔顿建起了一家主力火车机车和旅客车厢工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "contribution_scope",
+        "span": "S1 §·加拿大 ¶9",
+        "claim": "大西部铁路公司也是机车刹车系统的早期产地",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "occupation",
+        "span": "S1 §·加拿大 ¶9",
+        "claim": "大西部铁路公司生产卧铺车厢",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "contribution_scope",
+        "span": "S1 §·加拿大 ¶9",
+        "claim": "尽管大西部铁路公司并不是公认的火车机车或旅客车厢设计的先行者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cobourg-car-works",
+        "field": "occupation",
+        "span": "S1 §·加拿大 ¶10",
+        "claim": "克罗森的新企业——科堡车辆厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cobourg-car-works",
+        "field": "contribution_scope",
+        "span": "S1 §·加拿大 ¶10",
+        "claim": "科堡车辆厂兴旺起来",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-a-macdonald",
+        "field": "occupation",
+        "span": "S1 §·加拿大 ¶13",
+        "claim": "约翰·A.麦克唐纳的保守党政府引入了一种民族主义的“发展方案”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-a-macdonald",
+        "field": "birth_death",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶6",
+        "claim": "J.E.H.麦 克唐纳",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-a-macdonald",
+        "field": "contribution_scope",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+        "claim": "它刊载了本戈那辛辣的针对首相约翰·A.麦克唐纳的讽刺画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "paterson-wisner",
+        "field": "functions",
+        "span": "S1 §·加拿大 ¶18",
+        "claim": "梅西-哈里斯就收购了帕特森-威斯纳公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "paterson-wisner",
+        "field": "products_services",
+        "span": "S1 §·加拿大 ¶18",
+        "claim": "帕特森-威斯纳公司专事播种和耕耘机具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "laurier",
+        "field": "products_services",
+        "span": "S1 §·加拿大 ¶14",
+        "claim": "法裔加拿大人威尔弗里德·劳雷尔执政期间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "laurier",
+        "field": "functions",
+        "span": "S1 §·加拿大 ¶23",
+        "claim": "劳 雷尔首相不断反对加拿大自主权的减少",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "laurier",
+        "field": "organizational_scope",
+        "span": "S1 §·加拿大 ¶23",
+        "claim": "尽管劳雷尔成功地维护了加拿大的独立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-3fea1ff1",
+        "field": "publication_year",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶1",
+        "claim": "如 《克里语音律的赞美诗》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-3fea1ff1",
+        "field": "bibliographic_boundary",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+        "claim": "早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-d43ed360",
+        "field": "publication_year",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶3",
+        "claim": "在为《伦敦新闻画报》做了一段雕刻师后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-d43ed360",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶7",
+        "claim": "其格局追随先前的《伦敦新闻画报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-d43ed360",
+        "field": "contents",
+        "span": "S1 §报纸和期刊 ¶5",
+        "claim": "尽管《伦敦新闻画报》先于澳大利亚的图画刊物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "publication_year",
+        "span": "S1 §·加拿大 ¶1",
+        "claim": "17世纪70年代，英国在东北部领地建立了第一批定居点，后被称为加拿大",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·加拿大 ¶2",
+        "claim": "因纽特人自古生活在加拿大的北极和亚北极地区",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "contents",
+        "span": "S1 §·加拿大 ¶5",
+        "claim": "构成了加拿大自治领地",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "contents",
+        "span": "S1 §·加拿大 ¶6",
+        "claim": "加拿大造船业的黄金时代出现在1849年至1895年之间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "contents",
+        "span": "S1 §·加拿大 ¶6",
+        "claim": "这使得加拿大成为世界第四大船舶拥有国",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "frederick-brigden",
+        "field": "birth_death",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶3",
+        "claim": "另外一位英国木刻家是弗雷德里克·布里格登",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "frederick-brigden",
+        "field": "occupation",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶5",
+        "claim": "弗雷德里克·布里格登采用了最新的复制技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "toronto-lithographing-company",
+        "field": "historical_role",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶6",
+        "claim": "最大的使用这种技术的公司是多伦多平版印刷公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "toronto-lithographing-company",
+        "field": "products_services",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶11",
+        "claim": "多伦多平版印刷公司出版版画和杂志封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "publication_year",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶7",
+        "claim": "于1869年将网版插图引入他的杂志《加拿大新闻画报》（图14.06）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "contents",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶7",
+        "claim": "德巴拉茨开始出版《加拿大新闻画报》的法国版本《民意》杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶8",
+        "claim": "《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "contents",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+        "claim": "有些刊物在模仿《加拿大新闻画报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "occupation",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+        "claim": "《格里普》孕育了格里普有限公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+        "claim": "有一些格里普有限公司的职员从属于多伦多艺术学生联盟",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "span": "S1 §产品设计 ¶8",
+        "claim": "那里建立起沃尔斯利剪毛机有限公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "span": "S1 §家具和家居用品 ¶2",
+        "claim": "考斯梅克有限公司的“自由之屋”在展示着来自“自由之家”的产品以及查尔斯·罗伯特·阿什比的手工艺行会产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "span": "S1 §家具和家居用品 ¶7",
+        "claim": "后来其他几家玻璃厂于1915年联营成立了澳大利亚玻璃制造有限公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip",
+        "field": "publication_year",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+        "claim": "另外一家同时期出现的杂志是政治讽刺周报《格里普》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip",
+        "field": "contents",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+        "claim": "《格里普》在1873年至1894年之间出版",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+        "claim": "《格里普》孕育了格里普有限公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "grip",
+        "field": "contents",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+        "claim": "有一些格里普有限公司的职员从属于多伦多艺术学生联盟",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "will-bradley-6",
+        "field": "occupation",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+        "claim": "还可能有威尔·布拉德利和刘易斯·里德等人的美国杂志的封面的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "will-bradley-6",
+        "field": "contribution_scope",
+        "span": "S1 §报纸和期刊 ¶4",
+        "claim": "它们的作者是约翰·斯隆、威尔·布拉德利",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "studio-2",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶9",
+        "claim": "也是商业艺术工作室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "studio-2",
+        "field": "contents",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+        "claim": "如《工作室》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "studio-2",
+        "field": "contents",
+        "span": "S1 §商业艺术 ¶3",
+        "claim": "并创立了艺术海报工作室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "studio-2",
+        "field": "publication_year",
+        "span": "S1 §商业艺术 ¶5",
+        "claim": "杨于1899年在墨尔本成立的海报工作室昙花一现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cpr",
+        "field": "functions",
+        "span": "S1 §·加拿大 ¶8",
+        "claim": "加拿大太平洋铁路公司（Canadian Pacific Railway",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cpr",
+        "field": "founded",
+        "span": "S1 §·加拿大 ¶8",
+        "claim": "加拿大太平洋铁路公司建立了加拿大太平洋线",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cpr",
+        "field": "organizational_scope",
+        "span": "S1 §·加拿大 ¶8",
+        "claim": "一些路线有限、小的铁路公司开始与加拿大太平洋铁路公司竞争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cpr",
+        "field": "organizational_scope",
+        "span": "S1 §·加拿大 ¶12",
+        "claim": "但安大略的莱斯利兄弟公司要造出CPR可以拿去测试的工作模型还得要经过几个周期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cpr",
+        "field": "organizational_scope",
+        "span": "S1 §·加拿大 ¶12",
+        "claim": "一种带有翻换式锄铲和排雪板或碎冰器的改进型模型首先试用于在美国的火车机车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "publication_year",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶10",
+        "claim": "该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "bibliographic_boundary",
+        "span": "S1 §家具和家居用品 ¶1",
+        "claim": "英国美学和工艺美术运动的影响也传至澳大利亚",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "contents",
+        "span": "S1 §家具和家居用品 ¶2",
+        "claim": "考斯梅克公司还用当地的木材以简约的工艺美术运动风格为客户制作家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "contents",
+        "span": "S1 §家具和家居用品 ¶4",
+        "claim": "他们创建了一份名为《工艺美术》的期刊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "contents",
+        "span": "S1 §家具和家居用品 ¶4",
+        "claim": "该期刊以英国1893年的刊物《工艺美术论集》为蓝本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "duncan-fraser",
+        "field": "occupation",
+        "span": "S1 §马车和铁路 ¶1",
+        "claim": "墨尔本的丹尼尔·怀特有限公司以及阿德莱德的邓肯和弗雷泽公司是领先者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "duncan-fraser",
+        "field": "contribution_scope",
+        "span": "S1 §马车和铁路 ¶2",
+        "claim": "邓肯和弗雷泽公司也制造马车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "duncan-fraser",
+        "field": "contribution_scope",
+        "span": "S1 §马车和铁路 ¶2",
+        "claim": "丹尼尔·怀特公司和邓肯和弗雷泽公司都跨入了为进口汽车底盘生产车身的行列",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "daniel-white",
+        "field": "occupation",
+        "span": "S1 §马车和铁路 ¶1",
+        "claim": "墨尔本的丹尼尔·怀特有限公司以及阿德莱德的邓肯和弗雷泽公司是领先者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "daniel-white",
+        "field": "contribution_scope",
+        "span": "S1 §马车和铁路 ¶1",
+        "claim": "丹尼尔·怀特专门生产马车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "daniel-white",
+        "field": "contribution_scope",
+        "span": "S1 §马车和铁路 ¶2",
+        "claim": "丹尼尔·怀特公司和邓肯和弗雷泽公司都跨入了为进口汽车底盘生产车身的行列",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "phoenix-foundry",
+        "field": "occupation",
+        "span": "S1 §马车和铁路 ¶4",
+        "claim": "火车机车的主要生产商是凤凰铸铁厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "phoenix-foundry",
+        "field": "contribution_scope",
+        "span": "S1 §马车和铁路 ¶4",
+        "claim": "凤凰铸铁厂还为西澳采矿工业生产大型设备",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "australian-art",
+        "field": "publication_year",
+        "span": "S1 §家具和家居用品 ¶4",
+        "claim": "19世纪后期澳大利亚艺术与设计之争的核心内容",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "australian-art",
+        "field": "contents",
+        "span": "S1 §实用美术教育 ¶2",
+        "claim": "在作于1888年的文章《澳大利亚艺术》中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "australian",
+        "field": "bibliographic_boundary",
+        "span": "S1 §引言 ¶1",
+        "claim": "有些新来的澳大利亚人甚至相信原住民是一种卑下的种族",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "australian",
+        "field": "contents",
+        "span": "S1 §引言 ¶4",
+        "claim": "澳大利亚人口稀少",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "australian",
+        "field": "publication_year",
+        "span": "S1 §家具和家居用品 ¶7",
+        "claim": "附近的一个竞争对手是澳大利亚玻璃制品公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "australian",
+        "field": "contents",
+        "span": "S1 §家具和家居用品 ¶7",
+        "claim": "罗斯的工厂在1894年拆毁",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "australian",
+        "field": "contents",
+        "span": "S1 §实用美术教育 ¶2",
+        "claim": "在作于1888年的文章《澳大利亚艺术》中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "publication_year",
+        "span": "S1 §报纸和期刊 ¶2",
+        "claim": "首批期刊包括始发于1855年的《墨尔本潘趣》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "contents",
+        "span": "S1 §报纸和期刊 ¶2",
+        "claim": "不同版本的《潘趣》出现在澳大利亚其他城市",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "bibliographic_boundary",
+        "span": "S1 §报纸和期刊 ¶3",
+        "claim": "《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "contents",
+        "span": "S1 §报纸和期刊 ¶8",
+        "claim": "像以前的各种《潘趣》一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "publication_year",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶1",
+        "claim": "名为《新斯科舍杂志与比较文学评论》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "bibliographic_boundary",
+        "span": "S1 §实用美术教育 ¶5",
+        "claim": "还是一位画家、艺术评论家以及杂志插画家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "contents",
+        "span": "S1 §报纸和期刊 ¶3",
+        "claim": "《评论的评论》, 后更名为《斯特德评论》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "contents",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+        "claim": "这就是《排字工：月报和文学评论》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "contents",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶8",
+        "claim": "以至于芝加哥《内陆印刷商》在铸字商们的一再要求下停止发表这些评论",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-38658197",
+        "field": "publication_year",
+        "span": "S1 §报纸和期刊 ¶3",
+        "claim": "《克拉里恩》以及《漫步者》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-38658197",
+        "field": "contents",
+        "span": "S1 §报纸和期刊 ¶4",
+        "claim": "但嫁给了威尔·戴森的画家和自由插画家鲁比·琳达·内·林赛还是为包括《牛虻》和《克拉里恩》在内的好几本杂志画过封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-38658197",
+        "field": "contents",
+        "span": "S1 §报纸和期刊 ¶4",
+        "claim": "她在1897年为《克拉里恩》画的一幅封面与工艺美术运动和新艺术运动颇有渊源",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-b5e08af6",
+        "field": "publication_year",
+        "span": "S1 §报纸和期刊 ¶3",
+        "claim": "《澳大利亚杂志》原本包括文学、科学以及艺术, 但后来逐渐开始强调澳大利亚作家的短篇小说",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-b5e08af6",
+        "field": "contents",
+        "span": "S1 §报纸和期刊 ¶4",
+        "claim": "《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-r-clarke",
+        "field": "historical_role",
+        "span": "S1 §实用美术教育 ¶5",
+        "claim": "另一位名叫约瑟夫·奥古斯丁·克拉克",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-r-clarke",
+        "field": "functions",
+        "span": "S1 §实用美术教育 ¶5",
+        "claim": "克拉克来澳之前曾在印度孟买设计学院授课",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-r-clarke",
+        "field": "products_services",
+        "span": "S1 §商业艺术 ¶6",
+        "claim": "当时他为出版商J.R.克拉克工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucien-henry",
+        "field": "birth_death",
+        "span": "S1 §实用美术教育 ¶2",
+        "claim": "学院里一位表现突出的教师是法国流亡者吕西安·亨利",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucien-henry",
+        "field": "occupation",
+        "span": "S1 §商业艺术 ¶8",
+        "claim": "她出现在吕西安·亨利在1888年设计的悉尼市政厅的彩色玻璃窗上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oceania",
+        "field": "spatial_scope",
+        "span": "S1 §引言 ¶1",
+        "claim": "即澳洲原住民和托雷斯海峡岛民",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oceania",
+        "field": "period_role",
+        "span": "S1 §引言 ¶1",
+        "claim": "澳洲原 住民不断被新兴经济排除在外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oceania",
+        "field": "period_role",
+        "span": "S1 §引言 ¶2",
+        "claim": "澳洲原住民被剥夺了许多公民权利",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oceania",
+        "field": "period_role",
+        "span": "S1 §产品设计 ¶1",
+        "claim": "澳大利亚原住民实则是澳洲的初创者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oceania",
+        "field": "relation_to_design",
+        "span": "S1 §家具和家居用品 ¶7",
+        "claim": "在澳洲，这家公司是第一个雇佣工业设计师的企业",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-5c2cdcb7",
+        "field": "publication_year",
+        "span": "S1 §· 新西兰 ¶2",
+        "claim": "英国王室和一些毛利酋长签署了《怀唐伊条约》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-5c2cdcb7",
+        "field": "contents",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+        "claim": "在1840年《怀唐伊条约》签订后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tonson-garlick-company",
+        "field": "occupation",
+        "span": "S1 §· 新西兰 ¶13",
+        "claim": "其中有奥克兰的汤森·加利克公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tonson-garlick-company",
+        "field": "contribution_scope",
+        "span": "S1 §· 新西兰 ¶13",
+        "claim": "他们生产的东西和汤森·加利克公司生产的没有太大区别",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-9173064a",
+        "field": "publication_year",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+        "claim": "最早的几家包括《新西兰先驱报》和《奥克兰公报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-9173064a",
+        "field": "contents",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+        "claim": "《南十字星日报》与《新西兰先驱报》合并",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-895a8c44",
+        "field": "bibliographic_boundary",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶1",
+        "claim": "《南十字星报》开始在奥克兰发行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-895a8c44",
+        "field": "publication_year",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+        "claim": "《南十字星报》成为奥克兰第一份日报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-267f26eb",
+        "field": "publication_year",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+        "claim": "并更名为《南十字星日报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-267f26eb",
+        "field": "contents",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶2",
+        "claim": "《南十字星日报》与《新西兰先驱报》合并",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-de727422",
+        "field": "publication_year",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶3",
+        "claim": "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-de727422",
+        "field": "bibliographic_boundary",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶3",
+        "claim": "《新西兰图景》雇用了画家和摄影师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-7c8e2ba3",
+        "field": "publication_year",
+        "span": "S1 §印刷，报纸，杂志，书籍，海报 ¶1",
+        "claim": "名为《新斯科舍杂志与比较文学评论》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-7c8e2ba3",
+        "field": "contents",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+        "claim": "这就是《排字工：月报和文学评论》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ff9d48e3",
+        "field": "publication_year",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+        "claim": "这就是《排字工：月报和文学评论》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ff9d48e3",
+        "field": "bibliographic_boundary",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶5",
+        "claim": "他的《排字工》促进了印刷商协会在新西兰各主要城市的建立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch14-ku-ff9d48e3",
+        "field": "contents",
+        "span": "S1 §早期的印刷业、出版业和广告业 ¶8",
+        "claim": "《排字工》在1897年年初停业",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "canadian-national-railways",
+        "field": "occupation",
+        "claim": "加拿大太平洋铁路公司（Canadian Pacific Railway",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "contribution_scope",
+        "claim": "该铁路公司决定建造三艘客货两用船",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "contribution_scope",
+        "claim": "加拿大太平洋铁路公司建立了加拿大太平洋线",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "contribution_scope",
+        "claim": "其中一些并入政府下属的加拿大国家铁路公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "canadian-national-railways",
+        "field": "birth_death",
+        "claim": "而大西部铁路公司在安大略省的汉密尔顿建起了一家主力火车机车和旅客车厢工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "birth_death",
+        "claim": "而大西部铁路公司在安大略省的汉密尔顿建起了一家主力火车机车和旅客车厢工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "contribution_scope",
+        "claim": "大西部铁路公司也是机车刹车系统的早期产地",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "occupation",
+        "claim": "大西部铁路公司生产卧铺车厢",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-western-railway",
+        "field": "contribution_scope",
+        "claim": "尽管大西部铁路公司并不是公认的火车机车或旅客车厢设计的先行者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cobourg-car-works",
+        "field": "occupation",
+        "claim": "克罗森的新企业——科堡车辆厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cobourg-car-works",
+        "field": "contribution_scope",
+        "claim": "科堡车辆厂兴旺起来",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-a-macdonald",
+        "field": "occupation",
+        "claim": "约翰·A.麦克唐纳的保守党政府引入了一种民族主义的“发展方案”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-a-macdonald",
+        "field": "birth_death",
+        "claim": "J.E.H.麦 克唐纳",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-a-macdonald",
+        "field": "contribution_scope",
+        "claim": "它刊载了本戈那辛辣的针对首相约翰·A.麦克唐纳的讽刺画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "paterson-wisner",
+        "field": "functions",
+        "claim": "梅西-哈里斯就收购了帕特森-威斯纳公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "paterson-wisner",
+        "field": "products_services",
+        "claim": "帕特森-威斯纳公司专事播种和耕耘机具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "laurier",
+        "field": "products_services",
+        "claim": "法裔加拿大人威尔弗里德·劳雷尔执政期间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "laurier",
+        "field": "functions",
+        "claim": "劳 雷尔首相不断反对加拿大自主权的减少",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "laurier",
+        "field": "organizational_scope",
+        "claim": "尽管劳雷尔成功地维护了加拿大的独立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-3fea1ff1",
+        "field": "publication_year",
+        "claim": "如 《克里语音律的赞美诗》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-3fea1ff1",
+        "field": "bibliographic_boundary",
+        "claim": "早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-d43ed360",
+        "field": "publication_year",
+        "claim": "在为《伦敦新闻画报》做了一段雕刻师后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-d43ed360",
+        "field": "bibliographic_boundary",
+        "claim": "其格局追随先前的《伦敦新闻画报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-d43ed360",
+        "field": "contents",
+        "claim": "尽管《伦敦新闻画报》先于澳大利亚的图画刊物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "publication_year",
+        "claim": "17世纪70年代，英国在东北部领地建立了第一批定居点，后被称为加拿大",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "bibliographic_boundary",
+        "claim": "因纽特人自古生活在加拿大的北极和亚北极地区",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "contents",
+        "claim": "构成了加拿大自治领地",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "contents",
+        "claim": "加拿大造船业的黄金时代出现在1849年至1895年之间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-63708c7c",
+        "field": "contents",
+        "claim": "这使得加拿大成为世界第四大船舶拥有国",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "frederick-brigden",
+        "field": "birth_death",
+        "claim": "另外一位英国木刻家是弗雷德里克·布里格登",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "frederick-brigden",
+        "field": "occupation",
+        "claim": "弗雷德里克·布里格登采用了最新的复制技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "toronto-lithographing-company",
+        "field": "historical_role",
+        "claim": "最大的使用这种技术的公司是多伦多平版印刷公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "toronto-lithographing-company",
+        "field": "products_services",
+        "claim": "多伦多平版印刷公司出版版画和杂志封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "publication_year",
+        "claim": "于1869年将网版插图引入他的杂志《加拿大新闻画报》（图14.06）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "contents",
+        "claim": "德巴拉茨开始出版《加拿大新闻画报》的法国版本《民意》杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "bibliographic_boundary",
+        "claim": "《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-8a14e821",
+        "field": "contents",
+        "claim": "有些刊物在模仿《加拿大新闻画报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "occupation",
+        "claim": "《格里普》孕育了格里普有限公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "claim": "有一些格里普有限公司的职员从属于多伦多艺术学生联盟",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "claim": "那里建立起沃尔斯利剪毛机有限公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §产品设计 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "claim": "考斯梅克有限公司的“自由之屋”在展示着来自“自由之家”的产品以及查尔斯·罗伯特·阿什比的手工艺行会产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip-ltd",
+        "field": "contribution_scope",
+        "claim": "后来其他几家玻璃厂于1915年联营成立了澳大利亚玻璃制造有限公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip",
+        "field": "publication_year",
+        "claim": "另外一家同时期出现的杂志是政治讽刺周报《格里普》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip",
+        "field": "contents",
+        "claim": "《格里普》在1873年至1894年之间出版",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip",
+        "field": "bibliographic_boundary",
+        "claim": "《格里普》孕育了格里普有限公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "grip",
+        "field": "contents",
+        "claim": "有一些格里普有限公司的职员从属于多伦多艺术学生联盟",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "will-bradley-6",
+        "field": "occupation",
+        "claim": "还可能有威尔·布拉德利和刘易斯·里德等人的美国杂志的封面的影响",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "partial",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "will-bradley-6",
+        "field": "contribution_scope",
+        "claim": "它们的作者是约翰·斯隆、威尔·布拉德利",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "studio-2",
+        "field": "bibliographic_boundary",
+        "claim": "也是商业艺术工作室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "studio-2",
+        "field": "contents",
+        "claim": "如《工作室》",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "partial",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "studio-2",
+        "field": "contents",
+        "claim": "并创立了艺术海报工作室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "studio-2",
+        "field": "publication_year",
+        "claim": "杨于1899年在墨尔本成立的海报工作室昙花一现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cpr",
+        "field": "functions",
+        "claim": "加拿大太平洋铁路公司（Canadian Pacific Railway",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cpr",
+        "field": "founded",
+        "claim": "加拿大太平洋铁路公司建立了加拿大太平洋线",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cpr",
+        "field": "organizational_scope",
+        "claim": "一些路线有限、小的铁路公司开始与加拿大太平洋铁路公司竞争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cpr",
+        "field": "organizational_scope",
+        "claim": "但安大略的莱斯利兄弟公司要造出CPR可以拿去测试的工作模型还得要经过几个周期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cpr",
+        "field": "organizational_scope",
+        "claim": "一种带有翻换式锄铲和排雪板或碎冰器的改进型模型首先试用于在美国的火车机车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §加拿大 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "publication_year",
+        "claim": "该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "bibliographic_boundary",
+        "claim": "英国美学和工艺美术运动的影响也传至澳大利亚",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "contents",
+        "claim": "考斯梅克公司还用当地的木材以简约的工艺美术运动风格为客户制作家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "contents",
+        "claim": "他们创建了一份名为《工艺美术》的期刊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ed4e8468",
+        "field": "contents",
+        "claim": "该期刊以英国1893年的刊物《工艺美术论集》为蓝本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "duncan-fraser",
+        "field": "occupation",
+        "claim": "墨尔本的丹尼尔·怀特有限公司以及阿德莱德的邓肯和弗雷泽公司是领先者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "duncan-fraser",
+        "field": "contribution_scope",
+        "claim": "邓肯和弗雷泽公司也制造马车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "duncan-fraser",
+        "field": "contribution_scope",
+        "claim": "丹尼尔·怀特公司和邓肯和弗雷泽公司都跨入了为进口汽车底盘生产车身的行列",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "daniel-white",
+        "field": "occupation",
+        "claim": "墨尔本的丹尼尔·怀特有限公司以及阿德莱德的邓肯和弗雷泽公司是领先者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "daniel-white",
+        "field": "contribution_scope",
+        "claim": "丹尼尔·怀特专门生产马车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "daniel-white",
+        "field": "contribution_scope",
+        "claim": "丹尼尔·怀特公司和邓肯和弗雷泽公司都跨入了为进口汽车底盘生产车身的行列",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "phoenix-foundry",
+        "field": "occupation",
+        "claim": "火车机车的主要生产商是凤凰铸铁厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "phoenix-foundry",
+        "field": "contribution_scope",
+        "claim": "凤凰铸铁厂还为西澳采矿工业生产大型设备",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §马车和铁路 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "australian-art",
+        "field": "publication_year",
+        "claim": "19世纪后期澳大利亚艺术与设计之争的核心内容",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "australian-art",
+        "field": "contents",
+        "claim": "在作于1888年的文章《澳大利亚艺术》中",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "partial",
+            "reason": "S1 §实用美术教育 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "australian",
+        "field": "bibliographic_boundary",
+        "claim": "有些新来的澳大利亚人甚至相信原住民是一种卑下的种族",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §引言 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "australian",
+        "field": "contents",
+        "claim": "澳大利亚人口稀少",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §引言 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "australian",
+        "field": "publication_year",
+        "claim": "附近的一个竞争对手是澳大利亚玻璃制品公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "australian",
+        "field": "contents",
+        "claim": "罗斯的工厂在1894年拆毁",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "australian",
+        "field": "contents",
+        "claim": "在作于1888年的文章《澳大利亚艺术》中",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "partial",
+            "reason": "S1 §实用美术教育 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "publication_year",
+        "claim": "首批期刊包括始发于1855年的《墨尔本潘趣》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "contents",
+        "claim": "不同版本的《潘趣》出现在澳大利亚其他城市",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "bibliographic_boundary",
+        "claim": "《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-b4da6876",
+        "field": "contents",
+        "claim": "像以前的各种《潘趣》一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "publication_year",
+        "claim": "名为《新斯科舍杂志与比较文学评论》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "bibliographic_boundary",
+        "claim": "还是一位画家、艺术评论家以及杂志插画家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §实用美术教育 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "contents",
+        "claim": "《评论的评论》, 后更名为《斯特德评论》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "contents",
+        "claim": "这就是《排字工：月报和文学评论》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-2d919522",
+        "field": "contents",
+        "claim": "以至于芝加哥《内陆印刷商》在铸字商们的一再要求下停止发表这些评论",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-38658197",
+        "field": "publication_year",
+        "claim": "《克拉里恩》以及《漫步者》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-38658197",
+        "field": "contents",
+        "claim": "但嫁给了威尔·戴森的画家和自由插画家鲁比·琳达·内·林赛还是为包括《牛虻》和《克拉里恩》在内的好几本杂志画过封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-38658197",
+        "field": "contents",
+        "claim": "她在1897年为《克拉里恩》画的一幅封面与工艺美术运动和新艺术运动颇有渊源",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-b5e08af6",
+        "field": "publication_year",
+        "claim": "《澳大利亚杂志》原本包括文学、科学以及艺术, 但后来逐渐开始强调澳大利亚作家的短篇小说",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-b5e08af6",
+        "field": "contents",
+        "claim": "《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §报纸和期刊 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-r-clarke",
+        "field": "historical_role",
+        "claim": "另一位名叫约瑟夫·奥古斯丁·克拉克",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §实用美术教育 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-r-clarke",
+        "field": "functions",
+        "claim": "克拉克来澳之前曾在印度孟买设计学院授课",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §实用美术教育 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-r-clarke",
+        "field": "products_services",
+        "claim": "当时他为出版商J.R.克拉克工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucien-henry",
+        "field": "birth_death",
+        "claim": "学院里一位表现突出的教师是法国流亡者吕西安·亨利",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §实用美术教育 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucien-henry",
+        "field": "occupation",
+        "claim": "她出现在吕西安·亨利在1888年设计的悉尼市政厅的彩色玻璃窗上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "oceania",
+        "field": "spatial_scope",
+        "claim": "即澳洲原住民和托雷斯海峡岛民",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §引言 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "oceania",
+        "field": "period_role",
+        "claim": "澳洲原 住民不断被新兴经济排除在外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §引言 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "oceania",
+        "field": "period_role",
+        "claim": "澳洲原住民被剥夺了许多公民权利",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §引言 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "oceania",
+        "field": "period_role",
+        "claim": "澳大利亚原住民实则是澳洲的初创者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §产品设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "oceania",
+        "field": "relation_to_design",
+        "claim": "在澳洲，这家公司是第一个雇佣工业设计师的企业",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §家具和家居用品 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-5c2cdcb7",
+        "field": "publication_year",
+        "claim": "英国王室和一些毛利酋长签署了《怀唐伊条约》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §新西兰 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-5c2cdcb7",
+        "field": "contents",
+        "claim": "在1840年《怀唐伊条约》签订后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tonson-garlick-company",
+        "field": "occupation",
+        "claim": "其中有奥克兰的汤森·加利克公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §新西兰 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tonson-garlick-company",
+        "field": "contribution_scope",
+        "claim": "他们生产的东西和汤森·加利克公司生产的没有太大区别",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §新西兰 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-9173064a",
+        "field": "publication_year",
+        "claim": "最早的几家包括《新西兰先驱报》和《奥克兰公报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-9173064a",
+        "field": "contents",
+        "claim": "《南十字星日报》与《新西兰先驱报》合并",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-895a8c44",
+        "field": "bibliographic_boundary",
+        "claim": "《南十字星报》开始在奥克兰发行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-895a8c44",
+        "field": "publication_year",
+        "claim": "《南十字星报》成为奥克兰第一份日报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-267f26eb",
+        "field": "publication_year",
+        "claim": "并更名为《南十字星日报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-267f26eb",
+        "field": "contents",
+        "claim": "《南十字星日报》与《新西兰先驱报》合并",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-de727422",
+        "field": "publication_year",
+        "claim": "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-de727422",
+        "field": "bibliographic_boundary",
+        "claim": "《新西兰图景》雇用了画家和摄影师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-7c8e2ba3",
+        "field": "publication_year",
+        "claim": "名为《新斯科舍杂志与比较文学评论》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §印刷，报纸，杂志，书籍，海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-7c8e2ba3",
+        "field": "contents",
+        "claim": "这就是《排字工：月报和文学评论》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ff9d48e3",
+        "field": "publication_year",
+        "claim": "这就是《排字工：月报和文学评论》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ff9d48e3",
+        "field": "bibliographic_boundary",
+        "claim": "他的《排字工》促进了印刷商协会在新西兰各主要城市的建立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch14-ku-ff9d48e3",
+        "field": "contents",
+        "claim": "《排字工》在1897年年初停业",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch14",
+            "verdict": "supported",
+            "reason": "S1 §早期的印刷业、出版业和广告业 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

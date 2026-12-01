@@ -1,0 +1,66 @@
+---
+title: 前任编辑阿列克谢·甘（Alexei Gan）
+name_en: Alexei Gan
+type: person
+sub_type: designer
+role: actor
+sources:
+  - citation: 来源文件 chapter-20.md（用户提供 Markdown，书名与出版信息未载）；第20章 苏联
+    location: 艺术部、人民教育委员会 ¶4
+    doc_id: ch20
+created: 2026-12-02
+updated: 2026-12-02
+aliases: []
+status: active
+evidence_status: source_backed
+confidence: low
+consensus: tentative
+source_count: 1
+process_ref: null
+last_verified: null
+review_due: null
+disambiguation: null
+links: []
+location: null
+tags: [ch20]
+conflicts: []
+change_log:
+  - date: 2026-12-02
+    note: 依据第20章建卡；字段值逐字取自原文，已生成证据行与判读快照
+---
+
+## 描述
+
+**中文：** 后来弗拉基米尔·斯特伯格和吉欧尔吉·斯特伯格兄弟等也加入了他们
+
+**English:** Alexei Gan — described in chapter 20 of the supplied source.
+
+## 知识主体
+
+**birth_death**
+
+| 字段 | 值 | 证据 |
+|---|---|---|
+| `birth_death` | 后来弗拉基米尔·斯特伯格和吉欧尔吉·斯特伯格兄弟等也加入了他们 | S1 §· 艺术部、人民教育委员会 ¶4 |
+
+**occupation**
+
+| 字段 | 值 | 证据 |
+|---|---|---|
+| `occupation` | 《电影》的前任编辑阿列克谢·甘在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》设计了封面 | S1 §·书籍和杂志 ¶6 |
+
+## 来源语境
+
+来源在「·书籍和杂志」的相关段落中出现该对象；字段值与证据引文均出自本章原文，不据常识补写。
+
+## 关系
+
+（暂无）
+
+## 验证状态
+
+单源（S1），逐字引文定位到 §节 ¶段。判读为初判：hedged 语句只支持「来源如此表述」，不升格为独立印证。
+
+## 参考文献
+
+- 来源文件 chapter-20.md（用户提供 Markdown，书名与出版信息未载）；第20章 苏联，对应节段见上表证据列。

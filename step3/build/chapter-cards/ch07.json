@@ -1,0 +1,2941 @@
+{
+  "chapter": 7,
+  "title": "第7章 文化的交汇",
+  "source": "step3/source/chapter-07.md",
+  "sha256": "1d442012e2822c6f047a802f88f1c7323b431085dc39214e62fd6f33512ab2cd",
+  "cards": [
+    {
+      "slug": "maya",
+      "path": "step3/build/units/institutions/maya.md",
+      "ku_id": "units/institutions/maya",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "玛雅（Maya）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aztecs",
+      "path": "step3/build/units/institutions/aztecs.md",
+      "ku_id": "units/institutions/aztecs",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "阿兹特克（Aztecs）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "inca",
+      "path": "step3/build/units/institutions/inca.md",
+      "ku_id": "units/institutions/inca",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "印加（Inca）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sun-stone",
+      "path": "step3/build/units/persons/sun-stone.md",
+      "ku_id": "units/persons/sun-stone",
+      "type": "person",
+      "doc_id": "ch07",
+      "title": "太阳石（Sun Stone）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "plains",
+      "path": "step3/build/units/places/plains.md",
+      "ku_id": "units/places/plains",
+      "type": "place",
+      "doc_id": "ch07",
+      "title": "平原（Plains）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "akbar",
+      "path": "step3/build/units/persons/akbar.md",
+      "ku_id": "units/persons/akbar",
+      "type": "person",
+      "doc_id": "ch07",
+      "title": "阿克巴（Akbar）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kamakura",
+      "path": "step3/build/units/procedures/kamakura.md",
+      "ku_id": "units/procedures/kamakura",
+      "type": "procedure",
+      "doc_id": "ch07",
+      "title": "镰仓（Kamakura）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ginza",
+      "path": "step3/build/units/institutions/ginza.md",
+      "ku_id": "units/institutions/ginza",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "$^{2}$（Ginza）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "juan-pablos",
+      "path": "step3/build/units/persons/juan-pablos.md",
+      "ku_id": "units/persons/juan-pablos",
+      "type": "person",
+      "doc_id": "ch07",
+      "title": "胡安·帕布洛（Juan Pablos）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "windsor",
+      "path": "step3/build/units/movements/windsor.md",
+      "ku_id": "units/movements/windsor",
+      "type": "movement",
+      "doc_id": "ch07",
+      "title": "温莎（Windsor）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "shah-jahan-2",
+      "path": "step3/build/units/persons/shah-jahan-2.md",
+      "ku_id": "units/persons/shah-jahan-2",
+      "type": "person",
+      "doc_id": "ch07",
+      "title": "沙贾汗（Shah Jahan）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "uchigatana-undated",
+      "path": "step3/build/units/works/uchigatana-undated.md",
+      "ku_id": "units/works/uchigatana-undated",
+      "type": "work",
+      "doc_id": "ch07",
+      "title": "打刀（uchigatana）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "seto",
+      "path": "step3/build/units/places/seto.md",
+      "ku_id": "units/places/seto",
+      "type": "place",
+      "doc_id": "ch07",
+      "title": "濑户（Seto）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "nahuatl",
+      "path": "step3/build/units/institutions/nahuatl.md",
+      "ku_id": "units/institutions/nahuatl",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "纳瓦特尔语（Nahuatl）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mexica",
+      "path": "step3/build/units/institutions/mexica.md",
+      "ku_id": "units/institutions/mexica",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "墨西卡（Mexica）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "juan-cromberger",
+      "path": "step3/build/units/persons/juan-cromberger.md",
+      "ku_id": "units/persons/juan-cromberger",
+      "type": "person",
+      "doc_id": "ch07",
+      "title": "胡安·克伦伯格（Juan Cromberger）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch07-ku-9e4e8167",
+      "path": "step3/build/units/publications/ch07-ku-9e4e8167.md",
+      "ku_id": "units/publications/ch07-ku-9e4e8167",
+      "type": "publication",
+      "doc_id": "ch07",
+      "title": "圣经（第7章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lima",
+      "path": "step3/build/units/institutions/lima.md",
+      "ku_id": "units/institutions/lima",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "利马（Lima）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "guatamala",
+      "path": "step3/build/units/movements/guatamala.md",
+      "ku_id": "units/movements/guatamala",
+      "type": "movement",
+      "doc_id": "ch07",
+      "title": "危地马拉（Guatamala）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "algonquin",
+      "path": "step3/build/units/places/algonquin.md",
+      "ku_id": "units/places/algonquin",
+      "type": "place",
+      "doc_id": "ch07",
+      "title": "阿尔冈昆（Algonquin）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch07-ku-9a8d4f19",
+      "path": "step3/build/units/publications/ch07-ku-9a8d4f19.md",
+      "ku_id": "units/publications/ch07-ku-9a8d4f19",
+      "type": "publication",
+      "doc_id": "ch07",
+      "title": "宾夕法尼亚公报（第7章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "akbar-2",
+      "path": "step3/build/units/institutions/akbar-2.md",
+      "ku_id": "units/institutions/akbar-2",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "兴趣远远大于阿克巴（Akbar）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gujerat",
+      "path": "step3/build/units/institutions/gujerat.md",
+      "ku_id": "units/institutions/gujerat",
+      "type": "institution",
+      "doc_id": "ch07",
+      "title": "古吉拉特邦（Gujerat）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch07-ku-390bbe3e",
+      "path": "step3/build/units/publications/ch07-ku-390bbe3e.md",
+      "ku_id": "units/publications/ch07-ku-390bbe3e",
+      "type": "publication",
+      "doc_id": "ch07",
+      "title": "闲情偶寄（第7章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "muromachi",
+      "path": "step3/build/units/places/muromachi.md",
+      "ku_id": "units/places/muromachi",
+      "type": "place",
+      "doc_id": "ch07",
+      "title": "室町（Muromachi）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tokugawa-ieyasu",
+      "path": "step3/build/units/persons/tokugawa-ieyasu.md",
+      "ku_id": "units/persons/tokugawa-ieyasu",
+      "type": "person",
+      "doc_id": "ch07",
+      "title": "德川家康（Tokugawa Ieyasu）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "atakebune",
+      "path": "step3/build/units/procedures/atakebune.md",
+      "ku_id": "units/procedures/atakebune",
+      "type": "procedure",
+      "doc_id": "ch07",
+      "title": "安宅船（Atakebune）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "red-seal",
+      "path": "step3/build/units/persons/red-seal.md",
+      "ku_id": "units/persons/red-seal",
+      "type": "person",
+      "doc_id": "ch07",
+      "title": "朱印（Red Seal）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "go-yozei",
+      "path": "step3/build/units/procedures/go-yozei.md",
+      "ku_id": "units/procedures/go-yozei",
+      "type": "procedure",
+      "doc_id": "ch07",
+      "title": "后阳成（Go-Yozei）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "maya",
+      "field": "functions",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "这些区域包括：起源于原被称作“墨西卡”（Mexica），现作“墨西哥”的玛雅（Maya）和阿兹特克（Aztecs）以及安第斯山脉的印加（Inca）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maya",
+      "field": "organizational_scope",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "其中，玛雅最为古老，并在公元900年左右达到帝国的鼎盛时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maya",
+      "field": "products_services",
+      "span": "S1 §·拉丁美洲 ¶3",
+      "quote": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maya",
+      "field": "organizational_scope",
+      "span": "S1 §土著人的手稿和手抄本 ¶1",
+      "quote": "在美洲土著部落中，玛雅人第一次创造了带插画的折叠书来记录他们的社会，如今我们称之为古抄本（Codices，图7.04）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maya",
+      "field": "organizational_scope",
+      "span": "S1 §土著人的手稿和手抄本 ¶1",
+      "quote": "公元5世纪左右，玛雅人开始制造一种叫作Huan的纸张，抄写员将插图和象形文字绘在上面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aztecs",
+      "field": "functions",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "这些区域包括：起源于原被称作“墨西卡”（Mexica），现作“墨西哥”的玛雅（Maya）和阿兹特克（Aztecs）以及安第斯山脉的印加（Inca）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aztecs",
+      "field": "organizational_scope",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "阿兹特克使用的语言是纳瓦特尔语（Nahuatl），它在14到16世纪统治了墨西哥中部的大部分地区。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aztecs",
+      "field": "organizational_scope",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "1521年，在首都特诺奇提特兰城（Tenochtitlan，即后来的墨西哥城）沦陷之后，阿兹特克被西班牙人征服。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aztecs",
+      "field": "products_services",
+      "span": "S1 §·拉丁美洲 ¶3",
+      "quote": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aztecs",
+      "field": "organizational_scope",
+      "span": "S1 §·拉丁美洲 ¶4",
+      "quote": "阿兹特克人有一套精密的历法，并将其刻到一块巨大的圆形玄武岩石料上，即现今为人所知的太阳石（the Sun Stone）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "inca",
+      "field": "functions",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "这些区域包括：起源于原被称作“墨西卡”（Mexica），现作“墨西哥”的玛雅（Maya）和阿兹特克（Aztecs）以及安第斯山脉的印加（Inca）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "inca",
+      "field": "organizational_scope",
+      "span": "S1 §·拉丁美洲 ¶2",
+      "quote": "12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "inca",
+      "field": "historical_role",
+      "span": "S1 §·拉丁美洲 ¶2",
+      "quote": "到了15世纪，印加已经发展成为一个超过1,200万人口的帝国。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "inca",
+      "field": "products_services",
+      "span": "S1 §·拉丁美洲 ¶3",
+      "quote": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "inca",
+      "field": "organizational_scope",
+      "span": "S1 §·拉丁美洲 ¶6",
+      "quote": "印加也有发达的制陶传统，他们常在陶器上刻绘几何图案。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "nahuatl",
+      "field": "functions",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "阿兹特克使用的语言是纳瓦特尔语（Nahuatl），它在14到16世纪统治了墨西哥中部的大部分地区。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "nahuatl",
+      "field": "organizational_scope",
+      "span": "S1 §土著人的手稿和手抄本 ¶2",
+      "quote": "全书用西班牙语和纳瓦特尔语（Nahautl）手写，包含了 2,000 余幅由当地艺术家绘制的原版版画（图 7.05）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mexica",
+      "field": "functions",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "quote": "这些区域包括：起源于原被称作“墨西卡”（Mexica），现作“墨西哥”的玛雅（Maya）和阿兹特克（Aztecs）以及安第斯山脉的印加（Inca）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mexica",
+      "field": "organizational_scope",
+      "span": "S1 §美洲的印刷业 ¶2",
+      "quote": "期间值得一提的是阿隆索·德·莫利纳（Alonso de Molina）1571 年的《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano），埃斯皮诺萨在处理书中标题首字母时使用了罗马字体，在围绕插图的正文中使用了圆润的哥特字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sun-stone",
+      "field": "occupation",
+      "span": "S1 §·拉丁美洲 ¶4",
+      "quote": "阿兹特克人有一套精密的历法，并将其刻到一块巨大的圆形玄武岩石料上，即现今为人所知的太阳石（the Sun Stone）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sun-stone",
+      "field": "contribution_scope",
+      "span": "S1 §·拉丁美洲 ¶4",
+      "quote": "太阳石刻成于1479年，并在特诺奇提特兰向公众展示。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sun-stone",
+      "field": "contribution_scope",
+      "span": "S1 §·拉丁美洲 ¶4",
+      "quote": "太阳石直径12英尺（3.657,6米），重约24吨。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sun-stone",
+      "field": "contribution_scope",
+      "span": "S1 §·拉丁美洲 ¶4",
+      "quote": "太阳石正中心刻着阿兹特克人的太阳神托纳蒂乌（Tonatiuh）的脸，周围刻着一些代表月份和日期的符号，因此设计中加入了日历功能，而太阳神周围的四个矩形则可能代表着阿兹特克神话年表中的四个纪元。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "juan-cromberger",
+      "field": "occupation",
+      "span": "S1 §美洲的印刷业 ¶1",
+      "quote": "1538年，塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）成立了墨西哥地区也是新大陆的第一家印刷企业。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "juan-cromberger",
+      "field": "contribution_scope",
+      "span": "S1 §美洲的印刷业 ¶1",
+      "quote": "帕布洛于1539年末抵墨，建立了名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger，详见第六章）的出版公司，并在次年发行了第一部书《成人手艺指南》（Manual de Adultos，图7.06）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "juan-pablos",
+      "field": "occupation",
+      "span": "S1 §美洲的印刷业 ¶1",
+      "quote": "他和之后改名为胡安·帕布洛（Juan Pablos）的乔瓦尼·佩奥利（Giovanni Paoli）签订了合约一起经营公司。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "juan-pablos",
+      "field": "contribution_scope",
+      "span": "S1 §美洲的印刷业 ¶2",
+      "quote": "他为胡安·帕布洛设计了新的字样，帮助他提高了第一批出版物的质量。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "juan-pablos",
+      "field": "contribution_scope",
+      "span": "S1 §美洲的印刷业 ¶2",
+      "quote": "与胡安·帕布洛有关的第二个印刷商是他的女婿佩德罗·欧恰特（Pedro Ocharte，生年不详—1592 年），他在 1549 年前后从法国来到墨西哥。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch07-ku-9e4e8167",
+      "field": "bibliographic_boundary",
+      "span": "S1 §美洲的印刷业 ¶2",
+      "quote": "这种形式在欧洲的《圣经》和其他宗教读本中常被采用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch07-ku-9e4e8167",
+      "field": "contents",
+      "span": "S1 §美国殖民地的书籍与报纸 ¶22",
+      "quote": "为了向土著印第安人传播基督教义，美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lima",
+      "field": "founded",
+      "span": "S1 §美洲的印刷业 ¶3",
+      "quote": "1584年，南美洲的第一家出版社成立于秘鲁的利马（Lima），印刷商是意大利都灵的安东尼奥·里卡多（Antonio Ricardo, 1532—约1605/1606年），此前，他在墨西哥城与佩德罗·欧恰特一起工作。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "lima",
+      "field": "functions",
+      "span": "S1 §美洲的印刷业 ¶6",
+      "quote": "其他类似的报刊还有：1729年在危地马拉发行的《每月公报》（Gaceta Mensual）、1744年发行的《利马公报》（Gazeta de Lima）以及1785年发行 的《圣达菲公报》（Gazeta de Santa Fe）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "guatamala",
+      "field": "period",
+      "span": "S1 §美洲的印刷业 ¶5",
+      "quote": "1660年，美洲的第四家印刷厂在危地马拉（Guatamala）成立。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "guatamala",
+      "field": "defining_claims",
+      "span": "S1 §美洲的印刷业 ¶6",
+      "quote": "其他类似的报刊还有：1729年在危地马拉发行的《每月公报》（Gaceta Mensual）、1744年发行的《利马公报》（Gazeta de Lima）以及1785年发行 的《圣达菲公报》（Gazeta de Santa Fe）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "algonquin",
+      "field": "spatial_scope",
+      "span": "S1 §第一代美国人 ¶1",
+      "quote": "东北部的阿尔冈昆（Algonquin）印第安人最先使用独木舟，西部地区紧随其后。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "algonquin",
+      "field": "period_role",
+      "span": "S1 §美国殖民地的书籍与报纸 ¶22",
+      "quote": "为了向土著印第安人传播基督教义，美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "plains",
+      "field": "spatial_scope",
+      "span": "S1 §第一代美国人 ¶2",
+      "quote": "游牧的平原（Plains）印第安人发明了一种轻便可携带以供居住的圆锥形帐篷（图7.08）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "plains",
+      "field": "relation_to_design",
+      "span": "S1 §第一代美国人 ¶7",
+      "quote": "在用相对不高的技术制造出尽量多的各式物件和工具方面，平原印第安人着实费了很多心思。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "plains",
+      "field": "period_role",
+      "span": "S1 §第一代美国人 ¶7",
+      "quote": "满足军用、民间娱乐的各类帐篷先后被设计出来，这也可能受到了平原印第安人迁徙习性的启发。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "plains",
+      "field": "period_role",
+      "span": "S1 §英国殖民者的到来 ¶6",
+      "quote": "这与平原印第安人传统的工具改良思路类似，但新移民更注重改良的持续性以及外观设计和易用性之间的紧密联系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "windsor",
+      "field": "defining_claims",
+      "span": "S1 §英国殖民者的到来 ¶10",
+      "quote": "原来只在 英国乡下使用的细轴靠背的温莎(Windsor)椅(图7.10)代表着流行的第三种风格，这种风格最终也被认定为美国殖民地风格。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "windsor",
+      "field": "period",
+      "span": "S1 §英国殖民者的到来 ¶10",
+      "quote": "在当时的殖民地，温莎椅实在太受欢迎了，1725年前后从费城开始，人们制造出了各式各样的仿制品。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "windsor",
+      "field": "defining_claims",
+      "span": "S1 §英国殖民者的到来 ¶10",
+      "quote": "与英国相反，温莎椅进入了殖民地各阶层的家庭、酒馆、旅店以及公园和花园的户外场合。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch07-ku-9a8d4f19",
+      "field": "bibliographic_boundary",
+      "span": "S1 §美国殖民地的书籍与报纸 ¶64",
+      "quote": "就在富兰克林成立印刷厂的同年，他收购了一家费城报纸，将其改名为《宾夕法尼亚公报》（Pennsylvania Gazette）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch07-ku-9a8d4f19",
+      "field": "publication_year",
+      "span": "S1 §美国殖民地的书籍与报纸 ¶64",
+      "quote": "他在1754年创作了此漫画，并将其刊载于《宾夕法尼亚公报》上。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "akbar",
+      "field": "occupation",
+      "span": "S1 §·印度 ¶2",
+      "quote": "第一代皇帝阿克巴（Akbar）是包括书法在内的艺术活动的重要资 助人。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "akbar",
+      "field": "birth_death",
+      "span": "S1 §·印度 ¶2",
+      "quote": "穆罕默德·胡赛因·阿克什米尔（Muhammad Husain al-Kashmiri, 1560—1611年）是阿克巴宫廷中最负盛名的书法家之一，人们有时会将他与纳斯塔利字体（nastaliq script）的传奇创造者米尔·阿里（Mir Ali，出生年不详—1446年）并称。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "akbar",
+      "field": "contribution_scope",
+      "span": "S1 §·印度 ¶3",
+      "quote": "除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "akbar",
+      "field": "contribution_scope",
+      "span": "S1 §·印度 ¶3",
+      "quote": "在沙贾汗统治时代（1628—1658年），莫卧儿宫廷成了浮华之处，国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴（Akbar）国王时代发展起来的细密画和书法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "shah-jahan-2",
+      "field": "occupation",
+      "span": "S1 §·印度 ¶3",
+      "quote": "除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "shah-jahan-2",
+      "field": "birth_death",
+      "span": "S1 §·印度 ¶3",
+      "quote": "在沙贾汗统治时代（1628—1658年），莫卧儿宫廷成了浮华之处，国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴（Akbar）国王时代发展起来的细密画和书法。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "shah-jahan-2",
+      "field": "contribution_scope",
+      "span": "S1 §·印度 ¶3",
+      "quote": "沙贾汗对精巧奢侈事物的兴趣也在泰姬陵（图7.14）上有着鲜明体现，这座宏伟的陵墓是他于1632至1648年间为其第三任妻子修建的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "akbar-2",
+      "field": "functions",
+      "span": "S1 §·印度 ¶2",
+      "quote": "第一代皇帝阿克巴（Akbar）是包括书法在内的艺术活动的重要资 助人。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "akbar-2",
+      "field": "organizational_scope",
+      "span": "S1 §·印度 ¶3",
+      "quote": "在沙贾汗统治时代（1628—1658年），莫卧儿宫廷成了浮华之处，国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴（Akbar）国王时代发展起来的细密画和书法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gujerat",
+      "field": "functions",
+      "span": "S1 §·印度 ¶8",
+      "quote": "尽管印度很大程度上仍依靠农业经济，而纺织业，特别是在印度西部的古吉拉特邦（Gujerat）是最发达的产业。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gujerat",
+      "field": "organizational_scope",
+      "span": "S1 §·印度 ¶8",
+      "quote": "受东印度公司决定在印度造船的刺激，古吉拉特邦的经济中心——港口城市苏拉特（Surat）成了造船中心。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch07-ku-390bbe3e",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 中国：明代和清代 ¶8",
+      "quote": "在作品《闲情偶寄》中，他对室内装饰表达了自己的看法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch07-ku-390bbe3e",
+      "field": "publication_year",
+      "span": "S1 §· 中国：明代和清代 ¶9",
+      "quote": "”（译者注：原文出自李渔《闲情偶寄·器玩部》，参见李渔著《闲情偶寄》，浙江古籍出版社，2000年，第194页）",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "kamakura",
+      "field": "period_developed",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶1",
+      "quote": "在镰仓（Kamakura）幕府时代（1185—1333年），皇室仍在京都，但已不再像之前那样掌握实权。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kamakura",
+      "field": "historical_context",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶2",
+      "quote": "将军在1338年开启了新的幕府时代——室町（Muromachi）时代，皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kamakura",
+      "field": "historical_context",
+      "span": "S1 §宝剑与火枪 ¶2",
+      "quote": "在15世纪战国时代的激烈混战中，镰仓时代（被一些人认为是日本铸剑的黄金时期）精致且带有艺术气息的剑被替换成了更实用、一次性的武器。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kamakura",
+      "field": "process_steps",
+      "span": "S1 §陶瓷 ¶1",
+      "quote": "在镰仓时代，陶器生产在早期的萎靡之后恢复了活力。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "muromachi",
+      "field": "period_role",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶2",
+      "quote": "将军在1338年开启了新的幕府时代——室町（Muromachi）时代，皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "muromachi",
+      "field": "period_role",
+      "span": "S1 §陶瓷 ¶1",
+      "quote": "但是，自1338年室町时代以后，濑户陶工们开始生产茶碗、盘子、 茶碟、瓶子和其他满足国内消费需求的物件。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ginza",
+      "field": "founded",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+      "quote": "商人和手艺人很多都成立了行会，人们称之为“ $^{2}$ ”（译者注：座，英文音“za”，中文意“同业组合”），它们由寺院发起成立，还有一些名门望族为其提供保护以换取利益。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ginza",
+      "field": "historical_role",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+      "quote": "“ $^{2}$ ”在14世纪成为一股很强的势力，直至16世纪，一些其他形式的贸易组织开始与之竞争。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ginza",
+      "field": "functions",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+      "quote": "在大城市中，“ $^{2}$ ”位于特定的区域，东京的“ $^{2}$ 人 $^{2}$ ”（Ginza）的意思是银座，亦即银制品贸易行会的所在地。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ginza",
+      "field": "organizational_scope",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+      "quote": "日本的“ $^{2}$ ”与欧洲行会有一些相似之处，而两者的主要不同在于日本的行会不像欧洲行会那样能够获取官方认证或批准。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tokugawa-ieyasu",
+      "field": "occupation",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶4",
+      "quote": "之后，德川家康（Tokugawa Ieyasu）成立了德川幕府统治日本。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tokugawa-ieyasu",
+      "field": "contribution_scope",
+      "span": "S1 §印刷与书法 ¶4",
+      "quote": "德川家康在1603年开启了德川幕府时代，他对印刷也很感兴趣。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "atakebune",
+      "field": "historical_context",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶5",
+      "quote": "每一位将军都拥有几百艘船只，其中最大的船只叫作“安宅船”（Atakebune）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "atakebune",
+      "field": "period_developed",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶5",
+      "quote": "1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "red-seal",
+      "field": "occupation",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶6",
+      "quote": "日本人还有其他类型的船只，如带有武装的朱印（Red Seal）船经德川幕府授予朱印，可以经营海外贸易。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "red-seal",
+      "field": "contribution_scope",
+      "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶6",
+      "quote": "朱印船比葡萄牙克拉克商船稍小，它结合了西方、日本和中国的船舶设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uchigatana-undated",
+      "field": "format_structure",
+      "span": "S1 §宝剑与火枪 ¶2",
+      "quote": "随后，用剑进行白刃战的日本武士采用一种新样式的剑“打刀”（uchigatana），相比为骑兵设计的长利刃太刀（tachi）更短。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uchigatana-undated",
+      "field": "design_analysis",
+      "span": "S1 §宝剑与火枪 ¶2",
+      "quote": "打刀起初的质量不佳，后来才慢慢得到改善（彩图18）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "uchigatana-undated",
+      "field": "design_analysis",
+      "span": "S1 §宝剑与火枪 ¶2",
+      "quote": "最终，太刀被大多数的武士抛弃，取而代之的是被称之为“大小对刀”（daisho）的一长一短两把打刀。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "seto",
+      "field": "relation_to_design",
+      "span": "S1 §陶瓷 ¶1",
+      "quote": "数年之后，他返回日本，在濑户（Seto）成立了一间制造工厂。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "seto",
+      "field": "period_role",
+      "span": "S1 §陶瓷 ¶1",
+      "quote": "但是，自1338年室町时代以后，濑户陶工们开始生产茶碗、盘子、 茶碟、瓶子和其他满足国内消费需求的物件。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "seto",
+      "field": "spatial_scope",
+      "span": "S1 §陶瓷 ¶1",
+      "quote": "濑户以及其他五个城市是日本陶艺成就最高的地方，它们一起被称为“古代日本的陶艺六都”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "go-yozei",
+      "field": "historical_context",
+      "span": "S1 §印刷与书法 ¶3",
+      "quote": "这些战利品献给了后阳成（Go-Yozei）天皇，并立即投入了使用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "go-yozei",
+      "field": "period_developed",
+      "span": "S1 §印刷与书法 ¶3",
+      "quote": "1593年，日本利用朝鲜的活字印刷印制了第一批书籍，后阳成天皇启用了一套日语字型，他和继承者用此印刷的一系列书籍被后世称为“皇家版本”。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "maya",
+        "field": "functions",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "现作“墨西哥”的玛雅和阿兹特克以及安第斯山脉的印加",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maya",
+        "field": "organizational_scope",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "其中，玛雅最为古老，并在公元900年左右达到帝国的鼎盛时期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maya",
+        "field": "products_services",
+        "span": "S1 §·拉丁美洲 ¶3",
+        "claim": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maya",
+        "field": "organizational_scope",
+        "span": "S1 §土著人的手稿和手抄本 ¶1",
+        "claim": "玛雅人第一次创造了带插画的折叠书来记录他们的社会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maya",
+        "field": "organizational_scope",
+        "span": "S1 §土著人的手稿和手抄本 ¶1",
+        "claim": "玛雅人开始制造一种叫作Huan的纸张",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aztecs",
+        "field": "functions",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "现作“墨西哥”的玛雅和阿兹特克以及安第斯山脉的印加",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aztecs",
+        "field": "organizational_scope",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "阿兹特克使用的语言是纳瓦特尔语",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aztecs",
+        "field": "organizational_scope",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "阿兹特克被西班牙人征服",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aztecs",
+        "field": "products_services",
+        "span": "S1 §·拉丁美洲 ¶3",
+        "claim": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aztecs",
+        "field": "organizational_scope",
+        "span": "S1 §·拉丁美洲 ¶4",
+        "claim": "阿兹特克人有一套精密的历法",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inca",
+        "field": "functions",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "现作“墨西哥”的玛雅和阿兹特克以及安第斯山脉的印加",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inca",
+        "field": "organizational_scope",
+        "span": "S1 §·拉丁美洲 ¶2",
+        "claim": "印加在现今隶属秘鲁的库斯科建都",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inca",
+        "field": "historical_role",
+        "span": "S1 §·拉丁美洲 ¶2",
+        "claim": "印加已经发展成为一个超过1,200万人口的帝国",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inca",
+        "field": "products_services",
+        "span": "S1 §·拉丁美洲 ¶3",
+        "claim": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inca",
+        "field": "organizational_scope",
+        "span": "S1 §·拉丁美洲 ¶6",
+        "claim": "印加也有发达的制陶传统",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nahuatl",
+        "field": "functions",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "阿兹特克使用的语言是纳瓦特尔语",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nahuatl",
+        "field": "organizational_scope",
+        "span": "S1 §土著人的手稿和手抄本 ¶2",
+        "claim": "全书用西班牙语和纳瓦特尔语手写",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mexica",
+        "field": "functions",
+        "span": "S1 §·拉丁美洲 ¶1",
+        "claim": "这些区域包括：起源于原被称作“墨西卡”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mexica",
+        "field": "organizational_scope",
+        "span": "S1 §美洲的印刷业 ¶2",
+        "claim": "埃斯皮诺萨在处理书中标题首字母时使用了罗马字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sun-stone",
+        "field": "occupation",
+        "span": "S1 §·拉丁美洲 ¶4",
+        "claim": "即现今为人所知的太阳石",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sun-stone",
+        "field": "contribution_scope",
+        "span": "S1 §·拉丁美洲 ¶4",
+        "claim": "太阳石刻成于1479年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sun-stone",
+        "field": "contribution_scope",
+        "span": "S1 §·拉丁美洲 ¶4",
+        "claim": "太阳石直径12英尺（3.657,6米）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sun-stone",
+        "field": "contribution_scope",
+        "span": "S1 §·拉丁美洲 ¶4",
+        "claim": "太阳石正中心刻着阿兹特克人的太阳神托纳蒂乌的脸",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "juan-cromberger",
+        "field": "occupation",
+        "span": "S1 §美洲的印刷业 ¶1",
+        "claim": "塞维利亚的印刷商胡安·克伦伯格成立了墨西哥地区也是新大陆的第一家印刷企业",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "juan-cromberger",
+        "field": "contribution_scope",
+        "span": "S1 §美洲的印刷业 ¶1",
+        "claim": "建立了名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "juan-pablos",
+        "field": "occupation",
+        "span": "S1 §美洲的印刷业 ¶1",
+        "claim": "他和之后改名为胡安·帕布洛的乔瓦尼·佩奥利签订了合约一起经营公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "juan-pablos",
+        "field": "contribution_scope",
+        "span": "S1 §美洲的印刷业 ¶2",
+        "claim": "他为胡安·帕布洛设计了新的字样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "juan-pablos",
+        "field": "contribution_scope",
+        "span": "S1 §美洲的印刷业 ¶2",
+        "claim": "与胡安·帕布洛有关的第二个印刷商是他的女婿佩德罗·欧恰特（Pedro Ocharte",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch07-ku-9e4e8167",
+        "field": "bibliographic_boundary",
+        "span": "S1 §美洲的印刷业 ¶2",
+        "claim": "这种形式在欧洲的《圣经》和其他宗教读本中常被采用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch07-ku-9e4e8167",
+        "field": "contents",
+        "span": "S1 §美国殖民地的书籍与报纸 ¶22",
+        "claim": "美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lima",
+        "field": "founded",
+        "span": "S1 §美洲的印刷业 ¶3",
+        "claim": "南美洲的第一家出版社成立于秘鲁的利马",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lima",
+        "field": "functions",
+        "span": "S1 §美洲的印刷业 ¶6",
+        "claim": "其他类似的报刊还有：1729年在危地马拉发行的《每月公报》、1744年发行的《利马公报》以及1785年发行 的《圣达菲公报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guatamala",
+        "field": "period",
+        "span": "S1 §美洲的印刷业 ¶5",
+        "claim": "美洲的第四家印刷厂在危地马拉成立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guatamala",
+        "field": "defining_claims",
+        "span": "S1 §美洲的印刷业 ¶6",
+        "claim": "其他类似的报刊还有：1729年在危地马拉发行的《每月公报》、1744年发行的《利马公报》以及1785年发行 的《圣达菲公报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "algonquin",
+        "field": "spatial_scope",
+        "span": "S1 §第一代美国人 ¶1",
+        "claim": "东北部的阿尔冈昆印第安人最先使用独木舟",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "algonquin",
+        "field": "period_role",
+        "span": "S1 §美国殖民地的书籍与报纸 ¶22",
+        "claim": "美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "plains",
+        "field": "spatial_scope",
+        "span": "S1 §第一代美国人 ¶2",
+        "claim": "游牧的平原印第安人发明了一种轻便可携带以供居住的圆锥形帐篷（图7.08）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "plains",
+        "field": "relation_to_design",
+        "span": "S1 §第一代美国人 ¶7",
+        "claim": "平原印第安人着实费了很多心思",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "plains",
+        "field": "period_role",
+        "span": "S1 §第一代美国人 ¶7",
+        "claim": "这也可能受到了平原印第安人迁徙习性的启发",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "plains",
+        "field": "period_role",
+        "span": "S1 §英国殖民者的到来 ¶6",
+        "claim": "这与平原印第安人传统的工具改良思路类似",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "windsor",
+        "field": "defining_claims",
+        "span": "S1 §英国殖民者的到来 ¶10",
+        "claim": "原来只在 英国乡下使用的细轴靠背的温莎椅(图7.10)代表着流行的第三种风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "windsor",
+        "field": "period",
+        "span": "S1 §英国殖民者的到来 ¶10",
+        "claim": "温莎椅实在太受欢迎了",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "windsor",
+        "field": "defining_claims",
+        "span": "S1 §英国殖民者的到来 ¶10",
+        "claim": "温莎椅进入了殖民地各阶层的家庭、酒馆、旅店以及公园和花园的户外场合",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch07-ku-9a8d4f19",
+        "field": "bibliographic_boundary",
+        "span": "S1 §美国殖民地的书籍与报纸 ¶64",
+        "claim": "将其改名为《宾夕法尼亚公报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch07-ku-9a8d4f19",
+        "field": "publication_year",
+        "span": "S1 §美国殖民地的书籍与报纸 ¶64",
+        "claim": "并将其刊载于《宾夕法尼亚公报》上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "akbar",
+        "field": "occupation",
+        "span": "S1 §·印度 ¶2",
+        "claim": "第一代皇帝阿克巴是包括书法在内的艺术活动的重要资 助人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "akbar",
+        "field": "birth_death",
+        "span": "S1 §·印度 ¶2",
+        "claim": "穆罕默德·胡赛因·阿克什米尔是阿克巴宫廷中最负盛名的书法家之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "akbar",
+        "field": "contribution_scope",
+        "span": "S1 §·印度 ¶3",
+        "claim": "阿克巴及其继承者贾汉吉、沙贾汗也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "akbar",
+        "field": "contribution_scope",
+        "span": "S1 §·印度 ¶3",
+        "claim": "国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴国王时代发展起来的细密画和书法",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "shah-jahan-2",
+        "field": "occupation",
+        "span": "S1 §·印度 ¶3",
+        "claim": "阿克巴及其继承者贾汉吉、沙贾汗也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "shah-jahan-2",
+        "field": "birth_death",
+        "span": "S1 §·印度 ¶3",
+        "claim": "在沙贾汗统治时代（1628—1658年）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "shah-jahan-2",
+        "field": "contribution_scope",
+        "span": "S1 §·印度 ¶3",
+        "claim": "沙贾汗对精巧奢侈事物的兴趣也在泰姬陵（图7.14）上有着鲜明体现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "akbar-2",
+        "field": "functions",
+        "span": "S1 §·印度 ¶2",
+        "claim": "第一代皇帝阿克巴是包括书法在内的艺术活动的重要资 助人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "akbar-2",
+        "field": "organizational_scope",
+        "span": "S1 §·印度 ¶3",
+        "claim": "国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴国王时代发展起来的细密画和书法",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gujerat",
+        "field": "functions",
+        "span": "S1 §·印度 ¶8",
+        "claim": "特别是在印度西部的古吉拉特邦是最发达的产业",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gujerat",
+        "field": "organizational_scope",
+        "span": "S1 §·印度 ¶8",
+        "claim": "古吉拉特邦的经济中心——港口城市苏拉特成了造船中心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch07-ku-390bbe3e",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 中国：明代和清代 ¶8",
+        "claim": "在作品《闲情偶寄》中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch07-ku-390bbe3e",
+        "field": "publication_year",
+        "span": "S1 §· 中国：明代和清代 ¶9",
+        "claim": "”（译者注：原文出自李渔《闲情偶寄·器玩部》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kamakura",
+        "field": "period_developed",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶1",
+        "claim": "在镰仓幕府时代（1185—1333年）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kamakura",
+        "field": "historical_context",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶2",
+        "claim": "而从镰仓时代开始形成的封建制度影响愈发广泛",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kamakura",
+        "field": "historical_context",
+        "span": "S1 §宝剑与火枪 ¶2",
+        "claim": "镰仓时代（被一些人认为是日本铸剑的黄金时期）精致且带有艺术气息的剑被替换成了更实用、一次性的武器",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kamakura",
+        "field": "process_steps",
+        "span": "S1 §陶瓷 ¶1",
+        "claim": "在镰仓时代，陶器生产在早期的萎靡之后恢复了活力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muromachi",
+        "field": "period_role",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶2",
+        "claim": "将军在1338年开启了新的幕府时代——室町时代",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "muromachi",
+        "field": "period_role",
+        "span": "S1 §陶瓷 ¶1",
+        "claim": "自1338年室町时代以后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ginza",
+        "field": "founded",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+        "claim": "人们称之为“ $^{2}$ ”（译者注：座",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ginza",
+        "field": "historical_role",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+        "claim": "“ $^{2}$ ”在14世纪成为一股很强的势力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ginza",
+        "field": "functions",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+        "claim": "东京的“ $^{2}$ 人 $^{2}$ ”的意思是银座",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ginza",
+        "field": "organizational_scope",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶3",
+        "claim": "日本的“ $^{2}$ ”与欧洲行会有一些相似之处",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tokugawa-ieyasu",
+        "field": "occupation",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶4",
+        "claim": "德川家康成立了德川幕府统治日本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tokugawa-ieyasu",
+        "field": "contribution_scope",
+        "span": "S1 §印刷与书法 ¶4",
+        "claim": "德川家康在1603年开启了德川幕府时代",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "atakebune",
+        "field": "historical_context",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶5",
+        "claim": "其中最大的船只叫作“安宅船”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "atakebune",
+        "field": "period_developed",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶5",
+        "claim": "织田信长下令建造六艘铁甲安宅船",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "red-seal",
+        "field": "occupation",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶6",
+        "claim": "如带有武装的朱印船经德川幕府授予朱印",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "red-seal",
+        "field": "contribution_scope",
+        "span": "S1 §· 日本：镰仓时代到江户时代早期 ¶6",
+        "claim": "朱印船比葡萄牙克拉克商船稍小",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "uchigatana-undated",
+        "field": "format_structure",
+        "span": "S1 §宝剑与火枪 ¶2",
+        "claim": "用剑进行白刃战的日本武士采用一种新样式的剑“打刀”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "uchigatana-undated",
+        "field": "design_analysis",
+        "span": "S1 §宝剑与火枪 ¶2",
+        "claim": "打刀起初的质量不佳",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "uchigatana-undated",
+        "field": "design_analysis",
+        "span": "S1 §宝剑与火枪 ¶2",
+        "claim": "取而代之的是被称之为“大小对刀”的一长一短两把打刀",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seto",
+        "field": "relation_to_design",
+        "span": "S1 §陶瓷 ¶1",
+        "claim": "在濑户成立了一间制造工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seto",
+        "field": "period_role",
+        "span": "S1 §陶瓷 ¶1",
+        "claim": "濑户陶工们开始生产茶碗、盘子、 茶碟、瓶子和其他满足国内消费需求的物件",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seto",
+        "field": "spatial_scope",
+        "span": "S1 §陶瓷 ¶1",
+        "claim": "濑户以及其他五个城市是日本陶艺成就最高的地方",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "go-yozei",
+        "field": "historical_context",
+        "span": "S1 §印刷与书法 ¶3",
+        "claim": "这些战利品献给了后阳成天皇",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "go-yozei",
+        "field": "period_developed",
+        "span": "S1 §印刷与书法 ¶3",
+        "claim": "后阳成天皇启用了一套日语字型",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "maya",
+        "field": "functions",
+        "claim": "现作“墨西哥”的玛雅和阿兹特克以及安第斯山脉的印加",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maya",
+        "field": "organizational_scope",
+        "claim": "其中，玛雅最为古老，并在公元900年左右达到帝国的鼎盛时期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maya",
+        "field": "products_services",
+        "claim": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maya",
+        "field": "organizational_scope",
+        "claim": "玛雅人第一次创造了带插画的折叠书来记录他们的社会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §土著人的手稿和手抄本 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maya",
+        "field": "organizational_scope",
+        "claim": "玛雅人开始制造一种叫作Huan的纸张",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §土著人的手稿和手抄本 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aztecs",
+        "field": "functions",
+        "claim": "现作“墨西哥”的玛雅和阿兹特克以及安第斯山脉的印加",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aztecs",
+        "field": "organizational_scope",
+        "claim": "阿兹特克使用的语言是纳瓦特尔语",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aztecs",
+        "field": "organizational_scope",
+        "claim": "阿兹特克被西班牙人征服",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aztecs",
+        "field": "products_services",
+        "claim": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aztecs",
+        "field": "organizational_scope",
+        "claim": "阿兹特克人有一套精密的历法",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inca",
+        "field": "functions",
+        "claim": "现作“墨西哥”的玛雅和阿兹特克以及安第斯山脉的印加",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inca",
+        "field": "organizational_scope",
+        "claim": "印加在现今隶属秘鲁的库斯科建都",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inca",
+        "field": "historical_role",
+        "claim": "印加已经发展成为一个超过1,200万人口的帝国",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inca",
+        "field": "products_services",
+        "claim": "而当时的玛雅人、阿兹特克人、印加人和其他土著人已经掌握了诸如模具生产小型泥塑像这样高度发达的工艺技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inca",
+        "field": "organizational_scope",
+        "claim": "印加也有发达的制陶传统",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "nahuatl",
+        "field": "functions",
+        "claim": "阿兹特克使用的语言是纳瓦特尔语",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "nahuatl",
+        "field": "organizational_scope",
+        "claim": "全书用西班牙语和纳瓦特尔语手写",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §土著人的手稿和手抄本 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mexica",
+        "field": "functions",
+        "claim": "这些区域包括：起源于原被称作“墨西卡”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mexica",
+        "field": "organizational_scope",
+        "claim": "埃斯皮诺萨在处理书中标题首字母时使用了罗马字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sun-stone",
+        "field": "occupation",
+        "claim": "即现今为人所知的太阳石",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sun-stone",
+        "field": "contribution_scope",
+        "claim": "太阳石刻成于1479年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sun-stone",
+        "field": "contribution_scope",
+        "claim": "太阳石直径12英尺（3.657,6米）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §拉丁美洲 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sun-stone",
+        "field": "contribution_scope",
+        "claim": "太阳石正中心刻着阿兹特克人的太阳神托纳蒂乌的脸",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "partial",
+            "reason": "S1 §拉丁美洲 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "juan-cromberger",
+        "field": "occupation",
+        "claim": "塞维利亚的印刷商胡安·克伦伯格成立了墨西哥地区也是新大陆的第一家印刷企业",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "juan-cromberger",
+        "field": "contribution_scope",
+        "claim": "建立了名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "juan-pablos",
+        "field": "occupation",
+        "claim": "他和之后改名为胡安·帕布洛的乔瓦尼·佩奥利签订了合约一起经营公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "juan-pablos",
+        "field": "contribution_scope",
+        "claim": "他为胡安·帕布洛设计了新的字样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "juan-pablos",
+        "field": "contribution_scope",
+        "claim": "与胡安·帕布洛有关的第二个印刷商是他的女婿佩德罗·欧恰特（Pedro Ocharte",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch07-ku-9e4e8167",
+        "field": "bibliographic_boundary",
+        "claim": "这种形式在欧洲的《圣经》和其他宗教读本中常被采用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch07-ku-9e4e8167",
+        "field": "contents",
+        "claim": "美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美国殖民地的书籍与报纸 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lima",
+        "field": "founded",
+        "claim": "南美洲的第一家出版社成立于秘鲁的利马",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lima",
+        "field": "functions",
+        "claim": "其他类似的报刊还有：1729年在危地马拉发行的《每月公报》、1744年发行的《利马公报》以及1785年发行 的《圣达菲公报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guatamala",
+        "field": "period",
+        "claim": "美洲的第四家印刷厂在危地马拉成立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guatamala",
+        "field": "defining_claims",
+        "claim": "其他类似的报刊还有：1729年在危地马拉发行的《每月公报》、1744年发行的《利马公报》以及1785年发行 的《圣达菲公报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美洲的印刷业 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "algonquin",
+        "field": "spatial_scope",
+        "claim": "东北部的阿尔冈昆印第安人最先使用独木舟",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §第一代美国人 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "algonquin",
+        "field": "period_role",
+        "claim": "美国最早的《圣经》是用阿尔冈昆印第安人的语言印制成的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美国殖民地的书籍与报纸 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "plains",
+        "field": "spatial_scope",
+        "claim": "游牧的平原印第安人发明了一种轻便可携带以供居住的圆锥形帐篷（图7.08）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §第一代美国人 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "plains",
+        "field": "relation_to_design",
+        "claim": "平原印第安人着实费了很多心思",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §第一代美国人 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "plains",
+        "field": "period_role",
+        "claim": "这也可能受到了平原印第安人迁徙习性的启发",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "partial",
+            "reason": "S1 §第一代美国人 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "plains",
+        "field": "period_role",
+        "claim": "这与平原印第安人传统的工具改良思路类似",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §英国殖民者的到来 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "windsor",
+        "field": "defining_claims",
+        "claim": "原来只在 英国乡下使用的细轴靠背的温莎椅(图7.10)代表着流行的第三种风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §英国殖民者的到来 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "windsor",
+        "field": "period",
+        "claim": "温莎椅实在太受欢迎了",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §英国殖民者的到来 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "windsor",
+        "field": "defining_claims",
+        "claim": "温莎椅进入了殖民地各阶层的家庭、酒馆、旅店以及公园和花园的户外场合",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §英国殖民者的到来 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch07-ku-9a8d4f19",
+        "field": "bibliographic_boundary",
+        "claim": "将其改名为《宾夕法尼亚公报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美国殖民地的书籍与报纸 ¶64 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch07-ku-9a8d4f19",
+        "field": "publication_year",
+        "claim": "并将其刊载于《宾夕法尼亚公报》上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §美国殖民地的书籍与报纸 ¶64 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "akbar",
+        "field": "occupation",
+        "claim": "第一代皇帝阿克巴是包括书法在内的艺术活动的重要资 助人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "akbar",
+        "field": "birth_death",
+        "claim": "穆罕默德·胡赛因·阿克什米尔是阿克巴宫廷中最负盛名的书法家之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "akbar",
+        "field": "contribution_scope",
+        "claim": "阿克巴及其继承者贾汉吉、沙贾汗也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "akbar",
+        "field": "contribution_scope",
+        "claim": "国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴国王时代发展起来的细密画和书法",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "shah-jahan-2",
+        "field": "occupation",
+        "claim": "阿克巴及其继承者贾汉吉、沙贾汗也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "shah-jahan-2",
+        "field": "birth_death",
+        "claim": "在沙贾汗统治时代（1628—1658年）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "shah-jahan-2",
+        "field": "contribution_scope",
+        "claim": "沙贾汗对精巧奢侈事物的兴趣也在泰姬陵（图7.14）上有着鲜明体现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "akbar-2",
+        "field": "functions",
+        "claim": "第一代皇帝阿克巴是包括书法在内的艺术活动的重要资 助人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "akbar-2",
+        "field": "organizational_scope",
+        "claim": "国王对于黄金和珠宝制成的贵重宝物的兴趣远远大于阿克巴国王时代发展起来的细密画和书法",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gujerat",
+        "field": "functions",
+        "claim": "特别是在印度西部的古吉拉特邦是最发达的产业",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gujerat",
+        "field": "organizational_scope",
+        "claim": "古吉拉特邦的经济中心——港口城市苏拉特成了造船中心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch07-ku-390bbe3e",
+        "field": "bibliographic_boundary",
+        "claim": "在作品《闲情偶寄》中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §中国：明代和清代 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch07-ku-390bbe3e",
+        "field": "publication_year",
+        "claim": "”（译者注：原文出自李渔《闲情偶寄·器玩部》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §中国：明代和清代 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kamakura",
+        "field": "period_developed",
+        "claim": "在镰仓幕府时代（1185—1333年）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kamakura",
+        "field": "historical_context",
+        "claim": "而从镰仓时代开始形成的封建制度影响愈发广泛",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kamakura",
+        "field": "historical_context",
+        "claim": "镰仓时代（被一些人认为是日本铸剑的黄金时期）精致且带有艺术气息的剑被替换成了更实用、一次性的武器",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "partial",
+            "reason": "S1 §宝剑与火枪 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "kamakura",
+        "field": "process_steps",
+        "claim": "在镰仓时代，陶器生产在早期的萎靡之后恢复了活力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §陶瓷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muromachi",
+        "field": "period_role",
+        "claim": "将军在1338年开启了新的幕府时代——室町时代",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "muromachi",
+        "field": "period_role",
+        "claim": "自1338年室町时代以后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §陶瓷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ginza",
+        "field": "founded",
+        "claim": "人们称之为“ $^{2}$ ”（译者注：座",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ginza",
+        "field": "historical_role",
+        "claim": "“ $^{2}$ ”在14世纪成为一股很强的势力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ginza",
+        "field": "functions",
+        "claim": "东京的“ $^{2}$ 人 $^{2}$ ”的意思是银座",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ginza",
+        "field": "organizational_scope",
+        "claim": "日本的“ $^{2}$ ”与欧洲行会有一些相似之处",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tokugawa-ieyasu",
+        "field": "occupation",
+        "claim": "德川家康成立了德川幕府统治日本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tokugawa-ieyasu",
+        "field": "contribution_scope",
+        "claim": "德川家康在1603年开启了德川幕府时代",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印刷与书法 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "atakebune",
+        "field": "historical_context",
+        "claim": "其中最大的船只叫作“安宅船”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "atakebune",
+        "field": "period_developed",
+        "claim": "织田信长下令建造六艘铁甲安宅船",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "red-seal",
+        "field": "occupation",
+        "claim": "如带有武装的朱印船经德川幕府授予朱印",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "red-seal",
+        "field": "contribution_scope",
+        "claim": "朱印船比葡萄牙克拉克商船稍小",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §日本：镰仓时代到江户时代早期 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "uchigatana-undated",
+        "field": "format_structure",
+        "claim": "用剑进行白刃战的日本武士采用一种新样式的剑“打刀”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §宝剑与火枪 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "uchigatana-undated",
+        "field": "design_analysis",
+        "claim": "打刀起初的质量不佳",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §宝剑与火枪 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "uchigatana-undated",
+        "field": "design_analysis",
+        "claim": "取而代之的是被称之为“大小对刀”的一长一短两把打刀",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §宝剑与火枪 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seto",
+        "field": "relation_to_design",
+        "claim": "在濑户成立了一间制造工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §陶瓷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seto",
+        "field": "period_role",
+        "claim": "濑户陶工们开始生产茶碗、盘子、 茶碟、瓶子和其他满足国内消费需求的物件",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §陶瓷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seto",
+        "field": "spatial_scope",
+        "claim": "濑户以及其他五个城市是日本陶艺成就最高的地方",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §陶瓷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "go-yozei",
+        "field": "historical_context",
+        "claim": "这些战利品献给了后阳成天皇",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印刷与书法 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "go-yozei",
+        "field": "period_developed",
+        "claim": "后阳成天皇启用了一套日语字型",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch07",
+            "verdict": "supported",
+            "reason": "S1 §印刷与书法 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

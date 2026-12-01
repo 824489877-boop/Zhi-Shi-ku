@@ -1,0 +1,5285 @@
+{
+  "chapter": 36,
+  "title": "第36章 亚洲：日本",
+  "source": "step3/source/chapter-36.md",
+  "sha256": "e32e41b31873ef53a371fbf883387e6e6fa10b570c980ccb14157c1d13077dfc",
+  "cards": [
+    {
+      "slug": "mci",
+      "path": "step3/build/units/institutions/mci.md",
+      "ku_id": "units/institutions/mci",
+      "type": "institution",
+      "doc_id": "ch36",
+      "title": "商工部（MCI）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-f66b73f7",
+      "path": "step3/build/units/publications/ch36-ku-f66b73f7.md",
+      "ku_id": "units/publications/ch36-ku-f66b73f7",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "制造（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "keiji-kobo",
+      "path": "step3/build/units/persons/keiji-kobo.md",
+      "ku_id": "units/persons/keiji-kobo",
+      "type": "person",
+      "doc_id": "ch36",
+      "title": "工坊（Keiji Kobo）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-cf340b9c",
+      "path": "step3/build/units/publications/ch36-ku-cf340b9c.md",
+      "ku_id": "units/publications/ch36-ku-cf340b9c",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "海报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-6e7ead09",
+      "path": "step3/build/units/publications/ch36-ku-6e7ead09.md",
+      "ku_id": "units/publications/ch36-ku-6e7ead09",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "商业艺术（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-fa986095",
+      "path": "step3/build/units/publications/ch36-ku-fa986095.md",
+      "ku_id": "units/publications/ch36-ku-fa986095",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "日本（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "mavo",
+      "path": "step3/build/units/movements/mavo.md",
+      "ku_id": "units/movements/mavo",
+      "type": "movement",
+      "doc_id": "ch36",
+      "title": "马沃（Mavo）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-1ad211b2",
+      "path": "step3/build/units/publications/ch36-ku-1ad211b2.md",
+      "ku_id": "units/publications/ch36-ku-1ad211b2",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "摄影（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-2ef4db69",
+      "path": "step3/build/units/publications/ch36-ku-2ef4db69.md",
+      "ku_id": "units/publications/ch36-ku-2ef4db69",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "日报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-146250e1",
+      "path": "step3/build/units/publications/ch36-ku-146250e1.md",
+      "ku_id": "units/publications/ch36-ku-146250e1",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "创作（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-b88c3e3e",
+      "path": "step3/build/units/institutions/ch36-ku-b88c3e3e.md",
+      "ku_id": "units/institutions/ch36-ku-b88c3e3e",
+      "type": "institution",
+      "doc_id": "ch36",
+      "title": "画海报（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mukei",
+      "path": "step3/build/units/institutions/mukei.md",
+      "ku_id": "units/institutions/mukei",
+      "type": "institution",
+      "doc_id": "ch36",
+      "title": "无相（Mukei）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-ebae5b9a",
+      "path": "step3/build/units/publications/ch36-ku-ebae5b9a.md",
+      "ku_id": "units/publications/ch36-ku-ebae5b9a",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "女性指南（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-580d942f",
+      "path": "step3/build/units/publications/ch36-ku-580d942f.md",
+      "ku_id": "units/publications/ch36-ku-580d942f",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "商业艺术家（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-02f60f34",
+      "path": "step3/build/units/publications/ch36-ku-02f60f34.md",
+      "ku_id": "units/publications/ch36-ku-02f60f34",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "东京小精灵（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-2519dfcd",
+      "path": "step3/build/units/publications/ch36-ku-2519dfcd.md",
+      "ku_id": "units/publications/ch36-ku-2519dfcd",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "晨星（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "fujishima-takeji",
+      "path": "step3/build/units/persons/fujishima-takeji.md",
+      "ku_id": "units/persons/fujishima-takeji",
+      "type": "person",
+      "doc_id": "ch36",
+      "title": "藤岛武二（Fujishima Takeji）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "yosano-akiko",
+      "path": "step3/build/units/persons/yosano-akiko.md",
+      "ku_id": "units/persons/yosano-akiko",
+      "type": "person",
+      "doc_id": "ch36",
+      "title": "谢野晶子（Yosano Akiko）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-b6326c7b",
+      "path": "step3/build/units/publications/ch36-ku-b6326c7b.md",
+      "ku_id": "units/publications/ch36-ku-b6326c7b",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "胡子（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "sanka",
+      "path": "step3/build/units/movements/sanka.md",
+      "ku_id": "units/movements/sanka",
+      "type": "movement",
+      "doc_id": "ch36",
+      "title": "三卡（Sanka）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-bd625f27",
+      "path": "step3/build/units/publications/ch36-ku-bd625f27.md",
+      "ku_id": "units/publications/ch36-ku-bd625f27",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "古贺（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-538a7f6a",
+      "path": "step3/build/units/publications/ch36-ku-538a7f6a.md",
+      "ku_id": "units/publications/ch36-ku-538a7f6a",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "上海（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-a22ca9ed",
+      "path": "step3/build/units/publications/ch36-ku-a22ca9ed.md",
+      "ku_id": "units/publications/ch36-ku-a22ca9ed",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "条约（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-72e8f709",
+      "path": "step3/build/units/publications/ch36-ku-72e8f709.md",
+      "ku_id": "units/publications/ch36-ku-72e8f709",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "通亚日报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-bfe120ba",
+      "path": "step3/build/units/publications/ch36-ku-bfe120ba.md",
+      "ku_id": "units/publications/ch36-ku-bfe120ba",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "韩国日报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "jean-dunand",
+      "path": "step3/build/units/persons/jean-dunand.md",
+      "ku_id": "units/persons/jean-dunand",
+      "type": "person",
+      "doc_id": "ch36",
+      "title": "·杜南（Jean Dunand）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kinome-sha",
+      "path": "step3/build/units/institutions/kinome-sha.md",
+      "ku_id": "units/institutions/kinome-sha",
+      "type": "institution",
+      "doc_id": "ch36",
+      "title": "基诺美莎（Kinome-sha）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "katsuhei",
+      "path": "step3/build/units/institutions/katsuhei.md",
+      "ku_id": "units/institutions/katsuhei",
+      "type": "institution",
+      "doc_id": "ch36",
+      "title": "学生丰口克平（Katsuhei）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "christine-frederick-4",
+      "path": "step3/build/units/persons/christine-frederick-4.md",
+      "ku_id": "units/persons/christine-frederick-4",
+      "type": "person",
+      "doc_id": "ch36",
+      "title": "克里斯丁·弗雷德里克（Christine Frederick）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-6d9bb123",
+      "path": "step3/build/units/publications/ch36-ku-6d9bb123.md",
+      "ku_id": "units/publications/ch36-ku-6d9bb123",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "法案（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-428a2c2f",
+      "path": "step3/build/units/publications/ch36-ku-428a2c2f.md",
+      "ku_id": "units/publications/ch36-ku-428a2c2f",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "白桦（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "hiraoka-gompachiro",
+      "path": "step3/build/units/persons/hiraoka-gompachiro.md",
+      "ku_id": "units/persons/hiraoka-gompachiro",
+      "type": "person",
+      "doc_id": "ch36",
+      "title": "平冈（Hiraoka Gompachiro）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-f27fd443",
+      "path": "step3/build/units/publications/ch36-ku-f27fd443.md",
+      "ku_id": "units/publications/ch36-ku-f27fd443",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "广告世界（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-2fd50607",
+      "path": "step3/build/units/publications/ch36-ku-2fd50607.md",
+      "ku_id": "units/publications/ch36-ku-2fd50607",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "资生堂月刊（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-7745b9e7",
+      "path": "step3/build/units/publications/ch36-ku-7745b9e7.md",
+      "ku_id": "units/publications/ch36-ku-7745b9e7",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "死刑宣告（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-d9d51684",
+      "path": "step3/build/units/publications/ch36-ku-d9d51684.md",
+      "ku_id": "units/publications/ch36-ku-d9d51684",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "萩原（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-63cd6510",
+      "path": "step3/build/units/publications/ch36-ku-63cd6510.md",
+      "ku_id": "units/publications/ch36-ku-63cd6510",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "柏林画报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-9b263a4f",
+      "path": "step3/build/units/publications/ch36-ku-9b263a4f.md",
+      "ku_id": "units/publications/ch36-ku-9b263a4f",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "新女性（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-4ac0203b",
+      "path": "step3/build/units/publications/ch36-ku-4ac0203b.md",
+      "ku_id": "units/publications/ch36-ku-4ac0203b",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "摄影时报（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-139bd1ce",
+      "path": "step3/build/units/publications/ch36-ku-139bd1ce.md",
+      "ku_id": "units/publications/ch36-ku-139bd1ce",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "用主义（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch36-ku-f5a65fa3",
+      "path": "step3/build/units/publications/ch36-ku-f5a65fa3.md",
+      "ku_id": "units/publications/ch36-ku-f5a65fa3",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "满洲国（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-d2c3c09c",
+      "path": "step3/build/units/publications/ch36-ku-d2c3c09c.md",
+      "ku_id": "units/publications/ch36-ku-d2c3c09c",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "台湾民俗（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-7d1699a9",
+      "path": "step3/build/units/publications/ch36-ku-7d1699a9.md",
+      "ku_id": "units/publications/ch36-ku-7d1699a9",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "汉城新闻报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-657db876",
+      "path": "step3/build/units/publications/ch36-ku-657db876.md",
+      "ku_id": "units/publications/ch36-ku-657db876",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "汉城报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-0069fd9b",
+      "path": "step3/build/units/publications/ch36-ku-0069fd9b.md",
+      "ku_id": "units/publications/ch36-ku-0069fd9b",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "汉城周刊（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-c48c0a4b",
+      "path": "step3/build/units/publications/ch36-ku-c48c0a4b.md",
+      "ku_id": "units/publications/ch36-ku-c48c0a4b",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "国会公报（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-98da31e6",
+      "path": "step3/build/units/publications/ch36-ku-98da31e6.md",
+      "ku_id": "units/publications/ch36-ku-98da31e6",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "白潮（第36章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch36-ku-d864a54a",
+      "path": "step3/build/units/publications/ch36-ku-d864a54a.md",
+      "ku_id": "units/publications/ch36-ku-d864a54a",
+      "type": "publication",
+      "doc_id": "ch36",
+      "title": "圣经（第36章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "card": "jean-dunand",
+      "field": "occupation",
+      "span": "S1 §· 法国的影响 ¶2",
+      "quote": "20世纪20年代，漆器工艺师菅原（Sugawara Seizo）、艾琳·格瑞（Eileen Gray）教授和让·杜南（Jean Dunand）致力于如何将漆技术应用于法国现代家具的生产制造中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jean-dunand",
+      "field": "contribution_scope",
+      "span": "S1 §· 法国的影响 ¶3",
+      "quote": "山崎确实在巴黎学习过欧洲设计，在那里他结识了让·杜南（Jean Dunand）和其他法国装饰艺术家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mukei",
+      "field": "founded",
+      "span": "S1 §· 法国的影响 ¶3",
+      "quote": "当津田信夫返回日本后，他开始推广现代主义风格，由一些年轻的工艺师共同参与，在1926年成立了一个团体称之为无相（Mukei）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "mukei",
+      "field": "functions",
+      "span": "S1 §· 法国的影响 ¶3",
+      "quote": "无相的工艺师们创作的特点是现代风格与形态的结合，起源于西方，并结合了日本的工艺技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mukei",
+      "field": "organizational_scope",
+      "span": "S1 §· 法国的影响 ¶3",
+      "quote": "不像欧洲先锋派的一些艺术家们，无相设计师们的目标非常多变，到了1933年，由于没有稳固的方案，设计成员们逐渐解散了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mukei",
+      "field": "products_services",
+      "span": "S1 §· 法国的影响 ¶4",
+      "quote": "但松田冈依旧从属于无相团体，并成为并木（Namiki）制造公司的艺术总监，他开发了一系列漆艺钢笔，并在全世界范围内推出。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mci",
+      "field": "functions",
+      "span": "S1 §·工业合理化运动 ¶2",
+      "quote": "786 交给了商工部（MCI）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mci",
+      "field": "founded",
+      "span": "S1 §·工业合理化运动 ¶3",
+      "quote": "新的商工部成立后，吉野信次始终将焦点放在国际贸易上。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "mci",
+      "field": "organizational_scope",
+      "span": "S1 §·工业合理化运动 ¶3",
+      "quote": "1926年，商工部成立了国内产品促进委员会，意在由国外进口转向国家自产以减少贸易赤字。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mci",
+      "field": "organizational_scope",
+      "span": "S1 §·工业合理化运动 ¶3",
+      "quote": "同年，吉野信次推进了商工部评议委员会的成立，希望这一机构能长远看待日本经济问题并为商工部提出建设性意见。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mci",
+      "field": "organizational_scope",
+      "span": "S1 §·工业合理化运动 ¶4",
+      "quote": "1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-f66b73f7",
+      "field": "core_arguments",
+      "span": "S1 §· 发展设计的策略 ¶1",
+      "quote": "但是这一时期日本在工业上最大的成功，不是大规模生产消费品（因为它认为这不是经济发展的主要方面），而是发展重工业和生产制造军事装备。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch36-ku-f66b73f7",
+      "field": "publication_year",
+      "span": "S1 §· 发展设计的策略 ¶3",
+      "quote": "在20世纪初，明治管理者将关注重点放在重工业制造和军事产品及军事辅助产品的创造上，并在这些领域不断减少对国外专家的依赖。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-f66b73f7",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 发展设计的策略 ¶4",
+      "quote": "与此同时，一个新兴的中产阶级开始探索源自西方和日本文化中的一种潜在的新型生活方式，选定设计组和制造组，特别是家具、家电、日用品和时装行业等方面，新式样品和产品的创造标志着文化的重大变革。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-f66b73f7",
+      "field": "contents",
+      "span": "S1 §· 法国的影响 ¶2",
+      "quote": "20世纪20年代，漆器工艺师菅原（Sugawara Seizo）、艾琳·格瑞（Eileen Gray）教授和让·杜南（Jean Dunand）致力于如何将漆技术应用于法国现代家具的生产制造中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-f66b73f7",
+      "field": "contents",
+      "span": "S1 §· 法国的影响 ¶3",
+      "quote": "这一作品结合了几何图形——圆柱形、直线条和球体，花瓶的形态就像是从俄罗斯结构主 义过渡到法国的装饰风格，1927年内藤春治制造的青铜挂钟则强烈反对环绕在钟面周围的不同形状的组合，因为它像是运用了一种折中主义的设计方法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kinome-sha",
+      "field": "founded",
+      "span": "S1 §·工业合理化运动 ¶13",
+      "quote": "1927年，他和三个搭档共同成立了基诺美莎（Kinome-sha）工作室，旨在设计可供大规模生产的中等价位家具。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "kinome-sha",
+      "field": "products_services",
+      "span": "S1 §·工业合理化运动 ¶13",
+      "quote": "然而，在他们找到模型生产厂商前，Moriya就离开了人世，基诺美莎工作室也就终止了这些活动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "keiji-kobo",
+      "field": "occupation",
+      "span": "S1 §·工业合理化运动 ¶5",
+      "quote": "通过赞助艺术展览，组织工匠训练工坊和外派工程师和设计师到全国各地提出工艺生产意见，工业艺术研究所将其成果传播到国内的各个学校、公司、商会和专业组织。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "keiji-kobo",
+      "field": "birth_death",
+      "span": "S1 §·工业合理化运动 ¶9",
+      "quote": "而他在日本期间，曾经为群马县的井上福一郎（Inoue Fusaichiro, 1898—1993）工坊进行了大量创作。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "keiji-kobo",
+      "field": "contribution_scope",
+      "span": "S1 §·工业合理化运动 ¶9",
+      "quote": "在他众多的设计作品中，其中有一架台灯高度复刻了1924年威廉·华根菲尔德和卡尔·朱恩克斯在莫霍利·纳吉的包豪斯金属工坊中共同设计的塑料玻璃铬金台灯。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "keiji-kobo",
+      "field": "contribution_scope",
+      "span": "S1 §·工业合理化运动 ¶14",
+      "quote": "1928年10月，工业艺术研究所成立短短几个月后，东京艺术与技术高校室内设计教授藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计工作室，名为形而工坊（Keiji Kobo）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "keiji-kobo",
+      "field": "contribution_scope",
+      "span": "S1 §·工业合理化运动 ¶15",
+      "quote": "然而，很大程度上因为没有分销系统、市场和使用地，形而工坊的设计作品并未大批量生产，但它们却被保存下来，成为了日本现代主义艺术家敏锐性的象征，它的生产技术也对二战后的日本设计师产生了深远的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "katsuhei",
+      "field": "functions",
+      "span": "S1 §·工业合理化运动 ¶6",
+      "quote": "在第二次世界大战后，它曾培育出了丰口克平（Katsuhei, 1905—1991）、剑持勇（1912—1971）、渡边力（1911—2013）、小杉二郎（1915—1981）、小池朝雄（1913—1992）和芳武茂介（1909—1993）等声名赫赫的",
+      "scope": "source_claim"
+    },
+    {
+      "card": "katsuhei",
+      "field": "organizational_scope",
+      "span": "S1 §·工业合理化运动 ¶14",
+      "quote": "其设计成员有该校的学生丰口克平（Katsuhei）、小林登（生卒不详）和松本正雄（Matsumoto Masao，生卒不详）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "christine-frederick-4",
+      "field": "occupation",
+      "span": "S1 §·生活方式改革和西式产品 ¶10",
+      "quote": "1915年左右，克里斯丁·弗雷德里克（Christine Frederick）在美国掀起了一场家庭效率的改革之风。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "christine-frederick-4",
+      "field": "contribution_scope",
+      "span": "S1 §·生活方式改革和西式产品 ¶11",
+      "quote": "它们与克里斯丁·弗雷德里克倡导的不同之处在于弗雷德里克主张厨房应将各种家电融合在一起。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-ebae5b9a",
+      "field": "publication_year",
+      "span": "S1 §·生活方式改革和西式产品 ¶10",
+      "quote": "其中最著名的当属羽仁元子（Hani Motoko, 1873—1957），著名女性畅读杂志《女性指南》的出版商。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-ebae5b9a",
+      "field": "contents",
+      "span": "S1 §·生活方式改革和西式产品 ¶10",
+      "quote": "截至1913年，《女 性指南》的邮购部门为员工提供了工作台，这些凸起的工作台安装了抽屉、分隔区和架子，用以存放厨房用具和事物。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-ebae5b9a",
+      "field": "contents",
+      "span": "S1 §·生活方式改革和西式产品 ¶11",
+      "quote": "在 1917 年的 “高效” 活动中，《女性指南》出台计划，意欲将两个厨房整合成一个高效工作台。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-ebae5b9a",
+      "field": "bibliographic_boundary",
+      "span": "S1 §前卫和无产阶级美术 ¶7",
+      "quote": "在早期的工作生涯中，村山为儿童杂志和《女性指南》绘画插画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-6d9bb123",
+      "field": "publication_year",
+      "span": "S1 §·重工业和交通 ¶9",
+      "quote": "1906年，日本出台《铁路国有法案》。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-6d9bb123",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·重工业和交通 ¶9",
+      "quote": "在该法案下，大部分的日本铁路私人企业归日本政府铁路管治。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-02f60f34",
+      "field": "publication_year",
+      "span": "S1 §·平面设计 ¶2",
+      "quote": "1905年，插画幽默杂志《东京小精灵》开始发行。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-02f60f34",
+      "field": "contents",
+      "span": "S1 §·平面设计 ¶3",
+      "quote": "《东京小精灵》由北泽乐天（1876—1955）创作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-02f60f34",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·平面设计 ¶4",
+      "quote": "在《东京小精灵》10年的发展期间，也出现了其他的印刷界里程碑作品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-2519dfcd",
+      "field": "publication_year",
+      "span": "S1 §平面设计的诞生 ¶1",
+      "quote": "20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-2519dfcd",
+      "field": "contents",
+      "span": "S1 §平面设计的诞生 ¶1",
+      "quote": "1900年到1908年《晨星》创立到结束期间，艺术家藤岛武二（Fujishima Takeji, 1867—1943）为其设计的封面表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-2519dfcd",
+      "field": "contents",
+      "span": "S1 §平面设计的诞生 ¶1",
+      "quote": "事实上，1904年，《晨星》发表了一篇关于穆夏的文章。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-428a2c2f",
+      "field": "publication_year",
+      "span": "S1 §平面设计的诞生 ¶1",
+      "quote": "20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-428a2c2f",
+      "field": "contents",
+      "span": "S1 §平面设计的诞生 ¶1",
+      "quote": "为《白桦》设计封面的艺术家们开始在1910年发布出版物，包括英国的陶艺家伯纳德·里奇，他的平面设计作品彰显着一种艺术与工艺的美感，而非新艺术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fujishima-takeji",
+      "field": "birth_death",
+      "span": "S1 §平面设计的诞生 ¶1",
+      "quote": "1900年到1908年《晨星》创立到结束期间，艺术家藤岛武二（Fujishima Takeji, 1867—1943）为其设计的封面表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "fujishima-takeji",
+      "field": "occupation",
+      "span": "S1 §平面设计的诞生 ¶2",
+      "quote": "1905年，藤岛武二（Fujishima Takeji）去欧洲继续艺术学习之路前，他是一名书本封面设计师，主要是为女性诗人谢野晶子（Yosano Akiko）设计书本封面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fujishima-takeji",
+      "field": "contribution_scope",
+      "span": "S1 §平面设计的诞生 ¶2",
+      "quote": "藤岛武二试图在作品中展现出谢野晶子诗歌中的激情澎湃，从而也为这本书在日本文学界产生的强烈影响起到了推波助澜的作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "yosano-akiko",
+      "field": "occupation",
+      "span": "S1 §平面设计的诞生 ¶2",
+      "quote": "1905年，藤岛武二（Fujishima Takeji）去欧洲继续艺术学习之路前，他是一名书本封面设计师，主要是为女性诗人谢野晶子（Yosano Akiko）设计书本封面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "yosano-akiko",
+      "field": "contribution_scope",
+      "span": "S1 §平面设计的诞生 ¶2",
+      "quote": "1901年，他在谢野晶子感性诗集的封面绘画了一颗箭穿过的心，心里面绘制了女人的脸庞和散落的头发（图36.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "yosano-akiko",
+      "field": "contribution_scope",
+      "span": "S1 §平面设计的诞生 ¶2",
+      "quote": "藤岛武二试图在作品中展现出谢野晶子诗歌中的激情澎湃，从而也为这本书在日本文学界产生的强烈影响起到了推波助澜的作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hiraoka-gompachiro",
+      "field": "birth_death",
+      "span": "S1 §美人画海报 ¶4",
+      "quote": "1913年，平冈（Hiraoka Gompachiro）（生卒不详）运用桥口五叶的方式，绘画了一名身着华丽图样和服，手拿日本传统琵琶的女子。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "hiraoka-gompachiro",
+      "field": "occupation",
+      "span": "S1 §美人画海报 ¶4",
+      "quote": "不同于独立艺术家桥口五叶和平冈，杉浦非水于1910年加入了三越1909年创立的艺术部，成为了首席设计师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-cf340b9c",
+      "field": "publication_year",
+      "span": "S1 §·平面设计 ¶1",
+      "quote": "1903年，日本第 一幅石版印刷麒麟啤酒宣传海报诞生了。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-cf340b9c",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·平面设计 ¶6",
+      "quote": "由于汉字、平假名和片假名的总数量趋向于几千个，矢岛只能创新性地将文字风格运用于海报、书本封面、广告和其他书写形体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-cf340b9c",
+      "field": "contents",
+      "span": "S1 §平面设计的诞生 ¶1",
+      "quote": "在神户的外销产品展览会中，穆夏对画家兼版画家的北野（Tsunetomi Kitano, 1880—1947）的平版海报设计产生了显著的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-cf340b9c",
+      "field": "contents",
+      "span": "S1 §平面设计的诞生 ¶2",
+      "quote": "这一时期的另一些以欧洲绘画和海报的风格设计书籍封面的艺术家是浅井忠（Asai Chu，1874—1964）、中川弘（Wada Eisaku，1874—1959）以及森田永 作（Nakazawa Hiromitsu, 1874—1964），他们都曾在东京或欧洲的美术学校学习过。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-cf340b9c",
+      "field": "contents",
+      "span": "S1 §美人画海报 ¶1",
+      "quote": "20 世纪初期，美人图运用于广告海报上，创造了一种本土的商业艺术形式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-6e7ead09",
+      "field": "publication_year",
+      "span": "S1 §美人画海报 ¶1",
+      "quote": "20 世纪初期，美人图运用于广告海报上，创造了一种本土的商业艺术形式。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-6e7ead09",
+      "field": "bibliographic_boundary",
+      "span": "S1 §美术设计的成熟期 ¶4",
+      "quote": "在杉浦非水创办七人帮时，滨田也在同年创办了商业艺术家协会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-6e7ead09",
+      "field": "contents",
+      "span": "S1 §美术设计的成熟期 ¶4",
+      "quote": "商业艺术协会的成员同样也是每年举行展览。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-6e7ead09",
+      "field": "contents",
+      "span": "S1 §美术设计的成熟期 ¶4",
+      "quote": "1930年，他们开始发表日本的第一本美术设计杂志《商业艺术》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-6e7ead09",
+      "field": "contents",
+      "span": "S1 §美术设计的成熟期 ¶4",
+      "quote": "1932年，滨田开办了个人的商业艺术所并开设了三年的商业艺术家培训项目。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-580d942f",
+      "field": "bibliographic_boundary",
+      "span": "S1 §美术设计的成熟期 ¶4",
+      "quote": "在杉浦非水创办七人帮时，滨田也在同年创办了商业艺术家协会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-580d942f",
+      "field": "publication_year",
+      "span": "S1 §美术设计的成熟期 ¶4",
+      "quote": "1932年，滨田开办了个人的商业艺术所并开设了三年的商业艺术家培训项目。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-580d942f",
+      "field": "contents",
+      "span": "S1 §美术设计的成熟期 ¶5",
+      "quote": "历史学家珍妮弗·威森菲尔德评论道，滨田发表的24册商业艺术集《彻底的商业艺术家》对日本的美术发展产生了深远的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-580d942f",
+      "field": "contents",
+      "span": "S1 §前卫和无产阶级美术 ¶7",
+      "quote": "除了为他们自己和前卫组织工作外，马沃的成员还是商业艺术家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-f27fd443",
+      "field": "publication_year",
+      "span": "S1 §美术设计的成熟期 ¶7",
+      "quote": "作为1924年到1941年发行的杂志《广告世界》的编辑，他先后为其设计了很多现代化的封面。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-f27fd443",
+      "field": "bibliographic_boundary",
+      "span": "S1 §美术设计的成熟期 ¶12",
+      "quote": "资生堂的广告宣传遍布日本，它创办了《广告世界》和《商业艺术》等新杂志，从而开创了现代设计之风。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-2fd50607",
+      "field": "publication_year",
+      "span": "S1 §美术设计的成熟期 ¶9",
+      "quote": "1924年，资生堂还创办了室内杂志《资生堂月刊》，后在1933年改名为《资生堂美术》。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-2fd50607",
+      "field": "contents",
+      "span": "S1 §美术设计的成熟期 ¶9",
+      "quote": "而福原信三和他的哥哥福原路草（1892—1946）曾为资生堂月刊封面拍摄摄影作品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-fa986095",
+      "field": "bibliographic_boundary",
+      "span": "S1 §章首 ¶1",
+      "quote": "第 36 章 亚洲: 日本",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-fa986095",
+      "field": "contents",
+      "span": "S1 §· 发展设计的策略 ¶1",
+      "quote": "明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-fa986095",
+      "field": "core_arguments",
+      "span": "S1 §· 发展设计的策略 ¶1",
+      "quote": "但是这一时期日本在工业上最大的成功，不是大规模生产消费品（因为它认为这不是经济发展的主要方面），而是发展重工业和生产制造军事装备。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch36-ku-fa986095",
+      "field": "contents",
+      "span": "S1 §· 发展设计的策略 ¶1",
+      "quote": "他们在日本的出口商品中发现一种很受欢迎的欧洲复兴时期的复古装饰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-fa986095",
+      "field": "publication_year",
+      "span": "S1 §· 发展设计的策略 ¶1",
+      "quote": "受之影响，1893年芝加哥世界博览会和1900年的巴黎世界博览会上的日本馆都是以这种形式作为设计风格来显示日本的东方形象的。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-b6326c7b",
+      "field": "publication_year",
+      "span": "S1 §美术设计的成熟期 ¶17",
+      "quote": "1931年，在河野贵至为小津安二郎设计的海报《女人和胡子》中，他的设计风格尤为明显。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-b6326c7b",
+      "field": "bibliographic_boundary",
+      "span": "S1 §美术设计的成熟期 ¶18",
+      "quote": "在《女人和胡子》中，小津安二郎讲述的一位邋遢的胡子大叔刮掉胡子，模仿前卫女性的妆容。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-b6326c7b",
+      "field": "contents",
+      "span": "S1 §美术设计的成熟期 ¶18",
+      "quote": "并非采用文化叙述的方式，河野贵至将海报设计成他所青睐的卡通版胡子大叔和妇女。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mavo",
+      "field": "period",
+      "span": "S1 §前卫和无产阶级美术 ¶1",
+      "quote": "返回日本后，他便成立了马沃（Mavo）小组，成员主要有艺术家柳濑正梦（Yanase Masamu, 1900—1945），尾形龟之助（Ogata Kamenosuke, 1900—1942），大浦周造（Oura Shuzo, 1890—1928）和冈田达夫（Okada Tatsuo, 1900—1937）以及诗人萩原恭次郎（Hagiwara Kyojiro, 1899—1938）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "mavo",
+      "field": "defining_claims",
+      "span": "S1 §前卫和无产阶级美术 ¶1",
+      "quote": "马沃是一个自创词，是该小组于1923年到1925年出版的短期日报的报名。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "mavo",
+      "field": "defining_claims",
+      "span": "S1 §前卫和无产阶级美术 ¶2",
+      "quote": "村山的“意识流结构主义”理论即马沃所代表的含义，表达着一种包罗万象的更加广泛的艺术定义。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "mavo",
+      "field": "defining_claims",
+      "span": "S1 §前卫和无产阶级美术 ¶2",
+      "quote": "除出版和设计日刊外，珍妮弗·威森恩尔菲指出，马沃艺术小组的其他活动还包括书籍和海报的设计、艺术展览、戏剧和舞蹈表演以及建筑工程。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "mavo",
+      "field": "defining_claims",
+      "span": "S1 §前卫和无产阶级美术 ¶2",
+      "quote": "除了使用罗马字体外，马沃是由日本片假名音节拼成，从而构成了封面设计的主要部分（图36.09）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch36-ku-7745b9e7",
+      "field": "publication_year",
+      "span": "S1 §前卫和无产阶级美术 ¶3",
+      "quote": "1925年，马沃艺术小组还曾为无政府主义者兼新达达主义诗人秋原恭次郎的书籍《死刑宣告》集体创造。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-7745b9e7",
+      "field": "bibliographic_boundary",
+      "span": "S1 §前卫和无产阶级美术 ¶5",
+      "quote": "冈田是一名版画匠，和秋原恭次郎一样信仰无政府主义，他曾经为《死刑宣告》设计封面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-d9d51684",
+      "field": "publication_year",
+      "span": "S1 §前卫和无产阶级美术 ¶1",
+      "quote": "返回日本后，他便成立了马沃（Mavo）小组，成员主要有艺术家柳濑正梦（Yanase Masamu, 1900—1945），尾形龟之助（Ogata Kamenosuke, 1900—1942），大浦周造（Oura Shuzo, 1890—1928）和冈田达夫（Okada Tatsuo, 1900—1937）以及诗人萩原恭次郎（Hagiwara Kyojiro, 1899—1938）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-d9d51684",
+      "field": "bibliographic_boundary",
+      "span": "S1 §前卫和无产阶级美术 ¶4",
+      "quote": "马沃的成员和其他马沃作品的逼真再现运用了不同的抽象浮雕来印刷《萩原》诗集的美术版面，而他们之前还出版过该小组的期刊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sanka",
+      "field": "defining_claims",
+      "span": "S1 §前卫和无产阶级美术 ¶6",
+      "quote": "三卡（Sanka）艺术小组为展会设计的海报和实验戏剧传达了一种实验感，具有他们所宣传的活动特点。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "sanka",
+      "field": "period",
+      "span": "S1 §前卫和无产阶级美术 ¶6",
+      "quote": "例如，1925年，村山为三卡展设计海报结合了象征性的元素、抽象的形式和紧凑的字体，使人想起了俄罗斯结构主义艺术家的设计。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "sanka",
+      "field": "defining_claims",
+      "span": "S1 §前卫和无产阶级美术 ¶6",
+      "quote": "1924年，柳濑正梦在为三卡戏剧小组设计的海报中结合了达达主义和结构主义元素，同时也混合了罗马字体、日文字体以及抽象字体元素，与1923年特奥·凡·杜斯伯格（Theo Van Doesburg）的达达主义表演海报和1924年埃尔·利西茨基为汉诺威市的莫兹展的海报一样充满复杂性。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch36-ku-63cd6510",
+      "field": "bibliographic_boundary",
+      "span": "S1 §广告和出版物中的摄影 ¶1",
+      "quote": "画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品，以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢迎。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-63cd6510",
+      "field": "contents",
+      "span": "S1 §广告和出版物中的摄影 ¶13",
+      "quote": "在学习期间，他曾在乌尔斯坦出版社工作，乌尔斯坦出版社便是著名的《柏林画报》的出版方。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-9b263a4f",
+      "field": "bibliographic_boundary",
+      "span": "S1 §广告和出版物中的摄影 ¶1",
+      "quote": "画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品，以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢迎。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-9b263a4f",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶43",
+      "quote": "《新妇女》和《新女性》同为女性杂志，都站在女性的角度分析问题，但是不同的是后者从一个更宽泛的角度讨论女性话题。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-4ac0203b",
+      "field": "publication_year",
+      "span": "S1 §广告和出版物中的摄影 ¶2",
+      "quote": "《摄影时报》于1924年开刊。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-4ac0203b",
+      "field": "core_arguments",
+      "span": "S1 §广告和出版物中的摄影 ¶2",
+      "quote": "《摄影时报》中大量地记载了莫霍里·纳之的摄影作品，他是德国新摄影运动的主要代表人物，他的摄影理论尤其是印刷摄影理论，讲述了摄影背景与图片之间的联系。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch36-ku-bd625f27",
+      "field": "publication_year",
+      "span": "S1 §广告和出版物中的摄影 ¶9",
+      "quote": "1932年，受摄影展会的影响，一批摄影家和批判评论家成立了《古贺》摄影周刊，通过此报刊的文章及其发表的摄影图片，日本的新摄影前进了一步。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-bd625f27",
+      "field": "bibliographic_boundary",
+      "span": "S1 §广告和出版物中的摄影 ¶10",
+      "quote": "虽然《古贺》只坚持了很短一段时间，但它对新一代的摄影家产生了深远的影响，对于这些摄影家来说，摄影是他们工作的核心。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-bd625f27",
+      "field": "contents",
+      "span": "S1 §广告和出版物中的摄影 ¶14",
+      "quote": "该工作室的元老成员包括原村弘、制片人冈田创三（1903—1983），以及《古贺》杂志的两位前创始人木村伊兵卫和伊奈信南。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-1ad211b2",
+      "field": "publication_year",
+      "span": "S1 §平面设计的诞生 ¶6",
+      "quote": "1932年，他为一家专业摄影的小型出版社设计书籍。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-1ad211b2",
+      "field": "bibliographic_boundary",
+      "span": "S1 §平面设计的诞生 ¶6",
+      "quote": "两年后，他以抽象的封面设计和哥特体的文本风格发表了自己的一本摄影书籍《飞行官能》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-1ad211b2",
+      "field": "contents",
+      "span": "S1 §平面设计的诞生 ¶6",
+      "quote": "他的书籍使人想起了莫霍利·纳吉的《绘画、摄影和电影》以及埃尔·利西茨基和亚历山大·罗钦可的实验书籍。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-1ad211b2",
+      "field": "contents",
+      "span": "S1 §美人画海报 ¶9",
+      "quote": "而这种技术早在国外就有阿尔弗雷德·斯蒂格里茨和摄影师运用其提高摄影的深度和颜色的饱和度。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-1ad211b2",
+      "field": "contents",
+      "span": "S1 §美人画海报 ¶10",
+      "quote": "20世纪30年代，摄影技术广泛地运用于广告宣传当中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-139bd1ce",
+      "field": "bibliographic_boundary",
+      "span": "S1 §广告和出版物中的摄影 ¶12",
+      "quote": "虽然原村很崇拜奇肖尔德的新型摄影术，但是他并不是一个严格意义上的功用主义者，因此在 札幌的海报设计中，他加入了一些诗意元素，利用模特颈部手绘的多彩围巾来展现诗意元素（图36.11）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-139bd1ce",
+      "field": "contents",
+      "span": "S1 §广告和出版物中的摄影 ¶17",
+      "quote": "《日本》以多语言版本出版，与苏联《建筑使用主义》一样，它在世界多个国家得以发行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-538a7f6a",
+      "field": "bibliographic_boundary",
+      "span": "S1 §广告和出版物中的摄影 ¶16",
+      "quote": "同时，日本也在上海地区引发了中国人的抗争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-538a7f6a",
+      "field": "publication_year",
+      "span": "S1 §广告和出版物中的摄影 ¶18",
+      "quote": "自1937年日本向中国宣战后，名取不断在寻找其他的宣传杂志以支持日本政府的扩张计划，其中包括1938年著名的英语图像杂志《上海》，以及接下来一年出版的《商业日本》《满洲国》和《坎顿》。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-538a7f6a",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶36",
+      "quote": "当时，随着华生百货公司商品的不断上架，华生百货公司对韩国首尔的影响力就如同上海的南京路对上海的影响力一般，其方法都是引进了西方先进的现代销售方法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-f5a65fa3",
+      "field": "publication_year",
+      "span": "S1 §广告和出版物中的摄影 ¶16",
+      "quote": "1934年，当杂志《日本》第一次进入人们的视野，日本已经占领了中国东北，并建立了满洲国傀儡政权。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-f5a65fa3",
+      "field": "contents",
+      "span": "S1 §广告和出版物中的摄影 ¶18",
+      "quote": "自1937年日本向中国宣战后，名取不断在寻找其他的宣传杂志以支持日本政府的扩张计划，其中包括1938年著名的英语图像杂志《上海》，以及接下来一年出版的《商业日本》《满洲国》和《坎顿》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-a22ca9ed",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶1",
+      "quote": "1895年，日本在中日甲午战争中击败中国，与中国签订了《马关条约》，中国台湾及其附属岛屿给日本。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-a22ca9ed",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶1",
+      "quote": "《条约》的内容使中国意识到了韩国的独立，也为日本15年后侵略中国开辟了道路。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-a22ca9ed",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶4",
+      "quote": "日本在中国东北的活动与许多在与中国签订的条约中获得港口开放特权和在中国拥有自己的工业化港口的国外工厂形成生产竞争，20世纪30年代，日本首次将侵占的中国东北作为自己国家产品的出口市场。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-d2c3c09c",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶15",
+      "quote": "台湾民艺运动是由台湾民俗与工艺期刊《台湾民俗》的创立者，药学专家金閔丈夫（Kanaseki Takeo, 1897—1983）所发起的，《台湾民俗》期刊在1941年至1945年一直都在出版，日本艺术家铁臣（Tetsuomi, 1905—1980）以及日本画家、设计师颜水龙（1903—1997）也是此运动的兴起人。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-d2c3c09c",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶16",
+      "quote": "铁臣是一名多产的插画家，是传统台湾民俗文化的忠实爱好者，他将台湾的民俗风情和文化内涵记录于木版画之中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-72e8f709",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶35",
+      "quote": "金宋苏为当时的年轻人成立了一所中学，同时他也是韩国《通亚日报》的创办者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-72e8f709",
+      "field": "core_arguments",
+      "span": "S1 §· 海外的日本人 ¶35",
+      "quote": "《通亚日报》是当时表达韩国公众观点的平台，是韩国公民发表言论的工具。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch36-ku-72e8f709",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶43",
+      "quote": "其中包括《高丽日报》和《通亚日报》，《通亚日报》由韩国汉城纺织公司的所有者金宋苏所创办。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-7d1699a9",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-7d1699a9",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "《汉城新闻报》以汉字形式呈现，并且以不同大小字体的汉字进行排版，创造了一种视觉层次感。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-657db876",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "韩国《汉城报》只发行了一年，随后便因为其创始人的没落遭到闭刊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-657db876",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "在1886年，《汉城报》更名为《汉城周刊》得以再次发行，该周刊以汉字及韩语字符混合体的形式发布。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-0069fd9b",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "在1886年，《汉城报》更名为《汉城周刊》得以再次发行，该周刊以汉字及韩语字符混合体的形式发布。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-0069fd9b",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "《汉城周刊》的主要内容包括社论、新闻、评论以及一些广告。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-c48c0a4b",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "与此相关的报纸《国会公报》则在1898年出现在公众的视野中。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-c48c0a4b",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶40",
+      "quote": "《国会公报》走在反抗日本政府活动的前沿，呼吁韩国公民团结起来强烈反抗日本政府的压迫。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-bfe120ba",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶42",
+      "quote": "在日本正式宣布韩国为其殖民地之前，为了反抗日本对韩国官方语言的限制和审查，一名英国记者欧内斯特·贝瑟尔与其韩国同事一起，于1905年刊发了双语版的《韩国日报》。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-bfe120ba",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶42",
+      "quote": "《韩国日报》发行之后，其他报纸期刊的发行也在帮助提高韩国人民的政治意识方面起到积极作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-bfe120ba",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶43",
+      "quote": "1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-2ef4db69",
+      "field": "publication_year",
+      "span": "S1 §前卫和无产阶级美术 ¶1",
+      "quote": "马沃是一个自创词，是该小组于1923年到1925年出版的短期日报的报名。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-2ef4db69",
+      "field": "contents",
+      "span": "S1 §广告和出版物中的摄影 ¶15",
+      "quote": "其中包括杂志周刊《朝日图集》以及全国范围内发行的日报《朝日新闻》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-2ef4db69",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶35",
+      "quote": "金宋苏为当时的年轻人成立了一所中学，同时他也是韩国《通亚日报》的创办者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-2ef4db69",
+      "field": "core_arguments",
+      "span": "S1 §· 海外的日本人 ¶35",
+      "quote": "《通亚日报》是当时表达韩国公众观点的平台，是韩国公民发表言论的工具。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch36-ku-2ef4db69",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶42",
+      "quote": "在日本正式宣布韩国为其殖民地之前，为了反抗日本对韩国官方语言的限制和审查，一名英国记者欧内斯特·贝瑟尔与其韩国同事一起，于1905年刊发了双语版的《韩国日报》。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-146250e1",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 法国的影响 ¶3",
+      "quote": "无相的工艺师们创作的特点是现代风格与形态的结合，起源于西方，并结合了日本的工艺技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-146250e1",
+      "field": "contents",
+      "span": "S1 §· 法国的影响 ¶4",
+      "quote": "松田经营并木公司多年，其设计和样品都是经过他指导的艺术家创作出来的，精确细微。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-146250e1",
+      "field": "publication_year",
+      "span": "S1 §·工业合理化运动 ¶9",
+      "quote": "而他在日本期间，曾经为群马县的井上福一郎（Inoue Fusaichiro, 1898—1993）工坊进行了大量创作。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-146250e1",
+      "field": "contents",
+      "span": "S1 §·平面设计 ¶3",
+      "quote": "《东京小精灵》由北泽乐天（1876—1955）创作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-146250e1",
+      "field": "contents",
+      "span": "S1 §平面设计的诞生 ¶5",
+      "quote": "以劳尔·杜飞和安德列·德兰等著名的艺术家绘画插图的欧洲收藏家书籍为例，恩地孝四郎经常运用 3 到 4 个颜色到封面上绘画抽象图案和创作新颖版式和木版插画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-98da31e6",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶43",
+      "quote": "1919年创立的《创作》杂志是这次杂志风潮的起点，接踵而来的是1920年的《毁灭》、1921年的《玫瑰村庄》、1922年的《白潮》以及1923年的《金星》。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-98da31e6",
+      "field": "contents",
+      "span": "S1 §· 海外的日本人 ¶43",
+      "quote": "《白潮》以其浪漫的文化基调闻名，有时它也会对19世纪后期欧洲浪漫主义插画的主题和风格做评析。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-d864a54a",
+      "field": "publication_year",
+      "span": "S1 §· 海外的日本人 ¶45",
+      "quote": "1885年，韩文及英文版《圣经》出版，三年之后，一位法国牧师将其在日本的圣经出版办公室搬到了日本，通过研究三种不同的韩语字母，引进了一些新型印刷技术，1910年，第一本完整版的韩语版《圣经》得以出版。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch36-ku-d864a54a",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 海外的日本人 ¶45",
+      "quote": "而除《圣经》之外，韩国书籍的设计都是以中国的书卷为原型 的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-b88c3e3e",
+      "field": "functions",
+      "span": "S1 §美人画海报 ¶2",
+      "quote": "东京三越百货商场是利用美人画海报宣传和服的领军者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-b88c3e3e",
+      "field": "organizational_scope",
+      "span": "S1 §美人画海报 ¶2",
+      "quote": "感受到美人画的广告效应后，三越百货公司便在1911年举办了美人画海报比赛。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-b88c3e3e",
+      "field": "organizational_scope",
+      "span": "S1 §美人画海报 ¶3",
+      "quote": "桥口五叶的美人画海报不同于冈田的画作，冈田绘画的女性有一种忧郁的气质，总是离镜框远远的，而桥口五叶绘画的女性端坐着，直直地向外张望，似乎在邀请顾客。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-b88c3e3e",
+      "field": "organizational_scope",
+      "span": "S1 §美人画海报 ¶4",
+      "quote": "桥口五叶美人画海报的成功让三越决定聘用其他海报设计师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch36-ku-b88c3e3e",
+      "field": "organizational_scope",
+      "span": "S1 §美人画海报 ¶5",
+      "quote": "大正时代,很多艺术家开始设计美人画海报,宣传各式各样的东西,从衣服和化妆品到软饮料 和啤酒。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "jean-dunand",
+        "field": "occupation",
+        "span": "S1 §· 法国的影响 ¶2",
+        "claim": "漆器工艺师菅原、艾琳·格瑞教授和让·杜南致力于如何将漆技术应用于法国现代家具的生产制造中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jean-dunand",
+        "field": "contribution_scope",
+        "span": "S1 §· 法国的影响 ¶3",
+        "claim": "在那里他结识了让·杜南和其他法国装饰艺术家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mukei",
+        "field": "founded",
+        "span": "S1 §· 法国的影响 ¶3",
+        "claim": "在1926年成立了一个团体称之为无相",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mukei",
+        "field": "functions",
+        "span": "S1 §· 法国的影响 ¶3",
+        "claim": "无相的工艺师们创作的特点是现代风格与形态的结合",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mukei",
+        "field": "organizational_scope",
+        "span": "S1 §· 法国的影响 ¶3",
+        "claim": "无相设计师们的目标非常多变",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mukei",
+        "field": "products_services",
+        "span": "S1 §· 法国的影响 ¶4",
+        "claim": "但松田冈依旧从属于无相团体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mci",
+        "field": "functions",
+        "span": "S1 §·工业合理化运动 ¶2",
+        "claim": "786 交给了商工部",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mci",
+        "field": "founded",
+        "span": "S1 §·工业合理化运动 ¶3",
+        "claim": "新的商工部成立后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mci",
+        "field": "organizational_scope",
+        "span": "S1 §·工业合理化运动 ¶3",
+        "claim": "商工部成立了国内产品促进委员会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mci",
+        "field": "organizational_scope",
+        "span": "S1 §·工业合理化运动 ¶3",
+        "claim": "希望这一机构能长远看待日本经济问题并为商工部提出建设性意见",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mci",
+        "field": "organizational_scope",
+        "span": "S1 §·工业合理化运动 ¶4",
+        "claim": "商工部成立了工业艺术研究所",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "core_arguments",
+        "span": "S1 §· 发展设计的策略 ¶1",
+        "claim": "而是发展重工业和生产制造军事装备",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "publication_year",
+        "span": "S1 §· 发展设计的策略 ¶3",
+        "claim": "明治管理者将关注重点放在重工业制造和军事产品及军事辅助产品的创造上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 发展设计的策略 ¶4",
+        "claim": "选定设计组和制造组",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "contents",
+        "span": "S1 §· 法国的影响 ¶2",
+        "claim": "漆器工艺师菅原、艾琳·格瑞教授和让·杜南致力于如何将漆技术应用于法国现代家具的生产制造中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "contents",
+        "span": "S1 §· 法国的影响 ¶3",
+        "claim": "1927年内藤春治制造的青铜挂钟则强烈反对环绕在钟面周围的不同形状的组合",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kinome-sha",
+        "field": "founded",
+        "span": "S1 §·工业合理化运动 ¶13",
+        "claim": "他和三个搭档共同成立了基诺美莎工作室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kinome-sha",
+        "field": "products_services",
+        "span": "S1 §·工业合理化运动 ¶13",
+        "claim": "基诺美莎工作室也就终止了这些活动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "occupation",
+        "span": "S1 §·工业合理化运动 ¶5",
+        "claim": "组织工匠训练工坊和外派工程师和设计师到全国各地提出工艺生产意见",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "birth_death",
+        "span": "S1 §·工业合理化运动 ¶9",
+        "claim": "曾经为群马县的井上福一郎工坊进行了大量创作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "contribution_scope",
+        "span": "S1 §·工业合理化运动 ¶9",
+        "claim": "其中有一架台灯高度复刻了1924年威廉·华根菲尔德和卡尔·朱恩克斯在莫霍利·纳吉的包豪斯金属工坊中共同设计的塑料玻璃铬金台灯",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "contribution_scope",
+        "span": "S1 §·工业合理化运动 ¶14",
+        "claim": "名为形而工坊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "contribution_scope",
+        "span": "S1 §·工业合理化运动 ¶15",
+        "claim": "形而工坊的设计作品并未大批量生产",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "katsuhei",
+        "field": "functions",
+        "span": "S1 §·工业合理化运动 ¶6",
+        "claim": "在第二次世界大战后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "katsuhei",
+        "field": "organizational_scope",
+        "span": "S1 §·工业合理化运动 ¶14",
+        "claim": "其设计成员有该校的学生丰口克平、小林登（生卒不详）和松本正雄（Matsumoto Masao",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "christine-frederick-4",
+        "field": "occupation",
+        "span": "S1 §·生活方式改革和西式产品 ¶10",
+        "claim": "克里斯丁·弗雷德里克在美国掀起了一场家庭效率的改革之风",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "christine-frederick-4",
+        "field": "contribution_scope",
+        "span": "S1 §·生活方式改革和西式产品 ¶11",
+        "claim": "它们与克里斯丁·弗雷德里克倡导的不同之处在于弗雷德里克主张厨房应将各种家电融合在一起",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "publication_year",
+        "span": "S1 §·生活方式改革和西式产品 ¶10",
+        "claim": "著名女性畅读杂志《女性指南》的出版商",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "contents",
+        "span": "S1 §·生活方式改革和西式产品 ¶10",
+        "claim": "《女 性指南》的邮购部门为员工提供了工作台",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "contents",
+        "span": "S1 §·生活方式改革和西式产品 ¶11",
+        "claim": "《女性指南》出台计划",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "bibliographic_boundary",
+        "span": "S1 §前卫和无产阶级美术 ¶7",
+        "claim": "村山为儿童杂志和《女性指南》绘画插画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-6d9bb123",
+        "field": "publication_year",
+        "span": "S1 §·重工业和交通 ¶9",
+        "claim": "日本出台《铁路国有法案》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-6d9bb123",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·重工业和交通 ¶9",
+        "claim": "在该法案下，大部分的日本铁路私人企业归日本政府铁路管治",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-02f60f34",
+        "field": "publication_year",
+        "span": "S1 §·平面设计 ¶2",
+        "claim": "插画幽默杂志《东京小精灵》开始发行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-02f60f34",
+        "field": "contents",
+        "span": "S1 §·平面设计 ¶3",
+        "claim": "《东京小精灵》由北泽乐天（1876—1955）创作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-02f60f34",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·平面设计 ¶4",
+        "claim": "在《东京小精灵》10年的发展期间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2519dfcd",
+        "field": "publication_year",
+        "span": "S1 §平面设计的诞生 ¶1",
+        "claim": "新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2519dfcd",
+        "field": "contents",
+        "span": "S1 §平面设计的诞生 ¶1",
+        "claim": "1900年到1908年《晨星》创立到结束期间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2519dfcd",
+        "field": "contents",
+        "span": "S1 §平面设计的诞生 ¶1",
+        "claim": "《晨星》发表了一篇关于穆夏的文章",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-428a2c2f",
+        "field": "publication_year",
+        "span": "S1 §平面设计的诞生 ¶1",
+        "claim": "新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-428a2c2f",
+        "field": "contents",
+        "span": "S1 §平面设计的诞生 ¶1",
+        "claim": "为《白桦》设计封面的艺术家们开始在1910年发布出版物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fujishima-takeji",
+        "field": "birth_death",
+        "span": "S1 §平面设计的诞生 ¶1",
+        "claim": "艺术家藤岛武二为其设计的封面表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fujishima-takeji",
+        "field": "occupation",
+        "span": "S1 §平面设计的诞生 ¶2",
+        "claim": "藤岛武二去欧洲继续艺术学习之路前",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fujishima-takeji",
+        "field": "contribution_scope",
+        "span": "S1 §平面设计的诞生 ¶2",
+        "claim": "藤岛武二试图在作品中展现出谢野晶子诗歌中的激情澎湃",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "yosano-akiko",
+        "field": "occupation",
+        "span": "S1 §平面设计的诞生 ¶2",
+        "claim": "主要是为女性诗人谢野晶子设计书本封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "yosano-akiko",
+        "field": "contribution_scope",
+        "span": "S1 §平面设计的诞生 ¶2",
+        "claim": "他在谢野晶子感性诗集的封面绘画了一颗箭穿过的心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "yosano-akiko",
+        "field": "contribution_scope",
+        "span": "S1 §平面设计的诞生 ¶2",
+        "claim": "藤岛武二试图在作品中展现出谢野晶子诗歌中的激情澎湃",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "hiraoka-gompachiro",
+        "field": "birth_death",
+        "span": "S1 §美人画海报 ¶4",
+        "claim": "平冈（生卒不详）运用桥口五叶的方式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "hiraoka-gompachiro",
+        "field": "occupation",
+        "span": "S1 §美人画海报 ¶4",
+        "claim": "不同于独立艺术家桥口五叶和平冈",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "publication_year",
+        "span": "S1 §·平面设计 ¶1",
+        "claim": "日本第 一幅石版印刷麒麟啤酒宣传海报诞生了",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·平面设计 ¶6",
+        "claim": "矢岛只能创新性地将文字风格运用于海报、书本封面、广告和其他书写形体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "contents",
+        "span": "S1 §平面设计的诞生 ¶1",
+        "claim": "穆夏对画家兼版画家的北野的平版海报设计产生了显著的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "contents",
+        "span": "S1 §平面设计的诞生 ¶2",
+        "claim": "这一时期的另一些以欧洲绘画和海报的风格设计书籍封面的艺术家是浅井忠（Asai Chu",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "contents",
+        "span": "S1 §美人画海报 ¶1",
+        "claim": "美人图运用于广告海报上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "publication_year",
+        "span": "S1 §美人画海报 ¶1",
+        "claim": "创造了一种本土的商业艺术形式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "bibliographic_boundary",
+        "span": "S1 §美术设计的成熟期 ¶4",
+        "claim": "滨田也在同年创办了商业艺术家协会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "contents",
+        "span": "S1 §美术设计的成熟期 ¶4",
+        "claim": "商业艺术协会的成员同样也是每年举行展览",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "contents",
+        "span": "S1 §美术设计的成熟期 ¶4",
+        "claim": "他们开始发表日本的第一本美术设计杂志《商业艺术》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "contents",
+        "span": "S1 §美术设计的成熟期 ¶4",
+        "claim": "滨田开办了个人的商业艺术所并开设了三年的商业艺术家培训项目",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "bibliographic_boundary",
+        "span": "S1 §美术设计的成熟期 ¶4",
+        "claim": "滨田也在同年创办了商业艺术家协会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "publication_year",
+        "span": "S1 §美术设计的成熟期 ¶4",
+        "claim": "滨田开办了个人的商业艺术所并开设了三年的商业艺术家培训项目",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "contents",
+        "span": "S1 §美术设计的成熟期 ¶5",
+        "claim": "滨田发表的24册商业艺术集《彻底的商业艺术家》对日本的美术发展产生了深远的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "contents",
+        "span": "S1 §前卫和无产阶级美术 ¶7",
+        "claim": "马沃的成员还是商业艺术家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f27fd443",
+        "field": "publication_year",
+        "span": "S1 §美术设计的成熟期 ¶7",
+        "claim": "作为1924年到1941年发行的杂志《广告世界》的编辑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f27fd443",
+        "field": "bibliographic_boundary",
+        "span": "S1 §美术设计的成熟期 ¶12",
+        "claim": "它创办了《广告世界》和《商业艺术》等新杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2fd50607",
+        "field": "publication_year",
+        "span": "S1 §美术设计的成熟期 ¶9",
+        "claim": "资生堂还创办了室内杂志《资生堂月刊》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2fd50607",
+        "field": "contents",
+        "span": "S1 §美术设计的成熟期 ¶9",
+        "claim": "而福原信三和他的哥哥福原路草（1892—1946）曾为资生堂月刊封面拍摄摄影作品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "bibliographic_boundary",
+        "span": "S1 §章首 ¶1",
+        "claim": "第 36 章 亚洲: 日本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "contents",
+        "span": "S1 §· 发展设计的策略 ¶1",
+        "claim": "日本考虑以提高出口产品的质量来作为向工业化国家转变的战略",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "core_arguments",
+        "span": "S1 §· 发展设计的策略 ¶1",
+        "claim": "但是这一时期日本在工业上最大的成功",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "contents",
+        "span": "S1 §· 发展设计的策略 ¶1",
+        "claim": "他们在日本的出口商品中发现一种很受欢迎的欧洲复兴时期的复古装饰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "publication_year",
+        "span": "S1 §· 发展设计的策略 ¶1",
+        "claim": "1893年芝加哥世界博览会和1900年的巴黎世界博览会上的日本馆都是以这种形式作为设计风格来显示日本的东方形象的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b6326c7b",
+        "field": "publication_year",
+        "span": "S1 §美术设计的成熟期 ¶17",
+        "claim": "在河野贵至为小津安二郎设计的海报《女人和胡子》中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b6326c7b",
+        "field": "bibliographic_boundary",
+        "span": "S1 §美术设计的成熟期 ¶18",
+        "claim": "小津安二郎讲述的一位邋遢的胡子大叔刮掉胡子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b6326c7b",
+        "field": "contents",
+        "span": "S1 §美术设计的成熟期 ¶18",
+        "claim": "河野贵至将海报设计成他所青睐的卡通版胡子大叔和妇女",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mavo",
+        "field": "period",
+        "span": "S1 §前卫和无产阶级美术 ¶1",
+        "claim": "他便成立了马沃小组",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "span": "S1 §前卫和无产阶级美术 ¶1",
+        "claim": "马沃是一个自创词",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "span": "S1 §前卫和无产阶级美术 ¶2",
+        "claim": "村山的“意识流结构主义”理论即马沃所代表的含义",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "span": "S1 §前卫和无产阶级美术 ¶2",
+        "claim": "马沃艺术小组的其他活动还包括书籍和海报的设计、艺术展览、戏剧和舞蹈表演以及建筑工程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "span": "S1 §前卫和无产阶级美术 ¶2",
+        "claim": "马沃是由日本片假名音节拼成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-7745b9e7",
+        "field": "publication_year",
+        "span": "S1 §前卫和无产阶级美术 ¶3",
+        "claim": "马沃艺术小组还曾为无政府主义者兼新达达主义诗人秋原恭次郎的书籍《死刑宣告》集体创造",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-7745b9e7",
+        "field": "bibliographic_boundary",
+        "span": "S1 §前卫和无产阶级美术 ¶5",
+        "claim": "他曾经为《死刑宣告》设计封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-d9d51684",
+        "field": "publication_year",
+        "span": "S1 §前卫和无产阶级美术 ¶1",
+        "claim": "大浦周造和冈田达夫以及诗人萩原恭次郎",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-d9d51684",
+        "field": "bibliographic_boundary",
+        "span": "S1 §前卫和无产阶级美术 ¶4",
+        "claim": "马沃的成员和其他马沃作品的逼真再现运用了不同的抽象浮雕来印刷《萩原》诗集的美术版面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sanka",
+        "field": "defining_claims",
+        "span": "S1 §前卫和无产阶级美术 ¶6",
+        "claim": "三卡艺术小组为展会设计的海报和实验戏剧传达了一种实验感",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sanka",
+        "field": "period",
+        "span": "S1 §前卫和无产阶级美术 ¶6",
+        "claim": "村山为三卡展设计海报结合了象征性的元素、抽象的形式和紧凑的字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sanka",
+        "field": "defining_claims",
+        "span": "S1 §前卫和无产阶级美术 ¶6",
+        "claim": "柳濑正梦在为三卡戏剧小组设计的海报中结合了达达主义和结构主义元素",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-63cd6510",
+        "field": "bibliographic_boundary",
+        "span": "S1 §广告和出版物中的摄影 ¶1",
+        "claim": "画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-63cd6510",
+        "field": "contents",
+        "span": "S1 §广告和出版物中的摄影 ¶13",
+        "claim": "乌尔斯坦出版社便是著名的《柏林画报》的出版方",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-9b263a4f",
+        "field": "bibliographic_boundary",
+        "span": "S1 §广告和出版物中的摄影 ¶1",
+        "claim": "以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢迎",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-9b263a4f",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶43",
+        "claim": "《新妇女》和《新女性》同为女性杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-4ac0203b",
+        "field": "publication_year",
+        "span": "S1 §广告和出版物中的摄影 ¶2",
+        "claim": "《摄影时报》于1924年开刊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-4ac0203b",
+        "field": "core_arguments",
+        "span": "S1 §广告和出版物中的摄影 ¶2",
+        "claim": "《摄影时报》中大量地记载了莫霍里·纳之的摄影作品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-bd625f27",
+        "field": "publication_year",
+        "span": "S1 §广告和出版物中的摄影 ¶9",
+        "claim": "一批摄影家和批判评论家成立了《古贺》摄影周刊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-bd625f27",
+        "field": "bibliographic_boundary",
+        "span": "S1 §广告和出版物中的摄影 ¶10",
+        "claim": "虽然《古贺》只坚持了很短一段时间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-bd625f27",
+        "field": "contents",
+        "span": "S1 §广告和出版物中的摄影 ¶14",
+        "claim": "以及《古贺》杂志的两位前创始人木村伊兵卫和伊奈信南",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "publication_year",
+        "span": "S1 §平面设计的诞生 ¶6",
+        "claim": "他为一家专业摄影的小型出版社设计书籍",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "bibliographic_boundary",
+        "span": "S1 §平面设计的诞生 ¶6",
+        "claim": "他以抽象的封面设计和哥特体的文本风格发表了自己的一本摄影书籍《飞行官能》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "contents",
+        "span": "S1 §平面设计的诞生 ¶6",
+        "claim": "他的书籍使人想起了莫霍利·纳吉的《绘画、摄影和电影》以及埃尔·利西茨基和亚历山大·罗钦可的实验书籍",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "contents",
+        "span": "S1 §美人画海报 ¶9",
+        "claim": "而这种技术早在国外就有阿尔弗雷德·斯蒂格里茨和摄影师运用其提高摄影的深度和颜色的饱和度",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "contents",
+        "span": "S1 §美人画海报 ¶10",
+        "claim": "摄影技术广泛地运用于广告宣传当中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-139bd1ce",
+        "field": "bibliographic_boundary",
+        "span": "S1 §广告和出版物中的摄影 ¶12",
+        "claim": "但是他并不是一个严格意义上的功用主义者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-139bd1ce",
+        "field": "contents",
+        "span": "S1 §广告和出版物中的摄影 ¶17",
+        "claim": "与苏联《建筑使用主义》一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-538a7f6a",
+        "field": "bibliographic_boundary",
+        "span": "S1 §广告和出版物中的摄影 ¶16",
+        "claim": "日本也在上海地区引发了中国人的抗争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-538a7f6a",
+        "field": "publication_year",
+        "span": "S1 §广告和出版物中的摄影 ¶18",
+        "claim": "其中包括1938年著名的英语图像杂志《上海》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-538a7f6a",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶36",
+        "claim": "华生百货公司对韩国首尔的影响力就如同上海的南京路对上海的影响力一般",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f5a65fa3",
+        "field": "publication_year",
+        "span": "S1 §广告和出版物中的摄影 ¶16",
+        "claim": "并建立了满洲国傀儡政权",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-f5a65fa3",
+        "field": "contents",
+        "span": "S1 §广告和出版物中的摄影 ¶18",
+        "claim": "以及接下来一年出版的《商业日本》《满洲国》和《坎顿》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-a22ca9ed",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶1",
+        "claim": "与中国签订了《马关条约》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-a22ca9ed",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶1",
+        "claim": "《条约》的内容使中国意识到了韩国的独立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-a22ca9ed",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶4",
+        "claim": "日本在中国东北的活动与许多在与中国签订的条约中获得港口开放特权和在中国拥有自己的工业化港口的国外工厂形成生产竞争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-d2c3c09c",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶15",
+        "claim": "台湾民艺运动是由台湾民俗与工艺期刊《台湾民俗》的创立者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-d2c3c09c",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶16",
+        "claim": "是传统台湾民俗文化的忠实爱好者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-72e8f709",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶35",
+        "claim": "同时他也是韩国《通亚日报》的创办者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-72e8f709",
+        "field": "core_arguments",
+        "span": "S1 §· 海外的日本人 ¶35",
+        "claim": "《通亚日报》是当时表达韩国公众观点的平台",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-72e8f709",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶43",
+        "claim": "《通亚日报》由韩国汉城纺织公司的所有者金宋苏所创办",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-7d1699a9",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "日本政府文化与信息部决定每月三次发行《汉城新闻报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-7d1699a9",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "《汉城新闻报》以汉字形式呈现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-657db876",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "韩国《汉城报》只发行了一年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-657db876",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "《汉城报》更名为《汉城周刊》得以再次发行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-0069fd9b",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "《汉城报》更名为《汉城周刊》得以再次发行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-0069fd9b",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "《汉城周刊》的主要内容包括社论、新闻、评论以及一些广告",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-c48c0a4b",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "与此相关的报纸《国会公报》则在1898年出现在公众的视野中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-c48c0a4b",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶40",
+        "claim": "《国会公报》走在反抗日本政府活动的前沿",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-bfe120ba",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶42",
+        "claim": "于1905年刊发了双语版的《韩国日报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-bfe120ba",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶42",
+        "claim": "《韩国日报》发行之后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-bfe120ba",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶43",
+        "claim": "《韩国日报》是少数存活下来的报刊之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "publication_year",
+        "span": "S1 §前卫和无产阶级美术 ¶1",
+        "claim": "是该小组于1923年到1925年出版的短期日报的报名",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "contents",
+        "span": "S1 §广告和出版物中的摄影 ¶15",
+        "claim": "其中包括杂志周刊《朝日图集》以及全国范围内发行的日报《朝日新闻》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶35",
+        "claim": "同时他也是韩国《通亚日报》的创办者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "core_arguments",
+        "span": "S1 §· 海外的日本人 ¶35",
+        "claim": "《通亚日报》是当时表达韩国公众观点的平台",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶42",
+        "claim": "于1905年刊发了双语版的《韩国日报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 法国的影响 ¶3",
+        "claim": "无相的工艺师们创作的特点是现代风格与形态的结合",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "contents",
+        "span": "S1 §· 法国的影响 ¶4",
+        "claim": "其设计和样品都是经过他指导的艺术家创作出来的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "publication_year",
+        "span": "S1 §·工业合理化运动 ¶9",
+        "claim": "曾经为群马县的井上福一郎工坊进行了大量创作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "contents",
+        "span": "S1 §·平面设计 ¶3",
+        "claim": "《东京小精灵》由北泽乐天（1876—1955）创作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "contents",
+        "span": "S1 §平面设计的诞生 ¶5",
+        "claim": "恩地孝四郎经常运用 3 到 4 个颜色到封面上绘画抽象图案和创作新颖版式和木版插画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-98da31e6",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶43",
+        "claim": "接踵而来的是1920年的《毁灭》、1921年的《玫瑰村庄》、1922年的《白潮》以及1923年的《金星》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-98da31e6",
+        "field": "contents",
+        "span": "S1 §· 海外的日本人 ¶43",
+        "claim": "《白潮》以其浪漫的文化基调闻名",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-d864a54a",
+        "field": "publication_year",
+        "span": "S1 §· 海外的日本人 ¶45",
+        "claim": "一位法国牧师将其在日本的圣经出版办公室搬到了日本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-d864a54a",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 海外的日本人 ¶45",
+        "claim": "而除《圣经》之外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "functions",
+        "span": "S1 §美人画海报 ¶2",
+        "claim": "东京三越百货商场是利用美人画海报宣传和服的领军者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "span": "S1 §美人画海报 ¶2",
+        "claim": "三越百货公司便在1911年举办了美人画海报比赛",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "span": "S1 §美人画海报 ¶3",
+        "claim": "桥口五叶的美人画海报不同于冈田的画作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "span": "S1 §美人画海报 ¶4",
+        "claim": "桥口五叶美人画海报的成功让三越决定聘用其他海报设计师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "span": "S1 §美人画海报 ¶5",
+        "claim": "大正时代,很多艺术家开始设计美人画海报,宣传各式各样的东西,从衣服和化妆品到软饮料 和啤酒",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "jean-dunand",
+        "field": "occupation",
+        "claim": "漆器工艺师菅原、艾琳·格瑞教授和让·杜南致力于如何将漆技术应用于法国现代家具的生产制造中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jean-dunand",
+        "field": "contribution_scope",
+        "claim": "在那里他结识了让·杜南和其他法国装饰艺术家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mukei",
+        "field": "founded",
+        "claim": "在1926年成立了一个团体称之为无相",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mukei",
+        "field": "functions",
+        "claim": "无相的工艺师们创作的特点是现代风格与形态的结合",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mukei",
+        "field": "organizational_scope",
+        "claim": "无相设计师们的目标非常多变",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mukei",
+        "field": "products_services",
+        "claim": "但松田冈依旧从属于无相团体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mci",
+        "field": "functions",
+        "claim": "786 交给了商工部",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mci",
+        "field": "founded",
+        "claim": "新的商工部成立后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mci",
+        "field": "organizational_scope",
+        "claim": "商工部成立了国内产品促进委员会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mci",
+        "field": "organizational_scope",
+        "claim": "希望这一机构能长远看待日本经济问题并为商工部提出建设性意见",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mci",
+        "field": "organizational_scope",
+        "claim": "商工部成立了工业艺术研究所",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "core_arguments",
+        "claim": "而是发展重工业和生产制造军事装备",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "partial",
+            "reason": "S1 §发展设计的策略 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "publication_year",
+        "claim": "明治管理者将关注重点放在重工业制造和军事产品及军事辅助产品的创造上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §发展设计的策略 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "bibliographic_boundary",
+        "claim": "选定设计组和制造组",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §发展设计的策略 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "contents",
+        "claim": "漆器工艺师菅原、艾琳·格瑞教授和让·杜南致力于如何将漆技术应用于法国现代家具的生产制造中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f66b73f7",
+        "field": "contents",
+        "claim": "1927年内藤春治制造的青铜挂钟则强烈反对环绕在钟面周围的不同形状的组合",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kinome-sha",
+        "field": "founded",
+        "claim": "他和三个搭档共同成立了基诺美莎工作室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kinome-sha",
+        "field": "products_services",
+        "claim": "基诺美莎工作室也就终止了这些活动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "occupation",
+        "claim": "组织工匠训练工坊和外派工程师和设计师到全国各地提出工艺生产意见",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "birth_death",
+        "claim": "曾经为群马县的井上福一郎工坊进行了大量创作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "contribution_scope",
+        "claim": "其中有一架台灯高度复刻了1924年威廉·华根菲尔德和卡尔·朱恩克斯在莫霍利·纳吉的包豪斯金属工坊中共同设计的塑料玻璃铬金台灯",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "contribution_scope",
+        "claim": "名为形而工坊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "keiji-kobo",
+        "field": "contribution_scope",
+        "claim": "形而工坊的设计作品并未大批量生产",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "katsuhei",
+        "field": "functions",
+        "claim": "在第二次世界大战后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "katsuhei",
+        "field": "organizational_scope",
+        "claim": "其设计成员有该校的学生丰口克平、小林登（生卒不详）和松本正雄（Matsumoto Masao",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "christine-frederick-4",
+        "field": "occupation",
+        "claim": "克里斯丁·弗雷德里克在美国掀起了一场家庭效率的改革之风",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §生活方式改革和西式产品 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "christine-frederick-4",
+        "field": "contribution_scope",
+        "claim": "它们与克里斯丁·弗雷德里克倡导的不同之处在于弗雷德里克主张厨房应将各种家电融合在一起",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §生活方式改革和西式产品 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "publication_year",
+        "claim": "著名女性畅读杂志《女性指南》的出版商",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §生活方式改革和西式产品 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "contents",
+        "claim": "《女 性指南》的邮购部门为员工提供了工作台",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §生活方式改革和西式产品 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "contents",
+        "claim": "《女性指南》出台计划",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §生活方式改革和西式产品 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-ebae5b9a",
+        "field": "bibliographic_boundary",
+        "claim": "村山为儿童杂志和《女性指南》绘画插画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-6d9bb123",
+        "field": "publication_year",
+        "claim": "日本出台《铁路国有法案》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §重工业和交通 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-6d9bb123",
+        "field": "bibliographic_boundary",
+        "claim": "在该法案下，大部分的日本铁路私人企业归日本政府铁路管治",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §重工业和交通 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-02f60f34",
+        "field": "publication_year",
+        "claim": "插画幽默杂志《东京小精灵》开始发行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-02f60f34",
+        "field": "contents",
+        "claim": "《东京小精灵》由北泽乐天（1876—1955）创作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-02f60f34",
+        "field": "bibliographic_boundary",
+        "claim": "在《东京小精灵》10年的发展期间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2519dfcd",
+        "field": "publication_year",
+        "claim": "新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2519dfcd",
+        "field": "contents",
+        "claim": "1900年到1908年《晨星》创立到结束期间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2519dfcd",
+        "field": "contents",
+        "claim": "《晨星》发表了一篇关于穆夏的文章",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-428a2c2f",
+        "field": "publication_year",
+        "claim": "新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-428a2c2f",
+        "field": "contents",
+        "claim": "为《白桦》设计封面的艺术家们开始在1910年发布出版物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fujishima-takeji",
+        "field": "birth_death",
+        "claim": "艺术家藤岛武二为其设计的封面表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fujishima-takeji",
+        "field": "occupation",
+        "claim": "藤岛武二去欧洲继续艺术学习之路前",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fujishima-takeji",
+        "field": "contribution_scope",
+        "claim": "藤岛武二试图在作品中展现出谢野晶子诗歌中的激情澎湃",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "yosano-akiko",
+        "field": "occupation",
+        "claim": "主要是为女性诗人谢野晶子设计书本封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "yosano-akiko",
+        "field": "contribution_scope",
+        "claim": "他在谢野晶子感性诗集的封面绘画了一颗箭穿过的心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "yosano-akiko",
+        "field": "contribution_scope",
+        "claim": "藤岛武二试图在作品中展现出谢野晶子诗歌中的激情澎湃",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "hiraoka-gompachiro",
+        "field": "birth_death",
+        "claim": "平冈（生卒不详）运用桥口五叶的方式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "hiraoka-gompachiro",
+        "field": "occupation",
+        "claim": "不同于独立艺术家桥口五叶和平冈",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "publication_year",
+        "claim": "日本第 一幅石版印刷麒麟啤酒宣传海报诞生了",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "bibliographic_boundary",
+        "claim": "矢岛只能创新性地将文字风格运用于海报、书本封面、广告和其他书写形体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "contents",
+        "claim": "穆夏对画家兼版画家的北野的平版海报设计产生了显著的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "contents",
+        "claim": "这一时期的另一些以欧洲绘画和海报的风格设计书籍封面的艺术家是浅井忠（Asai Chu",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-cf340b9c",
+        "field": "contents",
+        "claim": "美人图运用于广告海报上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "publication_year",
+        "claim": "创造了一种本土的商业艺术形式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "bibliographic_boundary",
+        "claim": "滨田也在同年创办了商业艺术家协会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "contents",
+        "claim": "商业艺术协会的成员同样也是每年举行展览",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "contents",
+        "claim": "他们开始发表日本的第一本美术设计杂志《商业艺术》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-6e7ead09",
+        "field": "contents",
+        "claim": "滨田开办了个人的商业艺术所并开设了三年的商业艺术家培训项目",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "bibliographic_boundary",
+        "claim": "滨田也在同年创办了商业艺术家协会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "publication_year",
+        "claim": "滨田开办了个人的商业艺术所并开设了三年的商业艺术家培训项目",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "contents",
+        "claim": "滨田发表的24册商业艺术集《彻底的商业艺术家》对日本的美术发展产生了深远的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-580d942f",
+        "field": "contents",
+        "claim": "马沃的成员还是商业艺术家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f27fd443",
+        "field": "publication_year",
+        "claim": "作为1924年到1941年发行的杂志《广告世界》的编辑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f27fd443",
+        "field": "bibliographic_boundary",
+        "claim": "它创办了《广告世界》和《商业艺术》等新杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2fd50607",
+        "field": "publication_year",
+        "claim": "资生堂还创办了室内杂志《资生堂月刊》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2fd50607",
+        "field": "contents",
+        "claim": "而福原信三和他的哥哥福原路草（1892—1946）曾为资生堂月刊封面拍摄摄影作品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "bibliographic_boundary",
+        "claim": "第 36 章 亚洲: 日本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §章首 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "contents",
+        "claim": "日本考虑以提高出口产品的质量来作为向工业化国家转变的战略",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §发展设计的策略 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "core_arguments",
+        "claim": "但是这一时期日本在工业上最大的成功",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "partial",
+            "reason": "S1 §发展设计的策略 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "contents",
+        "claim": "他们在日本的出口商品中发现一种很受欢迎的欧洲复兴时期的复古装饰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §发展设计的策略 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-fa986095",
+        "field": "publication_year",
+        "claim": "1893年芝加哥世界博览会和1900年的巴黎世界博览会上的日本馆都是以这种形式作为设计风格来显示日本的东方形象的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §发展设计的策略 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-b6326c7b",
+        "field": "publication_year",
+        "claim": "在河野贵至为小津安二郎设计的海报《女人和胡子》中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-b6326c7b",
+        "field": "bibliographic_boundary",
+        "claim": "小津安二郎讲述的一位邋遢的胡子大叔刮掉胡子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-b6326c7b",
+        "field": "contents",
+        "claim": "河野贵至将海报设计成他所青睐的卡通版胡子大叔和妇女",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美术设计的成熟期 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mavo",
+        "field": "period",
+        "claim": "他便成立了马沃小组",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "claim": "马沃是一个自创词",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "claim": "村山的“意识流结构主义”理论即马沃所代表的含义",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "claim": "马沃艺术小组的其他活动还包括书籍和海报的设计、艺术展览、戏剧和舞蹈表演以及建筑工程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mavo",
+        "field": "defining_claims",
+        "claim": "马沃是由日本片假名音节拼成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-7745b9e7",
+        "field": "publication_year",
+        "claim": "马沃艺术小组还曾为无政府主义者兼新达达主义诗人秋原恭次郎的书籍《死刑宣告》集体创造",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-7745b9e7",
+        "field": "bibliographic_boundary",
+        "claim": "他曾经为《死刑宣告》设计封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-d9d51684",
+        "field": "publication_year",
+        "claim": "大浦周造和冈田达夫以及诗人萩原恭次郎",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-d9d51684",
+        "field": "bibliographic_boundary",
+        "claim": "马沃的成员和其他马沃作品的逼真再现运用了不同的抽象浮雕来印刷《萩原》诗集的美术版面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sanka",
+        "field": "defining_claims",
+        "claim": "三卡艺术小组为展会设计的海报和实验戏剧传达了一种实验感",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sanka",
+        "field": "period",
+        "claim": "村山为三卡展设计海报结合了象征性的元素、抽象的形式和紧凑的字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sanka",
+        "field": "defining_claims",
+        "claim": "柳濑正梦在为三卡戏剧小组设计的海报中结合了达达主义和结构主义元素",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-63cd6510",
+        "field": "bibliographic_boundary",
+        "claim": "画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-63cd6510",
+        "field": "contents",
+        "claim": "乌尔斯坦出版社便是著名的《柏林画报》的出版方",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-9b263a4f",
+        "field": "bibliographic_boundary",
+        "claim": "以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢迎",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-9b263a4f",
+        "field": "contents",
+        "claim": "《新妇女》和《新女性》同为女性杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶43 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-4ac0203b",
+        "field": "publication_year",
+        "claim": "《摄影时报》于1924年开刊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-4ac0203b",
+        "field": "core_arguments",
+        "claim": "《摄影时报》中大量地记载了莫霍里·纳之的摄影作品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-bd625f27",
+        "field": "publication_year",
+        "claim": "一批摄影家和批判评论家成立了《古贺》摄影周刊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-bd625f27",
+        "field": "bibliographic_boundary",
+        "claim": "虽然《古贺》只坚持了很短一段时间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-bd625f27",
+        "field": "contents",
+        "claim": "以及《古贺》杂志的两位前创始人木村伊兵卫和伊奈信南",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "publication_year",
+        "claim": "他为一家专业摄影的小型出版社设计书籍",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "bibliographic_boundary",
+        "claim": "他以抽象的封面设计和哥特体的文本风格发表了自己的一本摄影书籍《飞行官能》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "contents",
+        "claim": "他的书籍使人想起了莫霍利·纳吉的《绘画、摄影和电影》以及埃尔·利西茨基和亚历山大·罗钦可的实验书籍",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "contents",
+        "claim": "而这种技术早在国外就有阿尔弗雷德·斯蒂格里茨和摄影师运用其提高摄影的深度和颜色的饱和度",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-1ad211b2",
+        "field": "contents",
+        "claim": "摄影技术广泛地运用于广告宣传当中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-139bd1ce",
+        "field": "bibliographic_boundary",
+        "claim": "但是他并不是一个严格意义上的功用主义者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-139bd1ce",
+        "field": "contents",
+        "claim": "与苏联《建筑使用主义》一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-538a7f6a",
+        "field": "bibliographic_boundary",
+        "claim": "日本也在上海地区引发了中国人的抗争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-538a7f6a",
+        "field": "publication_year",
+        "claim": "其中包括1938年著名的英语图像杂志《上海》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-538a7f6a",
+        "field": "contents",
+        "claim": "华生百货公司对韩国首尔的影响力就如同上海的南京路对上海的影响力一般",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶36 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f5a65fa3",
+        "field": "publication_year",
+        "claim": "并建立了满洲国傀儡政权",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-f5a65fa3",
+        "field": "contents",
+        "claim": "以及接下来一年出版的《商业日本》《满洲国》和《坎顿》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-a22ca9ed",
+        "field": "publication_year",
+        "claim": "与中国签订了《马关条约》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-a22ca9ed",
+        "field": "contents",
+        "claim": "《条约》的内容使中国意识到了韩国的独立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-a22ca9ed",
+        "field": "contents",
+        "claim": "日本在中国东北的活动与许多在与中国签订的条约中获得港口开放特权和在中国拥有自己的工业化港口的国外工厂形成生产竞争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-d2c3c09c",
+        "field": "publication_year",
+        "claim": "台湾民艺运动是由台湾民俗与工艺期刊《台湾民俗》的创立者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-d2c3c09c",
+        "field": "bibliographic_boundary",
+        "claim": "是传统台湾民俗文化的忠实爱好者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-72e8f709",
+        "field": "bibliographic_boundary",
+        "claim": "同时他也是韩国《通亚日报》的创办者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶35 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-72e8f709",
+        "field": "core_arguments",
+        "claim": "《通亚日报》是当时表达韩国公众观点的平台",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶35 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-72e8f709",
+        "field": "contents",
+        "claim": "《通亚日报》由韩国汉城纺织公司的所有者金宋苏所创办",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶43 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-7d1699a9",
+        "field": "publication_year",
+        "claim": "日本政府文化与信息部决定每月三次发行《汉城新闻报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-7d1699a9",
+        "field": "bibliographic_boundary",
+        "claim": "《汉城新闻报》以汉字形式呈现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-657db876",
+        "field": "bibliographic_boundary",
+        "claim": "韩国《汉城报》只发行了一年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-657db876",
+        "field": "publication_year",
+        "claim": "《汉城报》更名为《汉城周刊》得以再次发行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-0069fd9b",
+        "field": "publication_year",
+        "claim": "《汉城报》更名为《汉城周刊》得以再次发行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-0069fd9b",
+        "field": "contents",
+        "claim": "《汉城周刊》的主要内容包括社论、新闻、评论以及一些广告",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-c48c0a4b",
+        "field": "publication_year",
+        "claim": "与此相关的报纸《国会公报》则在1898年出现在公众的视野中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-c48c0a4b",
+        "field": "bibliographic_boundary",
+        "claim": "《国会公报》走在反抗日本政府活动的前沿",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶40 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-bfe120ba",
+        "field": "publication_year",
+        "claim": "于1905年刊发了双语版的《韩国日报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶42 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-bfe120ba",
+        "field": "bibliographic_boundary",
+        "claim": "《韩国日报》发行之后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶42 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-bfe120ba",
+        "field": "contents",
+        "claim": "《韩国日报》是少数存活下来的报刊之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶43 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "publication_year",
+        "claim": "是该小组于1923年到1925年出版的短期日报的报名",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §前卫和无产阶级美术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "contents",
+        "claim": "其中包括杂志周刊《朝日图集》以及全国范围内发行的日报《朝日新闻》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §广告和出版物中的摄影 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "bibliographic_boundary",
+        "claim": "同时他也是韩国《通亚日报》的创办者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶35 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "core_arguments",
+        "claim": "《通亚日报》是当时表达韩国公众观点的平台",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶35 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-2ef4db69",
+        "field": "contents",
+        "claim": "于1905年刊发了双语版的《韩国日报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶42 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "bibliographic_boundary",
+        "claim": "无相的工艺师们创作的特点是现代风格与形态的结合",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "contents",
+        "claim": "其设计和样品都是经过他指导的艺术家创作出来的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §法国的影响 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "publication_year",
+        "claim": "曾经为群马县的井上福一郎工坊进行了大量创作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §工业合理化运动 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "contents",
+        "claim": "《东京小精灵》由北泽乐天（1876—1955）创作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-146250e1",
+        "field": "contents",
+        "claim": "恩地孝四郎经常运用 3 到 4 个颜色到封面上绘画抽象图案和创作新颖版式和木版插画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §平面设计的诞生 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-98da31e6",
+        "field": "publication_year",
+        "claim": "接踵而来的是1920年的《毁灭》、1921年的《玫瑰村庄》、1922年的《白潮》以及1923年的《金星》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶43 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-98da31e6",
+        "field": "contents",
+        "claim": "《白潮》以其浪漫的文化基调闻名",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶43 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-d864a54a",
+        "field": "publication_year",
+        "claim": "一位法国牧师将其在日本的圣经出版办公室搬到了日本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶45 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-d864a54a",
+        "field": "bibliographic_boundary",
+        "claim": "而除《圣经》之外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §海外的日本人 ¶45 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "functions",
+        "claim": "东京三越百货商场是利用美人画海报宣传和服的领军者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "claim": "三越百货公司便在1911年举办了美人画海报比赛",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "claim": "桥口五叶的美人画海报不同于冈田的画作",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "partial",
+            "reason": "S1 §美人画海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "claim": "桥口五叶美人画海报的成功让三越决定聘用其他海报设计师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch36-ku-b88c3e3e",
+        "field": "organizational_scope",
+        "claim": "大正时代,很多艺术家开始设计美人画海报,宣传各式各样的东西,从衣服和化妆品到软饮料 和啤酒",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch36",
+            "verdict": "supported",
+            "reason": "S1 §美人画海报 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

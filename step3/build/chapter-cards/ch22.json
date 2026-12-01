@@ -1,0 +1,1511 @@
+{
+  "chapter": 22,
+  "title": "第22章 法国",
+  "source": "step3/source/chapter-22.md",
+  "sha256": "b0a9cfeb824cd7c4d0fe5fc44271ebe28535a9c9eb3f801493714a4eccec1d86",
+  "cards": [
+    {
+      "slug": "soci-t-des-artistes-d-corateurs",
+      "path": "step3/build/units/institutions/soci-t-des-artistes-d-corateurs.md",
+      "ku_id": "units/institutions/soci-t-des-artistes-d-corateurs",
+      "type": "institution",
+      "doc_id": "ch22",
+      "title": "艺术家-装饰家协会（Société des Artistes Décorateurs）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "art-deco",
+      "path": "step3/build/units/movements/art-deco.md",
+      "ku_id": "units/movements/art-deco",
+      "type": "movement",
+      "doc_id": "ch22",
+      "title": "装饰艺术风格（Art Deco）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "uam",
+      "path": "step3/build/units/institutions/uam.md",
+      "ku_id": "units/institutions/uam",
+      "type": "institution",
+      "doc_id": "ch22",
+      "title": "现代艺术联盟（UAM）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "salon-d-automne-undated",
+      "path": "step3/build/units/events/salon-d-automne-undated.md",
+      "ku_id": "units/events/salon-d-automne-undated",
+      "type": "event",
+      "doc_id": "ch22",
+      "title": "秋季沙龙（Salon d'Automne）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch22-ku-f24c9a7b",
+      "path": "step3/build/units/publications/ch22-ku-f24c9a7b.md",
+      "ku_id": "units/publications/ch22-ku-f24c9a7b",
+      "type": "publication",
+      "doc_id": "ch22",
+      "title": "新精神（第22章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch22-ku-46443132",
+      "path": "step3/build/units/publications/ch22-ku-46443132.md",
+      "ku_id": "units/publications/ch22-ku-46443132",
+      "type": "publication",
+      "doc_id": "ch22",
+      "title": "纯粹主义（第22章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch22-ku-2d65851d",
+      "path": "step3/build/units/movements/ch22-ku-2d65851d.md",
+      "ku_id": "units/movements/ch22-ku-2d65851d",
+      "type": "movement",
+      "doc_id": "ch22",
+      "title": "达达主义（第22章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch22-ku-669e14c2",
+      "path": "step3/build/units/publications/ch22-ku-669e14c2.md",
+      "ku_id": "units/publications/ch22-ku-669e14c2",
+      "type": "publication",
+      "doc_id": "ch22",
+      "title": "工艺美术图形（第22章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch22-ku-f3a06c05",
+      "path": "step3/build/units/publications/ch22-ku-f3a06c05.md",
+      "ku_id": "units/publications/ch22-ku-f3a06c05",
+      "type": "publication",
+      "doc_id": "ch22",
+      "title": "北线快车（第22章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "marne",
+      "path": "step3/build/units/institutions/marne.md",
+      "ku_id": "units/institutions/marne",
+      "type": "institution",
+      "doc_id": "ch22",
+      "title": "出租车（Marne）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch22-ku-e80c9bdf",
+      "path": "step3/build/units/publications/ch22-ku-e80c9bdf.md",
+      "ku_id": "units/publications/ch22-ku-e80c9bdf",
+      "type": "publication",
+      "doc_id": "ch22",
+      "title": "不妥协者（第22章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch22-ku-db40cf14",
+      "path": "step3/build/units/publications/ch22-ku-db40cf14.md",
+      "ku_id": "units/publications/ch22-ku-db40cf14",
+      "type": "publication",
+      "doc_id": "ch22",
+      "title": "工艺美术工作者（第22章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aux-trois-quartiers",
+      "path": "step3/build/units/persons/aux-trois-quartiers.md",
+      "ku_id": "units/persons/aux-trois-quartiers",
+      "type": "person",
+      "doc_id": "ch22",
+      "title": "奥克斯第三区（Aux Trois Quartiers）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "ch22-ku-f24c9a7b",
+      "field": "bibliographic_boundary",
+      "span": "S1 §荷兰风格派 ¶1",
+      "quote": "凡·杜斯伯格和范·伊斯特伦严厉地批评了这种态度，他们写道：“控制着几乎所有现代生活的新精神是反对动物的自发性（抒情），反对天性的控制，反对复杂的发型和精细的烹饪。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-f24c9a7b",
+      "field": "publication_year",
+      "span": "S1 §新精神和纯粹主义 ¶1",
+      "quote": "1917年11月，纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座，其中他将“新精神”等同于古典主义的“好的感觉”。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch22-ku-f24c9a7b",
+      "field": "contents",
+      "span": "S1 §新精神和纯粹主义 ¶1",
+      "quote": "“法国 被无序所阻碍，”阿波利奈尔声称，“新精神首先是指伟大的古典品质——秩序和责任，法国精神应该骄傲地呈现这种精神”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-f24c9a7b",
+      "field": "contents",
+      "span": "S1 §新精神和纯粹主义 ¶2",
+      "quote": "三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfant, 1886—1966）和一位诗人保罗·德尔梅（Paul Dermée, 1886—1951）创办了一本《新精神》杂志。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-f24c9a7b",
+      "field": "contents",
+      "span": "S1 §新精神和纯粹主义 ¶3",
+      "quote": "《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称的“机器美学”也是如此。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-46443132",
+      "field": "bibliographic_boundary",
+      "span": "S1 §新精神和纯粹主义 ¶2",
+      "quote": "在第四期杂志上，勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章，他们宣传一种艺术，能“代表感觉和思想的普遍属性”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-46443132",
+      "field": "contents",
+      "span": "S1 §新精神和纯粹主义 ¶2",
+      "quote": "虽然他们设想的纯粹主义的哲学不仅适用于艺术，也适用于建筑和设计，但他们最初创作的例子是绘画——仍旧是日常生活的主题，但受到立体主义的影响，呈现为体量的构成而不是碎片。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-46443132",
+      "field": "contents",
+      "span": "S1 §新精神和纯粹主义 ¶5",
+      "quote": "墙壁上悬挂着他自己的纯粹主义绘画和费尔南达·雷格尔的画作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-46443132",
+      "field": "contents",
+      "span": "S1 §杂志和广告 ¶12",
+      "quote": "勒·柯布西耶和奥泽方的剥离一切的纯粹主义构成也是这些设计师的重要灵感来源。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-46443132",
+      "field": "contents",
+      "span": "S1 §平面设计和排版 ¶10",
+      "quote": "和他欣赏的卡桑德拉相似，布罗多维奇受到立体主义以及勒·柯布西耶和奥泽方的纯粹主义绘画的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uam",
+      "field": "functions",
+      "span": "S1 §· 家居艺术沙龙 ¶5",
+      "quote": "仅有一次艺术家-装饰家协会展览中的活跃设计师参加了沙龙展，那是在1934年，许多从SAD退出的设计师组成的“现代艺术联盟”在沙龙举办了一次作品特展，但“现代艺术联盟”（UAM）的设计师对艺术更有兴趣，而沙龙组织者又怀疑SAD的设计可能过于昂贵，减少了未来卓有成效的合作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uam",
+      "field": "products_services",
+      "span": "S1 §·1937年巴黎展 ¶1",
+      "quote": "现代艺术联盟（UAM）则是第一次有自己的展厅，但内容主要按照联盟成员分别展出，很难创新。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uam",
+      "field": "organizational_scope",
+      "span": "S1 §平面设计和排版 ¶3",
+      "quote": "1930年，查尔斯·佩尼奥加入“现代艺术联盟”，他在那里继续与成员之一的卡桑德拉保持合作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-f3a06c05",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 火车、汽车和飞机 ¶1",
+      "quote": "卡桑德拉为某些火车和铁路设计的经典海报，如《北线快车》《北部之星》和《蓝鸟》都起到了核心作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-f3a06c05",
+      "field": "publication_year",
+      "span": "S1 §杂志和广告 ¶15",
+      "quote": "他为法国铁路设计的海报《北线快车》（1927年）以斜角表现了运动中的火车，而《北部之星》描绘了轨迹的动态线条和角度，它们收敛到消失点处，象征已经消失到地平线外的火车的速度（图22.17）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "marne",
+      "field": "products_services",
+      "span": "S1 §· 火车、汽车和飞机 ¶8",
+      "quote": "1904年，雷诺已经拥有120家汽车销售商，第一次世界大战期间这家公司用它的“马恩”出租车（Marne）为战争做出了贡献，它们帮助运送法国士兵到前线。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "marne",
+      "field": "functions",
+      "span": "S1 §· 火车、汽车和飞机 ¶8",
+      "quote": "这款汽车耐用的品质和经济的油耗使它非常适合作为出租车，20世纪20年代后期有5000多辆充当了出租车。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-669e14c2",
+      "field": "bibliographic_boundary",
+      "span": "S1 §杂志和广告 ¶5",
+      "quote": "他为平面设计杂志《工艺美术图形》创作了一些摄影封面，也在Vu杂志发表摄影图片。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-669e14c2",
+      "field": "publication_year",
+      "span": "S1 §平面设计和排版 ¶5",
+      "quote": "1927年他出版了一本新的设计杂志《工艺美术图形》，并且持续出版到1939年。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch22-ku-669e14c2",
+      "field": "contents",
+      "span": "S1 §平面设计和排版 ¶5",
+      "quote": "可能受到它的德国前辈《工艺美术工作者》（Gebrauchsgraphik）的影响，《工艺美术图形》杂志以更宽泛的文化视角对待排版和设计，不特别关注当代平面设计师的作品，而更关注与印刷史相关的文章，限量版书的评论，以及与字体相关的文章，尽管佩尼奥也会刊发一些成功艺术家和平面设计师的作品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-e80c9bdf",
+      "field": "publication_year",
+      "span": "S1 §杂志和广告 ¶13",
+      "quote": "卡桑德拉 1925 年为巴黎报纸《不妥协者》（L'Intransigeant）制作的海报体现了这种新方向（图 22.16）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch22-ku-e80c9bdf",
+      "field": "bibliographic_boundary",
+      "span": "S1 §杂志和广告 ¶14",
+      "quote": "第三，通过夸张这样的修辞手法，可以使陈述更加精彩，正如卡桑德拉的海报中，“电线”强调了《不妥协者》（L'Intransigeant）传播新闻的速度。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-db40cf14",
+      "field": "bibliographic_boundary",
+      "span": "S1 §平面设计和排版 ¶5",
+      "quote": "可能受到它的德国前辈《工艺美术工作者》（Gebrauchsgraphik）的影响，《工艺美术图形》杂志以更宽泛的文化视角对待排版和设计，不特别关注当代平面设计师的作品，而更关注与印刷史相关的文章，限量版书的评论，以及与字体相关的文章，尽管佩尼奥也会刊发一些成功艺术家和平面设计师的作品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-db40cf14",
+      "field": "contents",
+      "span": "S1 §平面设计和排版 ¶7",
+      "quote": "正如一名德国批评家在《工艺美术工作者》中对托尔梅的书所做的评论那样：“他的一些布局如此有趣或者如此疯狂，以至于它们不能满足德国人的趣味。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aux-trois-quartiers",
+      "field": "occupation",
+      "span": "S1 §平面设计和排版 ¶9",
+      "quote": "1928年，巴黎百货公司“奥克斯第三区”（Aux Trois Quartiers）聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aux-trois-quartiers",
+      "field": "contribution_scope",
+      "span": "S1 §平面设计和排版 ¶11",
+      "quote": "这种将几何造型和情绪的模糊感合并在一起是布罗多维奇为“奥克斯第三区”所做的设计的典型特点，它代表了两次世界大战之间法国广告和平面设计的一种特殊手法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch22-ku-2d65851d",
+      "field": "defining_claims",
+      "span": "S1 §达达主义 ¶1",
+      "quote": "他们追随纽约的马塞尔·杜尚、曼·雷和弗朗西斯·毕卡比亚和苏黎世的特里斯坦·查拉发起的达达主义运动。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch22-ku-2d65851d",
+      "field": "period",
+      "span": "S1 §达达主义 ¶1",
+      "quote": "1920年，所有这些艺术家都被邀请来到巴黎， 毕卡比亚在此继续出版他的先锋派报纸《391》，查拉则定下计划要出版一本达达主义杂志。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch22-ku-2d65851d",
+      "field": "defining_claims",
+      "span": "S1 §达达主义 ¶3",
+      "quote": "但是巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch22-ku-2d65851d",
+      "field": "defining_claims",
+      "span": "S1 §达达主义 ¶3",
+      "quote": "1922年，成为这个继承阿波利奈尔思想的文学团体主力的布莱顿已经开始讨论达达主义的末日。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch22-ku-2d65851d",
+      "field": "defining_claims",
+      "span": "S1 §达达主义 ¶3",
+      "quote": "第二年当他组织“带刺的心灵之夜”活动时，俄国人伊利亚·扎达尼维奇（Ilia Zdanevich, 1894—1975）设计海报时采用了所有达达主义的伎俩，新奇地混合了文字的尺寸和字体，巧妙地运用小插图，以及一种并不和谐的词语序列。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "soci-t-des-artistes-d-corateurs",
+      "field": "functions",
+      "span": "S1 §荷兰风格派 ¶1",
+      "quote": "没有比崇尚个人的创造力更能激活艺术家-装饰家协会的这次展览。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "soci-t-des-artistes-d-corateurs",
+      "field": "organizational_scope",
+      "span": "S1 §新精神和纯粹主义 ¶3",
+      "quote": "《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称的“机器美学”也是如此。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "soci-t-des-artistes-d-corateurs",
+      "field": "organizational_scope",
+      "span": "S1 §新精神和纯粹主义 ¶3",
+      "quote": "勒·柯布西耶是瑞士人，既不与艺术家-装饰家协会也不和法国政府基于传统的国家风格保持一致。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "soci-t-des-artistes-d-corateurs",
+      "field": "organizational_scope",
+      "span": "S1 §新精神和纯粹主义 ¶3",
+      "quote": "艺术家-装饰家协会的许多成员所做的装饰艺术，在勒·柯布西耶看来，是“一种死去的精神的不可饶恕的见证者”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "soci-t-des-artistes-d-corateurs",
+      "field": "products_services",
+      "span": "S1 §· 艺术家 - 装饰家协会和现代艺术联盟 ¶9",
+      "quote": "1928年，法国和德国的关系有了较大改善，因此艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "art-deco",
+      "field": "defining_claims",
+      "span": "S1 §· 艺术家 - 装饰家协会和现代艺术联盟 ¶2",
+      "quote": "马莱特-史提文斯将几何 形态与装饰结合起来，为大众设计，帮助定义了装饰艺术风格的外观。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "art-deco",
+      "field": "defining_claims",
+      "span": "S1 §·海洋大客轮 ¶5",
+      "quote": "“诺曼底”号是用于豪华旅行的，因此聘请了法国顶级的装饰艺术风格的建筑师和装饰艺术家做设计。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "art-deco",
+      "field": "defining_claims",
+      "span": "S1 §·海洋大客轮 ¶6",
+      "quote": "“诺曼底”号的室内都采用了装饰艺术风格或现代主义风格。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "art-deco",
+      "field": "period",
+      "span": "S1 §平面设计和排版 ¶2",
+      "quote": "卡 桑德拉设计了“德贝尔尼和佩尼奥”公司最激进的一种字体“毕弗”体（Bifur），这种字体在1929年发布后成为一种重要的装饰艺术风格的字体（彩图15）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "art-deco",
+      "field": "defining_claims",
+      "span": "S1 §平面设计和排版 ¶4",
+      "quote": "除了“德贝尔尼和佩尼奥”公司以外，其他造字厂陆续推出了装饰艺术风格的广告字体，并且用昂贵的目录和样品手册在国际上宣传这些字体。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "salon-d-automne-undated",
+      "field": "date_range",
+      "span": "S1 §新精神和纯粹主义 ¶2",
+      "quote": "在建筑上，勒·柯布西耶开始开发一种标准的住宅单元，他在1922年秋季沙龙上展出了雪铁龙住宅，以及他的“当代城市”，那是以绿地和汽车行驶的高速公路分隔的成排住宅区，能容纳300万居民的一座城市的规划方案。",
+      "scope": "basic_fact"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "bibliographic_boundary",
+        "span": "S1 §荷兰风格派 ¶1",
+        "claim": "他们写道：“控制着几乎所有现代生活的新精神是反对动物的自发性（抒情）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "publication_year",
+        "span": "S1 §新精神和纯粹主义 ¶1",
+        "claim": "纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "contents",
+        "span": "S1 §新精神和纯粹主义 ¶1",
+        "claim": "“新精神首先是指伟大的古典品质——秩序和责任",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "contents",
+        "span": "S1 §新精神和纯粹主义 ¶2",
+        "claim": "画家阿米蒂·奥泽方和一位诗人保罗·德尔梅创办了一本《新精神》杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "contents",
+        "span": "S1 §新精神和纯粹主义 ¶3",
+        "claim": "《新精神》对嘈杂的不满",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "bibliographic_boundary",
+        "span": "S1 §新精神和纯粹主义 ¶2",
+        "claim": "勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "span": "S1 §新精神和纯粹主义 ¶2",
+        "claim": "虽然他们设想的纯粹主义的哲学不仅适用于艺术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "span": "S1 §新精神和纯粹主义 ¶5",
+        "claim": "墙壁上悬挂着他自己的纯粹主义绘画和费尔南达·雷格尔的画作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "span": "S1 §杂志和广告 ¶12",
+        "claim": "勒·柯布西耶和奥泽方的剥离一切的纯粹主义构成也是这些设计师的重要灵感来源",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "span": "S1 §平面设计和排版 ¶10",
+        "claim": "布罗多维奇受到立体主义以及勒·柯布西耶和奥泽方的纯粹主义绘画的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "uam",
+        "field": "functions",
+        "span": "S1 §· 家居艺术沙龙 ¶5",
+        "claim": "许多从SAD退出的设计师组成的“现代艺术联盟”在沙龙举办了一次作品特展",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "uam",
+        "field": "products_services",
+        "span": "S1 §·1937年巴黎展 ¶1",
+        "claim": "现代艺术联盟则是第一次有自己的展厅",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "uam",
+        "field": "organizational_scope",
+        "span": "S1 §平面设计和排版 ¶3",
+        "claim": "查尔斯·佩尼奥加入“现代艺术联盟”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-f3a06c05",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 火车、汽车和飞机 ¶1",
+        "claim": "如《北线快车》《北部之星》和《蓝鸟》都起到了核心作用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-f3a06c05",
+        "field": "publication_year",
+        "span": "S1 §杂志和广告 ¶15",
+        "claim": "他为法国铁路设计的海报《北线快车》（1927年）以斜角表现了运动中的火车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marne",
+        "field": "products_services",
+        "span": "S1 §· 火车、汽车和飞机 ¶8",
+        "claim": "第一次世界大战期间这家公司用它的“马恩”出租车为战争做出了贡献",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marne",
+        "field": "functions",
+        "span": "S1 §· 火车、汽车和飞机 ¶8",
+        "claim": "这款汽车耐用的品质和经济的油耗使它非常适合作为出租车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-669e14c2",
+        "field": "bibliographic_boundary",
+        "span": "S1 §杂志和广告 ¶5",
+        "claim": "他为平面设计杂志《工艺美术图形》创作了一些摄影封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-669e14c2",
+        "field": "publication_year",
+        "span": "S1 §平面设计和排版 ¶5",
+        "claim": "1927年他出版了一本新的设计杂志《工艺美术图形》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-669e14c2",
+        "field": "contents",
+        "span": "S1 §平面设计和排版 ¶5",
+        "claim": "《工艺美术图形》杂志以更宽泛的文化视角对待排版和设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-e80c9bdf",
+        "field": "publication_year",
+        "span": "S1 §杂志和广告 ¶13",
+        "claim": "卡桑德拉 1925 年为巴黎报纸《不妥协者》制作的海报体现了这种新方向（图 22.16）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-e80c9bdf",
+        "field": "bibliographic_boundary",
+        "span": "S1 §杂志和广告 ¶14",
+        "claim": "“电线”强调了《不妥协者》传播新闻的速度",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-db40cf14",
+        "field": "bibliographic_boundary",
+        "span": "S1 §平面设计和排版 ¶5",
+        "claim": "可能受到它的德国前辈《工艺美术工作者》的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-db40cf14",
+        "field": "contents",
+        "span": "S1 §平面设计和排版 ¶7",
+        "claim": "正如一名德国批评家在《工艺美术工作者》中对托尔梅的书所做的评论那样：“他的一些布局如此有趣或者如此疯狂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aux-trois-quartiers",
+        "field": "occupation",
+        "span": "S1 §平面设计和排版 ¶9",
+        "claim": "巴黎百货公司“奥克斯第三区”聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aux-trois-quartiers",
+        "field": "contribution_scope",
+        "span": "S1 §平面设计和排版 ¶11",
+        "claim": "这种将几何造型和情绪的模糊感合并在一起是布罗多维奇为“奥克斯第三区”所做的设计的典型特点",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "span": "S1 §达达主义 ¶1",
+        "claim": "他们追随纽约的马塞尔·杜尚、曼·雷和弗朗西斯·毕卡比亚和苏黎世的特里斯坦·查拉发起的达达主义运动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "period",
+        "span": "S1 §达达主义 ¶1",
+        "claim": "查拉则定下计划要出版一本达达主义杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "span": "S1 §达达主义 ¶3",
+        "claim": "但是巴黎的达达主义成员没有政治行为",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "span": "S1 §达达主义 ¶3",
+        "claim": "成为这个继承阿波利奈尔思想的文学团体主力的布莱顿已经开始讨论达达主义的末日",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "span": "S1 §达达主义 ¶3",
+        "claim": "俄国人伊利亚·扎达尼维奇设计海报时采用了所有达达主义的伎俩",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "functions",
+        "span": "S1 §荷兰风格派 ¶1",
+        "claim": "没有比崇尚个人的创造力更能激活艺术家-装饰家协会的这次展览",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "organizational_scope",
+        "span": "S1 §新精神和纯粹主义 ¶3",
+        "claim": "这使他们与艺术家-装饰家协会背道而驰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "organizational_scope",
+        "span": "S1 §新精神和纯粹主义 ¶3",
+        "claim": "既不与艺术家-装饰家协会也不和法国政府基于传统的国家风格保持一致",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "organizational_scope",
+        "span": "S1 §新精神和纯粹主义 ¶3",
+        "claim": "艺术家-装饰家协会的许多成员所做的装饰艺术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "products_services",
+        "span": "S1 §· 艺术家 - 装饰家协会和现代艺术联盟 ¶9",
+        "claim": "因此艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "span": "S1 §· 艺术家 - 装饰家协会和现代艺术联盟 ¶2",
+        "claim": "帮助定义了装饰艺术风格的外观",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "span": "S1 §·海洋大客轮 ¶5",
+        "claim": "因此聘请了法国顶级的装饰艺术风格的建筑师和装饰艺术家做设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "span": "S1 §·海洋大客轮 ¶6",
+        "claim": "“诺曼底”号的室内都采用了装饰艺术风格或现代主义风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "art-deco",
+        "field": "period",
+        "span": "S1 §平面设计和排版 ¶2",
+        "claim": "这种字体在1929年发布后成为一种重要的装饰艺术风格的字体（彩图15）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "span": "S1 §平面设计和排版 ¶4",
+        "claim": "其他造字厂陆续推出了装饰艺术风格的广告字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "salon-d-automne-undated",
+        "field": "date_range",
+        "span": "S1 §新精神和纯粹主义 ¶2",
+        "claim": "他在1922年秋季沙龙上展出了雪铁龙住宅",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "bibliographic_boundary",
+        "claim": "他们写道：“控制着几乎所有现代生活的新精神是反对动物的自发性（抒情）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §荷兰风格派 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "publication_year",
+        "claim": "纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "contents",
+        "claim": "“新精神首先是指伟大的古典品质——秩序和责任",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "contents",
+        "claim": "画家阿米蒂·奥泽方和一位诗人保罗·德尔梅创办了一本《新精神》杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-f24c9a7b",
+        "field": "contents",
+        "claim": "《新精神》对嘈杂的不满",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "bibliographic_boundary",
+        "claim": "勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "claim": "虽然他们设想的纯粹主义的哲学不仅适用于艺术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "claim": "墙壁上悬挂着他自己的纯粹主义绘画和费尔南达·雷格尔的画作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "claim": "勒·柯布西耶和奥泽方的剥离一切的纯粹主义构成也是这些设计师的重要灵感来源",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §杂志和广告 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-46443132",
+        "field": "contents",
+        "claim": "布罗多维奇受到立体主义以及勒·柯布西耶和奥泽方的纯粹主义绘画的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "uam",
+        "field": "functions",
+        "claim": "许多从SAD退出的设计师组成的“现代艺术联盟”在沙龙举办了一次作品特展",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "partial",
+            "reason": "S1 §家居艺术沙龙 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "uam",
+        "field": "products_services",
+        "claim": "现代艺术联盟则是第一次有自己的展厅",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §1937年巴黎展 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "uam",
+        "field": "organizational_scope",
+        "claim": "查尔斯·佩尼奥加入“现代艺术联盟”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-f3a06c05",
+        "field": "bibliographic_boundary",
+        "claim": "如《北线快车》《北部之星》和《蓝鸟》都起到了核心作用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §火车、汽车和飞机 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-f3a06c05",
+        "field": "publication_year",
+        "claim": "他为法国铁路设计的海报《北线快车》（1927年）以斜角表现了运动中的火车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §杂志和广告 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marne",
+        "field": "products_services",
+        "claim": "第一次世界大战期间这家公司用它的“马恩”出租车为战争做出了贡献",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §火车、汽车和飞机 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marne",
+        "field": "functions",
+        "claim": "这款汽车耐用的品质和经济的油耗使它非常适合作为出租车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §火车、汽车和飞机 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-669e14c2",
+        "field": "bibliographic_boundary",
+        "claim": "他为平面设计杂志《工艺美术图形》创作了一些摄影封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §杂志和广告 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-669e14c2",
+        "field": "publication_year",
+        "claim": "1927年他出版了一本新的设计杂志《工艺美术图形》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-669e14c2",
+        "field": "contents",
+        "claim": "《工艺美术图形》杂志以更宽泛的文化视角对待排版和设计",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "partial",
+            "reason": "S1 §平面设计和排版 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch22-ku-e80c9bdf",
+        "field": "publication_year",
+        "claim": "卡桑德拉 1925 年为巴黎报纸《不妥协者》制作的海报体现了这种新方向（图 22.16）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §杂志和广告 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-e80c9bdf",
+        "field": "bibliographic_boundary",
+        "claim": "“电线”强调了《不妥协者》传播新闻的速度",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §杂志和广告 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-db40cf14",
+        "field": "bibliographic_boundary",
+        "claim": "可能受到它的德国前辈《工艺美术工作者》的影响",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "partial",
+            "reason": "S1 §平面设计和排版 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch22-ku-db40cf14",
+        "field": "contents",
+        "claim": "正如一名德国批评家在《工艺美术工作者》中对托尔梅的书所做的评论那样：“他的一些布局如此有趣或者如此疯狂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aux-trois-quartiers",
+        "field": "occupation",
+        "claim": "巴黎百货公司“奥克斯第三区”聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aux-trois-quartiers",
+        "field": "contribution_scope",
+        "claim": "这种将几何造型和情绪的模糊感合并在一起是布罗多维奇为“奥克斯第三区”所做的设计的典型特点",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "claim": "他们追随纽约的马塞尔·杜尚、曼·雷和弗朗西斯·毕卡比亚和苏黎世的特里斯坦·查拉发起的达达主义运动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §达达主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "period",
+        "claim": "查拉则定下计划要出版一本达达主义杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §达达主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "claim": "但是巴黎的达达主义成员没有政治行为",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §达达主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "claim": "成为这个继承阿波利奈尔思想的文学团体主力的布莱顿已经开始讨论达达主义的末日",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §达达主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch22-ku-2d65851d",
+        "field": "defining_claims",
+        "claim": "俄国人伊利亚·扎达尼维奇设计海报时采用了所有达达主义的伎俩",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §达达主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "functions",
+        "claim": "没有比崇尚个人的创造力更能激活艺术家-装饰家协会的这次展览",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §荷兰风格派 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "organizational_scope",
+        "claim": "这使他们与艺术家-装饰家协会背道而驰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "organizational_scope",
+        "claim": "既不与艺术家-装饰家协会也不和法国政府基于传统的国家风格保持一致",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "organizational_scope",
+        "claim": "艺术家-装饰家协会的许多成员所做的装饰艺术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "soci-t-des-artistes-d-corateurs",
+        "field": "products_services",
+        "claim": "因此艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §艺术家-装饰家协会和现代艺术联盟 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "claim": "帮助定义了装饰艺术风格的外观",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §艺术家-装饰家协会和现代艺术联盟 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "claim": "因此聘请了法国顶级的装饰艺术风格的建筑师和装饰艺术家做设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §海洋大客轮 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "claim": "“诺曼底”号的室内都采用了装饰艺术风格或现代主义风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §海洋大客轮 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "art-deco",
+        "field": "period",
+        "claim": "这种字体在1929年发布后成为一种重要的装饰艺术风格的字体（彩图15）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "art-deco",
+        "field": "defining_claims",
+        "claim": "其他造字厂陆续推出了装饰艺术风格的广告字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §平面设计和排版 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "salon-d-automne-undated",
+        "field": "date_range",
+        "claim": "他在1922年秋季沙龙上展出了雪铁龙住宅",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch22",
+            "verdict": "supported",
+            "reason": "S1 §新精神和纯粹主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

@@ -1,0 +1,72 @@
+---
+title: 现代艺术联盟（UAM）
+name_en: UAM
+type: institution
+sub_type: association
+role: actor
+sources:
+  - citation: 来源文件 chapter-22.md（用户提供 Markdown，书名与出版信息未载）；第22章 法国
+    location: 家居艺术沙龙 ¶5
+    doc_id: ch22
+created: 2026-12-02
+updated: 2026-12-02
+aliases: []
+status: active
+evidence_status: unverified
+confidence: low
+consensus: tentative
+source_count: 1
+process_ref: null
+last_verified: null
+review_due: null
+disambiguation: null
+links: []
+location: null
+tags: [ch22]
+conflicts: []
+change_log:
+  - date: 2026-12-02
+    note: 依据第22章建卡；字段值逐字取自原文，已生成证据行与判读快照
+---
+
+## 描述
+
+**中文：** 许多从SAD退出的设计师组成的“现代艺术联盟”在沙龙举办了一次作品特展
+
+**English:** UAM — described in chapter 22 of the supplied source.
+
+## 知识主体
+
+**functions**
+
+| 字段 | 值 | 证据 |
+|---|---|---|
+| `functions` | 许多从SAD退出的设计师组成的“现代艺术联盟”在沙龙举办了一次作品特展 | S1 §· 家居艺术沙龙 ¶5 |
+
+**products_services**
+
+| 字段 | 值 | 证据 |
+|---|---|---|
+| `products_services` | 现代艺术联盟则是第一次有自己的展厅 | S1 §·1937年巴黎展 ¶1 |
+
+**organizational_scope**
+
+| 字段 | 值 | 证据 |
+|---|---|---|
+| `organizational_scope` | 查尔斯·佩尼奥加入“现代艺术联盟” | S1 §平面设计和排版 ¶3 |
+
+## 来源语境
+
+来源在「· 家居艺术沙龙」的相关段落中出现该对象；字段值与证据引文均出自本章原文，不据常识补写。
+
+## 关系
+
+（暂无）
+
+## 验证状态
+
+单源（S1），逐字引文定位到 §节 ¶段。判读为初判：hedged 语句只支持「来源如此表述」，不升格为独立印证。
+
+## 参考文献
+
+- 来源文件 chapter-22.md（用户提供 Markdown，书名与出版信息未载）；第22章 法国，对应节段见上表证据列。

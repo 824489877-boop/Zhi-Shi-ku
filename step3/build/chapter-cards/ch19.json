@@ -1,0 +1,1277 @@
+{
+  "chapter": 19,
+  "title": "第19章 第一次世界大战",
+  "source": "step3/source/chapter-19.md",
+  "sha256": "d98f3a8742057c0402f8d8b8f028180c96fcd209f66c65aa428f67f6505c33ee",
+  "cards": [
+    {
+      "slug": "tank-undated",
+      "path": "step3/build/units/works/tank-undated.md",
+      "ku_id": "units/works/tank-undated",
+      "type": "work",
+      "doc_id": "ch19",
+      "title": "坦克（tank）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "allies",
+      "path": "step3/build/units/groups/allies.md",
+      "ku_id": "units/groups/allies",
+      "type": "group",
+      "doc_id": "ch19",
+      "title": "协约国（Allies）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "world-war-i-undated",
+      "path": "step3/build/units/events/world-war-i-undated.md",
+      "ku_id": "units/events/world-war-i-undated",
+      "type": "event",
+      "doc_id": "ch19",
+      "title": "第一次世界大战（World War I）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "big-bertha",
+      "path": "step3/build/units/persons/big-bertha.md",
+      "ku_id": "units/persons/big-bertha",
+      "type": "person",
+      "doc_id": "ch19",
+      "title": "贝尔莎大炮（Big Bertha）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "long-max",
+      "path": "step3/build/units/persons/long-max.md",
+      "ku_id": "units/persons/long-max",
+      "type": "person",
+      "doc_id": "ch19",
+      "title": "长马克斯（Long Max）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "maxim-gun-undated",
+      "path": "step3/build/units/works/maxim-gun-undated.md",
+      "ku_id": "units/works/maxim-gun-undated",
+      "type": "work",
+      "doc_id": "ch19",
+      "title": "马克沁机枪（Maxim gun）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "u-boat-undated",
+      "path": "step3/build/units/works/u-boat-undated.md",
+      "ku_id": "units/works/u-boat-undated",
+      "type": "work",
+      "doc_id": "ch19",
+      "title": "U型潜水艇（U-boat）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "little-willie",
+      "path": "step3/build/units/persons/little-willie.md",
+      "ku_id": "units/persons/little-willie",
+      "type": "person",
+      "doc_id": "ch19",
+      "title": "小威利（Little Willie）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vickers-machine-gun-undated",
+      "path": "step3/build/units/works/vickers-machine-gun-undated.md",
+      "ku_id": "units/works/vickers-machine-gun-undated",
+      "type": "work",
+      "doc_id": "ch19",
+      "title": "维氏机枪（Vickers machine gun）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "depth-charge-undated",
+      "path": "step3/build/units/works/depth-charge-undated.md",
+      "ku_id": "units/works/depth-charge-undated",
+      "type": "work",
+      "doc_id": "ch19",
+      "title": "深水炸弹（depth charge）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "central-powers",
+      "path": "step3/build/units/groups/central-powers.md",
+      "ku_id": "units/groups/central-powers",
+      "type": "group",
+      "doc_id": "ch19",
+      "title": "同盟国（Central Powers）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "propaganda",
+      "path": "step3/build/units/places/propaganda.md",
+      "ku_id": "units/places/propaganda",
+      "type": "place",
+      "doc_id": "ch19",
+      "title": "宣传（Propaganda）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "marki-undated",
+      "path": "step3/build/units/works/marki-undated.md",
+      "ku_id": "units/works/marki-undated",
+      "type": "work",
+      "doc_id": "ch19",
+      "title": "马克I（MarkI）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "char-schneider",
+      "path": "step3/build/units/persons/char-schneider.md",
+      "ku_id": "units/persons/char-schneider",
+      "type": "person",
+      "doc_id": "ch19",
+      "title": "焦施耐德（Char Schneider）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "big-bertha",
+      "field": "occupation",
+      "span": "S1 §·武器与火炮 ¶2",
+      "quote": "该公司最强大的炮是“贝尔莎大炮”（Big Bertha），这是一种会移动的榴弹炮，可以发射重达一吨且超过9英里距离的炮弹。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "big-bertha",
+      "field": "contribution_scope",
+      "span": "S1 §·武器与火炮 ¶2",
+      "quote": "在战争的最初几天，由于“贝尔莎大炮”摧毁了比利时的一个关键堡垒，使德国军队途经比利时向法国前进的道路上畅通无阻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "long-max",
+      "field": "occupation",
+      "span": "S1 §·武器与火炮 ¶2",
+      "quote": "克虏伯还生产了名为“长马克斯”（Long Max）的大炮，这个大炮的炮管 非常奇特，有112英尺长。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "long-max",
+      "field": "contribution_scope",
+      "span": "S1 §·武器与火炮 ¶2",
+      "quote": "在战争的最后几个月，“长马克斯”使德国人能够从75英里之外的距离多次向巴黎进行炮击，致使超过1,000人死亡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "little-willie",
+      "field": "occupation",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "第一个实验坦克叫作“小威利”（Little Willie），随后第二个版本“马克I”（MarkI）型坦克被研发，英国军队采用的就是它（图19.02）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "marki-undated",
+      "field": "design_analysis",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "第一个实验坦克叫作“小威利”（Little Willie），随后第二个版本“马克I”（MarkI）型坦克被研发，英国军队采用的就是它（图19.02）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "marki-undated",
+      "field": "date",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "在1916年末才看到坦克第一次行动，直到一年后，在战斗期间有近500辆坦克的部署，包括更快更轻的“马克I”型、“马克A”型和“惠比特型”（Whippet）坦克，帮助英国击穿了德国防线。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "marki-undated",
+      "field": "design_analysis",
+      "span": "S1 §· 空中战争 ¶2",
+      "quote": "战争刺激了一些飞机设计的先驱者，如英国的杰弗里·德·哈维兰（Geoffrey De Havilland, 1882—1965年）、法国的路易斯-夏尔乐·布雷盖（Louis-Charles Breguet, 1880—1955年）、 图 19.02：在索姆河战役中的“马克 I”型坦克，1916 年 9 月。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "char-schneider",
+      "field": "occupation",
+      "span": "S1 §·武器与火炮 ¶4",
+      "quote": "法国军火制造商施耐德公司(Schneider et Cie)也生产了他们自己的“焦施耐德”(Char Schneider)型坦克。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "char-schneider",
+      "field": "contribution_scope",
+      "span": "S1 §·武器与火炮 ¶4",
+      "quote": "当它在1917年被引进时表现得并不好，因此法国军队放弃了“焦施耐德”型坦克，而选择了英国的“马克V”型坦克。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "propaganda",
+      "field": "spatial_scope",
+      "span": "S1 §·宣传 ¶1",
+      "quote": "“宣传”（Propaganda）一词是拉丁语，其参考了宣传圣会中提到的信仰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "propaganda",
+      "field": "period_role",
+      "span": "S1 §·宣传 ¶1",
+      "quote": "第一次世界大战期间，宣传，在国内被称为“公共信息”，所有协约国和同盟国对“公共信息”的传播都发挥了重要作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "propaganda",
+      "field": "relation_to_design",
+      "span": "S1 §·宣传 ¶1",
+      "quote": "宣传者利用新技术，例如高速印刷、飞机、气球等生产和发布海报、报纸、杂志、明信片，甚至是邮票和信件。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "propaganda",
+      "field": "period_role",
+      "span": "S1 §·宣传 ¶1",
+      "quote": "双方都采用了一种新形式进行宣传，就是在空中散发小册子，不论是有图片的或是纯文字的，都会从一架飞机上散落在敌人的领土上空。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "propaganda",
+      "field": "period_role",
+      "span": "S1 §·宣传 ¶2",
+      "quote": "在国内，战时宣传的主要目的是招募，促进战争中的捐款，鼓励平民节约资源，灌输对敌人的仇恨思想等。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-war-i-undated",
+      "field": "process",
+      "span": "S1 §章首 ¶1",
+      "quote": "第 19 章 第一次世界大战",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-war-i-undated",
+      "field": "process",
+      "span": "S1 §· 空中战争 ¶1",
+      "quote": "第一次世界大战期间飞机设计取得了质的飞越。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-war-i-undated",
+      "field": "process",
+      "span": "S1 §· 空中战争 ¶6",
+      "quote": "第一次世界大战期间，德国最高指挥部成功将飞艇作为轰炸机使用，因为他们有能力比常规轰炸机携带更大的炸弹，同时也比传统的飞机飞得更高（图19.04）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maxim-gun-undated",
+      "field": "date",
+      "span": "S1 §·武器与火炮 ¶1",
+      "quote": "1896年，维克斯父子公司收购了一家公司，该公司生产制造了19世纪广泛使用的马克沁机枪。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "maxim-gun-undated",
+      "field": "design_analysis",
+      "span": "S1 §·武器与火炮 ¶1",
+      "quote": "德国生产的马克沁机枪的一个型号被称为“机枪08”（Maschinengewehr 08），这几乎是对之前武器的直接复制。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "vickers-machine-gun-undated",
+      "field": "function_use",
+      "span": "S1 §·武器与火炮 ¶1",
+      "quote": "在原有基础上改良后的维氏机枪，也用于英国的坦克和高射炮。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tank-undated",
+      "field": "function_use",
+      "span": "S1 §·武器与火炮 ¶1",
+      "quote": "在原有基础上改良后的维氏机枪，也用于英国的坦克和高射炮。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tank-undated",
+      "field": "design_analysis",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "克虏伯大炮帮助德国人在远距离进攻敌人上面占据了一定的优势，但是坦克的研发，英国是最成功的，这帮助协约国赢得了战争。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "tank-undated",
+      "field": "design_analysis",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "坦克是一个机动装甲车辆，在轨道或踏板上运行，它有一个旋转炮塔且顶部有机枪。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "tank-undated",
+      "field": "design_analysis",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "第一个实验坦克叫作“小威利”（Little Willie），随后第二个版本“马克I”（MarkI）型坦克被研发，英国军队采用的就是它（图19.02）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "tank-undated",
+      "field": "date",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "在1916年末才看到坦克第一次行动，直到一年后，在战斗期间有近500辆坦克的部署，包括更快更轻的“马克I”型、“马克A”型和“惠比特型”（Whippet）坦克，帮助英国击穿了德国防线。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "u-boat-undated",
+      "field": "design_analysis",
+      "span": "S1 §·海上战争 ¶1",
+      "quote": "英国有许多的战舰，但德国人想依靠潜艇或U型潜水艇来挑战英国众多的战舰。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "u-boat-undated",
+      "field": "design_analysis",
+      "span": "S1 §·宣传 ¶8",
+      "quote": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长的部分身影透过潜望镜凝视，他在一个巨大的U型潜水艇上，击沉敌船并且将敌船包围的景象。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "depth-charge-undated",
+      "field": "format_structure",
+      "span": "S1 §·海上战争 ¶1",
+      "quote": "战争末期协约国开发新的反潜技术，包括深水炸弹和地雷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "allies",
+      "field": "membership_rule",
+      "span": "S1 §·武器与火炮 ¶3",
+      "quote": "克虏伯大炮帮助德国人在远距离进攻敌人上面占据了一定的优势，但是坦克的研发，英国是最成功的，这帮助协约国赢得了战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "allies",
+      "field": "composition_scale",
+      "span": "S1 §·海上战争 ¶1",
+      "quote": "战争末期协约国开发新的反潜技术，包括深水炸弹和地雷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "allies",
+      "field": "composition_scale",
+      "span": "S1 §·海上战争 ¶1",
+      "quote": "除此之外，再加上大量的巡逻队，德国潜水艇不得不花费更多的时间和路线绕过英吉利海峡才能到达大西洋，协约国最终打败了德国潜水艇。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "allies",
+      "field": "composition_scale",
+      "span": "S1 §·海上战争 ¶1",
+      "quote": "但在此之前，数百名协约国船只沉没了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "allies",
+      "field": "composition_scale",
+      "span": "S1 §·宣传 ¶1",
+      "quote": "第一次世界大战期间，宣传，在国内被称为“公共信息”，所有协约国和同盟国对“公共信息”的传播都发挥了重要作用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "central-powers",
+      "field": "membership_rule",
+      "span": "S1 §·宣传 ¶1",
+      "quote": "第一次世界大战期间，宣传，在国内被称为“公共信息”，所有协约国和同盟国对“公共信息”的传播都发挥了重要作用。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "big-bertha",
+        "field": "occupation",
+        "span": "S1 §·武器与火炮 ¶2",
+        "claim": "该公司最强大的炮是“贝尔莎大炮”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "big-bertha",
+        "field": "contribution_scope",
+        "span": "S1 §·武器与火炮 ¶2",
+        "claim": "由于“贝尔莎大炮”摧毁了比利时的一个关键堡垒",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "long-max",
+        "field": "occupation",
+        "span": "S1 §·武器与火炮 ¶2",
+        "claim": "克虏伯还生产了名为“长马克斯”的大炮",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "long-max",
+        "field": "contribution_scope",
+        "span": "S1 §·武器与火炮 ¶2",
+        "claim": "“长马克斯”使德国人能够从75英里之外的距离多次向巴黎进行炮击",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "little-willie",
+        "field": "occupation",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "第一个实验坦克叫作“小威利”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marki-undated",
+        "field": "design_analysis",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "随后第二个版本“马克I”型坦克被研发",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marki-undated",
+        "field": "date",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "包括更快更轻的“马克I”型、“马克A”型和“惠比特型”坦克",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marki-undated",
+        "field": "design_analysis",
+        "span": "S1 §· 空中战争 ¶2",
+        "claim": "战争刺激了一些飞机设计的先驱者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "char-schneider",
+        "field": "occupation",
+        "span": "S1 §·武器与火炮 ¶4",
+        "claim": "法国军火制造商施耐德公司也生产了他们自己的“焦施耐德”型坦克",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "char-schneider",
+        "field": "contribution_scope",
+        "span": "S1 §·武器与火炮 ¶4",
+        "claim": "因此法国军队放弃了“焦施耐德”型坦克",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "propaganda",
+        "field": "spatial_scope",
+        "span": "S1 §·宣传 ¶1",
+        "claim": "“宣传”一词是拉丁语",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "propaganda",
+        "field": "period_role",
+        "span": "S1 §·宣传 ¶1",
+        "claim": "第一次世界大战期间，宣传，在国内被称为“公共信息”，所有协约国和同盟国对“公共信息”的传播都发挥了重要作用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "propaganda",
+        "field": "relation_to_design",
+        "span": "S1 §·宣传 ¶1",
+        "claim": "宣传者利用新技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "propaganda",
+        "field": "period_role",
+        "span": "S1 §·宣传 ¶1",
+        "claim": "双方都采用了一种新形式进行宣传",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "propaganda",
+        "field": "period_role",
+        "span": "S1 §·宣传 ¶2",
+        "claim": "战时宣传的主要目的是招募",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "world-war-i-undated",
+        "field": "process",
+        "span": "S1 §章首 ¶1",
+        "claim": "第 19 章 第一次世界大战",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "world-war-i-undated",
+        "field": "process",
+        "span": "S1 §· 空中战争 ¶1",
+        "claim": "第一次世界大战期间飞机设计取得了质的飞越",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "world-war-i-undated",
+        "field": "process",
+        "span": "S1 §· 空中战争 ¶6",
+        "claim": "第一次世界大战期间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maxim-gun-undated",
+        "field": "date",
+        "span": "S1 §·武器与火炮 ¶1",
+        "claim": "该公司生产制造了19世纪广泛使用的马克沁机枪",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maxim-gun-undated",
+        "field": "design_analysis",
+        "span": "S1 §·武器与火炮 ¶1",
+        "claim": "德国生产的马克沁机枪的一个型号被称为“机枪08”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vickers-machine-gun-undated",
+        "field": "function_use",
+        "span": "S1 §·武器与火炮 ¶1",
+        "claim": "在原有基础上改良后的维氏机枪",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tank-undated",
+        "field": "function_use",
+        "span": "S1 §·武器与火炮 ¶1",
+        "claim": "也用于英国的坦克和高射炮",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tank-undated",
+        "field": "design_analysis",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "克虏伯大炮帮助德国人在远距离进攻敌人上面占据了一定的优势，但是坦克的研发，英国是最成功的，这帮助协约国赢得了战争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tank-undated",
+        "field": "design_analysis",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "坦克是一个机动装甲车辆",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tank-undated",
+        "field": "design_analysis",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "第一个实验坦克叫作“小威利”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tank-undated",
+        "field": "date",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "包括更快更轻的“马克I”型、“马克A”型和“惠比特型”坦克",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "u-boat-undated",
+        "field": "design_analysis",
+        "span": "S1 §·海上战争 ¶1",
+        "claim": "但德国人想依靠潜艇或U型潜水艇来挑战英国众多的战舰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "u-boat-undated",
+        "field": "design_analysis",
+        "span": "S1 §·宣传 ¶8",
+        "claim": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长的部分身影透过潜望镜凝视",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "depth-charge-undated",
+        "field": "format_structure",
+        "span": "S1 §·海上战争 ¶1",
+        "claim": "包括深水炸弹和地雷",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "allies",
+        "field": "membership_rule",
+        "span": "S1 §·武器与火炮 ¶3",
+        "claim": "这帮助协约国赢得了战争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "span": "S1 §·海上战争 ¶1",
+        "claim": "战争末期协约国开发新的反潜技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "span": "S1 §·海上战争 ¶1",
+        "claim": "协约国最终打败了德国潜水艇",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "span": "S1 §·海上战争 ¶1",
+        "claim": "数百名协约国船只沉没了",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "span": "S1 §·宣传 ¶1",
+        "claim": "所有协约国和同盟国对“公共信息”的传播都发挥了重要作用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "central-powers",
+        "field": "membership_rule",
+        "span": "S1 §·宣传 ¶1",
+        "claim": "所有协约国和同盟国对“公共信息”的传播都发挥了重要作用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "big-bertha",
+        "field": "occupation",
+        "claim": "该公司最强大的炮是“贝尔莎大炮”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "big-bertha",
+        "field": "contribution_scope",
+        "claim": "由于“贝尔莎大炮”摧毁了比利时的一个关键堡垒",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "long-max",
+        "field": "occupation",
+        "claim": "克虏伯还生产了名为“长马克斯”的大炮",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "long-max",
+        "field": "contribution_scope",
+        "claim": "“长马克斯”使德国人能够从75英里之外的距离多次向巴黎进行炮击",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "little-willie",
+        "field": "occupation",
+        "claim": "第一个实验坦克叫作“小威利”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marki-undated",
+        "field": "design_analysis",
+        "claim": "随后第二个版本“马克I”型坦克被研发",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marki-undated",
+        "field": "date",
+        "claim": "包括更快更轻的“马克I”型、“马克A”型和“惠比特型”坦克",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marki-undated",
+        "field": "design_analysis",
+        "claim": "战争刺激了一些飞机设计的先驱者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §空中战争 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "char-schneider",
+        "field": "occupation",
+        "claim": "法国军火制造商施耐德公司也生产了他们自己的“焦施耐德”型坦克",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "char-schneider",
+        "field": "contribution_scope",
+        "claim": "因此法国军队放弃了“焦施耐德”型坦克",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "propaganda",
+        "field": "spatial_scope",
+        "claim": "“宣传”一词是拉丁语",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "propaganda",
+        "field": "period_role",
+        "claim": "第一次世界大战期间，宣传，在国内被称为“公共信息”，所有协约国和同盟国对“公共信息”的传播都发挥了重要作用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "propaganda",
+        "field": "relation_to_design",
+        "claim": "宣传者利用新技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "propaganda",
+        "field": "period_role",
+        "claim": "双方都采用了一种新形式进行宣传",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "propaganda",
+        "field": "period_role",
+        "claim": "战时宣传的主要目的是招募",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "world-war-i-undated",
+        "field": "process",
+        "claim": "第 19 章 第一次世界大战",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §章首 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "world-war-i-undated",
+        "field": "process",
+        "claim": "第一次世界大战期间飞机设计取得了质的飞越",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §空中战争 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "world-war-i-undated",
+        "field": "process",
+        "claim": "第一次世界大战期间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §空中战争 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maxim-gun-undated",
+        "field": "date",
+        "claim": "该公司生产制造了19世纪广泛使用的马克沁机枪",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maxim-gun-undated",
+        "field": "design_analysis",
+        "claim": "德国生产的马克沁机枪的一个型号被称为“机枪08”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vickers-machine-gun-undated",
+        "field": "function_use",
+        "claim": "在原有基础上改良后的维氏机枪",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tank-undated",
+        "field": "function_use",
+        "claim": "也用于英国的坦克和高射炮",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tank-undated",
+        "field": "design_analysis",
+        "claim": "克虏伯大炮帮助德国人在远距离进攻敌人上面占据了一定的优势，但是坦克的研发，英国是最成功的，这帮助协约国赢得了战争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tank-undated",
+        "field": "design_analysis",
+        "claim": "坦克是一个机动装甲车辆",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tank-undated",
+        "field": "design_analysis",
+        "claim": "第一个实验坦克叫作“小威利”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tank-undated",
+        "field": "date",
+        "claim": "包括更快更轻的“马克I”型、“马克A”型和“惠比特型”坦克",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "u-boat-undated",
+        "field": "design_analysis",
+        "claim": "但德国人想依靠潜艇或U型潜水艇来挑战英国众多的战舰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §海上战争 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "u-boat-undated",
+        "field": "design_analysis",
+        "claim": "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长的部分身影透过潜望镜凝视",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "depth-charge-undated",
+        "field": "format_structure",
+        "claim": "包括深水炸弹和地雷",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §海上战争 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "allies",
+        "field": "membership_rule",
+        "claim": "这帮助协约国赢得了战争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §武器与火炮 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "claim": "战争末期协约国开发新的反潜技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §海上战争 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "claim": "协约国最终打败了德国潜水艇",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §海上战争 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "claim": "数百名协约国船只沉没了",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §海上战争 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "allies",
+        "field": "composition_scale",
+        "claim": "所有协约国和同盟国对“公共信息”的传播都发挥了重要作用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "central-powers",
+        "field": "membership_rule",
+        "claim": "所有协约国和同盟国对“公共信息”的传播都发挥了重要作用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch19",
+            "verdict": "supported",
+            "reason": "S1 §宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

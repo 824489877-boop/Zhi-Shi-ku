@@ -1,0 +1,4513 @@
+{
+  "chapter": 18,
+  "title": "第18章 先锋派的艺术与文学",
+  "source": "step3/source/chapter-18.md",
+  "sha256": "911614b8a15ca866d5b49a5ef941c4085a5ee5fd53be7d20069753818941891b",
+  "cards": [
+    {
+      "slug": "collage",
+      "path": "step3/build/units/movements/collage.md",
+      "ku_id": "units/movements/collage",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "拼贴画（collage）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "calligramme",
+      "path": "step3/build/units/movements/calligramme.md",
+      "ku_id": "units/movements/calligramme",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "视觉诗（calligramme）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "futuristy-or-futurists",
+      "path": "step3/build/units/persons/futuristy-or-futurists.md",
+      "ku_id": "units/persons/futuristy-or-futurists",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "未来主义者（futuristy or Futurists）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "blast",
+      "path": "step3/build/units/movements/blast.md",
+      "ku_id": "units/movements/blast",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "爆炸（Blast）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cabaret-voltaire",
+      "path": "step3/build/units/persons/cabaret-voltaire.md",
+      "ku_id": "units/persons/cabaret-voltaire",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "伏尔泰酒馆（Cabaret Voltaire）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "dada-2",
+      "path": "step3/build/units/movements/dada-2.md",
+      "ku_id": "units/movements/dada-2",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "达达（dada）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-5bb21f30",
+      "path": "step3/build/units/movements/ch18-ku-5bb21f30.md",
+      "ku_id": "units/movements/ch18-ku-5bb21f30",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "表现主义（第18章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-f5c2a762",
+      "path": "step3/build/units/movements/ch18-ku-f5c2a762.md",
+      "ku_id": "units/movements/ch18-ku-f5c2a762",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "未来主义（第18章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-fd0dee10",
+      "path": "step3/build/units/movements/ch18-ku-fd0dee10.md",
+      "ku_id": "units/movements/ch18-ku-fd0dee10",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "达达主义（第18章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-4e63766d",
+      "path": "step3/build/units/publications/ch18-ku-4e63766d.md",
+      "ku_id": "units/publications/ch18-ku-4e63766d",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "立体主义画家（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch18-ku-6a21ad83",
+      "path": "step3/build/units/publications/ch18-ku-6a21ad83.md",
+      "ku_id": "units/publications/ch18-ku-6a21ad83",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "拉谢巴（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch18-ku-06badb0e",
+      "path": "step3/build/units/publications/ch18-ku-06badb0e.md",
+      "ku_id": "units/publications/ch18-ku-06badb0e",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "戏剧（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "guillaume-apollinaire",
+      "path": "step3/build/units/persons/guillaume-apollinaire.md",
+      "ku_id": "units/persons/guillaume-apollinaire",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "纪尧姆·阿波利奈尔（Guillaume Apollinaire）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bottle-of-suze",
+      "path": "step3/build/units/publications/bottle-of-suze.md",
+      "ku_id": "units/publications/bottle-of-suze",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "酒瓶（Bottle of Suze）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "orphic-cubism",
+      "path": "step3/build/units/persons/orphic-cubism.md",
+      "ku_id": "units/persons/orphic-cubism",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "俄耳甫斯立体主义（Orphic Cubism）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "orphism",
+      "path": "step3/build/units/movements/orphism.md",
+      "ku_id": "units/movements/orphism",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "俄耳甫斯主义（Orphism）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-b2ee1352",
+      "path": "step3/build/units/publications/ch18-ku-b2ee1352.md",
+      "ku_id": "units/publications/ch18-ku-b2ee1352",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "散文（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-8480190b",
+      "path": "step3/build/units/publications/ch18-ku-8480190b.md",
+      "ku_id": "units/publications/ch18-ku-8480190b",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "皮带（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "hylaeans",
+      "path": "step3/build/units/movements/hylaeans.md",
+      "ku_id": "units/movements/hylaeans",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "海琳斯（Hylaeans）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-18aa90ad",
+      "path": "step3/build/units/publications/ch18-ku-18aa90ad.md",
+      "ku_id": "units/publications/ch18-ku-18aa90ad",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "ZangTumbTumb（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "readymades",
+      "path": "step3/build/units/institutions/readymades.md",
+      "ku_id": "units/institutions/readymades",
+      "type": "institution",
+      "doc_id": "ch18",
+      "title": "现成品（readymades）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-35e10a83",
+      "path": "step3/build/units/publications/ch18-ku-35e10a83.md",
+      "ku_id": "units/publications/ch18-ku-35e10a83",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "291（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch18-ku-46527586",
+      "path": "step3/build/units/publications/ch18-ku-46527586.md",
+      "ku_id": "units/publications/ch18-ku-46527586",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "391（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "dresden-2",
+      "path": "step3/build/units/institutions/dresden-2.md",
+      "ku_id": "units/institutions/dresden-2",
+      "type": "institution",
+      "doc_id": "ch18",
+      "title": "德累斯顿（Dresden）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "der-anbruch",
+      "path": "step3/build/units/publications/der-anbruch.md",
+      "ku_id": "units/publications/der-anbruch",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "黎明（Der Anbruch）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "die-aktion",
+      "path": "step3/build/units/publications/die-aktion.md",
+      "ku_id": "units/publications/die-aktion",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "行动（Die Aktion）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "blue-rider",
+      "path": "step3/build/units/persons/blue-rider.md",
+      "ku_id": "units/persons/blue-rider",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "青骑士社（Blue Rider）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-4089e850",
+      "path": "step3/build/units/publications/ch18-ku-4089e850.md",
+      "ku_id": "units/publications/ch18-ku-4089e850",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "静物（第18章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch18-ku-6cd5bf21",
+      "path": "step3/build/units/publications/ch18-ku-6cd5bf21.md",
+      "ku_id": "units/publications/ch18-ku-6cd5bf21",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "世界末日（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-7f4a297c",
+      "path": "step3/build/units/publications/ch18-ku-7f4a297c.md",
+      "ku_id": "units/publications/ch18-ku-7f4a297c",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "骰子一掷，不会改变偶然（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "johanna-drucker",
+      "path": "step3/build/units/persons/johanna-drucker.md",
+      "ku_id": "units/persons/johanna-drucker",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "约翰纳·德拉克（Johanna Drucker）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "le-figaro",
+      "path": "step3/build/units/publications/le-figaro.md",
+      "ku_id": "units/publications/le-figaro",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "费加罗报（Le Figaro）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "al-buffet-della-stazione",
+      "path": "step3/build/units/persons/al-buffet-della-stazione.md",
+      "ku_id": "units/persons/al-buffet-della-stazione",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "自助餐（Al Buffet della Stazione）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "luchizm",
+      "path": "step3/build/units/movements/luchizm.md",
+      "ku_id": "units/movements/luchizm",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "辐射主义（Luchizm）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "new-ways-of-the-word",
+      "path": "step3/build/units/persons/new-ways-of-the-word.md",
+      "ku_id": "units/persons/new-ways-of-the-word",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "新方法（New Ways of the Word）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bathhouse",
+      "path": "step3/build/units/institutions/bathhouse.md",
+      "ku_id": "units/institutions/bathhouse",
+      "type": "institution",
+      "doc_id": "ch18",
+      "title": "浴室（Bathhouse）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "david-burliuk",
+      "path": "step3/build/units/persons/david-burliuk.md",
+      "ku_id": "units/persons/david-burliuk",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "物大卫·波里克（David Burliuk）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vorticism",
+      "path": "step3/build/units/institutions/vorticism.md",
+      "ku_id": "units/institutions/vorticism",
+      "type": "institution",
+      "doc_id": "ch18",
+      "title": "旋涡主义画派（Vorticism）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "surrealists",
+      "path": "step3/build/units/persons/surrealists.md",
+      "ku_id": "units/persons/surrealists",
+      "type": "person",
+      "doc_id": "ch18",
+      "title": "超现实主义者（Surrealists）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch18-ku-13f56866",
+      "path": "step3/build/units/publications/ch18-ku-13f56866.md",
+      "ku_id": "units/publications/ch18-ku-13f56866",
+      "type": "publication",
+      "doc_id": "ch18",
+      "title": "蒙娜丽莎（第18章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch18-ku-9057620a",
+      "path": "step3/build/units/movements/ch18-ku-9057620a.md",
+      "ku_id": "units/movements/ch18-ku-9057620a",
+      "type": "movement",
+      "doc_id": "ch18",
+      "title": "意大利未来主义（第18章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "dresden-2",
+      "field": "historical_role",
+      "span": "S1 §· 表现主义 ¶2",
+      "quote": "但他对原始生活和原始艺术形式的痴迷，使他成为一群来自德累斯顿（Dresden）的年轻艺术家心中的前辈，这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "dresden-2",
+      "field": "functions",
+      "span": "S1 §· 表现主义 ¶3",
+      "quote": "与丢勒画风不同，“桥”派艺术家，受德累斯顿民族志博物馆（Dresden's Ethnographic Museum）的启发，他们的非洲和海洋雕刻品依赖于又粗又直的线条。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "der-anbruch",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 表现主义 ¶4",
+      "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画，这些期刊与表现主义运动有关，如：《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题；《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑；《风暴》（Der Sturm）（The Storm），由赫瓦尔·瓦尔登（Herwarth Walden）编辑。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "der-anbruch",
+      "field": "contents",
+      "span": "S1 §www.csc.com ¶15",
+      "quote": "他分享了马里内蒂和阿波利奈尔的创作，同时对创作视觉叙事感兴趣，这也反映在他的视觉诗“在车站的自助餐”（Al Buffet della Stazione），他创作了一幅静物画，包括一杯咖啡，茶托上正在燃烧的香烟，及报纸的一部分，“黎明”的消息由多种字体印刷（图18.16）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "die-aktion",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 表现主义 ¶4",
+      "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画，这些期刊与表现主义运动有关，如：《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题；《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑；《风暴》（Der Sturm）（The Storm），由赫瓦尔·瓦尔登（Herwarth Walden）编辑。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "die-aktion",
+      "field": "publication_year",
+      "span": "S1 §起源于苏黎世 ¶2",
+      "quote": "不像其他前卫运动的名字，“达达”没有明确定义该组织的纲领，事实上创立者们是朝几个不同的方向发展的，其一是从1918年开始在柏林开展明显的政治行动；另一个发展方向是在1919年后，在巴黎向美学的终端这个方向发展。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "blue-rider",
+      "field": "occupation",
+      "span": "S1 §· 表现主义 ¶6",
+      "quote": "同时，创作木版画成为那些与“青骑士社”（The Blue Rider）有关联的艺术家们重要的表达方式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "blue-rider",
+      "field": "birth_death",
+      "span": "S1 §· 表现主义 ¶6",
+      "quote": "“青骑士社”是慕尼黑的一个艺术家组织，社里的核心人物是来自俄罗斯的瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年），他被很多学者认为是第一个画纯抽象画的人。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "guillaume-apollinaire",
+      "field": "occupation",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶1",
+      "quote": "正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者，在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）写道，“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "guillaume-apollinaire",
+      "field": "contribution_scope",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+      "quote": "阿波利奈尔被马拉美这种通过用文字和图像对本质的刺激性呼唤所打动，这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式，叫“视觉诗”（calligramme）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "guillaume-apollinaire",
+      "field": "contribution_scope",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+      "quote": "虽然纪尧姆·阿波利奈尔的多数视觉诗呈现的图案都容易辨认，但他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗，文本布局十分复杂，以不同的方式表达诗歌的深意。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-4e63766d",
+      "field": "publication_year",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶1",
+      "quote": "正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者，在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）写道，“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-4e63766d",
+      "field": "contents",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶2",
+      "quote": "巴勃罗·毕加索（Pablo Picasso, 1881—1973年）和乔治·布拉克（Georges Braque, 1882—1963年）是在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家，他们分析、拆分、又重组对象，所以所画的对象可以通过视觉线索而不是以往自然主义性质的构图被理解。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-4e63766d",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+      "quote": "在《立体主义画家》中，阿波利奈尔勾画了四种立体主义，其中一种他称之为俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-4e63766d",
+      "field": "contents",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+      "quote": "他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "collage",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶5",
+      "quote": "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”（collage）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "collage",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶6",
+      "quote": "在毕加索首次制造拼贴画的数月后，布拉克创作了他首幅“粘贴画”（papier collé），但他用的不是油布，而是把两张墙纸用假的木纹表面贴到油画布上，并把作品命名为《水果盘和玻璃盘》（Fruit Dish and Glass）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "collage",
+      "field": "diffusion",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶7",
+      "quote": "拼贴画和粘贴画的发明出现在分析性立体主义时期的后期，这个时期立体画是最为复杂和要求严苛的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "collage",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+      "quote": "正如约翰纳·德拉克（Johanna Drucker）所说，这首诗是一种拼贴画，语言的片段部分是视觉上的排列，而不是以一种预先规定好的顺序出现。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "collage",
+      "field": "defining_claims",
+      "span": "S1 §·俄国的未来主义 ¶9",
+      "quote": "这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型，极有可能是罗赞诺伐创作的，不过也有一些评论家认为克鲁乔内赫也有参与。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-4089e850",
+      "field": "publication_year",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶5",
+      "quote": "毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning），进一步加强了立体主义画的物质性。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-4089e850",
+      "field": "contents",
+      "span": "S1 §www.csc.com ¶15",
+      "quote": "他分享了马里内蒂和阿波利奈尔的创作，同时对创作视觉叙事感兴趣，这也反映在他的视觉诗“在车站的自助餐”（Al Buffet della Stazione），他创作了一幅静物画，包括一杯咖啡，茶托上正在燃烧的香烟，及报纸的一部分，“黎明”的消息由多种字体印刷（图18.16）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-6cd5bf21",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶9",
+      "quote": "起初，费尔南德·莱热为布莱斯·桑德拉尔的诗《我是凶手》（J'ai tué）（I Killed）画插图，第二年，又为他的《巴黎圣母院的天使记录的世界末日》（La fin du monde filmée par l'ange de Notre Dame）作了插图。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-6cd5bf21",
+      "field": "contents",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶9",
+      "quote": "《世界末日》（La fin du monde）采用彩色印刷术进行了复制，莱热实际上是把申德拉斯的用语融合进他自己的视觉构图中，像“十二月三十一日”这样的词，在他立体主义派的插图中是一个正规的元素。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bottle-of-suze",
+      "field": "publication_year",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶10",
+      "quote": "1912年《苏士酒的酒瓶》（Bottle of Suze）几乎都是由物体碎片组成：报纸专栏、墙纸条、一枚开胃酒的标签和一片彩纸。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "bottle-of-suze",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶10",
+      "quote": "虽然酒瓶、玻璃和桌子以不同的透视角度展示，与之前抽象的线索提示很不一样（图18.05），但他们都很容易辨认。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bottle-of-suze",
+      "field": "contents",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶10",
+      "quote": "1912年后，毕加索的《苏士酒的酒瓶》和其他剪贴画的装饰性趋势在他之后的设计作品中更为突出，如他1917年为俄罗斯芭蕾舞团的芭蕾舞《游行》（Parade）设计的 布景和服装以及1921年他的绘画作品《三个音乐家》（Three Musicians），这幅作品的色彩布局安排得恰到好处。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "orphic-cubism",
+      "field": "occupation",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+      "quote": "在《立体主义画家》中，阿波利奈尔勾画了四种立体主义，其中一种他称之为俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "orphic-cubism",
+      "field": "contribution_scope",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+      "quote": "他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "orphic-cubism",
+      "field": "contribution_scope",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+      "quote": "根据阿波利奈尔所说，俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内，他早期的作品参考了埃菲尔铁塔、圣塞维林（Saint Séverin）教堂、橄榄球运动员及法国飞行员布莱里奥。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "orphism",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+      "quote": "在《立体主义画家》中，阿波利奈尔勾画了四种立体主义，其中一种他称之为俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "orphism",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶12",
+      "quote": "这个色彩和文本的搭配是俄耳甫斯主义的一个典型例子。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "orphism",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+      "quote": "阿波利奈尔的贡献在于构成立体主义和俄耳甫斯主义对时空的新体验，转化成页面中文字的布局。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-b2ee1352",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+      "quote": "她还为诗集设计抽象的装订，这些诗集来自兰波、阿波利奈尔、桑德拉尔以及与桑德拉尔合作编写的不同寻常的先锋派书籍，《跨西伯利亚和法国小珍妮的散文》（La prose du Transsibérien et de la petite Jehanne de France）（图18.06），诗集于",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-b2ee1352",
+      "field": "contents",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+      "quote": "这种同步性体验在罗伯特·德劳内的绘画及“西伯利亚的散文”（La prose du Transsiberien）图文搭配中有所体现。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-b2ee1352",
+      "field": "contents",
+      "span": "S1 §·旋涡主义画派 ¶5",
+      "quote": "与马里内蒂相似，刘易斯将自己的散文减少到类似于子弹的声明，使喜欢和不喜欢他的读者都感到震惊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-7f4a297c",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶12",
+      "quote": "马拉美的《骰子一掷，不会改变偶然》很显然是这本书的先例，但是桑德拉尔和他妻子是利用颜色自带的强烈情感色彩去述说他们这段火车之旅的故事。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-7f4a297c",
+      "field": "contents",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+      "quote": "阿波利奈尔《视觉诗》比马拉美的《骰子一掷，不会改变偶然》更加世俗化和多变，《视觉诗》影响了众多国家的诗人，那些诗人想创造一种现代诗的形式，这种诗的形式与其他作品中的同步性体验一致。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "johanna-drucker",
+      "field": "occupation",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+      "quote": "正如约翰纳·德拉克（Johanna Drucker）所说，这首诗是一种拼贴画，语言的片段部分是视觉上的排列，而不是以一种预先规定好的顺序出现。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "johanna-drucker",
+      "field": "contribution_scope",
+      "span": "S1 §www.csc.com ¶9",
+      "quote": "随后，他介绍了词位假释（parole in libertà）或称为“自由词”（words in liberty）的概念，这是对他自己的实验的描述，约翰纳·德拉克将其称之为“语言的重新排序”（radical reordering of language）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "calligramme",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+      "quote": "阿波利奈尔被马拉美这种通过用文字和图像对本质的刺激性呼唤所打动，这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式，叫“视觉诗”（calligramme）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "calligramme",
+      "field": "period",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+      "quote": "虽然纪尧姆·阿波利奈尔的多数视觉诗呈现的图案都容易辨认，但他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗，文本布局十分复杂，以不同的方式表达诗歌的深意。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "calligramme",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶14",
+      "quote": "“文字海洋”是阿波利奈尔纳入他1916年的书《视觉诗》里众多诗集中的一篇。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "calligramme",
+      "field": "diffusion",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+      "quote": "阿波利奈尔《视觉诗》比马拉美的《骰子一掷，不会改变偶然》更加世俗化和多变，《视觉诗》影响了众多国家的诗人，那些诗人想创造一种现代诗的形式，这种诗的形式与其他作品中的同步性体验一致。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "calligramme",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+      "quote": "诗人皮埃尔·阿尔伯特－比罗特（Pierre Albert-Birot, 1876—1967年），是1916至1919年期间先锋派杂志SIC的出版人和编辑，他不仅受阿波利奈尔启发，还大力地推广了多种形式的视觉诗。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "le-figaro",
+      "field": "publication_year",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶76",
+      "quote": "1909年2月，菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言，他清楚这将比在他的家乡意大利尝试类似的事情获得更广泛的受众和更多的宣传度（图18.09）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "le-figaro",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶78",
+      "quote": "马里内蒂发表在《费加罗报》的未来主义宣言继续了他反对过去的斗争，同时宣布新世界是速度、战争和暴力的世界。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-8480190b",
+      "field": "bibliographic_boundary",
+      "span": "S1 §www.csc.com ¶6",
+      "quote": "巴拉在1912创作的《运动的皮带》（Leash in Motion）",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-8480190b",
+      "field": "publication_year",
+      "span": "S1 §·俄国的未来主义 ¶2",
+      "quote": "贡查诺娃被未来主义对速度的描述所吸引，她在1913年初画了一个骑自行车的人，用她自己的版本诠释了巴拉的《拴着皮带的狗》。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-8480190b",
+      "field": "contents",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶1",
+      "quote": "类似于巴拉 的《拴着皮带的狗》，这幅画描绘了不同运动阶段的机械人物，走下楼梯，但像1910至1911年的最复杂的立体主义画面一样，它打破了以往对画作的理解。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "al-buffet-della-stazione",
+      "field": "occupation",
+      "span": "S1 §www.csc.com ¶15",
+      "quote": "他分享了马里内蒂和阿波利奈尔的创作，同时对创作视觉叙事感兴趣，这也反映在他的视觉诗“在车站的自助餐”（Al Buffet della Stazione），他创作了一幅静物画，包括一杯咖啡，茶托上正在燃烧的香烟，及报纸的一部分，“黎明”的消息由多种字体印刷（图18.16）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "al-buffet-della-stazione",
+      "field": "contribution_scope",
+      "span": "S1 §www.csc.com ¶15",
+      "quote": "在《拉谢巴》之后，索菲奇在他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》（BIF &ZF + 18: Simultaneità e Chimismi Lirici）中，连同其他排版形式的诗一起，转载了“在车站的自助餐”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-6a21ad83",
+      "field": "bibliographic_boundary",
+      "span": "S1 §www.csc.com ¶15",
+      "quote": "索菲奇为《拉谢巴》页面创作的词语组合，有点类似于马里内蒂的，尽管他的创作更为克制。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-6a21ad83",
+      "field": "publication_year",
+      "span": "S1 §www.csc.com ¶15",
+      "quote": "在《拉谢巴》之后，索菲奇在他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》（BIF &ZF + 18: Simultaneità e Chimismi Lirici）中，连同其他排版形式的诗一起，转载了“在车站的自助餐”。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-6a21ad83",
+      "field": "contents",
+      "span": "S1 §·旋涡主义画派 ¶3",
+      "quote": "杂志的出版很大程度上要归功于《拉谢巴》，这份佛罗伦萨的报纸表示欢迎马里内蒂和其他未来主义者的宣言和无文字照片。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-6a21ad83",
+      "field": "contents",
+      "span": "S1 §·旋涡主义画派 ¶3",
+      "quote": "刘易斯采用了《拉谢巴》的标题格式，他用简洁的英文哥特式的信来代替帕皮尼和索菲奇曾经采用的浓缩的古埃及语。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "luchizm",
+      "field": "defining_claims",
+      "span": "S1 §·俄国的未来主义 ¶2",
+      "quote": "那一年，贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义（Luchizm）的运动，他们用“辐射”这一术语来描述绘画对象和形式射出的光线。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "luchizm",
+      "field": "defining_claims",
+      "span": "S1 §·俄国的未来主义 ¶5",
+      "quote": "贡查诺娃画了《老式的爱》的插图，带有强烈的辐射主义色彩，加上一些小的粗略的比喻画。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "futuristy-or-futurists",
+      "field": "occupation",
+      "span": "S1 §www.csc.com ¶16",
+      "quote": "为了给未来主义者建立视觉识别，马里内蒂设计了文具和明信片，用于通信和宣布事件。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "futuristy-or-futurists",
+      "field": "contribution_scope",
+      "span": "S1 §·俄国的未来主义 ¶3",
+      "quote": "尽管诗人最终采 用了俄罗斯名字未来派或未来主义者（futuristy or Futurists），但他们几乎都是马里内蒂的助手。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "futuristy-or-futurists",
+      "field": "contribution_scope",
+      "span": "S1 §·俄国的未来主义 ¶6",
+      "quote": "未来主义者对原始主义的兴趣，克鲁乔内赫和赫列勃尼科夫在1912年出版的诗集《世界各地》（Worldbackwards）体现得尤为明显，书中插图来自不同的艺术家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "futuristy-or-futurists",
+      "field": "contribution_scope",
+      "span": "S1 §·俄国的未来主义 ¶12",
+      "quote": "尽管一些未来主义者在第一次世界大战和1917年的俄国革命中继续活动，但俄国的政治气氛改变了，未来主义者的文化存在减弱了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "futuristy-or-futurists",
+      "field": "contribution_scope",
+      "span": "S1 §·俄国的未来主义 ¶12",
+      "quote": "几位重要的艺术家和诗人离开了这个国家，其中贡查诺娃和拉里奥诺夫去了巴黎，未来主义者中的一个强有力的人物大卫·波里克（David Burliuk）去了日本，之后又去了美国。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hylaeans",
+      "field": "defining_claims",
+      "span": "S1 §·俄国的未来主义 ¶3",
+      "quote": "先锋派诗人与画家的主要团体开始自称为“海琳斯”（Hylaeans），以此来表示一种与黑海附近地区希腊人的祖先之间的特殊关系。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "hylaeans",
+      "field": "diffusion",
+      "span": "S1 §·俄国的未来主义 ¶3",
+      "quote": "正如苏珊·康普顿（Susan Compton）指出，“海琳斯”想联结自己的原始根源，从而绕过来自西欧的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hylaeans",
+      "field": "period",
+      "span": "S1 §·俄国的未来主义 ¶5",
+      "quote": "1912年，海琳斯他们第一次公开发表宣言，《一个公众品位的耳光》（A Slap in the Face of Public Taste），驳斥了19世纪伟大的俄国作家普希金、陀思妥耶夫斯基及托尔斯泰，并声称诗人有权使用新组成的词来扩大词汇量。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "new-ways-of-the-word",
+      "field": "occupation",
+      "span": "S1 §·俄国的未来主义 ¶4",
+      "quote": "他们相信使用语言的新方法对于理解当代世界和想象未来是必不可少的，并且发明了一种跨国性的语言，“zaum”，这一语言没有任何意义。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-ways-of-the-word",
+      "field": "contribution_scope",
+      "span": "S1 §·俄国的未来主义 ¶4",
+      "quote": "1913年的一份宣言称，“单词的新方法”（New Ways of the Word）克鲁乔内赫引用元素，如“不寻常的计、押韵、字体、颜色、文字顺序等等”（unusual meter, rhyme, typography, color, word order, etc）这可能削弱日常使用的约定。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-18aa90ad",
+      "field": "publication_year",
+      "span": "S1 §www.csc.com ¶11",
+      "quote": "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术，这始于1912年，但直到1914年才最终发布（图18.12）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-18aa90ad",
+      "field": "bibliographic_boundary",
+      "span": "S1 §www.csc.com ¶11",
+      "quote": "尽管所有的排版都进行了创新，但Zang Tumb Tumb对习俗的破坏比马里内蒂随后出版一些视觉诗要小。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-18aa90ad",
+      "field": "contents",
+      "span": "S1 §·俄国的未来主义 ¶8",
+      "quote": "然而，与马里内蒂的《Zang Tumb Tumb》不同，这本书既不提倡也不批评战争，即使它发表在第一次世界大战肆虐欧洲之后。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bathhouse",
+      "field": "functions",
+      "span": "S1 §·俄国的未来主义 ¶10",
+      "quote": "在“浴室”（Bathhouse）中，卡门斯基将页面分成多个部分以代表浴室中的不同部分——健身房、更衣室、淋浴间和桑拿浴室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bathhouse",
+      "field": "organizational_scope",
+      "span": "S1 §·俄国的未来主义 ¶11",
+      "quote": "从左上角移动，需注明入场费20戈比（kopeks），需注明读者遇到浴室生活的充分的经验和出口在页面的右下部分，在那里30戈比出租汽车回家的价格，是印刷出来的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "david-burliuk",
+      "field": "birth_death",
+      "span": "S1 §·俄国的未来主义 ¶3",
+      "quote": "团体成员包括画家、评论家大卫·波里克（David Burliuk, 1882—1967年）及他的兄弟，艺术家弗拉基米尔（Vladimir, 1886—1917年），诗人弗拉基米尔·马雅可夫斯基（Vladimir Mayakovsky, 1893—1930年）、韦利米尔·赫列勃尼科夫（Velimir Khlebnikov, 1885—1922年），以及阿列克谢·克鲁乔内赫（Alexei Kruchenykh, 1886—1970年）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "david-burliuk",
+      "field": "occupation",
+      "span": "S1 §·俄国的未来主义 ¶12",
+      "quote": "几位重要的艺术家和诗人离开了这个国家，其中贡查诺娃和拉里奥诺夫去了巴黎，未来主义者中的一个强有力的人物大卫·波里克（David Burliuk）去了日本，之后又去了美国。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-06badb0e",
+      "field": "publication_year",
+      "span": "S1 §· 表现主义 ¶5",
+      "quote": "在维也纳，艺术家奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）、马克斯·奥本海姆 （Max Oppenheim, 1885—1954 年）和埃贡·席勒（Egon Schiele, 1890—1918 年）有感而发地创作了平版印刷的海报去为艺术展和戏剧表演做宣传。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-06badb0e",
+      "field": "contents",
+      "span": "S1 §· 表现主义 ¶5",
+      "quote": "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报，展现了他对《圣母怜子》（Pietà）特有的诠释，海报描绘的是两个危险人物，画面的顶部和底部都被大量黑色的字体所包围。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-06badb0e",
+      "field": "contents",
+      "span": "S1 §·旋涡主义画派 ¶1",
+      "quote": "一个重要的文学杂志《诗歌和戏剧》（Poetry and Drama）在1913年将整个焦点都集中于未来主义，包括其翻译的马里内蒂的宣言“语法的破坏—无线想象力—言论自由”（Destruction of Syntax—Wireless Imagination—Words-in Freedom）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-06badb0e",
+      "field": "bibliographic_boundary",
+      "span": "S1 §起源于苏黎世 ¶4",
+      "quote": "前两期看起来像传统的文学评论, 与《伏尔泰酒馆》一样, 但从扎拉接管了编辑开始, 第三期引入了一个更具戏剧性的格式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vorticism",
+      "field": "functions",
+      "span": "S1 §·旋涡主义画派 ¶2",
+      "quote": "庞德将其命名为旋涡主义画派（Vorticism），他从“漩涡”（vortex）中衍生出的一种能量的集中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vorticism",
+      "field": "organizational_scope",
+      "span": "S1 §·旋涡主义画派 ¶3",
+      "quote": "事实上，刘易斯的宣言设计和马里内蒂的视觉诗歌的刺耳是有区别的，这意味着在意大利人的狂野想象力与旋涡主义画派被夸大的言辞下所摇摆的不情愿之间的更大的差异。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "blast",
+      "field": "period",
+      "span": "S1 §·俄国的未来主义 ¶3",
+      "quote": "事实上，在1914年马里内蒂访问俄罗斯时，他受到俄罗斯人很好的接待，他们既不是为了创造一种促进战争、速度和技术的感性目标，也不是为了他的爆炸性的个性。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "blast",
+      "field": "defining_claims",
+      "span": "S1 §·旋涡主义画派 ¶3",
+      "quote": "马里内蒂的弟子内文森建议了这个名字“爆炸”（Blast）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "blast",
+      "field": "defining_claims",
+      "span": "S1 §·旋涡主义画派 ¶5",
+      "quote": "《爆炸》宣言在排版上的斗争性着重传达了刘易斯对英国的限制性的抱怨。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "blast",
+      "field": "defining_claims",
+      "span": "S1 §·旋涡主义画派 ¶6",
+      "quote": "刘易斯的《爆炸》的第二期封面，以士兵和尖步枪的有角度的绘图为特征，暗指该杂志对英 国参与第一次世界大战的支持（图18.19）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "blast",
+      "field": "defining_claims",
+      "span": "S1 §起源于苏黎世 ¶6",
+      "quote": "类似于杂志《爆炸》的第一个封面，他为杂志的标题选择了红色而不是黑色的大型哥特式粗体字，将它们与法国理性主义哲学家笛卡尔的引语并列，它们对角地横过封面并与标题重叠（图18.20）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "cabaret-voltaire",
+      "field": "birth_death",
+      "span": "S1 §起源于苏黎世 ¶1",
+      "quote": "其中有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "cabaret-voltaire",
+      "field": "contribution_scope",
+      "span": "S1 §起源于苏黎世 ¶2",
+      "quote": "这吸引了其他人到伏尔泰酒馆，包括特里斯坦·扎拉（Tristan Tzara, 1896—1963年），来自罗马尼亚的马塞尔·简科（MarcelJanco, 1895—1985年），理查德·胡森贝克（Richard Huelsenbeck, 1892—1974年），来自德国的汉斯·里希特（Hans Richter）和来自法国的汉斯·（简）·爱坡（Hans（Jean）Arp, 1887—1966年）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cabaret-voltaire",
+      "field": "occupation",
+      "span": "S1 §起源于苏黎世 ¶3",
+      "quote": "他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cabaret-voltaire",
+      "field": "contribution_scope",
+      "span": "S1 §起源于苏黎世 ¶4",
+      "quote": "前两期看起来像传统的文学评论, 与《伏尔泰酒馆》一样, 但从扎拉接管了编辑开始, 第三期引入了一个更具戏剧性的格式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cabaret-voltaire",
+      "field": "contribution_scope",
+      "span": "S1 §起源于苏黎世 ¶5",
+      "quote": "《伏尔泰酒馆》出版的几个未来主义诗歌，",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dada-2",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+      "quote": "阿尔伯特－比罗特十分拥护阿波利奈尔的《视觉诗》，这本意大利未来主义艺术的出版物，也是苏黎世早期达达主义的出版物。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "dada-2",
+      "field": "period",
+      "span": "S1 §起源于苏黎世 ¶2",
+      "quote": "这些都是达达运动的主要发起人，这场运动从1916年到1919年活跃在苏黎世。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "dada-2",
+      "field": "defining_claims",
+      "span": "S1 §起源于苏黎世 ¶2",
+      "quote": "“达达”（dada）这一术语，在法国是儿童对“木马”（hobby horse）的称谓，是从词典中随机抽取的，虽然现在还不确定谁发现了它。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "dada-2",
+      "field": "defining_claims",
+      "span": "S1 §起源于苏黎世 ¶2",
+      "quote": "不像其他前卫运动的名字，“达达”没有明确定义该组织的纲领，事实上创立者们是朝几个不同的方向发展的，其一是从1918年开始在柏林开展明显的政治行动；另一个发展方向是在1919年后，在巴黎向美学的终端这个方向发展。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "dada-2",
+      "field": "defining_claims",
+      "span": "S1 §起源于苏黎世 ¶3",
+      "quote": "相比意大利或俄罗斯的未来主义者，苏黎世达达派的图形表达没那么混乱。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "readymades",
+      "field": "functions",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶1",
+      "quote": "1913年，杜尚建造了他的第一个“现成品”（readymades），日常生活的对象，如瓶架和安装在凳子上的自行车轮，他宣称是艺术，因为他把他们放在了展览上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "readymades",
+      "field": "organizational_scope",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶2",
+      "quote": "艺术家实际上不需要做任何事，但可以简单地宣布一件事，甚至是一种姿态，他认为“现成品”即是艺术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "readymades",
+      "field": "organizational_scope",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+      "quote": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "surrealists",
+      "field": "occupation",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+      "quote": "杜尚关于对象或图像的概念方法的重要性，在后达达主义（later Dadaists）和超现实主义者（Surrealists）的拼贴画和照片中体现得尤为明显。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "surrealists",
+      "field": "contribution_scope",
+      "span": "S1 §苏黎世达达主义的衰落 ¶2",
+      "quote": "然而，他们共享的图像的概念关系，对达达主义的实践产生了重要影响，并最终影响超现实主义者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-13f56866",
+      "field": "publication_year",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+      "quote": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-13f56866",
+      "field": "bibliographic_boundary",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+      "quote": "杜尚，他经常玩与性别有关的想法，在蒙娜丽莎的脸上画了一个法国山羊胡子，并将“L.H.O.O.Q.”写在明信片的边缘下方，用法语快速阅读这就变成了“她有一个热屁股”（Elle a chaud au cul）（图18.22）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-35e10a83",
+      "field": "publication_year",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶5",
+      "quote": "他抵达纽约的那一年，美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）开始出版一本名为《291》的艺术杂志，命名源自1905年以来一直运营的现代艺术画廊的地址。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-35e10a83",
+      "field": "contents",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶5",
+      "quote": "在《291》中，他曾与诗人阿格奈什·埃恩斯特·迈尔（Agnes Ernst Meyer, 1887—1970年）合作了一首“同时诗”，这首诗以迈尔的自由文本为基础。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-35e10a83",
+      "field": "bibliographic_boundary",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶5",
+      "quote": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画，像杜尚的作品“Apolinère Enameled”一样，“机械化”的肖像是人的替代物，经常带有性暗示。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-46527586",
+      "field": "bibliographic_boundary",
+      "span": "S1 §苏黎世达达主义的衰落 ¶1",
+      "quote": "他将之称为《391》，以此向斯蒂格利茨致敬。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-46527586",
+      "field": "publication_year",
+      "span": "S1 §苏黎世达达主义的衰落 ¶1",
+      "quote": "皮比亚于1918年抵达苏黎世，与达达主义者保持联系，并出版了另一期《391》报纸，也为扎拉做编辑的《达达》第4-5期创作了机器图纸。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch18-ku-46527586",
+      "field": "contents",
+      "span": "S1 §苏黎世达达主义的衰落 ¶2",
+      "quote": "1919年，扎拉搬到巴黎后，他自己的出版设计方式，反而被皮比亚的《391》挑衅的排版和图像大大地塑造了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-5bb21f30",
+      "field": "defining_claims",
+      "span": "S1 §· 表现主义 ¶4",
+      "quote": "黑克尔设计了标题页，用常规的字母去衬托他为作家奥斯卡·王尔德的《雷丁监狱之歌》（Ballad of Reading Gaol）所作的插图，而柯克纳给德国作家阿尔弗德·多布林（Alfred Döblin）的书以及表现主义诗人史蒂芬·海姆（Stephen Heym）创作了相似的标题页和内容页。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-5bb21f30",
+      "field": "defining_claims",
+      "span": "S1 §· 表现主义 ¶4",
+      "quote": "“桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画，这些期刊与表现主义运动有关，如：《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题；《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑；《风暴》（Der Sturm）（The Storm），由赫瓦尔·瓦尔登（Herwarth Walden）编辑。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-5bb21f30",
+      "field": "defining_claims",
+      "span": "S1 §· 表现主义 ¶7",
+      "quote": "表现主义派的海报和书籍设计不可能远离同属一个时期的来自柏林和慕尼黑的“适当海报派”（Sachplakat）艺术家的图形。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-5bb21f30",
+      "field": "diffusion",
+      "span": "S1 §· 表现主义 ¶7",
+      "quote": "即使表现主 义艺术家对商业艺术几乎没什么影响，但是他们的设计回归到了德国传统的书本插图和类似鲁道夫·库奇（一位受过专业训练的排字设计师）创作的字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-5bb21f30",
+      "field": "defining_claims",
+      "span": "S1 §· 表现主义 ¶7",
+      "quote": "表现主义艺术家在他们的海报和目录设计中保留了他们个人的姿态，因为机械的大规模复制在20世纪早期已在大众传播中占主导地位，表现主义艺术家的这些设计会继续传达他们对强大的机械复制品的顽强的抵抗。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-f5c2a762",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+      "quote": "阿尔伯特－比罗特十分拥护阿波利奈尔的《视觉诗》，这本意大利未来主义艺术的出版物，也是苏黎世早期达达主义的出版物。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-f5c2a762",
+      "field": "period",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶76",
+      "quote": "1909年2月，菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言，他清楚这将比在他的家乡意大利尝试类似的事情获得更广泛的受众和更多的宣传度（图18.09）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch18-ku-f5c2a762",
+      "field": "diffusion",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶76",
+      "quote": "巴黎是艺术世界的中心，马里内蒂希望将未来主义定位于法国传统先锋派运动中，并从文学中的象征主义扩展内涵到绘画中的立体主义。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch18-ku-f5c2a762",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶78",
+      "quote": "马里内蒂发表在《费加罗报》的未来主义宣言继续了他反对过去的斗争，同时宣布新世界是速度、战争和暴力的世界。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-f5c2a762",
+      "field": "defining_claims",
+      "span": "S1 §www.csc.com ¶6",
+      "quote": "几年后，他扩大了未来主义艺术的领域，包括绘画、雕塑、电影、摄影、音乐和文学。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-fd0dee10",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+      "quote": "阿尔伯特－比罗特十分拥护阿波利奈尔的《视觉诗》，这本意大利未来主义艺术的出版物，也是苏黎世早期达达主义的出版物。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-fd0dee10",
+      "field": "period",
+      "span": "S1 §起源于苏黎世 ¶4",
+      "quote": "他的 “达达宣言” 于 1918 年发表在第三期, 以最为普通的方式表达达达主义, 作为对现状的否定和对资产阶级的批判。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch18-ku-fd0dee10",
+      "field": "defining_claims",
+      "span": "S1 §起源于苏黎世 ¶6",
+      "quote": "一般来说，扎拉对达达主义的修改遵循了马里内蒂和其他未来主义者在自己的出版物中已经创造的大部分内容。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-fd0dee10",
+      "field": "defining_claims",
+      "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+      "quote": "杜尚关于对象或图像的概念方法的重要性，在后达达主义（later Dadaists）和超现实主义者（Surrealists）的拼贴画和照片中体现得尤为明显。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-fd0dee10",
+      "field": "defining_claims",
+      "span": "S1 §苏黎世达达主义的衰落 ¶1",
+      "quote": "他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年），曼·雷是一位美国摄影师，在一战后成为巴黎达达主义和超现实主义的一分子。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-9057620a",
+      "field": "defining_claims",
+      "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+      "quote": "阿尔伯特－比罗特十分拥护阿波利奈尔的《视觉诗》，这本意大利未来主义艺术的出版物，也是苏黎世早期达达主义的出版物。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch18-ku-9057620a",
+      "field": "period",
+      "span": "S1 §·旋涡主义画派 ¶1",
+      "quote": "他第一次向伦敦的观众朗诵他的“未来主义宣言”是在1910年，两年后在该市的萨克维尔画廊（Sackville Gallery）举行了一个关于意大利未来主义画家的大型展览。",
+      "scope": "basic_fact"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "dresden-2",
+        "field": "historical_role",
+        "span": "S1 §· 表现主义 ¶2",
+        "claim": "使他成为一群来自德累斯顿的年轻艺术家心中的前辈",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dresden-2",
+        "field": "functions",
+        "span": "S1 §· 表现主义 ¶3",
+        "claim": "受德累斯顿民族志博物馆的启发",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "der-anbruch",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 表现主义 ¶4",
+        "claim": "如：《黎明》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "der-anbruch",
+        "field": "contents",
+        "span": "S1 §www.csc.com ¶15",
+        "claim": "“黎明”的消息由多种字体印刷（图18.16）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "die-aktion",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 表现主义 ¶4",
+        "claim": "《行动》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "die-aktion",
+        "field": "publication_year",
+        "span": "S1 §起源于苏黎世 ¶2",
+        "claim": "其一是从1918年开始在柏林开展明显的政治行动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "blue-rider",
+        "field": "occupation",
+        "span": "S1 §· 表现主义 ¶6",
+        "claim": "创作木版画成为那些与“青骑士社”有关联的艺术家们重要的表达方式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "blue-rider",
+        "field": "birth_death",
+        "span": "S1 §· 表现主义 ¶6",
+        "claim": "“青骑士社”是慕尼黑的一个艺术家组织",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guillaume-apollinaire",
+        "field": "occupation",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶1",
+        "claim": "正如诗人纪尧姆·阿波利奈尔",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guillaume-apollinaire",
+        "field": "contribution_scope",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+        "claim": "这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "guillaume-apollinaire",
+        "field": "contribution_scope",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+        "claim": "虽然纪尧姆·阿波利奈尔的多数视觉诗呈现的图案都容易辨认",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "publication_year",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶1",
+        "claim": "在他1913年出版的论文集《立体主义画家》写道",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "contents",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶2",
+        "claim": "巴勃罗·毕加索和乔治·布拉克是在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+        "claim": "在《立体主义画家》中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "contents",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+        "claim": "他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶5",
+        "claim": "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶6",
+        "claim": "在毕加索首次制造拼贴画的数月后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "collage",
+        "field": "diffusion",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶7",
+        "claim": "拼贴画和粘贴画的发明出现在分析性立体主义时期的后期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+        "claim": "这首诗是一种拼贴画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "span": "S1 §·俄国的未来主义 ¶9",
+        "claim": "这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-4089e850",
+        "field": "publication_year",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶5",
+        "claim": "毕加索以他1912年的作品《有藤椅的静物》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-4089e850",
+        "field": "contents",
+        "span": "S1 §www.csc.com ¶15",
+        "claim": "他创作了一幅静物画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-6cd5bf21",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶9",
+        "claim": "又为他的《巴黎圣母院的天使记录的世界末日》作了插图",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-6cd5bf21",
+        "field": "contents",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶9",
+        "claim": "《世界末日》采用彩色印刷术进行了复制",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bottle-of-suze",
+        "field": "publication_year",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶10",
+        "claim": "1912年《苏士酒的酒瓶》几乎都是由物体碎片组成：报纸专栏、墙纸条、一枚开胃酒的标签和一片彩纸",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bottle-of-suze",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶10",
+        "claim": "虽然酒瓶、玻璃和桌子以不同的透视角度展示",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bottle-of-suze",
+        "field": "contents",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶10",
+        "claim": "毕加索的《苏士酒的酒瓶》和其他剪贴画的装饰性趋势在他之后的设计作品中更为突出",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "orphic-cubism",
+        "field": "occupation",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+        "claim": "其中一种他称之为俄耳甫斯立体主义或俄耳甫斯主义",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "orphic-cubism",
+        "field": "contribution_scope",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+        "claim": "他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "orphic-cubism",
+        "field": "contribution_scope",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+        "claim": "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "orphism",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+        "claim": "其中一种他称之为俄耳甫斯立体主义或俄耳甫斯主义",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "orphism",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶12",
+        "claim": "这个色彩和文本的搭配是俄耳甫斯主义的一个典型例子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "orphism",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+        "claim": "阿波利奈尔的贡献在于构成立体主义和俄耳甫斯主义对时空的新体验",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-b2ee1352",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶11",
+        "claim": "《跨西伯利亚和法国小珍妮的散文》（图18.06）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-b2ee1352",
+        "field": "contents",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+        "claim": "这种同步性体验在罗伯特·德劳内的绘画及“西伯利亚的散文”图文搭配中有所体现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-b2ee1352",
+        "field": "contents",
+        "span": "S1 §·旋涡主义画派 ¶5",
+        "claim": "刘易斯将自己的散文减少到类似于子弹的声明",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-7f4a297c",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶12",
+        "claim": "但是桑德拉尔和他妻子是利用颜色自带的强烈情感色彩去述说他们这段火车之旅的故事",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-7f4a297c",
+        "field": "contents",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+        "claim": "这种诗的形式与其他作品中的同步性体验一致",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "johanna-drucker",
+        "field": "occupation",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+        "claim": "正如约翰纳·德拉克所说",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "johanna-drucker",
+        "field": "contribution_scope",
+        "span": "S1 §www.csc.com ¶9",
+        "claim": "约翰纳·德拉克将其称之为“语言的重新排序”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "calligramme",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+        "claim": "叫“视觉诗”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "calligramme",
+        "field": "period",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶13",
+        "claim": "虽然纪尧姆·阿波利奈尔的多数视觉诗呈现的图案都容易辨认",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "calligramme",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶14",
+        "claim": "“文字海洋”是阿波利奈尔纳入他1916年的书《视觉诗》里众多诗集中的一篇",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "calligramme",
+        "field": "diffusion",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶15",
+        "claim": "阿波利奈尔《视觉诗》比马拉美的《骰子一掷",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "calligramme",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+        "claim": "还大力地推广了多种形式的视觉诗",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "le-figaro",
+        "field": "publication_year",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶76",
+        "claim": "菲利波·托马索·马里内蒂在法国《费加罗报》发表了未来主义运动宣言",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "le-figaro",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶78",
+        "claim": "马里内蒂发表在《费加罗报》的未来主义宣言继续了他反对过去的斗争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-8480190b",
+        "field": "bibliographic_boundary",
+        "span": "S1 §www.csc.com ¶6",
+        "claim": "巴拉在1912创作的《运动的皮带》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-8480190b",
+        "field": "publication_year",
+        "span": "S1 §·俄国的未来主义 ¶2",
+        "claim": "用她自己的版本诠释了巴拉的《拴着皮带的狗》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-8480190b",
+        "field": "contents",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶1",
+        "claim": "类似于巴拉 的《拴着皮带的狗》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "al-buffet-della-stazione",
+        "field": "occupation",
+        "span": "S1 §www.csc.com ¶15",
+        "claim": "这也反映在他的视觉诗“在车站的自助餐”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "al-buffet-della-stazione",
+        "field": "contribution_scope",
+        "span": "S1 §www.csc.com ¶15",
+        "claim": "转载了“在车站的自助餐”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "bibliographic_boundary",
+        "span": "S1 §www.csc.com ¶15",
+        "claim": "索菲奇为《拉谢巴》页面创作的词语组合",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "publication_year",
+        "span": "S1 §www.csc.com ¶15",
+        "claim": "在《拉谢巴》之后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "contents",
+        "span": "S1 §·旋涡主义画派 ¶3",
+        "claim": "杂志的出版很大程度上要归功于《拉谢巴》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "contents",
+        "span": "S1 §·旋涡主义画派 ¶3",
+        "claim": "刘易斯采用了《拉谢巴》的标题格式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "luchizm",
+        "field": "defining_claims",
+        "span": "S1 §·俄国的未来主义 ¶2",
+        "claim": "贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义的运动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "luchizm",
+        "field": "defining_claims",
+        "span": "S1 §·俄国的未来主义 ¶5",
+        "claim": "带有强烈的辐射主义色彩",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "occupation",
+        "span": "S1 §www.csc.com ¶16",
+        "claim": "为了给未来主义者建立视觉识别",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "span": "S1 §·俄国的未来主义 ¶3",
+        "claim": "尽管诗人最终采 用了俄罗斯名字未来派或未来主义者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "span": "S1 §·俄国的未来主义 ¶6",
+        "claim": "未来主义者对原始主义的兴趣",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "span": "S1 §·俄国的未来主义 ¶12",
+        "claim": "尽管一些未来主义者在第一次世界大战和1917年的俄国革命中继续活动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "span": "S1 §·俄国的未来主义 ¶12",
+        "claim": "未来主义者中的一个强有力的人物大卫·波里克去了日本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "hylaeans",
+        "field": "defining_claims",
+        "span": "S1 §·俄国的未来主义 ¶3",
+        "claim": "先锋派诗人与画家的主要团体开始自称为“海琳斯”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "hylaeans",
+        "field": "diffusion",
+        "span": "S1 §·俄国的未来主义 ¶3",
+        "claim": "“海琳斯”想联结自己的原始根源",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "hylaeans",
+        "field": "period",
+        "span": "S1 §·俄国的未来主义 ¶5",
+        "claim": "海琳斯他们第一次公开发表宣言",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-ways-of-the-word",
+        "field": "occupation",
+        "span": "S1 §·俄国的未来主义 ¶4",
+        "claim": "他们相信使用语言的新方法对于理解当代世界和想象未来是必不可少的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-ways-of-the-word",
+        "field": "contribution_scope",
+        "span": "S1 §·俄国的未来主义 ¶4",
+        "claim": "“单词的新方法”克鲁乔内赫引用元素",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-18aa90ad",
+        "field": "publication_year",
+        "span": "S1 §www.csc.com ¶11",
+        "claim": "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-18aa90ad",
+        "field": "bibliographic_boundary",
+        "span": "S1 §www.csc.com ¶11",
+        "claim": "但Zang Tumb Tumb对习俗的破坏比马里内蒂随后出版一些视觉诗要小",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-18aa90ad",
+        "field": "contents",
+        "span": "S1 §·俄国的未来主义 ¶8",
+        "claim": "与马里内蒂的《Zang Tumb Tumb》不同",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bathhouse",
+        "field": "functions",
+        "span": "S1 §·俄国的未来主义 ¶10",
+        "claim": "卡门斯基将页面分成多个部分以代表浴室中的不同部分——健身房、更衣室、淋浴间和桑拿浴室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bathhouse",
+        "field": "organizational_scope",
+        "span": "S1 §·俄国的未来主义 ¶11",
+        "claim": "需注明读者遇到浴室生活的充分的经验和出口在页面的右下部分",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "david-burliuk",
+        "field": "birth_death",
+        "span": "S1 §·俄国的未来主义 ¶3",
+        "claim": "以及阿列克谢·克鲁乔内赫",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "david-burliuk",
+        "field": "occupation",
+        "span": "S1 §·俄国的未来主义 ¶12",
+        "claim": "未来主义者中的一个强有力的人物大卫·波里克去了日本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "publication_year",
+        "span": "S1 §· 表现主义 ¶5",
+        "claim": "艺术家奥斯卡·柯克西卡、马克斯·奥本海姆 和埃贡·席勒有感而发地创作了平版印刷的海报去为艺术展和戏剧表演做宣传",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "contents",
+        "span": "S1 §· 表现主义 ¶5",
+        "claim": "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "contents",
+        "span": "S1 §·旋涡主义画派 ¶1",
+        "claim": "一个重要的文学杂志《诗歌和戏剧》在1913年将整个焦点都集中于未来主义",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "bibliographic_boundary",
+        "span": "S1 §起源于苏黎世 ¶4",
+        "claim": "前两期看起来像传统的文学评论, 与《伏尔泰酒馆》一样, 但从扎拉接管了编辑开始, 第三期引入了一个更具戏剧性的格式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vorticism",
+        "field": "functions",
+        "span": "S1 §·旋涡主义画派 ¶2",
+        "claim": "庞德将其命名为旋涡主义画派",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vorticism",
+        "field": "organizational_scope",
+        "span": "S1 §·旋涡主义画派 ¶3",
+        "claim": "这意味着在意大利人的狂野想象力与旋涡主义画派被夸大的言辞下所摇摆的不情愿之间的更大的差异",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "blast",
+        "field": "period",
+        "span": "S1 §·俄国的未来主义 ¶3",
+        "claim": "也不是为了他的爆炸性的个性",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "span": "S1 §·旋涡主义画派 ¶3",
+        "claim": "马里内蒂的弟子内文森建议了这个名字“爆炸”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "span": "S1 §·旋涡主义画派 ¶5",
+        "claim": "《爆炸》宣言在排版上的斗争性着重传达了刘易斯对英国的限制性的抱怨",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "span": "S1 §·旋涡主义画派 ¶6",
+        "claim": "刘易斯的《爆炸》的第二期封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "span": "S1 §起源于苏黎世 ¶6",
+        "claim": "类似于杂志《爆炸》的第一个封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "birth_death",
+        "span": "S1 §起源于苏黎世 ¶1",
+        "claim": "亨宁在1916年创立了伏尔泰酒馆",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "contribution_scope",
+        "span": "S1 §起源于苏黎世 ¶2",
+        "claim": "这吸引了其他人到伏尔泰酒馆",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "occupation",
+        "span": "S1 §起源于苏黎世 ¶3",
+        "claim": "他们的第一份出版物是《伏尔泰酒馆》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "contribution_scope",
+        "span": "S1 §起源于苏黎世 ¶4",
+        "claim": "前两期看起来像传统的文学评论, 与《伏尔泰酒馆》一样, 但从扎拉接管了编辑开始, 第三期引入了一个更具戏剧性的格式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "contribution_scope",
+        "span": "S1 §起源于苏黎世 ¶5",
+        "claim": "《伏尔泰酒馆》出版的几个未来主义诗歌",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+        "claim": "也是苏黎世早期达达主义的出版物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dada-2",
+        "field": "period",
+        "span": "S1 §起源于苏黎世 ¶2",
+        "claim": "这些都是达达运动的主要发起人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "span": "S1 §起源于苏黎世 ¶2",
+        "claim": "“达达”这一术语",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "span": "S1 §起源于苏黎世 ¶2",
+        "claim": "“达达”没有明确定义该组织的纲领",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "span": "S1 §起源于苏黎世 ¶3",
+        "claim": "苏黎世达达派的图形表达没那么混乱",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "readymades",
+        "field": "functions",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶1",
+        "claim": "杜尚建造了他的第一个“现成品”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "readymades",
+        "field": "organizational_scope",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶2",
+        "claim": "他认为“现成品”即是艺术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "readymades",
+        "field": "organizational_scope",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+        "claim": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "surrealists",
+        "field": "occupation",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+        "claim": "在后达达主义和超现实主义者的拼贴画和照片中体现得尤为明显",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "surrealists",
+        "field": "contribution_scope",
+        "span": "S1 §苏黎世达达主义的衰落 ¶2",
+        "claim": "并最终影响超现实主义者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-13f56866",
+        "field": "publication_year",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+        "claim": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-13f56866",
+        "field": "bibliographic_boundary",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+        "claim": "在蒙娜丽莎的脸上画了一个法国山羊胡子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-35e10a83",
+        "field": "publication_year",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶5",
+        "claim": "美国摄影师阿尔弗雷德·斯蒂格利茨开始出版一本名为《291》的艺术杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-35e10a83",
+        "field": "contents",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶5",
+        "claim": "在《291》中，他曾与诗人阿格奈什·埃恩斯特·迈尔合作了一首“同时诗”，这首诗以迈尔的自由文本为基础",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-35e10a83",
+        "field": "bibliographic_boundary",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶5",
+        "claim": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-46527586",
+        "field": "bibliographic_boundary",
+        "span": "S1 §苏黎世达达主义的衰落 ¶1",
+        "claim": "他将之称为《391》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-46527586",
+        "field": "publication_year",
+        "span": "S1 §苏黎世达达主义的衰落 ¶1",
+        "claim": "并出版了另一期《391》报纸",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-46527586",
+        "field": "contents",
+        "span": "S1 §苏黎世达达主义的衰落 ¶2",
+        "claim": "反而被皮比亚的《391》挑衅的排版和图像大大地塑造了",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "span": "S1 §· 表现主义 ¶4",
+        "claim": "而柯克纳给德国作家阿尔弗德·多布林的书以及表现主义诗人史蒂芬·海姆创作了相似的标题页和内容页",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "span": "S1 §· 表现主义 ¶4",
+        "claim": "这些期刊与表现主义运动有关",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "span": "S1 §· 表现主义 ¶7",
+        "claim": "表现主义派的海报和书籍设计不可能远离同属一个时期的来自柏林和慕尼黑的“适当海报派”艺术家的图形",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "diffusion",
+        "span": "S1 §· 表现主义 ¶7",
+        "claim": "但是他们的设计回归到了德国传统的书本插图和类似鲁道夫·库奇（一位受过专业训练的排字设计师）创作的字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "span": "S1 §· 表现主义 ¶7",
+        "claim": "表现主义艺术家的这些设计会继续传达他们对强大的机械复制品的顽强的抵抗",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+        "claim": "这本意大利未来主义艺术的出版物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "period",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶76",
+        "claim": "菲利波·托马索·马里内蒂在法国《费加罗报》发表了未来主义运动宣言",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "diffusion",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶76",
+        "claim": "马里内蒂希望将未来主义定位于法国传统先锋派运动中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶78",
+        "claim": "马里内蒂发表在《费加罗报》的未来主义宣言继续了他反对过去的斗争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "defining_claims",
+        "span": "S1 §www.csc.com ¶6",
+        "claim": "他扩大了未来主义艺术的领域",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+        "claim": "也是苏黎世早期达达主义的出版物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "period",
+        "span": "S1 §起源于苏黎世 ¶4",
+        "claim": "他的 “达达宣言” 于 1918 年发表在第三期, 以最为普通的方式表达达达主义, 作为对现状的否定和对资产阶级的批判",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "span": "S1 §起源于苏黎世 ¶6",
+        "claim": "扎拉对达达主义的修改遵循了马里内蒂和其他未来主义者在自己的出版物中已经创造的大部分内容",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "span": "S1 §纽约的杜尚与皮卡比亚 ¶4",
+        "claim": "在后达达主义和超现实主义者的拼贴画和照片中体现得尤为明显",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "span": "S1 §苏黎世达达主义的衰落 ¶1",
+        "claim": "在一战后成为巴黎达达主义和超现实主义的一分子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-9057620a",
+        "field": "defining_claims",
+        "span": "S1 §· 立体主义和俄耳甫斯主义 ¶16",
+        "claim": "这本意大利未来主义艺术的出版物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch18-ku-9057620a",
+        "field": "period",
+        "span": "S1 §·旋涡主义画派 ¶1",
+        "claim": "两年后在该市的萨克维尔画廊举行了一个关于意大利未来主义画家的大型展览",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "dresden-2",
+        "field": "historical_role",
+        "claim": "使他成为一群来自德累斯顿的年轻艺术家心中的前辈",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dresden-2",
+        "field": "functions",
+        "claim": "受德累斯顿民族志博物馆的启发",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "der-anbruch",
+        "field": "bibliographic_boundary",
+        "claim": "如：《黎明》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "der-anbruch",
+        "field": "contents",
+        "claim": "“黎明”的消息由多种字体印刷（图18.16）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "die-aktion",
+        "field": "bibliographic_boundary",
+        "claim": "《行动》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "die-aktion",
+        "field": "publication_year",
+        "claim": "其一是从1918年开始在柏林开展明显的政治行动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "blue-rider",
+        "field": "occupation",
+        "claim": "创作木版画成为那些与“青骑士社”有关联的艺术家们重要的表达方式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "blue-rider",
+        "field": "birth_death",
+        "claim": "“青骑士社”是慕尼黑的一个艺术家组织",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "partial",
+            "reason": "S1 §表现主义 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "guillaume-apollinaire",
+        "field": "occupation",
+        "claim": "正如诗人纪尧姆·阿波利奈尔",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guillaume-apollinaire",
+        "field": "contribution_scope",
+        "claim": "这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "guillaume-apollinaire",
+        "field": "contribution_scope",
+        "claim": "虽然纪尧姆·阿波利奈尔的多数视觉诗呈现的图案都容易辨认",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "publication_year",
+        "claim": "在他1913年出版的论文集《立体主义画家》写道",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "contents",
+        "claim": "巴勃罗·毕加索和乔治·布拉克是在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "bibliographic_boundary",
+        "claim": "在《立体主义画家》中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-4e63766d",
+        "field": "contents",
+        "claim": "他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "claim": "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "claim": "在毕加索首次制造拼贴画的数月后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "collage",
+        "field": "diffusion",
+        "claim": "拼贴画和粘贴画的发明出现在分析性立体主义时期的后期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "claim": "这首诗是一种拼贴画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "collage",
+        "field": "defining_claims",
+        "claim": "这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "partial",
+            "reason": "S1 §俄国的未来主义 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch18-ku-4089e850",
+        "field": "publication_year",
+        "claim": "毕加索以他1912年的作品《有藤椅的静物》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-4089e850",
+        "field": "contents",
+        "claim": "他创作了一幅静物画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-6cd5bf21",
+        "field": "bibliographic_boundary",
+        "claim": "又为他的《巴黎圣母院的天使记录的世界末日》作了插图",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-6cd5bf21",
+        "field": "contents",
+        "claim": "《世界末日》采用彩色印刷术进行了复制",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bottle-of-suze",
+        "field": "publication_year",
+        "claim": "1912年《苏士酒的酒瓶》几乎都是由物体碎片组成：报纸专栏、墙纸条、一枚开胃酒的标签和一片彩纸",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bottle-of-suze",
+        "field": "bibliographic_boundary",
+        "claim": "虽然酒瓶、玻璃和桌子以不同的透视角度展示",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bottle-of-suze",
+        "field": "contents",
+        "claim": "毕加索的《苏士酒的酒瓶》和其他剪贴画的装饰性趋势在他之后的设计作品中更为突出",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "orphic-cubism",
+        "field": "occupation",
+        "claim": "其中一种他称之为俄耳甫斯立体主义或俄耳甫斯主义",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "orphic-cubism",
+        "field": "contribution_scope",
+        "claim": "他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "orphic-cubism",
+        "field": "contribution_scope",
+        "claim": "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "orphism",
+        "field": "defining_claims",
+        "claim": "其中一种他称之为俄耳甫斯立体主义或俄耳甫斯主义",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "orphism",
+        "field": "defining_claims",
+        "claim": "这个色彩和文本的搭配是俄耳甫斯主义的一个典型例子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "orphism",
+        "field": "defining_claims",
+        "claim": "阿波利奈尔的贡献在于构成立体主义和俄耳甫斯主义对时空的新体验",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-b2ee1352",
+        "field": "bibliographic_boundary",
+        "claim": "《跨西伯利亚和法国小珍妮的散文》（图18.06）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-b2ee1352",
+        "field": "contents",
+        "claim": "这种同步性体验在罗伯特·德劳内的绘画及“西伯利亚的散文”图文搭配中有所体现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-b2ee1352",
+        "field": "contents",
+        "claim": "刘易斯将自己的散文减少到类似于子弹的声明",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-7f4a297c",
+        "field": "bibliographic_boundary",
+        "claim": "但是桑德拉尔和他妻子是利用颜色自带的强烈情感色彩去述说他们这段火车之旅的故事",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-7f4a297c",
+        "field": "contents",
+        "claim": "这种诗的形式与其他作品中的同步性体验一致",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "johanna-drucker",
+        "field": "occupation",
+        "claim": "正如约翰纳·德拉克所说",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "johanna-drucker",
+        "field": "contribution_scope",
+        "claim": "约翰纳·德拉克将其称之为“语言的重新排序”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "calligramme",
+        "field": "defining_claims",
+        "claim": "叫“视觉诗”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "calligramme",
+        "field": "period",
+        "claim": "虽然纪尧姆·阿波利奈尔的多数视觉诗呈现的图案都容易辨认",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "calligramme",
+        "field": "defining_claims",
+        "claim": "“文字海洋”是阿波利奈尔纳入他1916年的书《视觉诗》里众多诗集中的一篇",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "calligramme",
+        "field": "diffusion",
+        "claim": "阿波利奈尔《视觉诗》比马拉美的《骰子一掷",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "calligramme",
+        "field": "defining_claims",
+        "claim": "还大力地推广了多种形式的视觉诗",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "le-figaro",
+        "field": "publication_year",
+        "claim": "菲利波·托马索·马里内蒂在法国《费加罗报》发表了未来主义运动宣言",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶76 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "le-figaro",
+        "field": "bibliographic_boundary",
+        "claim": "马里内蒂发表在《费加罗报》的未来主义宣言继续了他反对过去的斗争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶78 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-8480190b",
+        "field": "bibliographic_boundary",
+        "claim": "巴拉在1912创作的《运动的皮带》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-8480190b",
+        "field": "publication_year",
+        "claim": "用她自己的版本诠释了巴拉的《拴着皮带的狗》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-8480190b",
+        "field": "contents",
+        "claim": "类似于巴拉 的《拴着皮带的狗》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "al-buffet-della-stazione",
+        "field": "occupation",
+        "claim": "这也反映在他的视觉诗“在车站的自助餐”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "al-buffet-della-stazione",
+        "field": "contribution_scope",
+        "claim": "转载了“在车站的自助餐”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "bibliographic_boundary",
+        "claim": "索菲奇为《拉谢巴》页面创作的词语组合",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "publication_year",
+        "claim": "在《拉谢巴》之后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "contents",
+        "claim": "杂志的出版很大程度上要归功于《拉谢巴》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-6a21ad83",
+        "field": "contents",
+        "claim": "刘易斯采用了《拉谢巴》的标题格式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "luchizm",
+        "field": "defining_claims",
+        "claim": "贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义的运动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "luchizm",
+        "field": "defining_claims",
+        "claim": "带有强烈的辐射主义色彩",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "occupation",
+        "claim": "为了给未来主义者建立视觉识别",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "claim": "尽管诗人最终采 用了俄罗斯名字未来派或未来主义者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "claim": "未来主义者对原始主义的兴趣",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "claim": "尽管一些未来主义者在第一次世界大战和1917年的俄国革命中继续活动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "futuristy-or-futurists",
+        "field": "contribution_scope",
+        "claim": "未来主义者中的一个强有力的人物大卫·波里克去了日本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "hylaeans",
+        "field": "defining_claims",
+        "claim": "先锋派诗人与画家的主要团体开始自称为“海琳斯”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "hylaeans",
+        "field": "diffusion",
+        "claim": "“海琳斯”想联结自己的原始根源",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "hylaeans",
+        "field": "period",
+        "claim": "海琳斯他们第一次公开发表宣言",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-ways-of-the-word",
+        "field": "occupation",
+        "claim": "他们相信使用语言的新方法对于理解当代世界和想象未来是必不可少的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-ways-of-the-word",
+        "field": "contribution_scope",
+        "claim": "“单词的新方法”克鲁乔内赫引用元素",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "partial",
+            "reason": "S1 §俄国的未来主义 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch18-ku-18aa90ad",
+        "field": "publication_year",
+        "claim": "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-18aa90ad",
+        "field": "bibliographic_boundary",
+        "claim": "但Zang Tumb Tumb对习俗的破坏比马里内蒂随后出版一些视觉诗要小",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-18aa90ad",
+        "field": "contents",
+        "claim": "与马里内蒂的《Zang Tumb Tumb》不同",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bathhouse",
+        "field": "functions",
+        "claim": "卡门斯基将页面分成多个部分以代表浴室中的不同部分——健身房、更衣室、淋浴间和桑拿浴室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bathhouse",
+        "field": "organizational_scope",
+        "claim": "需注明读者遇到浴室生活的充分的经验和出口在页面的右下部分",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "david-burliuk",
+        "field": "birth_death",
+        "claim": "以及阿列克谢·克鲁乔内赫",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "david-burliuk",
+        "field": "occupation",
+        "claim": "未来主义者中的一个强有力的人物大卫·波里克去了日本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "publication_year",
+        "claim": "艺术家奥斯卡·柯克西卡、马克斯·奥本海姆 和埃贡·席勒有感而发地创作了平版印刷的海报去为艺术展和戏剧表演做宣传",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "contents",
+        "claim": "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "contents",
+        "claim": "一个重要的文学杂志《诗歌和戏剧》在1913年将整个焦点都集中于未来主义",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-06badb0e",
+        "field": "bibliographic_boundary",
+        "claim": "前两期看起来像传统的文学评论, 与《伏尔泰酒馆》一样, 但从扎拉接管了编辑开始, 第三期引入了一个更具戏剧性的格式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vorticism",
+        "field": "functions",
+        "claim": "庞德将其命名为旋涡主义画派",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vorticism",
+        "field": "organizational_scope",
+        "claim": "这意味着在意大利人的狂野想象力与旋涡主义画派被夸大的言辞下所摇摆的不情愿之间的更大的差异",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "blast",
+        "field": "period",
+        "claim": "也不是为了他的爆炸性的个性",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §俄国的未来主义 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "claim": "马里内蒂的弟子内文森建议了这个名字“爆炸”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "claim": "《爆炸》宣言在排版上的斗争性着重传达了刘易斯对英国的限制性的抱怨",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "claim": "刘易斯的《爆炸》的第二期封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "blast",
+        "field": "defining_claims",
+        "claim": "类似于杂志《爆炸》的第一个封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "birth_death",
+        "claim": "亨宁在1916年创立了伏尔泰酒馆",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "contribution_scope",
+        "claim": "这吸引了其他人到伏尔泰酒馆",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "occupation",
+        "claim": "他们的第一份出版物是《伏尔泰酒馆》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "contribution_scope",
+        "claim": "前两期看起来像传统的文学评论, 与《伏尔泰酒馆》一样, 但从扎拉接管了编辑开始, 第三期引入了一个更具戏剧性的格式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cabaret-voltaire",
+        "field": "contribution_scope",
+        "claim": "《伏尔泰酒馆》出版的几个未来主义诗歌",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "claim": "也是苏黎世早期达达主义的出版物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dada-2",
+        "field": "period",
+        "claim": "这些都是达达运动的主要发起人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "claim": "“达达”这一术语",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "claim": "“达达”没有明确定义该组织的纲领",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dada-2",
+        "field": "defining_claims",
+        "claim": "苏黎世达达派的图形表达没那么混乱",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "readymades",
+        "field": "functions",
+        "claim": "杜尚建造了他的第一个“现成品”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "readymades",
+        "field": "organizational_scope",
+        "claim": "他认为“现成品”即是艺术",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "partial",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "readymades",
+        "field": "organizational_scope",
+        "claim": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "surrealists",
+        "field": "occupation",
+        "claim": "在后达达主义和超现实主义者的拼贴画和照片中体现得尤为明显",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "surrealists",
+        "field": "contribution_scope",
+        "claim": "并最终影响超现实主义者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §苏黎世达达主义的衰落 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-13f56866",
+        "field": "publication_year",
+        "claim": "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-13f56866",
+        "field": "bibliographic_boundary",
+        "claim": "在蒙娜丽莎的脸上画了一个法国山羊胡子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-35e10a83",
+        "field": "publication_year",
+        "claim": "美国摄影师阿尔弗雷德·斯蒂格利茨开始出版一本名为《291》的艺术杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-35e10a83",
+        "field": "contents",
+        "claim": "在《291》中，他曾与诗人阿格奈什·埃恩斯特·迈尔合作了一首“同时诗”，这首诗以迈尔的自由文本为基础",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-35e10a83",
+        "field": "bibliographic_boundary",
+        "claim": "皮比亚为《291》创作了一组他称之为“机械化”的肖像画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-46527586",
+        "field": "bibliographic_boundary",
+        "claim": "他将之称为《391》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §苏黎世达达主义的衰落 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-46527586",
+        "field": "publication_year",
+        "claim": "并出版了另一期《391》报纸",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §苏黎世达达主义的衰落 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-46527586",
+        "field": "contents",
+        "claim": "反而被皮比亚的《391》挑衅的排版和图像大大地塑造了",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §苏黎世达达主义的衰落 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "claim": "而柯克纳给德国作家阿尔弗德·多布林的书以及表现主义诗人史蒂芬·海姆创作了相似的标题页和内容页",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "claim": "这些期刊与表现主义运动有关",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "claim": "表现主义派的海报和书籍设计不可能远离同属一个时期的来自柏林和慕尼黑的“适当海报派”艺术家的图形",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "partial",
+            "reason": "S1 §表现主义 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "diffusion",
+        "claim": "但是他们的设计回归到了德国传统的书本插图和类似鲁道夫·库奇（一位受过专业训练的排字设计师）创作的字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-5bb21f30",
+        "field": "defining_claims",
+        "claim": "表现主义艺术家的这些设计会继续传达他们对强大的机械复制品的顽强的抵抗",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §表现主义 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "defining_claims",
+        "claim": "这本意大利未来主义艺术的出版物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "period",
+        "claim": "菲利波·托马索·马里内蒂在法国《费加罗报》发表了未来主义运动宣言",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶76 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "diffusion",
+        "claim": "马里内蒂希望将未来主义定位于法国传统先锋派运动中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶76 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "defining_claims",
+        "claim": "马里内蒂发表在《费加罗报》的未来主义宣言继续了他反对过去的斗争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶78 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-f5c2a762",
+        "field": "defining_claims",
+        "claim": "他扩大了未来主义艺术的领域",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §www.csc.com ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "claim": "也是苏黎世早期达达主义的出版物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "period",
+        "claim": "他的 “达达宣言” 于 1918 年发表在第三期, 以最为普通的方式表达达达主义, 作为对现状的否定和对资产阶级的批判",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "claim": "扎拉对达达主义的修改遵循了马里内蒂和其他未来主义者在自己的出版物中已经创造的大部分内容",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §起源于苏黎世 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "claim": "在后达达主义和超现实主义者的拼贴画和照片中体现得尤为明显",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §纽约的杜尚与皮卡比亚 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-fd0dee10",
+        "field": "defining_claims",
+        "claim": "在一战后成为巴黎达达主义和超现实主义的一分子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §苏黎世达达主义的衰落 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-9057620a",
+        "field": "defining_claims",
+        "claim": "这本意大利未来主义艺术的出版物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §立体主义和俄耳甫斯主义 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch18-ku-9057620a",
+        "field": "period",
+        "claim": "两年后在该市的萨克维尔画廊举行了一个关于意大利未来主义画家的大型展览",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch18",
+            "verdict": "supported",
+            "reason": "S1 §旋涡主义画派 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

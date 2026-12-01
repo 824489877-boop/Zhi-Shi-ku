@@ -1,0 +1,6091 @@
+{
+  "chapter": 21,
+  "title": "第21章 魏玛德国",
+  "source": "step3/source/chapter-21.md",
+  "sha256": "56393e79ff73038f3693b010ed811f42c997ee95691ccf099a6aac506888c5fd",
+  "cards": [
+    {
+      "slug": "ch21-ku-f3e2e955",
+      "path": "step3/build/units/publications/ch21-ku-f3e2e955.md",
+      "ku_id": "units/publications/ch21-ku-f3e2e955",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "建筑（第21章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "john-heartfeld",
+      "path": "step3/build/units/persons/john-heartfeld.md",
+      "ku_id": "units/persons/john-heartfeld",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "约翰·哈特菲尔德（John Heartfeld）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "der-dada",
+      "path": "step3/build/units/publications/der-dada.md",
+      "ku_id": "units/publications/der-dada",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "达达（Der Dada）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "dadaco",
+      "path": "step3/build/units/publications/dadaco.md",
+      "ku_id": "units/publications/dadaco",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "达达派（Dadaco）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch21-ku-689356c6",
+      "path": "step3/build/units/publications/ch21-ku-689356c6.md",
+      "ku_id": "units/publications/ch21-ku-689356c6",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "柏林画报（第21章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch21-ku-db30cc89",
+      "path": "step3/build/units/publications/ch21-ku-db30cc89.md",
+      "ku_id": "units/publications/ch21-ku-db30cc89",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "机械（第21章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch21-ku-e3f01230",
+      "path": "step3/build/units/publications/ch21-ku-e3f01230.md",
+      "ku_id": "units/publications/ch21-ku-e3f01230",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "新版式（第21章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "halle-2",
+      "path": "step3/build/units/institutions/halle-2.md",
+      "ku_id": "units/institutions/halle-2",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "哈雷（Halle）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "opel-2",
+      "path": "step3/build/units/institutions/opel-2.md",
+      "ku_id": "units/institutions/opel-2",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "欧宝（Opel）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "universal",
+      "path": "step3/build/units/institutions/universal.md",
+      "ku_id": "units/institutions/universal",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "通用（universal）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "stalin-s-first-five-year-plan",
+      "path": "step3/build/units/persons/stalin-s-first-five-year-plan.md",
+      "ku_id": "units/persons/stalin-s-first-five-year-plan",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "计划（Stalin's First Five-Year Plan）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "new-frankfurt",
+      "path": "step3/build/units/persons/new-frankfurt.md",
+      "ku_id": "units/persons/new-frankfurt",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "新法兰克福（New Frankfurt）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "reklamekunst",
+      "path": "step3/build/units/institutions/reklamekunst.md",
+      "ku_id": "units/institutions/reklamekunst",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "广告艺术（Reklamekunst）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "deutsch",
+      "path": "step3/build/units/groups/deutsch.md",
+      "ku_id": "units/groups/deutsch",
+      "type": "group",
+      "doc_id": "ch21",
+      "title": "德国人（Deutsch）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "master-school-for-german-book-printers",
+      "path": "step3/build/units/institutions/master-school-for-german-book-printers.md",
+      "ku_id": "units/institutions/master-school-for-german-book-printers",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "学校（Master School for German Book Printers）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch21-ku-807728a6",
+      "path": "step3/build/units/institutions/ch21-ku-807728a6.md",
+      "ku_id": "units/institutions/ch21-ku-807728a6",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "字体设计（第21章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aeg-2",
+      "path": "step3/build/units/institutions/aeg-2.md",
+      "ku_id": "units/institutions/aeg-2",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "通用电气公司（AEG）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch21-ku-63b56037",
+      "path": "step3/build/units/publications/ch21-ku-63b56037.md",
+      "ku_id": "units/publications/ch21-ku-63b56037",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "足球（第21章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "merz",
+      "path": "step3/build/units/movements/merz.md",
+      "ku_id": "units/movements/merz",
+      "type": "movement",
+      "doc_id": "ch21",
+      "title": "墨茨（Merz）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "haus-am-horn",
+      "path": "step3/build/units/persons/haus-am-horn.md",
+      "ku_id": "units/persons/haus-am-horn",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "霍恩街住宅（Haus am Horn）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mercedes",
+      "path": "step3/build/units/institutions/mercedes.md",
+      "ku_id": "units/institutions/mercedes",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "梅赛德斯（Mercedes）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "wassily",
+      "path": "step3/build/units/institutions/wassily.md",
+      "ku_id": "units/institutions/wassily",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "瓦西里椅（Wassily）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kabel-2",
+      "path": "step3/build/units/institutions/kabel-2.md",
+      "ku_id": "units/institutions/kabel-2",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "卡贝尔（Kabel）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch21-ku-f00f0914",
+      "path": "step3/build/units/movements/ch21-ku-f00f0914.md",
+      "ku_id": "units/movements/ch21-ku-f00f0914",
+      "type": "movement",
+      "doc_id": "ch21",
+      "title": "构成派（第21章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ludwig-hohlwein",
+      "path": "step3/build/units/persons/ludwig-hohlwein.md",
+      "ku_id": "units/persons/ludwig-hohlwein",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "路德维希·霍尔韦恩（Ludwig Hohlwein）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "veshch",
+      "path": "step3/build/units/publications/veshch.md",
+      "ku_id": "units/publications/veshch",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "物象（Veshch）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "oskar-schlemmer",
+      "path": "step3/build/units/persons/oskar-schlemmer.md",
+      "ku_id": "units/persons/oskar-schlemmer",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "奥斯卡·施莱默（Oskar Schlemmer）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kpm",
+      "path": "step3/build/units/institutions/kpm.md",
+      "ku_id": "units/institutions/kpm",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "柏林皇家瓷厂（KPM）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tree-frog",
+      "path": "step3/build/units/persons/tree-frog.md",
+      "ku_id": "units/persons/tree-frog",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "树蛙（Tree Frog）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "burg-giebichenstein-in-halle",
+      "path": "step3/build/units/persons/burg-giebichenstein-in-halle.md",
+      "ku_id": "units/persons/burg-giebichenstein-in-halle",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "设计学院（Burg Giebichenstein in Halle）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mart-stam",
+      "path": "step3/build/units/persons/mart-stam.md",
+      "ku_id": "units/persons/mart-stam",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "马特·斯坦（Mart Stam）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gebrauchsgraphik",
+      "path": "step3/build/units/institutions/gebrauchsgraphik.md",
+      "ku_id": "units/institutions/gebrauchsgraphik",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "国际广告艺术（Gebrauchsgraphik）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch21-ku-16acff2d",
+      "path": "step3/build/units/publications/ch21-ku-16acff2d.md",
+      "ku_id": "units/publications/ch21-ku-16acff2d",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "慕尼黑画报（第21章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "adolf-meyer",
+      "path": "step3/build/units/persons/adolf-meyer.md",
+      "ku_id": "units/persons/adolf-meyer",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "阿道夫·迈耶（Adolf Meyer）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "frederick-winslow-taylor-2",
+      "path": "step3/build/units/persons/frederick-winslow-taylor-2.md",
+      "ku_id": "units/persons/frederick-winslow-taylor-2",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "neue-jugend",
+      "path": "step3/build/units/publications/neue-jugend.md",
+      "ku_id": "units/publications/neue-jugend",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "新青年（Neue Jugend）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "tatlin-at-home",
+      "path": "step3/build/units/publications/tatlin-at-home.md",
+      "ku_id": "units/publications/tatlin-at-home",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "家中（Tatlin at Home）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "first-international-dada-fair",
+      "path": "step3/build/units/persons/first-international-dada-fair.md",
+      "ku_id": "units/persons/first-international-dada-fair",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "国际达达展（First International Dada Fair）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "el-lissitzky-2",
+      "path": "step3/build/units/persons/el-lissitzky-2.md",
+      "ku_id": "units/persons/el-lissitzky-2",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "埃尔·李西茨基（El Lissitzky）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "jan-tschichold-2",
+      "path": "step3/build/units/persons/jan-tschichold-2.md",
+      "ku_id": "units/persons/jan-tschichold-2",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "版式设计师扬·奇肖尔德（Jan Tschichold）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "o-w-h-hadank-2",
+      "path": "step3/build/units/persons/o-w-h-hadank-2.md",
+      "ku_id": "units/persons/o-w-h-hadank-2",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "哈丹克（O. W. H. Hadank）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bmw",
+      "path": "step3/build/units/institutions/bmw.md",
+      "ku_id": "units/institutions/bmw",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "宝马（BMW）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "marianne-brandt",
+      "path": "step3/build/units/persons/marianne-brandt.md",
+      "ku_id": "units/persons/marianne-brandt",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "玛丽安·布兰德（Marianne Brandt）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lucia",
+      "path": "step3/build/units/institutions/lucia.md",
+      "ku_id": "units/institutions/lucia",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "任妻子路西娅（Lucia）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "hausrat",
+      "path": "step3/build/units/institutions/hausrat.md",
+      "ku_id": "units/institutions/hausrat",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "非营利性生产商豪斯特（Hausrat）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch21-ku-fa6d4815",
+      "path": "step3/build/units/publications/ch21-ku-fa6d4815.md",
+      "ku_id": "units/publications/ch21-ku-fa6d4815",
+      "type": "publication",
+      "doc_id": "ch21",
+      "title": "法兰克福记录者（第21章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "le-corbusier",
+      "path": "step3/build/units/persons/le-corbusier.md",
+      "ku_id": "units/persons/le-corbusier",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "勒·柯布西耶（Le Corbusier）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lucian-bernhard",
+      "path": "step3/build/units/persons/lucian-bernhard.md",
+      "ku_id": "units/persons/lucian-bernhard",
+      "type": "person",
+      "doc_id": "ch21",
+      "title": "鲁西安·伯恩哈特（Lucian Bernhard）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "fraktur-2",
+      "path": "step3/build/units/institutions/fraktur-2.md",
+      "ku_id": "units/institutions/fraktur-2",
+      "type": "institution",
+      "doc_id": "ch21",
+      "title": "德国哥特体（Fraktur）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "h-k-frenzel-2",
+      "path": "step3/build/units/movements/h-k-frenzel-2.md",
+      "ku_id": "units/movements/h-k-frenzel-2",
+      "type": "movement",
+      "doc_id": "ch21",
+      "title": "弗伦策尔（H.K.Frenzel）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "aeg-2",
+      "field": "functions",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+      "quote": "战前，格罗皮乌斯曾短暂地任职于彼得·贝伦斯（Peter Behrens）工作室，在这里，他为通用电气公司（AEG）进行设计指导，并为柯尼斯堡（Konigsberg）铁路工厂设计过机车车身与卧铺车厢的内饰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aeg-2",
+      "field": "products_services",
+      "span": "S1 §· 合理化设计和更新生产力 ¶2",
+      "quote": "例如，作为德国最大的电器产品生产商，德国通用电气公司并未能超越其战前由设计指导彼得·贝伦斯所创造的成绩。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aeg-2",
+      "field": "organizational_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶2",
+      "quote": "这一设计缺陷也存在于西门子公司（Siemens & Halske），这家公司以电话商业起家，后来，它将业务扩展到了面对普通消费市场的小家电生产，成为通用电气公司的竞争对手。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aeg-2",
+      "field": "organizational_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶3",
+      "quote": "至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司，弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的科学生产观研究中对此表现出了极为明显的兴趣。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adolf-meyer",
+      "field": "occupation",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+      "quote": "他还与阿道夫·迈耶（Adolf Meyer）一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adolf-meyer",
+      "field": "birth_death",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶17",
+      "quote": "在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨默菲尔德别墅相比，这里使用了更多来自工作室中的家具产品，来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品，莫霍利·纳吉运用荧光灯管设计了灯光效果，这里还摆放了其他一些独特的设计，如地毯、瓷砖、暖气以及厨房陶瓷容器。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch21-ku-f3e2e955",
+      "field": "publication_year",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶2",
+      "quote": "1919年9月的联盟会议之后，时任联盟主席的建筑师汉斯·波尔兹格（Hans Polzig, 1869—1936）在一次主题演讲中明确指出了工业生产与手工艺术之间的区别。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch21-ku-f3e2e955",
+      "field": "contents",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶2",
+      "quote": "在这些反对者中，主张优质设计的机械制造生产商罗伯特·博世（Robert Bosch, 1861—1942）对于波尔兹格认为机械生产不具有艺术性，且其较之于艺术和建筑呈现出明显劣势的言论极为愤慨。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-f3e2e955",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶3",
+      "quote": "波尔兹格将工业设计认定为无情的资本主义产物，也解释了战后大量左翼文化团体出现的原因，如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织），他们对工业设计无比反感，并试图营造出一个具有前工业社会时期特征的理想世界。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-f3e2e955",
+      "field": "contents",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+      "quote": "他还与阿道夫·迈耶（Adolf Meyer）一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-f3e2e955",
+      "field": "contents",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+      "quote": "由于格罗皮乌斯从未解释过他最终为何从一位深谙工业设计规律的艺术家和建筑师，转变为前工业社会形态手工业劳作模式的拥护者，因此，我们只能对个中缘由进行猜测。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "frederick-winslow-taylor-2",
+      "field": "occupation",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶6",
+      "quote": "联盟之家也在为战后的新环境寻找合适的设计项目，此时，无论是艺术委员会的空想者们，还是早期的包豪斯，以及标准化生产的支持者，都试图在弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的科学生产观中找到关于德国工业生产的理论支撑，德意志制造联盟也在20世纪20年代初期新的工业订单中寻找出路。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "frederick-winslow-taylor-2",
+      "field": "contribution_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶3",
+      "quote": "至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司，弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的科学生产观研究中对此表现出了极为明显的兴趣。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "john-heartfeld",
+      "field": "occupation",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+      "quote": "为了表达对德意志民族主义的反抗情绪，赫尔穆特将自己的德国姓名改为具有英国特色的约翰·哈特菲尔德（John Heartfeld）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "john-heartfeld",
+      "field": "contribution_scope",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶6",
+      "quote": "这一点也十分明显地表现在了另外的三项刊物设计中，它们分别是：1919年由豪斯曼设计的《达达》（Der Dada）及其设计参考对象——约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco），以及一本未公开出版的达达派文选。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "john-heartfeld",
+      "field": "contribution_scope",
+      "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶2",
+      "quote": "在许多方面，如约翰·哈特菲尔德这样的左翼设计师也十分赞同像“新版式”那样在主流的图像杂志上推广视觉战略，但是作为反抗者，左翼设计师经常在海报及出版物上使用具有批判性或讽刺性的元素来强化图文的内涵。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "john-heartfeld",
+      "field": "contribution_scope",
+      "span": "S1 §· 画报出版社 ¶2",
+      "quote": "其他各类关注角度不同的专业出版物包括由约翰·哈特菲尔德任艺术总监的短命的体育杂志《竞技》（Arena）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "john-heartfeld",
+      "field": "contribution_scope",
+      "span": "S1 §左翼平面设计 ¶1",
+      "quote": "魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，并由维兰特·赫兹菲尔德的马利克出版社出版，在柏林达达风靡的年代里，直到1923年，马利克出版社曾短暂地出版了一些文化政治期刊，如《失败》（Die Pleite）和《反对者》（Der Gegner），它们的作用如同乔治·格罗兹印刷的反战公文包一样。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ludwig-hohlwein",
+      "field": "occupation",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+      "quote": "出于年轻时对路德维希·霍尔韦恩（Ludwig Hohlwein）海报艺术的仰慕，哈特菲尔德在慕尼黑工艺美术学院学习了商业艺术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ludwig-hohlwein",
+      "field": "contribution_scope",
+      "span": "S1 §·商业艺术 ¶3",
+      "quote": "路德维希·霍尔韦恩是海报设计的领头人，在战前，他已是慕尼黑著名的设计师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ludwig-hohlwein",
+      "field": "contribution_scope",
+      "span": "S1 §·商业艺术 ¶11",
+      "quote": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的出版中获得了国际身份，这本自1924年出现的杂志出版了德国设计师及其海外同行为文章所附的插画，编辑H.K.弗伦策尔（H.K.Frenzel）是活跃的德国商业艺术家，他邀请德国的设计师们为杂志设计具有个人风格的封面，这样就为他们提供了更为充分的曝光机会，他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neue-jugend",
+      "field": "publication_year",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+      "quote": "与此同时，维兰特·赫兹菲尔德（Wieland Herzfelde, 1896—1988）在马利克出版社开始了一项与胡尔森贝克无甚关联的商业冒险行为——发行左翼出版物，这家出版社公开出版的第一份政治性报纸名为《新青年》（Neue Jugend）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "neue-jugend",
+      "field": "contents",
+      "span": "S1 §左翼平面设计 ¶1",
+      "quote": "魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，并由维兰特·赫兹菲尔德的马利克出版社出版，在柏林达达风靡的年代里，直到1923年，马利克出版社曾短暂地出版了一些文化政治期刊，如《失败》（Die Pleite）和《反对者》（Der Gegner），它们的作用如同乔治·格罗兹印刷的反战公文包一样。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "der-dada",
+      "field": "publication_year",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶1",
+      "quote": "作为工作者协会成员的格罗皮乌斯与陶特对资本主义的工业生产模式深有诟病，但他们却并未如柏林的达达主义者那样在1917年至",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "der-dada",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶2",
+      "quote": "在苏黎世，达达主义者常常不定期地在伏尔泰酒馆（the Cabarbet Voltaive）中组织分裂抗议活动，但是在柏林，他们起初专注于用艺术来抗诉统治者将德国推入第一次世界大战的战场，战后则开始从政治的角度攻击新的魏玛共和国政权。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "der-dada",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+      "quote": "1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "der-dada",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+      "quote": "1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（Hannah Hoch, 1889—1978）、约翰内斯·巴德（Johannes Baader, 1875—1955）、弗兰兹·荣格（Franz Jung, 1888—1961）和乔治·格 罗兹（George Grosz, 1893—1959），他们以“达达俱乐部”为名在不同的画廊和剧场中开展一系列的表演与阅读活动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "der-dada",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+      "quote": "在豪斯曼为一本新期刊所作的计划书中，为了展现出达达派推崇的表现主义具有粗粝的艺术特征，他用散乱排列的锯齿状文字设计了俱乐部的标志（图21.01）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dadaco",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+      "quote": "在豪斯曼为一本新期刊所作的计划书中，为了展现出达达派推崇的表现主义具有粗粝的艺术特征，他用散乱排列的锯齿状文字设计了俱乐部的标志（图21.01）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dadaco",
+      "field": "publication_year",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶6",
+      "quote": "这一点也十分明显地表现在了另外的三项刊物设计中，它们分别是：1919年由豪斯曼设计的《达达》（Der Dada）及其设计参考对象——约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco），以及一本未公开出版的达达派文选。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "dadaco",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶7",
+      "quote": "哈特菲尔德、豪斯曼和霍克是柏林达达派内善于使用蒙太奇技术的中坚力量。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dadaco",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶14",
+      "quote": "1920年的夏天，柏林达达派走到了顶点。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dadaco",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶21",
+      "quote": "正如凡·杜斯伯格一样，他有时也具有达达主义者的身份，并在随同杜斯伯格和其妻子内利（Nellie）游历荷兰时参加了一系列的达达派集会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-689356c6",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶7",
+      "quote": "在达达主义者看来，蒙太奇是一项具有反抗精神的技术，他们所使用的原始图像通常来自资产阶级主流媒体，如《日报》及以《柏林画报》（Berliner Illustrirte Zeitung）为代表的周刊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-689356c6",
+      "field": "publication_year",
+      "span": "S1 §· 画报出版社 ¶1",
+      "quote": "创立于1892年的《柏林画报》（Berliner Illustrierte Zeitung）是第一本画报杂志，其主要的竞争对手慕尼黑画报社（Münchner Illustrierte Presse），成立于1923年，很快，其他的模仿者相继出现：《科隆画报》（Die Kölnische Illustrierte）、《汉堡画报》（Die",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch21-ku-689356c6",
+      "field": "contents",
+      "span": "S1 §· 画报出版社 ¶2",
+      "quote": "作为当时最为流行的出版物，《柏林画报》或称BIZ在1928年便已销售160万册。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-689356c6",
+      "field": "contents",
+      "span": "S1 §· 画报出版社 ¶3",
+      "quote": "在20世纪20年代，库尔特·科尔夫（Kurt Korf，生卒不详）曾担任《柏林画报》的编辑，他较早便已感知到图片报道的潜力并开始培养一批优秀的主力摄影记者，由他们漫游世界并搜寻那些富有人情味的故事。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-689356c6",
+      "field": "contents",
+      "span": "S1 §左翼平面设计 ¶7",
+      "quote": "明岑贝格的出版冒险发生在新德国出版社（Neue Deutsche Verlag），这个项目从一个左翼图书俱乐部画报周刊《工人画报》（Arbeiter Illustrierte Zeitung）起，自1924年开始出版以来，它已拥有了广泛的工人读者群体，正如《柏林画报》和《慕尼黑画报》在中产阶级中有着数量不菲的受众群体一样。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-63b56037",
+      "field": "publication_year",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶8",
+      "quote": "在由马利克出版社公开发行于1919年的政治主题报纸《人人足球》（Jedermann sein eigner Fussball）上，哈特菲尔德初试牛刀，运用了全新的图像排版技术。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch21-ku-63b56037",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶8",
+      "quote": "在封面上，他将著名政治家和军队领导者的照片剪切 图 2102：约翰·赫特菲尔德，《人人足球》封面，1919 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-63b56037",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶10",
+      "quote": "虽然这件作品并非严格意义上的蒙太奇，但哈特菲尔德还在报纸封面的标题边附加了一张自己早前的蒙太奇作品，在这幅图像里，他置身于一个巨大的美式足球中，不过，这幅配图并不具有实际的意义。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-63b56037",
+      "field": "contents",
+      "span": "S1 §左翼平面设计 ¶1",
+      "quote": "魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman sein eigener Fussball）两份报纸，它们均由约翰·哈特菲尔德设计，并由维兰特·赫兹菲尔德的马利克出版社出版，在柏林达达风靡的年代里，直到1923年，马利克出版社曾短暂地出版了一些文化政治期刊，如《失败》（Die Pleite）和《反对者》（Der Gegner），它们的作用如同乔治·格罗兹印刷的反战公文包一样。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tatlin-at-home",
+      "field": "publication_year",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶12",
+      "quote": "1920年，他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子，这幅作品的名称指向那位设计了第三国际纪念塔的苏俄艺术家塔特林，不过他并未在其中暗示任何的革命意识。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "tatlin-at-home",
+      "field": "contents",
+      "span": "S1 §新版式 ¶9",
+      "quote": "新版式传播到了其他的国家，特别是荷兰、瑞士和捷克斯洛伐克，整个20世纪30年代，它都在这些国家中得到了持续的发展。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "first-international-dada-fair",
+      "field": "occupation",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶14",
+      "quote": "一场名为“第一国际达达展”（the First International Dada Fair）的展览成为他们运动的高潮，一连串的画作、物品以及标识唤醒了前来观展的公众，令他们严肃正视达达有关于艺术终结的宣言。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "first-international-dada-fair",
+      "field": "contribution_scope",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶15",
+      "quote": "在“第一国际达达展”之后，富有反抗意识的达达精神依然被延续了下去，乔治·格罗兹继续使用那些充满嘲讽性的艺术语言进行绘画创作，在蒙太奇艺术领域中，哈特菲尔德则开始在共产主义的出版物和 左翼杂志上投稿，其中还包括他哥哥的马利克出版社。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "el-lissitzky-2",
+      "field": "birth_death",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶16",
+      "quote": "构成主义先锋中并无德国人，例如，《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesburg, 1883—1931）是荷兰人，埃尔·李西茨基（El Lissitzky）是俄罗斯人，拉兹洛·莫霍利·纳吉（László Moholy-Nagy）则是匈牙利人，这些艺术家被德国尤其是柏林的全球化氛围所吸引，1922年至1923年是德国构成派的活跃时间，它既非苏俄构成派的分部，也不像它们那样具有政治身份。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "el-lissitzky-2",
+      "field": "occupation",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶22",
+      "quote": "在第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言，这篇文章针对俄罗斯人所争论的有关于印刷经济的表达和版式与内容表达之间的紧密联系这两个问题展开阐述。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "veshch",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶17",
+      "quote": "李西茨基还与俄罗斯作家伊利亚·爱伦堡（Ilya Ehrenburg）合作编辑了两期文化杂志《物象》（Veshch），以期成为欧洲和苏俄艺术家交流的桥梁。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "veshch",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶17",
+      "quote": "”李西茨基为《物象》所做的封面与版式设计也正是他们有关于组织意识的完美范例。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "veshch",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶18",
+      "quote": "在这两期《物象》封面上，他用醒目的黑色斜线搭配水平向的标题与期刊数，建构了一幅充满动感的画面（图21.04）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-db30cc89",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶1",
+      "quote": "这场争论因战争而中止，但其作用却在于强化了德国工业的机械化进程，从而也为那些手工生产的支持者提供了新的发展契机。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-db30cc89",
+      "field": "publication_year",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶2",
+      "quote": "在这些反对者中，主张优质设计的机械制造生产商罗伯特·博世（Robert Bosch, 1861—1942）对于波尔兹格认为机械生产不具有艺术性，且其较之于艺术和建筑呈现出明显劣势的言论极为愤慨。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch21-ku-db30cc89",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶8",
+      "quote": "事实上，他更乐意于称呼自己为“技术员”或“机械师”，而非艺术家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-db30cc89",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶12",
+      "quote": "1920年，他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子，这幅作品的名称指向那位设计了第三国际纪念塔的苏俄艺术家塔特林，不过他并未在其中暗示任何的革命意识。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-db30cc89",
+      "field": "contents",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶20",
+      "quote": "凡·杜斯伯格既是风格派的创始人，也是 德国构成派的核心成员，他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年间出版了四期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "merz",
+      "field": "defining_claims",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶21",
+      "quote": "在汉诺威，施维特斯开始了一项名为“墨茨”（Merz）的单人运动，这个单词实际上就是德语“商业”中的最后四个字母。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "merz",
+      "field": "period",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶22",
+      "quote": "在与杜斯伯格、李西茨基和莫霍利·纳吉的交往中，施维特斯逐渐对印刷产生了兴趣，在完成“墨茨”运动后，他于1923年开始不定期出版一本同名的在小范围内流传的杂志，与同时代的其他小型杂志一样，它在排版及内容上都极富新意，同时，身为诗人的施维特斯还将他和 朋友们的先锋派诗作刊于其上。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "merz",
+      "field": "defining_claims",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶23",
+      "quote": "除了进行艺术创作之外，施维特斯在自己经营的墨茨广告中心里还是一位图形设计师，他有许多重要的商业客户，例如在汉诺威生产百利金（Pelikan）墨水及相关产品的古勒万纳（Günther Wagner）家族，此外，他还为汉诺威市及卡尔斯鲁厄（Karlsruhe）的丹默斯托克住宅展览会（the Dammerstock housing exhibition）设计了所有的宣传材料。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "merz",
+      "field": "defining_claims",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶23",
+      "quote": "正如施维特斯在第二期杂志上为百利金产品所做的一系列新设计那样，墨茨的目标就是在广告设计界引入全新的思想（图21.05）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "oskar-schlemmer",
+      "field": "occupation",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶3",
+      "quote": "1922年，由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽，并沿用至最终闭校（图21.08）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "oskar-schlemmer",
+      "field": "birth_death",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶8",
+      "quote": "成为教员的艺术家还有德国的奥斯卡·施莱 默（Oskar Schlemmer, 1888—1943）和乔格·穆赫（Georg Muche, 1895—1986，译者注：作者在后文中标记卒年1987当为正确，此处可能为笔误）；瑞士画家保罗·克利（Paul Klee, 1879—1940），他教授的基础设计课程是对伊顿基础课程的补充；俄罗斯艺术家瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "oskar-schlemmer",
+      "field": "contribution_scope",
+      "span": "S1 §格罗皮乌斯时代 ¶2",
+      "quote": "为了扶持建筑项目，奥斯卡·施莱默继续接受来自戏剧工作室的支持，虽然这无关于学校在工业生产方面提出的新主张。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "haus-am-horn",
+      "field": "occupation",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶15",
+      "quote": "家具工作室拥有大量成功的设计作品，这些家具被放置于萨默菲尔德别墅、儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "haus-am-horn",
+      "field": "contribution_scope",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶16",
+      "quote": "在展览中，格罗皮乌斯发表了一场演讲以阐述他在结合艺术与技术时所追求的新理念，这一观点事实上更为突出地表现在了廉价型大批量产品设计范本“霍恩街住宅”中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "haus-am-horn",
+      "field": "birth_death",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶18",
+      "quote": "家具工作室唯一的女学生阿尔玛·布赫（Alma Buscher, 1899—1944）专注于儿童实木家具和玩具的设计，她为“霍恩街住宅”儿童房所做的设计并非简单地将成人家具缩小，而是使用模块化的设计系统来充分释放儿童自由玩耍和想象的天性，这一系统后来也被包豪斯投放到了市场上。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "haus-am-horn",
+      "field": "contribution_scope",
+      "span": "S1 §格罗皮乌斯时代 ¶3",
+      "quote": "通过萨默菲尔德别墅和霍恩街住宅的设计经验，格罗皮乌斯将所有的工作室都整合在了由德 绍市政府出资兴建的包豪斯校舍中，这座完工于1926年的建筑物充分地展示了新生的现代主义运动所倡导的理性主义概念，各个功能区域被走廊和通道划分为独立的空间，在对校舍的最初设想中，格罗皮乌斯希望能够展现他的融合理念，因此，这所校舍的所有功能空间都被包含在一座独立的建筑物中，其中有学生宿舍、食堂、礼堂、体育馆以及翼面覆盖着玻璃幕墙的工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jan-tschichold-2",
+      "field": "occupation",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶20",
+      "quote": "这也是现代图形设计吹响的第一声号角，这很快在年轻的版式设计师扬·奇肖尔德（Jan Tschichold）那里得到了回应，在参观了包豪斯的展览之后，他受到了极大的启发。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jan-tschichold-2",
+      "field": "contribution_scope",
+      "span": "S1 §字体设计 ¶3",
+      "quote": "1927年，他又成为当年开办的“德国图书印刷大师学校”的领头人，在这里，伦纳为设计师们创造了一个全新的环境，同时聘请“新版式”的倡导者，版式设计师扬·奇肖尔德前来任教。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-e3f01230",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶20",
+      "quote": "莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式，他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔，文中写到“一切版式都应无碍于交流”，在讲到“讲述文明的新故事”时，他还宣称“摄影是新海报艺术的核心”，这是对德国商业艺术行业的直接挑战，在这之前，人们都是以手绘图像和文字的艺术能力作为其衡量标准。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-e3f01230",
+      "field": "publication_year",
+      "span": "S1 §格罗皮乌斯时代 ¶10",
+      "quote": "拜耳设计的页面形式简洁，他在空白处使用的无衬线字体源自莫霍利·纳吉在1923年的包豪斯目录中做过阐述的新版式的原则，以及由扬·奇肖尔德在德国专业杂志《印刷信息》（Typographische Mitteilungen）1925年10月特刊上调整过的“新版式”，拜耳还采纳了工程师沃 图21.19：赫伯特·拜耳，通用字母表，1925年。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch21-ku-e3f01230",
+      "field": "contents",
+      "span": "S1 §格罗皮乌斯时代 ¶14",
+      "quote": "莫霍利运用“新版式”为其中绝大多数著作进行了设计，他使用粗重的几何元素组成了封面图形，并在其中的一些设计中使用了摄影或无相机摄影技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-e3f01230",
+      "field": "contents",
+      "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶1",
+      "quote": "当结构主义者受到“新版式”在某一方面的刺激，而达达主义者则对改善工人阶级的压力和印刷传统起到了一定的贡献时，魏玛德国也培养了一批充满生命力的加载有图像的摄影杂志，它为许多摄影师提供了工作，也引进了图像编辑的角色，并重新定义了艺术主管的职能。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-e3f01230",
+      "field": "core_arguments",
+      "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶2",
+      "quote": "例如，扬·奇肖尔德的新版式，在技术与模式上对商业美术的传统方式提出了严峻的挑战。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "kpm",
+      "field": "products_services",
+      "span": "S1 §国产货 ¶3",
+      "quote": "在陶瓷方面，玛格丽特·弗里德兰德·维尔登海恩（Marguerite Friedlander-Wildenhain, 1896—1985）和特鲁多·佩特里（Trude Petri, 1906—1989）为柏林皇家瓷厂（KPM）提供的设计使其成为现代陶瓷生产中的引领者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kpm",
+      "field": "functions",
+      "span": "S1 §国产货 ¶5",
+      "quote": "佩特里在1930年至1932年间设计的乌尔比诺釉瓷餐具应当是柏林皇家瓷厂最具代表性的新式陶瓷产品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kpm",
+      "field": "organizational_scope",
+      "span": "S1 §其他设计院校 ¶4",
+      "quote": "奥特掌管着纺织工作室，她在这里开设的课程更倾向于开放式的艺术实验，而非如德绍那样具有发展前景的机械化生产；迪克曼管理着家具工作室，他所有的设计都是用木材或悬臂钢制成的家具；在陶瓷方面，玛格丽特·弗里德兰德-维尔登海恩圆满地完成了前文所提到过的柏林皇家瓷厂在哈雷的订单；另一位毕业于金属工作室的高才生沃尔夫冈·廷佩尔（Wolfgang Tümpel, 1903—1978）则成为在灯具、碗、茶壶以及其他金属产品方面备受赞誉的设计师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "halle-2",
+      "field": "functions",
+      "span": "S1 §国产货 ¶3",
+      "quote": "在旺·佩奇曼之后，弗里德兰德·维尔登海恩设计了她的哈雷（Halle）系列产品，这套质朴的茶具上装饰着的金色弦纹 由佩特里设计（图21.13）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "halle-2",
+      "field": "organizational_scope",
+      "span": "S1 §国产货 ¶4",
+      "quote": "图2113: 玛格丽特·弗里德兰德·维尔登海恩及特鲁多·佩特里，哈雷茶具，1930年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "halle-2",
+      "field": "organizational_scope",
+      "span": "S1 §国产货 ¶5",
+      "quote": "当弗里德兰德·维尔登海恩和佩特里还是包豪斯的学生时，她们就开始了简约的陶瓷造型风格，在格哈德·马克斯担任形式导师的陶器工作室中，弗里德兰德·维尔登海恩便极为活跃，直到马克斯离开包豪斯前往哈雷工艺美术学校任教，她一直与之共事。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "halle-2",
+      "field": "founded",
+      "span": "S1 §其他设计院校 ¶2",
+      "quote": "与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersch, 1879—1928）在创办这所学校时就试图通过大型的艺术项目和能够生产工业原型的工作室来实现制造联盟的理念。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "halle-2",
+      "field": "historical_role",
+      "span": "S1 §其他设计院校 ¶2",
+      "quote": "当包豪斯迁至德绍后，魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教，1928年，他成为该校的校长，自1925年至1930年，马克思在哈雷艺校与威廉·华根菲尔德一起为耶钠玻璃制品公司（Jena Glass Company）设计了那款著名的辛特拉咖啡渗滤壶（Sintrax coffee percolator）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "opel-2",
+      "field": "products_services",
+      "span": "S1 §国产货 ¶6",
+      "quote": "欧宝（Opel）可能是其中第一个正式引入设计的汽车公司，他们不仅曾委托柏林的“海报风”艺术家汉斯·鲁迪·埃尔特（Hans Rudi Erdt）设计海报，还在1907年邀请奥地利分离派建筑家约瑟夫·奥布里奇（Joseph Olbrich）绘制新式的车身，虽然，这个设计从未付诸生产，但它依然可被视为欧宝公司最早的设计尝试。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "opel-2",
+      "field": "organizational_scope",
+      "span": "S1 §国产货 ¶7",
+      "quote": "恩斯特·诺伊曼-尼安德（Ernst Neumann-Neander）是德国汽车工业中最早的设计引导者，其位于柏林的工作室承担着汽车海报、广告以及车身造型的设计业务，作为一些知名车身制造商的专业顾问，他于1910年至1911年设计出了首个车身原型，1912年，他设计的欧宝13/30最终成为可比肩于“欧宝蛋”（Opel Egg）的流线型汽车。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "opel-2",
+      "field": "functions",
+      "span": "S1 §国产货 ¶7",
+      "quote": "奔驰公司虽然未能成功地将仑普勒设计的汽车推广到轿车消费市场中，但他们于 图 21.14：树蛙，欧宝，1924 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "opel-2",
+      "field": "organizational_scope",
+      "span": "S1 §国产货 ¶9",
+      "quote": "欧宝在 1909 年设计的 “医生汽车”（Doctor's Car）标志着其在廉价汽车领域中所做的第一步探索。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "opel-2",
+      "field": "organizational_scope",
+      "span": "S1 §国产货 ¶10",
+      "quote": "1929年，在被通用汽车公司收购之后，欧宝继续为大众市场生产汽车，1932年的“士官”（Kadett）型汽车就是此类新产品，它的圆角型驾驶室和拱形梁架沿用了通用公司“普利茅斯”（Plymouth）汽车的形式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tree-frog",
+      "field": "occupation",
+      "span": "S1 §国产货 ¶7",
+      "quote": "奔驰公司虽然未能成功地将仑普勒设计的汽车推广到轿车消费市场中，但他们于 图 21.14：树蛙，欧宝，1924 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tree-frog",
+      "field": "contribution_scope",
+      "span": "S1 §国产货 ¶9",
+      "quote": "1924 年，公司开始生产一款广为流行的绿色双人座汽车 “树蛙”（Tree Frog）（图 21.14）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tree-frog",
+      "field": "contribution_scope",
+      "span": "S1 §国产货 ¶10",
+      "quote": "作为法国雪铁龙公司的参考模型，“树蛙”是德国第一款如同福特那样使用流水线生产的汽车，它也是德国的第一款面对普通大众的汽车，在生产了十万辆之后，其售价仅为6年前的一半不到。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mercedes",
+      "field": "products_services",
+      "span": "S1 §国产货 ¶11",
+      "quote": "梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mercedes",
+      "field": "functions",
+      "span": "S1 §国产货 ¶11",
+      "quote": "在20世纪初，戴姆勒公司推出了一款更轻更小的“梅赛德 斯”（Mercedes）型赛车，这款汽车拥有众多的革新点，例如重心被降低的底盘，以压制钢制成的框架和蜂巢式的冷却器，戴姆勒工程师威廉·迈巴赫（Wilhelm Maybach, 1846—1929）的这项设计获得了巨大的成功。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mercedes",
+      "field": "organizational_scope",
+      "span": "S1 §国产货 ¶11",
+      "quote": "一战后，德国的汽车生产工业因受通货膨胀的影响和战争的破坏而陷入低迷，戴姆勒和它的强劲对手奔驰公司最终决定合并以改变这种困境，自1926年起，合并后的公司被称作“梅赛德斯-奔驰”，其品牌标志也改为三棱星，它象征着戴姆勒公司所产的引擎遍及海陆空三大领域。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mercedes",
+      "field": "organizational_scope",
+      "span": "S1 §国产货 ¶11",
+      "quote": "与欧宝公司注重生产廉价的大众汽车不同，梅赛德斯-奔驰公司专注于生产如斯图加特和曼海姆这样的昂贵产品，20世纪30年代，公司所产的“格鲁斯”（Grosser）型轿车更是将这一点发挥到了极致，宽敞的车身、巨大的弧线型挡泥板和圆润的车身线条凸显了它的昂贵身价（图21.15）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "o-w-h-hadank-2",
+      "field": "occupation",
+      "span": "S1 §国产货 ¶12",
+      "quote": "1928 年，公司曾委托知名商业艺术家 O. W. H. 哈丹克（O. W. H. Hadank）设计汽车样式，并于不久之后建立了自己的设计师团队。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "o-w-h-hadank-2",
+      "field": "contribution_scope",
+      "span": "S1 §·商业艺术 ¶10",
+      "quote": "O.W.H. 哈丹克为人所熟知的是在商标和包装设计上的成就，其特点为针对不同委托订单而变化的精美字体，他为香烟生产商以及葡萄酒和烈酒制造商提供了大量的设计（见第17章），与他保持长期合作关系的厂商包括有香烟生产商豪斯诺伊尔堡（Haus Neuerburg）以及出产冷霜的卡洛德玛（Kaloderma）公司。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bmw",
+      "field": "products_services",
+      "span": "S1 §国产货 ¶11",
+      "quote": "梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bmw",
+      "field": "founded",
+      "span": "S1 §国产货 ¶13",
+      "quote": "“宝马”（BMW）是巴伐利亚汽车制造厂的简称，较之于20世纪20年代其他重要的生产商而言，这家成立于1928年的公司可谓后起之秀，及至30年代后期，首席设计师威廉·梅耶胡佛（Wilhelm Meyerhuber, 1888—1978）带领 新成立的设计部门创造了独具特色的宝马汽车样式。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "wassily",
+      "field": "historical_role",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶8",
+      "quote": "成为教员的艺术家还有德国的奥斯卡·施莱 默（Oskar Schlemmer, 1888—1943）和乔格·穆赫（Georg Muche, 1895—1986，译者注：作者在后文中标记卒年1987当为正确，此处可能为笔误）；瑞士画家保罗·克利（Paul Klee, 1879—1940），他教授的基础设计课程是对伊顿基础课程的补充；俄罗斯艺术家瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "wassily",
+      "field": "organizational_scope",
+      "span": "S1 §格罗皮乌斯时代 ¶5",
+      "quote": "早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅，在他最初的设计中，这把椅子有着镀镍钢管制成的框架和织物质地的椅面与靠背，然而后来，这些织物被更换为皮革（图21.17）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "wassily",
+      "field": "functions",
+      "span": "S1 §格罗皮乌斯时代 ¶6",
+      "quote": "由于这款椅子是他为同事——画家瓦西里·康定斯基设计的，故而取名为“瓦西里椅”（Wassily）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "wassily",
+      "field": "organizational_scope",
+      "span": "S1 §迈耶时期 ¶2",
+      "quote": "不过，较之于因拥有众多像布劳耶这样能够设计出瓦西里椅和西斯卡悬臂钢管椅的行业偶像而声名大振 的时期来说，迈耶时期的家具工作室就显得有些默默无闻了，此时的一些重要作品有古斯塔夫·哈森福鲁格（Gustav Hassenpfug, 1907—1997）运用了约瑟夫·亚伯斯设计的模块单元制成的木制折叠桌椅，以及欣·布雷登迪克（Hin Bredendieck, 1904—1995）运用钢管和胶合板设计的折叠椅。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "marianne-brandt",
+      "field": "birth_death",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶10",
+      "quote": "很快，工作室内唯一的女性，玛瑞安·布兰德（Marianne Brandt, 1893—1983）与其他学生一起，运用莫霍利结构主义绘画与雕塑中的圆环、半球以及相关几何形体来设计茶壶、水罐和果盘。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "marianne-brandt",
+      "field": "occupation",
+      "span": "S1 §格罗皮乌斯时代 ¶7",
+      "quote": "在木材商阿道夫·萨默菲尔德的资助下，包豪斯成立了一家公司用以将自己的工业设计推广到市场上，在格罗皮乌斯担任校长时期，包豪斯最为成功的产品应当是由玛丽安·布兰德 （Marianne Brandt）和其他同学在金属工作室设计的灯具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "universal",
+      "field": "functions",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+      "quote": "战前，格罗皮乌斯曾短暂地任职于彼得·贝伦斯（Peter Behrens）工作室，在这里，他为通用电气公司（AEG）进行设计指导，并为柯尼斯堡（Konigsberg）铁路工厂设计过机车车身与卧铺车厢的内饰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "universal",
+      "field": "products_services",
+      "span": "S1 §· 合理化设计和更新生产力 ¶2",
+      "quote": "例如，作为德国最大的电器产品生产商，德国通用电气公司并未能超越其战前由设计指导彼得·贝伦斯所创造的成绩。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "universal",
+      "field": "organizational_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶2",
+      "quote": "在20世纪20年代，通用公司生产了大量诸如吊灯、吹风机、真空吸尘器以及收音机之类的各式产品，但它们均未能达到战前同类产品的审美水准。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "universal",
+      "field": "organizational_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶2",
+      "quote": "这一设计缺陷也存在于西门子公司（Siemens & Halske），这家公司以电话商业起家，后来，它将业务扩展到了面对普通消费市场的小家电生产，成为通用电气公司的竞争对手。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "universal",
+      "field": "organizational_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶3",
+      "quote": "至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司，弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的科学生产观研究中对此表现出了极为明显的兴趣。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lucia",
+      "field": "functions",
+      "span": "S1 §格罗皮乌斯时代 ¶14",
+      "quote": "其中许多照片都由莫霍利的第一任妻子路西娅（Lucia）拍摄，在莫霍利的任教期内，她始终是一位积极的包豪斯事件记录者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lucia",
+      "field": "organizational_scope",
+      "span": "S1 §·商业艺术 ¶6",
+      "quote": "在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但伯恩哈特继续与罗森保持合作并共同加入一些委员会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stalin-s-first-five-year-plan",
+      "field": "occupation",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+      "quote": "在豪斯曼为一本新期刊所作的计划书中，为了展现出达达派推崇的表现主义具有粗粝的艺术特征，他用散乱排列的锯齿状文字设计了俱乐部的标志（图21.01）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stalin-s-first-five-year-plan",
+      "field": "contribution_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶1",
+      "quote": "1924年，德国经济再一次得到了发展，在道威斯计划的实施过程中，它获得了来自美国的一笔巨额贷款。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stalin-s-first-five-year-plan",
+      "field": "contribution_scope",
+      "span": "S1 §· 合理化设计和更新生产力 ¶1",
+      "quote": "在这一年，德意志制造联盟组织了一场名为“无装饰的形式”（Form ohne Ornament）展，所有的展品无论是机器生产还是手工制作，都没有任何装饰、纵使并非所有的物品都由机械制造，但因在生产中强调简约的形式，故而，这次展览已经明确地显示出制造联盟正在逐渐摆脱战后的即时表现主义理想，转而支持被称作“新写实主义”（Neue Sachlichkeit）的理性审美观念，从1924年道威斯计划实施到1929年美国股市崩盘的几年间，这已成为进步艺术、设计与建筑的标志性理念。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stalin-s-first-five-year-plan",
+      "field": "contribution_scope",
+      "span": "S1 §格罗皮乌斯时代 ¶14",
+      "quote": "第一套丛书完成于1925年至1929年间，在最初的计划中，本丛书共有50本，不过最后只有14本得以出版，其中包括保罗·克利的《写生教学》（Pedagogical Sketchbook）、瓦西里·康定斯基的《点线面》（Point and Line to Plane）、卡西米尔·马列维奇（Kazimir Malevich）的《抽象世界》（The Non-Objective World）以及莫霍利·纳吉的《绘画摄影》（Painting Photography Film）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stalin-s-first-five-year-plan",
+      "field": "contribution_scope",
+      "span": "S1 §迈耶时期 ¶4",
+      "quote": "1930年，这种政治态度使得德绍市政委员会最终决定命他辞去校长一职，他将一部分学生带去了苏联，这支被称作“包豪斯旅”（Bauhaus Brigade）的团队也以饱满的热情参加了“斯大林第一个五年计划”（Stalin's First Five-Year Plan）中一个充满野心的建筑项目。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "burg-giebichenstein-in-halle",
+      "field": "birth_death",
+      "span": "S1 §米斯时代 ¶1",
+      "quote": "建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具、金属和壁画工作室被整合为独立的室内设计学院，自1932年起，室内建筑师丽丽·莱许（Lilly Reich, 1885—1947）掌管着这个部门，同时她还是纺织工作室的主管。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "burg-giebichenstein-in-halle",
+      "field": "contribution_scope",
+      "span": "S1 §其他设计院校 ¶2",
+      "quote": "与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersch, 1879—1928）在创办这所学校时就试图通过大型的艺术项目和能够生产工业原型的工作室来实现制造联盟的理念。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "burg-giebichenstein-in-halle",
+      "field": "occupation",
+      "span": "S1 §其他设计院校 ¶2",
+      "quote": "当包豪斯迁至德绍后，魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教，1928年，他成为该校的校长，自1925年至1930年，马克思在哈雷艺校与威廉·华根菲尔德一起为耶钠玻璃制品公司（Jena Glass Company）设计了那款著名的辛特拉咖啡渗滤壶（Sintrax coffee percolator）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-frankfurt",
+      "field": "occupation",
+      "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶6",
+      "quote": "同年，由联盟之家主办的新法兰克福博览会旨在仿效战前的同类博览会，关注并推动优质产品的设计与生产。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-frankfurt",
+      "field": "contribution_scope",
+      "span": "S1 §· 建筑与新室内 ¶4",
+      "quote": "梅组建了一个名为“新法兰克福”（The New Frankfurt）的多学科设计团队，其中包括建筑师、规划师、家具设计师和图形设计师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-frankfurt",
+      "field": "contribution_scope",
+      "span": "S1 §· 建筑与新室内 ¶10",
+      "quote": "“新法兰克福”是一项由广告、图像和公共",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-frankfurt",
+      "field": "contribution_scope",
+      "span": "S1 §· 建筑与新室内 ¶11",
+      "quote": "从为城市重新设计外衣到以“新法兰克福风格”为文化杂志设计，都显示出现代设计已被推向了城市的各个角落，从汽车设计和建筑到版式、电影和展示设计一个不少。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-frankfurt",
+      "field": "contribution_scope",
+      "span": "S1 §· 建筑与新室内 ¶11",
+      "quote": "在1925年到1930年间，恩斯特·梅（Ernst May）带领了一个设计队伍前往苏联，在乌拉尔山脉（Ural Mountains）的马格尼托格尔斯克（Magnitogorsk）参加了一项有关新工业城市的建筑项目，“新法兰克福”在社会规划中是一项特殊的试验，它邀请了众多建筑师和设计师运用先进的现代设计来构想一个渐进型社会的结局。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hausrat",
+      "field": "founded",
+      "span": "S1 §· 建筑与新室内 ¶5",
+      "quote": "奥地利设计师弗兰兹·舒斯特（Franz Schuster, 1892—1972）曾在法兰克福工艺美术学校参加过建筑艺术班的短期学习，他与克莱默一起创造了廉价的标准化座椅、桌子、壁橱和其他家具产品，这些以直线为主要形态的设计由市政府设立的非营利性生产商豪斯特（Hausrat）批量生产，这些产品都以合理的价格卖给了那些新租户，豪斯特的另一个功能是为失业的木工和家具制造者提供工作。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "hausrat",
+      "field": "products_services",
+      "span": "S1 §· 建筑与新室内 ¶13",
+      "quote": "除了在法兰克福的费迪南·克莱默和弗兰兹·舒斯特以外，还有其他致力于创造廉价家具的设计师，如斯图加特工艺美术学校的阿道夫·施内克（Adolf Schneck, 1883—1971），以及为德国南部的“巴伐利亚家居生活”（Bayerische Hausrathilfe）设计的一条批量化的家具生产流水线。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-fa6d4815",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 建筑与新室内 ¶6",
+      "quote": "人们还可以在《法兰克福记录者》(Frankfurt",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-fa6d4815",
+      "field": "contents",
+      "span": "S1 §· 建筑与新室内 ¶7",
+      "quote": "Register）中找到这些家具，这本由市政府定期出版的目录载录着电灯、灯具配件以及桌椅、床和其他相关产品，本地居民们被鼓励使用《法兰克福记录者》上展示的这些由市政府销售的现代家具来装饰他们的公寓。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "le-corbusier",
+      "field": "birth_death",
+      "span": "S1 §· 建筑与新室内 ¶12",
+      "quote": "它被设置于米斯设计的一座公寓大楼内，这座建筑内包含有独立住宅和一些联排式住宅，它们的设计师均为欧洲建筑界的领军人物，如沃尔特·格罗皮乌斯、彼得·贝伦斯、勒·柯布西耶（Le Corbusier）、汉斯·夏隆（Hans Scharoun, 1893—1972）以及维克托·布儒瓦（Victor Bourgeois, 1897—1972）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "le-corbusier",
+      "field": "contribution_scope",
+      "span": "S1 §· 建筑与新室内 ¶20",
+      "quote": "公司还采用了其他建筑师设计的钢管椅，如瑞士的勒·柯布西耶、法国的安德烈·吕尔萨（Andre Lurçat, 1894—1970）",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mart-stam",
+      "field": "birth_death",
+      "span": "S1 §· 建筑与新室内 ¶12",
+      "quote": "不同于“新法兰克福”，尽管有一些展品，尤其是荷兰建筑师马特·斯坦（Mart Stam, 1899—1986）和J. J. P. 乌德琴（J. J. P. Oud, 1890—1963）为低收入群体设计的联排住宅的存在，但这个展览并无任何社会议程。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "mart-stam",
+      "field": "occupation",
+      "span": "S1 §· 建筑与新室内 ¶13",
+      "quote": "展览中为不同住宅设计的陈设品呈现出魏玛家具设计中两种最为强势的发展方向，这表现在为工薪阶层设计的廉价标准化木条地板和高端 的钢管家具，马塞尔·布劳耶在包豪斯完成的这个先锋设计曾被马特·斯坦（Mart Stam）、米斯·凡·德·罗以及其他的建筑师和设计师进行了多次改良。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mart-stam",
+      "field": "contribution_scope",
+      "span": "S1 §· 建筑与新室内 ¶17",
+      "quote": "虽然马塞尔·布劳耶可以创造出第一把钢管椅，但荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者，以钢管制成的整体框架是其实现的基础。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gebrauchsgraphik",
+      "field": "founded",
+      "span": "S1 §·商业艺术 ¶1",
+      "quote": "魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchsgraphiker）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "gebrauchsgraphik",
+      "field": "products_services",
+      "span": "S1 §·商业艺术 ¶1",
+      "quote": "“国际广告艺术”（Gebrauchsgraphik）的名称得到了比“广告艺术”（Reklamekunst）和“公共艺术”（Werbekunst）更为广泛地应用，因为其能够适用于更广阔的范 围，同时，它还成为一本1926年出版的重要商业艺术杂志的名称，其中刊登着德国及其他国家设计团体的商业艺术活动新闻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gebrauchsgraphik",
+      "field": "organizational_scope",
+      "span": "S1 §·商业艺术 ¶11",
+      "quote": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的出版中获得了国际身份，这本自1924年出现的杂志出版了德国设计师及其海外同行为文章所附的插画，编辑H.K.弗伦策尔（H.K.Frenzel）是活跃的德国商业艺术家，他邀请德国的设计师们为杂志设计具有个人风格的封面，这样就为他们提供了更为充分的曝光机会，他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "reklamekunst",
+      "field": "functions",
+      "span": "S1 §其他设计院校 ¶5",
+      "quote": "1923年，约翰内斯·伊顿离开了包豪斯，1926年，他在柏林开办了自己的学校，这里为有志于艺术、建筑、摄影、广告艺术、时尚设计以及其他设计类型的学生提供基础艺术教育，教师团队包括在包豪斯就曾协助过伊顿讲授基础课程的乔格·穆赫，在这里，他依然是纺织工作室的主管。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "reklamekunst",
+      "field": "organizational_scope",
+      "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶1",
+      "quote": "在20世纪20年代中，德国的广告、版式、商业美术、大众传播媒体和政治宣传如同本国复杂的经济和政治局面一般丰富而多样，在第一次世界大战之前，德国的海报设计和广告艺术如同版式和印刷设计一样正在谋求高层次的发展。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "reklamekunst",
+      "field": "founded",
+      "span": "S1 §·商业艺术 ¶1",
+      "quote": "魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchsgraphiker）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "reklamekunst",
+      "field": "products_services",
+      "span": "S1 §·商业艺术 ¶1",
+      "quote": "“国际广告艺术”（Gebrauchsgraphik）的名称得到了比“广告艺术”（Reklamekunst）和“公共艺术”（Werbekunst）更为广泛地应用，因为其能够适用于更广阔的范 围，同时，它还成为一本1926年出版的重要商业艺术杂志的名称，其中刊登着德国及其他国家设计团体的商业艺术活动新闻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "reklamekunst",
+      "field": "organizational_scope",
+      "span": "S1 §·商业艺术 ¶11",
+      "quote": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的出版中获得了国际身份，这本自1924年出现的杂志出版了德国设计师及其海外同行为文章所附的插画，编辑H.K.弗伦策尔（H.K.Frenzel）是活跃的德国商业艺术家，他邀请德国的设计师们为杂志设计具有个人风格的封面，这样就为他们提供了更为充分的曝光机会，他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lucian-bernhard",
+      "field": "birth_death",
+      "span": "S1 §·商业艺术 ¶6",
+      "quote": "在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但伯恩哈特继续与罗森保持合作并共同加入一些委员会。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "lucian-bernhard",
+      "field": "occupation",
+      "span": "S1 §字体设计 ¶5",
+      "quote": "在德国，鲍尔铸字厂发生了一件更为蓄意的种族歧视事件，他们给鲁西安·伯恩哈特设计的字体取名“黑人”（Negro）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fraktur-2",
+      "field": "functions",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+      "quote": "来到柏林之后，他采用了理性的构图形式，并以罗马字体代替了传统的德国哥特体，也常常使用哥特风格来嘲讽现实。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fraktur-2",
+      "field": "organizational_scope",
+      "span": "S1 §·商业艺术 ¶8",
+      "quote": "他手工印刷过50余册书本，所有的字体都是他自己创造的，这也重新解释了传统的德国哥特体（Fraktur）、哥特黑体（Schwabacher）、西文粗体字（Antiqua）、花体（Rustica）以及它们的斜体形式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "h-k-frenzel-2",
+      "field": "diffusion",
+      "span": "S1 §·商业艺术 ¶11",
+      "quote": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的出版中获得了国际身份，这本自1924年出现的杂志出版了德国设计师及其海外同行为文章所附的插画，编辑H.K.弗伦策尔（H.K.Frenzel）是活跃的德国商业艺术家，他邀请德国的设计师们为杂志设计具有个人风格的封面，这样就为他们提供了更为充分的曝光机会，他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "h-k-frenzel-2",
+      "field": "period",
+      "span": "S1 §·商业艺术 ¶11",
+      "quote": "弗伦策尔也是美国广告设计的拥护者并经常发表文章来分析美国人的商品售卖及服务方法，1926年，他注意到了美国人的一项特殊理念，即“广告是美国人的文学作品”。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "kabel-2",
+      "field": "functions",
+      "span": "S1 §字体设计 ¶4",
+      "quote": "其他铸字厂很快也认识到拥有自己的现代字体有多么重要，金世博铸字厂委托厂内造型设计师鲁道夫·柯赫（Rudolf Koch, 1876—1934）设计“卡贝尔”（Kabel）字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kabel-2",
+      "field": "organizational_scope",
+      "span": "S1 §字体设计 ¶4",
+      "quote": "柯赫在字体设计中使用了强烈的传统书法及与此相关的特有风格，特别是加宽特殊的字母，并以不成比例的尺寸来联结分列于上下部位的文字，这令“卡贝尔”字体在标准化之外更具装饰性。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kabel-2",
+      "field": "organizational_scope",
+      "span": "S1 §字体设计 ¶4",
+      "quote": "这种富有装饰性的外观也在金世博发布柯赫的“齐柏林”（Zeppelin）字体时得到了强化，这种字体与1929年的“卡贝尔”以及1931年斜纹版本的“普利斯玛”（Prisma）有着极为密切的联系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kabel-2",
+      "field": "organizational_scope",
+      "span": "S1 §字体设计 ¶5",
+      "quote": "1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗糙外形的字体就会令人回想起中世纪版画上的无规律线条。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "deutsch",
+      "field": "membership_rule",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶13",
+      "quote": "在她的那件恢宏的蒙太奇作品《用达达牌厨刀割 掉德国最后的魏玛冗余文化时代》（Schnitt mit dem Küchenmesser Dada durch die Letzte Weimarer Bierbauchkuluturepoche Deutschlands）中包含了各种政治图像，其中有威廉二世国王的政权、军队统领，以及新魏玛共和国的共产主义者、舞蹈家、运动员乃至一些达达主义的追随者，如劳尔·霍斯曼和约翰内斯·巴德。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "deutsch",
+      "field": "period_active",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶16",
+      "quote": "构成主义先锋中并无德国人，例如，《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesburg, 1883—1931）是荷兰人，埃尔·李西茨基（El Lissitzky）是俄罗斯人，拉兹洛·莫霍利·纳吉（László Moholy-Nagy）则是匈牙利人，这些艺术家被德国尤其是柏林的全球化氛围所吸引，1922年至1923年是德国构成派的活跃时间，它既非苏俄构成派的分部，也不像它们那样具有政治身份。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "deutsch",
+      "field": "composition_scale",
+      "span": "S1 §·商业艺术 ¶1",
+      "quote": "魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchsgraphiker）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "deutsch",
+      "field": "composition_scale",
+      "span": "S1 §字体设计 ¶6",
+      "quote": "例如，1935 年特普朗从“城市”字体中排列组合出的一款名为“德国人”（Deutsch）的黑体字，1937 年到 1945 年间名为“阴影”（Shadow）的立体埃及字体，以及 1955 年创造的一款有着超高 X 坐标的紧缩衬线型字体——“符号”（Signum）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "deutsch",
+      "field": "composition_scale",
+      "span": "S1 §左翼平面设计 ¶5",
+      "quote": "布朗诺·德雷斯勒（Bruno Dressler）不仅是德国图书印刷协会（Bildungsverband der Deutschen Buchdrucker）的成员，还与社会民主党有着紧密的联系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "master-school-for-german-book-printers",
+      "field": "functions",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶1",
+      "quote": "此时的包豪斯沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员，虽然包豪斯与德国的其他工艺美术院校一样继续使用着工作室授课模式，但格罗皮乌斯在每一个工作室中都配备了一位艺术家或“形式导师”，他们就如同手工艺人或“工作室导师”一般，这样，艺术家这个全新的角色就被引入到了设计的过程中来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "master-school-for-german-book-printers",
+      "field": "historical_role",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶3",
+      "quote": "1922年，由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽，并沿用至最终闭校（图21.08）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "master-school-for-german-book-printers",
+      "field": "organizational_scope",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶7",
+      "quote": "包豪斯的工作室显然与其他工艺美术学校中的有所不同，其中最为主要的差别就在于形式导师的主要任务是介绍新思想。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "master-school-for-german-book-printers",
+      "field": "products_services",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶7",
+      "quote": "在其他学校中，学生们学习如何去制造家具、陶器、墙毯、彩色玻璃以及金属器物，而形式导师与工作室导师截然不同的背景则创造出一种紧张的氛围，可是，即便存在着这样的差异，这里却依然创造出了一些成功的结果，比如那些在表现主义雕塑家格哈德·马克斯（Gerhard Marcks, 1889—1981）麾下工作的学生们完成的陶器作品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "master-school-for-german-book-printers",
+      "field": "organizational_scope",
+      "span": "S1 §· 魏玛时期的包豪斯 ¶8",
+      "quote": "在1923年接管学校的剧场工作室之前，施莱默短暂地供职于壁画及雕塑工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-16acff2d",
+      "field": "publication_year",
+      "span": "S1 §· 画报出版社 ¶1",
+      "quote": "创立于1892年的《柏林画报》（Berliner Illustrierte Zeitung）是第一本画报杂志，其主要的竞争对手慕尼黑画报社（Münchner Illustrierte Presse），成立于1923年，很快，其他的模仿者相继出现：《科隆画报》（Die Kölnische Illustrierte）、《汉堡画报》（Die",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch21-ku-16acff2d",
+      "field": "contents",
+      "span": "S1 §· 画报出版社 ¶5",
+      "quote": "科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-16acff2d",
+      "field": "contents",
+      "span": "S1 §左翼平面设计 ¶7",
+      "quote": "明岑贝格的出版冒险发生在新德国出版社（Neue Deutsche Verlag），这个项目从一个左翼图书俱乐部画报周刊《工人画报》（Arbeiter Illustrierte Zeitung）起，自1924年开始出版以来，它已拥有了广泛的工人读者群体，正如《柏林画报》和《慕尼黑画报》在中产阶级中有着数量不菲的受众群体一样。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-f00f0914",
+      "field": "period",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶16",
+      "quote": "构成主义先锋中并无德国人，例如，《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesburg, 1883—1931）是荷兰人，埃尔·李西茨基（El Lissitzky）是俄罗斯人，拉兹洛·莫霍利·纳吉（László Moholy-Nagy）则是匈牙利人，这些艺术家被德国尤其是柏林的全球化氛围所吸引，1922年至1923年是德国构成派的活跃时间，它既非苏俄构成派的分部，也不像它们那样具有政治身份。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch21-ku-f00f0914",
+      "field": "defining_claims",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶17",
+      "quote": "德国构成派主要进行绘画及雕塑创作，但李西茨基和凡·杜斯伯格也会通过书籍封面及期刊设计来展现构成艺术的价值。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch21-ku-f00f0914",
+      "field": "defining_claims",
+      "span": "S1 §· 前卫艺术：达达主义与构成派 ¶20",
+      "quote": "凡·杜斯伯格既是风格派的创始人，也是 德国构成派的核心成员，他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年间出版了四期。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch21-ku-f00f0914",
+      "field": "defining_claims",
+      "span": "S1 §新版式 ¶7",
+      "quote": "安东·斯坦科夫斯基是他的一名学生，1929年移居瑞士后便成为瑞士风格的“构成派”平面设计创始人。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch21-ku-807728a6",
+      "field": "founded",
+      "span": "S1 §·商业艺术 ¶1",
+      "quote": "魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchsgraphiker）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch21-ku-807728a6",
+      "field": "historical_role",
+      "span": "S1 §·商业艺术 ¶4",
+      "quote": "正如许多商业艺术家那样，霍尔韦恩也是一位多才多艺的字体设计师，从精细的法国曲线到粗笨的块状形体在他的手下都可成为展现字体多变样貌的设计元素。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch21-ku-807728a6",
+      "field": "functions",
+      "span": "S1 §字体设计 ¶1",
+      "quote": "字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）是德国早期的无衬线字体样式，它于19世纪晚期被停止使用，随后就出现了德国最早的现代几何形式无衬线字体“几何体”（Erbar），这种字体是雅各布·艾尔巴尔（Jacob Erbar, 1878—1935）在1926年设计的，这位设计师曾追随爱德华·约翰斯顿（Edward Johnston）曾经的学生安娜·西蒙斯（Anna Simons）学习，1908年，在为伦敦地下铁设计之前，爱德华创造了他的第一款无衬线字体（Feder-Grotesk）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-807728a6",
+      "field": "organizational_scope",
+      "span": "S1 §字体设计 ¶1",
+      "quote": "虽然艾尔巴尔依然坚持保留字体书写中的微妙痕迹，但它却与现代字体设计中的关键元素保持着一致性。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch21-ku-807728a6",
+      "field": "organizational_scope",
+      "span": "S1 §字体设计 ¶4",
+      "quote": "这种有着强烈几何形式的字体与赫伯特·拜耳的“普遍”字体有一定的联系， 但是作为一位老练的字体设计师，伦纳在他的字母表中不仅确定了广告设计中实用的大号字形，还设计了小号的文本字样。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "aeg-2",
+        "field": "functions",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+        "claim": "他为通用电气公司进行设计指导",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aeg-2",
+        "field": "products_services",
+        "span": "S1 §· 合理化设计和更新生产力 ¶2",
+        "claim": "德国通用电气公司并未能超越其战前由设计指导彼得·贝伦斯所创造的成绩",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aeg-2",
+        "field": "organizational_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶2",
+        "claim": "成为通用电气公司的竞争对手",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aeg-2",
+        "field": "organizational_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶3",
+        "claim": "至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "adolf-meyer",
+        "field": "occupation",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+        "claim": "他还与阿道夫·迈耶一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "adolf-meyer",
+        "field": "birth_death",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶17",
+        "claim": "在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "publication_year",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶2",
+        "claim": "时任联盟主席的建筑师汉斯·波尔兹格在一次主题演讲中明确指出了工业生产与手工艺术之间的区别",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "contents",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶2",
+        "claim": "且其较之于艺术和建筑呈现出明显劣势的言论极为愤慨",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶3",
+        "claim": "如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "contents",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+        "claim": "他还与阿道夫·迈耶一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "contents",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+        "claim": "由于格罗皮乌斯从未解释过他最终为何从一位深谙工业设计规律的艺术家和建筑师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "frederick-winslow-taylor-2",
+        "field": "occupation",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶6",
+        "claim": "都试图在弗雷德里克·温斯洛·泰勒的科学生产观中找到关于德国工业生产的理论支撑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "frederick-winslow-taylor-2",
+        "field": "contribution_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶3",
+        "claim": "弗雷德里克·温斯洛·泰勒在他的科学生产观研究中对此表现出了极为明显的兴趣",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "occupation",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+        "claim": "赫尔穆特将自己的德国姓名改为具有英国特色的约翰·哈特菲尔德",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶6",
+        "claim": "它们分别是：1919年由豪斯曼设计的《达达》及其设计参考对象——约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶2",
+        "claim": "如约翰·哈特菲尔德这样的左翼设计师也十分赞同像“新版式”那样在主流的图像杂志上推广视觉战略",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "span": "S1 §· 画报出版社 ¶2",
+        "claim": "其他各类关注角度不同的专业出版物包括由约翰·哈特菲尔德任艺术总监的短命的体育杂志《竞技》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "span": "S1 §左翼平面设计 ¶1",
+        "claim": "它们均由约翰·哈特菲尔德设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ludwig-hohlwein",
+        "field": "occupation",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+        "claim": "出于年轻时对路德维希·霍尔韦恩海报艺术的仰慕",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ludwig-hohlwein",
+        "field": "contribution_scope",
+        "span": "S1 §·商业艺术 ¶3",
+        "claim": "路德维希·霍尔韦恩是海报设计的领头人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ludwig-hohlwein",
+        "field": "contribution_scope",
+        "span": "S1 §·商业艺术 ¶11",
+        "claim": "他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "neue-jugend",
+        "field": "publication_year",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+        "claim": "这家出版社公开出版的第一份政治性报纸名为《新青年》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "neue-jugend",
+        "field": "contents",
+        "span": "S1 §左翼平面设计 ¶1",
+        "claim": "较早对政府发表批判意见的出版物是《新青年》与《人人足球》两份报纸",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "der-dada",
+        "field": "publication_year",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶1",
+        "claim": "但他们却并未如柏林的达达主义者那样在1917年至",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "der-dada",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶2",
+        "claim": "达达主义者常常不定期地在伏尔泰酒馆中组织分裂抗议活动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "der-dada",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+        "claim": "当理查德·胡尔森贝克从苏黎世回到柏林后便带回了“达达”这个名字",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "der-dada",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+        "claim": "他们以“达达俱乐部”为名在不同的画廊和剧场中开展一系列的表演与阅读活动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "der-dada",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+        "claim": "为了展现出达达派推崇的表现主义具有粗粝的艺术特征",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dadaco",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+        "claim": "为了展现出达达派推崇的表现主义具有粗粝的艺术特征",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dadaco",
+        "field": "publication_year",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶6",
+        "claim": "以及一本未公开出版的达达派文选",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dadaco",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶7",
+        "claim": "哈特菲尔德、豪斯曼和霍克是柏林达达派内善于使用蒙太奇技术的中坚力量",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dadaco",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶14",
+        "claim": "柏林达达派走到了顶点",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dadaco",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶21",
+        "claim": "并在随同杜斯伯格和其妻子内利游历荷兰时参加了一系列的达达派集会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶7",
+        "claim": "如《日报》及以《柏林画报》为代表的周刊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "publication_year",
+        "span": "S1 §· 画报出版社 ¶1",
+        "claim": "创立于1892年的《柏林画报》是第一本画报杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "contents",
+        "span": "S1 §· 画报出版社 ¶2",
+        "claim": "《柏林画报》或称BIZ在1928年便已销售160万册",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "contents",
+        "span": "S1 §· 画报出版社 ¶3",
+        "claim": "生卒不详）曾担任《柏林画报》的编辑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "contents",
+        "span": "S1 §左翼平面设计 ¶7",
+        "claim": "正如《柏林画报》和《慕尼黑画报》在中产阶级中有着数量不菲的受众群体一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "publication_year",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶8",
+        "claim": "在由马利克出版社公开发行于1919年的政治主题报纸《人人足球》上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶8",
+        "claim": "《人人足球》封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶10",
+        "claim": "他置身于一个巨大的美式足球中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "contents",
+        "span": "S1 §左翼平面设计 ¶1",
+        "claim": "较早对政府发表批判意见的出版物是《新青年》与《人人足球》两份报纸",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tatlin-at-home",
+        "field": "publication_year",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶12",
+        "claim": "他创作的《塔特林在家中》描绘了一个有着机械大脑的男子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tatlin-at-home",
+        "field": "contents",
+        "span": "S1 §新版式 ¶9",
+        "claim": "它都在这些国家中得到了持续的发展",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "first-international-dada-fair",
+        "field": "occupation",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶14",
+        "claim": "一场名为“第一国际达达展”的展览成为他们运动的高潮",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "first-international-dada-fair",
+        "field": "contribution_scope",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶15",
+        "claim": "在“第一国际达达展”之后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "el-lissitzky-2",
+        "field": "birth_death",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶16",
+        "claim": "埃尔·李西茨基是俄罗斯人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "el-lissitzky-2",
+        "field": "occupation",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶22",
+        "claim": "他刊出了埃尔·李西茨基名为《版式形貌》的短篇宣言",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "veshch",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶17",
+        "claim": "李西茨基还与俄罗斯作家伊利亚·爱伦堡合作编辑了两期文化杂志《物象》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "veshch",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶17",
+        "claim": "”李西茨基为《物象》所做的封面与版式设计也正是他们有关于组织意识的完美范例",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "veshch",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶18",
+        "claim": "在这两期《物象》封面上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶1",
+        "claim": "但其作用却在于强化了德国工业的机械化进程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "publication_year",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶2",
+        "claim": "主张优质设计的机械制造生产商罗伯特·博世对于波尔兹格认为机械生产不具有艺术性",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶8",
+        "claim": "他更乐意于称呼自己为“技术员”或“机械师”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶12",
+        "claim": "他创作的《塔特林在家中》描绘了一个有着机械大脑的男子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "contents",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶20",
+        "claim": "他同时还在《机械》杂志中表明了自己达达主义者的身份",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "merz",
+        "field": "defining_claims",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶21",
+        "claim": "施维特斯开始了一项名为“墨茨”的单人运动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "merz",
+        "field": "period",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶22",
+        "claim": "在完成“墨茨”运动后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "merz",
+        "field": "defining_claims",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶23",
+        "claim": "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "merz",
+        "field": "defining_claims",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶23",
+        "claim": "墨茨的目标就是在广告设计界引入全新的思想（图21.05）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oskar-schlemmer",
+        "field": "occupation",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶3",
+        "claim": "由奥斯卡·施莱默创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oskar-schlemmer",
+        "field": "birth_death",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶8",
+        "claim": "俄罗斯艺术家瓦西里·康定斯基",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "oskar-schlemmer",
+        "field": "contribution_scope",
+        "span": "S1 §格罗皮乌斯时代 ¶2",
+        "claim": "奥斯卡·施莱默继续接受来自戏剧工作室的支持",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "occupation",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶15",
+        "claim": "这些家具被放置于萨默菲尔德别墅、儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "contribution_scope",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶16",
+        "claim": "这一观点事实上更为突出地表现在了廉价型大批量产品设计范本“霍恩街住宅”中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "birth_death",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶18",
+        "claim": "她为“霍恩街住宅”儿童房所做的设计并非简单地将成人家具缩小",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "contribution_scope",
+        "span": "S1 §格罗皮乌斯时代 ¶3",
+        "claim": "通过萨默菲尔德别墅和霍恩街住宅的设计经验",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jan-tschichold-2",
+        "field": "occupation",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶20",
+        "claim": "这很快在年轻的版式设计师扬·奇肖尔德那里得到了回应",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jan-tschichold-2",
+        "field": "contribution_scope",
+        "span": "S1 §字体设计 ¶3",
+        "claim": "版式设计师扬·奇肖尔德前来任教",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶20",
+        "claim": "他还在图册中发表了一篇名为《新版式》的随笔",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "publication_year",
+        "span": "S1 §格罗皮乌斯时代 ¶10",
+        "claim": "他在空白处使用的无衬线字体源自莫霍利·纳吉在1923年的包豪斯目录中做过阐述的新版式的原则",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "contents",
+        "span": "S1 §格罗皮乌斯时代 ¶14",
+        "claim": "莫霍利运用“新版式”为其中绝大多数著作进行了设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "contents",
+        "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶1",
+        "claim": "当结构主义者受到“新版式”在某一方面的刺激",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "core_arguments",
+        "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶2",
+        "claim": "扬·奇肖尔德的新版式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kpm",
+        "field": "products_services",
+        "span": "S1 §国产货 ¶3",
+        "claim": "玛格丽特·弗里德兰德·维尔登海恩和特鲁多·佩特里为柏林皇家瓷厂提供的设计使其成为现代陶瓷生产中的引领者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kpm",
+        "field": "functions",
+        "span": "S1 §国产货 ¶5",
+        "claim": "佩特里在1930年至1932年间设计的乌尔比诺釉瓷餐具应当是柏林皇家瓷厂最具代表性的新式陶瓷产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kpm",
+        "field": "organizational_scope",
+        "span": "S1 §其他设计院校 ¶4",
+        "claim": "玛格丽特·弗里德兰德-维尔登海恩圆满地完成了前文所提到过的柏林皇家瓷厂在哈雷的订单",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "halle-2",
+        "field": "functions",
+        "span": "S1 §国产货 ¶3",
+        "claim": "弗里德兰德·维尔登海恩设计了她的哈雷系列产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "halle-2",
+        "field": "organizational_scope",
+        "span": "S1 §国产货 ¶4",
+        "claim": "图2113: 玛格丽特·弗里德兰德·维尔登海恩及特鲁多·佩特里，哈雷茶具，1930年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "halle-2",
+        "field": "organizational_scope",
+        "span": "S1 §国产货 ¶5",
+        "claim": "直到马克斯离开包豪斯前往哈雷工艺美术学校任教",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "halle-2",
+        "field": "founded",
+        "span": "S1 §其他设计院校 ¶2",
+        "claim": "与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "halle-2",
+        "field": "historical_role",
+        "span": "S1 §其他设计院校 ¶2",
+        "claim": "魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "opel-2",
+        "field": "products_services",
+        "span": "S1 §国产货 ¶6",
+        "claim": "欧宝可能是其中第一个正式引入设计的汽车公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "opel-2",
+        "field": "organizational_scope",
+        "span": "S1 §国产货 ¶7",
+        "claim": "他设计的欧宝13/30最终成为可比肩于“欧宝蛋”的流线型汽车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "opel-2",
+        "field": "functions",
+        "span": "S1 §国产货 ¶7",
+        "claim": "奔驰公司虽然未能成功地将仑普勒设计的汽车推广到轿车消费市场中，但他们于 图 21.14：树蛙，欧宝，1924 年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "opel-2",
+        "field": "organizational_scope",
+        "span": "S1 §国产货 ¶9",
+        "claim": "欧宝在 1909 年设计的 “医生汽车”标志着其在廉价汽车领域中所做的第一步探索",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "opel-2",
+        "field": "organizational_scope",
+        "span": "S1 §国产货 ¶10",
+        "claim": "欧宝继续为大众市场生产汽车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tree-frog",
+        "field": "occupation",
+        "span": "S1 §国产货 ¶7",
+        "claim": "但他们于 图 21.14：树蛙",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tree-frog",
+        "field": "contribution_scope",
+        "span": "S1 §国产货 ¶9",
+        "claim": "公司开始生产一款广为流行的绿色双人座汽车 “树蛙”（图 21.14）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tree-frog",
+        "field": "contribution_scope",
+        "span": "S1 §国产货 ¶10",
+        "claim": "“树蛙”是德国第一款如同福特那样使用流水线生产的汽车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mercedes",
+        "field": "products_services",
+        "span": "S1 §国产货 ¶11",
+        "claim": "梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mercedes",
+        "field": "functions",
+        "span": "S1 §国产货 ¶11",
+        "claim": "戴姆勒公司推出了一款更轻更小的“梅赛德 斯”型赛车",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mercedes",
+        "field": "organizational_scope",
+        "span": "S1 §国产货 ¶11",
+        "claim": "合并后的公司被称作“梅赛德斯-奔驰”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mercedes",
+        "field": "organizational_scope",
+        "span": "S1 §国产货 ¶11",
+        "claim": "梅赛德斯-奔驰公司专注于生产如斯图加特和曼海姆这样的昂贵产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "o-w-h-hadank-2",
+        "field": "occupation",
+        "span": "S1 §国产货 ¶12",
+        "claim": "公司曾委托知名商业艺术家 O. W. H. 哈丹克设计汽车样式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "o-w-h-hadank-2",
+        "field": "contribution_scope",
+        "span": "S1 §·商业艺术 ¶10",
+        "claim": "O.W.H. 哈丹克为人所熟知的是在商标和包装设计上的成就",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bmw",
+        "field": "products_services",
+        "span": "S1 §国产货 ¶11",
+        "claim": "梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bmw",
+        "field": "founded",
+        "span": "S1 §国产货 ¶13",
+        "claim": "“宝马”是巴伐利亚汽车制造厂的简称",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wassily",
+        "field": "historical_role",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶8",
+        "claim": "俄罗斯艺术家瓦西里·康定斯基",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wassily",
+        "field": "organizational_scope",
+        "span": "S1 §格罗皮乌斯时代 ¶5",
+        "claim": "早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wassily",
+        "field": "functions",
+        "span": "S1 §格罗皮乌斯时代 ¶6",
+        "claim": "故而取名为“瓦西里椅”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wassily",
+        "field": "organizational_scope",
+        "span": "S1 §迈耶时期 ¶2",
+        "claim": "较之于因拥有众多像布劳耶这样能够设计出瓦西里椅和西斯卡悬臂钢管椅的行业偶像而声名大振 的时期来说",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marianne-brandt",
+        "field": "birth_death",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶10",
+        "claim": "玛瑞安·布兰德与其他学生一起",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marianne-brandt",
+        "field": "occupation",
+        "span": "S1 §格罗皮乌斯时代 ¶7",
+        "claim": "包豪斯最为成功的产品应当是由玛丽安·布兰德 和其他同学在金属工作室设计的灯具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "universal",
+        "field": "functions",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶4",
+        "claim": "他为通用电气公司进行设计指导",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "universal",
+        "field": "products_services",
+        "span": "S1 §· 合理化设计和更新生产力 ¶2",
+        "claim": "德国通用电气公司并未能超越其战前由设计指导彼得·贝伦斯所创造的成绩",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "universal",
+        "field": "organizational_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶2",
+        "claim": "通用公司生产了大量诸如吊灯、吹风机、真空吸尘器以及收音机之类的各式产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "universal",
+        "field": "organizational_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶2",
+        "claim": "成为通用电气公司的竞争对手",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "universal",
+        "field": "organizational_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶3",
+        "claim": "至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucia",
+        "field": "functions",
+        "span": "S1 §格罗皮乌斯时代 ¶14",
+        "claim": "其中许多照片都由莫霍利的第一任妻子路西娅拍摄",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucia",
+        "field": "organizational_scope",
+        "span": "S1 §·商业艺术 ¶6",
+        "claim": "但伯恩哈特继续与罗森保持合作并共同加入一些委员会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "occupation",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶4",
+        "claim": "在豪斯曼为一本新期刊所作的计划书中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶1",
+        "claim": "在道威斯计划的实施过程中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "span": "S1 §· 合理化设计和更新生产力 ¶1",
+        "claim": "从1924年道威斯计划实施到1929年美国股市崩盘的几年间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "span": "S1 §格罗皮乌斯时代 ¶14",
+        "claim": "第一套丛书完成于1925年至1929年间，在最初的计划中，本丛书共有50本，不过最后只有14本得以出版，其中包括保罗·克利的《写生教学》、瓦西里·康定斯基的《点线面》、卡西米尔·马列维奇的《抽象世界》以及莫霍利·纳吉的《绘画摄影》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "span": "S1 §迈耶时期 ¶4",
+        "claim": "这支被称作“包豪斯旅”的团队也以饱满的热情参加了“斯大林第一个五年计划”中一个充满野心的建筑项目",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "burg-giebichenstein-in-halle",
+        "field": "birth_death",
+        "span": "S1 §米斯时代 ¶1",
+        "claim": "家具、金属和壁画工作室被整合为独立的室内设计学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "burg-giebichenstein-in-halle",
+        "field": "contribution_scope",
+        "span": "S1 §其他设计院校 ¶2",
+        "claim": "与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "burg-giebichenstein-in-halle",
+        "field": "occupation",
+        "span": "S1 §其他设计院校 ¶2",
+        "claim": "魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "occupation",
+        "span": "S1 §· 制造联盟，艺术委员会和十一月学社 ¶6",
+        "claim": "由联盟之家主办的新法兰克福博览会旨在仿效战前的同类博览会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "span": "S1 §· 建筑与新室内 ¶4",
+        "claim": "梅组建了一个名为“新法兰克福”的多学科设计团队",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "span": "S1 §· 建筑与新室内 ¶10",
+        "claim": "“新法兰克福”是一项由广告、图像和公共",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "span": "S1 §· 建筑与新室内 ¶11",
+        "claim": "从为城市重新设计外衣到以“新法兰克福风格”为文化杂志设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "span": "S1 §· 建筑与新室内 ¶11",
+        "claim": "“新法兰克福”在社会规划中是一项特殊的试验",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "hausrat",
+        "field": "founded",
+        "span": "S1 §· 建筑与新室内 ¶5",
+        "claim": "这些以直线为主要形态的设计由市政府设立的非营利性生产商豪斯特批量生产",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "hausrat",
+        "field": "products_services",
+        "span": "S1 §· 建筑与新室内 ¶13",
+        "claim": "如斯图加特工艺美术学校的阿道夫·施内克",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-fa6d4815",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 建筑与新室内 ¶6",
+        "claim": "人们还可以在《法兰克福记录者》(Frankfurt",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-fa6d4815",
+        "field": "contents",
+        "span": "S1 §· 建筑与新室内 ¶7",
+        "claim": "本地居民们被鼓励使用《法兰克福记录者》上展示的这些由市政府销售的现代家具来装饰他们的公寓",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "le-corbusier",
+        "field": "birth_death",
+        "span": "S1 §· 建筑与新室内 ¶12",
+        "claim": "如沃尔特·格罗皮乌斯、彼得·贝伦斯、勒·柯布西耶、汉斯·夏隆以及维克托·布儒瓦",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "le-corbusier",
+        "field": "contribution_scope",
+        "span": "S1 §· 建筑与新室内 ¶20",
+        "claim": "如瑞士的勒·柯布西耶、法国的安德烈·吕尔萨",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mart-stam",
+        "field": "birth_death",
+        "span": "S1 §· 建筑与新室内 ¶12",
+        "claim": "尤其是荷兰建筑师马特·斯坦和J. J. P. 乌德琴为低收入群体设计的联排住宅的存在",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mart-stam",
+        "field": "occupation",
+        "span": "S1 §· 建筑与新室内 ¶13",
+        "claim": "马塞尔·布劳耶在包豪斯完成的这个先锋设计曾被马特·斯坦、米斯·凡·德·罗以及其他的建筑师和设计师进行了多次改良",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mart-stam",
+        "field": "contribution_scope",
+        "span": "S1 §· 建筑与新室内 ¶17",
+        "claim": "但荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gebrauchsgraphik",
+        "field": "founded",
+        "span": "S1 §·商业艺术 ¶1",
+        "claim": "或参加过字体设计等其他商业设计领域内的课程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gebrauchsgraphik",
+        "field": "products_services",
+        "span": "S1 §·商业艺术 ¶1",
+        "claim": "“国际广告艺术”的名称得到了比“广告艺术”和“公共艺术”更为广泛地应用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gebrauchsgraphik",
+        "field": "organizational_scope",
+        "span": "S1 §·商业艺术 ¶11",
+        "claim": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "functions",
+        "span": "S1 §其他设计院校 ¶5",
+        "claim": "这里为有志于艺术、建筑、摄影、广告艺术、时尚设计以及其他设计类型的学生提供基础艺术教育",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "organizational_scope",
+        "span": "S1 §·资本主义广告、大众传播媒体和共产主义宣传 ¶1",
+        "claim": "德国的海报设计和广告艺术如同版式和印刷设计一样正在谋求高层次的发展",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "founded",
+        "span": "S1 §·商业艺术 ¶1",
+        "claim": "他们大多是成立于1919年的德国广告艺术协会会员",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "products_services",
+        "span": "S1 §·商业艺术 ¶1",
+        "claim": "“国际广告艺术”的名称得到了比“广告艺术”和“公共艺术”更为广泛地应用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "organizational_scope",
+        "span": "S1 §·商业艺术 ¶11",
+        "claim": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucian-bernhard",
+        "field": "birth_death",
+        "span": "S1 §·商业艺术 ¶6",
+        "claim": "弗里茨·罗森在1922年鲁西安·伯恩哈特前往纽约后接手了他的工作室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucian-bernhard",
+        "field": "occupation",
+        "span": "S1 §字体设计 ¶5",
+        "claim": "他们给鲁西安·伯恩哈特设计的字体取名“黑人”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fraktur-2",
+        "field": "functions",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶3",
+        "claim": "并以罗马字体代替了传统的德国哥特体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fraktur-2",
+        "field": "organizational_scope",
+        "span": "S1 §·商业艺术 ¶8",
+        "claim": "这也重新解释了传统的德国哥特体、哥特黑体、西文粗体字、花体以及它们的斜体形式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "h-k-frenzel-2",
+        "field": "diffusion",
+        "span": "S1 §·商业艺术 ¶11",
+        "claim": "编辑H.K.弗伦策尔是活跃的德国商业艺术家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "h-k-frenzel-2",
+        "field": "period",
+        "span": "S1 §·商业艺术 ¶11",
+        "claim": "弗伦策尔也是美国广告设计的拥护者并经常发表文章来分析美国人的商品售卖及服务方法",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kabel-2",
+        "field": "functions",
+        "span": "S1 §字体设计 ¶4",
+        "claim": "金世博铸字厂委托厂内造型设计师鲁道夫·柯赫设计“卡贝尔”字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kabel-2",
+        "field": "organizational_scope",
+        "span": "S1 §字体设计 ¶4",
+        "claim": "这令“卡贝尔”字体在标准化之外更具装饰性",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kabel-2",
+        "field": "organizational_scope",
+        "span": "S1 §字体设计 ¶4",
+        "claim": "这种字体与1929年的“卡贝尔”以及1931年斜纹版本的“普利斯玛”有着极为密切的联系",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kabel-2",
+        "field": "organizational_scope",
+        "span": "S1 §字体设计 ¶5",
+        "claim": "在设计“卡贝尔”数年之前",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "deutsch",
+        "field": "membership_rule",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶13",
+        "claim": "以及新魏玛共和国的共产主义者、舞蹈家、运动员乃至一些达达主义的追随者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "deutsch",
+        "field": "period_active",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶16",
+        "claim": "构成主义先锋中并无德国人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "deutsch",
+        "field": "composition_scale",
+        "span": "S1 §·商业艺术 ¶1",
+        "claim": "或参加过字体设计等其他商业设计领域内的课程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "deutsch",
+        "field": "composition_scale",
+        "span": "S1 §字体设计 ¶6",
+        "claim": "1935 年特普朗从“城市”字体中排列组合出的一款名为“德国人”的黑体字",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "deutsch",
+        "field": "composition_scale",
+        "span": "S1 §左翼平面设计 ¶5",
+        "claim": "还与社会民主党有着紧密的联系",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "functions",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶1",
+        "claim": "此时的包豪斯沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "historical_role",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶3",
+        "claim": "由奥斯卡·施莱默创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "organizational_scope",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶7",
+        "claim": "包豪斯的工作室显然与其他工艺美术学校中的有所不同",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "products_services",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶7",
+        "claim": "在其他学校中，学生们学习如何去制造家具、陶器、墙毯、彩色玻璃以及金属器物，而形式导师与工作室导师截然不同的背景则创造出一种紧张的氛围，可是，即便存在着这样的差异，这里却依然创造出了一些成功的结果，比如那些在表现主义雕塑家格哈德·马克斯麾下工作的学生们完成的陶器作品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "organizational_scope",
+        "span": "S1 §· 魏玛时期的包豪斯 ¶8",
+        "claim": "在1923年接管学校的剧场工作室之前",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-16acff2d",
+        "field": "publication_year",
+        "span": "S1 §· 画报出版社 ¶1",
+        "claim": "其主要的竞争对手慕尼黑画报社",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-16acff2d",
+        "field": "contents",
+        "span": "S1 §· 画报出版社 ¶5",
+        "claim": "科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-16acff2d",
+        "field": "contents",
+        "span": "S1 §左翼平面设计 ¶7",
+        "claim": "正如《柏林画报》和《慕尼黑画报》在中产阶级中有着数量不菲的受众群体一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "period",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶16",
+        "claim": "1922年至1923年是德国构成派的活跃时间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "defining_claims",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶17",
+        "claim": "德国构成派主要进行绘画及雕塑创作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "defining_claims",
+        "span": "S1 §· 前卫艺术：达达主义与构成派 ¶20",
+        "claim": "也是 德国构成派的核心成员",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "defining_claims",
+        "span": "S1 §新版式 ¶7",
+        "claim": "1929年移居瑞士后便成为瑞士风格的“构成派”平面设计创始人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "founded",
+        "span": "S1 §·商业艺术 ¶1",
+        "claim": "或参加过字体设计等其他商业设计领域内的课程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "historical_role",
+        "span": "S1 §·商业艺术 ¶4",
+        "claim": "霍尔韦恩也是一位多才多艺的字体设计师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "functions",
+        "span": "S1 §字体设计 ¶1",
+        "claim": "字体设计师的地位有所不同",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "organizational_scope",
+        "span": "S1 §字体设计 ¶1",
+        "claim": "但它却与现代字体设计中的关键元素保持着一致性",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "organizational_scope",
+        "span": "S1 §字体设计 ¶4",
+        "claim": "但是作为一位老练的字体设计师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "aeg-2",
+        "field": "functions",
+        "claim": "他为通用电气公司进行设计指导",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aeg-2",
+        "field": "products_services",
+        "claim": "德国通用电气公司并未能超越其战前由设计指导彼得·贝伦斯所创造的成绩",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aeg-2",
+        "field": "organizational_scope",
+        "claim": "成为通用电气公司的竞争对手",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aeg-2",
+        "field": "organizational_scope",
+        "claim": "至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "adolf-meyer",
+        "field": "occupation",
+        "claim": "他还与阿道夫·迈耶一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "adolf-meyer",
+        "field": "birth_death",
+        "claim": "在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "publication_year",
+        "claim": "时任联盟主席的建筑师汉斯·波尔兹格在一次主题演讲中明确指出了工业生产与手工艺术之间的区别",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "contents",
+        "claim": "且其较之于艺术和建筑呈现出明显劣势的言论极为愤慨",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "partial",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "bibliographic_boundary",
+        "claim": "如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "contents",
+        "claim": "他还与阿道夫·迈耶一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f3e2e955",
+        "field": "contents",
+        "claim": "由于格罗皮乌斯从未解释过他最终为何从一位深谙工业设计规律的艺术家和建筑师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "frederick-winslow-taylor-2",
+        "field": "occupation",
+        "claim": "都试图在弗雷德里克·温斯洛·泰勒的科学生产观中找到关于德国工业生产的理论支撑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "frederick-winslow-taylor-2",
+        "field": "contribution_scope",
+        "claim": "弗雷德里克·温斯洛·泰勒在他的科学生产观研究中对此表现出了极为明显的兴趣",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "occupation",
+        "claim": "赫尔穆特将自己的德国姓名改为具有英国特色的约翰·哈特菲尔德",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "claim": "它们分别是：1919年由豪斯曼设计的《达达》及其设计参考对象——约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "claim": "如约翰·哈特菲尔德这样的左翼设计师也十分赞同像“新版式”那样在主流的图像杂志上推广视觉战略",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §资本主义广告、大众传播媒体和共产主义宣传 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "claim": "其他各类关注角度不同的专业出版物包括由约翰·哈特菲尔德任艺术总监的短命的体育杂志《竞技》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §画报出版社 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-heartfeld",
+        "field": "contribution_scope",
+        "claim": "它们均由约翰·哈特菲尔德设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §左翼平面设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ludwig-hohlwein",
+        "field": "occupation",
+        "claim": "出于年轻时对路德维希·霍尔韦恩海报艺术的仰慕",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ludwig-hohlwein",
+        "field": "contribution_scope",
+        "claim": "路德维希·霍尔韦恩是海报设计的领头人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ludwig-hohlwein",
+        "field": "contribution_scope",
+        "claim": "他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "neue-jugend",
+        "field": "publication_year",
+        "claim": "这家出版社公开出版的第一份政治性报纸名为《新青年》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "neue-jugend",
+        "field": "contents",
+        "claim": "较早对政府发表批判意见的出版物是《新青年》与《人人足球》两份报纸",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §左翼平面设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "der-dada",
+        "field": "publication_year",
+        "claim": "但他们却并未如柏林的达达主义者那样在1917年至",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "der-dada",
+        "field": "bibliographic_boundary",
+        "claim": "达达主义者常常不定期地在伏尔泰酒馆中组织分裂抗议活动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "der-dada",
+        "field": "contents",
+        "claim": "当理查德·胡尔森贝克从苏黎世回到柏林后便带回了“达达”这个名字",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "der-dada",
+        "field": "contents",
+        "claim": "他们以“达达俱乐部”为名在不同的画廊和剧场中开展一系列的表演与阅读活动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "der-dada",
+        "field": "contents",
+        "claim": "为了展现出达达派推崇的表现主义具有粗粝的艺术特征",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dadaco",
+        "field": "bibliographic_boundary",
+        "claim": "为了展现出达达派推崇的表现主义具有粗粝的艺术特征",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dadaco",
+        "field": "publication_year",
+        "claim": "以及一本未公开出版的达达派文选",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dadaco",
+        "field": "contents",
+        "claim": "哈特菲尔德、豪斯曼和霍克是柏林达达派内善于使用蒙太奇技术的中坚力量",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dadaco",
+        "field": "contents",
+        "claim": "柏林达达派走到了顶点",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dadaco",
+        "field": "contents",
+        "claim": "并在随同杜斯伯格和其妻子内利游历荷兰时参加了一系列的达达派集会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶21 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "bibliographic_boundary",
+        "claim": "如《日报》及以《柏林画报》为代表的周刊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "publication_year",
+        "claim": "创立于1892年的《柏林画报》是第一本画报杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §画报出版社 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "contents",
+        "claim": "《柏林画报》或称BIZ在1928年便已销售160万册",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §画报出版社 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "contents",
+        "claim": "生卒不详）曾担任《柏林画报》的编辑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §画报出版社 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-689356c6",
+        "field": "contents",
+        "claim": "正如《柏林画报》和《慕尼黑画报》在中产阶级中有着数量不菲的受众群体一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §左翼平面设计 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "publication_year",
+        "claim": "在由马利克出版社公开发行于1919年的政治主题报纸《人人足球》上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "contents",
+        "claim": "《人人足球》封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "bibliographic_boundary",
+        "claim": "他置身于一个巨大的美式足球中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-63b56037",
+        "field": "contents",
+        "claim": "较早对政府发表批判意见的出版物是《新青年》与《人人足球》两份报纸",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §左翼平面设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tatlin-at-home",
+        "field": "publication_year",
+        "claim": "他创作的《塔特林在家中》描绘了一个有着机械大脑的男子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tatlin-at-home",
+        "field": "contents",
+        "claim": "它都在这些国家中得到了持续的发展",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §新版式 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "first-international-dada-fair",
+        "field": "occupation",
+        "claim": "一场名为“第一国际达达展”的展览成为他们运动的高潮",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "first-international-dada-fair",
+        "field": "contribution_scope",
+        "claim": "在“第一国际达达展”之后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "el-lissitzky-2",
+        "field": "birth_death",
+        "claim": "埃尔·李西茨基是俄罗斯人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "el-lissitzky-2",
+        "field": "occupation",
+        "claim": "他刊出了埃尔·李西茨基名为《版式形貌》的短篇宣言",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "veshch",
+        "field": "bibliographic_boundary",
+        "claim": "李西茨基还与俄罗斯作家伊利亚·爱伦堡合作编辑了两期文化杂志《物象》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "veshch",
+        "field": "contents",
+        "claim": "”李西茨基为《物象》所做的封面与版式设计也正是他们有关于组织意识的完美范例",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "veshch",
+        "field": "contents",
+        "claim": "在这两期《物象》封面上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "bibliographic_boundary",
+        "claim": "但其作用却在于强化了德国工业的机械化进程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "publication_year",
+        "claim": "主张优质设计的机械制造生产商罗伯特·博世对于波尔兹格认为机械生产不具有艺术性",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "partial",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "contents",
+        "claim": "他更乐意于称呼自己为“技术员”或“机械师”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "contents",
+        "claim": "他创作的《塔特林在家中》描绘了一个有着机械大脑的男子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-db30cc89",
+        "field": "contents",
+        "claim": "他同时还在《机械》杂志中表明了自己达达主义者的身份",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "merz",
+        "field": "defining_claims",
+        "claim": "施维特斯开始了一项名为“墨茨”的单人运动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶21 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "merz",
+        "field": "period",
+        "claim": "在完成“墨茨”运动后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "merz",
+        "field": "defining_claims",
+        "claim": "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "merz",
+        "field": "defining_claims",
+        "claim": "墨茨的目标就是在广告设计界引入全新的思想（图21.05）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "oskar-schlemmer",
+        "field": "occupation",
+        "claim": "由奥斯卡·施莱默创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "oskar-schlemmer",
+        "field": "birth_death",
+        "claim": "俄罗斯艺术家瓦西里·康定斯基",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "partial",
+            "reason": "S1 §魏玛时期的包豪斯 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "oskar-schlemmer",
+        "field": "contribution_scope",
+        "claim": "奥斯卡·施莱默继续接受来自戏剧工作室的支持",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "occupation",
+        "claim": "这些家具被放置于萨默菲尔德别墅、儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "contribution_scope",
+        "claim": "这一观点事实上更为突出地表现在了廉价型大批量产品设计范本“霍恩街住宅”中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "birth_death",
+        "claim": "她为“霍恩街住宅”儿童房所做的设计并非简单地将成人家具缩小",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "haus-am-horn",
+        "field": "contribution_scope",
+        "claim": "通过萨默菲尔德别墅和霍恩街住宅的设计经验",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jan-tschichold-2",
+        "field": "occupation",
+        "claim": "这很快在年轻的版式设计师扬·奇肖尔德那里得到了回应",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jan-tschichold-2",
+        "field": "contribution_scope",
+        "claim": "版式设计师扬·奇肖尔德前来任教",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "bibliographic_boundary",
+        "claim": "他还在图册中发表了一篇名为《新版式》的随笔",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "publication_year",
+        "claim": "他在空白处使用的无衬线字体源自莫霍利·纳吉在1923年的包豪斯目录中做过阐述的新版式的原则",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "contents",
+        "claim": "莫霍利运用“新版式”为其中绝大多数著作进行了设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "contents",
+        "claim": "当结构主义者受到“新版式”在某一方面的刺激",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §资本主义广告、大众传播媒体和共产主义宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-e3f01230",
+        "field": "core_arguments",
+        "claim": "扬·奇肖尔德的新版式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §资本主义广告、大众传播媒体和共产主义宣传 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kpm",
+        "field": "products_services",
+        "claim": "玛格丽特·弗里德兰德·维尔登海恩和特鲁多·佩特里为柏林皇家瓷厂提供的设计使其成为现代陶瓷生产中的引领者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kpm",
+        "field": "functions",
+        "claim": "佩特里在1930年至1932年间设计的乌尔比诺釉瓷餐具应当是柏林皇家瓷厂最具代表性的新式陶瓷产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kpm",
+        "field": "organizational_scope",
+        "claim": "玛格丽特·弗里德兰德-维尔登海恩圆满地完成了前文所提到过的柏林皇家瓷厂在哈雷的订单",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §其他设计院校 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "halle-2",
+        "field": "functions",
+        "claim": "弗里德兰德·维尔登海恩设计了她的哈雷系列产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "halle-2",
+        "field": "organizational_scope",
+        "claim": "图2113: 玛格丽特·弗里德兰德·维尔登海恩及特鲁多·佩特里，哈雷茶具，1930年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "halle-2",
+        "field": "organizational_scope",
+        "claim": "直到马克斯离开包豪斯前往哈雷工艺美术学校任教",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "halle-2",
+        "field": "founded",
+        "claim": "与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §其他设计院校 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "halle-2",
+        "field": "historical_role",
+        "claim": "魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §其他设计院校 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "opel-2",
+        "field": "products_services",
+        "claim": "欧宝可能是其中第一个正式引入设计的汽车公司",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "partial",
+            "reason": "S1 §国产货 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "opel-2",
+        "field": "organizational_scope",
+        "claim": "他设计的欧宝13/30最终成为可比肩于“欧宝蛋”的流线型汽车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "opel-2",
+        "field": "functions",
+        "claim": "奔驰公司虽然未能成功地将仑普勒设计的汽车推广到轿车消费市场中，但他们于 图 21.14：树蛙，欧宝，1924 年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "opel-2",
+        "field": "organizational_scope",
+        "claim": "欧宝在 1909 年设计的 “医生汽车”标志着其在廉价汽车领域中所做的第一步探索",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "opel-2",
+        "field": "organizational_scope",
+        "claim": "欧宝继续为大众市场生产汽车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tree-frog",
+        "field": "occupation",
+        "claim": "但他们于 图 21.14：树蛙",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tree-frog",
+        "field": "contribution_scope",
+        "claim": "公司开始生产一款广为流行的绿色双人座汽车 “树蛙”（图 21.14）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tree-frog",
+        "field": "contribution_scope",
+        "claim": "“树蛙”是德国第一款如同福特那样使用流水线生产的汽车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mercedes",
+        "field": "products_services",
+        "claim": "梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mercedes",
+        "field": "functions",
+        "claim": "戴姆勒公司推出了一款更轻更小的“梅赛德 斯”型赛车",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mercedes",
+        "field": "organizational_scope",
+        "claim": "合并后的公司被称作“梅赛德斯-奔驰”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mercedes",
+        "field": "organizational_scope",
+        "claim": "梅赛德斯-奔驰公司专注于生产如斯图加特和曼海姆这样的昂贵产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "o-w-h-hadank-2",
+        "field": "occupation",
+        "claim": "公司曾委托知名商业艺术家 O. W. H. 哈丹克设计汽车样式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "o-w-h-hadank-2",
+        "field": "contribution_scope",
+        "claim": "O.W.H. 哈丹克为人所熟知的是在商标和包装设计上的成就",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bmw",
+        "field": "products_services",
+        "claim": "梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bmw",
+        "field": "founded",
+        "claim": "“宝马”是巴伐利亚汽车制造厂的简称",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §国产货 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wassily",
+        "field": "historical_role",
+        "claim": "俄罗斯艺术家瓦西里·康定斯基",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "partial",
+            "reason": "S1 §魏玛时期的包豪斯 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "wassily",
+        "field": "organizational_scope",
+        "claim": "早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wassily",
+        "field": "functions",
+        "claim": "故而取名为“瓦西里椅”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wassily",
+        "field": "organizational_scope",
+        "claim": "较之于因拥有众多像布劳耶这样能够设计出瓦西里椅和西斯卡悬臂钢管椅的行业偶像而声名大振 的时期来说",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §迈耶时期 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marianne-brandt",
+        "field": "birth_death",
+        "claim": "玛瑞安·布兰德与其他学生一起",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marianne-brandt",
+        "field": "occupation",
+        "claim": "包豪斯最为成功的产品应当是由玛丽安·布兰德 和其他同学在金属工作室设计的灯具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "universal",
+        "field": "functions",
+        "claim": "他为通用电气公司进行设计指导",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "universal",
+        "field": "products_services",
+        "claim": "德国通用电气公司并未能超越其战前由设计指导彼得·贝伦斯所创造的成绩",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "universal",
+        "field": "organizational_scope",
+        "claim": "通用公司生产了大量诸如吊灯、吹风机、真空吸尘器以及收音机之类的各式产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "universal",
+        "field": "organizational_scope",
+        "claim": "成为通用电气公司的竞争对手",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "universal",
+        "field": "organizational_scope",
+        "claim": "至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucia",
+        "field": "functions",
+        "claim": "其中许多照片都由莫霍利的第一任妻子路西娅拍摄",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucia",
+        "field": "organizational_scope",
+        "claim": "但伯恩哈特继续与罗森保持合作并共同加入一些委员会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "occupation",
+        "claim": "在豪斯曼为一本新期刊所作的计划书中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "claim": "在道威斯计划的实施过程中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "claim": "从1924年道威斯计划实施到1929年美国股市崩盘的几年间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §合理化设计和更新生产力 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "claim": "第一套丛书完成于1925年至1929年间，在最初的计划中，本丛书共有50本，不过最后只有14本得以出版，其中包括保罗·克利的《写生教学》、瓦西里·康定斯基的《点线面》、卡西米尔·马列维奇的《抽象世界》以及莫霍利·纳吉的《绘画摄影》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §格罗皮乌斯时代 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stalin-s-first-five-year-plan",
+        "field": "contribution_scope",
+        "claim": "这支被称作“包豪斯旅”的团队也以饱满的热情参加了“斯大林第一个五年计划”中一个充满野心的建筑项目",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §迈耶时期 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "burg-giebichenstein-in-halle",
+        "field": "birth_death",
+        "claim": "家具、金属和壁画工作室被整合为独立的室内设计学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §米斯时代 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "burg-giebichenstein-in-halle",
+        "field": "contribution_scope",
+        "claim": "与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §其他设计院校 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "burg-giebichenstein-in-halle",
+        "field": "occupation",
+        "claim": "魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §其他设计院校 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "occupation",
+        "claim": "由联盟之家主办的新法兰克福博览会旨在仿效战前的同类博览会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §制造联盟，艺术委员会和十一月学社 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "claim": "梅组建了一个名为“新法兰克福”的多学科设计团队",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "claim": "“新法兰克福”是一项由广告、图像和公共",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "claim": "从为城市重新设计外衣到以“新法兰克福风格”为文化杂志设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-frankfurt",
+        "field": "contribution_scope",
+        "claim": "“新法兰克福”在社会规划中是一项特殊的试验",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "hausrat",
+        "field": "founded",
+        "claim": "这些以直线为主要形态的设计由市政府设立的非营利性生产商豪斯特批量生产",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "hausrat",
+        "field": "products_services",
+        "claim": "如斯图加特工艺美术学校的阿道夫·施内克",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-fa6d4815",
+        "field": "bibliographic_boundary",
+        "claim": "人们还可以在《法兰克福记录者》(Frankfurt",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-fa6d4815",
+        "field": "contents",
+        "claim": "本地居民们被鼓励使用《法兰克福记录者》上展示的这些由市政府销售的现代家具来装饰他们的公寓",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "le-corbusier",
+        "field": "birth_death",
+        "claim": "如沃尔特·格罗皮乌斯、彼得·贝伦斯、勒·柯布西耶、汉斯·夏隆以及维克托·布儒瓦",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "le-corbusier",
+        "field": "contribution_scope",
+        "claim": "如瑞士的勒·柯布西耶、法国的安德烈·吕尔萨",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mart-stam",
+        "field": "birth_death",
+        "claim": "尤其是荷兰建筑师马特·斯坦和J. J. P. 乌德琴为低收入群体设计的联排住宅的存在",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mart-stam",
+        "field": "occupation",
+        "claim": "马塞尔·布劳耶在包豪斯完成的这个先锋设计曾被马特·斯坦、米斯·凡·德·罗以及其他的建筑师和设计师进行了多次改良",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mart-stam",
+        "field": "contribution_scope",
+        "claim": "但荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §建筑与新室内 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gebrauchsgraphik",
+        "field": "founded",
+        "claim": "或参加过字体设计等其他商业设计领域内的课程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gebrauchsgraphik",
+        "field": "products_services",
+        "claim": "“国际广告艺术”的名称得到了比“广告艺术”和“公共艺术”更为广泛地应用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gebrauchsgraphik",
+        "field": "organizational_scope",
+        "claim": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "functions",
+        "claim": "这里为有志于艺术、建筑、摄影、广告艺术、时尚设计以及其他设计类型的学生提供基础艺术教育",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §其他设计院校 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "organizational_scope",
+        "claim": "德国的海报设计和广告艺术如同版式和印刷设计一样正在谋求高层次的发展",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §资本主义广告、大众传播媒体和共产主义宣传 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "founded",
+        "claim": "他们大多是成立于1919年的德国广告艺术协会会员",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "products_services",
+        "claim": "“国际广告艺术”的名称得到了比“广告艺术”和“公共艺术”更为广泛地应用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "reklamekunst",
+        "field": "organizational_scope",
+        "claim": "德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucian-bernhard",
+        "field": "birth_death",
+        "claim": "弗里茨·罗森在1922年鲁西安·伯恩哈特前往纽约后接手了他的工作室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucian-bernhard",
+        "field": "occupation",
+        "claim": "他们给鲁西安·伯恩哈特设计的字体取名“黑人”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fraktur-2",
+        "field": "functions",
+        "claim": "并以罗马字体代替了传统的德国哥特体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fraktur-2",
+        "field": "organizational_scope",
+        "claim": "这也重新解释了传统的德国哥特体、哥特黑体、西文粗体字、花体以及它们的斜体形式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "h-k-frenzel-2",
+        "field": "diffusion",
+        "claim": "编辑H.K.弗伦策尔是活跃的德国商业艺术家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "h-k-frenzel-2",
+        "field": "period",
+        "claim": "弗伦策尔也是美国广告设计的拥护者并经常发表文章来分析美国人的商品售卖及服务方法",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kabel-2",
+        "field": "functions",
+        "claim": "金世博铸字厂委托厂内造型设计师鲁道夫·柯赫设计“卡贝尔”字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kabel-2",
+        "field": "organizational_scope",
+        "claim": "这令“卡贝尔”字体在标准化之外更具装饰性",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kabel-2",
+        "field": "organizational_scope",
+        "claim": "这种字体与1929年的“卡贝尔”以及1931年斜纹版本的“普利斯玛”有着极为密切的联系",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kabel-2",
+        "field": "organizational_scope",
+        "claim": "在设计“卡贝尔”数年之前",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "deutsch",
+        "field": "membership_rule",
+        "claim": "以及新魏玛共和国的共产主义者、舞蹈家、运动员乃至一些达达主义的追随者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "deutsch",
+        "field": "period_active",
+        "claim": "构成主义先锋中并无德国人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "deutsch",
+        "field": "composition_scale",
+        "claim": "或参加过字体设计等其他商业设计领域内的课程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "deutsch",
+        "field": "composition_scale",
+        "claim": "1935 年特普朗从“城市”字体中排列组合出的一款名为“德国人”的黑体字",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "deutsch",
+        "field": "composition_scale",
+        "claim": "还与社会民主党有着紧密的联系",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §左翼平面设计 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "functions",
+        "claim": "此时的包豪斯沿用亨利·凡·德·维尔德为魏玛工艺美术学校设计的校舍及部分教员",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "historical_role",
+        "claim": "由奥斯卡·施莱默创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "organizational_scope",
+        "claim": "包豪斯的工作室显然与其他工艺美术学校中的有所不同",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "products_services",
+        "claim": "在其他学校中，学生们学习如何去制造家具、陶器、墙毯、彩色玻璃以及金属器物，而形式导师与工作室导师截然不同的背景则创造出一种紧张的氛围，可是，即便存在着这样的差异，这里却依然创造出了一些成功的结果，比如那些在表现主义雕塑家格哈德·马克斯麾下工作的学生们完成的陶器作品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "master-school-for-german-book-printers",
+        "field": "organizational_scope",
+        "claim": "在1923年接管学校的剧场工作室之前",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §魏玛时期的包豪斯 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-16acff2d",
+        "field": "publication_year",
+        "claim": "其主要的竞争对手慕尼黑画报社",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §画报出版社 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-16acff2d",
+        "field": "contents",
+        "claim": "科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §画报出版社 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-16acff2d",
+        "field": "contents",
+        "claim": "正如《柏林画报》和《慕尼黑画报》在中产阶级中有着数量不菲的受众群体一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §左翼平面设计 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "period",
+        "claim": "1922年至1923年是德国构成派的活跃时间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "defining_claims",
+        "claim": "德国构成派主要进行绘画及雕塑创作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "defining_claims",
+        "claim": "也是 德国构成派的核心成员",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §前卫艺术：达达主义与构成派 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-f00f0914",
+        "field": "defining_claims",
+        "claim": "1929年移居瑞士后便成为瑞士风格的“构成派”平面设计创始人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §新版式 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "founded",
+        "claim": "或参加过字体设计等其他商业设计领域内的课程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "historical_role",
+        "claim": "霍尔韦恩也是一位多才多艺的字体设计师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §商业艺术 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "functions",
+        "claim": "字体设计师的地位有所不同",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "organizational_scope",
+        "claim": "但它却与现代字体设计中的关键元素保持着一致性",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch21-ku-807728a6",
+        "field": "organizational_scope",
+        "claim": "但是作为一位老练的字体设计师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch21",
+            "verdict": "supported",
+            "reason": "S1 §字体设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

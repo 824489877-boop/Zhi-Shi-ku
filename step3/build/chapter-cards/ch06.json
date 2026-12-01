@@ -1,0 +1,5033 @@
+{
+  "chapter": 6,
+  "title": "第6章 欧洲文艺复兴与奥斯曼帝国",
+  "source": "step3/source/chapter-06.md",
+  "sha256": "c7046fbe50dfdbb41586f065e578708ac40d1c7793c439c0c142ca92372e5649",
+  "cards": [
+    {
+      "slug": "medicis",
+      "path": "step3/build/units/groups/medicis.md",
+      "ku_id": "units/groups/medicis",
+      "type": "group",
+      "doc_id": "ch06",
+      "title": "梅蒂奇家族（Medicis）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "arsenal",
+      "path": "step3/build/units/institutions/arsenal.md",
+      "ku_id": "units/institutions/arsenal",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "军械厂（Arsenal）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "louis-xiv",
+      "path": "step3/build/units/persons/louis-xiv.md",
+      "ku_id": "units/persons/louis-xiv",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "路易十四（Louis XIV）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gobelins",
+      "path": "step3/build/units/institutions/gobelins.md",
+      "ku_id": "units/institutions/gobelins",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "哥白林（Gobelins）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "english-boulle",
+      "path": "step3/build/units/persons/english-boulle.md",
+      "ku_id": "units/persons/english-boulle",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "布勒（English Boulle）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch06-ku-1b41aa8f",
+      "path": "step3/build/units/publications/ch06-ku-1b41aa8f.md",
+      "ku_id": "units/publications/ch06-ku-1b41aa8f",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "圣经（第6章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ottoman",
+      "path": "step3/build/units/institutions/ottoman.md",
+      "ku_id": "units/institutions/ottoman",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "奥斯曼（Ottoman）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mehmed-ii",
+      "path": "step3/build/units/persons/mehmed-ii.md",
+      "ku_id": "units/persons/mehmed-ii",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "穆罕默德二世（Mehmed II）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tughra-undated",
+      "path": "step3/build/units/works/tughra-undated.md",
+      "ku_id": "units/works/tughra-undated",
+      "type": "work",
+      "doc_id": "ch06",
+      "title": "图格拉（Tughra）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch06-ku-92d9d8eb",
+      "path": "step3/build/units/institutions/ch06-ku-92d9d8eb.md",
+      "ku_id": "units/institutions/ch06-ku-92d9d8eb",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "奥斯曼帝国（第6章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "painter-and-engineer-of-the-duke",
+      "path": "step3/build/units/persons/painter-and-engineer-of-the-duke.md",
+      "ku_id": "units/persons/painter-and-engineer-of-the-duke",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "工程师（painter and engineer of the duke）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "caravel",
+      "path": "step3/build/units/movements/caravel.md",
+      "ku_id": "units/movements/caravel",
+      "type": "movement",
+      "doc_id": "ch06",
+      "title": "卡拉维尔（caravel）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "fluitschip",
+      "path": "step3/build/units/institutions/fluitschip.md",
+      "ku_id": "units/institutions/fluitschip",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "快速平底船（fluitschip）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aldine",
+      "path": "step3/build/units/institutions/aldine.md",
+      "ku_id": "units/institutions/aldine",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "阿尔丁（Aldine）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "murano",
+      "path": "step3/build/units/terms/murano.md",
+      "ku_id": "units/terms/murano",
+      "type": "term",
+      "doc_id": "ch06",
+      "title": "慕拉诺（Murano）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "carrack",
+      "path": "step3/build/units/institutions/carrack.md",
+      "ku_id": "units/institutions/carrack",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "克拉克（carrack）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch06-ku-df440fd6",
+      "path": "step3/build/units/publications/ch06-ku-df440fd6.md",
+      "ku_id": "units/publications/ch06-ku-df440fd6",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "纽伦堡纪事（第6章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch06-ku-9dc4edfd",
+      "path": "step3/build/units/publications/ch06-ku-9dc4edfd.md",
+      "ku_id": "units/publications/ch06-ku-9dc4edfd",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "古兰经（第6章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch06-ku-fb85f7c7",
+      "path": "step3/build/units/publications/ch06-ku-fb85f7c7.md",
+      "ku_id": "units/publications/ch06-ku-fb85f7c7",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "寻爱绮梦（第6章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "selim-i",
+      "path": "step3/build/units/persons/selim-i.md",
+      "ku_id": "units/persons/selim-i",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "塞利姆一世（Selim I）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "diwani",
+      "path": "step3/build/units/institutions/diwani.md",
+      "ku_id": "units/institutions/diwani",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "迪瓦尼（Diwani）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "pistoia",
+      "path": "step3/build/units/institutions/pistoia.md",
+      "ku_id": "units/institutions/pistoia",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "皮斯托亚（Pistoia）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "colleoni-war",
+      "path": "step3/build/units/persons/colleoni-war.md",
+      "ku_id": "units/persons/colleoni-war",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "科莱奥尼战争（Colleoni War）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ludovico-sforza",
+      "path": "step3/build/units/persons/ludovico-sforza.md",
+      "ku_id": "units/persons/ludovico-sforza",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "卢多维克·斯福尔扎（Ludovico Sforza）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "arno",
+      "path": "step3/build/units/places/arno.md",
+      "ku_id": "units/places/arno",
+      "type": "place",
+      "doc_id": "ch06",
+      "title": "阿诺河（Arno）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cassone",
+      "path": "step3/build/units/institutions/cassone.md",
+      "ku_id": "units/institutions/cassone",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "卡索奈长箱（cassone）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "henry",
+      "path": "step3/build/units/places/henry.md",
+      "ku_id": "units/places/henry",
+      "type": "place",
+      "doc_id": "ch06",
+      "title": "航海家亨利（Henry）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "isabella",
+      "path": "step3/build/units/places/isabella.md",
+      "ku_id": "units/places/isabella",
+      "type": "place",
+      "doc_id": "ch06",
+      "title": "伊莎贝拉（Isabella）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "caribbean",
+      "path": "step3/build/units/places/caribbean.md",
+      "ku_id": "units/places/caribbean",
+      "type": "place",
+      "doc_id": "ch06",
+      "title": "加勒比（Caribbean）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "serrurier-de-roi",
+      "path": "step3/build/units/persons/serrurier-de-roi.md",
+      "ku_id": "units/persons/serrurier-de-roi",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "铁匠（serrurier de roi）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cicero",
+      "path": "step3/build/units/institutions/cicero.md",
+      "ku_id": "units/institutions/cicero",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "西塞罗（Cicero）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "latin-psalter",
+      "path": "step3/build/units/publications/latin-psalter.md",
+      "ku_id": "units/publications/latin-psalter",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "拉丁诗集（Latin Psalter）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "old-testament",
+      "path": "step3/build/units/publications/old-testament.md",
+      "ku_id": "units/publications/old-testament",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "旧约全书（Old Testament）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "augsburg",
+      "path": "step3/build/units/procedures/augsburg.md",
+      "ku_id": "units/procedures/augsburg",
+      "type": "procedure",
+      "doc_id": "ch06",
+      "title": "奥格斯堡（Augsburg）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "champ-fleury",
+      "path": "step3/build/units/publications/champ-fleury.md",
+      "ku_id": "units/publications/champ-fleury",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "鲜花遍野（Champ Fleury）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "luther",
+      "path": "step3/build/units/institutions/luther.md",
+      "ku_id": "units/institutions/luther",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "卢瑟（Luther）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "seville",
+      "path": "step3/build/units/institutions/seville.md",
+      "ku_id": "units/institutions/seville",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "塞维利亚（Seville）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "soncinos",
+      "path": "step3/build/units/institutions/soncinos.md",
+      "ku_id": "units/institutions/soncinos",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "松奇诺（Soncinos）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "francesco-griffo",
+      "path": "step3/build/units/persons/francesco-griffo.md",
+      "ku_id": "units/persons/francesco-griffo",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "弗兰西斯科·格里夫（Francesco Griffo）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch06-ku-cd2b1c51",
+      "path": "step3/build/units/publications/ch06-ku-cd2b1c51.md",
+      "ku_id": "units/publications/ch06-ku-cd2b1c51",
+      "type": "publication",
+      "doc_id": "ch06",
+      "title": "新闻报（第6章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "topkapi-palace",
+      "path": "step3/build/units/persons/topkapi-palace.md",
+      "ku_id": "units/persons/topkapi-palace",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "托普卡皮宫殿（Topkapi Palace）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bayezid-ii",
+      "path": "step3/build/units/persons/bayezid-ii.md",
+      "ku_id": "units/persons/bayezid-ii",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "巴耶济德二世（Bayezid II）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ehl-i-hiref",
+      "path": "step3/build/units/institutions/ehl-i-hiref.md",
+      "ku_id": "units/institutions/ehl-i-hiref",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "工匠团体（Ehl-i-Hiref）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "baroque-and-rococo",
+      "path": "step3/build/units/persons/baroque-and-rococo.md",
+      "ku_id": "units/persons/baroque-and-rococo",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "洛可可（Baroque and Rococo）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "suleymaniye",
+      "path": "step3/build/units/institutions/suleymaniye.md",
+      "ku_id": "units/institutions/suleymaniye",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "苏雷曼尼亚（Suleymaniye）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "great-turkish-bombard",
+      "path": "step3/build/units/persons/great-turkish-bombard.md",
+      "ku_id": "units/persons/great-turkish-bombard",
+      "type": "person",
+      "doc_id": "ch06",
+      "title": "射石炮（Great Turkish Bombard）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "constantine-2",
+      "path": "step3/build/units/institutions/constantine-2.md",
+      "ku_id": "units/institutions/constantine-2",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "康斯坦丁（Constantine）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "galileo",
+      "path": "step3/build/units/institutions/galileo.md",
+      "ku_id": "units/institutions/galileo",
+      "type": "institution",
+      "doc_id": "ch06",
+      "title": "本讨论伽利略（Galileo）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "medicis",
+      "field": "membership_rule",
+      "span": "S1 §10) · 简介 ¶15",
+      "quote": "城镇的重要意义体现在它削弱了拥有土地的贵族们的权威，对于梅蒂奇家族（Medicis）这样的富商和银行家也影响颇深。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "medicis",
+      "field": "period_active",
+      "span": "S1 §·意大利 ¶7",
+      "quote": "梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务，即1468年为领主宫的一个小教堂制造铜质灯台（图6.01）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "medicis",
+      "field": "composition_scale",
+      "span": "S1 §·意大利 ¶15",
+      "quote": "然而，在赞助体制下，只有在符合梅蒂奇家族等贵族或如卢多维克·斯福尔扎等政治人物利益的情况下，这些工程才可能得以实现。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "medicis",
+      "field": "composition_scale",
+      "span": "S1 §意大利#2 ¶3",
+      "quote": "在佛罗伦萨，梅蒂奇家族和藏书家们忽视了印刷业在其他地区愈加强烈的重要性。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "medicis",
+      "field": "composition_scale",
+      "span": "S1 §意大利#2 ¶3",
+      "quote": "这所学校培养出了抄写员安东尼奥·辛尼巴蒂（Antonio Sinibaldi, 1443—1528年）和艺术家吉拉多·迪·吉尔瓦尼·弗拉（Gherardo di Giovanni del Fora, 1446—1497年），后者在1480年前后为梅蒂奇家族创作了《韵文圣诗》（Psalter-Hymnal，彩图15）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pistoia",
+      "field": "functions",
+      "span": "S1 §·意大利 ¶7",
+      "quote": "韦罗基奥接受的委托项目种类很多，例如为蒙特斯卡拉里（Monte Scalari）的瓦朗布罗萨（Vallombrosan）修道院铸造一口铜钟，为皮斯托亚（Pistoia）主教设计陵墓以及圣坛面板上的绘画，以及为罗马的乔瓦尼·托纳波尼（Giovanni Tornabuoni）故去的妻子修建陵墓浮雕。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pistoia",
+      "field": "organizational_scope",
+      "span": "S1 §·意大利 ¶9",
+      "quote": "这为他以后承接一系列重要的雕塑委托打下了基础，比如皮斯托亚（Pistoia）大教堂用以纪念托斯卡纳（Tuscan）神职人员尼科洛·佛特格里红衣主教（Cardinal Niccolò Forteguerri）的浮雕，威尼斯政府委托的巴托罗梅奥·克里昂（Bartolomeo Colleoni）雕塑，即之前提到的“科莱奥尼战争”中威尼斯军队皮 图 6.01：安德烈亚·韦罗基奥，铜质灯台，意大利，1468—1469 年.",
+      "scope": "source_claim"
+    },
+    {
+      "card": "colleoni-war",
+      "field": "occupation",
+      "span": "S1 §·意大利 ¶7",
+      "quote": "这是为了纪念“科莱奥尼战争”（Colleoni War）的结束，佛罗伦萨在意大利半岛上树立的权威标志。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "colleoni-war",
+      "field": "birth_death",
+      "span": "S1 §·意大利 ¶9",
+      "quote": "这为他以后承接一系列重要的雕塑委托打下了基础，比如皮斯托亚（Pistoia）大教堂用以纪念托斯卡纳（Tuscan）神职人员尼科洛·佛特格里红衣主教（Cardinal Niccolò Forteguerri）的浮雕，威尼斯政府委托的巴托罗梅奥·克里昂（Bartolomeo Colleoni）雕塑，即之前提到的“科莱奥尼战争”中威尼斯军队皮 图 6.01：安德烈亚·韦罗基奥，铜质灯台，意大利，1468—1469 年.",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ludovico-sforza",
+      "field": "occupation",
+      "span": "S1 §·意大利 ¶11",
+      "quote": "翌年，他离开了佛罗伦萨，开始为米兰公爵卢多维克·斯福尔扎（Ludovico Sforza）服务。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ludovico-sforza",
+      "field": "contribution_scope",
+      "span": "S1 §·意大利 ¶15",
+      "quote": "然而，在赞助体制下，只有在符合梅蒂奇家族等贵族或如卢多维克·斯福尔扎等政治人物利益的情况下，这些工程才可能得以实现。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "painter-and-engineer-of-the-duke",
+      "field": "occupation",
+      "span": "S1 §·意大利 ¶12",
+      "quote": "在寄给公爵的申请信中，达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "painter-and-engineer-of-the-duke",
+      "field": "contribution_scope",
+      "span": "S1 §·意大利 ¶12",
+      "quote": "在皇家王室的正式注册中，他被列为“公爵阁下的画师与工程师”（painter and engineer of the duke）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "painter-and-engineer-of-the-duke",
+      "field": "contribution_scope",
+      "span": "S1 §·意大利 ¶13",
+      "quote": "此外，他还经常被召唤担任建筑工程、防御工事和军事事务中的顾问，其角色是液压和机械工程师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "painter-and-engineer-of-the-duke",
+      "field": "contribution_scope",
+      "span": "S1 §·意大利 ¶14",
+      "quote": "他符合当时对“工程师”的职业描述——发明家、复杂机械和设备的设计师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arno",
+      "field": "spatial_scope",
+      "span": "S1 §·意大利 ¶14",
+      "quote": "他的想法很广，包括从佛罗伦萨防御工事系统的彻底检修到阿诺河（Arno）和伦巴第（Lombardy）地区的大规模水道工程。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arno",
+      "field": "period_role",
+      "span": "S1 §意大利#2 ¶1",
+      "quote": "红衣主教托尔克马达（Torquemada）负责管理修道院，他接待了两位德国印刷匠，即曾为美因茨的皮特·舍弗工作的康拉德·斯温海姆（Conrad Sweynheym，出生年不详—1477年），以及主要出版拉丁文公众经典读物的阿诺德·帕纳茨（Arnold Pannartz，出生年不详—1476年）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cassone",
+      "field": "functions",
+      "span": "S1 §·意大利 ¶16",
+      "quote": "经典样式在意大利家具上留下了明显的痕迹，例如卡索奈长箱（cassone）或木质婚礼匣子，在文艺复兴时期的家庭中是很常见的家具物件（彩图11）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cassone",
+      "field": "organizational_scope",
+      "span": "S1 §·意大利 ¶16",
+      "quote": "卡索奈长箱一般成对出现，通常由上一辈流传给下一辈，箱体上一般会由专业的工匠雕刻出大量的装饰花纹。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "murano",
+      "field": "definition",
+      "span": "S1 §·意大利 ¶17",
+      "quote": "慕拉诺（Murano）是现在威尼斯的一座小岛，曾是这个行业的中心。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "murano",
+      "field": "time_range",
+      "span": "S1 §·意大利 ¶18",
+      "quote": "到16世纪末，在慕拉诺的七千多人口中，几乎有半数人都参与到了玻璃品制作中。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "murano",
+      "field": "scope_note",
+      "span": "S1 §·意大利 ¶18",
+      "quote": "最初，阿拉伯玻璃器皿影响力很大，但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样；形体轻盈、色彩应用生动、装饰内容相当丰富，如花、海马、龙等。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arsenal",
+      "field": "functions",
+      "span": "S1 §·意大利 ¶19",
+      "quote": "这里的军械厂（Arsenal）建成于1104年左右，主要用作威尼斯海军维修船只的船坞。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arsenal",
+      "field": "organizational_scope",
+      "span": "S1 §·意大利 ¶19",
+      "quote": "新军械厂（New Arsenal）于1320年建成，比老厂更大、效率更高。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arsenal",
+      "field": "products_services",
+      "span": "S1 §·意大利 ¶19",
+      "quote": "军械厂采用了领先的工业化手段，例如劳动力分配、采用标准件制造，甚至建成了一条水道生产线——船只主体在水道中移动，依序完成各制造阶段的工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arsenal",
+      "field": "organizational_scope",
+      "span": "S1 §·意大利 ¶20",
+      "quote": "16世纪早期，这家军械厂达到了顶峰，雇用了16,000名工人在生产线上工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arsenal",
+      "field": "organizational_scope",
+      "span": "S1 §·意大利 ¶20",
+      "quote": "与之前先建造船身不同，它采用了新式的三步工序来提高效率：第一步是建造框架；第二步是用木板覆盖船身，再建造船舱；第三步是将军械厂制造的各类部件送到各个建造区域中进行安装。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "henry",
+      "field": "relation_to_design",
+      "span": "S1 §·意大利 ¶20",
+      "quote": "军械厂的移动型生产线早于亨利·福特（Henry Ford）数个世纪。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "henry",
+      "field": "period_role",
+      "span": "S1 §·葡萄牙和西班牙 ¶3",
+      "quote": "15 到 17 世纪期间，葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”（caravel），这是葡萄牙王子以及航海家亨利（Henry）用来探索非洲海岸的原创发明（图 6.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "caravel",
+      "field": "period",
+      "span": "S1 §·葡萄牙和西班牙 ¶3",
+      "quote": "15 到 17 世纪期间，葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”（caravel），这是葡萄牙王子以及航海家亨利（Henry）用来探索非洲海岸的原创发明（图 6.03）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "caravel",
+      "field": "defining_claims",
+      "span": "S1 §·葡萄牙和西班牙 ¶3",
+      "quote": "卡拉维尔轻帆船是一种阔体船只，配有两到三根桅杆，采用了三角形船帆。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "caravel",
+      "field": "defining_claims",
+      "span": "S1 §·葡萄牙和西班牙 ¶4",
+      "quote": "到了15世纪末期，卡拉维尔轻帆船被克拉克（carrack）大帆船所取代，新型船只吨位更大、操作更复杂，配备有三到四根桅杆，设计主要用来适应印度航线和横跨大西洋等远途航行。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "caravel",
+      "field": "defining_claims",
+      "span": "S1 §·葡萄牙和西班牙 ¶6",
+      "quote": "爱德华·卢西·史密斯说，西班牙家居设计师还深入探索了皮革的应用；特别是在一种典型的木质 图 6.03：卡拉维尔轻帆船，约 1893 年。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "carrack",
+      "field": "functions",
+      "span": "S1 §·葡萄牙和西班牙 ¶4",
+      "quote": "到了15世纪末期，卡拉维尔轻帆船被克拉克（carrack）大帆船所取代，新型船只吨位更大、操作更复杂，配备有三到四根桅杆，设计主要用来适应印度航线和横跨大西洋等远途航行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "carrack",
+      "field": "products_services",
+      "span": "S1 §·葡萄牙和西班牙 ¶4",
+      "quote": "为了制造克拉克大帆船，葡萄牙船舶设计师融合了已知船只类型的各方面设计，加入了一种更先进的新式帆索具帮助船只在大风大浪中保持稳定。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "carrack",
+      "field": "organizational_scope",
+      "span": "S1 §·荷兰 ¶1",
+      "quote": "快速平底船采用了长窄造型，安装有三根桅杆，单层甲板下面设计有大型货仓；相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途，荷兰船只设计的主要用途就是装货。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "isabella",
+      "field": "period_role",
+      "span": "S1 §·葡萄牙和西班牙 ¶5",
+      "quote": "西班牙费迪南德（Ferdinand）国王和伊莎贝拉（Isabella）王后从中受到了启发，资助克里斯托弗·哥伦布（Christopher Columbus）在西印度群岛的香料探寻之旅，可是1492年他意外登陆了美洲大陆上的加勒比（Caribbean）群岛。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "isabella",
+      "field": "period_role",
+      "span": "S1 §希伯来排版与印刷行业 ¶1",
+      "quote": "在费迪南德国王和伊莎贝拉王后颁布1492年的驱逐令之前，西班牙是欧洲规模最大的犹太聚集区。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "caribbean",
+      "field": "period_role",
+      "span": "S1 §·葡萄牙和西班牙 ¶5",
+      "quote": "西班牙费迪南德（Ferdinand）国王和伊莎贝拉（Isabella）王后从中受到了启发，资助克里斯托弗·哥伦布（Christopher Columbus）在西印度群岛的香料探寻之旅，可是1492年他意外登陆了美洲大陆上的加勒比（Caribbean）群岛。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "caribbean",
+      "field": "period_role",
+      "span": "S1 §·英国 ¶6",
+      "quote": "尽管其在17世纪早期发展缓慢，殖民地与加勒比及北美大陆的贸易还是为其提供了一些商业机会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fluitschip",
+      "field": "functions",
+      "span": "S1 §·荷兰 ¶1",
+      "quote": "为了在海外贸易中抢得先机，荷兰发明了快速平底船（fluitschip），这是15世纪后期到19世纪间船舶设计中最伟大的创新。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fluitschip",
+      "field": "organizational_scope",
+      "span": "S1 §·荷兰 ¶1",
+      "quote": "快速平底船采用了长窄造型，安装有三根桅杆，单层甲板下面设计有大型货仓；相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途，荷兰船只设计的主要用途就是装货。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fluitschip",
+      "field": "organizational_scope",
+      "span": "S1 §·荷兰 ¶1",
+      "quote": "快速平底船因为要运输谷物、木材等大宗货物而特别设计了货舱，其功能类似于今天的大型油轮。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fluitschip",
+      "field": "organizational_scope",
+      "span": "S1 §·荷兰 ¶1",
+      "quote": "另外，快速平底船所需的船员较少，有利于降低运输成本。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xiv",
+      "field": "occupation",
+      "span": "S1 §·法国 ¶4",
+      "quote": "到了17世纪，特别是在路易十四（Louis XIV）自1661年开始的漫长统治期间，法国对于感性的发掘日趋深入。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xiv",
+      "field": "contribution_scope",
+      "span": "S1 §·法国 ¶7",
+      "quote": "在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xiv",
+      "field": "contribution_scope",
+      "span": "S1 §·法国 ¶7",
+      "quote": "意大利富裕的资产阶级聚集在罗马，路易十四从他们那里借鉴了整合性室内装饰的思路，即一间房中的所有家具都要和谐地融入一个共同的审美体之中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xiv",
+      "field": "contribution_scope",
+      "span": "S1 §·法国 ¶7",
+      "quote": "三年之后，在路易十四的要求下，科博特将原先生产挂毯的哥白林（Gobelins）厂改造成了家具工厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xiv",
+      "field": "contribution_scope",
+      "span": "S1 §·法国 ¶7",
+      "quote": "勒·布朗曾研习过绘画，在为路易十四效力期间，他于1660年成为“首席国王画师”，同年，他为路易十四和玛利亚·特丽莎（Maria Theresa）王后回到巴黎设计了凯旋门。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gobelins",
+      "field": "products_services",
+      "span": "S1 §·法国 ¶7",
+      "quote": "三年之后，在路易十四的要求下，科博特将原先生产挂毯的哥白林（Gobelins）厂改造成了家具工厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gobelins",
+      "field": "functions",
+      "span": "S1 §·法国 ¶7",
+      "quote": "1667年，哥白林厂的地位被提升为“皇家家具 工厂之冠”（Manufacture Royale des Meubles de la Couronne）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gobelins",
+      "field": "organizational_scope",
+      "span": "S1 §·法国 ¶8",
+      "quote": "除了指导哥白林厂的工作，勒·布朗继续自己的设计工作，如小 圆桌（guéridons）、挂链（portières，于门上或房屋入口处放置使用）、镜子和挂毯。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gobelins",
+      "field": "organizational_scope",
+      "span": "S1 §·英国 ¶8",
+      "quote": "与哥白林厂只为路易十四、王室和政府生产家具不同，英国的家具制造面向的是口味各不相同的广大个人市场。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gobelins",
+      "field": "organizational_scope",
+      "span": "S1 §·英国 ¶12",
+      "quote": "英国王室还要求获取模仿安德烈·查尔斯·布勒以及法国哥白林厂其他设计师设计的刻工精细 的镀金家具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "serrurier-de-roi",
+      "field": "occupation",
+      "span": "S1 §10) · 简介 ¶16",
+      "quote": "农民中数量最多的工匠是铁匠或木匠，他们可以满足家庭自身不能实现的需求。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "serrurier-de-roi",
+      "field": "birth_death",
+      "span": "S1 §·法国 ¶8",
+      "quote": "其中的代表是雅克·瓦伦丁·方丹（Jacques Valentin Fontaine，生卒年不详），他获得了“国王铁匠”（serrurier de roi）的称号，出版了三本介绍铁艺工作的插图手册，其中一本《新研究》（Nouveau Livre d'Etudes）中有制作铁制涡卷叶片装饰的插图介绍。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "english-boulle",
+      "field": "birth_death",
+      "span": "S1 §·法国 ¶9",
+      "quote": "安德烈·查尔斯·布勒（André-Charles Boulle, 1642—1732年）的风格与之联系最紧密。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "english-boulle",
+      "field": "occupation",
+      "span": "S1 §·法国 ¶9",
+      "quote": "他在镶嵌内饰上的技艺，被称作“布勒风格”（boulle，或buhl），席卷了欧洲大陆，在18到19世纪期间受到广泛模仿。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "english-boulle",
+      "field": "contribution_scope",
+      "span": "S1 §·法国 ¶9",
+      "quote": "布勒风格的特点是精致的表层装饰，使用黄铜和玳瑁镶嵌处理——这种技艺最早出自16世纪的意大利工匠（图6.04）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "english-boulle",
+      "field": "contribution_scope",
+      "span": "S1 §·法国 ¶9",
+      "quote": "布勒还研究了印度和南美进口木质的适用性，并由此开创了使用贵重材料的先例。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "english-boulle",
+      "field": "contribution_scope",
+      "span": "S1 §·法国 ¶9",
+      "quote": "后来的几代法国家具工匠，特别是20世纪20年代的那一批，他们追随着布勒的脚步，将17世纪的巴洛克风格搬上了流水线，并保留了布勒对于外域材料的特殊偏好。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-1b41aa8f",
+      "field": "publication_year",
+      "span": "S1 §德国 ¶9",
+      "quote": "1450 到 1455 年间，古腾堡为了完成第一本《圣经》的印刷做出了一系列努力，但这是一个令人悲伤的故事。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch06-ku-1b41aa8f",
+      "field": "bibliographic_boundary",
+      "span": "S1 §德国 ¶9",
+      "quote": "而当古腾堡决定开始《圣经》的印刷工作时，又不得不从福斯特那里贷款，最后经过讨价还价，两人决定合伙经营。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-1b41aa8f",
+      "field": "contents",
+      "span": "S1 §德国 ¶10",
+      "quote": "但是现实并非如此，正当古腾堡即将完成《圣经》的印刷工作之时，福斯特要求他立刻连本带息还清欠款，而经历了三年艰苦卓绝的工作之后，他没能完成这项工程。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-1b41aa8f",
+      "field": "contents",
+      "span": "S1 §德国 ¶11",
+      "quote": "之后，福斯特与皮特达成共同印刷《圣经》的协议，并使其于1455年问世。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-1b41aa8f",
+      "field": "contents",
+      "span": "S1 §德国 ¶12",
+      "quote": "舍弗也设计了大号字体《圣经》中相当多的内容（彩图14）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cicero",
+      "field": "functions",
+      "span": "S1 §德国 ¶13",
+      "quote": "福斯特和舍弗的图书印刷业务完成了很多著名的作品，如大字母版本的《拉丁诗集》（Latin Psalter），由金属雕版印刷而非抄写员制作；一本名为《日课室仪式》（Rationale Divinorum Officiorum）的薄书，使用了小型字体来节省空间；以及西塞罗（Cicero）的《论责任》（De Officiis），是经典名著第一次被印刷成书。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cicero",
+      "field": "organizational_scope",
+      "span": "S1 §意大利#2 ¶1",
+      "quote": "这里最重要的两本书是西塞罗（Cicero）的《论雄辩家》（De Oratore）和圣奥古斯丁的《上帝之城》（De Civitate Dei），斯温海姆和帕纳茨没有用突出的德国Textura字体，转而根据意大利作家的人文主义写作选择字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "latin-psalter",
+      "field": "bibliographic_boundary",
+      "span": "S1 §德国 ¶13",
+      "quote": "福斯特和舍弗的图书印刷业务完成了很多著名的作品，如大字母版本的《拉丁诗集》（Latin Psalter），由金属雕版印刷而非抄写员制作；一本名为《日课室仪式》（Rationale Divinorum Officiorum）的薄书，使用了小型字体来节省空间；以及西塞罗（Cicero）的《论责任》（De Officiis），是经典名著第一次被印刷成书。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "latin-psalter",
+      "field": "contents",
+      "span": "S1 §德国 ¶17",
+      "quote": "虽然福斯特和舍弗在《拉丁诗集》中希望添加彩色印刷，但是姓名缩写和其他装饰仍需要手工完成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-df440fd6",
+      "field": "publication_year",
+      "span": "S1 §德国 ¶18",
+      "quote": "15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch06-ku-df440fd6",
+      "field": "contents",
+      "span": "S1 §德国 ¶18",
+      "quote": "六百页的《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述，共使用645块原创雕版组成了1,800多幅木刻插图。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-df440fd6",
+      "field": "bibliographic_boundary",
+      "span": "S1 §意大利#2 ¶75",
+      "quote": "它与六年前安东·克伯格出版的《纽伦堡纪事》中拥挤的排版形成了鲜明的对比。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-9dc4edfd",
+      "field": "publication_year",
+      "span": "S1 §德国 ¶62",
+      "quote": "另一位印刷商约翰·欧普瑞纳斯（Johann Oporinus, 1507—1568年）跟随着弗罗本的脚步，保持着在巴塞尔进行人文读物印刷的传统；其中，早期在威尼斯印刷的阿拉伯语版《古兰经》，后来由他出版了拉丁语的版本。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch06-ku-9dc4edfd",
+      "field": "bibliographic_boundary",
+      "span": "S1 §书法、图书装饰与印刷 ¶1",
+      "quote": "因为其困难的书写方式，它在《古兰经》的复制工作中不受待见，但是由于不好伪造，人们还是将它用于官方公文中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-9dc4edfd",
+      "field": "contents",
+      "span": "S1 §书法、图书装饰与印刷 ¶7",
+      "quote": "宗教领袖为印刷行业可能会排挤大量以抄写《古兰经》为生的抄写员而担忧，因此反对其设立出版社的提议。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "old-testament",
+      "field": "bibliographic_boundary",
+      "span": "S1 §德国 ¶63",
+      "quote": "然而，霍尔拜因作为插画师对于公众的影响更大，特别是其《死亡之舞》（Dance of Death）系列以及《旧约全书》（Old Testament）中的作品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "old-testament",
+      "field": "contents",
+      "span": "S1 §希伯来排版与印刷行业 ¶1",
+      "quote": "它是中世纪的拉什（Rashi）拉比对于摩西五经（Torah，译者注：《旧约全书》前五卷）的评论，嘉顿在书中运用了一种西班牙系犹太人的行书字体，看起来较德系犹太人的方形字体更 为流畅。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aldine",
+      "field": "founded",
+      "span": "S1 §意大利#2 ¶44",
+      "quote": "他在1494年成立了阿尔丁（Aldine）出版社，在1502年出版了一系列希腊和罗马著名作者的作品，如亚里士多德（Aristotle）、忒俄克里托斯（Theocritus）、阿里斯多芬（Aristophanes）、维吉尔（Virgil）、茹韦纳尔（Juvenal）、修昔底德斯（Thucydides）和索福克勒斯（Sophocles）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "aldine",
+      "field": "products_services",
+      "span": "S1 §意大利#2 ¶44",
+      "quote": "阿尔丁出版社的重要成就之一是1502年出版了文艺复兴时期著名诗人但丁·阿利吉耶里（Dante Alghieri）的",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aldine",
+      "field": "organizational_scope",
+      "span": "S1 §意大利#2 ¶50",
+      "quote": "除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna）的《寻爱绮梦》（Hypnerotomachia Poliphili，图6.08）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aldine",
+      "field": "organizational_scope",
+      "span": "S1 §法国#2 ¶2",
+      "quote": "尽管和众多法国印刷匠一样受到了阿尔都斯的影响，托里还是从阿尔丁风格延伸发展出了自己的设计思路，从一系列的祈祷书作品中为法国印刷匠立下了风格基调，而他的图书装饰也被认为影响尤为深远。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-fb85f7c7",
+      "field": "bibliographic_boundary",
+      "span": "S1 §意大利#2 ¶50",
+      "quote": "除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna）的《寻爱绮梦》（Hypnerotomachia Poliphili，图6.08）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-fb85f7c7",
+      "field": "contents",
+      "span": "S1 §意大利#2 ¶75",
+      "quote": "《寻爱绮梦》的简洁排版为插图本设定了一种新的优雅标准，取代了德国书卷厚重的设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-fb85f7c7",
+      "field": "contents",
+      "span": "S1 §意大利#2 ¶75",
+      "quote": "正如简森早期为尤西比乌斯设计的文字版面，宽阔的行间距设计帮助《寻爱绮梦》提高了印刷质量。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "augsburg",
+      "field": "historical_context",
+      "span": "S1 §意大利#2 ¶76",
+      "quote": "拉特多特是一位来自奥格斯堡（Augsburg）的印刷大师，他为书籍设计的整体工作做出了重要贡献。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "augsburg",
+      "field": "period_developed",
+      "span": "S1 §意大利#2 ¶76",
+      "quote": "他还创作了第 一份已知的字体样表，并于1486年回到奥格斯堡后公开发行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "champ-fleury",
+      "field": "publication_year",
+      "span": "S1 §法国#2 ¶3",
+      "quote": "1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury），这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "champ-fleury",
+      "field": "core_arguments",
+      "span": "S1 §法国#2 ¶3",
+      "quote": "《鲜花遍野》是以字体为主题的第一份理论文本，托里还希望通过它达到几个目的：第一，他提出了一些形象符号，如重音、",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "luther",
+      "field": "functions",
+      "span": "S1 §德国 ¶20",
+      "quote": "改革中一个主要人物是德国牧师和学者马丁·路德（Martin Luther），他质疑教堂的种种行径，领导了对权威的反抗活动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "luther",
+      "field": "organizational_scope",
+      "span": "S1 §低地国家 ¶3",
+      "quote": "企业中有一位荷兰字体设计师克里斯托弗·万·迪克（Christopher van Dyck, 1601—1672年），他的设计帮助荷兰字体确立了在欧洲市场上的地位，这里的大部分印刷商是从诸如法兰克福的卢瑟（Luther）铸字厂等购买字模。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "seville",
+      "field": "founded",
+      "span": "S1 §低地国家 ¶4",
+      "quote": "雅各布·克罗姆博格（Jacob Cromberger，出生年不详—1528年）是一位活跃于西班牙的德国印刷匠，1502年他在塞维利亚（Seville）成立了一家出版社。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "seville",
+      "field": "functions",
+      "span": "S1 §低地国家 ¶4",
+      "quote": "在塞维利亚这座美洲贸易聚集的商业港口城市里，作为印刷企业家来说，克罗姆博格预见到了从西班牙征服墨西哥和拉丁美洲的胜利中获利的前景。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "soncinos",
+      "field": "products_services",
+      "span": "S1 §希伯来排版与印刷行业 ¶2",
+      "quote": "其他犹太印刷匠还包括萨科河畔皮奥韦(Pieve)的米书兰·库西(Meshullam Cusi，生卒年不详）、从德国迁到那不勒斯的约瑟夫·冈森豪斯（Joseph Gunzenhauser，出生年不详—1490年）和他的儿子阿兹利尔（Azriel，生卒年不详），以及另外一个德国印刷匠家庭——一位父亲和两个儿子迁到克雷蒙纳（Cremona）附近的松奇诺（Soncinos），并采用了松奇诺一名在那里开设了一家印刷厂，并出版了130余本希伯来语书籍。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "soncinos",
+      "field": "historical_role",
+      "span": "S1 §希伯来排版与印刷行业 ¶2",
+      "quote": "他沿用了松奇诺的字体，其排版版式中的方形德系犹太字体多年之后仍颇具影响。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "francesco-griffo",
+      "field": "birth_death",
+      "span": "S1 §意大利#2 ¶49",
+      "quote": "阿尔都斯在书籍出版上的成功离不开排版，其设计师是博洛尼亚的弗兰西斯科·格里夫（Francesco Griffo, 1450—1518年）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "francesco-griffo",
+      "field": "occupation",
+      "span": "S1 §希伯来排版与印刷行业 ¶2",
+      "quote": "出版社发行的书籍中，大部分希伯来语是关于宗教内容的，而拉丁语内容包括了普通的人文主义文学体裁，例如弗兰西斯科·格里夫（Francesco Griffo）使用活字印刷的《彼得拉克诗集》（Petrarch）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-cd2b1c51",
+      "field": "publication_year",
+      "span": "S1 §后续进展 ¶5",
+      "quote": "尽管新闻传单或阔幅说明书在15世纪末期已经出现，但最古老的正式报纸《通告——报道或新闻报》（Avisa Relation oder Zeitung）在德国的沃尔芬比特尔（Wolfenbüttel）发行，时间可能要追溯到1604年。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch06-ku-cd2b1c51",
+      "field": "bibliographic_boundary",
+      "span": "S1 §后续进展 ¶6",
+      "quote": "相比其他尚未得益于这种低成本消息获取方式的人们来说，新闻报纸的出现意味着大部分民众可以获知发生在自己身边的事件消息，并且更深入地参与到公众事务中去。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ottoman",
+      "field": "functions",
+      "span": "S1 §10) · 简介 ¶1",
+      "quote": "伴随着人文主义和科学技术在欧洲的发展，奥斯曼帝国逐渐崛起，并于15到17世纪早期达到了帝国顶峰，控制了横跨数个大陆的广袤土地。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ottoman",
+      "field": "organizational_scope",
+      "span": "S1 §10) · 简介 ¶1",
+      "quote": "尽管奥斯曼帝国和欧洲国家文化存在根本性差异，但奥斯曼帝国在建筑、艺术和科技领域中的成就足以与欧洲国家相匹敌。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ottoman",
+      "field": "organizational_scope",
+      "span": "S1 §10) · 简介 ¶2",
+      "quote": "与奥斯曼帝国不同，欧洲中世纪学者精通希腊罗马文献，但是在15世纪活字印刷术发明之前，这些知识和文献译本都没能得到广泛传播。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ottoman",
+      "field": "organizational_scope",
+      "span": "S1 §10) · 简介 ¶4",
+      "quote": "奥斯曼帝国同样采取了扩张主义战略，并且为了武力征服的成功，在武器设计和船舶建设上投入巨大精力。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ottoman",
+      "field": "organizational_scope",
+      "span": "S1 §·奥斯曼帝国 ¶1",
+      "quote": "在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mehmed-ii",
+      "field": "occupation",
+      "span": "S1 §·奥斯曼帝国 ¶2",
+      "quote": "这使得指挥围攻君士坦丁堡的穆罕默德二世（Mehmed II）成了穆斯林世界最强大的君主。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mehmed-ii",
+      "field": "birth_death",
+      "span": "S1 §·奥斯曼帝国 ¶5",
+      "quote": "穆罕默德二世（1453—1481年）统治之后的一个世纪中，奥斯曼帝国达到了权力和财富的巅峰。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "mehmed-ii",
+      "field": "contribution_scope",
+      "span": "S1 §武器和船舶 ¶3",
+      "quote": "1453年）铸造了这门大炮，他效忠于穆罕默德二世。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mehmed-ii",
+      "field": "contribution_scope",
+      "span": "S1 §武器和船舶 ¶5",
+      "quote": "巴耶济德一世建成了第一座重要的军械厂，穆罕默德二世在君士坦丁堡战役胜利之后建成了另一座。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mehmed-ii",
+      "field": "contribution_scope",
+      "span": "S1 §书法、图书装饰与印刷 ¶4",
+      "quote": "经过装饰绘有插画的书籍由之前提到的皇家画室或穆罕默德二世期间成立的皇家画坊生产。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "topkapi-palace",
+      "field": "occupation",
+      "span": "S1 §·奥斯曼帝国 ¶4",
+      "quote": "在其最伟大的成就中，值得一提的仅有1465年建成的托普卡皮宫殿（Topkapi Palace）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "topkapi-palace",
+      "field": "contribution_scope",
+      "span": "S1 §·奥斯曼帝国 ¶4",
+      "quote": "和欧洲著名天主教堂或北非凯鲁万大清真寺（Mosque of Uqba）一样，托普卡皮宫殿征用了大量能工巧匠来完成石工、木工和其他基础建设工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bayezid-ii",
+      "field": "occupation",
+      "span": "S1 §·奥斯曼帝国 ¶5",
+      "quote": "在平凡无奇的巴耶济德二世（Bayezid II）之后，塞利姆一世（Selim I）在1512至1520年统治期间恢复了武力征服的文化，为帝国积累了相当的财富。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bayezid-ii",
+      "field": "contribution_scope",
+      "span": "S1 §武器和船舶 ¶2",
+      "quote": "火器上的重要进步出现于巴耶济德二世统治时期，野战炮兵的装备设计和其他火器包括毛瑟枪和一种叫作“图菲克”（tufek）的枪械都得以改进。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "selim-i",
+      "field": "occupation",
+      "span": "S1 §·奥斯曼帝国 ¶5",
+      "quote": "在平凡无奇的巴耶济德二世（Bayezid II）之后，塞利姆一世（Selim I）在1512至1520年统治期间恢复了武力征服的文化，为帝国积累了相当的财富。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "selim-i",
+      "field": "birth_death",
+      "span": "S1 §·奥斯曼帝国 ¶6",
+      "quote": "在塞利姆一世之子苏莱曼（Suleiman, 1520—1566年，又称苏莱曼大帝）漫长的统治 时期内，帝国达到了规模的顶峰。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "selim-i",
+      "field": "contribution_scope",
+      "span": "S1 §伊兹尼克瓷砖与陶瓷 ¶1",
+      "quote": "小镇受到了塞利姆一世的青睐，他将七百位工匠送往伊斯坦布尔和伊兹尼克去开发本土陶瓷，将其用来与皇室精英们喜爱的中国和波斯陶瓷竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ehl-i-hiref",
+      "field": "functions",
+      "span": "S1 §·奥斯曼帝国 ¶7",
+      "quote": "在他的资助下，“才艺人协会”的许多皇家艺人和工匠团体（Ehl-i-Hiref）在宫廷中繁盛起来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ehl-i-hiref",
+      "field": "organizational_scope",
+      "span": "S1 §·奥斯曼帝国 ¶8",
+      "quote": "在帝国艺人和工匠团体中，有画师、图书装订师、毛皮制作工、鞋匠、书法家、珠宝工和金匠。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "baroque-and-rococo",
+      "field": "occupation",
+      "span": "S1 §伊兹尼克瓷砖与陶瓷 ¶2",
+      "quote": "最终，欧洲的巴洛克和洛可可（Baroque and Rococo）风格取代了16和17世纪中经典的奥斯曼风格，此时对于西方产品的仿制之风也变得更为普遍。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "baroque-and-rococo",
+      "field": "contribution_scope",
+      "span": "S1 §伊兹尼克瓷砖与陶瓷 ¶2",
+      "quote": "这种土耳其洛可可式风格在刺绣等装饰艺术以及建筑设计和内饰中也很常见。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "suleymaniye",
+      "field": "products_services",
+      "span": "S1 §金属工艺 ¶2",
+      "quote": "在奥斯曼帝国时期，伊斯坦布尔的苏雷曼尼亚（Suleymaniye）清真寺周围地区曾是锻造金属的工坊聚集区，那里生产出了高质量的金属制品和火盆，并且传播到了奥斯曼帝国的各个角落。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "suleymaniye",
+      "field": "functions",
+      "span": "S1 §金属工艺 ¶2",
+      "quote": "因为其出色的工匠技艺和吸引目光的外观，它们被称为“苏雷曼尼亚火盆”，且造型多种多样。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "great-turkish-bombard",
+      "field": "occupation",
+      "span": "S1 §武器和船舶 ¶2",
+      "quote": "奥斯曼人的加农炮和射石炮体型巨大，主要用于攻城战役中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "great-turkish-bombard",
+      "field": "contribution_scope",
+      "span": "S1 §武器和船舶 ¶2",
+      "quote": "其中最大的是“大土耳其射石炮”（Great Turkish Bombard），这是一门长达27英尺（长约8.23米）的加农炮，可以发射1,000磅重（约454公斤）的石质炮弹。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantine-2",
+      "field": "functions",
+      "span": "S1 §武器和船舶 ¶3",
+      "quote": "具有讽刺意味的是，奥班最初为康斯坦丁（Constantine）国王效力，而国王却因费用问题回绝了他。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantine-2",
+      "field": "organizational_scope",
+      "span": "S1 §武器和船舶 ¶3",
+      "quote": "康斯坦丁国王万万没有想到这会葬送自己的帝国。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "diwani",
+      "field": "functions",
+      "span": "S1 §书法、图书装饰与印刷 ¶1",
+      "quote": "奥斯曼帝国的手稿被称为“迪瓦尼”（Diwani）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "diwani",
+      "field": "organizational_scope",
+      "span": "S1 §书法、图书装饰与印刷 ¶1",
+      "quote": "该手稿很有可能是因为在苏丹的“迪瓦尼”（内阁、顾问）中广泛使用而得名，他们在所有的公文命令和决议中都使用这种字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "diwani",
+      "field": "organizational_scope",
+      "span": "S1 §书法、图书装饰与印刷 ¶1",
+      "quote": "“Riq'a Diwani”是一种风格，特点是除了字体下半部分，其他的笔画横平竖直，没有多余的装饰；而“Jeli Diwani”的装饰性更浓，字体在一个图形中（如船型）相互交错着书写。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tughra-undated",
+      "field": "format_structure",
+      "span": "S1 §书法、图书装饰与印刷 ¶2",
+      "quote": "另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tughra-undated",
+      "field": "design_analysis",
+      "span": "S1 §书法、图书装饰与印刷 ¶2",
+      "quote": "在阿拉伯语中，图格拉的意思是“封闭的花园”，它发源于苏莱曼统治时期。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "tughra-undated",
+      "field": "design_analysis",
+      "span": "S1 §书法、图书装饰与印刷 ¶2",
+      "quote": "仅为皇家服务的皇室抄写员被称为“tughrakesh”，他们为每个公文文件设计一种新的图格拉。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "tughra-undated",
+      "field": "design_analysis",
+      "span": "S1 §书法、图书装饰与印刷 ¶2",
+      "quote": "在硬币、建筑和官 方公文中都出现过图格拉。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "tughra-undated",
+      "field": "design_analysis",
+      "span": "S1 §书法、图书装饰与印刷 ¶2",
+      "quote": "苏莱曼自己的图格拉用花体阿拉伯文字宣称自己为“永恒的胜利者”（图6.17）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "galileo",
+      "field": "functions",
+      "span": "S1 §10) · 简介 ¶10",
+      "quote": "另一位机械艺术领域的重要思想家是伽利略·伽利莱（Galileo Galilei, 1564—1642年），他因提出地球围绕太阳公转的观点，以及其在机械工程和实践艺术上的著作而闻名于世。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "galileo",
+      "field": "products_services",
+      "span": "S1 §书法、图书装饰与印刷 ¶9",
+      "quote": "《世界之镜》（Haji Khalifa's Jihan-Numah）是伊斯兰世界出版的第一本讨论伽利略（Galileo）、哥白尼（Copernicus）和第谷·布拉赫（Tycho Brahe）观点的书籍。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-92d9d8eb",
+      "field": "functions",
+      "span": "S1 §10) · 简介 ¶1",
+      "quote": "伴随着人文主义和科学技术在欧洲的发展，奥斯曼帝国逐渐崛起，并于15到17世纪早期达到了帝国顶峰，控制了横跨数个大陆的广袤土地。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-92d9d8eb",
+      "field": "organizational_scope",
+      "span": "S1 §10) · 简介 ¶1",
+      "quote": "尽管奥斯曼帝国和欧洲国家文化存在根本性差异，但奥斯曼帝国在建筑、艺术和科技领域中的成就足以与欧洲国家相匹敌。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-92d9d8eb",
+      "field": "organizational_scope",
+      "span": "S1 §10) · 简介 ¶2",
+      "quote": "与奥斯曼帝国不同，欧洲中世纪学者精通希腊罗马文献，但是在15世纪活字印刷术发明之前，这些知识和文献译本都没能得到广泛传播。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-92d9d8eb",
+      "field": "organizational_scope",
+      "span": "S1 §10) · 简介 ¶4",
+      "quote": "奥斯曼帝国同样采取了扩张主义战略，并且为了武力征服的成功，在武器设计和船舶建设上投入巨大精力。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch06-ku-92d9d8eb",
+      "field": "organizational_scope",
+      "span": "S1 §·奥斯曼帝国 ¶1",
+      "quote": "在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "medicis",
+        "field": "membership_rule",
+        "span": "S1 §10) · 简介 ¶15",
+        "claim": "对于梅蒂奇家族这样的富商和银行家也影响颇深",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "medicis",
+        "field": "period_active",
+        "span": "S1 §·意大利 ¶7",
+        "claim": "梅蒂奇家族是佛罗伦萨的主要艺术赞助人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "medicis",
+        "field": "composition_scale",
+        "span": "S1 §·意大利 ¶15",
+        "claim": "只有在符合梅蒂奇家族等贵族或如卢多维克·斯福尔扎等政治人物利益的情况下",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "medicis",
+        "field": "composition_scale",
+        "span": "S1 §意大利#2 ¶3",
+        "claim": "梅蒂奇家族和藏书家们忽视了印刷业在其他地区愈加强烈的重要性",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "medicis",
+        "field": "composition_scale",
+        "span": "S1 §意大利#2 ¶3",
+        "claim": "后者在1480年前后为梅蒂奇家族创作了《韵文圣诗》（Psalter-Hymnal",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "pistoia",
+        "field": "functions",
+        "span": "S1 §·意大利 ¶7",
+        "claim": "为皮斯托亚主教设计陵墓以及圣坛面板上的绘画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "pistoia",
+        "field": "organizational_scope",
+        "span": "S1 §·意大利 ¶9",
+        "claim": "比如皮斯托亚大教堂用以纪念托斯卡纳神职人员尼科洛·佛特格里红衣主教的浮雕",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "colleoni-war",
+        "field": "occupation",
+        "span": "S1 §·意大利 ¶7",
+        "claim": "这是为了纪念“科莱奥尼战争”的结束",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "colleoni-war",
+        "field": "birth_death",
+        "span": "S1 §·意大利 ¶9",
+        "claim": "即之前提到的“科莱奥尼战争”中威尼斯军队皮 图 6.01：安德烈亚·韦罗基奥",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ludovico-sforza",
+        "field": "occupation",
+        "span": "S1 §·意大利 ¶11",
+        "claim": "开始为米兰公爵卢多维克·斯福尔扎服务",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ludovico-sforza",
+        "field": "contribution_scope",
+        "span": "S1 §·意大利 ¶15",
+        "claim": "只有在符合梅蒂奇家族等贵族或如卢多维克·斯福尔扎等政治人物利益的情况下",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "occupation",
+        "span": "S1 §·意大利 ¶12",
+        "claim": "达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "contribution_scope",
+        "span": "S1 §·意大利 ¶12",
+        "claim": "他被列为“公爵阁下的画师与工程师”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "contribution_scope",
+        "span": "S1 §·意大利 ¶13",
+        "claim": "其角色是液压和机械工程师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "contribution_scope",
+        "span": "S1 §·意大利 ¶14",
+        "claim": "他符合当时对“工程师”的职业描述——发明家、复杂机械和设备的设计师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arno",
+        "field": "spatial_scope",
+        "span": "S1 §·意大利 ¶14",
+        "claim": "包括从佛罗伦萨防御工事系统的彻底检修到阿诺河和伦巴第地区的大规模水道工程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arno",
+        "field": "period_role",
+        "span": "S1 §意大利#2 ¶1",
+        "claim": "即曾为美因茨的皮特·舍弗工作的康拉德·斯温海姆（Conrad Sweynheym",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cassone",
+        "field": "functions",
+        "span": "S1 §·意大利 ¶16",
+        "claim": "例如卡索奈长箱或木质婚礼匣子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cassone",
+        "field": "organizational_scope",
+        "span": "S1 §·意大利 ¶16",
+        "claim": "卡索奈长箱一般成对出现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "murano",
+        "field": "definition",
+        "span": "S1 §·意大利 ¶17",
+        "claim": "慕拉诺是现在威尼斯的一座小岛",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "murano",
+        "field": "time_range",
+        "span": "S1 §·意大利 ¶18",
+        "claim": "在慕拉诺的七千多人口中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "murano",
+        "field": "scope_note",
+        "span": "S1 §·意大利 ¶18",
+        "claim": "但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arsenal",
+        "field": "functions",
+        "span": "S1 §·意大利 ¶19",
+        "claim": "这里的军械厂建成于1104年左右",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arsenal",
+        "field": "organizational_scope",
+        "span": "S1 §·意大利 ¶19",
+        "claim": "新军械厂于1320年建成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arsenal",
+        "field": "products_services",
+        "span": "S1 §·意大利 ¶19",
+        "claim": "军械厂采用了领先的工业化手段",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arsenal",
+        "field": "organizational_scope",
+        "span": "S1 §·意大利 ¶20",
+        "claim": "这家军械厂达到了顶峰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arsenal",
+        "field": "organizational_scope",
+        "span": "S1 §·意大利 ¶20",
+        "claim": "第三步是将军械厂制造的各类部件送到各个建造区域中进行安装",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "henry",
+        "field": "relation_to_design",
+        "span": "S1 §·意大利 ¶20",
+        "claim": "军械厂的移动型生产线早于亨利·福特数个世纪",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "henry",
+        "field": "period_role",
+        "span": "S1 §·葡萄牙和西班牙 ¶3",
+        "claim": "这是葡萄牙王子以及航海家亨利用来探索非洲海岸的原创发明（图 6.03）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "caravel",
+        "field": "period",
+        "span": "S1 §·葡萄牙和西班牙 ¶3",
+        "claim": "葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "caravel",
+        "field": "defining_claims",
+        "span": "S1 §·葡萄牙和西班牙 ¶3",
+        "claim": "卡拉维尔轻帆船是一种阔体船只",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "caravel",
+        "field": "defining_claims",
+        "span": "S1 §·葡萄牙和西班牙 ¶4",
+        "claim": "卡拉维尔轻帆船被克拉克大帆船所取代",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "caravel",
+        "field": "defining_claims",
+        "span": "S1 §·葡萄牙和西班牙 ¶6",
+        "claim": "特别是在一种典型的木质 图 6.03：卡拉维尔轻帆船",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "carrack",
+        "field": "functions",
+        "span": "S1 §·葡萄牙和西班牙 ¶4",
+        "claim": "卡拉维尔轻帆船被克拉克大帆船所取代",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "carrack",
+        "field": "products_services",
+        "span": "S1 §·葡萄牙和西班牙 ¶4",
+        "claim": "为了制造克拉克大帆船",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "carrack",
+        "field": "organizational_scope",
+        "span": "S1 §·荷兰 ¶1",
+        "claim": "相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "isabella",
+        "field": "period_role",
+        "span": "S1 §·葡萄牙和西班牙 ¶5",
+        "claim": "西班牙费迪南德国王和伊莎贝拉王后从中受到了启发",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "isabella",
+        "field": "period_role",
+        "span": "S1 §希伯来排版与印刷行业 ¶1",
+        "claim": "在费迪南德国王和伊莎贝拉王后颁布1492年的驱逐令之前",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "caribbean",
+        "field": "period_role",
+        "span": "S1 §·葡萄牙和西班牙 ¶5",
+        "claim": "可是1492年他意外登陆了美洲大陆上的加勒比群岛",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "caribbean",
+        "field": "period_role",
+        "span": "S1 §·英国 ¶6",
+        "claim": "殖民地与加勒比及北美大陆的贸易还是为其提供了一些商业机会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fluitschip",
+        "field": "functions",
+        "span": "S1 §·荷兰 ¶1",
+        "claim": "荷兰发明了快速平底船",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fluitschip",
+        "field": "organizational_scope",
+        "span": "S1 §·荷兰 ¶1",
+        "claim": "快速平底船采用了长窄造型",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fluitschip",
+        "field": "organizational_scope",
+        "span": "S1 §·荷兰 ¶1",
+        "claim": "快速平底船因为要运输谷物、木材等大宗货物而特别设计了货舱",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fluitschip",
+        "field": "organizational_scope",
+        "span": "S1 §·荷兰 ¶1",
+        "claim": "快速平底船所需的船员较少",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "occupation",
+        "span": "S1 §·法国 ¶4",
+        "claim": "特别是在路易十四自1661年开始的漫长统治期间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "span": "S1 §·法国 ¶7",
+        "claim": "路易十四在满足自身奢侈品品位方面却挥霍无度",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "span": "S1 §·法国 ¶7",
+        "claim": "路易十四从他们那里借鉴了整合性室内装饰的思路",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "span": "S1 §·法国 ¶7",
+        "claim": "在路易十四的要求下",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "span": "S1 §·法国 ¶7",
+        "claim": "他为路易十四和玛利亚·特丽莎王后回到巴黎设计了凯旋门",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gobelins",
+        "field": "products_services",
+        "span": "S1 §·法国 ¶7",
+        "claim": "科博特将原先生产挂毯的哥白林厂改造成了家具工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gobelins",
+        "field": "functions",
+        "span": "S1 §·法国 ¶7",
+        "claim": "哥白林厂的地位被提升为“皇家家具 工厂之冠”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gobelins",
+        "field": "organizational_scope",
+        "span": "S1 §·法国 ¶8",
+        "claim": "除了指导哥白林厂的工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gobelins",
+        "field": "organizational_scope",
+        "span": "S1 §·英国 ¶8",
+        "claim": "与哥白林厂只为路易十四、王室和政府生产家具不同",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gobelins",
+        "field": "organizational_scope",
+        "span": "S1 §·英国 ¶12",
+        "claim": "英国王室还要求获取模仿安德烈·查尔斯·布勒以及法国哥白林厂其他设计师设计的刻工精细 的镀金家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "serrurier-de-roi",
+        "field": "occupation",
+        "span": "S1 §10) · 简介 ¶16",
+        "claim": "农民中数量最多的工匠是铁匠或木匠",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "serrurier-de-roi",
+        "field": "birth_death",
+        "span": "S1 §·法国 ¶8",
+        "claim": "他获得了“国王铁匠”的称号",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "english-boulle",
+        "field": "birth_death",
+        "span": "S1 §·法国 ¶9",
+        "claim": "安德烈·查尔斯·布勒的风格与之联系最紧密",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "english-boulle",
+        "field": "occupation",
+        "span": "S1 §·法国 ¶9",
+        "claim": "被称作“布勒风格”（boulle",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "english-boulle",
+        "field": "contribution_scope",
+        "span": "S1 §·法国 ¶9",
+        "claim": "布勒风格的特点是精致的表层装饰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "english-boulle",
+        "field": "contribution_scope",
+        "span": "S1 §·法国 ¶9",
+        "claim": "布勒还研究了印度和南美进口木质的适用性",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "english-boulle",
+        "field": "contribution_scope",
+        "span": "S1 §·法国 ¶9",
+        "claim": "并保留了布勒对于外域材料的特殊偏好",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "publication_year",
+        "span": "S1 §德国 ¶9",
+        "claim": "古腾堡为了完成第一本《圣经》的印刷做出了一系列努力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "bibliographic_boundary",
+        "span": "S1 §德国 ¶9",
+        "claim": "而当古腾堡决定开始《圣经》的印刷工作时",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "contents",
+        "span": "S1 §德国 ¶10",
+        "claim": "正当古腾堡即将完成《圣经》的印刷工作之时",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "contents",
+        "span": "S1 §德国 ¶11",
+        "claim": "福斯特与皮特达成共同印刷《圣经》的协议",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "contents",
+        "span": "S1 §德国 ¶12",
+        "claim": "舍弗也设计了大号字体《圣经》中相当多的内容（彩图14）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cicero",
+        "field": "functions",
+        "span": "S1 §德国 ¶13",
+        "claim": "以及西塞罗的《论责任》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "cicero",
+        "field": "organizational_scope",
+        "span": "S1 §意大利#2 ¶1",
+        "claim": "这里最重要的两本书是西塞罗的《论雄辩家》和圣奥古斯丁的《上帝之城》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "latin-psalter",
+        "field": "bibliographic_boundary",
+        "span": "S1 §德国 ¶13",
+        "claim": "如大字母版本的《拉丁诗集》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "latin-psalter",
+        "field": "contents",
+        "span": "S1 §德国 ¶17",
+        "claim": "虽然福斯特和舍弗在《拉丁诗集》中希望添加彩色印刷",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-df440fd6",
+        "field": "publication_year",
+        "span": "S1 §德国 ¶18",
+        "claim": "最出名的一本插图书是1493年出版的《纽伦堡纪事》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-df440fd6",
+        "field": "contents",
+        "span": "S1 §德国 ¶18",
+        "claim": "六百页的《纽伦堡纪事》是哈特曼·斯科德对从创世纪开始的世界历史的宏伟叙述",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-df440fd6",
+        "field": "bibliographic_boundary",
+        "span": "S1 §意大利#2 ¶75",
+        "claim": "它与六年前安东·克伯格出版的《纽伦堡纪事》中拥挤的排版形成了鲜明的对比",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-9dc4edfd",
+        "field": "publication_year",
+        "span": "S1 §德国 ¶62",
+        "claim": "早期在威尼斯印刷的阿拉伯语版《古兰经》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-9dc4edfd",
+        "field": "bibliographic_boundary",
+        "span": "S1 §书法、图书装饰与印刷 ¶1",
+        "claim": "它在《古兰经》的复制工作中不受待见",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-9dc4edfd",
+        "field": "contents",
+        "span": "S1 §书法、图书装饰与印刷 ¶7",
+        "claim": "宗教领袖为印刷行业可能会排挤大量以抄写《古兰经》为生的抄写员而担忧",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "old-testament",
+        "field": "bibliographic_boundary",
+        "span": "S1 §德国 ¶63",
+        "claim": "特别是其《死亡之舞》系列以及《旧约全书》中的作品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "old-testament",
+        "field": "contents",
+        "span": "S1 §希伯来排版与印刷行业 ¶1",
+        "claim": "译者注：《旧约全书》前五卷）的评论",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aldine",
+        "field": "founded",
+        "span": "S1 §意大利#2 ¶44",
+        "claim": "他在1494年成立了阿尔丁出版社",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aldine",
+        "field": "products_services",
+        "span": "S1 §意大利#2 ¶44",
+        "claim": "阿尔丁出版社的重要成就之一是1502年出版了文艺复兴时期著名诗人但丁·阿利吉耶里的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aldine",
+        "field": "organizational_scope",
+        "span": "S1 §意大利#2 ¶50",
+        "claim": "其中一种用于阿尔丁出版社的重要图书",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aldine",
+        "field": "organizational_scope",
+        "span": "S1 §法国#2 ¶2",
+        "claim": "托里还是从阿尔丁风格延伸发展出了自己的设计思路",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-fb85f7c7",
+        "field": "bibliographic_boundary",
+        "span": "S1 §意大利#2 ¶50",
+        "claim": "如文艺复兴时期作家弗兰西斯科·克罗纳的《寻爱绮梦》（Hypnerotomachia Poliphili",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-fb85f7c7",
+        "field": "contents",
+        "span": "S1 §意大利#2 ¶75",
+        "claim": "《寻爱绮梦》的简洁排版为插图本设定了一种新的优雅标准",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-fb85f7c7",
+        "field": "contents",
+        "span": "S1 §意大利#2 ¶75",
+        "claim": "宽阔的行间距设计帮助《寻爱绮梦》提高了印刷质量",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "augsburg",
+        "field": "historical_context",
+        "span": "S1 §意大利#2 ¶76",
+        "claim": "拉特多特是一位来自奥格斯堡的印刷大师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "augsburg",
+        "field": "period_developed",
+        "span": "S1 §意大利#2 ¶76",
+        "claim": "并于1486年回到奥格斯堡后公开发行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "champ-fleury",
+        "field": "publication_year",
+        "span": "S1 §法国#2 ¶3",
+        "claim": "托里完成了一件重要的字体创作——《鲜花遍野》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "champ-fleury",
+        "field": "core_arguments",
+        "span": "S1 §法国#2 ¶3",
+        "claim": "《鲜花遍野》是以字体为主题的第一份理论文本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "luther",
+        "field": "functions",
+        "span": "S1 §德国 ¶20",
+        "claim": "改革中一个主要人物是德国牧师和学者马丁·路德",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "luther",
+        "field": "organizational_scope",
+        "span": "S1 §低地国家 ¶3",
+        "claim": "这里的大部分印刷商是从诸如法兰克福的卢瑟铸字厂等购买字模",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seville",
+        "field": "founded",
+        "span": "S1 §低地国家 ¶4",
+        "claim": "1502年他在塞维利亚成立了一家出版社",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "seville",
+        "field": "functions",
+        "span": "S1 §低地国家 ¶4",
+        "claim": "在塞维利亚这座美洲贸易聚集的商业港口城市里",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "soncinos",
+        "field": "products_services",
+        "span": "S1 §希伯来排版与印刷行业 ¶2",
+        "claim": "以及另外一个德国印刷匠家庭——一位父亲和两个儿子迁到克雷蒙纳附近的松奇诺",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "soncinos",
+        "field": "historical_role",
+        "span": "S1 §希伯来排版与印刷行业 ¶2",
+        "claim": "他沿用了松奇诺的字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "francesco-griffo",
+        "field": "birth_death",
+        "span": "S1 §意大利#2 ¶49",
+        "claim": "其设计师是博洛尼亚的弗兰西斯科·格里夫",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "francesco-griffo",
+        "field": "occupation",
+        "span": "S1 §希伯来排版与印刷行业 ¶2",
+        "claim": "例如弗兰西斯科·格里夫使用活字印刷的《彼得拉克诗集》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-cd2b1c51",
+        "field": "publication_year",
+        "span": "S1 §后续进展 ¶5",
+        "claim": "但最古老的正式报纸《通告——报道或新闻报》在德国的沃尔芬比特尔发行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-cd2b1c51",
+        "field": "bibliographic_boundary",
+        "span": "S1 §后续进展 ¶6",
+        "claim": "新闻报纸的出现意味着大部分民众可以获知发生在自己身边的事件消息",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ottoman",
+        "field": "functions",
+        "span": "S1 §10) · 简介 ¶1",
+        "claim": "奥斯曼帝国逐渐崛起",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "span": "S1 §10) · 简介 ¶1",
+        "claim": "但奥斯曼帝国在建筑、艺术和科技领域中的成就足以与欧洲国家相匹敌",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "span": "S1 §10) · 简介 ¶2",
+        "claim": "与奥斯曼帝国不同",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "span": "S1 §10) · 简介 ¶4",
+        "claim": "奥斯曼帝国同样采取了扩张主义战略",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "span": "S1 §·奥斯曼帝国 ¶1",
+        "claim": "奥斯曼帝国是世界上最强大的国家之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "occupation",
+        "span": "S1 §·奥斯曼帝国 ¶2",
+        "claim": "这使得指挥围攻君士坦丁堡的穆罕默德二世成了穆斯林世界最强大的君主",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "birth_death",
+        "span": "S1 §·奥斯曼帝国 ¶5",
+        "claim": "穆罕默德二世（1453—1481年）统治之后的一个世纪中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "contribution_scope",
+        "span": "S1 §武器和船舶 ¶3",
+        "claim": "他效忠于穆罕默德二世",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "contribution_scope",
+        "span": "S1 §武器和船舶 ¶5",
+        "claim": "穆罕默德二世在君士坦丁堡战役胜利之后建成了另一座",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "contribution_scope",
+        "span": "S1 §书法、图书装饰与印刷 ¶4",
+        "claim": "经过装饰绘有插画的书籍由之前提到的皇家画室或穆罕默德二世期间成立的皇家画坊生产",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "topkapi-palace",
+        "field": "occupation",
+        "span": "S1 §·奥斯曼帝国 ¶4",
+        "claim": "值得一提的仅有1465年建成的托普卡皮宫殿",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "topkapi-palace",
+        "field": "contribution_scope",
+        "span": "S1 §·奥斯曼帝国 ¶4",
+        "claim": "托普卡皮宫殿征用了大量能工巧匠来完成石工、木工和其他基础建设工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bayezid-ii",
+        "field": "occupation",
+        "span": "S1 §·奥斯曼帝国 ¶5",
+        "claim": "在平凡无奇的巴耶济德二世之后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bayezid-ii",
+        "field": "contribution_scope",
+        "span": "S1 §武器和船舶 ¶2",
+        "claim": "火器上的重要进步出现于巴耶济德二世统治时期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "selim-i",
+        "field": "occupation",
+        "span": "S1 §·奥斯曼帝国 ¶5",
+        "claim": "塞利姆一世在1512至1520年统治期间恢复了武力征服的文化",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "selim-i",
+        "field": "birth_death",
+        "span": "S1 §·奥斯曼帝国 ¶6",
+        "claim": "在塞利姆一世之子苏莱曼（Suleiman, 1520—1566年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "selim-i",
+        "field": "contribution_scope",
+        "span": "S1 §伊兹尼克瓷砖与陶瓷 ¶1",
+        "claim": "小镇受到了塞利姆一世的青睐",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ehl-i-hiref",
+        "field": "functions",
+        "span": "S1 §·奥斯曼帝国 ¶7",
+        "claim": "“才艺人协会”的许多皇家艺人和工匠团体在宫廷中繁盛起来",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ehl-i-hiref",
+        "field": "organizational_scope",
+        "span": "S1 §·奥斯曼帝国 ¶8",
+        "claim": "在帝国艺人和工匠团体中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "baroque-and-rococo",
+        "field": "occupation",
+        "span": "S1 §伊兹尼克瓷砖与陶瓷 ¶2",
+        "claim": "欧洲的巴洛克和洛可可风格取代了16和17世纪中经典的奥斯曼风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "baroque-and-rococo",
+        "field": "contribution_scope",
+        "span": "S1 §伊兹尼克瓷砖与陶瓷 ¶2",
+        "claim": "这种土耳其洛可可式风格在刺绣等装饰艺术以及建筑设计和内饰中也很常见",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "suleymaniye",
+        "field": "products_services",
+        "span": "S1 §金属工艺 ¶2",
+        "claim": "伊斯坦布尔的苏雷曼尼亚清真寺周围地区曾是锻造金属的工坊聚集区",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "suleymaniye",
+        "field": "functions",
+        "span": "S1 §金属工艺 ¶2",
+        "claim": "它们被称为“苏雷曼尼亚火盆”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-turkish-bombard",
+        "field": "occupation",
+        "span": "S1 §武器和船舶 ¶2",
+        "claim": "奥斯曼人的加农炮和射石炮体型巨大",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-turkish-bombard",
+        "field": "contribution_scope",
+        "span": "S1 §武器和船舶 ¶2",
+        "claim": "其中最大的是“大土耳其射石炮”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "constantine-2",
+        "field": "functions",
+        "span": "S1 §武器和船舶 ¶3",
+        "claim": "奥班最初为康斯坦丁国王效力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "constantine-2",
+        "field": "organizational_scope",
+        "span": "S1 §武器和船舶 ¶3",
+        "claim": "康斯坦丁国王万万没有想到这会葬送自己的帝国",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "diwani",
+        "field": "functions",
+        "span": "S1 §书法、图书装饰与印刷 ¶1",
+        "claim": "奥斯曼帝国的手稿被称为“迪瓦尼”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "diwani",
+        "field": "organizational_scope",
+        "span": "S1 §书法、图书装饰与印刷 ¶1",
+        "claim": "该手稿很有可能是因为在苏丹的“迪瓦尼”（内阁、顾问）中广泛使用而得名",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "diwani",
+        "field": "organizational_scope",
+        "span": "S1 §书法、图书装饰与印刷 ¶1",
+        "claim": "字体在一个图形中（如船型）相互交错着书写",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "format_structure",
+        "span": "S1 §书法、图书装饰与印刷 ¶2",
+        "claim": "图格拉等同于玉玺图章或皇家印章",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "span": "S1 §书法、图书装饰与印刷 ¶2",
+        "claim": "图格拉的意思是“封闭的花园”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "span": "S1 §书法、图书装饰与印刷 ¶2",
+        "claim": "他们为每个公文文件设计一种新的图格拉",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "span": "S1 §书法、图书装饰与印刷 ¶2",
+        "claim": "在硬币、建筑和官 方公文中都出现过图格拉",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "span": "S1 §书法、图书装饰与印刷 ¶2",
+        "claim": "苏莱曼自己的图格拉用花体阿拉伯文字宣称自己为“永恒的胜利者”（图6.17）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "galileo",
+        "field": "functions",
+        "span": "S1 §10) · 简介 ¶10",
+        "claim": "另一位机械艺术领域的重要思想家是伽利略·伽利莱",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "galileo",
+        "field": "products_services",
+        "span": "S1 §书法、图书装饰与印刷 ¶9",
+        "claim": "《世界之镜》是伊斯兰世界出版的第一本讨论伽利略、哥白尼和第谷·布拉赫观点的书籍",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "functions",
+        "span": "S1 §10) · 简介 ¶1",
+        "claim": "奥斯曼帝国逐渐崛起",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "span": "S1 §10) · 简介 ¶1",
+        "claim": "但奥斯曼帝国在建筑、艺术和科技领域中的成就足以与欧洲国家相匹敌",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "span": "S1 §10) · 简介 ¶2",
+        "claim": "与奥斯曼帝国不同",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "span": "S1 §10) · 简介 ¶4",
+        "claim": "奥斯曼帝国同样采取了扩张主义战略",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "span": "S1 §·奥斯曼帝国 ¶1",
+        "claim": "奥斯曼帝国是世界上最强大的国家之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "medicis",
+        "field": "membership_rule",
+        "claim": "对于梅蒂奇家族这样的富商和银行家也影响颇深",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "medicis",
+        "field": "period_active",
+        "claim": "梅蒂奇家族是佛罗伦萨的主要艺术赞助人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "medicis",
+        "field": "composition_scale",
+        "claim": "只有在符合梅蒂奇家族等贵族或如卢多维克·斯福尔扎等政治人物利益的情况下",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "partial",
+            "reason": "S1 §意大利 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "medicis",
+        "field": "composition_scale",
+        "claim": "梅蒂奇家族和藏书家们忽视了印刷业在其他地区愈加强烈的重要性",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "medicis",
+        "field": "composition_scale",
+        "claim": "后者在1480年前后为梅蒂奇家族创作了《韵文圣诗》（Psalter-Hymnal",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "pistoia",
+        "field": "functions",
+        "claim": "为皮斯托亚主教设计陵墓以及圣坛面板上的绘画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "pistoia",
+        "field": "organizational_scope",
+        "claim": "比如皮斯托亚大教堂用以纪念托斯卡纳神职人员尼科洛·佛特格里红衣主教的浮雕",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "colleoni-war",
+        "field": "occupation",
+        "claim": "这是为了纪念“科莱奥尼战争”的结束",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "colleoni-war",
+        "field": "birth_death",
+        "claim": "即之前提到的“科莱奥尼战争”中威尼斯军队皮 图 6.01：安德烈亚·韦罗基奥",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ludovico-sforza",
+        "field": "occupation",
+        "claim": "开始为米兰公爵卢多维克·斯福尔扎服务",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ludovico-sforza",
+        "field": "contribution_scope",
+        "claim": "只有在符合梅蒂奇家族等贵族或如卢多维克·斯福尔扎等政治人物利益的情况下",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "partial",
+            "reason": "S1 §意大利 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "occupation",
+        "claim": "达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "contribution_scope",
+        "claim": "他被列为“公爵阁下的画师与工程师”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "contribution_scope",
+        "claim": "其角色是液压和机械工程师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "painter-and-engineer-of-the-duke",
+        "field": "contribution_scope",
+        "claim": "他符合当时对“工程师”的职业描述——发明家、复杂机械和设备的设计师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arno",
+        "field": "spatial_scope",
+        "claim": "包括从佛罗伦萨防御工事系统的彻底检修到阿诺河和伦巴第地区的大规模水道工程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arno",
+        "field": "period_role",
+        "claim": "即曾为美因茨的皮特·舍弗工作的康拉德·斯温海姆（Conrad Sweynheym",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cassone",
+        "field": "functions",
+        "claim": "例如卡索奈长箱或木质婚礼匣子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cassone",
+        "field": "organizational_scope",
+        "claim": "卡索奈长箱一般成对出现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "murano",
+        "field": "definition",
+        "claim": "慕拉诺是现在威尼斯的一座小岛",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "murano",
+        "field": "time_range",
+        "claim": "在慕拉诺的七千多人口中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "murano",
+        "field": "scope_note",
+        "claim": "但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arsenal",
+        "field": "functions",
+        "claim": "这里的军械厂建成于1104年左右",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶19 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arsenal",
+        "field": "organizational_scope",
+        "claim": "新军械厂于1320年建成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶19 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arsenal",
+        "field": "products_services",
+        "claim": "军械厂采用了领先的工业化手段",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶19 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arsenal",
+        "field": "organizational_scope",
+        "claim": "这家军械厂达到了顶峰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arsenal",
+        "field": "organizational_scope",
+        "claim": "第三步是将军械厂制造的各类部件送到各个建造区域中进行安装",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "henry",
+        "field": "relation_to_design",
+        "claim": "军械厂的移动型生产线早于亨利·福特数个世纪",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "henry",
+        "field": "period_role",
+        "claim": "这是葡萄牙王子以及航海家亨利用来探索非洲海岸的原创发明（图 6.03）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "caravel",
+        "field": "period",
+        "claim": "葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "caravel",
+        "field": "defining_claims",
+        "claim": "卡拉维尔轻帆船是一种阔体船只",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "caravel",
+        "field": "defining_claims",
+        "claim": "卡拉维尔轻帆船被克拉克大帆船所取代",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "caravel",
+        "field": "defining_claims",
+        "claim": "特别是在一种典型的木质 图 6.03：卡拉维尔轻帆船",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "carrack",
+        "field": "functions",
+        "claim": "卡拉维尔轻帆船被克拉克大帆船所取代",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "carrack",
+        "field": "products_services",
+        "claim": "为了制造克拉克大帆船",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "carrack",
+        "field": "organizational_scope",
+        "claim": "相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §荷兰 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "isabella",
+        "field": "period_role",
+        "claim": "西班牙费迪南德国王和伊莎贝拉王后从中受到了启发",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "isabella",
+        "field": "period_role",
+        "claim": "在费迪南德国王和伊莎贝拉王后颁布1492年的驱逐令之前",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §希伯来排版与印刷行业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "caribbean",
+        "field": "period_role",
+        "claim": "可是1492年他意外登陆了美洲大陆上的加勒比群岛",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §葡萄牙和西班牙 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "caribbean",
+        "field": "period_role",
+        "claim": "殖民地与加勒比及北美大陆的贸易还是为其提供了一些商业机会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §英国 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fluitschip",
+        "field": "functions",
+        "claim": "荷兰发明了快速平底船",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §荷兰 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fluitschip",
+        "field": "organizational_scope",
+        "claim": "快速平底船采用了长窄造型",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §荷兰 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fluitschip",
+        "field": "organizational_scope",
+        "claim": "快速平底船因为要运输谷物、木材等大宗货物而特别设计了货舱",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §荷兰 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fluitschip",
+        "field": "organizational_scope",
+        "claim": "快速平底船所需的船员较少",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §荷兰 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "occupation",
+        "claim": "特别是在路易十四自1661年开始的漫长统治期间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "claim": "路易十四在满足自身奢侈品品位方面却挥霍无度",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "claim": "路易十四从他们那里借鉴了整合性室内装饰的思路",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "claim": "在路易十四的要求下",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xiv",
+        "field": "contribution_scope",
+        "claim": "他为路易十四和玛利亚·特丽莎王后回到巴黎设计了凯旋门",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gobelins",
+        "field": "products_services",
+        "claim": "科博特将原先生产挂毯的哥白林厂改造成了家具工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gobelins",
+        "field": "functions",
+        "claim": "哥白林厂的地位被提升为“皇家家具 工厂之冠”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gobelins",
+        "field": "organizational_scope",
+        "claim": "除了指导哥白林厂的工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gobelins",
+        "field": "organizational_scope",
+        "claim": "与哥白林厂只为路易十四、王室和政府生产家具不同",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §英国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gobelins",
+        "field": "organizational_scope",
+        "claim": "英国王室还要求获取模仿安德烈·查尔斯·布勒以及法国哥白林厂其他设计师设计的刻工精细 的镀金家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §英国 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "serrurier-de-roi",
+        "field": "occupation",
+        "claim": "农民中数量最多的工匠是铁匠或木匠",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "serrurier-de-roi",
+        "field": "birth_death",
+        "claim": "他获得了“国王铁匠”的称号",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "english-boulle",
+        "field": "birth_death",
+        "claim": "安德烈·查尔斯·布勒的风格与之联系最紧密",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "english-boulle",
+        "field": "occupation",
+        "claim": "被称作“布勒风格”（boulle",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "english-boulle",
+        "field": "contribution_scope",
+        "claim": "布勒风格的特点是精致的表层装饰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "english-boulle",
+        "field": "contribution_scope",
+        "claim": "布勒还研究了印度和南美进口木质的适用性",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "english-boulle",
+        "field": "contribution_scope",
+        "claim": "并保留了布勒对于外域材料的特殊偏好",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "publication_year",
+        "claim": "古腾堡为了完成第一本《圣经》的印刷做出了一系列努力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "bibliographic_boundary",
+        "claim": "而当古腾堡决定开始《圣经》的印刷工作时",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "contents",
+        "claim": "正当古腾堡即将完成《圣经》的印刷工作之时",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "contents",
+        "claim": "福斯特与皮特达成共同印刷《圣经》的协议",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-1b41aa8f",
+        "field": "contents",
+        "claim": "舍弗也设计了大号字体《圣经》中相当多的内容（彩图14）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cicero",
+        "field": "functions",
+        "claim": "以及西塞罗的《论责任》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "cicero",
+        "field": "organizational_scope",
+        "claim": "这里最重要的两本书是西塞罗的《论雄辩家》和圣奥古斯丁的《上帝之城》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "latin-psalter",
+        "field": "bibliographic_boundary",
+        "claim": "如大字母版本的《拉丁诗集》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "latin-psalter",
+        "field": "contents",
+        "claim": "虽然福斯特和舍弗在《拉丁诗集》中希望添加彩色印刷",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-df440fd6",
+        "field": "publication_year",
+        "claim": "最出名的一本插图书是1493年出版的《纽伦堡纪事》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-df440fd6",
+        "field": "contents",
+        "claim": "六百页的《纽伦堡纪事》是哈特曼·斯科德对从创世纪开始的世界历史的宏伟叙述",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-df440fd6",
+        "field": "bibliographic_boundary",
+        "claim": "它与六年前安东·克伯格出版的《纽伦堡纪事》中拥挤的排版形成了鲜明的对比",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶75 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-9dc4edfd",
+        "field": "publication_year",
+        "claim": "早期在威尼斯印刷的阿拉伯语版《古兰经》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶62 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-9dc4edfd",
+        "field": "bibliographic_boundary",
+        "claim": "它在《古兰经》的复制工作中不受待见",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-9dc4edfd",
+        "field": "contents",
+        "claim": "宗教领袖为印刷行业可能会排挤大量以抄写《古兰经》为生的抄写员而担忧",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "partial",
+            "reason": "S1 §书法、图书装饰与印刷 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "old-testament",
+        "field": "bibliographic_boundary",
+        "claim": "特别是其《死亡之舞》系列以及《旧约全书》中的作品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶63 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "old-testament",
+        "field": "contents",
+        "claim": "译者注：《旧约全书》前五卷）的评论",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §希伯来排版与印刷行业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aldine",
+        "field": "founded",
+        "claim": "他在1494年成立了阿尔丁出版社",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶44 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aldine",
+        "field": "products_services",
+        "claim": "阿尔丁出版社的重要成就之一是1502年出版了文艺复兴时期著名诗人但丁·阿利吉耶里的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶44 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aldine",
+        "field": "organizational_scope",
+        "claim": "其中一种用于阿尔丁出版社的重要图书",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶50 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aldine",
+        "field": "organizational_scope",
+        "claim": "托里还是从阿尔丁风格延伸发展出了自己的设计思路",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "partial",
+            "reason": "S1 §法国 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch06-ku-fb85f7c7",
+        "field": "bibliographic_boundary",
+        "claim": "如文艺复兴时期作家弗兰西斯科·克罗纳的《寻爱绮梦》（Hypnerotomachia Poliphili",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶50 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-fb85f7c7",
+        "field": "contents",
+        "claim": "《寻爱绮梦》的简洁排版为插图本设定了一种新的优雅标准",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶75 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-fb85f7c7",
+        "field": "contents",
+        "claim": "宽阔的行间距设计帮助《寻爱绮梦》提高了印刷质量",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶75 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "augsburg",
+        "field": "historical_context",
+        "claim": "拉特多特是一位来自奥格斯堡的印刷大师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶76 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "augsburg",
+        "field": "period_developed",
+        "claim": "并于1486年回到奥格斯堡后公开发行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶76 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "champ-fleury",
+        "field": "publication_year",
+        "claim": "托里完成了一件重要的字体创作——《鲜花遍野》",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "partial",
+            "reason": "S1 §法国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "champ-fleury",
+        "field": "core_arguments",
+        "claim": "《鲜花遍野》是以字体为主题的第一份理论文本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "luther",
+        "field": "functions",
+        "claim": "改革中一个主要人物是德国牧师和学者马丁·路德",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "luther",
+        "field": "organizational_scope",
+        "claim": "这里的大部分印刷商是从诸如法兰克福的卢瑟铸字厂等购买字模",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §低地国家 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seville",
+        "field": "founded",
+        "claim": "1502年他在塞维利亚成立了一家出版社",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §低地国家 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "seville",
+        "field": "functions",
+        "claim": "在塞维利亚这座美洲贸易聚集的商业港口城市里",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §低地国家 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "soncinos",
+        "field": "products_services",
+        "claim": "以及另外一个德国印刷匠家庭——一位父亲和两个儿子迁到克雷蒙纳附近的松奇诺",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §希伯来排版与印刷行业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "soncinos",
+        "field": "historical_role",
+        "claim": "他沿用了松奇诺的字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §希伯来排版与印刷行业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "francesco-griffo",
+        "field": "birth_death",
+        "claim": "其设计师是博洛尼亚的弗兰西斯科·格里夫",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §意大利 ¶49 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "francesco-griffo",
+        "field": "occupation",
+        "claim": "例如弗兰西斯科·格里夫使用活字印刷的《彼得拉克诗集》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §希伯来排版与印刷行业 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-cd2b1c51",
+        "field": "publication_year",
+        "claim": "但最古老的正式报纸《通告——报道或新闻报》在德国的沃尔芬比特尔发行",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "partial",
+            "reason": "S1 §后续进展 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch06-ku-cd2b1c51",
+        "field": "bibliographic_boundary",
+        "claim": "新闻报纸的出现意味着大部分民众可以获知发生在自己身边的事件消息",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §后续进展 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ottoman",
+        "field": "functions",
+        "claim": "奥斯曼帝国逐渐崛起",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "claim": "但奥斯曼帝国在建筑、艺术和科技领域中的成就足以与欧洲国家相匹敌",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "claim": "与奥斯曼帝国不同",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "claim": "奥斯曼帝国同样采取了扩张主义战略",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ottoman",
+        "field": "organizational_scope",
+        "claim": "奥斯曼帝国是世界上最强大的国家之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "occupation",
+        "claim": "这使得指挥围攻君士坦丁堡的穆罕默德二世成了穆斯林世界最强大的君主",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "birth_death",
+        "claim": "穆罕默德二世（1453—1481年）统治之后的一个世纪中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "contribution_scope",
+        "claim": "他效忠于穆罕默德二世",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §武器和船舶 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "contribution_scope",
+        "claim": "穆罕默德二世在君士坦丁堡战役胜利之后建成了另一座",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §武器和船舶 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mehmed-ii",
+        "field": "contribution_scope",
+        "claim": "经过装饰绘有插画的书籍由之前提到的皇家画室或穆罕默德二世期间成立的皇家画坊生产",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "topkapi-palace",
+        "field": "occupation",
+        "claim": "值得一提的仅有1465年建成的托普卡皮宫殿",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "topkapi-palace",
+        "field": "contribution_scope",
+        "claim": "托普卡皮宫殿征用了大量能工巧匠来完成石工、木工和其他基础建设工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bayezid-ii",
+        "field": "occupation",
+        "claim": "在平凡无奇的巴耶济德二世之后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bayezid-ii",
+        "field": "contribution_scope",
+        "claim": "火器上的重要进步出现于巴耶济德二世统治时期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §武器和船舶 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "selim-i",
+        "field": "occupation",
+        "claim": "塞利姆一世在1512至1520年统治期间恢复了武力征服的文化",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "selim-i",
+        "field": "birth_death",
+        "claim": "在塞利姆一世之子苏莱曼（Suleiman, 1520—1566年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "selim-i",
+        "field": "contribution_scope",
+        "claim": "小镇受到了塞利姆一世的青睐",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §伊兹尼克瓷砖与陶瓷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ehl-i-hiref",
+        "field": "functions",
+        "claim": "“才艺人协会”的许多皇家艺人和工匠团体在宫廷中繁盛起来",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ehl-i-hiref",
+        "field": "organizational_scope",
+        "claim": "在帝国艺人和工匠团体中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "baroque-and-rococo",
+        "field": "occupation",
+        "claim": "欧洲的巴洛克和洛可可风格取代了16和17世纪中经典的奥斯曼风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §伊兹尼克瓷砖与陶瓷 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "baroque-and-rococo",
+        "field": "contribution_scope",
+        "claim": "这种土耳其洛可可式风格在刺绣等装饰艺术以及建筑设计和内饰中也很常见",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §伊兹尼克瓷砖与陶瓷 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "suleymaniye",
+        "field": "products_services",
+        "claim": "伊斯坦布尔的苏雷曼尼亚清真寺周围地区曾是锻造金属的工坊聚集区",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §金属工艺 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "suleymaniye",
+        "field": "functions",
+        "claim": "它们被称为“苏雷曼尼亚火盆”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §金属工艺 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-turkish-bombard",
+        "field": "occupation",
+        "claim": "奥斯曼人的加农炮和射石炮体型巨大",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §武器和船舶 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-turkish-bombard",
+        "field": "contribution_scope",
+        "claim": "其中最大的是“大土耳其射石炮”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §武器和船舶 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "constantine-2",
+        "field": "functions",
+        "claim": "奥班最初为康斯坦丁国王效力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §武器和船舶 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "constantine-2",
+        "field": "organizational_scope",
+        "claim": "康斯坦丁国王万万没有想到这会葬送自己的帝国",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §武器和船舶 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "diwani",
+        "field": "functions",
+        "claim": "奥斯曼帝国的手稿被称为“迪瓦尼”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "diwani",
+        "field": "organizational_scope",
+        "claim": "该手稿很有可能是因为在苏丹的“迪瓦尼”（内阁、顾问）中广泛使用而得名",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "partial",
+            "reason": "S1 §书法、图书装饰与印刷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "diwani",
+        "field": "organizational_scope",
+        "claim": "字体在一个图形中（如船型）相互交错着书写",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "format_structure",
+        "claim": "图格拉等同于玉玺图章或皇家印章",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "claim": "图格拉的意思是“封闭的花园”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "claim": "他们为每个公文文件设计一种新的图格拉",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "claim": "在硬币、建筑和官 方公文中都出现过图格拉",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tughra-undated",
+        "field": "design_analysis",
+        "claim": "苏莱曼自己的图格拉用花体阿拉伯文字宣称自己为“永恒的胜利者”（图6.17）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "galileo",
+        "field": "functions",
+        "claim": "另一位机械艺术领域的重要思想家是伽利略·伽利莱",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "galileo",
+        "field": "products_services",
+        "claim": "《世界之镜》是伊斯兰世界出版的第一本讨论伽利略、哥白尼和第谷·布拉赫观点的书籍",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §书法、图书装饰与印刷 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "functions",
+        "claim": "奥斯曼帝国逐渐崛起",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "claim": "但奥斯曼帝国在建筑、艺术和科技领域中的成就足以与欧洲国家相匹敌",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "claim": "与奥斯曼帝国不同",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "claim": "奥斯曼帝国同样采取了扩张主义战略",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §10)·简介 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch06-ku-92d9d8eb",
+        "field": "organizational_scope",
+        "claim": "奥斯曼帝国是世界上最强大的国家之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch06",
+            "verdict": "supported",
+            "reason": "S1 §奥斯曼帝国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

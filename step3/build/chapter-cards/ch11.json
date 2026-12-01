@@ -1,0 +1,3505 @@
+{
+  "chapter": 11,
+  "title": "第11章 博览会时代：英国之外的欧洲",
+  "source": "step3/source/chapter-11.md",
+  "sha256": "da6916f4a74a614c365d9bd4c5e1a2cc7e77be0811f8e3f3dc0fc63afb226c20",
+  "cards": [
+    {
+      "slug": "kunstgewerbe",
+      "path": "step3/build/units/institutions/kunstgewerbe.md",
+      "ku_id": "units/institutions/kunstgewerbe",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "实用艺术（Kunstgewerbe）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kunstgewerbeschule",
+      "path": "step3/build/units/institutions/kunstgewerbeschule.md",
+      "ku_id": "units/institutions/kunstgewerbeschule",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "应用艺术学校（Kunstgewerbeschule）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch11-ku-4d0de302",
+      "path": "step3/build/units/publications/ch11-ku-4d0de302.md",
+      "ku_id": "units/publications/ch11-ku-4d0de302",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "工作室（第11章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch11-ku-ad855c4c",
+      "path": "step3/build/units/publications/ch11-ku-ad855c4c.md",
+      "ku_id": "units/publications/ch11-ku-ad855c4c",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "红磨坊（第11章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch11-ku-41460032",
+      "path": "step3/build/units/persons/ch11-ku-41460032.md",
+      "ku_id": "units/persons/ch11-ku-41460032",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "工业博览会（Die Deutsche Kunst und Kunstindustrie-Ausstellung）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "j-l-lobmeyr",
+      "path": "step3/build/units/persons/j-l-lobmeyr.md",
+      "ku_id": "units/persons/j-l-lobmeyr",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "罗伯麦（J. & L. Lobmeyr）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "fritz",
+      "path": "step3/build/units/institutions/fritz.md",
+      "ku_id": "units/institutions/fritz",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "弗里茨（Fritz）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "biedermeier-2",
+      "path": "step3/build/units/institutions/biedermeier-2.md",
+      "ku_id": "units/institutions/biedermeier-2",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "比德迈（Biedermeier）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch11-ku-32af90bc",
+      "path": "step3/build/units/publications/ch11-ku-32af90bc.md",
+      "ku_id": "units/publications/ch11-ku-32af90bc",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "意大利图画（第11章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "magasin-pittoresque",
+      "path": "step3/build/units/persons/magasin-pittoresque.md",
+      "ku_id": "units/persons/magasin-pittoresque",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "马格森·皮特里斯克（Magasin Pittoresque）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "miguel-cervantes",
+      "path": "step3/build/units/persons/miguel-cervantes.md",
+      "ku_id": "units/persons/miguel-cervantes",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "塞万提斯（Miguel Cervantes）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gil-blas",
+      "path": "step3/build/units/publications/gil-blas.md",
+      "ku_id": "units/publications/gil-blas",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "吉尔·布拉斯（Gil Blas）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "don-quichotte",
+      "path": "step3/build/units/publications/don-quichotte.md",
+      "ku_id": "units/publications/don-quichotte",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "堂·吉诃德（Don Quichotte）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "imprimerie-chaix",
+      "path": "step3/build/units/persons/imprimerie-chaix.md",
+      "ku_id": "units/persons/imprimerie-chaix",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "柴思公司（Imprimerie Chaix）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "belle-epoque",
+      "path": "step3/build/units/persons/belle-epoque.md",
+      "ku_id": "units/persons/belle-epoque",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "美好年代（Belle Epoque）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "alfonse-mucha",
+      "path": "step3/build/units/persons/alfonse-mucha.md",
+      "ku_id": "units/persons/alfonse-mucha",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "阿方斯·穆查（Alfonse Mucha）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "franco-prussian-war",
+      "path": "step3/build/units/persons/franco-prussian-war.md",
+      "ku_id": "units/persons/franco-prussian-war",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "普法战争（Franco-Prussian War）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "munich",
+      "path": "step3/build/units/institutions/munich.md",
+      "ku_id": "units/institutions/munich",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "慕尼黑（Munich）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "semper",
+      "path": "step3/build/units/institutions/semper.md",
+      "ku_id": "units/institutions/semper",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "森宝（Semper）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mitchell-schwarzer",
+      "path": "step3/build/units/persons/mitchell-schwarzer.md",
+      "ku_id": "units/persons/mitchell-schwarzer",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "艺术史学者米歇尔·施瓦茨（Mitchell Schwarzer）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "alexander-graham-bell",
+      "path": "step3/build/units/persons/alexander-graham-bell.md",
+      "ku_id": "units/persons/alexander-graham-bell",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "亚历山大·格雷厄姆·贝尔（Alexander Graham Bell）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kaiser-wilhelm-der-grosse",
+      "path": "step3/build/units/persons/kaiser-wilhelm-der-grosse.md",
+      "ku_id": "units/persons/kaiser-wilhelm-der-grosse",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "威廉大王号（Kaiser Wilhelm der Grosse）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bremen-baroque",
+      "path": "step3/build/units/persons/bremen-baroque.md",
+      "ku_id": "units/persons/bremen-baroque",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "巴洛克（Bremen Baroque）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "german-confederation",
+      "path": "step3/build/units/persons/german-confederation.md",
+      "ku_id": "units/persons/german-confederation",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "德意志联邦（German Confederation）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "austro-hungarian-empire",
+      "path": "step3/build/units/persons/austro-hungarian-empire.md",
+      "ku_id": "units/persons/austro-hungarian-empire",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "奥匈帝国（Austro-Hungarian Empire）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "pilsen",
+      "path": "step3/build/units/institutions/pilsen.md",
+      "ku_id": "units/institutions/pilsen",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "比尔森（Pilsen）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "julius-lessing",
+      "path": "step3/build/units/persons/julius-lessing.md",
+      "ku_id": "units/persons/julius-lessing",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "尤利乌斯·莱辛（Julius Lessing）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mitchell-schwarzer-2",
+      "path": "step3/build/units/persons/mitchell-schwarzer-2.md",
+      "ku_id": "units/persons/mitchell-schwarzer-2",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "艺术史学者米切尔·施瓦茨（Mitchell Schwarzer）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "budapest-museum-of-applied-art",
+      "path": "step3/build/units/institutions/budapest-museum-of-applied-art.md",
+      "ku_id": "units/institutions/budapest-museum-of-applied-art",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "布达佩斯应用艺术博物馆（Budapest Museum of Applied Art）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch11-ku-c6e5d7e2",
+      "path": "step3/build/units/publications/ch11-ku-c6e5d7e2.md",
+      "ku_id": "units/publications/ch11-ku-c6e5d7e2",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "匈牙利应用艺术（第11章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "royal-industrial-museum",
+      "path": "step3/build/units/institutions/royal-industrial-museum.md",
+      "ku_id": "units/institutions/royal-industrial-museum",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "皇家工业博物馆（Royal Industrial Museum）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "officine-graphiche-ricordi",
+      "path": "step3/build/units/persons/officine-graphiche-ricordi.md",
+      "ku_id": "units/persons/officine-graphiche-ricordi",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "办公室图画记录（Officine Graphiche Ricordi）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch11-ku-3c5c7270",
+      "path": "step3/build/units/publications/ch11-ku-3c5c7270.md",
+      "ku_id": "units/publications/ch11-ku-3c5c7270",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "论坛画报（第11章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "skrivekugle-undated",
+      "path": "step3/build/units/works/skrivekugle-undated.md",
+      "ku_id": "units/works/skrivekugle-undated",
+      "type": "work",
+      "doc_id": "ch11",
+      "title": "写作球（Skrivekugle）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "arabia",
+      "path": "step3/build/units/institutions/arabia.md",
+      "ku_id": "units/institutions/arabia",
+      "type": "institution",
+      "doc_id": "ch11",
+      "title": "阿拉比瓷器厂（Arabia）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "alexander-graham-bell-2",
+      "path": "step3/build/units/persons/alexander-graham-bell-2.md",
+      "ku_id": "units/persons/alexander-graham-bell-2",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "随着亚历山大·格拉汉姆·贝尔（Alexander Graham Bell）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "siemens-halske",
+      "path": "step3/build/units/persons/siemens-halske.md",
+      "ku_id": "units/persons/siemens-halske",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "德国西门子-哈尔斯克公司（Siemens & Halske）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "artemis-yagou",
+      "path": "step3/build/units/persons/artemis-yagou.md",
+      "ku_id": "units/persons/artemis-yagou",
+      "type": "person",
+      "doc_id": "ch11",
+      "title": "阿特密斯·雅格（Artemis Yagou）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ephemeris",
+      "path": "step3/build/units/publications/ephemeris.md",
+      "ku_id": "units/publications/ephemeris",
+      "type": "publication",
+      "doc_id": "ch11",
+      "title": "新闻（Ephemeris）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "card": "magasin-pittoresque",
+      "field": "birth_death",
+      "span": "S1 §期刊、书籍和招贴 ¶1",
+      "quote": "最重要的一份是法国最早的月刊《如画杂志》（Magasin Pittoresque），由艾多德·查顿（Édouard Charton, 1807—1890年）创办。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "magasin-pittoresque",
+      "field": "contribution_scope",
+      "span": "S1 §期刊、书籍和招贴 ¶3",
+      "quote": "其中首部以复杂插图为特色的书籍是西班牙人拉泽里·德·托马斯（Lazarillo de Tormes）的小说《吉尔·布拉斯》（Gil Blas），该书有让·吉吉斯（Jean Gigoux, 1806—1894年）所画的600幅插图，他因为给马格森·皮特里斯克（Magasin Pittoresque）所画的插图而首次得到公众关注。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "miguel-cervantes",
+      "field": "birth_death",
+      "span": "S1 §期刊、书籍和招贴 ¶3",
+      "quote": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版，该书有托尼·约翰诺（Tony Johannot, 1803—1852年）绘制的接近800幅插图，这个数字几乎很少再有任何其他插图师比得上了。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "miguel-cervantes",
+      "field": "occupation",
+      "span": "S1 §期刊、书籍和招贴 ¶4",
+      "quote": "那些由受欢迎的艺术家绘制插图的书经常以分部的形式销售，在书店的玻璃窗前和路边上用小海报做广告，这些海报的特色是放大书中的插图作为主题，如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gil-blas",
+      "field": "publication_year",
+      "span": "S1 §期刊、书籍和招贴 ¶3",
+      "quote": "其中首部以复杂插图为特色的书籍是西班牙人拉泽里·德·托马斯（Lazarillo de Tormes）的小说《吉尔·布拉斯》（Gil Blas），该书有让·吉吉斯（Jean Gigoux, 1806—1894年）所画的600幅插图，他因为给马格森·皮特里斯克（Magasin Pittoresque）所画的插图而首次得到公众关注。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "gil-blas",
+      "field": "contents",
+      "span": "S1 §期刊、书籍和招贴 ¶3",
+      "quote": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版，该书有托尼·约翰诺（Tony Johannot, 1803—1852年）绘制的接近800幅插图，这个数字几乎很少再有任何其他插图师比得上了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "don-quichotte",
+      "field": "publication_year",
+      "span": "S1 §期刊、书籍和招贴 ¶3",
+      "quote": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版，该书有托尼·约翰诺（Tony Johannot, 1803—1852年）绘制的接近800幅插图，这个数字几乎很少再有任何其他插图师比得上了。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "don-quichotte",
+      "field": "bibliographic_boundary",
+      "span": "S1 §期刊、书籍和招贴 ¶4",
+      "quote": "那些由受欢迎的艺术家绘制插图的书经常以分部的形式销售，在书店的玻璃窗前和路边上用小海报做广告，这些海报的特色是放大书中的插图作为主题，如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "imprimerie-chaix",
+      "field": "occupation",
+      "span": "S1 §期刊、书籍和招贴 ¶7",
+      "quote": "在他建立起自己的印刷企业一段时间之后，他将企业卖给了一个印刷商——柴思公司（Imprimerie Chaix），随后作为独立艺术家与其合作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "imprimerie-chaix",
+      "field": "birth_death",
+      "span": "S1 §期刊、书籍和招贴 ¶7",
+      "quote": "他对其他为柴思公司设计海报的同事有着强烈的影响，包括乔治·穆涅（Georges Meunier, 1869—1942年）、亨利·鲍朗格（Henri Boulanger），也被称作亨利·盖瑞（Henri Gray, 1858—1924年）以及雷恩·皮恩（Rène Pean, 1875—1940年）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "belle-epoque",
+      "field": "occupation",
+      "span": "S1 §期刊、书籍和招贴 ¶9",
+      "quote": "谢雷特笔下那活生生的女人，通常被称作“可人儿”（chérettes），成为“美好年代”（Belle Epoque）热情的代表。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "belle-epoque",
+      "field": "contribution_scope",
+      "span": "S1 §期刊、书籍和招贴 ¶14",
+      "quote": "除了以音乐厅、舞会甚至是为照明用油或者香烟纸做广告的丰满而细腰的“可人儿”形象象征“美好年代”的海报外，大量法国海报画家还表现了种族主义主题，尤其是被夸张描画的黑人。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alfonse-mucha",
+      "field": "birth_death",
+      "span": "S1 §期刊、书籍和招贴 ¶12",
+      "quote": "到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard Henri de Toulouse-Lautrec, 1864—1901年）、阿方斯·穆查（Alfonse Mucha）和泰奥菲勒-亚历山大·斯泰因勒（Téophile-Alexandre Steinlen）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "alfonse-mucha",
+      "field": "contribution_scope",
+      "span": "S1 §期刊、书籍和招贴 ¶13",
+      "quote": "除了与新艺术运动关系紧密的阿方斯·穆查之外，那个时期的第三位重要海报艺术家是泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen, 1859—1901年），年轻时候的他就从瑞士来到了巴黎。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-ad855c4c",
+      "field": "publication_year",
+      "span": "S1 §期刊、书籍和招贴 ¶12",
+      "quote": "劳特累克的第 一张海报是1891年为《红磨坊》所画的，这是蒙马特尔的一个夜总会，以被称作拉·古留（La Goulue，译者注：意即“老饕”）的舞者露易丝·韦伯（Louise Weber）和她身体柔软的舞伴“无骨人瓦伦汀”（Valentin the Boneless）为招牌（图11.04）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch11-ku-ad855c4c",
+      "field": "bibliographic_boundary",
+      "span": "S1 §期刊、书籍和招贴 ¶12",
+      "quote": "劳特累克使用了一些谢雷特探索出来的技术效果，如点画法，但在《红磨坊》海报中他让点彩部分与其他顾客的纯黑剪影形成对比。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-ad855c4c",
+      "field": "contents",
+      "span": "S1 §期刊、书籍和招贴 ¶14",
+      "quote": "他们在为从咖啡到眼镜的所有东西的 广告中作为陪衬，否则就是被表现为在红磨坊或其他夜总会中有着异国风情的演员。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-ad855c4c",
+      "field": "contents",
+      "span": "S1 §期刊、书籍和招贴 ¶14",
+      "quote": "在给红磨坊所画的海报中，人们可以看到黑人摔跤手或杂技演员、一群祖鲁人（Zulus），或者戴着黑人面具的白人歌手。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kunstgewerbe",
+      "field": "functions",
+      "span": "S1 §·德国 ¶2",
+      "quote": "在19世纪60年代，“实用艺术”（Kunstgewerbe）这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kunstgewerbe",
+      "field": "organizational_scope",
+      "span": "S1 §·德国 ¶3",
+      "quote": "为改善德国在应用艺术方面的状况，巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）在1876年组织了“德国艺术与工业博览会”（Die Deutsche Kunst und Kunstindustrie-Ausstellung）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kunstgewerbe",
+      "field": "organizational_scope",
+      "span": "S1 §·德国 ¶4",
+      "quote": "到1886年时该倡议实现了，“德国应用艺术协会”（Deutsche Kunstgewerbeverein）拥有41个成员协会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kunstgewerbe",
+      "field": "historical_role",
+      "span": "S1 §·德国 ¶5",
+      "quote": "应用艺术博物馆的影响被几份关于应用艺术的杂志扩大了，如《应用艺术文丛》（Kunstgewerbeblatt）和《艺术与工业》（Kunst und Gewerbe），其编辑大部分出身于博物馆工作人员。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "kunstgewerbe",
+      "field": "organizational_scope",
+      "span": "S1 §·奥地利 ¶9",
+      "quote": "在博物馆建成之后的四年，应用艺术学校（Kunstgewerbeschule）作为它的附属建成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "franco-prussian-war",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶3",
+      "quote": "德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力，带领德国进入了一个被称作是“创建期”（Gründerzeit）的经济繁荣时期，这也是一个大量的新公司成立的时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "franco-prussian-war",
+      "field": "contribution_scope",
+      "span": "S1 §·德国 ¶12",
+      "quote": "随着1871年普鲁士在普法战争中的胜利，几乎全世界的国家都在寻找克虏伯公司的武器。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-41460032",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶3",
+      "quote": "为改善德国在应用艺术方面的状况，巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）在1876年组织了“德国艺术与工业博览会”（Die Deutsche Kunst und Kunstindustrie-Ausstellung）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-41460032",
+      "field": "contribution_scope",
+      "span": "S1 §·德国 ¶4",
+      "quote": "到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立，一次与“德国艺术与工业博览会”（German Art and Industry Exhibition）相配合的大会认为，艺术学校应该设立在所有的工业区里。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-41460032",
+      "field": "contribution_scope",
+      "span": "S1 §·德国 ¶15",
+      "quote": "他还为1890年的西北德国贸易与工艺博览会（Nordwestdeutsche Gewerbe und Industrieausstellung）设计了场馆建筑，这次博览会是当时德国最大的工业博览会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-41460032",
+      "field": "contribution_scope",
+      "span": "S1 §· 斯堪的纳维亚 ¶3",
+      "quote": "在19世纪前半段时间里，尽管斯堪的纳维亚国家在国际出口市场上并不是强有力的竞争者，但追随着法国的前例，他们仍然举办了许多工业博览会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "munich",
+      "field": "founded",
+      "span": "S1 §·德国 ¶4",
+      "quote": "到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立，一次与“德国艺术与工业博览会”（German Art and Industry Exhibition）相配合的大会认为，艺术学校应该设立在所有的工业区里。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "munich",
+      "field": "organizational_scope",
+      "span": "S1 §·德国 ¶5",
+      "quote": "从统一之前的19世纪60年代开始，博物馆开始在所有主要城市中建立起来，包括柏林、慕尼黑、莱比锡和科隆。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "semper",
+      "field": "functions",
+      "span": "S1 §·德国 ¶3",
+      "quote": "一些观察者依据戈特弗里德·森佩尔（Gottfried Semper）的理论断定：这次博览会提出了一个强有力的观点，即文艺复兴对这一意图提供了良好的基础。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "semper",
+      "field": "organizational_scope",
+      "span": "S1 §·德国 ¶5",
+      "quote": "他们召集了许多19世纪的理论家，包括森宝（Semper），所相信的对于现代设计有着范例价值的各种历史文物。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mitchell-schwarzer",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶5",
+      "quote": "艺术史学者米歇尔·施瓦茨（Mitchell Schwarzer）注意到，莱辛反对历史经典对于现代设计的作用，相反，他坚持认为对于应用艺术家的灵感而言，他们所应当注意的是现代工业生产流程而不是历史。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mitchell-schwarzer",
+      "field": "contribution_scope",
+      "span": "S1 §·奥地利 ¶10",
+      "quote": "如艺术史学者米切尔·施瓦茨（Mitchell Schwarzer）所注意到的，埃特尔伯格期望艺术史的传统能够指引工业和美术之间建立的新关联。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-graham-bell",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶8",
+      "quote": "1877年，西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔（Alexander Graham Bell）发明的电话机原型为基础的电话机订单。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-graham-bell",
+      "field": "contribution_scope",
+      "span": "S1 §· 斯堪的纳维亚 ¶12",
+      "quote": "随着亚历山大·格拉汉姆·贝尔（Alexander Graham Bell）1876年对电话的发 明，爱立信公司1878年开始生产它自己的通讯设备。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fritz",
+      "field": "founded",
+      "span": "S1 §·德国 ¶13",
+      "quote": "当威廉二世1888年登上王位后，他想建立一支与英国相比拟的海军，这促使阿尔弗雷德的儿子弗里茨（Fritz）将船舶建造列入了公司产品的名单。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "fritz",
+      "field": "organizational_scope",
+      "span": "S1 §· 斯堪的纳维亚 ¶8",
+      "quote": "在优先采用批量化生产的很少几个丹麦家具工厂中有一家弗里茨·汉森的公司（Fritz Hansen & Co.），该公司成立于1872年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "fritz",
+      "field": "organizational_scope",
+      "span": "S1 §· 斯堪的纳维亚 ¶8",
+      "quote": "弗里茨·汉森公司与知名建筑师和设计师建立起了广泛的合作业务，最早期的家具款式中，与它们的瑞典同行的简洁性并行的是多种多样的普通椅子样式。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kaiser-wilhelm-der-grosse",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶14",
+      "quote": "当该船在1897年下水时，被命名为威廉大王号（Kaiser Wilhelm der Grosse），是当时世界上最大最长的船舶，虽然不如布鲁塞尔的大东方号（Great Eastern）大，但大东方号在德国的船舶建成时已退役。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kaiser-wilhelm-der-grosse",
+      "field": "birth_death",
+      "span": "S1 §·德国 ¶15",
+      "quote": "威廉大王号引人注目的设计特色之一是四 个大烟囱，比之前任何船舶都多，但同样吸引乘客的是由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）所做的室内设计，波佩在柏林为公共建筑所做的设计，比如不莱梅自来水厂和城市图书馆，让他拥有了杰出的职业生涯。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "bremen-baroque",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶16",
+      "quote": "他的风格被称作“不莱梅的巴洛克”（Bremen Baroque），以充满了丰富装饰的巨大台柱、镀金栏杆和大型雕塑的室内设计为特征。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bremen-baroque",
+      "field": "contribution_scope",
+      "span": "S1 §· 斯堪的纳维亚 ¶2",
+      "quote": "虽然模仿了历史上的典范之作如哥特式、洛可可式和巴洛克式，斯堪的纳维亚仍然发展出了本土化的历史主义风格，被称作维京复兴风格、老北欧式或者龙风格（Viking Revival, Old Nordic, or Dragon style）（图11.12）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "german-confederation",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶1",
+      "quote": "德国直到1871年才成为一个国家，但1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外，没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟（Deutscher Zollverein or Customs Union）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "german-confederation",
+      "field": "contribution_scope",
+      "span": "S1 §·奥匈帝国 ¶1",
+      "quote": "在很多年里，奥地利引领着德国各州，但随着 1866 年“奥－普战争”（Austro-Prussian War）的失利，奥地利被排除在德意志联邦（German Confederation）之外，弗兰茨·约瑟夫皇帝（Emperor Franz Josef）希望巩固他在东方的广阔“多民族”帝 国，包括匈牙利人、捷克人和罗马尼亚人及其他民族。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "austro-hungarian-empire",
+      "field": "occupation",
+      "span": "S1 §·奥匈帝国 ¶1",
+      "quote": "1867年，匈牙利获得了与奥地利帝国相等的地位，此后，二者的联盟被称作双元帝国（Dual Monarchy）或奥匈帝国（Austro-Hungarian Empire）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "austro-hungarian-empire",
+      "field": "contribution_scope",
+      "span": "S1 §捷克王室领地 ¶1",
+      "quote": "在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了，在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslovakia）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pilsen",
+      "field": "products_services",
+      "span": "S1 §·奥匈帝国 ¶2",
+      "quote": "工业化直到1890年之后才开始在奥地利扩展，在捷克，除了少量例外，包括作为支柱企业的制造武器的斯柯达厂（Škoda）和在比尔森（Pilsen）的重型机器厂外，几乎没有工业化。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pilsen",
+      "field": "founded",
+      "span": "S1 §捷克王室领地 ¶1",
+      "quote": "在所有工厂中，或许最为成功的是在比尔森成立的一家由艾米·瑞特·凡·斯柯达（Emil Ritter von Škoda, 1839—1900年）创办的工厂。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "biedermeier-2",
+      "field": "products_services",
+      "span": "S1 §·奥地利 ¶1",
+      "quote": "在家具生产方面，比德迈（Biedermeier）风格仍然在相当多的维也纳中产阶级那里占主流。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biedermeier-2",
+      "field": "functions",
+      "span": "S1 §·奥地利 ¶1",
+      "quote": "他最初的结构简单的椅子与素净的比德迈美学相像，但表现性的弧形和木材的卷曲是其与比德迈美学相背离的明显之处。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biedermeier-2",
+      "field": "historical_role",
+      "span": "S1 §·奥地利 ¶5",
+      "quote": "与比德迈风格家具不一样，格布鲁德·索耐特公司最大的市场不是家庭而是咖啡馆和饭店，一些特定的样式成为典型的维也纳咖啡馆椅子。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "kunstgewerbeschule",
+      "field": "founded",
+      "span": "S1 §·德国 ¶4",
+      "quote": "到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立，一次与“德国艺术与工业博览会”（German Art and Industry Exhibition）相配合的大会认为，艺术学校应该设立在所有的工业区里。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "kunstgewerbeschule",
+      "field": "functions",
+      "span": "S1 §·德国 ¶5",
+      "quote": "类似关于产品形式的讨论还来自于与许多博物馆有联系的应用艺术学校。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kunstgewerbeschule",
+      "field": "organizational_scope",
+      "span": "S1 §·奥地利 ¶9",
+      "quote": "在博物馆建成之后的四年，应用艺术学校（Kunstgewerbeschule）作为它的附属建成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kunstgewerbeschule",
+      "field": "organizational_scope",
+      "span": "S1 §·奥地利 ¶9",
+      "quote": "如同在肯辛顿博物馆的影响之下的艺术与工业博物馆的建立，在这里，英国的设计学校无疑是维也纳的应用艺术学校的指引来源。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kunstgewerbeschule",
+      "field": "organizational_scope",
+      "span": "S1 §·匈牙利 ¶2",
+      "quote": "在19世纪90年代时，杂志的编辑去英格兰待了一段时间，回国后他在布达佩斯组织了一次英国应用艺术学校的作品展览。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "julius-lessing",
+      "field": "birth_death",
+      "span": "S1 §·德国 ¶5",
+      "quote": "德国应用艺术博物馆的负责人，如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）和汉堡的贾斯特斯·布里克曼（Justus Brinckmann, 1843—1915年），在德国应用艺术的全国讨论中起着重要作用。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "julius-lessing",
+      "field": "occupation",
+      "span": "S1 §·奥地利 ¶10",
+      "quote": "与他的对手柏林应用艺术博物馆负责人尤利乌斯·莱辛（Julius Lessing）相比，埃特尔伯格相信将历史上的美术典范作为现代工业艺术的一种资源的重要性。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mitchell-schwarzer-2",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶5",
+      "quote": "艺术史学者米歇尔·施瓦茨（Mitchell Schwarzer）注意到，莱辛反对历史经典对于现代设计的作用，相反，他坚持认为对于应用艺术家的灵感而言，他们所应当注意的是现代工业生产流程而不是历史。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mitchell-schwarzer-2",
+      "field": "contribution_scope",
+      "span": "S1 §·奥地利 ¶10",
+      "quote": "如艺术史学者米切尔·施瓦茨（Mitchell Schwarzer）所注意到的，埃特尔伯格期望艺术史的传统能够指引工业和美术之间建立的新关联。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-l-lobmeyr",
+      "field": "birth_death",
+      "span": "S1 §·奥地利 ¶11",
+      "quote": "取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）于1823年成立的玻璃制造厂。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "j-l-lobmeyr",
+      "field": "contribution_scope",
+      "span": "S1 §·奥地利 ¶11",
+      "quote": "罗伯麦的另一个儿子，也是叫约瑟夫（Josef, 1828—1864年），在1855年成为企业的负责人，开始将玻璃枝形吊灯出口给土耳其、埃及、印度和美国的富有客户。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-l-lobmeyr",
+      "field": "occupation",
+      "span": "S1 §·奥地利 ¶12",
+      "quote": "汉森成为维也纳新文艺复兴历史主义风格的杰出代表，这种风格又被称作维也纳风格，这可以从大型建筑的外形，室内设计中最小的细节，或者罗伯麦的玻璃器中看到。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-l-lobmeyr",
+      "field": "contribution_scope",
+      "span": "S1 §·奥地利 ¶12",
+      "quote": "罗伯麦公司的其他设计师有建筑师弗里德里克·凡·施密特（Friedrich von Schmidt, 1825—1891 年），他用哥特复兴风格设计了一些维也纳建筑；约瑟夫·凡·施多尔克（Josef von Storck, 1830—1902 年），一位遵循埃特尔伯格形式思想（Kunstgewerbereform）的建筑师，他试图将来自于历史形式的灵感与一种现代情感结合起来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "budapest-museum-of-applied-art",
+      "field": "founded",
+      "span": "S1 §·匈牙利 ¶1",
+      "quote": "1872年，在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后，布达佩斯应用艺术博物馆（Budapest Museum of Applied Art）成立。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "budapest-museum-of-applied-art",
+      "field": "organizational_scope",
+      "span": "S1 §·匈牙利 ¶2",
+      "quote": "在布达佩斯应用艺术博物馆的成立过程中，很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼（József Baron Eötvös de Vásárosnamény, 1813—1871年），他早在1865年就已经竭力主张匈牙利通过模仿欧洲如英国和法国先例，改革本国的艺术教育。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-c6e5d7e2",
+      "field": "publication_year",
+      "span": "S1 §·匈牙利 ¶2",
+      "quote": "1885年，在匈牙利应用艺术协会（Hungarian Applied Arts Society）的成立中，他主张只有工艺发展出美感的时候工业才能够繁荣。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch11-ku-c6e5d7e2",
+      "field": "contents",
+      "span": "S1 §·匈牙利 ¶2",
+      "quote": "杂志持续了9年，随后被另外一份出版物《匈牙利应用艺术》（Magyar Iparművészvet）取代，该杂志创办于1897年，一直延续到1944年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "royal-industrial-museum",
+      "field": "founded",
+      "span": "S1 §·匈牙利 ¶1",
+      "quote": "1872年，在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后，布达佩斯应用艺术博物馆（Budapest Museum of Applied Art）成立。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "royal-industrial-museum",
+      "field": "organizational_scope",
+      "span": "S1 §工业化的开始 ¶7",
+      "quote": "1862年，皇家工业博物馆（Royal Industrial Museum）在都灵建立，不同国家工业界的产品在那里展览出来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-32af90bc",
+      "field": "publication_year",
+      "span": "S1 §杂志设计 ¶2",
+      "quote": "这些杂志中的第一份是《意大利图画》（L'Illustrazione Italiana），由艾米利·特乌斯（Emilio Treves, 1834—1916年）1873年在米兰创办。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch11-ku-32af90bc",
+      "field": "contents",
+      "span": "S1 §杂志设计 ¶3",
+      "quote": "特乌斯是一个出版商、编辑以及记者，1863年成立了一家出版公司，成为《意大利图画》的首席编辑。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-32af90bc",
+      "field": "contents",
+      "span": "S1 §杂志设计 ¶4",
+      "quote": "其他人包括毕沙罗·卡斯切拉（Basilio Cascella, 1860—1950年），一位19世纪现实主义画家，也成立了自己的插图出版公司“阿布鲁奇图画”（L'Ilustrazione Arbuzzese）和“南意大利图画”（L'Ilustrazione Meridionale）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-4d0de302",
+      "field": "publication_year",
+      "span": "S1 §·奥地利 ¶2",
+      "quote": "当索耐特将他的家具在1841年的科布伦茨（Koblenz）的展览上展出时，吸引了奥地利总理美特涅亲王（Prince Metternich）的注意，他鼓励索耐特在维也纳开设工作室。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch11-ku-4d0de302",
+      "field": "bibliographic_boundary",
+      "span": "S1 §工业化的开始 ¶7",
+      "quote": "一系列承接陶瓷、铜、银和木材方面委托的工作室也在学校里成立起来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-4d0de302",
+      "field": "contents",
+      "span": "S1 §工业化的开始 ¶7",
+      "quote": "另外的工作室擅长于平版印刷和金属及木版雕刻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-4d0de302",
+      "field": "contents",
+      "span": "S1 §杂志设计 ¶3",
+      "quote": "在杂志上发表作品的艺术家中有伦基·伯庞德（Luigi Bompard, 1879—1953年），一位绘画和海报艺术家，他受19世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响，发展出一种讽刺风格的绘画；印象派画家彼得罗·科佩特（Pietro Scoppetta, 1863—1920年）；埃托雷·希梅内斯（Ettore Ximenes, 1855—1926年），作为一位雕塑家而不是插画家更加广为人知。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-4d0de302",
+      "field": "contents",
+      "span": "S1 §· 斯堪的纳维亚 ¶11",
+      "quote": "从19世纪30年代开始，菲斯卡开始扩展到其他领域，在村子里创建了一批以其名字命名的工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "officine-graphiche-ricordi",
+      "field": "birth_death",
+      "span": "S1 §杂志设计 ¶4",
+      "quote": "在这些人中，有阿雷多·特兹（Aleardo Terzi, 1870—1943年），他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "officine-graphiche-ricordi",
+      "field": "contribution_scope",
+      "span": "S1 §杂志设计 ¶5",
+      "quote": "该副刊以其戏剧性的封面插图而尤其为人注意，这些插图在40多年里主要是由画家阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945年）绘制，他同阿雷多·特兹一样，也曾在“办公室图画记录”公司做一名海报艺术家（彩图37）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch11-ku-3c5c7270",
+      "field": "publication_year",
+      "span": "S1 §杂志设计 ¶4",
+      "quote": "《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch11-ku-3c5c7270",
+      "field": "bibliographic_boundary",
+      "span": "S1 §杂志设计 ¶4",
+      "quote": "像《意大利画报》（L'Ilustrazione Italiana）一样，《论坛画报》以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "skrivekugle-undated",
+      "field": "date",
+      "span": "S1 §· 斯堪的纳维亚 ¶4",
+      "quote": "在哥本哈根及海外广受注意的丹麦产品是“写作球”（Skrivekugle），由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发，通常被认为是最早的打字机。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "skrivekugle-undated",
+      "field": "design_analysis",
+      "span": "S1 §· 斯堪的纳维亚 ¶4",
+      "quote": "尽管在设计上多少有些不同的美国模型更便宜，且优于它，但写作球直到1910年时仍然在一些欧洲办公室中被使用。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "arabia",
+      "field": "founded",
+      "span": "S1 §· 斯堪的纳维亚 ¶10",
+      "quote": "在芬兰，作为罗斯兰子公司的阿拉比瓷器厂（Arabia）于1874年成立。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "arabia",
+      "field": "products_services",
+      "span": "S1 §· 斯堪的纳维亚 ¶10",
+      "quote": "最初是作为俄罗斯市场的前哨，但阿拉比瓷器厂最终创造了自己的特色，其例证就是比如在19世纪80年代和20世纪初期这段时间里系列化生产的有着强烈颜色的装饰花瓶（图11.14）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-graham-bell-2",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶8",
+      "quote": "1877年，西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔（Alexander Graham Bell）发明的电话机原型为基础的电话机订单。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-graham-bell-2",
+      "field": "contribution_scope",
+      "span": "S1 §· 斯堪的纳维亚 ¶12",
+      "quote": "随着亚历山大·格拉汉姆·贝尔（Alexander Graham Bell）1876年对电话的发 明，爱立信公司1878年开始生产它自己的通讯设备。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "siemens-halske",
+      "field": "occupation",
+      "span": "S1 §·德国 ¶8",
+      "quote": "德国工业生产率激增的一个原因是几个大型企业的建立，到19时期后期，西门子-哈尔斯 克（Siemens & Halske）公司和克虏伯公司在新兴的电力设备和武器装备领域里建立起了世界性的领导权。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "siemens-halske",
+      "field": "contribution_scope",
+      "span": "S1 §· 斯堪的纳维亚 ¶12",
+      "quote": "他改进了美国贝尔公司和德国西门子-哈尔斯克公司（Siemens & Halske）的电话机，生产出有着高标准处理方式和华丽装饰设计的样机，该设计将他的电话与其竞争者区分开来（图11.15）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "artemis-yagou",
+      "field": "occupation",
+      "span": "S1 §工业化尝试 ¶1",
+      "quote": "阿特密斯·雅格（Artemis Yagou）认为，希腊工业直到19世纪60年代后期才开始起飞，在此之前，并没有工业化或者即使是原始的工业化。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "artemis-yagou",
+      "field": "contribution_scope",
+      "span": "S1 §工业化尝试 ¶4",
+      "quote": "在希腊馆里，如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ephemeris",
+      "field": "bibliographic_boundary",
+      "span": "S1 §杂志设计 ¶1",
+      "quote": "与中产阶级在意大利相伴随而一起出现的是几份发展迅速的主要画报周刊，它们在“图画新闻”之后很快便在欧洲和美国变得非常流行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ephemeris",
+      "field": "publication_year",
+      "span": "S1 §印刷、报纸和广告 ¶3",
+      "quote": "第一份希腊文报纸《新闻》（Ephemeris）出现于1790年，尽管它出版于维也纳而不是多数希腊人生活的奥斯曼帝国。",
+      "scope": "bibliographic_fact"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "magasin-pittoresque",
+        "field": "birth_death",
+        "span": "S1 §期刊、书籍和招贴 ¶1",
+        "claim": "最重要的一份是法国最早的月刊《如画杂志》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "magasin-pittoresque",
+        "field": "contribution_scope",
+        "span": "S1 §期刊、书籍和招贴 ¶3",
+        "claim": "他因为给马格森·皮特里斯克所画的插图而首次得到公众关注",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "miguel-cervantes",
+        "field": "birth_death",
+        "span": "S1 §期刊、书籍和招贴 ¶3",
+        "claim": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯小说《堂·吉诃德》在1836年的出版",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "miguel-cervantes",
+        "field": "occupation",
+        "span": "S1 §期刊、书籍和招贴 ¶4",
+        "claim": "如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gil-blas",
+        "field": "publication_year",
+        "span": "S1 §期刊、书籍和招贴 ¶3",
+        "claim": "其中首部以复杂插图为特色的书籍是西班牙人拉泽里·德·托马斯的小说《吉尔·布拉斯》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gil-blas",
+        "field": "contents",
+        "span": "S1 §期刊、书籍和招贴 ¶3",
+        "claim": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯小说《堂·吉诃德》在1836年的出版",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "don-quichotte",
+        "field": "publication_year",
+        "span": "S1 §期刊、书籍和招贴 ¶3",
+        "claim": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯小说《堂·吉诃德》在1836年的出版",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "don-quichotte",
+        "field": "bibliographic_boundary",
+        "span": "S1 §期刊、书籍和招贴 ¶4",
+        "claim": "如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "imprimerie-chaix",
+        "field": "occupation",
+        "span": "S1 §期刊、书籍和招贴 ¶7",
+        "claim": "他将企业卖给了一个印刷商——柴思公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "imprimerie-chaix",
+        "field": "birth_death",
+        "span": "S1 §期刊、书籍和招贴 ¶7",
+        "claim": "他对其他为柴思公司设计海报的同事有着强烈的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "belle-epoque",
+        "field": "occupation",
+        "span": "S1 §期刊、书籍和招贴 ¶9",
+        "claim": "成为“美好年代”热情的代表",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "belle-epoque",
+        "field": "contribution_scope",
+        "span": "S1 §期刊、书籍和招贴 ¶14",
+        "claim": "除了以音乐厅、舞会甚至是为照明用油或者香烟纸做广告的丰满而细腰的“可人儿”形象象征“美好年代”的海报外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alfonse-mucha",
+        "field": "birth_death",
+        "span": "S1 §期刊、书籍和招贴 ¶12",
+        "claim": "如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克、阿方斯·穆查和泰奥菲勒-亚历山大·斯泰因勒",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alfonse-mucha",
+        "field": "contribution_scope",
+        "span": "S1 §期刊、书籍和招贴 ¶13",
+        "claim": "除了与新艺术运动关系紧密的阿方斯·穆查之外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "publication_year",
+        "span": "S1 §期刊、书籍和招贴 ¶12",
+        "claim": "劳特累克的第 一张海报是1891年为《红磨坊》所画的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "bibliographic_boundary",
+        "span": "S1 §期刊、书籍和招贴 ¶12",
+        "claim": "但在《红磨坊》海报中他让点彩部分与其他顾客的纯黑剪影形成对比",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "contents",
+        "span": "S1 §期刊、书籍和招贴 ¶14",
+        "claim": "否则就是被表现为在红磨坊或其他夜总会中有着异国风情的演员",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "contents",
+        "span": "S1 §期刊、书籍和招贴 ¶14",
+        "claim": "在给红磨坊所画的海报中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "functions",
+        "span": "S1 §·德国 ¶2",
+        "claim": "“实用艺术”这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "organizational_scope",
+        "span": "S1 §·德国 ¶3",
+        "claim": "为改善德国在应用艺术方面的状况",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "organizational_scope",
+        "span": "S1 §·德国 ¶4",
+        "claim": "“德国应用艺术协会”拥有41个成员协会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "historical_role",
+        "span": "S1 §·德国 ¶5",
+        "claim": "如《应用艺术文丛》和《艺术与工业》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "organizational_scope",
+        "span": "S1 §·奥地利 ¶9",
+        "claim": "应用艺术学校作为它的附属建成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "franco-prussian-war",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶3",
+        "claim": "德国在1870至1871年“普法战争”中的对法胜利",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "franco-prussian-war",
+        "field": "contribution_scope",
+        "span": "S1 §·德国 ¶12",
+        "claim": "随着1871年普鲁士在普法战争中的胜利",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶3",
+        "claim": "巴伐利亚应用艺术协会在1876年组织了“德国艺术与工业博览会”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "contribution_scope",
+        "span": "S1 §·德国 ¶4",
+        "claim": "一次与“德国艺术与工业博览会”相配合的大会认为",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "contribution_scope",
+        "span": "S1 §·德国 ¶15",
+        "claim": "这次博览会是当时德国最大的工业博览会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "contribution_scope",
+        "span": "S1 §· 斯堪的纳维亚 ¶3",
+        "claim": "他们仍然举办了许多工业博览会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "munich",
+        "field": "founded",
+        "span": "S1 §·德国 ¶4",
+        "claim": "应用艺术学校已经在慕尼黑和德累斯顿成立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "munich",
+        "field": "organizational_scope",
+        "span": "S1 §·德国 ¶5",
+        "claim": "包括柏林、慕尼黑、莱比锡和科隆",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "semper",
+        "field": "functions",
+        "span": "S1 §·德国 ¶3",
+        "claim": "一些观察者依据戈特弗里德·森佩尔的理论断定：这次博览会提出了一个强有力的观点",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "semper",
+        "field": "organizational_scope",
+        "span": "S1 §·德国 ¶5",
+        "claim": "包括森宝",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mitchell-schwarzer",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶5",
+        "claim": "艺术史学者米歇尔·施瓦茨注意到",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mitchell-schwarzer",
+        "field": "contribution_scope",
+        "span": "S1 §·奥地利 ¶10",
+        "claim": "如艺术史学者米切尔·施瓦茨所注意到的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-graham-bell",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶8",
+        "claim": "西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔发明的电话机原型为基础的电话机订单",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-graham-bell",
+        "field": "contribution_scope",
+        "span": "S1 §· 斯堪的纳维亚 ¶12",
+        "claim": "随着亚历山大·格拉汉姆·贝尔1876年对电话的发 明",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fritz",
+        "field": "founded",
+        "span": "S1 §·德国 ¶13",
+        "claim": "这促使阿尔弗雷德的儿子弗里茨将船舶建造列入了公司产品的名单",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fritz",
+        "field": "organizational_scope",
+        "span": "S1 §· 斯堪的纳维亚 ¶8",
+        "claim": "在优先采用批量化生产的很少几个丹麦家具工厂中有一家弗里茨·汉森的公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "fritz",
+        "field": "organizational_scope",
+        "span": "S1 §· 斯堪的纳维亚 ¶8",
+        "claim": "弗里茨·汉森公司与知名建筑师和设计师建立起了广泛的合作业务",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kaiser-wilhelm-der-grosse",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶14",
+        "claim": "被命名为威廉大王号",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kaiser-wilhelm-der-grosse",
+        "field": "birth_death",
+        "span": "S1 §·德国 ¶15",
+        "claim": "威廉大王号引人注目的设计特色之一是四 个大烟囱",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bremen-baroque",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶16",
+        "claim": "他的风格被称作“不莱梅的巴洛克”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bremen-baroque",
+        "field": "contribution_scope",
+        "span": "S1 §· 斯堪的纳维亚 ¶2",
+        "claim": "虽然模仿了历史上的典范之作如哥特式、洛可可式和巴洛克式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "german-confederation",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶1",
+        "claim": "德意志联邦成员的大部分州除奥地利和其他几个州之外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "german-confederation",
+        "field": "contribution_scope",
+        "span": "S1 §·奥匈帝国 ¶1",
+        "claim": "奥地利被排除在德意志联邦之外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "austro-hungarian-empire",
+        "field": "occupation",
+        "span": "S1 §·奥匈帝国 ¶1",
+        "claim": "二者的联盟被称作双元帝国或奥匈帝国",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "austro-hungarian-empire",
+        "field": "contribution_scope",
+        "span": "S1 §捷克王室领地 ¶1",
+        "claim": "在奥匈帝国倒台之后成为捷克斯洛伐克",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "pilsen",
+        "field": "products_services",
+        "span": "S1 §·奥匈帝国 ¶2",
+        "claim": "包括作为支柱企业的制造武器的斯柯达厂（Škoda）和在比尔森的重型机器厂外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "pilsen",
+        "field": "founded",
+        "span": "S1 §捷克王室领地 ¶1",
+        "claim": "或许最为成功的是在比尔森成立的一家由艾米·瑞特·凡·斯柯达创办的工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier-2",
+        "field": "products_services",
+        "span": "S1 §·奥地利 ¶1",
+        "claim": "比德迈风格仍然在相当多的维也纳中产阶级那里占主流",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier-2",
+        "field": "functions",
+        "span": "S1 §·奥地利 ¶1",
+        "claim": "但表现性的弧形和木材的卷曲是其与比德迈美学相背离的明显之处",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier-2",
+        "field": "historical_role",
+        "span": "S1 §·奥地利 ¶5",
+        "claim": "与比德迈风格家具不一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "founded",
+        "span": "S1 §·德国 ¶4",
+        "claim": "应用艺术学校已经在慕尼黑和德累斯顿成立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "functions",
+        "span": "S1 §·德国 ¶5",
+        "claim": "类似关于产品形式的讨论还来自于与许多博物馆有联系的应用艺术学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "organizational_scope",
+        "span": "S1 §·奥地利 ¶9",
+        "claim": "应用艺术学校作为它的附属建成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "organizational_scope",
+        "span": "S1 §·奥地利 ¶9",
+        "claim": "英国的设计学校无疑是维也纳的应用艺术学校的指引来源",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "organizational_scope",
+        "span": "S1 §·匈牙利 ¶2",
+        "claim": "回国后他在布达佩斯组织了一次英国应用艺术学校的作品展览",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "julius-lessing",
+        "field": "birth_death",
+        "span": "S1 §·德国 ¶5",
+        "claim": "如柏林的艺术史学家尤利乌斯·莱辛和汉堡的贾斯特斯·布里克曼",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "julius-lessing",
+        "field": "occupation",
+        "span": "S1 §·奥地利 ¶10",
+        "claim": "与他的对手柏林应用艺术博物馆负责人尤利乌斯·莱辛相比",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mitchell-schwarzer-2",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶5",
+        "claim": "艺术史学者米歇尔·施瓦茨注意到",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mitchell-schwarzer-2",
+        "field": "contribution_scope",
+        "span": "S1 §·奥地利 ¶10",
+        "claim": "如艺术史学者米切尔·施瓦茨所注意到的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "birth_death",
+        "span": "S1 §·奥地利 ¶11",
+        "claim": "取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "contribution_scope",
+        "span": "S1 §·奥地利 ¶11",
+        "claim": "罗伯麦的另一个儿子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "occupation",
+        "span": "S1 §·奥地利 ¶12",
+        "claim": "或者罗伯麦的玻璃器中看到",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "contribution_scope",
+        "span": "S1 §·奥地利 ¶12",
+        "claim": "罗伯麦公司的其他设计师有建筑师弗里德里克·凡·施密特",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "budapest-museum-of-applied-art",
+        "field": "founded",
+        "span": "S1 §·匈牙利 ¶1",
+        "claim": "布达佩斯应用艺术博物馆成立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "budapest-museum-of-applied-art",
+        "field": "organizational_scope",
+        "span": "S1 §·匈牙利 ¶2",
+        "claim": "在布达佩斯应用艺术博物馆的成立过程中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-c6e5d7e2",
+        "field": "publication_year",
+        "span": "S1 §·匈牙利 ¶2",
+        "claim": "在匈牙利应用艺术协会的成立中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-c6e5d7e2",
+        "field": "contents",
+        "span": "S1 §·匈牙利 ¶2",
+        "claim": "随后被另外一份出版物《匈牙利应用艺术》取代",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "royal-industrial-museum",
+        "field": "founded",
+        "span": "S1 §·匈牙利 ¶1",
+        "claim": "在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "royal-industrial-museum",
+        "field": "organizational_scope",
+        "span": "S1 §工业化的开始 ¶7",
+        "claim": "皇家工业博物馆在都灵建立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-32af90bc",
+        "field": "publication_year",
+        "span": "S1 §杂志设计 ¶2",
+        "claim": "这些杂志中的第一份是《意大利图画》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-32af90bc",
+        "field": "contents",
+        "span": "S1 §杂志设计 ¶3",
+        "claim": "成为《意大利图画》的首席编辑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-32af90bc",
+        "field": "contents",
+        "span": "S1 §杂志设计 ¶4",
+        "claim": "也成立了自己的插图出版公司“阿布鲁奇图画”和“南意大利图画”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "publication_year",
+        "span": "S1 §·奥地利 ¶2",
+        "claim": "他鼓励索耐特在维也纳开设工作室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "bibliographic_boundary",
+        "span": "S1 §工业化的开始 ¶7",
+        "claim": "一系列承接陶瓷、铜、银和木材方面委托的工作室也在学校里成立起来",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "contents",
+        "span": "S1 §工业化的开始 ¶7",
+        "claim": "另外的工作室擅长于平版印刷和金属及木版雕刻",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "contents",
+        "span": "S1 §杂志设计 ¶3",
+        "claim": "他受19世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "contents",
+        "span": "S1 §· 斯堪的纳维亚 ¶11",
+        "claim": "在村子里创建了一批以其名字命名的工作室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "officine-graphiche-ricordi",
+        "field": "birth_death",
+        "span": "S1 §杂志设计 ¶4",
+        "claim": "他最初是著名的米兰海报公司“办公室图画记录”的海报设计师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "officine-graphiche-ricordi",
+        "field": "contribution_scope",
+        "span": "S1 §杂志设计 ¶5",
+        "claim": "也曾在“办公室图画记录”公司做一名海报艺术家（彩图37）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-3c5c7270",
+        "field": "publication_year",
+        "span": "S1 §杂志设计 ¶4",
+        "claim": "《论坛画报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch11-ku-3c5c7270",
+        "field": "bibliographic_boundary",
+        "span": "S1 §杂志设计 ¶4",
+        "claim": "《论坛画报》以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "skrivekugle-undated",
+        "field": "date",
+        "span": "S1 §· 斯堪的纳维亚 ¶4",
+        "claim": "在哥本哈根及海外广受注意的丹麦产品是“写作球”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "skrivekugle-undated",
+        "field": "design_analysis",
+        "span": "S1 §· 斯堪的纳维亚 ¶4",
+        "claim": "但写作球直到1910年时仍然在一些欧洲办公室中被使用",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabia",
+        "field": "founded",
+        "span": "S1 §· 斯堪的纳维亚 ¶10",
+        "claim": "作为罗斯兰子公司的阿拉比瓷器厂于1874年成立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabia",
+        "field": "products_services",
+        "span": "S1 §· 斯堪的纳维亚 ¶10",
+        "claim": "但阿拉比瓷器厂最终创造了自己的特色",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-graham-bell-2",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶8",
+        "claim": "西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔发明的电话机原型为基础的电话机订单",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-graham-bell-2",
+        "field": "contribution_scope",
+        "span": "S1 §· 斯堪的纳维亚 ¶12",
+        "claim": "随着亚历山大·格拉汉姆·贝尔1876年对电话的发 明",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "siemens-halske",
+        "field": "occupation",
+        "span": "S1 §·德国 ¶8",
+        "claim": "德国工业生产率激增的一个原因是几个大型企业的建立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "siemens-halske",
+        "field": "contribution_scope",
+        "span": "S1 §· 斯堪的纳维亚 ¶12",
+        "claim": "他改进了美国贝尔公司和德国西门子-哈尔斯克公司的电话机",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "artemis-yagou",
+        "field": "occupation",
+        "span": "S1 §工业化尝试 ¶1",
+        "claim": "阿特密斯·雅格认为",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "artemis-yagou",
+        "field": "contribution_scope",
+        "span": "S1 §工业化尝试 ¶4",
+        "claim": "如阿特密斯·雅格所指出的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ephemeris",
+        "field": "bibliographic_boundary",
+        "span": "S1 §杂志设计 ¶1",
+        "claim": "它们在“图画新闻”之后很快便在欧洲和美国变得非常流行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ephemeris",
+        "field": "publication_year",
+        "span": "S1 §印刷、报纸和广告 ¶3",
+        "claim": "第一份希腊文报纸《新闻》出现于1790年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "magasin-pittoresque",
+        "field": "birth_death",
+        "claim": "最重要的一份是法国最早的月刊《如画杂志》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "magasin-pittoresque",
+        "field": "contribution_scope",
+        "claim": "他因为给马格森·皮特里斯克所画的插图而首次得到公众关注",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "miguel-cervantes",
+        "field": "birth_death",
+        "claim": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯小说《堂·吉诃德》在1836年的出版",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "miguel-cervantes",
+        "field": "occupation",
+        "claim": "如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gil-blas",
+        "field": "publication_year",
+        "claim": "其中首部以复杂插图为特色的书籍是西班牙人拉泽里·德·托马斯的小说《吉尔·布拉斯》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gil-blas",
+        "field": "contents",
+        "claim": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯小说《堂·吉诃德》在1836年的出版",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "don-quichotte",
+        "field": "publication_year",
+        "claim": "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯小说《堂·吉诃德》在1836年的出版",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "don-quichotte",
+        "field": "bibliographic_boundary",
+        "claim": "如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "imprimerie-chaix",
+        "field": "occupation",
+        "claim": "他将企业卖给了一个印刷商——柴思公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "imprimerie-chaix",
+        "field": "birth_death",
+        "claim": "他对其他为柴思公司设计海报的同事有着强烈的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "belle-epoque",
+        "field": "occupation",
+        "claim": "成为“美好年代”热情的代表",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "belle-epoque",
+        "field": "contribution_scope",
+        "claim": "除了以音乐厅、舞会甚至是为照明用油或者香烟纸做广告的丰满而细腰的“可人儿”形象象征“美好年代”的海报外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alfonse-mucha",
+        "field": "birth_death",
+        "claim": "如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克、阿方斯·穆查和泰奥菲勒-亚历山大·斯泰因勒",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alfonse-mucha",
+        "field": "contribution_scope",
+        "claim": "除了与新艺术运动关系紧密的阿方斯·穆查之外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "publication_year",
+        "claim": "劳特累克的第 一张海报是1891年为《红磨坊》所画的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "bibliographic_boundary",
+        "claim": "但在《红磨坊》海报中他让点彩部分与其他顾客的纯黑剪影形成对比",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "contents",
+        "claim": "否则就是被表现为在红磨坊或其他夜总会中有着异国风情的演员",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-ad855c4c",
+        "field": "contents",
+        "claim": "在给红磨坊所画的海报中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §期刊、书籍和招贴 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "functions",
+        "claim": "“实用艺术”这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "organizational_scope",
+        "claim": "为改善德国在应用艺术方面的状况",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "organizational_scope",
+        "claim": "“德国应用艺术协会”拥有41个成员协会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "historical_role",
+        "claim": "如《应用艺术文丛》和《艺术与工业》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbe",
+        "field": "organizational_scope",
+        "claim": "应用艺术学校作为它的附属建成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "franco-prussian-war",
+        "field": "occupation",
+        "claim": "德国在1870至1871年“普法战争”中的对法胜利",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "franco-prussian-war",
+        "field": "contribution_scope",
+        "claim": "随着1871年普鲁士在普法战争中的胜利",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "occupation",
+        "claim": "巴伐利亚应用艺术协会在1876年组织了“德国艺术与工业博览会”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "contribution_scope",
+        "claim": "一次与“德国艺术与工业博览会”相配合的大会认为",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §德国 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "contribution_scope",
+        "claim": "这次博览会是当时德国最大的工业博览会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-41460032",
+        "field": "contribution_scope",
+        "claim": "他们仍然举办了许多工业博览会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "munich",
+        "field": "founded",
+        "claim": "应用艺术学校已经在慕尼黑和德累斯顿成立",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §德国 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "munich",
+        "field": "organizational_scope",
+        "claim": "包括柏林、慕尼黑、莱比锡和科隆",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "semper",
+        "field": "functions",
+        "claim": "一些观察者依据戈特弗里德·森佩尔的理论断定：这次博览会提出了一个强有力的观点",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "semper",
+        "field": "organizational_scope",
+        "claim": "包括森宝",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mitchell-schwarzer",
+        "field": "occupation",
+        "claim": "艺术史学者米歇尔·施瓦茨注意到",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §德国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "mitchell-schwarzer",
+        "field": "contribution_scope",
+        "claim": "如艺术史学者米切尔·施瓦茨所注意到的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-graham-bell",
+        "field": "occupation",
+        "claim": "西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔发明的电话机原型为基础的电话机订单",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-graham-bell",
+        "field": "contribution_scope",
+        "claim": "随着亚历山大·格拉汉姆·贝尔1876年对电话的发 明",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fritz",
+        "field": "founded",
+        "claim": "这促使阿尔弗雷德的儿子弗里茨将船舶建造列入了公司产品的名单",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fritz",
+        "field": "organizational_scope",
+        "claim": "在优先采用批量化生产的很少几个丹麦家具工厂中有一家弗里茨·汉森的公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "fritz",
+        "field": "organizational_scope",
+        "claim": "弗里茨·汉森公司与知名建筑师和设计师建立起了广泛的合作业务",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kaiser-wilhelm-der-grosse",
+        "field": "occupation",
+        "claim": "被命名为威廉大王号",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kaiser-wilhelm-der-grosse",
+        "field": "birth_death",
+        "claim": "威廉大王号引人注目的设计特色之一是四 个大烟囱",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bremen-baroque",
+        "field": "occupation",
+        "claim": "他的风格被称作“不莱梅的巴洛克”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bremen-baroque",
+        "field": "contribution_scope",
+        "claim": "虽然模仿了历史上的典范之作如哥特式、洛可可式和巴洛克式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "german-confederation",
+        "field": "occupation",
+        "claim": "德意志联邦成员的大部分州除奥地利和其他几个州之外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "german-confederation",
+        "field": "contribution_scope",
+        "claim": "奥地利被排除在德意志联邦之外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥匈帝国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "austro-hungarian-empire",
+        "field": "occupation",
+        "claim": "二者的联盟被称作双元帝国或奥匈帝国",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥匈帝国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "austro-hungarian-empire",
+        "field": "contribution_scope",
+        "claim": "在奥匈帝国倒台之后成为捷克斯洛伐克",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §捷克王室领地 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "pilsen",
+        "field": "products_services",
+        "claim": "包括作为支柱企业的制造武器的斯柯达厂（Škoda）和在比尔森的重型机器厂外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥匈帝国 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "pilsen",
+        "field": "founded",
+        "claim": "或许最为成功的是在比尔森成立的一家由艾米·瑞特·凡·斯柯达创办的工厂",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §捷克王室领地 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "biedermeier-2",
+        "field": "products_services",
+        "claim": "比德迈风格仍然在相当多的维也纳中产阶级那里占主流",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biedermeier-2",
+        "field": "functions",
+        "claim": "但表现性的弧形和木材的卷曲是其与比德迈美学相背离的明显之处",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biedermeier-2",
+        "field": "historical_role",
+        "claim": "与比德迈风格家具不一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "founded",
+        "claim": "应用艺术学校已经在慕尼黑和德累斯顿成立",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §德国 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "functions",
+        "claim": "类似关于产品形式的讨论还来自于与许多博物馆有联系的应用艺术学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "organizational_scope",
+        "claim": "应用艺术学校作为它的附属建成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "organizational_scope",
+        "claim": "英国的设计学校无疑是维也纳的应用艺术学校的指引来源",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kunstgewerbeschule",
+        "field": "organizational_scope",
+        "claim": "回国后他在布达佩斯组织了一次英国应用艺术学校的作品展览",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §匈牙利 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "julius-lessing",
+        "field": "birth_death",
+        "claim": "如柏林的艺术史学家尤利乌斯·莱辛和汉堡的贾斯特斯·布里克曼",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "julius-lessing",
+        "field": "occupation",
+        "claim": "与他的对手柏林应用艺术博物馆负责人尤利乌斯·莱辛相比",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mitchell-schwarzer-2",
+        "field": "occupation",
+        "claim": "艺术史学者米歇尔·施瓦茨注意到",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §德国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "mitchell-schwarzer-2",
+        "field": "contribution_scope",
+        "claim": "如艺术史学者米切尔·施瓦茨所注意到的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "birth_death",
+        "claim": "取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "contribution_scope",
+        "claim": "罗伯麦的另一个儿子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "occupation",
+        "claim": "或者罗伯麦的玻璃器中看到",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-l-lobmeyr",
+        "field": "contribution_scope",
+        "claim": "罗伯麦公司的其他设计师有建筑师弗里德里克·凡·施密特",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "budapest-museum-of-applied-art",
+        "field": "founded",
+        "claim": "布达佩斯应用艺术博物馆成立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §匈牙利 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "budapest-museum-of-applied-art",
+        "field": "organizational_scope",
+        "claim": "在布达佩斯应用艺术博物馆的成立过程中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §匈牙利 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-c6e5d7e2",
+        "field": "publication_year",
+        "claim": "在匈牙利应用艺术协会的成立中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §匈牙利 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-c6e5d7e2",
+        "field": "contents",
+        "claim": "随后被另外一份出版物《匈牙利应用艺术》取代",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §匈牙利 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "royal-industrial-museum",
+        "field": "founded",
+        "claim": "在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §匈牙利 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "royal-industrial-museum",
+        "field": "organizational_scope",
+        "claim": "皇家工业博物馆在都灵建立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §工业化的开始 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-32af90bc",
+        "field": "publication_year",
+        "claim": "这些杂志中的第一份是《意大利图画》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-32af90bc",
+        "field": "contents",
+        "claim": "成为《意大利图画》的首席编辑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-32af90bc",
+        "field": "contents",
+        "claim": "也成立了自己的插图出版公司“阿布鲁奇图画”和“南意大利图画”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "publication_year",
+        "claim": "他鼓励索耐特在维也纳开设工作室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §奥地利 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "bibliographic_boundary",
+        "claim": "一系列承接陶瓷、铜、银和木材方面委托的工作室也在学校里成立起来",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §工业化的开始 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "contents",
+        "claim": "另外的工作室擅长于平版印刷和金属及木版雕刻",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §工业化的开始 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "contents",
+        "claim": "他受19世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-4d0de302",
+        "field": "contents",
+        "claim": "在村子里创建了一批以其名字命名的工作室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "officine-graphiche-ricordi",
+        "field": "birth_death",
+        "claim": "他最初是著名的米兰海报公司“办公室图画记录”的海报设计师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "officine-graphiche-ricordi",
+        "field": "contribution_scope",
+        "claim": "也曾在“办公室图画记录”公司做一名海报艺术家（彩图37）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-3c5c7270",
+        "field": "publication_year",
+        "claim": "《论坛画报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch11-ku-3c5c7270",
+        "field": "bibliographic_boundary",
+        "claim": "《论坛画报》以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "skrivekugle-undated",
+        "field": "date",
+        "claim": "在哥本哈根及海外广受注意的丹麦产品是“写作球”",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §斯堪的纳维亚 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "skrivekugle-undated",
+        "field": "design_analysis",
+        "claim": "但写作球直到1910年时仍然在一些欧洲办公室中被使用",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabia",
+        "field": "founded",
+        "claim": "作为罗斯兰子公司的阿拉比瓷器厂于1874年成立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabia",
+        "field": "products_services",
+        "claim": "但阿拉比瓷器厂最终创造了自己的特色",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-graham-bell-2",
+        "field": "occupation",
+        "claim": "西门子－哈尔斯克接到了一份为德国生产以亚历山大·格雷厄姆·贝尔发明的电话机原型为基础的电话机订单",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-graham-bell-2",
+        "field": "contribution_scope",
+        "claim": "随着亚历山大·格拉汉姆·贝尔1876年对电话的发 明",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "siemens-halske",
+        "field": "occupation",
+        "claim": "德国工业生产率激增的一个原因是几个大型企业的建立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §德国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "siemens-halske",
+        "field": "contribution_scope",
+        "claim": "他改进了美国贝尔公司和德国西门子-哈尔斯克公司的电话机",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "artemis-yagou",
+        "field": "occupation",
+        "claim": "阿特密斯·雅格认为",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "partial",
+            "reason": "S1 §工业化尝试 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "artemis-yagou",
+        "field": "contribution_scope",
+        "claim": "如阿特密斯·雅格所指出的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §工业化尝试 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ephemeris",
+        "field": "bibliographic_boundary",
+        "claim": "它们在“图画新闻”之后很快便在欧洲和美国变得非常流行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §杂志设计 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ephemeris",
+        "field": "publication_year",
+        "claim": "第一份希腊文报纸《新闻》出现于1790年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch11",
+            "verdict": "supported",
+            "reason": "S1 §印刷、报纸和广告 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

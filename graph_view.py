@@ -100,7 +100,18 @@ def build_doc() -> dict:
     卡片在力导里的位置是算出来的，在层级图里是排出来的，两套都留着，切换时各取所需。
     """
     p = GH.build_doc()
-    fd = GF.build_doc()
+    # 力导坐标：优先读 graph_force 落盘的缓存，避免在这里重算一遍
+    # O(ITERS·n²) 布局（1503 卡时要多花好几分钟）。缓存缺失才回退重算。
+    cache = OUT / "75-force-data.json"
+    if cache.exists():
+        c = json.loads(cache.read_text(encoding="utf-8"))
+        fd = {"nodes": c["nodes"], "layout": c["layout"]}
+        gf_colors = c["type_color"]
+        gf_fallback = c["fallback"]
+    else:
+        fd = GF.build_doc()
+        gf_colors = dict(GF.TYPE_COLOR)
+        gf_fallback = GF.FALLBACK
     fn = {n["id"]: n for n in fd["nodes"]}
 
     def put(obj, key: str) -> None:
@@ -127,8 +138,8 @@ def build_doc() -> dict:
                        "w": round(xs1 - xs0, 1), "h": round(ys1 - ys0, 1)}
     p["force_layout"] = fd["layout"]
     # 力导里圆点按类型上色：颜色是读数，不是装饰，所以配色表跟着数据一起下发
-    p["type_color"] = dict(GF.TYPE_COLOR)
-    p["type_color"]["__fallback__"] = GF.FALLBACK
+    p["type_color"] = dict(gf_colors)
+    p["type_color"]["__fallback__"] = gf_fallback
     p["meta"]["sub"] = p["meta"]["sub"] + " · 一页两种读法：层级／力导"
     return p
 

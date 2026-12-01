@@ -39,13 +39,17 @@ APPEND = "。"                 # 改值用的尾巴：加一个字符，norm 之
 
 
 def copy_pkg(dst: Path) -> Path:
-    shutil.copytree(PKG, dst, ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".git"))
+    # 排除与反测无关的大目录：未入选卡留档、调试截图、构建中间账。
+    # 1503 卡规模下，把这些一起 copytree 会让四个用例累计超过 300s 超时。
+    ignore = shutil.ignore_patterns("__pycache__", "*.pyc", ".git",
+                                    "_stale-cards", ".cdp-*", "shot-*.png", "v-*.png")
+    shutil.copytree(PKG, dst, ignore=ignore)
     return dst
 
 
 def run(cwd: Path, *args: str) -> tuple[int, str]:
     p = subprocess.run([sys.executable, *args], cwd=str(cwd), capture_output=True,
-                       text=True, encoding="utf-8", errors="replace", timeout=300)
+                       text=True, encoding="utf-8", errors="replace", timeout=600)
     return p.returncode, (p.stdout or "") + (p.stderr or "")
 
 

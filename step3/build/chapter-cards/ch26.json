@@ -1,0 +1,2721 @@
+{
+  "chapter": 26,
+  "title": "第26章 斯堪的纳维亚",
+  "source": "step3/source/chapter-26.md",
+  "sha256": "93e367c9406081aec0bdc397f61f1393870270b45845b219da84740cfff24fbc",
+  "cards": [
+    {
+      "slug": "arkitekten",
+      "path": "step3/build/units/publications/arkitekten.md",
+      "ku_id": "units/publications/arkitekten",
+      "type": "publication",
+      "doc_id": "ch26",
+      "title": "建筑（Arkitekten）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "holmegaard",
+      "path": "step3/build/units/movements/holmegaard.md",
+      "ku_id": "units/movements/holmegaard",
+      "type": "movement",
+      "doc_id": "ch26",
+      "title": "霍姆加德（Holmegaard）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "landsforbundet-norsk-brukskunst",
+      "path": "step3/build/units/persons/landsforbundet-norsk-brukskunst.md",
+      "ku_id": "units/persons/landsforbundet-norsk-brukskunst",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "挪威应用艺术协会（Landsforbundet Norsk Brukskunst）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "arabia-2",
+      "path": "step3/build/units/institutions/arabia-2.md",
+      "ku_id": "units/institutions/arabia-2",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "阿拉伯公司（Arabia）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "das-plakat-2",
+      "path": "step3/build/units/publications/das-plakat-2.md",
+      "ku_id": "units/publications/das-plakat-2",
+      "type": "publication",
+      "doc_id": "ch26",
+      "title": "海报（Das Plakat）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "arkitekten-2",
+      "path": "step3/build/units/publications/arkitekten-2.md",
+      "ku_id": "units/publications/arkitekten-2",
+      "type": "publication",
+      "doc_id": "ch26",
+      "title": "建筑师（Arkitekten）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "landsforeningen-dansk-kunsthaandvaerk",
+      "path": "step3/build/units/persons/landsforeningen-dansk-kunsthaandvaerk.md",
+      "ku_id": "units/persons/landsforeningen-dansk-kunsthaandvaerk",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "设计协会（Landsforeningen Dansk Kunsthaandvaerk）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "det-kongelige-danske-kunstakakademi",
+      "path": "step3/build/units/persons/det-kongelige-danske-kunstakakademi.md",
+      "ku_id": "units/persons/det-kongelige-danske-kunstakakademi",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "丹麦皇家美术学院（Det Kongelige Danske Kunstakakademi）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "georg-jensen",
+      "path": "step3/build/units/persons/georg-jensen.md",
+      "ku_id": "units/persons/georg-jensen",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "乔治·詹森（Georg Jensen）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kerava",
+      "path": "step3/build/units/institutions/kerava.md",
+      "ku_id": "units/institutions/kerava",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "凯拉瓦（Kerava）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "alvar-aalto-2",
+      "path": "step3/build/units/persons/alvar-aalto-2.md",
+      "ku_id": "units/persons/alvar-aalto-2",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "阿尔瓦·奥托（Alvar Aalto）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "haandvaerkerskole",
+      "path": "step3/build/units/institutions/haandvaerkerskole.md",
+      "ku_id": "units/institutions/haandvaerkerskole",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "工艺品学校（Haandvaerkerskole）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "nimbus",
+      "path": "step3/build/units/institutions/nimbus.md",
+      "ku_id": "units/institutions/nimbus",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "尼巴斯（Nimbus）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "jacob-tostrup",
+      "path": "step3/build/units/persons/jacob-tostrup.md",
+      "ku_id": "units/persons/jacob-tostrup",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "雅各布·托斯特普（Jacob Tostrup）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "marcel-breuer-3",
+      "path": "step3/build/units/persons/marcel-breuer-3.md",
+      "ku_id": "units/persons/marcel-breuer-3",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "沿用马塞尔·布鲁尔（Marcel Breuer）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "carwardine-undated",
+      "path": "step3/build/units/works/carwardine-undated.md",
+      "ku_id": "units/works/carwardine-undated",
+      "type": "work",
+      "doc_id": "ch26",
+      "title": "卡沃迪恩（Carwardine）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "iittala-2",
+      "path": "step3/build/units/institutions/iittala-2.md",
+      "ku_id": "units/institutions/iittala-2",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "伊塔拉玻璃厂（Iittala）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "savoy",
+      "path": "step3/build/units/institutions/savoy.md",
+      "ku_id": "units/institutions/savoy",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "萨沃伊（Savoy）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "eliel-saarinen",
+      "path": "step3/build/units/persons/eliel-saarinen.md",
+      "ku_id": "units/persons/eliel-saarinen",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "埃列尔·萨里勒（Eliel Saarinen）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aino",
+      "path": "step3/build/units/institutions/aino.md",
+      "ku_id": "units/institutions/aino",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "销售艾诺（Aino）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "marcel-breuer-4",
+      "path": "step3/build/units/persons/marcel-breuer-4.md",
+      "ku_id": "units/persons/marcel-breuer-4",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "他特别偏爱马塞尔·布鲁尔（Marcel Breuer）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "savoy-2",
+      "path": "step3/build/units/institutions/savoy-2.md",
+      "ku_id": "units/institutions/savoy-2",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "萨沃伊饭店（Savoy）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lucian-bernhard-3",
+      "path": "step3/build/units/persons/lucian-bernhard-3.md",
+      "ku_id": "units/persons/lucian-bernhard-3",
+      "type": "person",
+      "doc_id": "ch26",
+      "title": "路西恩·伯恩哈德（Lucian Bernhard）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sachplakat-2",
+      "path": "step3/build/units/movements/sachplakat-2.md",
+      "ku_id": "units/movements/sachplakat-2",
+      "type": "movement",
+      "doc_id": "ch26",
+      "title": "他风格（Sachplakat）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sachplakat-6",
+      "path": "step3/build/units/institutions/sachplakat-6.md",
+      "ku_id": "units/institutions/sachplakat-6",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "德国海报主义（Sachplakat）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "otava",
+      "path": "step3/build/units/institutions/otava.md",
+      "ku_id": "units/institutions/otava",
+      "type": "institution",
+      "doc_id": "ch26",
+      "title": "奥塔瓦（Otava）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "landsforeningen-dansk-kunsthaandvaerk",
+      "field": "occupation",
+      "span": "S1 §家居用品及家具 ¶1",
+      "quote": "在丹麦，工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）于1907年成立，但是不似其对瑞典产生的强烈影响，这个协会并没有促进丹麦发展新的设计方向。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforeningen-dansk-kunsthaandvaerk",
+      "field": "contribution_scope",
+      "span": "S1 §·挪威 ¶1",
+      "quote": "挪威在1918年挪威工艺和设计协会（Landsforbundet Norsk Brukskunst）成立之前都没有自己的设计组织。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforeningen-dansk-kunsthaandvaerk",
+      "field": "contribution_scope",
+      "span": "S1 §·挪威 ¶2",
+      "quote": "通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforeningen-dansk-kunsthaandvaerk",
+      "field": "contribution_scope",
+      "span": "S1 §芬兰工艺意识形态的起源 ¶2",
+      "quote": "4年后，耶斯特兰达又帮助创立了芬兰工艺品和设计协会（Konstfitföreningen i Finland）来接手管理学校。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "det-kongelige-danske-kunstakakademi",
+      "field": "occupation",
+      "span": "S1 §家居用品及家具 ¶1",
+      "quote": "相反，一些组织如丹麦装饰艺术博物馆（Danske Kunstindustrimuseum）、丹麦皇家美术学院（Det Kongelige Danske Kunstakakademi）的家具与室内艺术部门和哥本哈根橱柜制造商协会（Københavns Snedkerlaug）都沿着普通的生产线工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "det-kongelige-danske-kunstakakademi",
+      "field": "contribution_scope",
+      "span": "S1 §家居用品及家具 ¶3",
+      "quote": "克林特和他的学生们一起在丹麦皇家美术学院收集和人体相关的数据来促进家具的发展以使其更符合人体特点。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "det-kongelige-danske-kunstakakademi",
+      "field": "contribution_scope",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶12",
+      "quote": "从1925年开始，彼得森开始在丹麦皇家美术学院教图形艺术，在那里他影响了许多学生，尤其是在排版方面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "haandvaerkerskole",
+      "field": "founded",
+      "span": "S1 §家居用品及家具 ¶1",
+      "quote": "为了对抗皇家美术学院，装饰与艺术博物馆建立了它自己的工艺品学校（Haandvaerkerskole），第一任校长为艺术家、插画师、邮票和钞票的设计者汉斯·泰格纳（Hans Tegner, 1853—1952）先生，他在1907—1932年间同时担任Bing & Grøndahl陶瓷公司的设计总监。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "haandvaerkerskole",
+      "field": "organizational_scope",
+      "span": "S1 §芬兰工艺意识形态的起源 ¶2",
+      "quote": "1871年，教育家卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander, 1834—1910）建立了一所新的艺术和工艺品学校，为其工作在芬兰手工制品行业的年轻人提供更好的训练。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "georg-jensen",
+      "field": "birth_death",
+      "span": "S1 §家居用品及家具 ¶8",
+      "quote": "不那么激进但也具有社会意识的银匠卡耶·博乔森（Kaj Bojesen, 1886—1958）曾在乔治·詹森（Georg Jensen）工作坊接受培训。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "georg-jensen",
+      "field": "occupation",
+      "span": "S1 §家居用品及家具 ¶10",
+      "quote": "乔治·詹森凭借其设计的产品在一战前取得的成功（见第17章）加之约翰·罗德和其他设计师的不懈努力确保了詹森公司在整个战争期间的成功。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "georg-jensen",
+      "field": "contribution_scope",
+      "span": "S1 §家居用品及家具 ¶10",
+      "quote": "乔治·詹森于1935年逝世，此后公司由他的儿子耶尔（Jørgen）掌管并继续获得了成功。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arkitekten",
+      "field": "publication_year",
+      "span": "S1 §家居用品及家具 ¶2",
+      "quote": "20世纪20年代协会的主要人物是卡雷·克林特（Kaare Klint, 1888—1954），他在1924年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "arkitekten",
+      "field": "core_arguments",
+      "span": "S1 §家居用品及家具 ¶2",
+      "quote": "像同年代大多数的丹麦建筑师一样，克林特深受新古典主义影响，但他同时研究早期的风格 和材料，以探索当代设计的原理与技术。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "arkitekten",
+      "field": "contents",
+      "span": "S1 §家居用品及家具 ¶7",
+      "quote": "1926年，波尔·亨明森（Poul Henningsen, 1894—1967）和一群同行建筑师发起了一个激进 的呼吁，要求一种新的社会设计方法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arkitekten",
+      "field": "bibliographic_boundary",
+      "span": "S1 §家居用品及家具 ¶8",
+      "quote": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arkitekten",
+      "field": "contents",
+      "span": "S1 §家居用品及家具 ¶9",
+      "quote": "1965），他作为1919到1927年出版的建筑类杂志《建筑》（Arkitekten）的作家，通过论战推动了现代设计的发展。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "holmegaard",
+      "field": "period",
+      "span": "S1 §家居用品及家具 ¶11",
+      "quote": "与尼尔森简易朴实风格的银制品相对应的是詹森·邦（Jens Bang, 1890—1965）于20世纪20年代为霍姆加德（Holmegaard）玻璃工厂设计的玻璃器皿。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "holmegaard",
+      "field": "defining_claims",
+      "span": "S1 §家居用品及家具 ¶11",
+      "quote": "邦于1924年加入霍姆加德的设计室并在1928年成为设计总监。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "holmegaard",
+      "field": "defining_claims",
+      "span": "S1 §家居用品及家具 ¶11",
+      "quote": "20世纪20年代，他为霍姆加德工厂设计的干净纯粹风格与精心装饰的玻璃器皿形成鲜明对比，后者由西蒙·戈特和爱德华德·哈尔德于同年代在瑞典为奥列佛设计。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "holmegaard",
+      "field": "defining_claims",
+      "span": "S1 §家居用品及家具 ¶11",
+      "quote": "邦于1928年设计的霍格拉啤酒杯（Hogla），以其带有厚重透明支撑和基座的绝美雕塑造型，标志着霍姆加德向大批量生产的转变。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "holmegaard",
+      "field": "defining_claims",
+      "span": "S1 §家居用品及家具 ¶11",
+      "quote": "他1930年设计的Primula玻璃器皿更多用曲线形式和不同形状的杯干来表达，但仍保留了形式的原始感，这成为他在1942年离开霍姆加德前的工作标志。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "nimbus",
+      "field": "products_services",
+      "span": "S1 §工业化产品 ¶3",
+      "quote": "费舍尔 & 尼尔森公司也生产了一款流行的摩托车，由佩德·A. 菲斯克设计的尼巴斯（Nimbus）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "nimbus",
+      "field": "historical_role",
+      "span": "S1 §工业化产品 ¶3",
+      "quote": "尼巴斯摩托的早期版本主要供给国内消费，并没有成为大卖家，因为它的价格同福特型号 T 小轿车一样贵。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "jacob-tostrup",
+      "field": "birth_death",
+      "span": "S1 §·挪威 ¶2",
+      "quote": "最初的几年，协会的主席由建筑师哈拉尔德·阿尔斯（Harald Aars, 1875—1945）担任，副主席是雅各布·托斯特普·普莱茨（Jacob Tostrup Prytz, 1886—1962）先生，他创立的雅各布·托斯特普（Jacob Tostrup）公司销售家居用品和金银首饰。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "jacob-tostrup",
+      "field": "contribution_scope",
+      "span": "S1 §·挪威 ¶4",
+      "quote": "装饰艺术显著影响着托贝乔恩·列-乔根森（Torbjørn Lie-Jørgensen, 1900—1961）为大卫-安德森公司（David-Andersen）设计的银器，以及阿恩·科斯莫（Arne Korsmo, 1900—1968）为雅各布·托斯特普设计的金属器。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforbundet-norsk-brukskunst",
+      "field": "occupation",
+      "span": "S1 §·挪威 ¶1",
+      "quote": "挪威在1918年挪威工艺和设计协会（Landsforbundet Norsk Brukskunst）成立之前都没有自己的设计组织。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforbundet-norsk-brukskunst",
+      "field": "contribution_scope",
+      "span": "S1 §·挪威 ¶2",
+      "quote": "此外普莱茨为挪威应用艺术协会（Landsforbundet Norsk Brukskunst）工作了约30年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforbundet-norsk-brukskunst",
+      "field": "contribution_scope",
+      "span": "S1 §·挪威 ¶2",
+      "quote": "正如历史学家费雷德利克·维尔哈根（Frederik Wildhagen）后期所展示的设计作品那样，挪威应用艺术协会中的初始辩论的主题与德国、瑞典和英国的进程息息相关：特别是如何为每个人制作有吸引力的产品，以及如何将手工艺品与大规模生产相关联。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforbundet-norsk-brukskunst",
+      "field": "contribution_scope",
+      "span": "S1 §·挪威 ¶2",
+      "quote": "最初，挪威应用艺术协会支持类似于瑞典雷格尔·波尔森的项目。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "landsforbundet-norsk-brukskunst",
+      "field": "contribution_scope",
+      "span": "S1 §·挪威 ¶2",
+      "quote": "1929年，一群以工艺为向导的艺术家脱离挪威应用艺术协会并创办新的团体——装饰艺术家联合协会（Prydkunstnerlaget），以期待用挪威的本土传统取代涌现的新古典主义。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "marcel-breuer-3",
+      "field": "birth_death",
+      "span": "S1 §·挪威 ¶3",
+      "quote": "赫曼·蒙西-卡斯（Herman Munthe-Kaas, 1890—1977）是家具设计师中的一个例外，由他设计的被称为“F-17”的悬臂式管状钢扶手椅（1929）沿用马塞尔·布鲁尔（Marcel Breuer）设计的切斯卡椅（Cesca, 1928）的基本框架。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "marcel-breuer-3",
+      "field": "occupation",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3",
+      "quote": "他特别偏爱马塞尔·布鲁尔（Marcel Breuer）的瓦西里椅子（Wassily）和管状嵌套桌，他也为自己的家订购了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "carwardine-undated",
+      "field": "date",
+      "span": "S1 §·挪威 ¶6",
+      "quote": "Luxo灯是当时的工业出口产品，由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "carwardine-undated",
+      "field": "design_analysis",
+      "span": "S1 §·挪威 ¶6",
+      "quote": "由于使用了卡沃迪恩（Carwardine）的弹性张力原理，雅各布森最终获得了其作品的美国生产权，并在20世纪40年代垄断了可调节工作灯在美国和欧洲的销售。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "iittala-2",
+      "field": "founded",
+      "span": "S1 §从工艺品到大批量生产 ¶1",
+      "quote": "芬兰三大玻璃工厂分别为：最古老的建于1881年的伊塔拉玻璃厂（Iittala），成立于1889年的卡尔胡拉玻璃厂以及建立于1910年的德利玛基厂（Riihimäki）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "iittala-2",
+      "field": "organizational_scope",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13",
+      "quote": "为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司，其目的是销售奥托家具，玻璃和纺织品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "savoy",
+      "field": "functions",
+      "span": "S1 §从工艺品到大批量生产 ¶5",
+      "quote": "因为这种花瓶被放在了昂贵的赫尔辛基饭店的每张餐桌上，故得名“萨沃伊”（Savoy），阿尔瓦和艾诺·阿尔托根据这一名称又设计了家具和装置物件。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "savoy",
+      "field": "organizational_scope",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13",
+      "quote": "此外，公司还承担了许多公共场所室内装饰的委托，范围从军事医院到名贵酒店再到萨沃伊饭店（Savoy），均由阿尔瓦和艾诺设计，这都是阿尔泰克的显耀成就。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arabia-2",
+      "field": "founded",
+      "span": "S1 §从工艺品到大批量生产 ¶6",
+      "quote": "阿拉伯公司（Arabia）是芬兰最大的陶瓷工厂，建立于1873年。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "arabia-2",
+      "field": "functions",
+      "span": "S1 §从工艺品到大批量生产 ¶6",
+      "quote": "在子承父位的卡尔·古斯塔夫·赫利茨（Carl Gustav Herlitz, 1882—1961）的领导下，阿拉伯公司开始了一项雄心勃勃的扩张计划，其中包括向工厂输送电力，增加一个实验室，并在1929年安装世界上最长的隧道。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arabia-2",
+      "field": "products_services",
+      "span": "S1 §从工艺品到大批量生产 ¶6",
+      "quote": "虽然以高雅餐具著称，阿拉伯公司还广泛生产陶瓷制品，并在20世纪二三十年代成为欧洲最大的瓷器工厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arabia-2",
+      "field": "organizational_scope",
+      "span": "S1 §从工艺品到大批量生产 ¶7",
+      "quote": "阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arabia-2",
+      "field": "organizational_scope",
+      "span": "S1 §从工艺品到大批量生产 ¶7",
+      "quote": "1912年，埃尔克·O.W.艾斯罗姆（Eric O.W.Ehrstrom,1881—1934）为阿拉伯公司设计了一套适应美国市场的装饰性陶瓷餐桌用具，其曾为“国家浪漫建筑师格西里斯，林格伦和沙里宁公司”的大楼设计过金属制品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "eliel-saarinen",
+      "field": "occupation",
+      "span": "S1 §从工艺品到大批量生产 ¶12",
+      "quote": "脱离俄国之前，历史主义风格为主要形式，但是埃列尔·萨里勒（Eliel Saarinen）和其他设计师为发展额外资源开始探索芬兰民间传统设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "eliel-saarinen",
+      "field": "contribution_scope",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3",
+      "quote": "他认为家具是一栋建筑的组成部分，这一信念他可能取自他的一个老师阿玛斯·林格伦的民族浪漫信仰，他和埃列尔·萨里勒的一个合作伙伴共同为威特里斯克（Hvittråsk）设计家具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kerava",
+      "field": "founded",
+      "span": "S1 §从工艺品到大批量生产 ¶12",
+      "quote": "斯多克曼百货公司 于 1919 年收购了凯拉瓦（Kerava）家具工厂，并建立了自己的设计工作室。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "kerava",
+      "field": "products_services",
+      "span": "S1 §从工艺品到大批量生产 ¶12",
+      "quote": "韦斯特于 1924 年开始担任设计室主任，并在 1929 至 1930 年间主持斯多克曼百货公司新大楼的内部设计工作，这栋新大楼出自建筑师西格德·弗罗斯特（Sigurd Frosterus, 1876—1956）之手，所有的内部家具均在凯拉瓦工厂生产。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kerava",
+      "field": "organizational_scope",
+      "span": "S1 §从工艺品到大批量生产 ¶13",
+      "quote": "一把在凯拉瓦工厂生产的椅子可表现他的风格，它采用简单的桦木框架，座椅使用紧密编织的柳条。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aino",
+      "field": "functions",
+      "span": "S1 §从工艺品到大批量生产 ¶3",
+      "quote": "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得，其入围的作品由一个喝水杯、瓶樽、小碗、糖罐和奶油浅盘构成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aino",
+      "field": "founded",
+      "span": "S1 §从工艺品到大批量生产 ¶14",
+      "quote": "海金海默从1932年到1935年加盟艺术公司（Arte），该公司成立以生产和销售艾诺（Aino）和阿尔瓦·奥托（Alvar Aalto）设计的家具。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "alvar-aalto-2",
+      "field": "occupation",
+      "span": "S1 §从工艺品到大批量生产 ¶14",
+      "quote": "海金海默从1932年到1935年加盟艺术公司（Arte），该公司成立以生产和销售艾诺（Aino）和阿尔瓦·奥托（Alvar Aalto）设计的家具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alvar-aalto-2",
+      "field": "contribution_scope",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶1",
+      "quote": "在一篇题名《殿堂或者狗窝》的论文中，奥托·布鲁诺指出阿尔瓦·奥托的家具产品并不能 满足普通民众的需要，称其为“贵族创造”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alvar-aalto-2",
+      "field": "contribution_scope",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶15",
+      "quote": "© Ezra Stoller/Esto 1939 年世博会，芬兰馆，地址：纽约皇后区，建筑师：阿尔瓦·奥托",
+      "scope": "source_claim"
+    },
+    {
+      "card": "marcel-breuer-4",
+      "field": "birth_death",
+      "span": "S1 §·挪威 ¶3",
+      "quote": "赫曼·蒙西-卡斯（Herman Munthe-Kaas, 1890—1977）是家具设计师中的一个例外，由他设计的被称为“F-17”的悬臂式管状钢扶手椅（1929）沿用马塞尔·布鲁尔（Marcel Breuer）设计的切斯卡椅（Cesca, 1928）的基本框架。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "marcel-breuer-4",
+      "field": "occupation",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3",
+      "quote": "他特别偏爱马塞尔·布鲁尔（Marcel Breuer）的瓦西里椅子（Wassily）和管状嵌套桌，他也为自己的家订购了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "savoy-2",
+      "field": "functions",
+      "span": "S1 §从工艺品到大批量生产 ¶5",
+      "quote": "因为这种花瓶被放在了昂贵的赫尔辛基饭店的每张餐桌上，故得名“萨沃伊”（Savoy），阿尔瓦和艾诺·阿尔托根据这一名称又设计了家具和装置物件。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "savoy-2",
+      "field": "organizational_scope",
+      "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13",
+      "quote": "此外，公司还承担了许多公共场所室内装饰的委托，范围从军事医院到名贵酒店再到萨沃伊饭店（Savoy），均由阿尔瓦和艾诺设计，这都是阿尔泰克的显耀成就。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lucian-bernhard-3",
+      "field": "occupation",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+      "quote": "路西恩·伯恩哈德（Lucian Bernhard）和其他风格（Sachplakat）艺术家的海报通过德国杂志《海报》（Das Plakat）得到推广，影响了商业艺术的形成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lucian-bernhard-3",
+      "field": "birth_death",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶14",
+      "quote": "与他志同道合的人有托·博隆德（Tor Bøglund, 1890—1959）和斯温·博拉西（Sven Brasch, 1886—1970），其中博隆德对字体设计尤其感兴趣，并深受路西恩·伯恩哈德（Lucian Bernhard）和路德维希·霍尔温的影响，斯温·博拉西也许是战争期间丹麦最为多产的海报设计师和插画家。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "sachplakat-2",
+      "field": "diffusion",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+      "quote": "路西恩·伯恩哈德（Lucian Bernhard）和其他风格（Sachplakat）艺术家的海报通过德国杂志《海报》（Das Plakat）得到推广，影响了商业艺术的形成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sachplakat-2",
+      "field": "defining_claims",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶8",
+      "quote": "在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "das-plakat-2",
+      "field": "publication_year",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+      "quote": "包含强烈说明性内容的海报设计兴起于19世纪后期，但风格主要借鉴法国和德国。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "das-plakat-2",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+      "quote": "路西恩·伯恩哈德（Lucian Bernhard）和其他风格（Sachplakat）艺术家的海报通过德国杂志《海报》（Das Plakat）得到推广，影响了商业艺术的形成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "das-plakat-2",
+      "field": "contents",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶2",
+      "quote": "它对广告艺术家的影响较小，因为他们只根据新活版印刷的功能主义原则设计了较少的海报或其他形式的广告。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "das-plakat-2",
+      "field": "contents",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶3",
+      "quote": "第一个成为艺术家的海报设计师是威廉·科格，一个原来在瑞典学习的陶瓷师，后来在慕尼黑，他接触到了很多路德维希·霍尔温（Ludwig Hohlwein）的海报以及相似风格的作品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "das-plakat-2",
+      "field": "contents",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶5",
+      "quote": "展览的官方海报中的主要的图像是印着展览日期的几个数字剪影，它由早期现代主义建筑师西格德·莱韦伦兹（Sigurd Lewerentz, 1885—1975）设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sachplakat-6",
+      "field": "historical_role",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+      "quote": "路西恩·伯恩哈德（Lucian Bernhard）和其他风格（Sachplakat）艺术家的海报通过德国杂志《海报》（Das Plakat）得到推广，影响了商业艺术的形成。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "sachplakat-6",
+      "field": "organizational_scope",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶8",
+      "quote": "在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arkitekten-2",
+      "field": "publication_year",
+      "span": "S1 §家居用品及家具 ¶2",
+      "quote": "20世纪20年代协会的主要人物是卡雷·克林特（Kaare Klint, 1888—1954），他在1924年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "arkitekten-2",
+      "field": "core_arguments",
+      "span": "S1 §家居用品及家具 ¶2",
+      "quote": "像同年代大多数的丹麦建筑师一样，克林特深受新古典主义影响，但他同时研究早期的风格 和材料，以探索当代设计的原理与技术。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "arkitekten-2",
+      "field": "contents",
+      "span": "S1 §家居用品及家具 ¶7",
+      "quote": "1926年，波尔·亨明森（Poul Henningsen, 1894—1967）和一群同行建筑师发起了一个激进 的呼吁，要求一种新的社会设计方法。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arkitekten-2",
+      "field": "bibliographic_boundary",
+      "span": "S1 §家居用品及家具 ¶8",
+      "quote": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arkitekten-2",
+      "field": "contents",
+      "span": "S1 §家居用品及家具 ¶9",
+      "quote": "1965），他作为1919到1927年出版的建筑类杂志《建筑》（Arkitekten）的作家，通过论战推动了现代设计的发展。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "otava",
+      "field": "products_services",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶16",
+      "quote": "作为一个独立的艺术家，维克斯特专为奥塔瓦（Otava）出版社设计了很多图书封面，并于1923年加盟奥塔瓦出版社，成为常驻图书设计师（图26.20）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "otava",
+      "field": "functions",
+      "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶16",
+      "quote": "虽然他从未完全放弃古典风格，但他也开始为奥塔瓦设计更现代化的封面，特别是在立体派风格方面。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "occupation",
+        "span": "S1 §家居用品及家具 ¶1",
+        "claim": "工艺品与设计协会于1907年成立",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "contribution_scope",
+        "span": "S1 §·挪威 ¶1",
+        "claim": "挪威在1918年挪威工艺和设计协会成立之前都没有自己的设计组织",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "contribution_scope",
+        "span": "S1 §·挪威 ¶2",
+        "claim": "挪威工艺和设计协会成为战争期间设计辩论的重要论坛",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "contribution_scope",
+        "span": "S1 §芬兰工艺意识形态的起源 ¶2",
+        "claim": "耶斯特兰达又帮助创立了芬兰工艺品和设计协会来接手管理学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "det-kongelige-danske-kunstakakademi",
+        "field": "occupation",
+        "span": "S1 §家居用品及家具 ¶1",
+        "claim": "一些组织如丹麦装饰艺术博物馆、丹麦皇家美术学院的家具与室内艺术部门和哥本哈根橱柜制造商协会都沿着普通的生产线工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "det-kongelige-danske-kunstakakademi",
+        "field": "contribution_scope",
+        "span": "S1 §家居用品及家具 ¶3",
+        "claim": "克林特和他的学生们一起在丹麦皇家美术学院收集和人体相关的数据来促进家具的发展以使其更符合人体特点",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "det-kongelige-danske-kunstakakademi",
+        "field": "contribution_scope",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶12",
+        "claim": "彼得森开始在丹麦皇家美术学院教图形艺术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "haandvaerkerskole",
+        "field": "founded",
+        "span": "S1 §家居用品及家具 ¶1",
+        "claim": "装饰与艺术博物馆建立了它自己的工艺品学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "haandvaerkerskole",
+        "field": "organizational_scope",
+        "span": "S1 §芬兰工艺意识形态的起源 ¶2",
+        "claim": "教育家卡尔·古斯塔夫·耶斯特兰达建立了一所新的艺术和工艺品学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georg-jensen",
+        "field": "birth_death",
+        "span": "S1 §家居用品及家具 ¶8",
+        "claim": "不那么激进但也具有社会意识的银匠卡耶·博乔森曾在乔治·詹森工作坊接受培训",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georg-jensen",
+        "field": "occupation",
+        "span": "S1 §家居用品及家具 ¶10",
+        "claim": "乔治·詹森凭借其设计的产品在一战前取得的成功（见第17章）加之约翰·罗德和其他设计师的不懈努力确保了詹森公司在整个战争期间的成功",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georg-jensen",
+        "field": "contribution_scope",
+        "span": "S1 §家居用品及家具 ¶10",
+        "claim": "乔治·詹森于1935年逝世",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten",
+        "field": "publication_year",
+        "span": "S1 §家居用品及家具 ¶2",
+        "claim": "他在1924年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten",
+        "field": "core_arguments",
+        "span": "S1 §家居用品及家具 ¶2",
+        "claim": "像同年代大多数的丹麦建筑师一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten",
+        "field": "contents",
+        "span": "S1 §家居用品及家具 ¶7",
+        "claim": "波尔·亨明森和一群同行建筑师发起了一个激进 的呼吁",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten",
+        "field": "bibliographic_boundary",
+        "span": "S1 §家居用品及家具 ¶8",
+        "claim": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten",
+        "field": "contents",
+        "span": "S1 §家居用品及家具 ¶9",
+        "claim": "他作为1919到1927年出版的建筑类杂志《建筑》的作家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "holmegaard",
+        "field": "period",
+        "span": "S1 §家居用品及家具 ¶11",
+        "claim": "与尼尔森简易朴实风格的银制品相对应的是詹森·邦于20世纪20年代为霍姆加德玻璃工厂设计的玻璃器皿",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "span": "S1 §家居用品及家具 ¶11",
+        "claim": "邦于1924年加入霍姆加德的设计室并在1928年成为设计总监",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "span": "S1 §家居用品及家具 ¶11",
+        "claim": "他为霍姆加德工厂设计的干净纯粹风格与精心装饰的玻璃器皿形成鲜明对比",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "span": "S1 §家居用品及家具 ¶11",
+        "claim": "标志着霍姆加德向大批量生产的转变",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "span": "S1 §家居用品及家具 ¶11",
+        "claim": "这成为他在1942年离开霍姆加德前的工作标志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nimbus",
+        "field": "products_services",
+        "span": "S1 §工业化产品 ¶3",
+        "claim": "由佩德·A. 菲斯克设计的尼巴斯",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nimbus",
+        "field": "historical_role",
+        "span": "S1 §工业化产品 ¶3",
+        "claim": "尼巴斯摩托的早期版本主要供给国内消费",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jacob-tostrup",
+        "field": "birth_death",
+        "span": "S1 §·挪威 ¶2",
+        "claim": "他创立的雅各布·托斯特普公司销售家居用品和金银首饰",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jacob-tostrup",
+        "field": "contribution_scope",
+        "span": "S1 §·挪威 ¶4",
+        "claim": "以及阿恩·科斯莫为雅各布·托斯特普设计的金属器",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "occupation",
+        "span": "S1 §·挪威 ¶1",
+        "claim": "挪威在1918年挪威工艺和设计协会成立之前都没有自己的设计组织",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "span": "S1 §·挪威 ¶2",
+        "claim": "此外普莱茨为挪威应用艺术协会工作了约30年",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "span": "S1 §·挪威 ¶2",
+        "claim": "挪威应用艺术协会中的初始辩论的主题与德国、瑞典和英国的进程息息相关：特别是如何为每个人制作有吸引力的产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "span": "S1 §·挪威 ¶2",
+        "claim": "挪威应用艺术协会支持类似于瑞典雷格尔·波尔森的项目",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "span": "S1 §·挪威 ¶2",
+        "claim": "一群以工艺为向导的艺术家脱离挪威应用艺术协会并创办新的团体——装饰艺术家联合协会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marcel-breuer-3",
+        "field": "birth_death",
+        "span": "S1 §·挪威 ¶3",
+        "claim": "由他设计的被称为“F-17”的悬臂式管状钢扶手椅（1929）沿用马塞尔·布鲁尔设计的切斯卡椅的基本框架",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marcel-breuer-3",
+        "field": "occupation",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3",
+        "claim": "他特别偏爱马塞尔·布鲁尔的瓦西里椅子和管状嵌套桌",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "carwardine-undated",
+        "field": "date",
+        "span": "S1 §·挪威 ¶6",
+        "claim": "Luxo灯是当时的工业出口产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "carwardine-undated",
+        "field": "design_analysis",
+        "span": "S1 §·挪威 ¶6",
+        "claim": "由于使用了卡沃迪恩的弹性张力原理",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "iittala-2",
+        "field": "founded",
+        "span": "S1 §从工艺品到大批量生产 ¶1",
+        "claim": "芬兰三大玻璃工厂分别为：最古老的建于1881年的伊塔拉玻璃厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "iittala-2",
+        "field": "organizational_scope",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13",
+        "claim": "奥托夫妇与享有大量木料收益的奥尔斯特罗姆家族的梅尔·古利齐森、卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒一起成立阿尔泰克公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "savoy",
+        "field": "functions",
+        "span": "S1 §从工艺品到大批量生产 ¶5",
+        "claim": "故得名“萨沃伊”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "savoy",
+        "field": "organizational_scope",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13",
+        "claim": "范围从军事医院到名贵酒店再到萨沃伊饭店",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabia-2",
+        "field": "founded",
+        "span": "S1 §从工艺品到大批量生产 ¶6",
+        "claim": "阿拉伯公司是芬兰最大的陶瓷工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabia-2",
+        "field": "functions",
+        "span": "S1 §从工艺品到大批量生产 ¶6",
+        "claim": "阿拉伯公司开始了一项雄心勃勃的扩张计划",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabia-2",
+        "field": "products_services",
+        "span": "S1 §从工艺品到大批量生产 ¶6",
+        "claim": "阿拉伯公司还广泛生产陶瓷制品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabia-2",
+        "field": "organizational_scope",
+        "span": "S1 §从工艺品到大批量生产 ¶7",
+        "claim": "阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arabia-2",
+        "field": "organizational_scope",
+        "span": "S1 §从工艺品到大批量生产 ¶7",
+        "claim": "埃尔克·O.W.艾斯罗姆为阿拉伯公司设计了一套适应美国市场的装饰性陶瓷餐桌用具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "eliel-saarinen",
+        "field": "occupation",
+        "span": "S1 §从工艺品到大批量生产 ¶12",
+        "claim": "但是埃列尔·萨里勒和其他设计师为发展额外资源开始探索芬兰民间传统设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "eliel-saarinen",
+        "field": "contribution_scope",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3",
+        "claim": "他和埃列尔·萨里勒的一个合作伙伴共同为威特里斯克设计家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kerava",
+        "field": "founded",
+        "span": "S1 §从工艺品到大批量生产 ¶12",
+        "claim": "斯多克曼百货公司 于 1919 年收购了凯拉瓦家具工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kerava",
+        "field": "products_services",
+        "span": "S1 §从工艺品到大批量生产 ¶12",
+        "claim": "所有的内部家具均在凯拉瓦工厂生产",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kerava",
+        "field": "organizational_scope",
+        "span": "S1 §从工艺品到大批量生产 ¶13",
+        "claim": "一把在凯拉瓦工厂生产的椅子可表现他的风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aino",
+        "field": "functions",
+        "span": "S1 §从工艺品到大批量生产 ¶3",
+        "claim": "那一类别的一个奖项被设计师艾诺·阿尔托获得",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aino",
+        "field": "founded",
+        "span": "S1 §从工艺品到大批量生产 ¶14",
+        "claim": "该公司成立以生产和销售艾诺和阿尔瓦·奥托设计的家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alvar-aalto-2",
+        "field": "occupation",
+        "span": "S1 §从工艺品到大批量生产 ¶14",
+        "claim": "该公司成立以生产和销售艾诺和阿尔瓦·奥托设计的家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alvar-aalto-2",
+        "field": "contribution_scope",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶1",
+        "claim": "奥托·布鲁诺指出阿尔瓦·奥托的家具产品并不能 满足普通民众的需要",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alvar-aalto-2",
+        "field": "contribution_scope",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶15",
+        "claim": "建筑师：阿尔瓦·奥托",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marcel-breuer-4",
+        "field": "birth_death",
+        "span": "S1 §·挪威 ¶3",
+        "claim": "赫曼·蒙西-卡斯是家具设计师中的一个例外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "marcel-breuer-4",
+        "field": "occupation",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3",
+        "claim": "他特别偏爱马塞尔·布鲁尔的瓦西里椅子和管状嵌套桌",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "savoy-2",
+        "field": "functions",
+        "span": "S1 §从工艺品到大批量生产 ¶5",
+        "claim": "阿尔瓦和艾诺·阿尔托根据这一名称又设计了家具和装置物件",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "savoy-2",
+        "field": "organizational_scope",
+        "span": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13",
+        "claim": "范围从军事医院到名贵酒店再到萨沃伊饭店",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucian-bernhard-3",
+        "field": "occupation",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+        "claim": "路西恩·伯恩哈德和其他风格艺术家的海报通过德国杂志《海报》得到推广",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lucian-bernhard-3",
+        "field": "birth_death",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶14",
+        "claim": "并深受路西恩·伯恩哈德和路德维希·霍尔温的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sachplakat-2",
+        "field": "diffusion",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+        "claim": "路西恩·伯恩哈德和其他风格艺术家的海报通过德国杂志《海报》得到推广",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sachplakat-2",
+        "field": "defining_claims",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶8",
+        "claim": "仍然大量受法国海报艺术家和德国海报主义的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "publication_year",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+        "claim": "包含强烈说明性内容的海报设计兴起于19世纪后期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+        "claim": "路西恩·伯恩哈德和其他风格艺术家的海报通过德国杂志《海报》得到推广",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "contents",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶2",
+        "claim": "因为他们只根据新活版印刷的功能主义原则设计了较少的海报或其他形式的广告",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "contents",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶3",
+        "claim": "他接触到了很多路德维希·霍尔温的海报以及相似风格的作品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "contents",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶5",
+        "claim": "展览的官方海报中的主要的图像是印着展览日期的几个数字剪影",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sachplakat-6",
+        "field": "historical_role",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶1",
+        "claim": "影响了商业艺术的形成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sachplakat-6",
+        "field": "organizational_scope",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶8",
+        "claim": "仍然大量受法国海报艺术家和德国海报主义的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "publication_year",
+        "span": "S1 §家居用品及家具 ¶2",
+        "claim": "他在1924年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "core_arguments",
+        "span": "S1 §家居用品及家具 ¶2",
+        "claim": "像同年代大多数的丹麦建筑师一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "contents",
+        "span": "S1 §家居用品及家具 ¶7",
+        "claim": "波尔·亨明森和一群同行建筑师发起了一个激进 的呼吁",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "bibliographic_boundary",
+        "span": "S1 §家居用品及家具 ¶8",
+        "claim": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "contents",
+        "span": "S1 §家居用品及家具 ¶9",
+        "claim": "他作为1919到1927年出版的建筑类杂志《建筑》的作家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "otava",
+        "field": "products_services",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶16",
+        "claim": "维克斯特专为奥塔瓦出版社设计了很多图书封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "otava",
+        "field": "functions",
+        "span": "S1 §· 斯堪的纳维亚平面设计：广告和书籍艺术 ¶16",
+        "claim": "但他也开始为奥塔瓦设计更现代化的封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "occupation",
+        "claim": "工艺品与设计协会于1907年成立",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "contribution_scope",
+        "claim": "挪威在1918年挪威工艺和设计协会成立之前都没有自己的设计组织",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "contribution_scope",
+        "claim": "挪威工艺和设计协会成为战争期间设计辩论的重要论坛",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforeningen-dansk-kunsthaandvaerk",
+        "field": "contribution_scope",
+        "claim": "耶斯特兰达又帮助创立了芬兰工艺品和设计协会来接手管理学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §芬兰工艺意识形态的起源 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "det-kongelige-danske-kunstakakademi",
+        "field": "occupation",
+        "claim": "一些组织如丹麦装饰艺术博物馆、丹麦皇家美术学院的家具与室内艺术部门和哥本哈根橱柜制造商协会都沿着普通的生产线工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "det-kongelige-danske-kunstakakademi",
+        "field": "contribution_scope",
+        "claim": "克林特和他的学生们一起在丹麦皇家美术学院收集和人体相关的数据来促进家具的发展以使其更符合人体特点",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "det-kongelige-danske-kunstakakademi",
+        "field": "contribution_scope",
+        "claim": "彼得森开始在丹麦皇家美术学院教图形艺术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "haandvaerkerskole",
+        "field": "founded",
+        "claim": "装饰与艺术博物馆建立了它自己的工艺品学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "haandvaerkerskole",
+        "field": "organizational_scope",
+        "claim": "教育家卡尔·古斯塔夫·耶斯特兰达建立了一所新的艺术和工艺品学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §芬兰工艺意识形态的起源 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georg-jensen",
+        "field": "birth_death",
+        "claim": "不那么激进但也具有社会意识的银匠卡耶·博乔森曾在乔治·詹森工作坊接受培训",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georg-jensen",
+        "field": "occupation",
+        "claim": "乔治·詹森凭借其设计的产品在一战前取得的成功（见第17章）加之约翰·罗德和其他设计师的不懈努力确保了詹森公司在整个战争期间的成功",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georg-jensen",
+        "field": "contribution_scope",
+        "claim": "乔治·詹森于1935年逝世",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten",
+        "field": "publication_year",
+        "claim": "他在1924年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten",
+        "field": "core_arguments",
+        "claim": "像同年代大多数的丹麦建筑师一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten",
+        "field": "contents",
+        "claim": "波尔·亨明森和一群同行建筑师发起了一个激进 的呼吁",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten",
+        "field": "bibliographic_boundary",
+        "claim": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten",
+        "field": "contents",
+        "claim": "他作为1919到1927年出版的建筑类杂志《建筑》的作家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "holmegaard",
+        "field": "period",
+        "claim": "与尼尔森简易朴实风格的银制品相对应的是詹森·邦于20世纪20年代为霍姆加德玻璃工厂设计的玻璃器皿",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "claim": "邦于1924年加入霍姆加德的设计室并在1928年成为设计总监",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "claim": "他为霍姆加德工厂设计的干净纯粹风格与精心装饰的玻璃器皿形成鲜明对比",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "claim": "标志着霍姆加德向大批量生产的转变",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "holmegaard",
+        "field": "defining_claims",
+        "claim": "这成为他在1942年离开霍姆加德前的工作标志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "nimbus",
+        "field": "products_services",
+        "claim": "由佩德·A. 菲斯克设计的尼巴斯",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §工业化产品 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "nimbus",
+        "field": "historical_role",
+        "claim": "尼巴斯摩托的早期版本主要供给国内消费",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §工业化产品 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jacob-tostrup",
+        "field": "birth_death",
+        "claim": "他创立的雅各布·托斯特普公司销售家居用品和金银首饰",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jacob-tostrup",
+        "field": "contribution_scope",
+        "claim": "以及阿恩·科斯莫为雅各布·托斯特普设计的金属器",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "occupation",
+        "claim": "挪威在1918年挪威工艺和设计协会成立之前都没有自己的设计组织",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "claim": "此外普莱茨为挪威应用艺术协会工作了约30年",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "claim": "挪威应用艺术协会中的初始辩论的主题与德国、瑞典和英国的进程息息相关：特别是如何为每个人制作有吸引力的产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "claim": "挪威应用艺术协会支持类似于瑞典雷格尔·波尔森的项目",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "landsforbundet-norsk-brukskunst",
+        "field": "contribution_scope",
+        "claim": "一群以工艺为向导的艺术家脱离挪威应用艺术协会并创办新的团体——装饰艺术家联合协会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marcel-breuer-3",
+        "field": "birth_death",
+        "claim": "由他设计的被称为“F-17”的悬臂式管状钢扶手椅（1929）沿用马塞尔·布鲁尔设计的切斯卡椅的基本框架",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marcel-breuer-3",
+        "field": "occupation",
+        "claim": "他特别偏爱马塞尔·布鲁尔的瓦西里椅子和管状嵌套桌",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "carwardine-undated",
+        "field": "date",
+        "claim": "Luxo灯是当时的工业出口产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "carwardine-undated",
+        "field": "design_analysis",
+        "claim": "由于使用了卡沃迪恩的弹性张力原理",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "iittala-2",
+        "field": "founded",
+        "claim": "芬兰三大玻璃工厂分别为：最古老的建于1881年的伊塔拉玻璃厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "iittala-2",
+        "field": "organizational_scope",
+        "claim": "奥托夫妇与享有大量木料收益的奥尔斯特罗姆家族的梅尔·古利齐森、卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒一起成立阿尔泰克公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "savoy",
+        "field": "functions",
+        "claim": "故得名“萨沃伊”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "savoy",
+        "field": "organizational_scope",
+        "claim": "范围从军事医院到名贵酒店再到萨沃伊饭店",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabia-2",
+        "field": "founded",
+        "claim": "阿拉伯公司是芬兰最大的陶瓷工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabia-2",
+        "field": "functions",
+        "claim": "阿拉伯公司开始了一项雄心勃勃的扩张计划",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabia-2",
+        "field": "products_services",
+        "claim": "阿拉伯公司还广泛生产陶瓷制品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabia-2",
+        "field": "organizational_scope",
+        "claim": "阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arabia-2",
+        "field": "organizational_scope",
+        "claim": "埃尔克·O.W.艾斯罗姆为阿拉伯公司设计了一套适应美国市场的装饰性陶瓷餐桌用具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "eliel-saarinen",
+        "field": "occupation",
+        "claim": "但是埃列尔·萨里勒和其他设计师为发展额外资源开始探索芬兰民间传统设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "eliel-saarinen",
+        "field": "contribution_scope",
+        "claim": "他和埃列尔·萨里勒的一个合作伙伴共同为威特里斯克设计家具",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "partial",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "kerava",
+        "field": "founded",
+        "claim": "斯多克曼百货公司 于 1919 年收购了凯拉瓦家具工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kerava",
+        "field": "products_services",
+        "claim": "所有的内部家具均在凯拉瓦工厂生产",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kerava",
+        "field": "organizational_scope",
+        "claim": "一把在凯拉瓦工厂生产的椅子可表现他的风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aino",
+        "field": "functions",
+        "claim": "那一类别的一个奖项被设计师艾诺·阿尔托获得",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aino",
+        "field": "founded",
+        "claim": "该公司成立以生产和销售艾诺和阿尔瓦·奥托设计的家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alvar-aalto-2",
+        "field": "occupation",
+        "claim": "该公司成立以生产和销售艾诺和阿尔瓦·奥托设计的家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alvar-aalto-2",
+        "field": "contribution_scope",
+        "claim": "奥托·布鲁诺指出阿尔瓦·奥托的家具产品并不能 满足普通民众的需要",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alvar-aalto-2",
+        "field": "contribution_scope",
+        "claim": "建筑师：阿尔瓦·奥托",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marcel-breuer-4",
+        "field": "birth_death",
+        "claim": "赫曼·蒙西-卡斯是家具设计师中的一个例外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §挪威 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "marcel-breuer-4",
+        "field": "occupation",
+        "claim": "他特别偏爱马塞尔·布鲁尔的瓦西里椅子和管状嵌套桌",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "savoy-2",
+        "field": "functions",
+        "claim": "阿尔瓦和艾诺·阿尔托根据这一名称又设计了家具和装置物件",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §从工艺品到大批量生产 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "savoy-2",
+        "field": "organizational_scope",
+        "claim": "范围从军事医院到名贵酒店再到萨沃伊饭店",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §奥托（Aaltos）和阿尔泰克（Artek） ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucian-bernhard-3",
+        "field": "occupation",
+        "claim": "路西恩·伯恩哈德和其他风格艺术家的海报通过德国杂志《海报》得到推广",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lucian-bernhard-3",
+        "field": "birth_death",
+        "claim": "并深受路西恩·伯恩哈德和路德维希·霍尔温的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sachplakat-2",
+        "field": "diffusion",
+        "claim": "路西恩·伯恩哈德和其他风格艺术家的海报通过德国杂志《海报》得到推广",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sachplakat-2",
+        "field": "defining_claims",
+        "claim": "仍然大量受法国海报艺术家和德国海报主义的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "publication_year",
+        "claim": "包含强烈说明性内容的海报设计兴起于19世纪后期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "bibliographic_boundary",
+        "claim": "路西恩·伯恩哈德和其他风格艺术家的海报通过德国杂志《海报》得到推广",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "contents",
+        "claim": "因为他们只根据新活版印刷的功能主义原则设计了较少的海报或其他形式的广告",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "contents",
+        "claim": "他接触到了很多路德维希·霍尔温的海报以及相似风格的作品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "das-plakat-2",
+        "field": "contents",
+        "claim": "展览的官方海报中的主要的图像是印着展览日期的几个数字剪影",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sachplakat-6",
+        "field": "historical_role",
+        "claim": "影响了商业艺术的形成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sachplakat-6",
+        "field": "organizational_scope",
+        "claim": "仍然大量受法国海报艺术家和德国海报主义的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "publication_year",
+        "claim": "他在1924年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "core_arguments",
+        "claim": "像同年代大多数的丹麦建筑师一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "contents",
+        "claim": "波尔·亨明森和一群同行建筑师发起了一个激进 的呼吁",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "bibliographic_boundary",
+        "claim": "另一个银器设计师同时也是建筑师的凯·费舍尔（Kay Fisker, 1893—",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arkitekten-2",
+        "field": "contents",
+        "claim": "他作为1919到1927年出版的建筑类杂志《建筑》的作家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §家居用品及家具 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "otava",
+        "field": "products_services",
+        "claim": "维克斯特专为奥塔瓦出版社设计了很多图书封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "otava",
+        "field": "functions",
+        "claim": "但他也开始为奥塔瓦设计更现代化的封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch26",
+            "verdict": "supported",
+            "reason": "S1 §斯堪的纳维亚平面设计：广告和书籍艺术 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

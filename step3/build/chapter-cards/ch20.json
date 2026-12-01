@@ -1,0 +1,5021 @@
+{
+  "chapter": 20,
+  "title": "第20章 苏联",
+  "source": "step3/source/chapter-20.md",
+  "sha256": "aea39233e0429ee6b4ecd43ee71ade992a323ba576a774d4ff0084c8dbeab039",
+  "cards": [
+    {
+      "slug": "vitebsk-art-institute",
+      "path": "step3/build/units/institutions/vitebsk-art-institute.md",
+      "ku_id": "units/institutions/vitebsk-art-institute",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "维特伯斯克艺术学院（Vitebsk Art Institute）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "izo",
+      "path": "step3/build/units/institutions/izo.md",
+      "ku_id": "units/institutions/izo",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "艺术部（IZO）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "inkhuk",
+      "path": "step3/build/units/institutions/inkhuk.md",
+      "ku_id": "units/institutions/inkhuk",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "艺术文化学院（INKhUK）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "constructivism",
+      "path": "step3/build/units/publications/constructivism.md",
+      "ku_id": "units/publications/constructivism",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "构成主义（Constructivism）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "vkhutemas",
+      "path": "step3/build/units/institutions/vkhutemas.md",
+      "ku_id": "units/institutions/vkhutemas",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "艺术暨技术学院（Vkhutemas）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "metfak",
+      "path": "step3/build/units/institutions/metfak.md",
+      "ku_id": "units/institutions/metfak",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "金工系（Metfak）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "el-lissitzky",
+      "path": "step3/build/units/persons/el-lissitzky.md",
+      "ku_id": "units/persons/el-lissitzky",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "埃尔·利西茨基（El Lissitzky）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gosizdat-2",
+      "path": "step3/build/units/institutions/gosizdat-2.md",
+      "ku_id": "units/institutions/gosizdat-2",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "戈斯达特出版社（Gosizdat）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mosselprom",
+      "path": "step3/build/units/institutions/mosselprom.md",
+      "ku_id": "units/institutions/mosselprom",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "莫塞普罗姆（Mosselprom）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch20-ku-b2c18d55",
+      "path": "step3/build/units/publications/ch20-ku-b2c18d55.md",
+      "ku_id": "units/publications/ch20-ku-b2c18d55",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "广告（第20章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lef",
+      "path": "step3/build/units/publications/lef.md",
+      "ku_id": "units/publications/lef",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "左派艺术（Lef）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "narkompros",
+      "path": "step3/build/units/institutions/narkompros.md",
+      "ku_id": "units/institutions/narkompros",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "民教育委员会（Narkompros）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "all-union-polygraphic-exhibition",
+      "path": "step3/build/units/institutions/all-union-polygraphic-exhibition.md",
+      "ku_id": "units/institutions/all-union-polygraphic-exhibition",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "全联盟印刷展览（All-Union Polygraphic Exhibition）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chad-gadya",
+      "path": "step3/build/units/publications/chad-gadya.md",
+      "ku_id": "units/publications/chad-gadya",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "孩子（Chad Gadya）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "world-of-art",
+      "path": "step3/build/units/persons/world-of-art.md",
+      "ku_id": "units/persons/world-of-art",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "艺术世界（World of Art）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lubok",
+      "path": "step3/build/units/movements/lubok.md",
+      "ku_id": "units/movements/lubok",
+      "type": "movement",
+      "doc_id": "ch20",
+      "title": "夹板（lubok）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "rosta",
+      "path": "step3/build/units/movements/rosta.md",
+      "ku_id": "units/movements/rosta",
+      "type": "movement",
+      "doc_id": "ch20",
+      "title": "罗斯塔通讯社（ROSTA）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sinskul-ptarkh",
+      "path": "step3/build/units/institutions/sinskul-ptarkh.md",
+      "ku_id": "units/institutions/sinskul-ptarkh",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "结合体（Sinskul'ptarkh）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "stroganov-school-of-applied-art",
+      "path": "step3/build/units/institutions/stroganov-school-of-applied-art.md",
+      "ku_id": "units/institutions/stroganov-school-of-applied-art",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "anton-lavinsky",
+      "path": "step3/build/units/persons/anton-lavinsky.md",
+      "ku_id": "units/persons/anton-lavinsky",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "安东·拉温斯基（Anton Lavinsky）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "we",
+      "path": "step3/build/units/publications/we.md",
+      "ku_id": "units/publications/we",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "我们（We）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "dziga-vertov",
+      "path": "step3/build/units/persons/dziga-vertov.md",
+      "ku_id": "units/persons/dziga-vertov",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "吉加·维尔托夫（Dziga Vertov）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gyorgy-stenberg",
+      "path": "step3/build/units/persons/gyorgy-stenberg.md",
+      "ku_id": "units/persons/gyorgy-stenberg",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "吉尔吉·斯坦伯格（Gyorgy Stenberg）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vladimir-lebedev",
+      "path": "step3/build/units/persons/vladimir-lebedev.md",
+      "ku_id": "units/persons/vladimir-lebedev",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "弗拉基米尔·勒布德夫（Vladimir Lebedev）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "red-star",
+      "path": "step3/build/units/persons/red-star.md",
+      "ku_id": "units/persons/red-star",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "红星号（Red Star）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "agit-porcelain",
+      "path": "step3/build/units/movements/agit-porcelain.md",
+      "ku_id": "units/movements/agit-porcelain",
+      "type": "movement",
+      "doc_id": "ch20",
+      "title": "宣传瓷器（Agit-porcelain）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "black-square",
+      "path": "step3/build/units/publications/black-square.md",
+      "ku_id": "units/publications/black-square",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "黑方块（Black Square）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "gosizdat",
+      "path": "step3/build/units/institutions/gosizdat.md",
+      "ku_id": "units/institutions/gosizdat",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "苏联戈斯达特出版社（Gosizdat）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vesenkha",
+      "path": "step3/build/units/institutions/vesenkha.md",
+      "ku_id": "units/institutions/vesenkha",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "国民经济最高委员会（Vesenkha）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "svomas",
+      "path": "step3/build/units/institutions/svomas.md",
+      "ku_id": "units/institutions/svomas",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "艺术工作室（SVOMAS）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "dermetfak",
+      "path": "step3/build/units/institutions/dermetfak.md",
+      "ku_id": "units/institutions/dermetfak",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "金木系（Dermetfak）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "moscow-graphics-institute-2",
+      "path": "step3/build/units/institutions/moscow-graphics-institute-2.md",
+      "ku_id": "units/institutions/moscow-graphics-institute-2",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "建筑学院（Moscow Graphics Institute）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "pravda",
+      "path": "step3/build/units/publications/pravda.md",
+      "ku_id": "units/publications/pravda",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "真理报（Pravda）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "kino-pravda",
+      "path": "step3/build/units/publications/kino-pravda.md",
+      "ku_id": "units/publications/kino-pravda",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "电影真理（Kino Pravda）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "biomechanics-undated",
+      "path": "step3/build/units/events/biomechanics-undated.md",
+      "ku_id": "units/events/biomechanics-undated",
+      "type": "event",
+      "doc_id": "ch20",
+      "title": "生物力学（biomechanics）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch20-ku-e17d0695",
+      "path": "step3/build/units/publications/ch20-ku-e17d0695.md",
+      "ku_id": "units/publications/ch20-ku-e17d0695",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "地球（第20章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aircraft-design-bureau",
+      "path": "step3/build/units/persons/aircraft-design-bureau.md",
+      "ku_id": "units/persons/aircraft-design-bureau",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "飞机设计局（Aircraft Design Bureau）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gum",
+      "path": "step3/build/units/institutions/gum.md",
+      "ku_id": "units/institutions/gum",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "大型百货商场古姆（GUM）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sergei-eisenstein",
+      "path": "step3/build/units/persons/sergei-eisenstein.md",
+      "ku_id": "units/persons/sergei-eisenstein",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "塞奇·艾森斯坦（Sergei Eisenstein）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sovkino",
+      "path": "step3/build/units/institutions/sovkino.md",
+      "ku_id": "units/institutions/sovkino",
+      "type": "institution",
+      "doc_id": "ch20",
+      "title": "索基诺（Sovkino）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "arts-and-crafts",
+      "path": "step3/build/units/persons/arts-and-crafts.md",
+      "ku_id": "units/persons/arts-and-crafts",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "工艺美术（Arts and Crafts）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "alexei-gan",
+      "path": "step3/build/units/persons/alexei-gan.md",
+      "ku_id": "units/persons/alexei-gan",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "前任编辑阿列克谢·甘（Alexei Gan）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "lili-brik",
+      "path": "step3/build/units/persons/lili-brik.md",
+      "ku_id": "units/persons/lili-brik",
+      "type": "person",
+      "doc_id": "ch20",
+      "title": "莉莉·布里克（Lili Brik）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "novyi-lef",
+      "path": "step3/build/units/publications/novyi-lef.md",
+      "ku_id": "units/publications/novyi-lef",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "新左派艺术（Novyi Lef）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "dlia-golosa",
+      "path": "step3/build/units/publications/dlia-golosa.md",
+      "ku_id": "units/publications/dlia-golosa",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "声音（Dlia Golosa）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "circus",
+      "path": "step3/build/units/publications/circus.md",
+      "ku_id": "units/publications/circus",
+      "type": "publication",
+      "doc_id": "ch20",
+      "title": "马戏团（Circus）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "world-of-art",
+      "field": "occupation",
+      "span": "S1 §· 1905 年革命 ¶3",
+      "quote": "一些漫画家像谢罗夫一样，成为“艺术世界”（World of Art）的成员。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-of-art",
+      "field": "birth_death",
+      "span": "S1 §· 1905 年革命 ¶5",
+      "quote": "在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin, 1876—1942）、姆斯季斯拉夫·多布金斯基（Mstislav Dobuzhinsky, 1875—1957）、叶夫根尼·兰瑟（Yevgeny Lancere, 1875—1946）和鲍里斯·库斯妥基耶夫（Boris Kustodiev, 1878—1927）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "world-of-art",
+      "field": "contribution_scope",
+      "span": "S1 §·十月革命与内战 ¶19",
+      "quote": "他下属的画家从更为传统的“艺术世界”团体到先锋派至上主义画家（Suprematists），作画风格各有不同。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lubok",
+      "field": "period",
+      "span": "S1 §·十月革命与内战 ¶6",
+      "quote": "这些图像一个重要的先例就是“夹板”（lubok）海报，这是一种带有插图的木版画或单面大报，自17世纪早期就在农民阶级中流通。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "lubok",
+      "field": "defining_claims",
+      "span": "S1 §·十月革命与内战 ¶6",
+      "quote": "“夹板”海报把图片与文字相结合，它呈现的故事或寓言的主题涉及宗教、民间传说和政治问题。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "lubok",
+      "field": "defining_claims",
+      "span": "S1 §·十月革命与内战 ¶14",
+      "quote": "这些窗户最清晰的范例来自“夹板”画，这种形式为了满足大部分不识字的读者群体的需求，主要通过图画讲述故事内容。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "rosta",
+      "field": "defining_claims",
+      "span": "S1 §·十月革命与内战 ¶11",
+      "quote": "内战期间较成功的海报宣传活动之一就是由罗斯塔通讯社（ROSTA）指导的。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "rosta",
+      "field": "defining_claims",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶4",
+      "quote": "在罗斯塔通讯社位于斯摩棱斯克（Smolensk）附近的一个办事处的海报中，一个军队的招募海报应用了马列维奇的至上主义形式语言，附文“你为前线做了什么？",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "rosta",
+      "field": "defining_claims",
+      "span": "S1 §·书籍和杂志 ¶15",
+      "quote": "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "red-star",
+      "field": "occupation",
+      "span": "S1 §·十月革命与内战 ¶17",
+      "quote": "布尔什维克还装备了一艘船——红星号（Red Star），它有过几次长 途旅行，尤其还到了一些母语非俄语的地区。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "red-star",
+      "field": "contribution_scope",
+      "span": "S1 §·十月革命与内战 ¶17",
+      "quote": "事实证明有字幕的电影比起现场的鼓动者们来说，是更为有效的宣传方式，红星号牵引着一个漂浮的水上电影院，该影院在一个可容纳600到800人的游船上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "agit-porcelain",
+      "field": "defining_claims",
+      "span": "S1 §·十月革命与内战 ¶18",
+      "quote": "人们把刻有锤子与镰刀图案或有列宁画像的瓷器称为“宣传瓷器”（Agit-porcelain），它在装饰艺术史上是前所未有的。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "agit-porcelain",
+      "field": "period",
+      "span": "S1 §·十月革命与内战 ¶18",
+      "quote": "塞奇·切霍宁（Sergei Chekhonin, 1878—1936）领导彼得格勒罗蒙诺索夫工厂（Lomonosov Factory）的艺术部门，在那制造宣传瓷器，该工厂前身为皇家瓷",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "vitebsk-art-institute",
+      "field": "functions",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶1",
+      "quote": "内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute），另一个是人民教育委员会的艺术部（IZO）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vitebsk-art-institute",
+      "field": "organizational_scope",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶2",
+      "quote": "维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vitebsk-art-institute",
+      "field": "organizational_scope",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+      "quote": "在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt）研究建筑。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vitebsk-art-institute",
+      "field": "organizational_scope",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+      "quote": "画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院，让他领导一个建筑与视觉艺术工作室，在那里他创造了一种新形式的抽象画，称之为“Proun”，它是“Project for a New Art”的首字母缩略词，意为“新艺术项目”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vitebsk-art-institute",
+      "field": "organizational_scope",
+      "span": "S1 §·服装、家具和陶瓷 ¶8",
+      "quote": "1923年，来自维特伯斯克艺术学院的两个学生尼古拉·苏丁（Nikolai Suetin, 1897—1954）和伊利亚·查什尼克（Ilya Chashnik, 1902—1929）跟随他们的老师来到列宁格勒，开始在罗蒙诺索夫瓷器厂工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "izo",
+      "field": "products_services",
+      "span": "S1 §·十月革命与内战 ¶18",
+      "quote": "塞奇·切霍宁（Sergei Chekhonin, 1878—1936）领导彼得格勒罗蒙诺索夫工厂（Lomonosov Factory）的艺术部门，在那制造宣传瓷器，该工厂前身为皇家瓷",
+      "scope": "source_claim"
+    },
+    {
+      "card": "izo",
+      "field": "functions",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶1",
+      "quote": "内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute），另一个是人民教育委员会的艺术部（IZO）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "izo",
+      "field": "founded",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶1",
+      "quote": "为了完成广泛的教育任务，委员会设立了艺术部。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "izo",
+      "field": "organizational_scope",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶2",
+      "quote": "艺术部的主要目标是制定一项发展战略，来让艺术家从事工业设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "izo",
+      "field": "organizational_scope",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶3",
+      "quote": "然而，艺术部的理论家，特别是奥希普·布里克（Osip Brik, 1888—1937）、鲍里斯·阿尔瓦托夫（Boris Arvatov, 1896—1940）、鲍里斯·库什纳（Boris Kushner, 1888—1937）和米克黑尔·塔拉布金（Mikhail Tarabukin, 1889—1956）发起了一场关于生产过程中的“生产艺术”特色和“艺术家——制造商”角色的深入讨论。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "black-square",
+      "field": "publication_year",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶2",
+      "quote": "典型的至上主义画作就是他1913年创作的《黑方块》（Black Square），一个以白色为底色的直线构成的图形。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "black-square",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶2",
+      "quote": "对于马列维奇来说，黑方块代表“零度作画”，它是一种纯粹的感觉呈现，而不是自然或是社会的视觉化。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gosizdat",
+      "field": "products_services",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶5",
+      "quote": "他于1920年在维特伯斯克创作了这本书，但是直到1922年苏联戈斯达特出版社（Gosizdat）才在柏林出版此书。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gosizdat",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶3",
+      "quote": "Department Store）和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社（Gosizdat）等也会提供促销商品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "narkompros",
+      "field": "founded",
+      "span": "S1 §·十月革命与内战 ¶2",
+      "quote": "到1918年年初，布尔什维克开始设立大 量政府部门，包括人民教育委员会（People's Commissariat of Enlightenment，即教育部）和国民经济最高委员会（VSNKh 或 Vesenkha）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "narkompros",
+      "field": "organizational_scope",
+      "span": "S1 §·十月革命与内战 ¶20",
+      "quote": "大约同一时间，人民教育委员会也设立了一个宣传委员会，名为“公众政治教育中央委员会”（Glavpolitprosvet）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "narkompros",
+      "field": "functions",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶1",
+      "quote": "内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute），另一个是人民教育委员会的艺术部（IZO）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "narkompros",
+      "field": "organizational_scope",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶1",
+      "quote": "人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "inkhuk",
+      "field": "founded",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "inkhuk",
+      "field": "historical_role",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "最初，画家瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）的兴趣是研究艺术形式对人产生的心理作用，他极大地推进了艺术文化学院的项目，但是更年轻的画家很快否决了它。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "inkhuk",
+      "field": "functions",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "因此艺术文化学院采用了一种更客观的方式研究外形和材料及它们的特质，包括质感、颜色、体积、空间和结构。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "inkhuk",
+      "field": "organizational_scope",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "1921年3月，艺术文化学院内组建了构成主义第一小组。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "inkhuk",
+      "field": "products_services",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "该工作小组把构成主义作为关涉各种材料组织和产品制造中画家角色的创作方式引入艺术文化学院。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constructivism",
+      "field": "publication_year",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶1",
+      "quote": "后来成为构成主义运动中心人物的亚历山大·罗德琴科（Alexander Rodchenko, 1891—1956）曾协助她的工作。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "constructivism",
+      "field": "contents",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "1921年3月，艺术文化学院内组建了构成主义第一小组。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constructivism",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "该工作小组把构成主义作为关涉各种材料组织和产品制造中画家角色的创作方式引入艺术文化学院。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constructivism",
+      "field": "contents",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "一年后，他们的理念被编纂进了阿列克谢·甘的宣言——《构成主义》（Constructivism），在宣言中他重申反对“为艺术而艺术”，提倡“共产主义在工业生产中的表达”（图20.07）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constructivism",
+      "field": "contents",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "宣言封面很可能是由罗 德琴科设计的，它简朴的图形样式反映了构成主义美学，该美学来源于一种对图形和空间的分析。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sinskul-ptarkh",
+      "field": "founded",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶7",
+      "quote": "1919年5月，几个雕塑家和建筑师创建了一个小组，名为“雕塑与建筑的结合体”（Sinskul'ptarkh），研究结合几种不同艺术形式的项目。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "sinskul-ptarkh",
+      "field": "functions",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶7",
+      "quote": "几个月之后，包括罗德琴科在内的两名画家加入了，小组更名为“美术、雕塑与建筑的结合体”（Zhivskul'ptarkh）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sinskul-ptarkh",
+      "field": "organizational_scope",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶8",
+      "quote": "比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林（Vladimir Tatlin, 1885—1953）创作的《第三国际纪念塔》（Monument to the Third International）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vesenkha",
+      "field": "founded",
+      "span": "S1 §·十月革命与内战 ¶2",
+      "quote": "到1918年年初，布尔什维克开始设立大 量政府部门，包括人民教育委员会（People's Commissariat of Enlightenment，即教育部）和国民经济最高委员会（VSNKh 或 Vesenkha）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "vesenkha",
+      "field": "organizational_scope",
+      "span": "S1 §·1921—1928年新经济政策(NEP) ¶3",
+      "quote": "在新经济政策实行期间，国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”（Trusts）的行政机构来管理整个工业行业。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vkhutemas",
+      "field": "founded",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+      "quote": "1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "vkhutemas",
+      "field": "organizational_scope",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+      "quote": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院（Moscow School of Painting, Sculpture, and Architecture）和斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）合并而成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vkhutemas",
+      "field": "functions",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶2",
+      "quote": "莫斯科高等艺术暨技术学院的课程包括一套基础课程和很多院系单独开设的课程，这些院系包括绘画系，雕塑系，纺织系，陶瓷系，印刷、字体及插画系，木工系，金工系以及建筑系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vkhutemas",
+      "field": "organizational_scope",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+      "quote": "莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vkhutemas",
+      "field": "organizational_scope",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶8",
+      "quote": "直到1930年莫斯科高等艺术暨技术学院关闭为止，大概只有20名学生获得了设计学位。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "svomas",
+      "field": "functions",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+      "quote": "画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院，让他领导一个建筑与视觉艺术工作室，在那里他创造了一种新形式的抽象画，称之为“Proun”，它是“Project for a New Art”的首字母缩略词，意为“新艺术项目”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "svomas",
+      "field": "founded",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+      "quote": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院（Moscow School of Painting, Sculpture, and Architecture）和斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）合并而成。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "stroganov-school-of-applied-art",
+      "field": "founded",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+      "quote": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院（Moscow School of Painting, Sculpture, and Architecture）和斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）合并而成。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "stroganov-school-of-applied-art",
+      "field": "functions",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶11",
+      "quote": "虽然菲利波夫曾在旧斯特罗加诺夫应用艺术学院求学，但他反对装饰，支持干净简约的风格。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stroganov-school-of-applied-art",
+      "field": "organizational_scope",
+      "span": "S1 §·服装、家具和陶瓷 ¶5",
+      "quote": "革命前马雅科夫斯基亚在斯特罗加诺夫应用艺术学院研究纺织品设计，随后在丝绸工厂工作，学习喷绘技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dermetfak",
+      "field": "functions",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+      "quote": "在诺维茨基任职期间，木工系和金工系合并成一个“金木系”（Dermetfak）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dermetfak",
+      "field": "organizational_scope",
+      "span": "S1 §·服装、家具和陶瓷 ¶6",
+      "quote": "它制作了一些莫斯科高等艺术暨技术学院“金木系”为工人俱乐部设计的家具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "metfak",
+      "field": "functions",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶2",
+      "quote": "莫斯科高等艺术暨技术学院的课程包括一套基础课程和很多院系单独开设的课程，这些院系包括绘画系，雕塑系，纺织系，陶瓷系，印刷、字体及插画系，木工系，金工系以及建筑系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "metfak",
+      "field": "organizational_scope",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+      "quote": "法沃尔斯基对设计类的院系即木工系和金工系没有兴趣，甚至试图合并它们。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "metfak",
+      "field": "organizational_scope",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+      "quote": "在诺维茨基任职期间，木工系和金工系合并成一个“金木系”（Dermetfak）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "metfak",
+      "field": "organizational_scope",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶5",
+      "quote": "罗德琴科主管“金工系”（Metfak），他同时也教授基础课。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "metfak",
+      "field": "products_services",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶5",
+      "quote": "在金工系中还有一位工程师，他负责教授生产技术领域的知识和引导学生思考工程方面的问题。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "anton-lavinsky",
+      "field": "birth_death",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶5",
+      "quote": "然而克里斯汀娜·洛德（Christina Lodder）指出现在识别布里克文件的签署人并非易事，但他们很可能包括了亚历山大·罗德琴科、瓦尔瓦拉·斯捷潘诺娃、柳博芙·波波娃（Liubov Popova, 1889—1924）、阿列克谢·甘、弗拉基米尔·斯特伯格、吉尔吉·斯特伯格和安东·拉温斯基",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "anton-lavinsky",
+      "field": "occupation",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶9",
+      "quote": "该项目在第一阶段后开始改变，来自艺术文化学院的安东·拉温斯基（Anton Lavinsky）等几位新教授加入了教师团队。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "anton-lavinsky",
+      "field": "contribution_scope",
+      "span": "S1 §·广告和包装 ¶10",
+      "quote": "安东·拉温斯基（Anton Lavinsky）设计了一种用于促销书籍的街亭，斯捷潘诺娃则分别为书店中的男售货员和女售货员设计了便帽和贝雷帽。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "moscow-graphics-institute-2",
+      "field": "founded",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+      "quote": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的，1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院（Moscow School of Painting, Sculpture, and Architecture）和斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）合并而成。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "moscow-graphics-institute-2",
+      "field": "historical_role",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶12",
+      "quote": "后来学校的几个系成为独立的学院，如莫斯科图形学院（Moscow Graphics Institute）和高等建筑学院（Moscow Graphics Institute），而其他系则并入了现有的艺术机构。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "pravda",
+      "field": "publication_year",
+      "span": "S1 §·服装、家具和陶瓷 ¶1",
+      "quote": "1923年，随着工业状况稳定下来，共产党的官方报纸《真理报》（Pravda）发表了一篇文章呼吁艺术家们去纺织厂工作。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "pravda",
+      "field": "contents",
+      "span": "S1 §·电影、戏剧和展览 ¶1",
+      "quote": "他在1917年担任苏联第一部新闻短片的编辑，后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》（Kino Pravda）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kino-pravda",
+      "field": "publication_year",
+      "span": "S1 §·电影、戏剧和展览 ¶1",
+      "quote": "他在1917年担任苏联第一部新闻短片的编辑，后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》（Kino Pravda）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "kino-pravda",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·电影、戏剧和展览 ¶1",
+      "quote": "”从《电影真理》的第13部续集开始，罗德琴科开始为电影加入字幕，每部影片的字幕都是电影独具活力的一部分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "we",
+      "field": "publication_year",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶4",
+      "quote": "利西茨基在1920年的海报《红色 的楔子打击白色》（Beat the Whites with the Red Wedge）（图20.06）中采用了一种更具体的至上主义语言变体。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "we",
+      "field": "contents",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶2",
+      "quote": "这一问题从1907年德意志制造同盟（Deutscher Werkbund）成立初期就成为被关注的核心，与德国相比，在俄国关于该问题的探讨却很少。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "we",
+      "field": "contents",
+      "span": "S1 §·电影、戏剧和展览 ¶1",
+      "quote": "在1923年在一份题为《我们》（We）的重要讲话中，他这样描述相机镜头：“我全速切入人群，我跑在飞奔的士兵前面，我在背上翻转，我在飞机上翱翔……这就是我，一台可以在混乱的运动中操纵的机器，用最复杂的组合形式记录一个又一个运动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biomechanics-undated",
+      "field": "process",
+      "span": "S1 §·电影、戏剧和展览 ¶2",
+      "quote": "取而代之的是他发明的一种名为“生物力学”（biomechanics）的表演技巧，这是从弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）提高工人工作效率的做法中得到的灵感。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biomechanics-undated",
+      "field": "process",
+      "span": "S1 §·电影、戏剧和展览 ¶4",
+      "quote": "斯捷潘诺娃没有设计单一孤立的物品，而是在舞台上添加了多个结构，演员可以在其周围活动，或者与其交互，从而在“生物力学”剧目中实现体操动作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch20-ku-e17d0695",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶5",
+      "quote": "在利西茨基的故事中，两个正方形来到了地球上，目睹了一场横扫一切的风暴。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch20-ku-e17d0695",
+      "field": "contents",
+      "span": "S1 §·电影、戏剧和展览 ¶5",
+      "quote": "在波波娃与梅耶赫德的第二次合作——《混乱中的地球》（The Earth in Turmoil）中出现了一个巨大的三维拼贴画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "el-lissitzky",
+      "field": "birth_death",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+      "quote": "在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt）研究建筑。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "el-lissitzky",
+      "field": "occupation",
+      "span": "S1 §·莫斯科高等艺术暨技术学院 ¶10",
+      "quote": "大约在木工系和金工系合并时，埃尔·利西茨基和弗拉基米尔·塔特林相继加入了木工系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "el-lissitzky",
+      "field": "contribution_scope",
+      "span": "S1 §·电影、戏剧和展览 ¶8",
+      "quote": "最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览（All-Union Polygraphic Exhibition）中的设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "el-lissitzky",
+      "field": "contribution_scope",
+      "span": "S1 §·书籍和杂志 ¶11",
+      "quote": "如前所述，罗德琴科的设计风格重视出版物的封面，也强调使用类似《关于它》中的照片插图，而埃尔·利西茨基更关心读者整体的阅读体验，在风格上也更接近马列维奇而不是构成主义。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "el-lissitzky",
+      "field": "contribution_scope",
+      "span": "S1 §·书籍和杂志 ¶13",
+      "quote": "在埃尔·利西茨基的第一批出版设计中也有许多犹太儿童书籍，例如《唯一的孩子》（Chad Gadya）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "all-union-polygraphic-exhibition",
+      "field": "functions",
+      "span": "S1 §·电影、戏剧和展览 ¶8",
+      "quote": "最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览（All-Union Polygraphic Exhibition）中的设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "all-union-polygraphic-exhibition",
+      "field": "products_services",
+      "span": "S1 §·电影、戏剧和展览 ¶8",
+      "quote": "然而，集中了全苏联印刷出版设计的全联盟印刷展览只是利西茨基展示自己的一个普通机会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "all-union-polygraphic-exhibition",
+      "field": "organizational_scope",
+      "span": "S1 §·书籍和杂志 ¶12",
+      "quote": "1925年至1927年间，他为印刷工业杂志《印刷生产》（Polografcheskoe Proizvodstvo）做设计，并开始组建全联盟印刷展览的委员会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "all-union-polygraphic-exhibition",
+      "field": "organizational_scope",
+      "span": "S1 §·书籍和杂志 ¶12",
+      "quote": "事实上，特林格特设计了全联盟印刷展览目录的索引。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aircraft-design-bureau",
+      "field": "birth_death",
+      "span": "S1 §· 交通运输 ¶2",
+      "quote": "由于他有与航空先驱尼古拉·茹科夫斯基（Nikolai Zhukovsky, 1847—1921）共同研究的经历，图波列夫在1922年被任命为中央航空水动力研究院（Central Aero-Hydrodynamic Institute）飞机设计局（Aircraft Design Bureau）局长之前曾担任过几个学术职位。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "aircraft-design-bureau",
+      "field": "occupation",
+      "span": "S1 §· 交通运输 ¶2",
+      "quote": "他使飞机设计局变成了苏联主要的飞机设计中心，其中最重要的原因在于他手下有一批才华横溢的工作人员。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gosizdat-2",
+      "field": "products_services",
+      "span": "S1 §· 维特伯斯克艺术学院 ¶5",
+      "quote": "他于1920年在维特伯斯克创作了这本书，但是直到1922年苏联戈斯达特出版社（Gosizdat）才在柏林出版此书。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gosizdat-2",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶3",
+      "quote": "Department Store）和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社（Gosizdat）等也会提供促销商品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gosizdat-2",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶4",
+      "quote": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）、位于莫斯科的大型百货商场古姆（GUM）、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gosizdat-2",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶10",
+      "quote": "这种鼓动性的风格在罗德琴科为国营戈斯达特出版社设计的海报中尤为明显，这幅海报描述了一位女性叫喊着宣布各个领域的书籍都是可以买到的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gosizdat-2",
+      "field": "founded",
+      "span": "S1 §·书籍和杂志 ¶2",
+      "quote": "1919年，政府建立了国营出版社——戈斯达特出版社，它最终接管了大部分之前由私人公司控制的出版业务。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "gum",
+      "field": "products_services",
+      "span": "S1 §·广告和包装 ¶2",
+      "quote": "国营企业生产各种东西，从香烟、巧克力到婴儿奶嘴、啤酒和胶鞋，其他国营企业诸如古姆百货公司（GUM",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gum",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶4",
+      "quote": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）、位于莫斯科的大型百货商场古姆（GUM）、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dziga-vertov",
+      "field": "birth_death",
+      "span": "S1 §·电影、戏剧和展览 ¶1",
+      "quote": "吉加·维尔托夫（Dziga Vertov, 1896—1954）是新闻短片导演界的一位前辈，同时也是苏联最重要的电影理论家之一。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "dziga-vertov",
+      "field": "occupation",
+      "span": "S1 §·广告和包装 ¶4",
+      "quote": "此外，罗德琴科也为吉加·维尔托夫（Dziga Vertov）和塞奇·艾森斯坦（Sergei Eisenstein）的电影制作海报，还为一家致力于促进苏维埃航天制造业投资的机构“多波勒特”（Dobrolet）",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dziga-vertov",
+      "field": "contribution_scope",
+      "span": "S1 §·广告和包装 ¶12",
+      "quote": "吉加·维尔托夫、塞奇·艾森斯坦、弗谢沃洛德·普多夫金（Vsevolod Pudovkin）和列维·库勒修（Lev",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sergei-eisenstein",
+      "field": "occupation",
+      "span": "S1 §·广告和包装 ¶4",
+      "quote": "此外，罗德琴科也为吉加·维尔托夫（Dziga Vertov）和塞奇·艾森斯坦（Sergei Eisenstein）的电影制作海报，还为一家致力于促进苏维埃航天制造业投资的机构“多波勒特”（Dobrolet）",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sergei-eisenstein",
+      "field": "contribution_scope",
+      "span": "S1 §·广告和包装 ¶12",
+      "quote": "吉加·维尔托夫、塞奇·艾森斯坦、弗谢沃洛德·普多夫金（Vsevolod Pudovkin）和列维·库勒修（Lev",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mosselprom",
+      "field": "products_services",
+      "span": "S1 §·广告和包装 ¶4",
+      "quote": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）、位于莫斯科的大型百货商场古姆（GUM）、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mosselprom",
+      "field": "functions",
+      "span": "S1 §·广告和包装 ¶6",
+      "quote": "“莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mosselprom",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶6",
+      "quote": "康斯坦丁·耶昂（Konstantin Yuon, 1875—1958）是一位领导“莫塞普罗姆”中央艺术处的现实主义画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mosselprom",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶6",
+      "quote": "虽然“莫塞普罗姆”的广告是雅致的，但大部分显得传统且平淡无味。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mosselprom",
+      "field": "organizational_scope",
+      "span": "S1 §·广告和包装 ¶6",
+      "quote": "在19世纪，彩色平版印刷是广告的主要技术支撑，这体现在1927年M.布拉诺夫（M. Bulanov）为当红默片《“莫塞普罗姆”香烟女孩》（The Cigarette Girl from Mosselprom）描绘明星的一张海报中（彩图04）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch20-ku-b2c18d55",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·十月革命与内战 ¶17",
+      "quote": "艺术家们还被号召起来为布尔什维克的事业在列车上作画，在列车外面被用作移动的广告牌。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch20-ku-b2c18d55",
+      "field": "contents",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶7",
+      "quote": "罗德琴科的项目之一就是设计一个亭子，他把亭子设计成了一个活跃的信息与宣传中心，它结合了几种不同的功能——时钟、广告牌、演讲台、海报收集以及销售书和报纸的场所。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch20-ku-b2c18d55",
+      "field": "contents",
+      "span": "S1 §·广告和包装 ¶1",
+      "quote": "在十月革命以前，很多面向俄国人的广告都是在海外制作的，特别是那些为海外商品做广告的海报。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch20-ku-b2c18d55",
+      "field": "core_arguments",
+      "span": "S1 §·广告和包装 ¶1",
+      "quote": "布尔什维克掌权之后很快便聚焦于政治宣传，没有针对商品广告业提出类似有效的策略。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch20-ku-b2c18d55",
+      "field": "contents",
+      "span": "S1 §·广告和包装 ¶2",
+      "quote": "在新经济政策执行时期，由于国营销售部门和其他的国营企业要与私营企业竞争，它们需要雇佣艺术家为自己的产品做广告。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sovkino",
+      "field": "functions",
+      "span": "S1 §·广告和包装 ¶12",
+      "quote": "它在1926年被重新命名为索基诺（Sovkino）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sovkino",
+      "field": "products_services",
+      "span": "S1 §·广告和包装 ¶14",
+      "quote": "索基诺中由自学成才的艺术家和海报设计师雅科夫·茹科勒斯基（Yakov Ruklevsky, 1884—1965）领导的部门——雷克拉姆电影（Reklam），负责监管设计并生产苏联本土和引进电影的所有海报。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gyorgy-stenberg",
+      "field": "birth_death",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "第一小组最初的成员包括亚历山大·罗德琴科、他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）和阿列克谢·甘（Alexei Gan, 1889—1940），后来弗拉基米尔·斯特伯格（Vladimir Stenberg, 1889—1982）和吉欧尔吉·斯特伯格（Gyorgy Stenberg, 1900—1933）兄弟等也加入了他们。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "gyorgy-stenberg",
+      "field": "contribution_scope",
+      "span": "S1 §·广告和包装 ¶14",
+      "quote": "茹科勒斯基雇了一批职员，包括吉尔吉·斯坦伯格（Gyorgy Stenberg）、弗拉基米尔·斯坦伯格、阿纳托利·贝尔斯基（Anatoly Belsky, 1896—1970）、米哈伊尔·德卢加奇（Mikhail Dlugach, 1893—1989）和三位莫斯科高等艺术暨技术学院的毕业生：尼古拉·普如萨科夫（Nikolai Prusakov, 1900—1952）、格里戈里·波里索夫（Grigori Borisov, 1899—1942）和亚历山大·诺莫夫（Alexander Naumov, 1899—1928）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gyorgy-stenberg",
+      "field": "occupation",
+      "span": "S1 §·广告和包装 ¶15",
+      "quote": "在他们为一部苏联导演伊万·佩列斯季阿尼（Ivan Perestiani）创作的、旨在探讨无心之言带来莫名后果的电影——《小道消息》 图 20.14：弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格，《小道消息》海报，1928 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arts-and-crafts",
+      "field": "occupation",
+      "span": "S1 §·服装、家具和陶瓷 ¶7",
+      "quote": "虽然在革命之前商业家具出现过令人敬仰的设计典范，但是以萨沙·马蒙托夫（Sasha Mamontov）的阿布拉姆采沃（Abramtsevo）庄园以及特舍妮娃公主（Tenisheva）位于塔拉什基诺（Talashkino）的庄园为中心的工艺美术运动引发了浪漫主义田园风格、装饰奢华的木制家具的盛行。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "arts-and-crafts",
+      "field": "contribution_scope",
+      "span": "S1 §·书籍和杂志 ¶3",
+      "quote": "俄国人错过了曾经显著影响过欧美设计风格的工艺美术（Arts and Crafts）运动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lef",
+      "field": "publication_year",
+      "span": "S1 §·书籍和杂志 ¶5",
+      "quote": "1923年，他担任由弗拉基米尔·马雅科夫斯基任主编的文化杂志《左派艺术》（Lef）的艺术总监。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "lef",
+      "field": "core_arguments",
+      "span": "S1 §·书籍和杂志 ¶6",
+      "quote": "期的所有文学和艺术流派中，《左派艺术》极力坚持将前卫激进的观点在文学和日常物品的设计中付诸实践。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "lef",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·书籍和杂志 ¶6",
+      "quote": "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lef",
+      "field": "contents",
+      "span": "S1 §·书籍和杂志 ¶7",
+      "quote": "这些书中一部分是马雅科夫斯基的诗集，其他的是左派艺术阵线中不同作家的作品，比如尼古拉·阿瑟夫（Nikolai Aseev）和塞奇·特列季亚科夫（Sergei Tretiakov）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lef",
+      "field": "contents",
+      "span": "S1 §·书籍和杂志 ¶9",
+      "quote": "1925年《左派艺术》停办，马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexei-gan",
+      "field": "birth_death",
+      "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+      "quote": "第一小组最初的成员包括亚历山大·罗德琴科、他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）和阿列克谢·甘（Alexei Gan, 1889—1940），后来弗拉基米尔·斯特伯格（Vladimir Stenberg, 1889—1982）和吉欧尔吉·斯特伯格（Gyorgy Stenberg, 1900—1933）兄弟等也加入了他们。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "alexei-gan",
+      "field": "occupation",
+      "span": "S1 §·书籍和杂志 ¶6",
+      "quote": "《电影》的前任编辑阿列克谢·甘（Alexei Gan）在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》（CA: Contemporary Architecture）设计了封面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lili-brik",
+      "field": "occupation",
+      "span": "S1 §·书籍和杂志 ¶8",
+      "quote": "1923年，罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto，图20.16和图20.17）设计封面，这部作品讲述了诗人和他的爱人莉莉·布里克（Lili Brik）之间的紧张关系。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "lili-brik",
+      "field": "contribution_scope",
+      "span": "S1 §·书籍和杂志 ¶8",
+      "quote": "书中还用了八张蒙太奇照片——由罗德琴科从杂志上剪下的照片碎片和马雅科夫斯基与他诗集中女主人公的原型——他真正的爱人莉莉·布里克的照片组成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "novyi-lef",
+      "field": "publication_year",
+      "span": "S1 §·书籍和杂志 ¶9",
+      "quote": "1925年《左派艺术》停办，马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "novyi-lef",
+      "field": "contents",
+      "span": "S1 §·书籍和杂志 ¶9",
+      "quote": "作为《新左派艺术》的艺术总监，罗德琴科在1927年至1928年间用自己的摄影作品设计了一系列封面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dlia-golosa",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·电影、戏剧和展览 ¶1",
+      "quote": "这也许是第一次将动画用于电影，直到电影引入声音时在背景的空白处加入几行文字。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dlia-golosa",
+      "field": "contents",
+      "span": "S1 §·书籍和杂志 ¶11",
+      "quote": "”在柏林生活期间，他为马雅科夫斯基的诗集——《对于声音》（Dlia Golosa）中的每首诗歌都设计了一个单独的标签 和图形标记。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chad-gadya",
+      "field": "contents",
+      "span": "S1 §·十月革命与内战 ¶5",
+      "quote": "这些人物大部分是男性，然而有一张海报罕见地刻画了一位女工人手拿重锤指向一个建筑群，包括了图书馆、咖啡馆、工人俱乐部和一间住有母亲和孩子的房子。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chad-gadya",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·书籍和杂志 ¶13",
+      "quote": "在埃尔·利西茨基的第一批出版设计中也有许多犹太儿童书籍，例如《唯一的孩子》（Chad Gadya）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chad-gadya",
+      "field": "contents",
+      "span": "S1 §·书籍和杂志 ¶16",
+      "quote": "苏联政府还开始推广一种特殊的儿童书籍，这种书旨在让孩子们关注科学技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chad-gadya",
+      "field": "contents",
+      "span": "S1 §·书籍和杂志 ¶16",
+      "quote": "该系列的目的是让孩子们理性客观地看待这个世界。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vladimir-lebedev",
+      "field": "birth_death",
+      "span": "S1 §·十月革命与内战 ¶14",
+      "quote": "在位于彼得格勒的罗斯塔工作室，主要画家有弗拉基米尔·科兹林斯基（Vladimir Kozlinsky, 1881—1967）和弗拉基米尔·勒布德夫（Vladimir Lebedev, 1891—1967），在该工作室亚麻油毡版印是很多海报的主要表现形式。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "vladimir-lebedev",
+      "field": "contribution_scope",
+      "span": "S1 §·书籍和杂志 ¶15",
+      "quote": "这个出版部的主任是作家兼翻译家塞缪尔·马尔沙克（Samuil Marshak, 1887—1964），他与弗拉基米尔·勒布德夫（Vladimir Lebedev）以及多位插图画家进行了合作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vladimir-lebedev",
+      "field": "occupation",
+      "span": "S1 §·书籍和杂志 ¶15",
+      "quote": "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "circus",
+      "field": "bibliographic_boundary",
+      "span": "S1 §·书籍和杂志 ¶15",
+      "quote": "除了为他自己创作的故事附图，他还为马尔沙克的故事如《马戏团》（The Circus）、《冰淇淋》（Ice Cream）和《昨天和今天》（Yesterday and Today）等设计插图。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "circus",
+      "field": "contents",
+      "span": "S1 §·书籍和杂志 ¶15",
+      "quote": "《马戏团》的插图描绘了小丑和其他演员们的活动， 这成为苏联插画家们创作的模板。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "world-of-art",
+        "field": "occupation",
+        "span": "S1 §· 1905 年革命 ¶3",
+        "claim": "成为“艺术世界”的成员",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "world-of-art",
+        "field": "birth_death",
+        "span": "S1 §· 1905 年革命 ¶5",
+        "claim": "在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德、伊凡·比利平、姆斯季斯拉夫·多布金斯基、叶夫根尼·兰瑟和鲍里斯·库斯妥基耶夫",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "world-of-art",
+        "field": "contribution_scope",
+        "span": "S1 §·十月革命与内战 ¶19",
+        "claim": "他下属的画家从更为传统的“艺术世界”团体到先锋派至上主义画家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lubok",
+        "field": "period",
+        "span": "S1 §·十月革命与内战 ¶6",
+        "claim": "这些图像一个重要的先例就是“夹板”海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lubok",
+        "field": "defining_claims",
+        "span": "S1 §·十月革命与内战 ¶6",
+        "claim": "“夹板”海报把图片与文字相结合",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lubok",
+        "field": "defining_claims",
+        "span": "S1 §·十月革命与内战 ¶14",
+        "claim": "这些窗户最清晰的范例来自“夹板”画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "rosta",
+        "field": "defining_claims",
+        "span": "S1 §·十月革命与内战 ¶11",
+        "claim": "内战期间较成功的海报宣传活动之一就是由罗斯塔通讯社指导的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "rosta",
+        "field": "defining_claims",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶4",
+        "claim": "在罗斯塔通讯社位于斯摩棱斯克附近的一个办事处的海报中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "rosta",
+        "field": "defining_claims",
+        "span": "S1 §·书籍和杂志 ¶15",
+        "claim": "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "red-star",
+        "field": "occupation",
+        "span": "S1 §·十月革命与内战 ¶17",
+        "claim": "布尔什维克还装备了一艘船——红星号",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "red-star",
+        "field": "contribution_scope",
+        "span": "S1 §·十月革命与内战 ¶17",
+        "claim": "红星号牵引着一个漂浮的水上电影院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "agit-porcelain",
+        "field": "defining_claims",
+        "span": "S1 §·十月革命与内战 ¶18",
+        "claim": "人们把刻有锤子与镰刀图案或有列宁画像的瓷器称为“宣传瓷器”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "agit-porcelain",
+        "field": "period",
+        "span": "S1 §·十月革命与内战 ¶18",
+        "claim": "在那制造宣传瓷器",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "functions",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶1",
+        "claim": "践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区的维特伯斯克艺术学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶2",
+        "claim": "维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+        "claim": "在维特伯斯克艺术学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+        "claim": "画家马克·夏加尔把利西茨基带到了维特伯斯克艺术学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "span": "S1 §·服装、家具和陶瓷 ¶8",
+        "claim": "来自维特伯斯克艺术学院的两个学生尼古拉·苏丁和伊利亚·查什尼克跟随他们的老师来到列宁格勒",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "izo",
+        "field": "products_services",
+        "span": "S1 §·十月革命与内战 ¶18",
+        "claim": "塞奇·切霍宁领导彼得格勒罗蒙诺索夫工厂的艺术部门",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "izo",
+        "field": "functions",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶1",
+        "claim": "另一个是人民教育委员会的艺术部",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "izo",
+        "field": "founded",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶1",
+        "claim": "委员会设立了艺术部",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "izo",
+        "field": "organizational_scope",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶2",
+        "claim": "艺术部的主要目标是制定一项发展战略",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "izo",
+        "field": "organizational_scope",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶3",
+        "claim": "然而，艺术部的理论家，特别是奥希普·布里克、鲍里斯·阿尔瓦托夫、鲍里斯·库什纳和米克黑尔·塔拉布金发起了一场关于生产过程中的“生产艺术”特色和“艺术家——制造商”角色的深入讨论",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "black-square",
+        "field": "publication_year",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶2",
+        "claim": "典型的至上主义画作就是他1913年创作的《黑方块》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "black-square",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶2",
+        "claim": "黑方块代表“零度作画”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gosizdat",
+        "field": "products_services",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶5",
+        "claim": "但是直到1922年苏联戈斯达特出版社才在柏林出版此书",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gosizdat",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶3",
+        "claim": "Department Store）和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社等也会提供促销商品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "narkompros",
+        "field": "founded",
+        "span": "S1 §·十月革命与内战 ¶2",
+        "claim": "包括人民教育委员会（People's Commissariat of Enlightenment",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "narkompros",
+        "field": "organizational_scope",
+        "span": "S1 §·十月革命与内战 ¶20",
+        "claim": "人民教育委员会也设立了一个宣传委员会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "narkompros",
+        "field": "functions",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶1",
+        "claim": "另一个是人民教育委员会的艺术部",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "narkompros",
+        "field": "organizational_scope",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶1",
+        "claim": "人民教育委员会是布尔什维克掌权后不久就设立的部门之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inkhuk",
+        "field": "founded",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "1920年3月由艺术部设立的“艺术文化学院”就是争论的中心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inkhuk",
+        "field": "historical_role",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "他极大地推进了艺术文化学院的项目",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inkhuk",
+        "field": "functions",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "因此艺术文化学院采用了一种更客观的方式研究外形和材料及它们的特质",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inkhuk",
+        "field": "organizational_scope",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "艺术文化学院内组建了构成主义第一小组",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "inkhuk",
+        "field": "products_services",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "该工作小组把构成主义作为关涉各种材料组织和产品制造中画家角色的创作方式引入艺术文化学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "constructivism",
+        "field": "publication_year",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶1",
+        "claim": "后来成为构成主义运动中心人物的亚历山大·罗德琴科曾协助她的工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "constructivism",
+        "field": "contents",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "艺术文化学院内组建了构成主义第一小组",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "constructivism",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "该工作小组把构成主义作为关涉各种材料组织和产品制造中画家角色的创作方式引入艺术文化学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "constructivism",
+        "field": "contents",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "他们的理念被编纂进了阿列克谢·甘的宣言——《构成主义》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "constructivism",
+        "field": "contents",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "它简朴的图形样式反映了构成主义美学",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sinskul-ptarkh",
+        "field": "founded",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶7",
+        "claim": "名为“雕塑与建筑的结合体”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sinskul-ptarkh",
+        "field": "functions",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶7",
+        "claim": "小组更名为“美术、雕塑与建筑的结合体”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sinskul-ptarkh",
+        "field": "organizational_scope",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶8",
+        "claim": "比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林创作的《第三国际纪念塔》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vesenkha",
+        "field": "founded",
+        "span": "S1 §·十月革命与内战 ¶2",
+        "claim": "即教育部）和国民经济最高委员会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vesenkha",
+        "field": "organizational_scope",
+        "span": "S1 §·1921—1928年新经济政策(NEP) ¶3",
+        "claim": "国民经济最高委员会建立了一系列名为“格拉奇”或者说是“托拉斯”的行政机构来管理整个工业行业",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "founded",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+        "claim": "允许建立莫斯科高等艺术暨技术学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "organizational_scope",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+        "claim": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室的基础上建立起来的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "functions",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶2",
+        "claim": "莫斯科高等艺术暨技术学院的课程包括一套基础课程和很多院系单独开设的课程",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "organizational_scope",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+        "claim": "莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "organizational_scope",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶8",
+        "claim": "直到1930年莫斯科高等艺术暨技术学院关闭为止",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "svomas",
+        "field": "functions",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+        "claim": "让他领导一个建筑与视觉艺术工作室",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "svomas",
+        "field": "founded",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+        "claim": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室的基础上建立起来的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stroganov-school-of-applied-art",
+        "field": "founded",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+        "claim": "1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院和斯特罗加诺夫应用艺术学院合并而成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stroganov-school-of-applied-art",
+        "field": "functions",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶11",
+        "claim": "虽然菲利波夫曾在旧斯特罗加诺夫应用艺术学院求学",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stroganov-school-of-applied-art",
+        "field": "organizational_scope",
+        "span": "S1 §·服装、家具和陶瓷 ¶5",
+        "claim": "革命前马雅科夫斯基亚在斯特罗加诺夫应用艺术学院研究纺织品设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dermetfak",
+        "field": "functions",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+        "claim": "木工系和金工系合并成一个“金木系”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dermetfak",
+        "field": "organizational_scope",
+        "span": "S1 §·服装、家具和陶瓷 ¶6",
+        "claim": "它制作了一些莫斯科高等艺术暨技术学院“金木系”为工人俱乐部设计的家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "metfak",
+        "field": "functions",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶2",
+        "claim": "金工系以及建筑系",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "metfak",
+        "field": "organizational_scope",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+        "claim": "法沃尔斯基对设计类的院系即木工系和金工系没有兴趣",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "metfak",
+        "field": "organizational_scope",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶4",
+        "claim": "木工系和金工系合并成一个“金木系”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "metfak",
+        "field": "organizational_scope",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶5",
+        "claim": "罗德琴科主管“金工系”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "metfak",
+        "field": "products_services",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶5",
+        "claim": "在金工系中还有一位工程师",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "anton-lavinsky",
+        "field": "birth_death",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶5",
+        "claim": "但他们很可能包括了亚历山大·罗德琴科、瓦尔瓦拉·斯捷潘诺娃、柳博芙·波波娃、阿列克谢·甘、弗拉基米尔·斯特伯格、吉尔吉·斯特伯格和安东·拉温斯基",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "anton-lavinsky",
+        "field": "occupation",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶9",
+        "claim": "来自艺术文化学院的安东·拉温斯基等几位新教授加入了教师团队",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "anton-lavinsky",
+        "field": "contribution_scope",
+        "span": "S1 §·广告和包装 ¶10",
+        "claim": "安东·拉温斯基设计了一种用于促销书籍的街亭",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "moscow-graphics-institute-2",
+        "field": "founded",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶1",
+        "claim": "1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院和斯特罗加诺夫应用艺术学院合并而成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "moscow-graphics-institute-2",
+        "field": "historical_role",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶12",
+        "claim": "如莫斯科图形学院和高等建筑学院",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "pravda",
+        "field": "publication_year",
+        "span": "S1 §·服装、家具和陶瓷 ¶1",
+        "claim": "共产党的官方报纸《真理报》发表了一篇文章呼吁艺术家们去纺织厂工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "pravda",
+        "field": "contents",
+        "span": "S1 §·电影、戏剧和展览 ¶1",
+        "claim": "后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kino-pravda",
+        "field": "publication_year",
+        "span": "S1 §·电影、戏剧和展览 ¶1",
+        "claim": "后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kino-pravda",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·电影、戏剧和展览 ¶1",
+        "claim": "”从《电影真理》的第13部续集开始",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "we",
+        "field": "publication_year",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶4",
+        "claim": "利西茨基在1920年的海报《红色 的楔子打击白色》（图20.06）中采用了一种更具体的至上主义语言变体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "we",
+        "field": "contents",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶2",
+        "claim": "这一问题从1907年德意志制造同盟成立初期就成为被关注的核心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "we",
+        "field": "contents",
+        "span": "S1 §·电影、戏剧和展览 ¶1",
+        "claim": "在1923年在一份题为《我们》的重要讲话中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biomechanics-undated",
+        "field": "process",
+        "span": "S1 §·电影、戏剧和展览 ¶2",
+        "claim": "取而代之的是他发明的一种名为“生物力学”的表演技巧",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biomechanics-undated",
+        "field": "process",
+        "span": "S1 §·电影、戏剧和展览 ¶4",
+        "claim": "从而在“生物力学”剧目中实现体操动作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch20-ku-e17d0695",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶5",
+        "claim": "两个正方形来到了地球上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch20-ku-e17d0695",
+        "field": "contents",
+        "span": "S1 §·电影、戏剧和展览 ¶5",
+        "claim": "在波波娃与梅耶赫德的第二次合作——《混乱中的地球》中出现了一个巨大的三维拼贴画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "birth_death",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶3",
+        "claim": "埃尔·利西茨基和马列维奇一样也偏爱至上主义",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "occupation",
+        "span": "S1 §·莫斯科高等艺术暨技术学院 ¶10",
+        "claim": "埃尔·利西茨基和弗拉基米尔·塔特林相继加入了木工系",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "contribution_scope",
+        "span": "S1 §·电影、戏剧和展览 ¶8",
+        "claim": "最为成功的是埃尔·利西茨基于1927年在莫斯科举办的全联盟印刷展览中的设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "contribution_scope",
+        "span": "S1 §·书籍和杂志 ¶11",
+        "claim": "而埃尔·利西茨基更关心读者整体的阅读体验",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "contribution_scope",
+        "span": "S1 §·书籍和杂志 ¶13",
+        "claim": "在埃尔·利西茨基的第一批出版设计中也有许多犹太儿童书籍",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "functions",
+        "span": "S1 §·电影、戏剧和展览 ¶8",
+        "claim": "最为成功的是埃尔·利西茨基于1927年在莫斯科举办的全联盟印刷展览中的设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "products_services",
+        "span": "S1 §·电影、戏剧和展览 ¶8",
+        "claim": "集中了全苏联印刷出版设计的全联盟印刷展览只是利西茨基展示自己的一个普通机会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "organizational_scope",
+        "span": "S1 §·书籍和杂志 ¶12",
+        "claim": "并开始组建全联盟印刷展览的委员会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "organizational_scope",
+        "span": "S1 §·书籍和杂志 ¶12",
+        "claim": "特林格特设计了全联盟印刷展览目录的索引",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aircraft-design-bureau",
+        "field": "birth_death",
+        "span": "S1 §· 交通运输 ¶2",
+        "claim": "图波列夫在1922年被任命为中央航空水动力研究院飞机设计局局长之前曾担任过几个学术职位",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aircraft-design-bureau",
+        "field": "occupation",
+        "span": "S1 §· 交通运输 ¶2",
+        "claim": "他使飞机设计局变成了苏联主要的飞机设计中心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "products_services",
+        "span": "S1 §· 维特伯斯克艺术学院 ¶5",
+        "claim": "但是直到1922年苏联戈斯达特出版社才在柏林出版此书",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶3",
+        "claim": "Department Store）和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社等也会提供促销商品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶4",
+        "claim": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”、位于莫斯科的大型百货商场古姆、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶10",
+        "claim": "这种鼓动性的风格在罗德琴科为国营戈斯达特出版社设计的海报中尤为明显",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "founded",
+        "span": "S1 §·书籍和杂志 ¶2",
+        "claim": "政府建立了国营出版社——戈斯达特出版社",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gum",
+        "field": "products_services",
+        "span": "S1 §·广告和包装 ¶2",
+        "claim": "从香烟、巧克力到婴儿奶嘴、啤酒和胶鞋",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gum",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶4",
+        "claim": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”、位于莫斯科的大型百货商场古姆、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dziga-vertov",
+        "field": "birth_death",
+        "span": "S1 §·电影、戏剧和展览 ¶1",
+        "claim": "吉加·维尔托夫是新闻短片导演界的一位前辈",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dziga-vertov",
+        "field": "occupation",
+        "span": "S1 §·广告和包装 ¶4",
+        "claim": "罗德琴科也为吉加·维尔托夫和塞奇·艾森斯坦的电影制作海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dziga-vertov",
+        "field": "contribution_scope",
+        "span": "S1 §·广告和包装 ¶12",
+        "claim": "吉加·维尔托夫、塞奇·艾森斯坦、弗谢沃洛德·普多夫金和列维·库勒修（Lev",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sergei-eisenstein",
+        "field": "occupation",
+        "span": "S1 §·广告和包装 ¶4",
+        "claim": "罗德琴科也为吉加·维尔托夫和塞奇·艾森斯坦的电影制作海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sergei-eisenstein",
+        "field": "contribution_scope",
+        "span": "S1 §·广告和包装 ¶12",
+        "claim": "吉加·维尔托夫、塞奇·艾森斯坦、弗谢沃洛德·普多夫金和列维·库勒修（Lev",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mosselprom",
+        "field": "products_services",
+        "span": "S1 §·广告和包装 ¶4",
+        "claim": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”、位于莫斯科的大型百货商场古姆、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mosselprom",
+        "field": "functions",
+        "span": "S1 §·广告和包装 ¶6",
+        "claim": "“莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mosselprom",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶6",
+        "claim": "康斯坦丁·耶昂是一位领导“莫塞普罗姆”中央艺术处的现实主义画家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mosselprom",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶6",
+        "claim": "虽然“莫塞普罗姆”的广告是雅致的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mosselprom",
+        "field": "organizational_scope",
+        "span": "S1 §·广告和包装 ¶6",
+        "claim": "这体现在1927年M.布拉诺夫为当红默片《“莫塞普罗姆”香烟女孩》描绘明星的一张海报中（彩图04）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·十月革命与内战 ¶17",
+        "claim": "在列车外面被用作移动的广告牌",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "contents",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶7",
+        "claim": "它结合了几种不同的功能——时钟、广告牌、演讲台、海报收集以及销售书和报纸的场所",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "contents",
+        "span": "S1 §·广告和包装 ¶1",
+        "claim": "很多面向俄国人的广告都是在海外制作的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "core_arguments",
+        "span": "S1 §·广告和包装 ¶1",
+        "claim": "没有针对商品广告业提出类似有效的策略",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "contents",
+        "span": "S1 §·广告和包装 ¶2",
+        "claim": "它们需要雇佣艺术家为自己的产品做广告",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sovkino",
+        "field": "functions",
+        "span": "S1 §·广告和包装 ¶12",
+        "claim": "它在1926年被重新命名为索基诺",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sovkino",
+        "field": "products_services",
+        "span": "S1 §·广告和包装 ¶14",
+        "claim": "索基诺中由自学成才的艺术家和海报设计师雅科夫·茹科勒斯基领导的部门——雷克拉姆电影",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gyorgy-stenberg",
+        "field": "birth_death",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "后来弗拉基米尔·斯特伯格和吉欧尔吉·斯特伯格兄弟等也加入了他们",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gyorgy-stenberg",
+        "field": "contribution_scope",
+        "span": "S1 §·广告和包装 ¶14",
+        "claim": "包括吉尔吉·斯坦伯格、弗拉基米尔·斯坦伯格、阿纳托利·贝尔斯基、米哈伊尔·德卢加奇和三位莫斯科高等艺术暨技术学院的毕业生：尼古拉·普如萨科夫、格里戈里·波里索夫和亚历山大·诺莫夫",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gyorgy-stenberg",
+        "field": "occupation",
+        "span": "S1 §·广告和包装 ¶15",
+        "claim": "在他们为一部苏联导演伊万·佩列斯季阿尼创作的、旨在探讨无心之言带来莫名后果的电影——《小道消息》 图 20.14：弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arts-and-crafts",
+        "field": "occupation",
+        "span": "S1 §·服装、家具和陶瓷 ¶7",
+        "claim": "但是以萨沙·马蒙托夫的阿布拉姆采沃庄园以及特舍妮娃公主位于塔拉什基诺的庄园为中心的工艺美术运动引发了浪漫主义田园风格、装饰奢华的木制家具的盛行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "arts-and-crafts",
+        "field": "contribution_scope",
+        "span": "S1 §·书籍和杂志 ¶3",
+        "claim": "俄国人错过了曾经显著影响过欧美设计风格的工艺美术运动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lef",
+        "field": "publication_year",
+        "span": "S1 §·书籍和杂志 ¶5",
+        "claim": "他担任由弗拉基米尔·马雅科夫斯基任主编的文化杂志《左派艺术》的艺术总监",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lef",
+        "field": "core_arguments",
+        "span": "S1 §·书籍和杂志 ¶6",
+        "claim": "《左派艺术》极力坚持将前卫激进的观点在文学和日常物品的设计中付诸实践",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lef",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·书籍和杂志 ¶6",
+        "claim": "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lef",
+        "field": "contents",
+        "span": "S1 §·书籍和杂志 ¶7",
+        "claim": "其他的是左派艺术阵线中不同作家的作品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lef",
+        "field": "contents",
+        "span": "S1 §·书籍和杂志 ¶9",
+        "claim": "马雅科夫斯基任《新左派艺术》编辑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexei-gan",
+        "field": "birth_death",
+        "span": "S1 §· 艺术部、人民教育委员会 ¶4",
+        "claim": "后来弗拉基米尔·斯特伯格和吉欧尔吉·斯特伯格兄弟等也加入了他们",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexei-gan",
+        "field": "occupation",
+        "span": "S1 §·书籍和杂志 ¶6",
+        "claim": "《电影》的前任编辑阿列克谢·甘在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》设计了封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lili-brik",
+        "field": "occupation",
+        "span": "S1 §·书籍和杂志 ¶8",
+        "claim": "这部作品讲述了诗人和他的爱人莉莉·布里克之间的紧张关系",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "lili-brik",
+        "field": "contribution_scope",
+        "span": "S1 §·书籍和杂志 ¶8",
+        "claim": "书中还用了八张蒙太奇照片——由罗德琴科从杂志上剪下的照片碎片和马雅科夫斯基与他诗集中女主人公的原型——他真正的爱人莉莉·布里克的照片组成",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "novyi-lef",
+        "field": "publication_year",
+        "span": "S1 §·书籍和杂志 ¶9",
+        "claim": "马雅科夫斯基任《新左派艺术》编辑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "novyi-lef",
+        "field": "contents",
+        "span": "S1 §·书籍和杂志 ¶9",
+        "claim": "作为《新左派艺术》的艺术总监",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dlia-golosa",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·电影、戏剧和展览 ¶1",
+        "claim": "直到电影引入声音时在背景的空白处加入几行文字",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dlia-golosa",
+        "field": "contents",
+        "span": "S1 §·书籍和杂志 ¶11",
+        "claim": "他为马雅科夫斯基的诗集——《对于声音》中的每首诗歌都设计了一个单独的标签 和图形标记",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "contents",
+        "span": "S1 §·十月革命与内战 ¶5",
+        "claim": "包括了图书馆、咖啡馆、工人俱乐部和一间住有母亲和孩子的房子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·书籍和杂志 ¶13",
+        "claim": "例如《唯一的孩子》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "contents",
+        "span": "S1 §·书籍和杂志 ¶16",
+        "claim": "这种书旨在让孩子们关注科学技术",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "contents",
+        "span": "S1 §·书籍和杂志 ¶16",
+        "claim": "该系列的目的是让孩子们理性客观地看待这个世界",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vladimir-lebedev",
+        "field": "birth_death",
+        "span": "S1 §·十月革命与内战 ¶14",
+        "claim": "主要画家有弗拉基米尔·科兹林斯基和弗拉基米尔·勒布德夫",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vladimir-lebedev",
+        "field": "contribution_scope",
+        "span": "S1 §·书籍和杂志 ¶15",
+        "claim": "他与弗拉基米尔·勒布德夫以及多位插图画家进行了合作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vladimir-lebedev",
+        "field": "occupation",
+        "span": "S1 §·书籍和杂志 ¶15",
+        "claim": "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "circus",
+        "field": "bibliographic_boundary",
+        "span": "S1 §·书籍和杂志 ¶15",
+        "claim": "他还为马尔沙克的故事如《马戏团》、《冰淇淋》和《昨天和今天》等设计插图",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "circus",
+        "field": "contents",
+        "span": "S1 §·书籍和杂志 ¶15",
+        "claim": "《马戏团》的插图描绘了小丑和其他演员们的活动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "world-of-art",
+        "field": "occupation",
+        "claim": "成为“艺术世界”的成员",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §1905年革命 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "world-of-art",
+        "field": "birth_death",
+        "claim": "在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德、伊凡·比利平、姆斯季斯拉夫·多布金斯基、叶夫根尼·兰瑟和鲍里斯·库斯妥基耶夫",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §1905年革命 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "world-of-art",
+        "field": "contribution_scope",
+        "claim": "他下属的画家从更为传统的“艺术世界”团体到先锋派至上主义画家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶19 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lubok",
+        "field": "period",
+        "claim": "这些图像一个重要的先例就是“夹板”海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lubok",
+        "field": "defining_claims",
+        "claim": "“夹板”海报把图片与文字相结合",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lubok",
+        "field": "defining_claims",
+        "claim": "这些窗户最清晰的范例来自“夹板”画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "rosta",
+        "field": "defining_claims",
+        "claim": "内战期间较成功的海报宣传活动之一就是由罗斯塔通讯社指导的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "rosta",
+        "field": "defining_claims",
+        "claim": "在罗斯塔通讯社位于斯摩棱斯克附近的一个办事处的海报中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "rosta",
+        "field": "defining_claims",
+        "claim": "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "red-star",
+        "field": "occupation",
+        "claim": "布尔什维克还装备了一艘船——红星号",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "red-star",
+        "field": "contribution_scope",
+        "claim": "红星号牵引着一个漂浮的水上电影院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "agit-porcelain",
+        "field": "defining_claims",
+        "claim": "人们把刻有锤子与镰刀图案或有列宁画像的瓷器称为“宣传瓷器”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "agit-porcelain",
+        "field": "period",
+        "claim": "在那制造宣传瓷器",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "functions",
+        "claim": "践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区的维特伯斯克艺术学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "claim": "维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "claim": "在维特伯斯克艺术学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "claim": "画家马克·夏加尔把利西茨基带到了维特伯斯克艺术学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vitebsk-art-institute",
+        "field": "organizational_scope",
+        "claim": "来自维特伯斯克艺术学院的两个学生尼古拉·苏丁和伊利亚·查什尼克跟随他们的老师来到列宁格勒",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §服装、家具和陶瓷 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "izo",
+        "field": "products_services",
+        "claim": "塞奇·切霍宁领导彼得格勒罗蒙诺索夫工厂的艺术部门",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "izo",
+        "field": "functions",
+        "claim": "另一个是人民教育委员会的艺术部",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "izo",
+        "field": "founded",
+        "claim": "委员会设立了艺术部",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "izo",
+        "field": "organizational_scope",
+        "claim": "艺术部的主要目标是制定一项发展战略",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "izo",
+        "field": "organizational_scope",
+        "claim": "然而，艺术部的理论家，特别是奥希普·布里克、鲍里斯·阿尔瓦托夫、鲍里斯·库什纳和米克黑尔·塔拉布金发起了一场关于生产过程中的“生产艺术”特色和“艺术家——制造商”角色的深入讨论",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "black-square",
+        "field": "publication_year",
+        "claim": "典型的至上主义画作就是他1913年创作的《黑方块》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "black-square",
+        "field": "bibliographic_boundary",
+        "claim": "黑方块代表“零度作画”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gosizdat",
+        "field": "products_services",
+        "claim": "但是直到1922年苏联戈斯达特出版社才在柏林出版此书",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gosizdat",
+        "field": "organizational_scope",
+        "claim": "Department Store）和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社等也会提供促销商品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "narkompros",
+        "field": "founded",
+        "claim": "包括人民教育委员会（People's Commissariat of Enlightenment",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "narkompros",
+        "field": "organizational_scope",
+        "claim": "人民教育委员会也设立了一个宣传委员会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "narkompros",
+        "field": "functions",
+        "claim": "另一个是人民教育委员会的艺术部",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "narkompros",
+        "field": "organizational_scope",
+        "claim": "人民教育委员会是布尔什维克掌权后不久就设立的部门之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inkhuk",
+        "field": "founded",
+        "claim": "1920年3月由艺术部设立的“艺术文化学院”就是争论的中心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inkhuk",
+        "field": "historical_role",
+        "claim": "他极大地推进了艺术文化学院的项目",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inkhuk",
+        "field": "functions",
+        "claim": "因此艺术文化学院采用了一种更客观的方式研究外形和材料及它们的特质",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inkhuk",
+        "field": "organizational_scope",
+        "claim": "艺术文化学院内组建了构成主义第一小组",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "inkhuk",
+        "field": "products_services",
+        "claim": "该工作小组把构成主义作为关涉各种材料组织和产品制造中画家角色的创作方式引入艺术文化学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "constructivism",
+        "field": "publication_year",
+        "claim": "后来成为构成主义运动中心人物的亚历山大·罗德琴科曾协助她的工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "constructivism",
+        "field": "contents",
+        "claim": "艺术文化学院内组建了构成主义第一小组",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "constructivism",
+        "field": "bibliographic_boundary",
+        "claim": "该工作小组把构成主义作为关涉各种材料组织和产品制造中画家角色的创作方式引入艺术文化学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "constructivism",
+        "field": "contents",
+        "claim": "他们的理念被编纂进了阿列克谢·甘的宣言——《构成主义》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "constructivism",
+        "field": "contents",
+        "claim": "它简朴的图形样式反映了构成主义美学",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "partial",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "sinskul-ptarkh",
+        "field": "founded",
+        "claim": "名为“雕塑与建筑的结合体”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sinskul-ptarkh",
+        "field": "functions",
+        "claim": "小组更名为“美术、雕塑与建筑的结合体”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sinskul-ptarkh",
+        "field": "organizational_scope",
+        "claim": "比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林创作的《第三国际纪念塔》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vesenkha",
+        "field": "founded",
+        "claim": "即教育部）和国民经济最高委员会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vesenkha",
+        "field": "organizational_scope",
+        "claim": "国民经济最高委员会建立了一系列名为“格拉奇”或者说是“托拉斯”的行政机构来管理整个工业行业",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §1921—1928年新经济政策(NEP) ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "founded",
+        "claim": "允许建立莫斯科高等艺术暨技术学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "organizational_scope",
+        "claim": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室的基础上建立起来的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "functions",
+        "claim": "莫斯科高等艺术暨技术学院的课程包括一套基础课程和很多院系单独开设的课程",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "organizational_scope",
+        "claim": "莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vkhutemas",
+        "field": "organizational_scope",
+        "claim": "直到1930年莫斯科高等艺术暨技术学院关闭为止",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "partial",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "svomas",
+        "field": "functions",
+        "claim": "让他领导一个建筑与视觉艺术工作室",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "svomas",
+        "field": "founded",
+        "claim": "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室的基础上建立起来的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stroganov-school-of-applied-art",
+        "field": "founded",
+        "claim": "1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院和斯特罗加诺夫应用艺术学院合并而成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stroganov-school-of-applied-art",
+        "field": "functions",
+        "claim": "虽然菲利波夫曾在旧斯特罗加诺夫应用艺术学院求学",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stroganov-school-of-applied-art",
+        "field": "organizational_scope",
+        "claim": "革命前马雅科夫斯基亚在斯特罗加诺夫应用艺术学院研究纺织品设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §服装、家具和陶瓷 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dermetfak",
+        "field": "functions",
+        "claim": "木工系和金工系合并成一个“金木系”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dermetfak",
+        "field": "organizational_scope",
+        "claim": "它制作了一些莫斯科高等艺术暨技术学院“金木系”为工人俱乐部设计的家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §服装、家具和陶瓷 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "metfak",
+        "field": "functions",
+        "claim": "金工系以及建筑系",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "metfak",
+        "field": "organizational_scope",
+        "claim": "法沃尔斯基对设计类的院系即木工系和金工系没有兴趣",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "metfak",
+        "field": "organizational_scope",
+        "claim": "木工系和金工系合并成一个“金木系”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "metfak",
+        "field": "organizational_scope",
+        "claim": "罗德琴科主管“金工系”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "metfak",
+        "field": "products_services",
+        "claim": "在金工系中还有一位工程师",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "anton-lavinsky",
+        "field": "birth_death",
+        "claim": "但他们很可能包括了亚历山大·罗德琴科、瓦尔瓦拉·斯捷潘诺娃、柳博芙·波波娃、阿列克谢·甘、弗拉基米尔·斯特伯格、吉尔吉·斯特伯格和安东·拉温斯基",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "partial",
+            "reason": "S1 §艺术部、人民教育委员会 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "anton-lavinsky",
+        "field": "occupation",
+        "claim": "来自艺术文化学院的安东·拉温斯基等几位新教授加入了教师团队",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "anton-lavinsky",
+        "field": "contribution_scope",
+        "claim": "安东·拉温斯基设计了一种用于促销书籍的街亭",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "moscow-graphics-institute-2",
+        "field": "founded",
+        "claim": "1918年这两间工作室在沙皇统治之下由两所主要的艺术学校——莫斯科绘画雕塑建筑学院和斯特罗加诺夫应用艺术学院合并而成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "moscow-graphics-institute-2",
+        "field": "historical_role",
+        "claim": "如莫斯科图形学院和高等建筑学院",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "pravda",
+        "field": "publication_year",
+        "claim": "共产党的官方报纸《真理报》发表了一篇文章呼吁艺术家们去纺织厂工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §服装、家具和陶瓷 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "pravda",
+        "field": "contents",
+        "claim": "后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kino-pravda",
+        "field": "publication_year",
+        "claim": "后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kino-pravda",
+        "field": "bibliographic_boundary",
+        "claim": "”从《电影真理》的第13部续集开始",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "we",
+        "field": "publication_year",
+        "claim": "利西茨基在1920年的海报《红色 的楔子打击白色》（图20.06）中采用了一种更具体的至上主义语言变体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "we",
+        "field": "contents",
+        "claim": "这一问题从1907年德意志制造同盟成立初期就成为被关注的核心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "we",
+        "field": "contents",
+        "claim": "在1923年在一份题为《我们》的重要讲话中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biomechanics-undated",
+        "field": "process",
+        "claim": "取而代之的是他发明的一种名为“生物力学”的表演技巧",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biomechanics-undated",
+        "field": "process",
+        "claim": "从而在“生物力学”剧目中实现体操动作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch20-ku-e17d0695",
+        "field": "bibliographic_boundary",
+        "claim": "两个正方形来到了地球上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch20-ku-e17d0695",
+        "field": "contents",
+        "claim": "在波波娃与梅耶赫德的第二次合作——《混乱中的地球》中出现了一个巨大的三维拼贴画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "birth_death",
+        "claim": "埃尔·利西茨基和马列维奇一样也偏爱至上主义",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "occupation",
+        "claim": "埃尔·利西茨基和弗拉基米尔·塔特林相继加入了木工系",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §莫斯科高等艺术暨技术学院 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "contribution_scope",
+        "claim": "最为成功的是埃尔·利西茨基于1927年在莫斯科举办的全联盟印刷展览中的设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "contribution_scope",
+        "claim": "而埃尔·利西茨基更关心读者整体的阅读体验",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "el-lissitzky",
+        "field": "contribution_scope",
+        "claim": "在埃尔·利西茨基的第一批出版设计中也有许多犹太儿童书籍",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "functions",
+        "claim": "最为成功的是埃尔·利西茨基于1927年在莫斯科举办的全联盟印刷展览中的设计",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "products_services",
+        "claim": "集中了全苏联印刷出版设计的全联盟印刷展览只是利西茨基展示自己的一个普通机会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "organizational_scope",
+        "claim": "并开始组建全联盟印刷展览的委员会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "all-union-polygraphic-exhibition",
+        "field": "organizational_scope",
+        "claim": "特林格特设计了全联盟印刷展览目录的索引",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aircraft-design-bureau",
+        "field": "birth_death",
+        "claim": "图波列夫在1922年被任命为中央航空水动力研究院飞机设计局局长之前曾担任过几个学术职位",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §交通运输 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aircraft-design-bureau",
+        "field": "occupation",
+        "claim": "他使飞机设计局变成了苏联主要的飞机设计中心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §交通运输 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "products_services",
+        "claim": "但是直到1922年苏联戈斯达特出版社才在柏林出版此书",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §维特伯斯克艺术学院 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "organizational_scope",
+        "claim": "Department Store）和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社等也会提供促销商品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "organizational_scope",
+        "claim": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”、位于莫斯科的大型百货商场古姆、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "organizational_scope",
+        "claim": "这种鼓动性的风格在罗德琴科为国营戈斯达特出版社设计的海报中尤为明显",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gosizdat-2",
+        "field": "founded",
+        "claim": "政府建立了国营出版社——戈斯达特出版社",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gum",
+        "field": "products_services",
+        "claim": "从香烟、巧克力到婴儿奶嘴、啤酒和胶鞋",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gum",
+        "field": "organizational_scope",
+        "claim": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”、位于莫斯科的大型百货商场古姆、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dziga-vertov",
+        "field": "birth_death",
+        "claim": "吉加·维尔托夫是新闻短片导演界的一位前辈",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dziga-vertov",
+        "field": "occupation",
+        "claim": "罗德琴科也为吉加·维尔托夫和塞奇·艾森斯坦的电影制作海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dziga-vertov",
+        "field": "contribution_scope",
+        "claim": "吉加·维尔托夫、塞奇·艾森斯坦、弗谢沃洛德·普多夫金和列维·库勒修（Lev",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sergei-eisenstein",
+        "field": "occupation",
+        "claim": "罗德琴科也为吉加·维尔托夫和塞奇·艾森斯坦的电影制作海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sergei-eisenstein",
+        "field": "contribution_scope",
+        "claim": "吉加·维尔托夫、塞奇·艾森斯坦、弗谢沃洛德·普多夫金和列维·库勒修（Lev",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mosselprom",
+        "field": "products_services",
+        "claim": "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”、位于莫斯科的大型百货商场古姆、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mosselprom",
+        "field": "functions",
+        "claim": "“莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mosselprom",
+        "field": "organizational_scope",
+        "claim": "康斯坦丁·耶昂是一位领导“莫塞普罗姆”中央艺术处的现实主义画家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mosselprom",
+        "field": "organizational_scope",
+        "claim": "虽然“莫塞普罗姆”的广告是雅致的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mosselprom",
+        "field": "organizational_scope",
+        "claim": "这体现在1927年M.布拉诺夫为当红默片《“莫塞普罗姆”香烟女孩》描绘明星的一张海报中（彩图04）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "bibliographic_boundary",
+        "claim": "在列车外面被用作移动的广告牌",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "contents",
+        "claim": "它结合了几种不同的功能——时钟、广告牌、演讲台、海报收集以及销售书和报纸的场所",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "contents",
+        "claim": "很多面向俄国人的广告都是在海外制作的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "core_arguments",
+        "claim": "没有针对商品广告业提出类似有效的策略",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch20-ku-b2c18d55",
+        "field": "contents",
+        "claim": "它们需要雇佣艺术家为自己的产品做广告",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sovkino",
+        "field": "functions",
+        "claim": "它在1926年被重新命名为索基诺",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sovkino",
+        "field": "products_services",
+        "claim": "索基诺中由自学成才的艺术家和海报设计师雅科夫·茹科勒斯基领导的部门——雷克拉姆电影",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gyorgy-stenberg",
+        "field": "birth_death",
+        "claim": "后来弗拉基米尔·斯特伯格和吉欧尔吉·斯特伯格兄弟等也加入了他们",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gyorgy-stenberg",
+        "field": "contribution_scope",
+        "claim": "包括吉尔吉·斯坦伯格、弗拉基米尔·斯坦伯格、阿纳托利·贝尔斯基、米哈伊尔·德卢加奇和三位莫斯科高等艺术暨技术学院的毕业生：尼古拉·普如萨科夫、格里戈里·波里索夫和亚历山大·诺莫夫",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gyorgy-stenberg",
+        "field": "occupation",
+        "claim": "在他们为一部苏联导演伊万·佩列斯季阿尼创作的、旨在探讨无心之言带来莫名后果的电影——《小道消息》 图 20.14：弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §广告和包装 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arts-and-crafts",
+        "field": "occupation",
+        "claim": "但是以萨沙·马蒙托夫的阿布拉姆采沃庄园以及特舍妮娃公主位于塔拉什基诺的庄园为中心的工艺美术运动引发了浪漫主义田园风格、装饰奢华的木制家具的盛行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §服装、家具和陶瓷 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "arts-and-crafts",
+        "field": "contribution_scope",
+        "claim": "俄国人错过了曾经显著影响过欧美设计风格的工艺美术运动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lef",
+        "field": "publication_year",
+        "claim": "他担任由弗拉基米尔·马雅科夫斯基任主编的文化杂志《左派艺术》的艺术总监",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lef",
+        "field": "core_arguments",
+        "claim": "《左派艺术》极力坚持将前卫激进的观点在文学和日常物品的设计中付诸实践",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lef",
+        "field": "bibliographic_boundary",
+        "claim": "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lef",
+        "field": "contents",
+        "claim": "其他的是左派艺术阵线中不同作家的作品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lef",
+        "field": "contents",
+        "claim": "马雅科夫斯基任《新左派艺术》编辑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexei-gan",
+        "field": "birth_death",
+        "claim": "后来弗拉基米尔·斯特伯格和吉欧尔吉·斯特伯格兄弟等也加入了他们",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §艺术部、人民教育委员会 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexei-gan",
+        "field": "occupation",
+        "claim": "《电影》的前任编辑阿列克谢·甘在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》设计了封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lili-brik",
+        "field": "occupation",
+        "claim": "这部作品讲述了诗人和他的爱人莉莉·布里克之间的紧张关系",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "lili-brik",
+        "field": "contribution_scope",
+        "claim": "书中还用了八张蒙太奇照片——由罗德琴科从杂志上剪下的照片碎片和马雅科夫斯基与他诗集中女主人公的原型——他真正的爱人莉莉·布里克的照片组成",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "novyi-lef",
+        "field": "publication_year",
+        "claim": "马雅科夫斯基任《新左派艺术》编辑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "novyi-lef",
+        "field": "contents",
+        "claim": "作为《新左派艺术》的艺术总监",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dlia-golosa",
+        "field": "bibliographic_boundary",
+        "claim": "直到电影引入声音时在背景的空白处加入几行文字",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §电影、戏剧和展览 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dlia-golosa",
+        "field": "contents",
+        "claim": "他为马雅科夫斯基的诗集——《对于声音》中的每首诗歌都设计了一个单独的标签 和图形标记",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "contents",
+        "claim": "包括了图书馆、咖啡馆、工人俱乐部和一间住有母亲和孩子的房子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "bibliographic_boundary",
+        "claim": "例如《唯一的孩子》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "contents",
+        "claim": "这种书旨在让孩子们关注科学技术",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chad-gadya",
+        "field": "contents",
+        "claim": "该系列的目的是让孩子们理性客观地看待这个世界",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vladimir-lebedev",
+        "field": "birth_death",
+        "claim": "主要画家有弗拉基米尔·科兹林斯基和弗拉基米尔·勒布德夫",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §十月革命与内战 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vladimir-lebedev",
+        "field": "contribution_scope",
+        "claim": "他与弗拉基米尔·勒布德夫以及多位插图画家进行了合作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vladimir-lebedev",
+        "field": "occupation",
+        "claim": "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "circus",
+        "field": "bibliographic_boundary",
+        "claim": "他还为马尔沙克的故事如《马戏团》、《冰淇淋》和《昨天和今天》等设计插图",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "circus",
+        "field": "contents",
+        "claim": "《马戏团》的插图描绘了小丑和其他演员们的活动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch20",
+            "verdict": "supported",
+            "reason": "S1 §书籍和杂志 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

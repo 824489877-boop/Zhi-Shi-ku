@@ -1,0 +1,3617 @@
+{
+  "chapter": 8,
+  "title": "第8章 欧洲与美国的工业革命",
+  "source": "step3/source/chapter-08.md",
+  "sha256": "20e6f1cec9374d8075c66b2b1846a47cb206ae5836857c962b0c4e464212034b",
+  "cards": [
+    {
+      "slug": "james-watt",
+      "path": "step3/build/units/persons/james-watt.md",
+      "ku_id": "units/persons/james-watt",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "詹姆斯·瓦特（James Watt）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "robert",
+      "path": "step3/build/units/institutions/robert.md",
+      "ku_id": "units/institutions/robert",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "罗伯特（Robert）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "neo-classicism",
+      "path": "step3/build/units/movements/neo-classicism.md",
+      "ku_id": "units/movements/neo-classicism",
+      "type": "movement",
+      "doc_id": "ch08",
+      "title": "新古典主义风格（Neo-Classicism）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "louis-xv-and-louis-xvi",
+      "path": "step3/build/units/persons/louis-xv-and-louis-xvi.md",
+      "ku_id": "units/persons/louis-xv-and-louis-xvi",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "路易十六（Louis XV and Louis XVI）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "biedermeier",
+      "path": "step3/build/units/institutions/biedermeier.md",
+      "ku_id": "units/institutions/biedermeier",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "比德迈厄（Biedermeier）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "staffordshire",
+      "path": "step3/build/units/institutions/staffordshire.md",
+      "ku_id": "units/institutions/staffordshire",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "斯塔福德郡（Staffordshire）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "old-style",
+      "path": "step3/build/units/persons/old-style.md",
+      "ku_id": "units/persons/old-style",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "古体字（Old Style）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "london-times",
+      "path": "step3/build/units/publications/london-times.md",
+      "ku_id": "units/publications/london-times",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "泰晤士报（London Times）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "menuisiers",
+      "path": "step3/build/units/institutions/menuisiers.md",
+      "ku_id": "units/institutions/menuisiers",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "细木工（Menuisiers）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "newcastle",
+      "path": "step3/build/units/institutions/newcastle.md",
+      "ku_id": "units/institutions/newcastle",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "纽卡斯尔（Newcastle）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chinoiserie",
+      "path": "step3/build/units/movements/chinoiserie.md",
+      "ku_id": "units/movements/chinoiserie",
+      "type": "movement",
+      "doc_id": "ch08",
+      "title": "中国风（Chinoiserie）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "josiah-wedgwood",
+      "path": "step3/build/units/persons/josiah-wedgwood.md",
+      "ku_id": "units/persons/josiah-wedgwood",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "约书亚·威治伍德（Josiah Wedgwood）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "warren",
+      "path": "step3/build/units/institutions/warren.md",
+      "ku_id": "units/institutions/warren",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "沃伦（Warren）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tuscan-2",
+      "path": "step3/build/units/movements/tuscan-2.md",
+      "ku_id": "units/movements/tuscan-2",
+      "type": "movement",
+      "doc_id": "ch08",
+      "title": "托斯卡纳体（Tuscan）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "stanhope",
+      "path": "step3/build/units/procedures/stanhope.md",
+      "ku_id": "units/procedures/stanhope",
+      "type": "procedure",
+      "doc_id": "ch08",
+      "title": "斯坦霍普（Stanhope）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "walbaum",
+      "path": "step3/build/units/movements/walbaum.md",
+      "ku_id": "units/movements/walbaum",
+      "type": "movement",
+      "doc_id": "ch08",
+      "title": "瓦尔鲍姆（Walbaum）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "georgi",
+      "path": "step3/build/units/institutions/georgi.md",
+      "ku_id": "units/institutions/georgi",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "高尔基（Georgi）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vedomosti",
+      "path": "step3/build/units/publications/vedomosti.md",
+      "ku_id": "units/publications/vedomosti",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "新闻（Vedomosti）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "manchester",
+      "path": "step3/build/units/institutions/manchester.md",
+      "ku_id": "units/institutions/manchester",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "曼彻斯特（Manchester）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "adam-smith",
+      "path": "step3/build/units/persons/adam-smith.md",
+      "ku_id": "units/persons/adam-smith",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "亚当·斯密（Adam Smith）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch08-ku-ad6ffa9d",
+      "path": "step3/build/units/publications/ch08-ku-ad6ffa9d.md",
+      "ku_id": "units/publications/ch08-ku-ad6ffa9d",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "国富论（第8章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "stockton",
+      "path": "step3/build/units/institutions/stockton.md",
+      "ku_id": "units/institutions/stockton",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "斯托克顿（Stockton）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "darlington",
+      "path": "step3/build/units/institutions/darlington.md",
+      "ku_id": "units/institutions/darlington",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "达灵顿（Darlington）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "rocket",
+      "path": "step3/build/units/institutions/rocket.md",
+      "ku_id": "units/institutions/rocket",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "火箭号（Rocket）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "great-britain",
+      "path": "step3/build/units/persons/great-britain.md",
+      "ku_id": "units/persons/great-britain",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "大不列颠号（Great Britain）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "virgil-2",
+      "path": "step3/build/units/institutions/virgil-2.md",
+      "ku_id": "units/institutions/virgil-2",
+      "type": "institution",
+      "doc_id": "ch08",
+      "title": "维吉尔（Virgil）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bucolica",
+      "path": "step3/build/units/publications/bucolica.md",
+      "ku_id": "units/publications/bucolica",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "牧歌（Bucolica）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "georgica",
+      "path": "step3/build/units/publications/georgica.md",
+      "ku_id": "units/publications/georgica",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "农事诗集（Georgica）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "et-aeneis",
+      "path": "step3/build/units/publications/et-aeneis.md",
+      "ku_id": "units/publications/et-aeneis",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "埃涅阿斯纪（et Aeneis）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch08-ku-406c55fc",
+      "path": "step3/build/units/publications/ch08-ku-406c55fc.md",
+      "ku_id": "units/publications/ch08-ku-406c55fc",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "圣经（第8章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "napoleon-bonaparte",
+      "path": "step3/build/units/persons/napoleon-bonaparte.md",
+      "ku_id": "units/persons/napoleon-bonaparte",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "拿破仑·波拿巴（Napoleon Bonaparte）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "john-d-barrow",
+      "path": "step3/build/units/persons/john-d-barrow.md",
+      "ku_id": "units/persons/john-d-barrow",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "巴洛（John D. Barrow）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch08-ku-a101c1a1",
+      "path": "step3/build/units/publications/ch08-ku-a101c1a1.md",
+      "ku_id": "units/publications/ch08-ku-a101c1a1",
+      "type": "publication",
+      "doc_id": "ch08",
+      "title": "排版指南（第8章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "point-system",
+      "path": "step3/build/units/persons/point-system.md",
+      "ku_id": "units/persons/point-system",
+      "type": "person",
+      "doc_id": "ch08",
+      "title": "点制系统（point system）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "james-watt",
+      "field": "occupation",
+      "span": "S1 §· 起源于英国 ¶1",
+      "quote": "亚布拉罕·达比（Abraham Darby）首次在高炉中使用焦炭提炼铁矿石、煤炭生产以及詹姆斯·瓦特（James Watt）的蒸汽机发明是其间的关键事件。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "james-watt",
+      "field": "birth_death",
+      "span": "S1 §· 起源于英国 ¶3",
+      "quote": "作为一名铁匠和五金商，托马斯·纽克曼（Thomas Newcomen, 1663—1729年）发明了一种原始的抽水机，之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器，并在与企业家马修·博尔顿（Mathew Boulton, 1728—1809年）合作下成功将其推向市场。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "james-watt",
+      "field": "contribution_scope",
+      "span": "S1 §· 起源于英国 ¶30",
+      "quote": "在预见到未来对于蒸汽动力的需求不断上升的情况下，他和詹姆斯·瓦特在1775年成为合作伙伴，并于1782年将所有的精力和资源投入到蒸汽机的改良和销售中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "james-watt",
+      "field": "contribution_scope",
+      "span": "S1 §威廉·普莱费尔的统计图表 ¶2",
+      "quote": "普莱费尔从事过许多职业，他曾作为蒸汽机绘图员为詹姆斯·瓦特效力。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "james-watt",
+      "field": "contribution_scope",
+      "span": "S1 §·北美殖民地和美国 ¶18",
+      "quote": "他的第一艘船依靠法国制造的蒸汽机驱动，船舷一侧安装明轮，但是他迅速将其改良为两侧明轮，并使用詹姆斯·瓦特和马修·博尔顿制造的大型蒸汽机作为动力输出源（图8.23）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adam-smith",
+      "field": "occupation",
+      "span": "S1 §· 起源于英国 ¶6",
+      "quote": "1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经济体系的核心。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adam-smith",
+      "field": "contribution_scope",
+      "span": "S1 §· 起源于英国 ¶18",
+      "quote": "正如亚当·斯密在《国富论》中的阐述，乡村家具工匠的身份“不仅仅是木工，还是细木工、橱柜制作工，甚至是木雕工”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch08-ku-ad6ffa9d",
+      "field": "publication_year",
+      "span": "S1 §· 起源于英国 ¶6",
+      "quote": "1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经济体系的核心。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch08-ku-ad6ffa9d",
+      "field": "bibliographic_boundary",
+      "span": "S1 §· 起源于英国 ¶18",
+      "quote": "正如亚当·斯密在《国富论》中的阐述，乡村家具工匠的身份“不仅仅是木工，还是细木工、橱柜制作工，甚至是木雕工”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "newcastle",
+      "field": "functions",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "他首次了解蒸汽机是源于其父亲，史蒂芬孙的父亲曾操作一台纽克曼发动机来为纽卡斯尔（Newcastle）的一座煤矿抽水。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "newcastle",
+      "field": "products_services",
+      "span": "S1 §· 起源于英国 ¶11",
+      "quote": "铁路公司从史蒂芬孙那里订购了八台机车，全部由其在纽卡斯尔的公司制造。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "newcastle",
+      "field": "organizational_scope",
+      "span": "S1 §排版、印刷与广告 ¶6",
+      "quote": "来自纽卡斯尔的制版工和插画师托马斯·比威克（Thomas Bewick, 1753—1828年）做出了另一项重要贡献，即重新将木刻雕版术发扬光大。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stockton",
+      "field": "founded",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "1821年，爱德华多·皮斯（Edward Pease, 1767—1858年）在斯托克顿（Stockton）和达灵顿（Darlington）之间修建马车铁路的提议引起了他的关注；1823年，在皮斯的资金支持下，他们成立了专门的“史蒂芬孙与合伙人公司”（Stephenson and Company）制造蒸汽机车。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "stockton",
+      "field": "historical_role",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "1825年，斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "darlington",
+      "field": "founded",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "1821年，爱德华多·皮斯（Edward Pease, 1767—1858年）在斯托克顿（Stockton）和达灵顿（Darlington）之间修建马车铁路的提议引起了他的关注；1823年，在皮斯的资金支持下，他们成立了专门的“史蒂芬孙与合伙人公司”（Stephenson and Company）制造蒸汽机车。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "darlington",
+      "field": "historical_role",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "1825年，斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "robert",
+      "field": "functions",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "1829年，他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket），并以每小时36英里的速度赢得了这条线路的竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "robert",
+      "field": "organizational_scope",
+      "span": "S1 §· 起源于英国 ¶20",
+      "quote": "建筑师罗伯特·亚当（Robert Adam, 1728—1792年）和其兄弟詹姆斯（James, 1732—1794年）引入了一种更为清新且精致的新古典主义风格，随后被中产阶级市场逐步接受并得到广泛应用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "robert",
+      "field": "products_services",
+      "span": "S1 §· 起源于英国 ¶25",
+      "quote": "18世纪60年代以来，齐本德尔与乔治·赫波怀特（George Hepplewhite）以及其他家具制造商所做的相同， 他们都将采用罗伯特·亚当的新古典风格作为特色。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "robert",
+      "field": "organizational_scope",
+      "span": "S1 §· 起源于英国 ¶36",
+      "quote": "这批为新产品制作模型的受雇艺术家中有罗伯特和詹姆斯·亚当，威治伍德采纳了他们优雅的新古典主义审美倾向，并应用于装饰性瓮、碗和其他器物上；另外，还有新古典风格领军画师和镌刻家约翰·弗拉克斯曼（John Flaxman, 1755—1826年）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "robert",
+      "field": "organizational_scope",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶22",
+      "quote": "一般观点认为，罗伯特·索恩（Robert Throne，出生年不详—1820年）在1803年发",
+      "scope": "source_claim"
+    },
+    {
+      "card": "rocket",
+      "field": "functions",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "1829年，他和儿子罗伯特（Robert）一起推出了新式机车“火箭号”（Rocket），并以每小时36英里的速度赢得了这条线路的竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "rocket",
+      "field": "organizational_scope",
+      "span": "S1 §法国 ¶8",
+      "quote": "乔治·史蒂芬孙将其用到了自己的“火箭号”火车头上，并赢得了1829年“利物浦－曼彻斯特”铁路线的竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "great-britain",
+      "field": "occupation",
+      "span": "S1 §· 起源于英国 ¶14",
+      "quote": "1833年，他作为英国大西部铁路线（the Great Britain Western Railway）项目首席工程师引入了宽轨铁道，与史蒂芬孙的窄轨铁道直接展开竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "great-britain",
+      "field": "contribution_scope",
+      "span": "S1 §· 起源于英国 ¶16",
+      "quote": "1843年，他设计的另一艘船只“大不列颠号”（the Great Britain）在大型船舶建造方面开创了两项重要变革：一是用钢铁取代木材建造船只，二是首次在大型船舶上安装螺旋桨进行驱动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neo-classicism",
+      "field": "defining_claims",
+      "span": "S1 §· 起源于英国 ¶20",
+      "quote": "其中最为流行的一种是新古典主义风格（Neo-Classicism）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "neo-classicism",
+      "field": "diffusion",
+      "span": "S1 §· 起源于英国 ¶20",
+      "quote": "为伯灵顿伯爵（Earl of Burlington）服务的建筑师威廉·肯特（William Kent, 1685—1748 年）引进了一种早期新古典主义风格的家具，但他将自己欣赏的巴洛克装饰 风格品位融入其中，这种混搭的风格没能获得广泛传播和应用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "neo-classicism",
+      "field": "period",
+      "span": "S1 §· 起源于英国 ¶20",
+      "quote": "建筑师罗伯特·亚当（Robert Adam, 1728—1792年）和其兄弟詹姆斯（James, 1732—1794年）引入了一种更为清新且精致的新古典主义风格，随后被中产阶级市场逐步接受并得到广泛应用。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "neo-classicism",
+      "field": "defining_claims",
+      "span": "S1 §· 起源于英国 ¶21",
+      "quote": "到18世纪60年代，返回英国以后，他融合了自己对罗马考古、法国饰品和意大利文艺复兴装饰的综合，创建了新古典主义风格。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "neo-classicism",
+      "field": "defining_claims",
+      "span": "S1 §· 起源于英国 ¶22",
+      "quote": "他的空间布局开阔，通风良好，并在其中安置好古典雕塑的复制品和自己设计的新古典主义风格家具，而后者广泛借鉴了古典形式（彩图19）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "chinoiserie",
+      "field": "defining_claims",
+      "span": "S1 §· 起源于英国 ¶24",
+      "quote": "除了参考欧洲的历史素材，家具设计师还采 用了别致的中国设计元素，也就是为人们所熟知的“中国风”（Chinoiserie）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "chinoiserie",
+      "field": "defining_claims",
+      "span": "S1 §· 起源于英国 ¶24",
+      "quote": "与哥特式风格家具类似，在中国风格启发下设计的家具和中国的关系并不大。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "chinoiserie",
+      "field": "defining_claims",
+      "span": "S1 §· 起源于英国 ¶24",
+      "quote": "这种“中国风”只是些中国生活或者建筑元素及龙图像简单而老套地呈现在颇为沉重的英式家具上（图8.04）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "josiah-wedgwood",
+      "field": "birth_death",
+      "span": "S1 §· 起源于英国 ¶26",
+      "quote": "其中两家领军供应商是马修·博尔顿在伯明翰（Birmingham, 1728—1809年）生产各式镀金或镀银产品的公司，以及约书亚·威治伍德（Josiah Wedgwood）在斯塔福德郡（Staffordshire）的陶瓷生产公司。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "josiah-wedgwood",
+      "field": "contribution_scope",
+      "span": "S1 §· 起源于英国 ¶31",
+      "quote": "18 世纪中的另一位英国重要企业家是约书亚·威治伍德（1730—1795 年）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "josiah-wedgwood",
+      "field": "occupation",
+      "span": "S1 §法国 ¶1",
+      "quote": "两家工厂都不得不与自中国进口的产品竞争，而且他们仿制的约书亚·威治伍德新古典主义风格装饰器还要面对“原版”的激烈竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "staffordshire",
+      "field": "products_services",
+      "span": "S1 §· 起源于英国 ¶26",
+      "quote": "其中两家领军供应商是马修·博尔顿在伯明翰（Birmingham, 1728—1809年）生产各式镀金或镀银产品的公司，以及约书亚·威治伍德（Josiah Wedgwood）在斯塔福德郡（Staffordshire）的陶瓷生产公司。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "staffordshire",
+      "field": "functions",
+      "span": "S1 §· 起源于英国 ¶31",
+      "quote": "当时英国中部地区的斯塔福德郡是陶器产业重镇。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "staffordshire",
+      "field": "organizational_scope",
+      "span": "S1 §· 起源于英国 ¶31",
+      "quote": "斯塔福德早期的陶器主要供给本地消费，在威治伍德发明现代生产技术和营销系统并彻底改变了陶器生产后，斯塔福德郡的陶制品才得以拓宽自己的销路。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "staffordshire",
+      "field": "founded",
+      "span": "S1 §· 起源于英国 ¶35",
+      "quote": "威治伍德在斯塔福德郡建立伊特鲁里亚工厂（Etruria），生产装饰器具并最终扩展到了全部产品。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "old-style",
+      "field": "occupation",
+      "span": "S1 §排版、印刷与广告 ¶2",
+      "quote": "卡斯隆的字体应归类于“古体字”（Old Style），即字母字体与书写员早期的书法字体以及早期正体字母类似。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "old-style",
+      "field": "contribution_scope",
+      "span": "S1 §排版、印刷与广告 ¶2",
+      "quote": "另一方面，巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "old-style",
+      "field": "contribution_scope",
+      "span": "S1 §排版、印刷与广告 ¶3",
+      "quote": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”将英国图书印刷业从早期手工印书的影响中解放出来，这是先驱威廉·卡克斯顿所没有完成的功绩。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "old-style",
+      "field": "contribution_scope",
+      "span": "S1 §传单、海报与木制活字 ¶7",
+      "quote": "最初的字体风格模仿的是英国展示型字体：古体字或者埃及体、哥特体或无衬线字体、粗黑体以及托斯卡纳体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "virgil-2",
+      "field": "products_services",
+      "span": "S1 §排版、印刷与广告 ¶4",
+      "quote": "这在他第一本出版物的扉页就有体现，即1757年出版的罗马田园诗诗人维吉尔（Virgil）的《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "virgil-2",
+      "field": "functions",
+      "span": "S1 §排版与书籍设计 ¶8",
+      "quote": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中，他的排版优雅，行距较宽，正文周围的留白充分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bucolica",
+      "field": "publication_year",
+      "span": "S1 §排版、印刷与广告 ¶4",
+      "quote": "这在他第一本出版物的扉页就有体现，即1757年出版的罗马田园诗诗人维吉尔（Virgil）的《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "bucolica",
+      "field": "bibliographic_boundary",
+      "span": "S1 §排版与书籍设计 ¶8",
+      "quote": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中，他的排版优雅，行距较宽，正文周围的留白充分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "georgica",
+      "field": "publication_year",
+      "span": "S1 §排版、印刷与广告 ¶4",
+      "quote": "这在他第一本出版物的扉页就有体现，即1757年出版的罗马田园诗诗人维吉尔（Virgil）的《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "georgica",
+      "field": "bibliographic_boundary",
+      "span": "S1 §排版与书籍设计 ¶8",
+      "quote": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中，他的排版优雅，行距较宽，正文周围的留白充分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "et-aeneis",
+      "field": "publication_year",
+      "span": "S1 §排版、印刷与广告 ¶4",
+      "quote": "这在他第一本出版物的扉页就有体现，即1757年出版的罗马田园诗诗人维吉尔（Virgil）的《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "et-aeneis",
+      "field": "bibliographic_boundary",
+      "span": "S1 §排版与书籍设计 ¶8",
+      "quote": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中，他的排版优雅，行距较宽，正文周围的留白充分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch08-ku-406c55fc",
+      "field": "publication_year",
+      "span": "S1 §排版、印刷与广告 ¶5",
+      "quote": "总体而言，巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch08-ku-406c55fc",
+      "field": "contents",
+      "span": "S1 §排版、印刷与出版 ¶1",
+      "quote": "1517年至1519年间，第一本斯拉夫文字的《圣经》在布拉格（Prague）交付印刷；1564年，第一本斯拉夫文书籍《使徒行传》（Acts and Epistles of the Apostles）在莫斯科交付印刷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "london-times",
+      "field": "publication_year",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶13",
+      "quote": "英国第一份日报是1702年创刊的《每日新闻》（Daily Courant），而更广为人知且发行时间更久的《泰晤士报》（London Times）则直到1785年才创刊。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "london-times",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印刷技术 ¶3",
+      "quote": "《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持，并受益于印刷速度的极大提升而扩大了报纸的发行量。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "london-times",
+      "field": "contents",
+      "span": "S1 §印刷技术 ¶4",
+      "quote": "1827年，《泰晤士报》向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth，生卒年不详）订购了一款四缸蒸汽印刷机，双侧可以每小时各四千份的速度印刷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "london-times",
+      "field": "contents",
+      "span": "S1 §印刷技术 ¶5",
+      "quote": "在《泰晤士报》资助下高速印刷领域发明实际上还是应用于文本印刷，而非图片印刷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "warren",
+      "field": "products_services",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶17",
+      "quote": "生产鞋油的沃伦（Warren）公司发起的广告攻势是这些局限的一个例外。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "warren",
+      "field": "functions",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶17",
+      "quote": "广告史学家弗兰克·普利斯布瑞（Frank Presbrey）将沃伦公司的鞋油广告称为第一个“观点呈现型”（idea illustration）广告，亦可认为是现今所说的“概念型广告”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "warren",
+      "field": "organizational_scope",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶17",
+      "quote": "沃伦邀请以画讽刺漫画和为查",
+      "scope": "source_claim"
+    },
+    {
+      "card": "napoleon-bonaparte",
+      "field": "birth_death",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶25",
+      "quote": "埃及字体与粗黑体字差异巨大，据考可能是拿破仑·波拿巴（Napoleon Bonaparte）1798—1799年入侵埃及期间得名，它有可能反映了其对埃及文化的狂热追逐。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "napoleon-bonaparte",
+      "field": "occupation",
+      "span": "S1 §法国 ¶8",
+      "quote": "1804年，拿破仑·波拿巴加冕为拿破仑一世，帝国统治时期从1804年延续至1815年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tuscan-2",
+      "field": "defining_claims",
+      "span": "S1 §ALL THE SPLENDID SCENERY, ¶6",
+      "quote": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体（Tuscan）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "tuscan-2",
+      "field": "diffusion",
+      "span": "S1 §ALL THE SPLENDID SCENERY, ¶6",
+      "quote": "早在1815年托斯卡纳体就出现在费金斯的产品目录中，到了1825年其他主要铸造厂也推出各自的仿制版本。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tuscan-2",
+      "field": "defining_claims",
+      "span": "S1 §传单、海报与木制活字 ¶7",
+      "quote": "最初的字体风格模仿的是英国展示型字体：古体字或者埃及体、哥特体或无衬线字体、粗黑体以及托斯卡纳体。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "john-d-barrow",
+      "field": "birth_death",
+      "span": "S1 §· 起源于英国 ¶20",
+      "quote": "为伯灵顿伯爵（Earl of Burlington）服务的建筑师威廉·肯特（William Kent, 1685—1748 年）引进了一种早期新古典主义风格的家具，但他将自己欣赏的巴洛克装饰 风格品位融入其中，这种混搭的风格没能获得广泛传播和应用。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "john-d-barrow",
+      "field": "occupation",
+      "span": "S1 §威廉·普莱费尔的统计图表 ¶3",
+      "quote": "根据史学家约翰·D.巴洛（John D. Barrow）的记载，在早期的图解版本中，普莱费尔保留了创建柱形统计图的原始数据，但在1801年的第三版中，他已经非常自信地省略了这项内容。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stanhope",
+      "field": "period_developed",
+      "span": "S1 §印刷技术 ¶2",
+      "quote": "虽然多年来有数位发明家对木质印刷机做出过小幅改进，但直到1799年查尔斯·斯坦霍普勋爵（Lord Charles Stanhope, 1753—1816年）才对印刷机设计做出重大改良，即用铸铁零件来制造印刷机。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stanhope",
+      "field": "historical_context",
+      "span": "S1 §印刷技术 ¶2",
+      "quote": "斯坦霍普（Stanhope）印刷机可以印刷双倍大小的纸 张，并且使工人只需要拉动控制杆就可以操作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "stanhope",
+      "field": "historical_context",
+      "span": "S1 §印刷技术 ¶2",
+      "quote": "在19世纪60年代之前，斯坦霍普印刷机以及竞争产品哥伦比亚（Columbian）印刷机和阿尔比恩（Albion）印刷机等一直都是英国印刷行业的标准设备，而后来出现的经济实惠且体积更小的滚筒印刷机改变了这一切。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xv-and-louis-xvi",
+      "field": "occupation",
+      "span": "S1 §法国 ¶1",
+      "quote": "在路易十五和路易十六（Louis XV and Louis XVI）统治时期，距凡尔赛不远的塞佛尔（Sèvres）陶瓷工厂是法国产业的支柱之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xv-and-louis-xvi",
+      "field": "contribution_scope",
+      "span": "S1 §法国 ¶3",
+      "quote": "除了塞佛尔工厂制作的人物雕塑，路易十五和路易十六时期的洛可可风格还体现在卓越的家具制造工艺中。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xv-and-louis-xvi",
+      "field": "contribution_scope",
+      "span": "S1 §法国 ¶3",
+      "quote": "虽然新兴的中产阶层在路易十六统治时期也占有一定市场份额，而这一时期法国定制家具的忠实主顾主要是皇室成员和贵族。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "louis-xv-and-louis-xvi",
+      "field": "birth_death",
+      "span": "S1 §法国 ¶5",
+      "quote": "亚当·维斯维勒（Adam Weisweiler, 1744—1820年）是法国路易十六时期的知名细木工匠，他是众多从德国移居法国为王室服务的工匠之一。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "louis-xv-and-louis-xvi",
+      "field": "contribution_scope",
+      "span": "S1 §法国 ¶6",
+      "quote": "无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "menuisiers",
+      "field": "functions",
+      "span": "S1 §· 起源于英国 ¶13",
+      "quote": "在学校里，他希望培育家具贸易方面的年轻人才，如他所说的“有创意的机械师，例如雕工、细木工、家居装饰工和橱柜制作工等”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "menuisiers",
+      "field": "organizational_scope",
+      "span": "S1 §· 起源于英国 ¶18",
+      "quote": "正如亚当·斯密在《国富论》中的阐述，乡村家具工匠的身份“不仅仅是木工，还是细木工、橱柜制作工，甚至是木雕工”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "menuisiers",
+      "field": "organizational_scope",
+      "span": "S1 §法国 ¶5",
+      "quote": "制作椅子及镜框、桌脚等需要雕工物件的细木工（Menuisiers）属于另一类行会。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "menuisiers",
+      "field": "organizational_scope",
+      "span": "S1 §法国 ¶5",
+      "quote": "亚当·维斯维勒（Adam Weisweiler, 1744—1820年）是法国路易十六时期的知名细木工匠，他是众多从德国移居法国为王室服务的工匠之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch08-ku-a101c1a1",
+      "field": "publication_year",
+      "span": "S1 §排版与书籍设计 ¶5",
+      "quote": "其巅峰代表作是1764年出版的《排版指南》（Manuel Typographique，图8.16），原本是一套四本，然而作者只完成了前两本，分别是冲切",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch08-ku-a101c1a1",
+      "field": "contents",
+      "span": "S1 §排版#2 ¶2",
+      "quote": "博多尼的遗孀和员工在其去世后于1818年将其遗作以两卷本形式出版，命名为《排版指南》（图8.18），和之前法国富尼尔·勒·热纳的出版物同名以表敬意。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "point-system",
+      "field": "occupation",
+      "span": "S1 §排版与书籍设计 ¶6",
+      "quote": "他还改良了富尼尔·勒·热纳的版式测量系统和点制系统（point system），这样就可以用点来测量确认字体，而非用传统上的“大、小”（petit-romain，小罗马体；gros-romain，大罗马体）来区分字号。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "point-system",
+      "field": "contribution_scope",
+      "span": "S1 §排版与书籍设计 ¶6",
+      "quote": "点制系统最终被世界各地的铸字工人所采用并进一步完善。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biedermeier",
+      "field": "historical_role",
+      "span": "S1 §家具 ¶1",
+      "quote": "值得一提的是，在面向中产阶级的家具中有一种比德迈厄风格，其发展一定程度上受到了法国大革命后帝国风格的影响，这与1804年至1815年间拿破仑一世的皇权统治不无关系。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "biedermeier",
+      "field": "products_services",
+      "span": "S1 §家具 ¶1",
+      "quote": "“比德迈厄”（Biedermeier）这个名称的含义是“朴实、谦逊的迈厄”（Meier，一个通用的德语名字），这种风格多见于1815年至1848年间生产的本土家具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biedermeier",
+      "field": "functions",
+      "span": "S1 §家具 ¶1",
+      "quote": "比德迈厄风格与寻求效仿贵族奢侈品位的洛可可风格不同，它体现了日耳曼民族节制克己的品格。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biedermeier",
+      "field": "organizational_scope",
+      "span": "S1 §家具 ¶2",
+      "quote": "这片区域的家具制造中心是奥地利的首都维也纳，而比德迈厄家具在德国北部和南部也有制造厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "biedermeier",
+      "field": "organizational_scope",
+      "span": "S1 §家具 ¶2",
+      "quote": "维也纳产量最高的比德迈厄家具制造商是丹豪瑟家具厂，约瑟夫·丹豪瑟（Joseph Danhauser, 1780—1829年）是厂主。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "walbaum",
+      "field": "period",
+      "span": "S1 §排版 ¶1",
+      "quote": "略早的瓦尔鲍姆（Walbaum）字体设计跟比德迈厄风格一样都借鉴了古典主义，该字体可能是19世纪德国的主流字体。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "walbaum",
+      "field": "diffusion",
+      "span": "S1 §排版 ¶1",
+      "quote": "它是铸字工贾斯特斯·埃里希·瓦尔鲍姆（Justus Erich Walbaum, 1768—1837年）设计的，该字体有两种版本：一是1803年左右受迪多和博多尼字体影响而创造的罗马体；二是1828年前投产的德文尖角体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "walbaum",
+      "field": "defining_claims",
+      "span": "S1 §排版 ¶1",
+      "quote": "瓦尔鲍姆罗马体是一种庄重的字体，其粗细笔画间差异分明且曲线转笔平缓。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "georgi",
+      "field": "products_services",
+      "span": "S1 §排版、印刷与广告 ¶4",
+      "quote": "这在他第一本出版物的扉页就有体现，即1757年出版的罗马田园诗诗人维吉尔（Virgil）的《牧歌》（Bucolica）、《农事诗集》（Georgica）和《埃涅阿斯纪》（et Aeneis）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "georgi",
+      "field": "functions",
+      "span": "S1 §·俄罗斯 ¶3",
+      "quote": "他和助手们反对原来老套的非洲黑人和中国人为代表的传统雕塑系列，而是希望创造基于俄罗斯民族的新产品系列，他们从一位著名的德裔大学教授约翰·戈特利布·格奥尔基（Johann Gottlieb Georgi, 1729—1802年）的研究中寻找例子，而该教授对俄罗斯民族的人种学研究是他们的灵感来源。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "georgi",
+      "field": "organizational_scope",
+      "span": "S1 §·俄罗斯 ¶4",
+      "quote": "这些图像受到了高尔基（Georgi）文学作品的启发。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vedomosti",
+      "field": "publication_year",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶13",
+      "quote": "英国第一份日报是1702年创刊的《每日新闻》（Daily Courant），而更广为人知且发行时间更久的《泰晤士报》（London Times）则直到1785年才创刊。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "vedomosti",
+      "field": "bibliographic_boundary",
+      "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶16",
+      "quote": "在涉及图片的使用时，编辑们的态度极为保守，大部分人拒绝使用图片来推销产品或表述新闻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vedomosti",
+      "field": "contents",
+      "span": "S1 §排版、印刷与出版 ¶2",
+      "quote": "由于不满足于单纯的语言改革，彼得大帝在1703年创建并编辑了第一份不配插图的俄文报纸《新闻》（Vedomosti）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manchester",
+      "field": "functions",
+      "span": "S1 §· 起源于英国 ¶10",
+      "quote": "史蒂芬孙的目光随后又放在了其他铁路线上，如利物浦－曼彻斯特的规划 线路。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manchester",
+      "field": "organizational_scope",
+      "span": "S1 §法国 ¶8",
+      "quote": "乔治·史蒂芬孙将其用到了自己的“火箭号”火车头上，并赢得了1829年“利物浦－曼彻斯特”铁路线的竞争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manchester",
+      "field": "products_services",
+      "span": "S1 §·北美殖民地和美国 ¶16",
+      "quote": "快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂和位于新罕布什尔州（New Hampshire）曼彻斯特（Manchester）的阿莫斯克亚格（Amoskeag）机车制造厂等其他公司提供了现成的市场。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "james-watt",
+        "field": "occupation",
+        "span": "S1 §· 起源于英国 ¶1",
+        "claim": "亚布拉罕·达比首次在高炉中使用焦炭提炼铁矿石、煤炭生产以及詹姆斯·瓦特的蒸汽机发明是其间的关键事件",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "james-watt",
+        "field": "birth_death",
+        "span": "S1 §· 起源于英国 ¶3",
+        "claim": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "james-watt",
+        "field": "contribution_scope",
+        "span": "S1 §· 起源于英国 ¶30",
+        "claim": "他和詹姆斯·瓦特在1775年成为合作伙伴",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "james-watt",
+        "field": "contribution_scope",
+        "span": "S1 §威廉·普莱费尔的统计图表 ¶2",
+        "claim": "他曾作为蒸汽机绘图员为詹姆斯·瓦特效力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "james-watt",
+        "field": "contribution_scope",
+        "span": "S1 §·北美殖民地和美国 ¶18",
+        "claim": "并使用詹姆斯·瓦特和马修·博尔顿制造的大型蒸汽机作为动力输出源（图8.23）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "adam-smith",
+        "field": "occupation",
+        "span": "S1 §· 起源于英国 ¶6",
+        "claim": "亚当·斯密在其开创性的政治经济学著作《国富论》中称赞自由市场是资本主义这一新经济体系的核心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "adam-smith",
+        "field": "contribution_scope",
+        "span": "S1 §· 起源于英国 ¶18",
+        "claim": "正如亚当·斯密在《国富论》中的阐述",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch08-ku-ad6ffa9d",
+        "field": "publication_year",
+        "span": "S1 §· 起源于英国 ¶6",
+        "claim": "亚当·斯密在其开创性的政治经济学著作《国富论》中称赞自由市场是资本主义这一新经济体系的核心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch08-ku-ad6ffa9d",
+        "field": "bibliographic_boundary",
+        "span": "S1 §· 起源于英国 ¶18",
+        "claim": "正如亚当·斯密在《国富论》中的阐述",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "newcastle",
+        "field": "functions",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "史蒂芬孙的父亲曾操作一台纽克曼发动机来为纽卡斯尔的一座煤矿抽水",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "newcastle",
+        "field": "products_services",
+        "span": "S1 §· 起源于英国 ¶11",
+        "claim": "全部由其在纽卡斯尔的公司制造",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "newcastle",
+        "field": "organizational_scope",
+        "span": "S1 §排版、印刷与广告 ¶6",
+        "claim": "来自纽卡斯尔的制版工和插画师托马斯·比威克做出了另一项重要贡献",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stockton",
+        "field": "founded",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "爱德华多·皮斯在斯托克顿和达灵顿之间修建马车铁路的提议引起了他的关注",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stockton",
+        "field": "historical_role",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "darlington",
+        "field": "founded",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "爱德华多·皮斯在斯托克顿和达灵顿之间修建马车铁路的提议引起了他的关注",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "darlington",
+        "field": "historical_role",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "robert",
+        "field": "functions",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "他和儿子罗伯特一起推出了新式机车“火箭号”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "robert",
+        "field": "organizational_scope",
+        "span": "S1 §· 起源于英国 ¶20",
+        "claim": "建筑师罗伯特·亚当和其兄弟詹姆斯引入了一种更为清新且精致的新古典主义风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "robert",
+        "field": "products_services",
+        "span": "S1 §· 起源于英国 ¶25",
+        "claim": "他们都将采用罗伯特·亚当的新古典风格作为特色",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "robert",
+        "field": "organizational_scope",
+        "span": "S1 §· 起源于英国 ¶36",
+        "claim": "这批为新产品制作模型的受雇艺术家中有罗伯特和詹姆斯·亚当",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "robert",
+        "field": "organizational_scope",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶22",
+        "claim": "罗伯特·索恩（Robert Throne",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "rocket",
+        "field": "functions",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "他和儿子罗伯特一起推出了新式机车“火箭号”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "rocket",
+        "field": "organizational_scope",
+        "span": "S1 §法国 ¶8",
+        "claim": "乔治·史蒂芬孙将其用到了自己的“火箭号”火车头上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-britain",
+        "field": "occupation",
+        "span": "S1 §· 起源于英国 ¶14",
+        "claim": "他作为英国大西部铁路线项目首席工程师引入了宽轨铁道",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "great-britain",
+        "field": "contribution_scope",
+        "span": "S1 §· 起源于英国 ¶16",
+        "claim": "他设计的另一艘船只“大不列颠号”在大型船舶建造方面开创了两项重要变革：一是用钢铁取代木材建造船只",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "defining_claims",
+        "span": "S1 §· 起源于英国 ¶20",
+        "claim": "其中最为流行的一种是新古典主义风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "diffusion",
+        "span": "S1 §· 起源于英国 ¶20",
+        "claim": "为伯灵顿伯爵服务的建筑师威廉·肯特引进了一种早期新古典主义风格的家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "period",
+        "span": "S1 §· 起源于英国 ¶20",
+        "claim": "建筑师罗伯特·亚当和其兄弟詹姆斯引入了一种更为清新且精致的新古典主义风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "defining_claims",
+        "span": "S1 §· 起源于英国 ¶21",
+        "claim": "创建了新古典主义风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "defining_claims",
+        "span": "S1 §· 起源于英国 ¶22",
+        "claim": "并在其中安置好古典雕塑的复制品和自己设计的新古典主义风格家具",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chinoiserie",
+        "field": "defining_claims",
+        "span": "S1 §· 起源于英国 ¶24",
+        "claim": "也就是为人们所熟知的“中国风”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chinoiserie",
+        "field": "defining_claims",
+        "span": "S1 §· 起源于英国 ¶24",
+        "claim": "在中国风格启发下设计的家具和中国的关系并不大",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chinoiserie",
+        "field": "defining_claims",
+        "span": "S1 §· 起源于英国 ¶24",
+        "claim": "这种“中国风”只是些中国生活或者建筑元素及龙图像简单而老套地呈现在颇为沉重的英式家具上（图8.04）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "josiah-wedgwood",
+        "field": "birth_death",
+        "span": "S1 §· 起源于英国 ¶26",
+        "claim": "以及约书亚·威治伍德在斯塔福德郡的陶瓷生产公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "josiah-wedgwood",
+        "field": "contribution_scope",
+        "span": "S1 §· 起源于英国 ¶31",
+        "claim": "18 世纪中的另一位英国重要企业家是约书亚·威治伍德（1730—1795 年）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "josiah-wedgwood",
+        "field": "occupation",
+        "span": "S1 §法国 ¶1",
+        "claim": "而且他们仿制的约书亚·威治伍德新古典主义风格装饰器还要面对“原版”的激烈竞争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "staffordshire",
+        "field": "products_services",
+        "span": "S1 §· 起源于英国 ¶26",
+        "claim": "以及约书亚·威治伍德在斯塔福德郡的陶瓷生产公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "staffordshire",
+        "field": "functions",
+        "span": "S1 §· 起源于英国 ¶31",
+        "claim": "当时英国中部地区的斯塔福德郡是陶器产业重镇",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "staffordshire",
+        "field": "organizational_scope",
+        "span": "S1 §· 起源于英国 ¶31",
+        "claim": "斯塔福德郡的陶制品才得以拓宽自己的销路",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "staffordshire",
+        "field": "founded",
+        "span": "S1 §· 起源于英国 ¶35",
+        "claim": "威治伍德在斯塔福德郡建立伊特鲁里亚工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "old-style",
+        "field": "occupation",
+        "span": "S1 §排版、印刷与广告 ¶2",
+        "claim": "卡斯隆的字体应归类于“古体字”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "old-style",
+        "field": "contribution_scope",
+        "span": "S1 §排版、印刷与广告 ¶2",
+        "claim": "巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "old-style",
+        "field": "contribution_scope",
+        "span": "S1 §排版、印刷与广告 ¶3",
+        "claim": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”将英国图书印刷业从早期手工印书的影响中解放出来",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "old-style",
+        "field": "contribution_scope",
+        "span": "S1 §传单、海报与木制活字 ¶7",
+        "claim": "最初的字体风格模仿的是英国展示型字体：古体字或者埃及体、哥特体或无衬线字体、粗黑体以及托斯卡纳体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "virgil-2",
+        "field": "products_services",
+        "span": "S1 §排版、印刷与广告 ¶4",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "virgil-2",
+        "field": "functions",
+        "span": "S1 §排版与书籍设计 ¶8",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bucolica",
+        "field": "publication_year",
+        "span": "S1 §排版、印刷与广告 ¶4",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bucolica",
+        "field": "bibliographic_boundary",
+        "span": "S1 §排版与书籍设计 ¶8",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georgica",
+        "field": "publication_year",
+        "span": "S1 §排版、印刷与广告 ¶4",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georgica",
+        "field": "bibliographic_boundary",
+        "span": "S1 §排版与书籍设计 ¶8",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "et-aeneis",
+        "field": "publication_year",
+        "span": "S1 §排版、印刷与广告 ¶4",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "et-aeneis",
+        "field": "bibliographic_boundary",
+        "span": "S1 §排版与书籍设计 ¶8",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch08-ku-406c55fc",
+        "field": "publication_year",
+        "span": "S1 §排版、印刷与广告 ¶5",
+        "claim": "巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch08-ku-406c55fc",
+        "field": "contents",
+        "span": "S1 §排版、印刷与出版 ¶1",
+        "claim": "第一本斯拉夫文字的《圣经》在布拉格交付印刷",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "london-times",
+        "field": "publication_year",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶13",
+        "claim": "而更广为人知且发行时间更久的《泰晤士报》则直到1785年才创刊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "london-times",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印刷技术 ¶3",
+        "claim": "《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "london-times",
+        "field": "contents",
+        "span": "S1 §印刷技术 ¶4",
+        "claim": "《泰晤士报》向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "london-times",
+        "field": "contents",
+        "span": "S1 §印刷技术 ¶5",
+        "claim": "在《泰晤士报》资助下高速印刷领域发明实际上还是应用于文本印刷",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "warren",
+        "field": "products_services",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶17",
+        "claim": "生产鞋油的沃伦公司发起的广告攻势是这些局限的一个例外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "warren",
+        "field": "functions",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶17",
+        "claim": "广告史学家弗兰克·普利斯布瑞将沃伦公司的鞋油广告称为第一个“观点呈现型”广告",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "warren",
+        "field": "organizational_scope",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶17",
+        "claim": "沃伦邀请以画讽刺漫画和为查",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "napoleon-bonaparte",
+        "field": "birth_death",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶25",
+        "claim": "据考可能是拿破仑·波拿巴1798—1799年入侵埃及期间得名",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "napoleon-bonaparte",
+        "field": "occupation",
+        "span": "S1 §法国 ¶8",
+        "claim": "拿破仑·波拿巴加冕为拿破仑一世",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tuscan-2",
+        "field": "defining_claims",
+        "span": "S1 §ALL THE SPLENDID SCENERY, ¶6",
+        "claim": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tuscan-2",
+        "field": "diffusion",
+        "span": "S1 §ALL THE SPLENDID SCENERY, ¶6",
+        "claim": "早在1815年托斯卡纳体就出现在费金斯的产品目录中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tuscan-2",
+        "field": "defining_claims",
+        "span": "S1 §传单、海报与木制活字 ¶7",
+        "claim": "最初的字体风格模仿的是英国展示型字体：古体字或者埃及体、哥特体或无衬线字体、粗黑体以及托斯卡纳体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-d-barrow",
+        "field": "birth_death",
+        "span": "S1 §· 起源于英国 ¶20",
+        "claim": "但他将自己欣赏的巴洛克装饰 风格品位融入其中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "john-d-barrow",
+        "field": "occupation",
+        "span": "S1 §威廉·普莱费尔的统计图表 ¶3",
+        "claim": "根据史学家约翰·D.巴洛的记载",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stanhope",
+        "field": "period_developed",
+        "span": "S1 §印刷技术 ¶2",
+        "claim": "但直到1799年查尔斯·斯坦霍普勋爵才对印刷机设计做出重大改良",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stanhope",
+        "field": "historical_context",
+        "span": "S1 §印刷技术 ¶2",
+        "claim": "斯坦霍普印刷机可以印刷双倍大小的纸 张",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "stanhope",
+        "field": "historical_context",
+        "span": "S1 §印刷技术 ¶2",
+        "claim": "斯坦霍普印刷机以及竞争产品哥伦比亚印刷机和阿尔比恩印刷机等一直都是英国印刷行业的标准设备",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "occupation",
+        "span": "S1 §法国 ¶1",
+        "claim": "在路易十五和路易十六统治时期",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "contribution_scope",
+        "span": "S1 §法国 ¶3",
+        "claim": "路易十五和路易十六时期的洛可可风格还体现在卓越的家具制造工艺中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "contribution_scope",
+        "span": "S1 §法国 ¶3",
+        "claim": "虽然新兴的中产阶层在路易十六统治时期也占有一定市场份额",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "birth_death",
+        "span": "S1 §法国 ¶5",
+        "claim": "亚当·维斯维勒是法国路易十六时期的知名细木工匠",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "contribution_scope",
+        "span": "S1 §法国 ¶6",
+        "claim": "无论是路易十五还是其继任者路易十六",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "menuisiers",
+        "field": "functions",
+        "span": "S1 §· 起源于英国 ¶13",
+        "claim": "例如雕工、细木工、家居装饰工和橱柜制作工等”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "menuisiers",
+        "field": "organizational_scope",
+        "span": "S1 §· 起源于英国 ¶18",
+        "claim": "还是细木工、橱柜制作工",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "menuisiers",
+        "field": "organizational_scope",
+        "span": "S1 §法国 ¶5",
+        "claim": "制作椅子及镜框、桌脚等需要雕工物件的细木工属于另一类行会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "menuisiers",
+        "field": "organizational_scope",
+        "span": "S1 §法国 ¶5",
+        "claim": "亚当·维斯维勒是法国路易十六时期的知名细木工匠",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch08-ku-a101c1a1",
+        "field": "publication_year",
+        "span": "S1 §排版与书籍设计 ¶5",
+        "claim": "其巅峰代表作是1764年出版的《排版指南》（Manuel Typographique",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch08-ku-a101c1a1",
+        "field": "contents",
+        "span": "S1 §排版#2 ¶2",
+        "claim": "命名为《排版指南》（图8.18）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "point-system",
+        "field": "occupation",
+        "span": "S1 §排版与书籍设计 ¶6",
+        "claim": "他还改良了富尼尔·勒·热纳的版式测量系统和点制系统",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "point-system",
+        "field": "contribution_scope",
+        "span": "S1 §排版与书籍设计 ¶6",
+        "claim": "点制系统最终被世界各地的铸字工人所采用并进一步完善",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier",
+        "field": "historical_role",
+        "span": "S1 §家具 ¶1",
+        "claim": "在面向中产阶级的家具中有一种比德迈厄风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier",
+        "field": "products_services",
+        "span": "S1 §家具 ¶1",
+        "claim": "“比德迈厄”这个名称的含义是“朴实、谦逊的迈厄”（Meier",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier",
+        "field": "functions",
+        "span": "S1 §家具 ¶1",
+        "claim": "比德迈厄风格与寻求效仿贵族奢侈品位的洛可可风格不同",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier",
+        "field": "organizational_scope",
+        "span": "S1 §家具 ¶2",
+        "claim": "而比德迈厄家具在德国北部和南部也有制造厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "biedermeier",
+        "field": "organizational_scope",
+        "span": "S1 §家具 ¶2",
+        "claim": "维也纳产量最高的比德迈厄家具制造商是丹豪瑟家具厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "walbaum",
+        "field": "period",
+        "span": "S1 §排版 ¶1",
+        "claim": "略早的瓦尔鲍姆字体设计跟比德迈厄风格一样都借鉴了古典主义",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "walbaum",
+        "field": "diffusion",
+        "span": "S1 §排版 ¶1",
+        "claim": "它是铸字工贾斯特斯·埃里希·瓦尔鲍姆设计的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "walbaum",
+        "field": "defining_claims",
+        "span": "S1 §排版 ¶1",
+        "claim": "瓦尔鲍姆罗马体是一种庄重的字体",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georgi",
+        "field": "products_services",
+        "span": "S1 §排版、印刷与广告 ¶4",
+        "claim": "这在他第一本出版物的扉页就有体现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georgi",
+        "field": "functions",
+        "span": "S1 §·俄罗斯 ¶3",
+        "claim": "他和助手们反对原来老套的非洲黑人和中国人为代表的传统雕塑系列",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "georgi",
+        "field": "organizational_scope",
+        "span": "S1 §·俄罗斯 ¶4",
+        "claim": "这些图像受到了高尔基文学作品的启发",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vedomosti",
+        "field": "publication_year",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶13",
+        "claim": "英国第一份日报是1702年创刊的《每日新闻》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vedomosti",
+        "field": "bibliographic_boundary",
+        "span": "S1 §262. First Broadside Specimen issued by William Caslon, 1734 (reduced) ¶16",
+        "claim": "大部分人拒绝使用图片来推销产品或表述新闻",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "vedomosti",
+        "field": "contents",
+        "span": "S1 §排版、印刷与出版 ¶2",
+        "claim": "彼得大帝在1703年创建并编辑了第一份不配插图的俄文报纸《新闻》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manchester",
+        "field": "functions",
+        "span": "S1 §· 起源于英国 ¶10",
+        "claim": "如利物浦－曼彻斯特的规划 线路",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manchester",
+        "field": "organizational_scope",
+        "span": "S1 §法国 ¶8",
+        "claim": "并赢得了1829年“利物浦－曼彻斯特”铁路线的竞争",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manchester",
+        "field": "products_services",
+        "span": "S1 §·北美殖民地和美国 ¶16",
+        "claim": "快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂和位于新罕布什尔州曼彻斯特的阿莫斯克亚格机车制造厂等其他公司提供了现成的市场",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "james-watt",
+        "field": "occupation",
+        "claim": "亚布拉罕·达比首次在高炉中使用焦炭提炼铁矿石、煤炭生产以及詹姆斯·瓦特的蒸汽机发明是其间的关键事件",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "james-watt",
+        "field": "birth_death",
+        "claim": "之后经詹姆斯·瓦特（1736—1819年）改良成为一种性能更好的机器",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "james-watt",
+        "field": "contribution_scope",
+        "claim": "他和詹姆斯·瓦特在1775年成为合作伙伴",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶30 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "james-watt",
+        "field": "contribution_scope",
+        "claim": "他曾作为蒸汽机绘图员为詹姆斯·瓦特效力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §威廉·普莱费尔的统计图表 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "james-watt",
+        "field": "contribution_scope",
+        "claim": "并使用詹姆斯·瓦特和马修·博尔顿制造的大型蒸汽机作为动力输出源（图8.23）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §北美殖民地和美国 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "adam-smith",
+        "field": "occupation",
+        "claim": "亚当·斯密在其开创性的政治经济学著作《国富论》中称赞自由市场是资本主义这一新经济体系的核心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "adam-smith",
+        "field": "contribution_scope",
+        "claim": "正如亚当·斯密在《国富论》中的阐述",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch08-ku-ad6ffa9d",
+        "field": "publication_year",
+        "claim": "亚当·斯密在其开创性的政治经济学著作《国富论》中称赞自由市场是资本主义这一新经济体系的核心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch08-ku-ad6ffa9d",
+        "field": "bibliographic_boundary",
+        "claim": "正如亚当·斯密在《国富论》中的阐述",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "newcastle",
+        "field": "functions",
+        "claim": "史蒂芬孙的父亲曾操作一台纽克曼发动机来为纽卡斯尔的一座煤矿抽水",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "newcastle",
+        "field": "products_services",
+        "claim": "全部由其在纽卡斯尔的公司制造",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "newcastle",
+        "field": "organizational_scope",
+        "claim": "来自纽卡斯尔的制版工和插画师托马斯·比威克做出了另一项重要贡献",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stockton",
+        "field": "founded",
+        "claim": "爱德华多·皮斯在斯托克顿和达灵顿之间修建马车铁路的提议引起了他的关注",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stockton",
+        "field": "historical_role",
+        "claim": "斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "darlington",
+        "field": "founded",
+        "claim": "爱德华多·皮斯在斯托克顿和达灵顿之间修建马车铁路的提议引起了他的关注",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "darlington",
+        "field": "historical_role",
+        "claim": "斯托克顿－达灵顿铁路成为世界上第一条货运和客运铁路",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "robert",
+        "field": "functions",
+        "claim": "他和儿子罗伯特一起推出了新式机车“火箭号”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "robert",
+        "field": "organizational_scope",
+        "claim": "建筑师罗伯特·亚当和其兄弟詹姆斯引入了一种更为清新且精致的新古典主义风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "robert",
+        "field": "products_services",
+        "claim": "他们都将采用罗伯特·亚当的新古典风格作为特色",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "robert",
+        "field": "organizational_scope",
+        "claim": "这批为新产品制作模型的受雇艺术家中有罗伯特和詹姆斯·亚当",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶36 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "robert",
+        "field": "organizational_scope",
+        "claim": "罗伯特·索恩（Robert Throne",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "partial",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "rocket",
+        "field": "functions",
+        "claim": "他和儿子罗伯特一起推出了新式机车“火箭号”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "rocket",
+        "field": "organizational_scope",
+        "claim": "乔治·史蒂芬孙将其用到了自己的“火箭号”火车头上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-britain",
+        "field": "occupation",
+        "claim": "他作为英国大西部铁路线项目首席工程师引入了宽轨铁道",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "great-britain",
+        "field": "contribution_scope",
+        "claim": "他设计的另一艘船只“大不列颠号”在大型船舶建造方面开创了两项重要变革：一是用钢铁取代木材建造船只",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "defining_claims",
+        "claim": "其中最为流行的一种是新古典主义风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "diffusion",
+        "claim": "为伯灵顿伯爵服务的建筑师威廉·肯特引进了一种早期新古典主义风格的家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "period",
+        "claim": "建筑师罗伯特·亚当和其兄弟詹姆斯引入了一种更为清新且精致的新古典主义风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "defining_claims",
+        "claim": "创建了新古典主义风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶21 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "neo-classicism",
+        "field": "defining_claims",
+        "claim": "并在其中安置好古典雕塑的复制品和自己设计的新古典主义风格家具",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chinoiserie",
+        "field": "defining_claims",
+        "claim": "也就是为人们所熟知的“中国风”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶24 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chinoiserie",
+        "field": "defining_claims",
+        "claim": "在中国风格启发下设计的家具和中国的关系并不大",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶24 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chinoiserie",
+        "field": "defining_claims",
+        "claim": "这种“中国风”只是些中国生活或者建筑元素及龙图像简单而老套地呈现在颇为沉重的英式家具上（图8.04）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶24 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "josiah-wedgwood",
+        "field": "birth_death",
+        "claim": "以及约书亚·威治伍德在斯塔福德郡的陶瓷生产公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "josiah-wedgwood",
+        "field": "contribution_scope",
+        "claim": "18 世纪中的另一位英国重要企业家是约书亚·威治伍德（1730—1795 年）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶31 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "josiah-wedgwood",
+        "field": "occupation",
+        "claim": "而且他们仿制的约书亚·威治伍德新古典主义风格装饰器还要面对“原版”的激烈竞争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "staffordshire",
+        "field": "products_services",
+        "claim": "以及约书亚·威治伍德在斯塔福德郡的陶瓷生产公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "staffordshire",
+        "field": "functions",
+        "claim": "当时英国中部地区的斯塔福德郡是陶器产业重镇",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶31 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "staffordshire",
+        "field": "organizational_scope",
+        "claim": "斯塔福德郡的陶制品才得以拓宽自己的销路",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶31 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "staffordshire",
+        "field": "founded",
+        "claim": "威治伍德在斯塔福德郡建立伊特鲁里亚工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶35 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "old-style",
+        "field": "occupation",
+        "claim": "卡斯隆的字体应归类于“古体字”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "old-style",
+        "field": "contribution_scope",
+        "claim": "巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "partial",
+            "reason": "S1 §排版、印刷与广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "old-style",
+        "field": "contribution_scope",
+        "claim": "卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”将英国图书印刷业从早期手工印书的影响中解放出来",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "old-style",
+        "field": "contribution_scope",
+        "claim": "最初的字体风格模仿的是英国展示型字体：古体字或者埃及体、哥特体或无衬线字体、粗黑体以及托斯卡纳体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §传单、海报与木制活字 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "virgil-2",
+        "field": "products_services",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "virgil-2",
+        "field": "functions",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版与书籍设计 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bucolica",
+        "field": "publication_year",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bucolica",
+        "field": "bibliographic_boundary",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版与书籍设计 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georgica",
+        "field": "publication_year",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georgica",
+        "field": "bibliographic_boundary",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版与书籍设计 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "et-aeneis",
+        "field": "publication_year",
+        "claim": "即1757年出版的罗马田园诗诗人维吉尔的《牧歌》、《农事诗集》和《埃涅阿斯纪》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "et-aeneis",
+        "field": "bibliographic_boundary",
+        "claim": "在罗马诗人维吉尔的史诗《牧歌》《农事诗集》和《埃涅阿斯纪》的印制中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版与书籍设计 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch08-ku-406c55fc",
+        "field": "publication_year",
+        "claim": "巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "partial",
+            "reason": "S1 §排版、印刷与广告 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch08-ku-406c55fc",
+        "field": "contents",
+        "claim": "第一本斯拉夫文字的《圣经》在布拉格交付印刷",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与出版 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "london-times",
+        "field": "publication_year",
+        "claim": "而更广为人知且发行时间更久的《泰晤士报》则直到1785年才创刊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "london-times",
+        "field": "bibliographic_boundary",
+        "claim": "《泰晤士报》为康尼格印刷机改良版本的完善提供经济支持",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §印刷技术 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "london-times",
+        "field": "contents",
+        "claim": "《泰晤士报》向柯珀和其合伙人安布罗斯·奥普加斯（Ambrose Appelgarth",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §印刷技术 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "london-times",
+        "field": "contents",
+        "claim": "在《泰晤士报》资助下高速印刷领域发明实际上还是应用于文本印刷",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §印刷技术 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "warren",
+        "field": "products_services",
+        "claim": "生产鞋油的沃伦公司发起的广告攻势是这些局限的一个例外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "warren",
+        "field": "functions",
+        "claim": "广告史学家弗兰克·普利斯布瑞将沃伦公司的鞋油广告称为第一个“观点呈现型”广告",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "partial",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "warren",
+        "field": "organizational_scope",
+        "claim": "沃伦邀请以画讽刺漫画和为查",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "napoleon-bonaparte",
+        "field": "birth_death",
+        "claim": "据考可能是拿破仑·波拿巴1798—1799年入侵埃及期间得名",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "partial",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "napoleon-bonaparte",
+        "field": "occupation",
+        "claim": "拿破仑·波拿巴加冕为拿破仑一世",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tuscan-2",
+        "field": "defining_claims",
+        "claim": "其中最华丽的当属衬线于中央处断裂的托斯卡纳体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §ALLTHESPLENDIDSCENERY, ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tuscan-2",
+        "field": "diffusion",
+        "claim": "早在1815年托斯卡纳体就出现在费金斯的产品目录中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §ALLTHESPLENDIDSCENERY, ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tuscan-2",
+        "field": "defining_claims",
+        "claim": "最初的字体风格模仿的是英国展示型字体：古体字或者埃及体、哥特体或无衬线字体、粗黑体以及托斯卡纳体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §传单、海报与木制活字 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-d-barrow",
+        "field": "birth_death",
+        "claim": "但他将自己欣赏的巴洛克装饰 风格品位融入其中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "john-d-barrow",
+        "field": "occupation",
+        "claim": "根据史学家约翰·D.巴洛的记载",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §威廉·普莱费尔的统计图表 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stanhope",
+        "field": "period_developed",
+        "claim": "但直到1799年查尔斯·斯坦霍普勋爵才对印刷机设计做出重大改良",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §印刷技术 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stanhope",
+        "field": "historical_context",
+        "claim": "斯坦霍普印刷机可以印刷双倍大小的纸 张",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §印刷技术 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "stanhope",
+        "field": "historical_context",
+        "claim": "斯坦霍普印刷机以及竞争产品哥伦比亚印刷机和阿尔比恩印刷机等一直都是英国印刷行业的标准设备",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §印刷技术 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "occupation",
+        "claim": "在路易十五和路易十六统治时期",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "contribution_scope",
+        "claim": "路易十五和路易十六时期的洛可可风格还体现在卓越的家具制造工艺中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "contribution_scope",
+        "claim": "虽然新兴的中产阶层在路易十六统治时期也占有一定市场份额",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "birth_death",
+        "claim": "亚当·维斯维勒是法国路易十六时期的知名细木工匠",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "louis-xv-and-louis-xvi",
+        "field": "contribution_scope",
+        "claim": "无论是路易十五还是其继任者路易十六",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "menuisiers",
+        "field": "functions",
+        "claim": "例如雕工、细木工、家居装饰工和橱柜制作工等”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "menuisiers",
+        "field": "organizational_scope",
+        "claim": "还是细木工、橱柜制作工",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "menuisiers",
+        "field": "organizational_scope",
+        "claim": "制作椅子及镜框、桌脚等需要雕工物件的细木工属于另一类行会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "menuisiers",
+        "field": "organizational_scope",
+        "claim": "亚当·维斯维勒是法国路易十六时期的知名细木工匠",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch08-ku-a101c1a1",
+        "field": "publication_year",
+        "claim": "其巅峰代表作是1764年出版的《排版指南》（Manuel Typographique",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版与书籍设计 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch08-ku-a101c1a1",
+        "field": "contents",
+        "claim": "命名为《排版指南》（图8.18）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "point-system",
+        "field": "occupation",
+        "claim": "他还改良了富尼尔·勒·热纳的版式测量系统和点制系统",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版与书籍设计 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "point-system",
+        "field": "contribution_scope",
+        "claim": "点制系统最终被世界各地的铸字工人所采用并进一步完善",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版与书籍设计 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biedermeier",
+        "field": "historical_role",
+        "claim": "在面向中产阶级的家具中有一种比德迈厄风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §家具 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biedermeier",
+        "field": "products_services",
+        "claim": "“比德迈厄”这个名称的含义是“朴实、谦逊的迈厄”（Meier",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §家具 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biedermeier",
+        "field": "functions",
+        "claim": "比德迈厄风格与寻求效仿贵族奢侈品位的洛可可风格不同",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §家具 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biedermeier",
+        "field": "organizational_scope",
+        "claim": "而比德迈厄家具在德国北部和南部也有制造厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §家具 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "biedermeier",
+        "field": "organizational_scope",
+        "claim": "维也纳产量最高的比德迈厄家具制造商是丹豪瑟家具厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §家具 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "walbaum",
+        "field": "period",
+        "claim": "略早的瓦尔鲍姆字体设计跟比德迈厄风格一样都借鉴了古典主义",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "partial",
+            "reason": "S1 §排版 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "walbaum",
+        "field": "diffusion",
+        "claim": "它是铸字工贾斯特斯·埃里希·瓦尔鲍姆设计的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "walbaum",
+        "field": "defining_claims",
+        "claim": "瓦尔鲍姆罗马体是一种庄重的字体",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georgi",
+        "field": "products_services",
+        "claim": "这在他第一本出版物的扉页就有体现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georgi",
+        "field": "functions",
+        "claim": "他和助手们反对原来老套的非洲黑人和中国人为代表的传统雕塑系列",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §俄罗斯 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "georgi",
+        "field": "organizational_scope",
+        "claim": "这些图像受到了高尔基文学作品的启发",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §俄罗斯 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vedomosti",
+        "field": "publication_year",
+        "claim": "英国第一份日报是1702年创刊的《每日新闻》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vedomosti",
+        "field": "bibliographic_boundary",
+        "claim": "大部分人拒绝使用图片来推销产品或表述新闻",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §262.FirstBroadsideSpecimenissuedbyWilliamCaslon,1734(reduced) ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "vedomosti",
+        "field": "contents",
+        "claim": "彼得大帝在1703年创建并编辑了第一份不配插图的俄文报纸《新闻》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §排版、印刷与出版 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manchester",
+        "field": "functions",
+        "claim": "如利物浦－曼彻斯特的规划 线路",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §起源于英国 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manchester",
+        "field": "organizational_scope",
+        "claim": "并赢得了1829年“利物浦－曼彻斯特”铁路线的竞争",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §法国 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manchester",
+        "field": "products_services",
+        "claim": "快速发展的轨道交通为鲍德温机车制造公司、波士顿机车制造厂和位于新罕布什尔州曼彻斯特的阿莫斯克亚格机车制造厂等其他公司提供了现成的市场",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch08",
+            "verdict": "supported",
+            "reason": "S1 §北美殖民地和美国 ¶16 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

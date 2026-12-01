@@ -18,3 +18,10 @@ Thumbs.db
 shot-*.png
 cdp-*.png
 v-*.png
+
+# 建卡试运行留下的未入选卡（留档但不入库）
+step3/build/_stale-cards/
+
+# 本地校验日志
+*-check.log
+repair.log

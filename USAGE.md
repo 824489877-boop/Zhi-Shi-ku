@@ -72,6 +72,44 @@ python rebuild.py && python check_pipeline.py
 新章若带新子类、新关系谓词，还要回头补 `step4/inputs/pairs.json` 与
 `catalog/predicates-domain.json`，否则新边建不出来（表现为「卡在、边不在」）。
 
+### 批量入库第 4–36 章
+
+这批章节用可复现的逐章流水线，不用手工一张张写：
+
+```bash
+# 1. 源材料按章号放进 step3/source/chapter-04.md … chapter-36.md
+#    第 5 章与第 4 章逐字相同，已去重
+
+# 2. 逐章抽取候选、字段、逐字引文与判读快照
+python step3/build_chapter_cards.py --all
+
+# 3. 人工校订误抽词与必建对象（可选，改完重跑上一步）
+#    step3/chapter-overrides.json 的 skip / rename / force
+
+# 4. 每章留可审的卡：至少 2 条证据、每章上限 50 张
+python step3/curate_chapters.py
+
+# 5. 同名小节给 occurrence 序号，按引文回查重定位证据跨度
+python step3/repair_spans.py
+
+# 6. 并入登记表与判读输入，补结构规则，最后重建
+python step3/merge_chapter_cards.py
+python step3/update_structure.py
+python rebuild.py && python check_pipeline.py
+```
+
+`step3/build/chapter-cards/chNN.json` 是每章的中间账：候选、字段值、引文、
+判读快照都能单章回查。未入选的卡移到 `step3/build/_stale-cards/`，不删除。
+
+几个已踩过的坑，重跑时注意：
+
+- **合并是幂等的**：`merge_chapter_cards.py` 会先删净本轮入选卡的旧证据/判读再写入。
+  若曾手动改乱输入，先从干净基线恢复（只留 ch01–ch03）再合并，避免新旧叠加。
+- **纯数字名称**：《291》《391》这类期刊名会被 YAML 读成整数，生成器已自动加引号；
+  手工建卡时若 `name_en` 是纯数字，也要写成 `name_en: "291"`。
+- **span 定位**：同名小节（如多次出现的「·意大利」）必须先跑 `repair_spans.py`，
+  它会按逐字引文回查，写成 `§节名#序号 ¶段序`，否则证据层会报「只有 N 段」。
+
 ---
 
 ## 场景 D：改完判读 / 证据之后

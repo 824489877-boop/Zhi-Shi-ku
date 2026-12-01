@@ -1,0 +1,4961 @@
+{
+  "chapter": 35,
+  "title": "第35章 亚洲：中国和暹罗",
+  "source": "step3/source/chapter-35.md",
+  "sha256": "907336179bd89737c21fe719ee7500898bdd60862bef445598df261534f9e15e",
+  "cards": [
+    {
+      "slug": "dongfang",
+      "path": "step3/build/units/institutions/dongfang.md",
+      "ku_id": "units/institutions/dongfang",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "东方（Dongfang）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "commercial-press",
+      "path": "step3/build/units/persons/commercial-press.md",
+      "ku_id": "units/persons/commercial-press",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "商务印书馆（Commercial Press）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "huang-chiuju",
+      "path": "step3/build/units/persons/huang-chiuju.md",
+      "ku_id": "units/persons/huang-chiuju",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "黄楚九（Huang Chiuju）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch35-ku-3e524dd6",
+      "path": "step3/build/units/publications/ch35-ku-3e524dd6.md",
+      "ku_id": "units/publications/ch35-ku-3e524dd6",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "真相画报（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch35-ku-8d420deb",
+      "path": "step3/build/units/publications/ch35-ku-8d420deb.md",
+      "ku_id": "units/publications/ch35-ku-8d420deb",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "良友画报（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch35-ku-c69e5b0b",
+      "path": "step3/build/units/publications/ch35-ku-c69e5b0b.md",
+      "ku_id": "units/publications/ch35-ku-c69e5b0b",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "苏联（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "new-culture",
+      "path": "step3/build/units/persons/new-culture.md",
+      "ku_id": "units/persons/new-culture",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "新文化（New Culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch35-ku-bda973bb",
+      "path": "step3/build/units/publications/ch35-ku-bda973bb.md",
+      "ku_id": "units/publications/ch35-ku-bda973bb",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "短篇小说杂志（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "manga",
+      "path": "step3/build/units/institutions/manga.md",
+      "ku_id": "units/institutions/manga",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "漫画（manga）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch35-ku-49391df2",
+      "path": "step3/build/units/publications/ch35-ku-49391df2.md",
+      "ku_id": "units/publications/ch35-ku-49391df2",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "上海漫画（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "king-vajiravudh",
+      "path": "step3/build/units/persons/king-vajiravudh.md",
+      "ku_id": "units/persons/king-vajiravudh",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "拉玛六世国王（King Vajiravudh）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch35-ku-bcac0c92",
+      "path": "step3/build/units/institutions/ch35-ku-bcac0c92.md",
+      "ku_id": "units/institutions/ch35-ku-bcac0c92",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "国货运动（第35章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "bat",
+      "path": "step3/build/units/institutions/bat.md",
+      "ku_id": "units/institutions/bat",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "英美烟草公司（BAT）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "nanyang-brothers-tobacco-company",
+      "path": "step3/build/units/institutions/nanyang-brothers-tobacco-company.md",
+      "ku_id": "units/institutions/nanyang-brothers-tobacco-company",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "南洋兄弟烟草公司（Nanyang Brothers Tobacco Company）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch35-ku-4a7bc76d",
+      "path": "step3/build/units/publications/ch35-ku-4a7bc76d.md",
+      "ku_id": "units/publications/ch35-ku-4a7bc76d",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "新青年（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "gongyi-meishu",
+      "path": "step3/build/units/publications/gongyi-meishu.md",
+      "ku_id": "units/publications/gongyi-meishu",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "工艺美术（gongyi meishu）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch35-ku-6d91485c",
+      "path": "step3/build/units/publications/ch35-ku-6d91485c.md",
+      "ku_id": "units/publications/ch35-ku-6d91485c",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "美术生活（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "wing-on",
+      "path": "step3/build/units/persons/wing-on.md",
+      "ku_id": "units/persons/wing-on",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "永安（Wing On）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sun-sun",
+      "path": "step3/build/units/persons/sun-sun.md",
+      "ku_id": "units/persons/sun-sun",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "新新（Sun Sun）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "chinese-national-goods",
+      "path": "step3/build/units/persons/chinese-national-goods.md",
+      "ku_id": "units/persons/chinese-national-goods",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "中华国货（Chinese National Goods）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "zonghua-books",
+      "path": "step3/build/units/persons/zonghua-books.md",
+      "ku_id": "units/persons/zonghua-books",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "中华书局（Zonghua Books）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "dongfang-zazhi",
+      "path": "step3/build/units/publications/dongfang-zazhi.md",
+      "ku_id": "units/publications/dongfang-zazhi",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "东方杂志（Dongfang zazhi）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "new-life-movement",
+      "path": "step3/build/units/persons/new-life-movement.md",
+      "ku_id": "units/persons/new-life-movement",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "新生活运动（New Life Movement）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "modern-woodcut",
+      "path": "step3/build/units/publications/modern-woodcut.md",
+      "ku_id": "units/publications/modern-woodcut",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "现代版画（Modern Woodcut）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "sincere",
+      "path": "step3/build/units/institutions/sincere.md",
+      "ku_id": "units/institutions/sincere",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "先施（Sincere）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sherman-cochran",
+      "path": "step3/build/units/persons/sherman-cochran.md",
+      "ku_id": "units/persons/sherman-cochran",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "舍曼·科克伦（Sherman Cochran）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "karl-gerth",
+      "path": "step3/build/units/persons/karl-gerth.md",
+      "ku_id": "units/persons/karl-gerth",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "卡尔·格特（Karl Gerth）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ellen-laing",
+      "path": "step3/build/units/persons/ellen-laing.md",
+      "ku_id": "units/persons/ellen-laing",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "梁庄爱伦（Ellen Laing）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "rub-and-paint",
+      "path": "step3/build/units/institutions/rub-and-paint.md",
+      "ku_id": "units/institutions/rub-and-paint",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "擦笔水彩画（rub-and-paint）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "jintan",
+      "path": "step3/build/units/institutions/jintan.md",
+      "ku_id": "units/institutions/jintan",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "金丹（Jintan）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "humane-elixir",
+      "path": "step3/build/units/persons/humane-elixir.md",
+      "ku_id": "units/persons/humane-elixir",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "仁丹（Humane Elixir）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sapajou",
+      "path": "step3/build/units/institutions/sapajou.md",
+      "ku_id": "units/institutions/sapajou",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "卷尾猴（Sapajou）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "world-books",
+      "path": "step3/build/units/persons/world-books.md",
+      "ku_id": "units/persons/world-books",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "世界书局（World Books）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch35-ku-5c515b6e",
+      "path": "step3/build/units/publications/ch35-ku-5c515b6e.md",
+      "ku_id": "units/publications/ch35-ku-5c515b6e",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "上海画报（第35章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch35-ku-8d5a182e",
+      "path": "step3/build/units/publications/ch35-ku-8d5a182e.md",
+      "ku_id": "units/publications/ch35-ku-8d5a182e",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "华中月报（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "alexander-rodchenko-6",
+      "path": "step3/build/units/persons/alexander-rodchenko-6.md",
+      "ku_id": "units/persons/alexander-rodchenko-6",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "亚历山大·罗德琴科（Alexander Rodchenko）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ark",
+      "path": "step3/build/units/publications/ark.md",
+      "ku_id": "units/publications/ark",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "方舟（Ark）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch35-ku-a4a46752",
+      "path": "step3/build/units/publications/ch35-ku-a4a46752.md",
+      "ku_id": "units/publications/ch35-ku-a4a46752",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "创造月刊（第35章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aubrey-beardsley-7",
+      "path": "step3/build/units/persons/aubrey-beardsley-7.md",
+      "ku_id": "units/persons/aubrey-beardsley-7",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "奥伯利·比亚兹莱（Aubrey Beardsley）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tokyo-academy-of-arts",
+      "path": "step3/build/units/persons/tokyo-academy-of-arts.md",
+      "ku_id": "units/persons/tokyo-academy-of-arts",
+      "type": "person",
+      "doc_id": "ch35",
+      "title": "东京艺术大学（Tokyo Academy of Arts）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "student",
+      "path": "step3/build/units/publications/student.md",
+      "ku_id": "units/publications/student",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "学生杂志（Student）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "alexander-rodchenko-7",
+      "path": "step3/build/units/terms/alexander-rodchenko-7.md",
+      "ku_id": "units/terms/alexander-rodchenko-7",
+      "type": "term",
+      "doc_id": "ch35",
+      "title": "面设计尤重模仿亚历山大·罗德琴科（Alexander Rodchenko）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch35-ku-302a61cb",
+      "path": "step3/build/units/publications/ch35-ku-302a61cb.md",
+      "ku_id": "units/publications/ch35-ku-302a61cb",
+      "type": "publication",
+      "doc_id": "ch35",
+      "title": "中国漫画（第35章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch35-ku-3822f6ba",
+      "path": "step3/build/units/institutions/ch35-ku-3822f6ba.md",
+      "ku_id": "units/institutions/ch35-ku-3822f6ba",
+      "type": "institution",
+      "doc_id": "ch35",
+      "title": "五四运动（第35章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "dongfang",
+      "field": "functions",
+      "span": "S1 §艺术教育及 1925 年国际装饰艺术博览会 ¶6",
+      "quote": "上海其他培养商业艺术家的学校包括东方（Dongfang）和新华艺专（Shinhua Art Academies），它们都将装饰艺术风格引入到了课程中来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dongfang",
+      "field": "products_services",
+      "span": "S1 §摩登上海 ¶1",
+      "quote": "被称为“东方巴黎”的上海是中国最具现代化的城市，这座最大的通商口岸也是国家的贸易、经济、生产、印刷等活动中心，它同时也是西方商品进入中国最为重要的门户。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dongfang",
+      "field": "organizational_scope",
+      "span": "S1 §期刊杂志 ¶2",
+      "quote": "1904年，面对城市中产阶级的早期杂志之一——《东方杂志》（Dongfang zazhi），由商务印书馆推出，它的内容包括政治文章、文化评论、译文以及学术论文，最初它的出版者并未对外观设计加以注重。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dongfang",
+      "field": "founded",
+      "span": "S1 §期刊杂志 ¶3",
+      "quote": "编辑高奇峰（Gao Qifeng, 1889—1933）与其兄高剑父共同创办了《真相画报》，与《东方杂志》一样，该刊也以政治和文化类文章为主，不过，也许是为了声援被流放的孙中山总统，这里也曾针对袁世凯政府发表过尖锐的批判性文章。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "dongfang",
+      "field": "historical_role",
+      "span": "S1 §期刊杂志 ¶8",
+      "quote": "日渐稳固，西方奢侈生活在上海的影响在早前的10年间就已暴露出明显的问题了，在前文所述的此类传播媒体中，《良友画报》也引发了对这种生活方式优劣问题的讨论，他们用图片隐喻地批判了大都会生活刺激和扰乱了正常的生活方式，同时也质疑上海被称为“东方巴黎”是否真的是一件好事，这一点与早期欧洲使用蒙太奇 来传达现代性的兴旺图景有所不同。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "gongyi-meishu",
+      "field": "bibliographic_boundary",
+      "span": "S1 §摩登上海 ¶2",
+      "quote": "上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）或《工业艺术》（industrial arts）在文章中回应国外竞争者时表明了强有力的民族身份。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gongyi-meishu",
+      "field": "publication_year",
+      "span": "S1 §摩登上海 ¶2",
+      "quote": "1932年，他出版了一本名为《近代工艺美术》（Modern Applied Arts）的著作，在书中，他将柏林、巴黎和维也纳视作工艺美术新风格的 发源地，这种风格也在如广告一类的大众传媒中得到了充分的展示，月份牌中的时髦女性也常常被绘制于装饰艺术风格的场景内，一些电影女星的裙装上也点缀着装饰风格的几何图案。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "gongyi-meishu",
+      "field": "contents",
+      "span": "S1 §摩登上海 ¶3",
+      "quote": "中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的艺术院校也同样饱受争议。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-6d91485c",
+      "field": "bibliographic_boundary",
+      "span": "S1 §摩登上海 ¶2",
+      "quote": "另一本杂志《美术生活》（Meishu Shenghuo）研究了上海小型工厂内生产出来的装饰艺术风格产品，如热水瓶、茶杯和茶托，上海塑料制品公司（Shanghai Bakelite Products Company）生产的高脚杯和中兴赛璐珞厂（Zhongxing Celluloid factory）生产的装饰镜及化妆箱。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-6d91485c",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶9",
+      "quote": "蒋介石希望能够通过“新生活运动”（New Life Movement）推动民族统一，使民众的身心得到良好的训练，这项在1934年年初开展起来的活动无疑影响了众多流行杂志的编辑计划与政策，虽然这些杂志中既有发表裸体女性艺术照片的《美术生活》，也有以社会和政治主题为重心的《华中月报》（Central China Monthly）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-6d91485c",
+      "field": "core_arguments",
+      "span": "S1 §期刊杂志 ¶9",
+      "quote": "《美术生活》是由一家希望能够展示其先进技术的小型印刷公司出版的，杂志有力地推广了艺术之美，也提供了有关于技术、工业设计、体育文化和城市规划方面的现代观点，同时还倡导女性重回传统的社会角色。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "sincere",
+      "field": "functions",
+      "span": "S1 §摩登上海 ¶3",
+      "quote": "中国商人在四大百货公司中均有投资，这四家百货公司分别是先施（Sincere）、永安（Wing On）、新新（Sun Sun）及大新（Dah Sun），它们的建筑都运用了当时最先进的自动扶梯等技术，设计师们也都试图为每一幢建筑融入独特的元素。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sincere",
+      "field": "organizational_scope",
+      "span": "S1 §摩登上海 ¶3",
+      "quote": "被称为“尖塔商店”（The Store with the Needle Tower）的新新百货由匈牙利籍建筑师C.H.贡达（C.H.Gonda，生卒不详）设计，而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "wing-on",
+      "field": "occupation",
+      "span": "S1 §摩登上海 ¶3",
+      "quote": "中国商人在四大百货公司中均有投资，这四家百货公司分别是先施（Sincere）、永安（Wing On）、新新（Sun Sun）及大新（Dah Sun），它们的建筑都运用了当时最先进的自动扶梯等技术，设计师们也都试图为每一幢建筑融入独特的元素。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "wing-on",
+      "field": "birth_death",
+      "span": "S1 §摩登上海 ¶3",
+      "quote": "被称为“尖塔商店”（The Store with the Needle Tower）的新新百货由匈牙利籍建筑师C.H.贡达（C.H.Gonda，生卒不详）设计，而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "wing-on",
+      "field": "contribution_scope",
+      "span": "S1 §国货运动 ¶4",
+      "quote": "1930年，永安百货商场与约70家国内供应商签约，并为它们提供海外最新潮流样本以助其生产出高水准商品，同时还派出自己的技术人员为它们提供所需服务。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sun-sun",
+      "field": "occupation",
+      "span": "S1 §摩登上海 ¶3",
+      "quote": "中国商人在四大百货公司中均有投资，这四家百货公司分别是先施（Sincere）、永安（Wing On）、新新（Sun Sun）及大新（Dah Sun），它们的建筑都运用了当时最先进的自动扶梯等技术，设计师们也都试图为每一幢建筑融入独特的元素。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sun-sun",
+      "field": "birth_death",
+      "span": "S1 §摩登上海 ¶3",
+      "quote": "被称为“尖塔商店”（The Store with the Needle Tower）的新新百货由匈牙利籍建筑师C.H.贡达（C.H.Gonda，生卒不详）设计，而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "sun-sun",
+      "field": "contribution_scope",
+      "span": "S1 §摩登上海 ¶4",
+      "quote": "建筑中还设有舞厅、酒吧、酒店以及游乐场，由此，商场被设定为娱乐中心的模式，新新百货商场还设有一个由知名歌手参与表演的无线电台。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sherman-cochran",
+      "field": "occupation",
+      "span": "S1 §摩登上海 ¶6",
+      "quote": "这种融合了中国传统意象与现代营销的探索支持了舍曼·科克伦（Sherman Cochran）的观点，即引进西方的商品和生活方式不仅是做一个形式上的模仿，而是应当试图去发现一种全新的中国身份。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sherman-cochran",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶17",
+      "quote": "杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或称“仁丹”（Humane Elixir）所制的，在20世纪初，“金丹”是在中国宣传最为广泛的一种药品，舍曼·科克伦指出，“金丹”最初是在全国各地的广告牌上推广的，产品商标描绘的男性胸像留着八字胡、戴着海军帽，是十分典型的中国人形象，这种以简单的代表性图像设计商标的方式正符合了广告的第一准则，即创造一个简单易记的图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "karl-gerth",
+      "field": "occupation",
+      "span": "S1 §国货运动 ¶1",
+      "quote": "历史学家卡尔·格特（Karl Gerth）曾贴切地描述，那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例，这个运动起源于一战时期对美日商品的抵制，伴随着中华民国的成立，中华国货维持会也于1911年创办起来，在它传播的观点中认为，新共和国的生存依赖于中国对自身产业的保护。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "karl-gerth",
+      "field": "contribution_scope",
+      "span": "S1 §国货运动 ¶3",
+      "quote": "1928年，“国货标准”（National Products Standards）的确立解决了国货定义的问题，这些标准被广泛传播并通过一系列被卡尔·格特称为“国货之镜”（national commodity spectacles）的专题展强化。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bat",
+      "field": "functions",
+      "span": "S1 §广告 ¶1",
+      "quote": "来自海外的英美烟草公司是第一家采用月份牌进行大众广告的客户，虽然这只是他们所采用的众多广告方式之一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bat",
+      "field": "founded",
+      "span": "S1 §广告 ¶2",
+      "quote": "英美烟草公司（BAT）于1915年创建了艺术部，当西方人的设计在广告竞争中铩羽而归后，该公司便聘请了中国艺术家加入设计团队，艺术部的工作从为报纸设计黑白广告到包装设计，再到中文和外文的题词，乃至香烟的包装和锡罐设计。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "bat",
+      "field": "organizational_scope",
+      "span": "S1 §漫画和讽刺期刊 ¶3",
+      "quote": "从南阳兄弟公司离开后，张光宇任职于英美烟草公司艺术部，同时担任《上海漫画》的编辑，公司减员后，他还继续留这里工作了一段时间。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bat",
+      "field": "organizational_scope",
+      "span": "S1 §平面设计 ¶2",
+      "quote": "在商人们所需的信纸、账单和收据上，最有趣的图形特征就是它们所采用的暹罗字体，商业性的平面设计还包括药品和香烟包装，以及烟卡，绝大多数香烟广告都由英美烟草公司专门为本地市场设计，很有可能是由他们在上海的办公室完成的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ellen-laing",
+      "field": "occupation",
+      "span": "S1 §广告 ¶2",
+      "quote": "梁庄爱伦（Ellen Laing）指出，这些任务都非常专业，以至于在月份牌上都有专人绘制人物、 背景、边界和字体。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ellen-laing",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶23",
+      "quote": "梁庄爱伦（Ellen Laing）认为，上海的第一家广告公司当属1909年由王梓濂（Wang",
+      "scope": "source_claim"
+    },
+    {
+      "card": "nanyang-brothers-tobacco-company",
+      "field": "founded",
+      "span": "S1 §广告 ¶6",
+      "quote": "英美烟草最大的竞争对手是南洋兄弟烟草公司（Nanyang Brothers Tobacco Company），20世纪初，南洋兄弟成立于香港并于1913年迁至上海。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "nanyang-brothers-tobacco-company",
+      "field": "functions",
+      "span": "S1 §广告 ¶6",
+      "quote": "周柏生（Zhou Bosheng, 1887—1955）也曾为南洋兄弟烟草公司工作，他以在报纸及杂志上所绘的时装女性而闻名。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "nanyang-brothers-tobacco-company",
+      "field": "organizational_scope",
+      "span": "S1 §广告 ¶26",
+      "quote": "他曾短暂地研习过周慕桥的线描绘法，也曾为华成烟草公司（Huacheng Tobacco Company）和南洋兄弟烟草公司工作过，作为报纸广告设计师，他吸收了克劳带来的美国广告视 觉策略，即强调针对产品和使用者设计具有特色的图形，而非简单地复制。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "nanyang-brothers-tobacco-company",
+      "field": "historical_role",
+      "span": "S1 §漫画和讽刺期刊 ¶3",
+      "quote": "虽然学习的是绘画艺术，但叶浅予仍然是十分重要的漫画家和插画家，与此同时，张光宇也成为了一名成功的商业艺术家，他不仅为浪漫的 言情小说杂志绘制封面，还为南洋兄弟烟草公司绘制月份牌。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "rub-and-paint",
+      "field": "historical_role",
+      "span": "S1 §广告 ¶7",
+      "quote": "周柏生的画风受到郑曼陀（Zheng Mantuo, 1888—1961）的影响，自1914年左右起，郑曼陀开始对设计、产品以及月份牌的主题进行改革，他将传统的“擦笔水彩画”（rub-and-paint）技法引入到海报的设计中，这种画法使用黑色炭精粉做出明暗层次，然后覆盖上水彩颜色，这种画法中的微妙色调层次是竞争对手周慕桥的线绘法所无法表现的，因此，它也令许多曾受周慕桥影响的月份牌画家改变了画风。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "rub-and-paint",
+      "field": "functions",
+      "span": "S1 §广告 ¶8",
+      "quote": "除了擦笔水彩画法之外，郑曼陀还增添了月份牌的新形式，他所绘的半身人像早已在海外的广告海报中普及开来，这也是对周慕桥所坚持的传统中国绘画形式的一种决定性突破。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "commercial-press",
+      "field": "occupation",
+      "span": "S1 §广告 ¶12",
+      "quote": "1897年成立于上海的商务印书馆（Commercial Press）也是十分重要的月份牌及广告生产者，这家印书馆的出版活动极为丰富，无论是教材、技术手册，还是短篇小说杂志和特殊盈利型期刊均有涉及。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "commercial-press",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶13",
+      "quote": "1918年，商务印书馆成立了一家名为中国宣传公司的广告代理机构，向市场提供艺术及版权服务。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "commercial-press",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶13",
+      "quote": "商务印书馆还成立了自己的艺术部，为出版活动及广告代理提供服务，这个部门成为了上海商业艺术家最为重要的实训基地，他们中的许多人都曾在印书馆的艺术学校学习，直到1915年离开商务印书馆以前，徐咏青都在这所学校担任校长。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "commercial-press",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶14",
+      "quote": "十余岁时，他便开始在商务印书馆的艺术部工作，直到1922年离开后创办了自己的工作室。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "commercial-press",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶22",
+      "quote": "商务印书馆通过出版书籍促进了广告技术的发展，其中包括译自美国出版物的《如何做广告》（How to Advertise），以及由美国心理学家和广告理论家沃尔特·迪尔·斯科特（Walter Dill Scott）撰写的开创性著作《广告心理学》（Psychology of Advertising）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "huang-chiuju",
+      "field": "occupation",
+      "span": "S1 §广告 ¶17",
+      "quote": "杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或称“仁丹”（Humane Elixir）所制的，在20世纪初，“金丹”是在中国宣传最为广泛的一种药品，舍曼·科克伦指出，“金丹”最初是在全国各地的广告牌上推广的，产品商标描绘的男性胸像留着八字胡、戴着海军帽，是十分典型的中国人形象，这种以简单的代表性图像设计商标的方式正符合了广告的第一准则，即创造一个简单易记的图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "huang-chiuju",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶18",
+      "quote": "在日本颁布“二十一条”之后，中国掀起了一场声势浩大的抵制日货运动，黄楚九抓住这一时机大力发展自己的“金丹”，他将原有的“仁丹”",
+      "scope": "source_claim"
+    },
+    {
+      "card": "huang-chiuju",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶20",
+      "quote": "黄楚九在广告上花费了巨大的预算，并成立了一个广告部以实现他和员工们企划的公司宣传活动，他委托包括郑曼陀、杭释英在内的上海顶级月份牌画家，为公司的产品及药房创作月份牌。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "huang-chiuju",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶21",
+      "quote": "黄楚九也十分清楚设计对于成功营销的重要性，并为新店制定了一套指南，其中包括使用巨大的平板玻璃窗以展示他的产品，以及取消楼梯以方便老弱病残者毫无障碍地进出店铺。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "huang-chiuju",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶21",
+      "quote": "对于广告在商品销售中所具有的潜力，黄楚九有着极为清楚的认知，他自己也积极地参与了公司的宣传活动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jintan",
+      "field": "functions",
+      "span": "S1 §广告 ¶17",
+      "quote": "杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或称“仁丹”（Humane Elixir）所制的，在20世纪初，“金丹”是在中国宣传最为广泛的一种药品，舍曼·科克伦指出，“金丹”最初是在全国各地的广告牌上推广的，产品商标描绘的男性胸像留着八字胡、戴着海军帽，是十分典型的中国人形象，这种以简单的代表性图像设计商标的方式正符合了广告的第一准则，即创造一个简单易记的图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "jintan",
+      "field": "organizational_scope",
+      "span": "S1 §广告 ¶18",
+      "quote": "在日本颁布“二十一条”之后，中国掀起了一场声势浩大的抵制日货运动，黄楚九抓住这一时机大力发展自己的“金丹”，他将原有的“仁丹”",
+      "scope": "source_claim"
+    },
+    {
+      "card": "humane-elixir",
+      "field": "occupation",
+      "span": "S1 §广告 ¶17",
+      "quote": "杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或称“仁丹”（Humane Elixir）所制的，在20世纪初，“金丹”是在中国宣传最为广泛的一种药品，舍曼·科克伦指出，“金丹”最初是在全国各地的广告牌上推广的，产品商标描绘的男性胸像留着八字胡、戴着海军帽，是十分典型的中国人形象，这种以简单的代表性图像设计商标的方式正符合了广告的第一准则，即创造一个简单易记的图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "humane-elixir",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶18",
+      "quote": "在日本颁布“二十一条”之后，中国掀起了一场声势浩大的抵制日货运动，黄楚九抓住这一时机大力发展自己的“金丹”，他将原有的“仁丹”",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chinese-national-goods",
+      "field": "occupation",
+      "span": "S1 §国货运动 ¶1",
+      "quote": "历史学家卡尔·格特（Karl Gerth）曾贴切地描述，那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例，这个运动起源于一战时期对美日商品的抵制，伴随着中华民国的成立，中华国货维持会也于1911年创办起来，在它传播的观点中认为，新共和国的生存依赖于中国对自身产业的保护。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chinese-national-goods",
+      "field": "contribution_scope",
+      "span": "S1 §国货运动 ¶2",
+      "quote": "针对 “二十一条” 而掀起的抵制日货浪潮也推动了中华国货维持会与其他相关组织的工作，其中主要的问题在于国货究竟是什么，这是因为当时仍有一些使用海外原料及技术生产的商品被称为国货，同时还有一些国外生产商有时模仿中国的技术将产品伪装为国货。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chinese-national-goods",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶19",
+      "quote": "改名为“人丹”（Human Elixir），以此作为用以抵制日货的民族产品，他还将公司改名为“龙虎”（Dragon and Tiger Company），这一充满爱国主义情怀的名字取自中国古代的传说与民间美术，相应地，他的商标也改为了龙与虎的形象，其上还标注着“中华国货”（Chinese National Goods）几个大字。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sapajou",
+      "field": "functions",
+      "span": "S1 §广告 ¶25",
+      "quote": "为克劳工作的漫画家包括有笔名为“卷尾猴”（Sapajou）的俄罗斯人乔治·斯巴乔科夫（Georgi Sapojnikov，？",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sapajou",
+      "field": "organizational_scope",
+      "span": "S1 §广告 ¶25",
+      "quote": "—1949），这位布尔什维克革命的难民在上海以为《华北新闻日报》（North-China Daily News）绘制漫画而闻名，他也为上海的其他报纸绘制漫画，并承接不同公司的商业美术订单，“卷尾猴”也曾为包括克劳和他自己在内的其他作者的著作绘制插图。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "zonghua-books",
+      "field": "occupation",
+      "span": "S1 §出版业 ¶1",
+      "quote": "它最主要的竞争对手是另一些大型出版社——中华书局（Zonghua Books）、世界书局（World Books）以及大东书局（Great Eastern Book Company），此外还有许多小型的出版社以及出版量仅为一本杂志或期刊的书店。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "zonghua-books",
+      "field": "contribution_scope",
+      "span": "S1 §版式与字体 ¶1",
+      "quote": "民国时期，三家上海的大型出版商——商务印书馆、中华书局和世界书局掌控了出版贸易。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "zonghua-books",
+      "field": "contribution_scope",
+      "span": "S1 §版式与字体 ¶1",
+      "quote": "作为对早期宋体字的模仿成果，由个人创造的仿宋体（1916）成为中华书局购买使用的最为重要的字体（图35.10）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-books",
+      "field": "occupation",
+      "span": "S1 §出版业 ¶1",
+      "quote": "它最主要的竞争对手是另一些大型出版社——中华书局（Zonghua Books）、世界书局（World Books）以及大东书局（Great Eastern Book Company），此外还有许多小型的出版社以及出版量仅为一本杂志或期刊的书店。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "world-books",
+      "field": "contribution_scope",
+      "span": "S1 §版式与字体 ¶1",
+      "quote": "民国时期，三家上海的大型出版商——商务印书馆、中华书局和世界书局掌控了出版贸易。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dongfang-zazhi",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶2",
+      "quote": "1904年，面对城市中产阶级的早期杂志之一——《东方杂志》（Dongfang zazhi），由商务印书馆推出，它的内容包括政治文章、文化评论、译文以及学术论文，最初它的出版者并未对外观设计加以注重。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "dongfang-zazhi",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶3",
+      "quote": "编辑高奇峰（Gao Qifeng, 1889—1933）与其兄高剑父共同创办了《真相画报》，与《东方杂志》一样，该刊也以政治和文化类文章为主，不过，也许是为了声援被流放的孙中山总统，这里也曾针对袁世凯政府发表过尖锐的批判性文章。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "dongfang-zazhi",
+      "field": "bibliographic_boundary",
+      "span": "S1 §出版业和五四运动 ¶9",
+      "quote": "商务印书馆聘请他为《东方杂志》设计封面，他一直为此工作了6年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-3e524dd6",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶2",
+      "quote": "1912年，每十日出一册的《真相画报》（The True Record）在上海出版发行，它极为强调视觉元素的表达，事实上，在20世纪二三十年代间，它首开画报之先河（图35.09）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-3e524dd6",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶3",
+      "quote": "编辑高奇峰（Gao Qifeng, 1889—1933）与其兄高剑父共同创办了《真相画报》，与《东方杂志》一样，该刊也以政治和文化类文章为主，不过，也许是为了声援被流放的孙中山总统，这里也曾针对袁世凯政府发表过尖锐的批判性文章。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-3e524dd6",
+      "field": "bibliographic_boundary",
+      "span": "S1 §期刊杂志 ¶3",
+      "quote": "杂志的英文标题以变形的罗马字体印制，而封面上常用的“真相”二字则以手写体表现，例如，在第3期杂志的封面上描绘了一位身着礼服的男士，正在书写刊名“真相画报”四个汉字。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-3e524dd6",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶4",
+      "quote": "在民国时期，用漫画针砭时事也许是《真相画报》的首创，它为20世纪20年代后期如《上海画报》（Shanghai Sketch）这类讽刺杂志提供 了大量的漫画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-3e524dd6",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶4",
+      "quote": "作为第一个使用照片叙事的杂志，《真相画报》革命性地创造了更为丰富的表现手法，这也对之后的画报杂志产生了巨大的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-5c515b6e",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶4",
+      "quote": "在民国时期，用漫画针砭时事也许是《真相画报》的首创，它为20世纪20年代后期如《上海画报》（Shanghai Sketch）这类讽刺杂志提供 了大量的漫画。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-5c515b6e",
+      "field": "contents",
+      "span": "S1 §漫画和讽刺期刊 ¶5",
+      "quote": "在《上海画报》的影响下，至20世纪30年代中期已出现了将近20本其他的讽刺期刊，包括《时代漫画》（Modern Sketch）、《世界知识》（World Knowledge）、《漫画生活》（Manhua Shenghuo）和《中国漫画》（Zhongguo manhua），其中，《时代漫画》可能是最值得一提的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-8d420deb",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶5",
+      "quote": "不同于《真相画报》这种政治期刊，1925年，曾经任职于商务印书馆的伍联德创办的《良友画报》（Liangyou huabao）则是一本生活杂志，它运用大量的照片展现了上海的当代生活景象，每一期杂志封面都是一幅美女照片，其中多数为电影明星或学生，虽然这类自1927年开始出现的照片被李欧梵（Leo Ou-fan Lee）称为“梦幻”女郎，但无论是真实的还是幻想中的女性都懂得运用姿态、发型和时装来表现自己的现代性。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-8d420deb",
+      "field": "bibliographic_boundary",
+      "span": "S1 §期刊杂志 ¶6",
+      "quote": "虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系，杂志却并非针对她们而设，不过，它毫无疑问地对其他出版物起到了推动作用，如《妇女杂志》（The Ladies' Journal）、《紫罗兰》（Violet）和《妇人画报》（The Woman's Pictorial），虽然它们部分地使用了女性的照片来设计封面，但人们却将它们视作多样的展示媒介，从杭稗英工作室的月份牌人物像，到看似直接来自巴黎《时尚品味杂志》（Gazette du Bon Ton）中的装饰艺术风格绘画，都在这些杂志上有所表现。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-8d420deb",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶7",
+      "quote": "《良友画报》的编辑方式和排版都是向欧洲，尤其是德国的画报杂志学习的，虽然编辑们不如他们的欧洲同行那样善于排布摄影图片，但是，在20世纪30年代他们便已懂得使用现代视觉系统中最具代表性的蒙太奇技法来传达某一种具有共通性的含义，例如，他们会使用包含有坐着的女人、摩天大楼、赛马以及爵士酒吧的照片来展现充满活力的城市生活，这种组合排列被命名为“醉上海”（Intoxicated Shanghai）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-8d420deb",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶8",
+      "quote": "日渐稳固，西方奢侈生活在上海的影响在早前的10年间就已暴露出明显的问题了，在前文所述的此类传播媒体中，《良友画报》也引发了对这种生活方式优劣问题的讨论，他们用图片隐喻地批判了大都会生活刺激和扰乱了正常的生活方式，同时也质疑上海被称为“东方巴黎”是否真的是一件好事，这一点与早期欧洲使用蒙太奇 来传达现代性的兴旺图景有所不同。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-8d420deb",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶9",
+      "quote": "《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现，它们采取了一种更为公开的民族主义立场。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-life-movement",
+      "field": "occupation",
+      "span": "S1 §国货运动 ¶6",
+      "quote": "蒋介石的“新生活运动”也敦促人们“购买国货”，并将之上升到公民的义务层面。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-life-movement",
+      "field": "contribution_scope",
+      "span": "S1 §国货运动 ¶6",
+      "quote": "1934年，当新生活运动开始时，国货运动获得了地方和国家政府强有力的支持，其宗旨也变成要使国货的消费成为公民对于国家所要承担的最高职责。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-life-movement",
+      "field": "contribution_scope",
+      "span": "S1 §期刊杂志 ¶9",
+      "quote": "蒋介石希望能够通过“新生活运动”（New Life Movement）推动民族统一，使民众的身心得到良好的训练，这项在1934年年初开展起来的活动无疑影响了众多流行杂志的编辑计划与政策，虽然这些杂志中既有发表裸体女性艺术照片的《美术生活》，也有以社会和政治主题为重心的《华中月报》（Central China Monthly）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-8d5a182e",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶9",
+      "quote": "蒋介石希望能够通过“新生活运动”（New Life Movement）推动民族统一，使民众的身心得到良好的训练，这项在1934年年初开展起来的活动无疑影响了众多流行杂志的编辑计划与政策，虽然这些杂志中既有发表裸体女性艺术照片的《美术生活》，也有以社会和政治主题为重心的《华中月报》（Central China Monthly）。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-8d5a182e",
+      "field": "bibliographic_boundary",
+      "span": "S1 §期刊杂志 ¶10",
+      "quote": "中国摄影协会的《画报周刊》（Pictorial Weekly）更是向俄罗斯学习了构成主义风格的排版和拍摄时的光源分布，同样的设计和摄影技巧在《华中月报》和《女性生活》（Ladies' Life）等出版物中亦随处可见。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-rodchenko-6",
+      "field": "occupation",
+      "span": "S1 §期刊杂志 ¶10",
+      "quote": "在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的苏联》（USSR in Construction）等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-rodchenko-6",
+      "field": "contribution_scope",
+      "span": "S1 §出版业和五四运动 ¶12",
+      "quote": "1930年左右，钱君匋的设计风格开始转向俄罗斯构成派，其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科（Alexander Rodchenko）、EL·李西茨基（El Lissitzky），以及柳博夫·波波娃（Liubov Popova），他们的封面通常由大胆的几何字体组成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-c69e5b0b",
+      "field": "bibliographic_boundary",
+      "span": "S1 §国货运动 ¶7",
+      "quote": "五四运动后兴起的版画协会不仅重拾中国本土的复制技法，同时也受到了德国及苏联革命性图像的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-c69e5b0b",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶10",
+      "quote": "在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的苏联》（USSR in Construction）等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-c69e5b0b",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶13",
+      "quote": "在第一年出版的《方舟》封面上时常可见源自法国时尚广告的图画，这也许是上海设计师柳小沫（Liu Xiamo，生卒不详）所绘，但是，到了1935年，这种设计的影响来源已转变为苏联、荷兰以及瑞士，照片成为了《方舟》新设计策略的中心，但是它们却有更多的使用方法，有时是以面孔拼合而成的蒙太奇照片作为装饰图案，有时是将这些不同尺寸、不同色彩的照片组合叠加（彩图76）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-c69e5b0b",
+      "field": "contents",
+      "span": "S1 §新兴版画运动和宣传画 ¶1",
+      "quote": "1927年，由蔡元培主管的教育部向鲁迅提供了资金支持，他开始大量收藏欧洲、美国及俄罗斯的版画，并于1928年年底出版了五册国外木刻集，其中一册为苏联专辑。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-c69e5b0b",
+      "field": "contents",
+      "span": "S1 §新兴版画运动和宣传画 ¶2",
+      "quote": "1930年，鲁迅在上海协助组织了一场苏联版画、漫画及海报展，他还是激进左翼作家联盟的支持者，1930年夏，在为联盟所做的一场有关于艺术的演讲中，鲁迅赞扬了19世纪法国艺术家让-弗朗索瓦·米勒（Jean-François Millet）的写实主义绘画《拾穗者》（The Gleaners），并以之对比被他评价为丑陋艺术的典型——上海月份牌。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ark",
+      "field": "publication_year",
+      "span": "S1 §期刊杂志 ¶11",
+      "quote": "《方舟》（The Ark）也许是其中最生动有趣的民族出版物，这本杂志自1934年出现，至",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ark",
+      "field": "contents",
+      "span": "S1 §期刊杂志 ¶13",
+      "quote": "在第一年出版的《方舟》封面上时常可见源自法国时尚广告的图画，这也许是上海设计师柳小沫（Liu Xiamo，生卒不详）所绘，但是，到了1935年，这种设计的影响来源已转变为苏联、荷兰以及瑞士，照片成为了《方舟》新设计策略的中心，但是它们却有更多的使用方法，有时是以面孔拼合而成的蒙太奇照片作为装饰图案，有时是将这些不同尺寸、不同色彩的照片组合叠加（彩图76）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-4a7bc76d",
+      "field": "publication_year",
+      "span": "S1 §出版业和五四运动 ¶1",
+      "quote": "五四运动后井喷的出版业为平面设计带来了新的契机，这种机遇尤为明显地表现在大量书籍和期刊的封面创作中，其中许多出版物也催生了新文化运动，这最初是由1915年创刊的极富影响力的《新青年》（Hsin ching-nien）杂志发起的。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-4a7bc76d",
+      "field": "bibliographic_boundary",
+      "span": "S1 §出版业和五四运动 ¶1",
+      "quote": "虽然《新青年》致力于传播海外科学和进步的哲学思想，但它最初也曾作为反对袁世凯政权及其追随者的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-4a7bc76d",
+      "field": "contents",
+      "span": "S1 §出版业和五四运动 ¶1",
+      "quote": "在受到俄国革命的影响之后，《新青年》开始推广马克思主义哲学，自1920年起，杂志成为了中国共产党的支持者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-4a7bc76d",
+      "field": "contents",
+      "span": "S1 §出版业和五四运动 ¶1",
+      "quote": "1926年，《新青年》停刊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-culture",
+      "field": "occupation",
+      "span": "S1 §艺术教育及 1925 年国际装饰艺术博览会 ¶2",
+      "quote": "蔡元培也是1917年至1923年新文化运动的中坚力量，他对传统的儒家价值观采取了批判的态度，并强烈呼吁引入截然不同的文化，其中包括西方的政治、艺术及科学思想。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-culture",
+      "field": "contribution_scope",
+      "span": "S1 §出版业和五四运动 ¶1",
+      "quote": "五四运动后井喷的出版业为平面设计带来了新的契机，这种机遇尤为明显地表现在大量书籍和期刊的封面创作中，其中许多出版物也催生了新文化运动，这最初是由1915年创刊的极富影响力的《新青年》（Hsin ching-nien）杂志发起的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-culture",
+      "field": "contribution_scope",
+      "span": "S1 §出版业和五四运动 ¶3",
+      "quote": "最广为人知的畅销文学流派当属“鸳鸯蝴蝶派”（Mandarin Duck and Butterfly School），与之形成对比的是态度严肃的“新文化”（New Culture）作家，他们希望在小说中将中国塑造为一个新兴的现代国家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-culture",
+      "field": "contribution_scope",
+      "span": "S1 §出版业和五四运动 ¶3",
+      "quote": "“新文化”作家通常在浪漫的氛围下试图将自己的故事置于现实的情景之中，不同于日本，无论是表现主义、未来主义或是源于达达主义的先锋派文学理论，都不能引起中国作家的兴趣，较之于文学形式的纯粹美学体验而言，他们更关心自己的主观经验。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "new-culture",
+      "field": "contribution_scope",
+      "span": "S1 §出版业和五四运动 ¶6",
+      "quote": "“新文化运动”激发了鲁迅的创作激情，此后，他率先撰写并出版具有西方风格的短篇小说，作为一位作家、学者，无论是在视觉还是文学上，鲁迅都对中国传统文化有着广泛的认知，他还是一位古代印章、碑文、碑帖以及古籍木刻插画的狂热收藏者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-bda973bb",
+      "field": "publication_year",
+      "span": "S1 §广告 ¶12",
+      "quote": "1897年成立于上海的商务印书馆（Commercial Press）也是十分重要的月份牌及广告生产者，这家印书馆的出版活动极为丰富，无论是教材、技术手册，还是短篇小说杂志和特殊盈利型期刊均有涉及。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-bda973bb",
+      "field": "contents",
+      "span": "S1 §出版业和五四运动 ¶4",
+      "quote": "1921年，文学社参与了商务印书馆出版物《短篇小说杂志》（Short Story Magazine）的编辑工作，文学家夏志清（C. T. Hsia）指出，直到20世纪30年代初，这本杂志都是中国现代文学主要的发展平台。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-bda973bb",
+      "field": "bibliographic_boundary",
+      "span": "S1 §出版业和五四运动 ¶4",
+      "quote": "如同竞争对手创造社的《创造月刊》（Creation Monthly）一样，《短篇小说杂志》的封面采用了醒目的图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-bda973bb",
+      "field": "contents",
+      "span": "S1 §出版业和五四运动 ¶9",
+      "quote": "印书馆另外还安排他为《短篇小说杂志》设计了系列封面，虽然陈之佛在20世纪30年代初设计的封面展现出了他对图案的兴趣，但他在1927年为《短篇杂志小说》所做的一期封面却如上海的其他众多平面设计师那样，受到了新艺术风格和法国时尚插画的强烈影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-bda973bb",
+      "field": "contents",
+      "span": "S1 §出版业和五四运动 ¶11",
+      "quote": "由钱君匋 设计封面的期刊有《学生杂志》（Student）、《新女性》（Modern Woman）、《时与潮》（Ahead of the Times），以及《短篇小说杂志》（Short Story Magazine）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-a4a46752",
+      "field": "bibliographic_boundary",
+      "span": "S1 §出版业和五四运动 ¶4",
+      "quote": "如同竞争对手创造社的《创造月刊》（Creation Monthly）一样，《短篇小说杂志》的封面采用了醒目的图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-a4a46752",
+      "field": "contents",
+      "span": "S1 §出版业和五四运动 ¶5",
+      "quote": "在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中国的文学家们。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aubrey-beardsley-7",
+      "field": "occupation",
+      "span": "S1 §出版业和五四运动 ¶5",
+      "quote": "在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中国的文学家们。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aubrey-beardsley-7",
+      "field": "birth_death",
+      "span": "S1 §漫画和讽刺期刊 ¶3",
+      "quote": "《上海漫画》的另一位编辑是作家和艺术家叶灵凤（Ye Lingfeng, 1904—1975，译者注：前文标注生年为1905年当为正确，此处可能是作者笔误），他的绘画所受西方影响一方面来自立体主义，而在另一方面，虽然他在画作中减少了情色的内容，但其源头依然是奥伯利·比亚兹莱（图35.11）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "tokyo-academy-of-arts",
+      "field": "occupation",
+      "span": "S1 §出版业和五四运动 ¶9",
+      "quote": "陈之佛最初是纺织品设计师，自1919年开始，他在中国和日本学习设计，曾是东京艺术大学（Tokyo Academy of Arts）第一位外国学生。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tokyo-academy-of-arts",
+      "field": "birth_death",
+      "span": "S1 §出版业和五四运动 ¶10",
+      "quote": "丰子恺的老师李叔同（Li Shutong, 1880—1942）曾在东京艺术大学追随黑田清辉（Kuroda Seiki）学习西方油画，1912年回国后，李叔同在杭州创办了同类课程。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "student",
+      "field": "publication_year",
+      "span": "S1 §出版业和五四运动 ¶9",
+      "quote": "此后，尤其是在1931年为《现代学生》（Modern Student）设计的封面中包含了欧洲插画的痕迹，但是这些都与复杂的装饰图案叠加在了一起。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "student",
+      "field": "bibliographic_boundary",
+      "span": "S1 §出版业和五四运动 ¶11",
+      "quote": "由钱君匋 设计封面的期刊有《学生杂志》（Student）、《新女性》（Modern Woman）、《时与潮》（Ahead of the Times），以及《短篇小说杂志》（Short Story Magazine）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-rodchenko-7",
+      "field": "definition",
+      "span": "S1 §期刊杂志 ¶10",
+      "quote": "在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的苏联》（USSR in Construction）等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "alexander-rodchenko-7",
+      "field": "time_range",
+      "span": "S1 §出版业和五四运动 ¶12",
+      "quote": "1930年左右，钱君匋的设计风格开始转向俄罗斯构成派，其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科（Alexander Rodchenko）、EL·李西茨基（El Lissitzky），以及柳博夫·波波娃（Liubov Popova），他们的封面通常由大胆的几何字体组成。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "manga",
+      "field": "functions",
+      "span": "S1 §广告 ¶25",
+      "quote": "克劳的策略是将美国的营销诀窍与中国的视觉和语言习惯融合在一起，他的艺术部的规模几乎是上海之最，其中雇佣了许多中国艺术家，他们多数都以自由职业者的身份工作，由于这些雇员多数是插画家及漫画家，因此艺术部更擅长设计黑白报纸广告及广告牌，而非月份牌，不过，克劳仍然宣称他可以接受月份牌的订单。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manga",
+      "field": "organizational_scope",
+      "span": "S1 §广告 ¶25",
+      "quote": "为克劳工作的漫画家包括有笔名为“卷尾猴”（Sapajou）的俄罗斯人乔治·斯巴乔科夫（Georgi Sapojnikov，？",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manga",
+      "field": "organizational_scope",
+      "span": "S1 §广告 ¶25",
+      "quote": "—1949），这位布尔什维克革命的难民在上海以为《华北新闻日报》（North-China Daily News）绘制漫画而闻名，他也为上海的其他报纸绘制漫画，并承接不同公司的商业美术订单，“卷尾猴”也曾为包括克劳和他自己在内的其他作者的著作绘制插图。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manga",
+      "field": "organizational_scope",
+      "span": "S1 §期刊杂志 ¶4",
+      "quote": "在民国时期，用漫画针砭时事也许是《真相画报》的首创，它为20世纪20年代后期如《上海画报》（Shanghai Sketch）这类讽刺杂志提供 了大量的漫画。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "manga",
+      "field": "historical_role",
+      "span": "S1 §出版业和五四运动 ¶10",
+      "quote": "他在上海艺术师范学校学习期间受教于漫画家丰子恺（Feng Zikai, 1898—1975），受到了深刻的影响。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch35-ku-49391df2",
+      "field": "publication_year",
+      "span": "S1 §漫画和讽刺期刊 ¶2",
+      "quote": "虽然丰子恺可被视作中国漫画的创始人，但在他之前便已有人自1912年始成为《真相画报》的政治漫画家了，不过，对于在1927年创办了上海漫画会的年轻漫画家团体而言，丰子恺产生了更为直接的影响。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-49391df2",
+      "field": "contents",
+      "span": "S1 §漫画和讽刺期刊 ¶2",
+      "quote": "漫画会的创办者包括叶浅予（Ye Qianyu, 1907—1995）、张光宇（Zhang Guangyu, 1900—1964，译者注：卒年应为1965年，此处可能是作者的笔误）和鲁少飞（Lu Shaofei, 1903—1995），前二人曾编辑了协会的讽刺周刊《上海漫画》，这本创办于1928年的杂志最终于1930年停刊。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-49391df2",
+      "field": "bibliographic_boundary",
+      "span": "S1 §漫画和讽刺期刊 ¶3",
+      "quote": "从南阳兄弟公司离开后，张光宇任职于英美烟草公司艺术部，同时担任《上海漫画》的编辑，公司减员后，他还继续留这里工作了一段时间。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-49391df2",
+      "field": "contents",
+      "span": "S1 §漫画和讽刺期刊 ¶3",
+      "quote": "《上海漫画》的另一位编辑是作家和艺术家叶灵凤（Ye Lingfeng, 1904—1975，译者注：前文标注生年为1905年当为正确，此处可能是作者笔误），他的绘画所受西方影响一方面来自立体主义，而在另一方面，虽然他在画作中减少了情色的内容，但其源头依然是奥伯利·比亚兹莱（图35.11）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-49391df2",
+      "field": "contents",
+      "span": "S1 §漫画和讽刺期刊 ¶4",
+      "quote": "以小报形式出版的《上海漫画》每一期中除了四页漫画之外，还包括照片、绘画和散文，如同《良友画报》一样，杂志的其他形象工作由当代摄影师郎静山和胡伯翔（Hu Boxiang）完成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-302a61cb",
+      "field": "publication_year",
+      "span": "S1 §漫画和讽刺期刊 ¶2",
+      "quote": "虽然丰子恺可被视作中国漫画的创始人，但在他之前便已有人自1912年始成为《真相画报》的政治漫画家了，不过，对于在1927年创办了上海漫画会的年轻漫画家团体而言，丰子恺产生了更为直接的影响。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch35-ku-302a61cb",
+      "field": "contents",
+      "span": "S1 §漫画和讽刺期刊 ¶5",
+      "quote": "在《上海画报》的影响下，至20世纪30年代中期已出现了将近20本其他的讽刺期刊，包括《时代漫画》（Modern Sketch）、《世界知识》（World Knowledge）、《漫画生活》（Manhua Shenghuo）和《中国漫画》（Zhongguo manhua），其中，《时代漫画》可能是最值得一提的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "modern-woodcut",
+      "field": "publication_year",
+      "span": "S1 §新兴版画运动和宣传画 ¶4",
+      "quote": "1934年，在本领域内极具号召力的版画家李桦（Li Hua, 1907—1994）组织了现代版画会，自1934年至1936年，这里出版了一本名为《现代版画》（Modern Woodcut）的会刊，杂志的空白页上粘贴着版画原作，每一期的封面上也都印着杂志的标志。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "modern-woodcut",
+      "field": "contents",
+      "span": "S1 §新兴版画运动和宣传画 ¶4",
+      "quote": "1936年，现代版画会创办了一本新杂志《木刻界》（Woodcut World），由年轻艺术家唐英伟（Tang Yingwei, 1915—？",
+      "scope": "source_claim"
+    },
+    {
+      "card": "modern-woodcut",
+      "field": "bibliographic_boundary",
+      "span": "S1 §新兴版画运动和宣传画 ¶5",
+      "quote": "在抗日战争开始后，杂志停刊，现代版画会也解散了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "king-vajiravudh",
+      "field": "occupation",
+      "span": "S1 §手工艺与经济 ¶1",
+      "quote": "拉玛六世国王（King Vajiravudh）继位后发现暹罗的工艺品已经几乎完全被忽视了，他感叹于西化精英们更偏爱热水瓶和廉价的香烟，而非本地制造的碗及贝母盒。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "king-vajiravudh",
+      "field": "contribution_scope",
+      "span": "S1 §手工艺与经济 ¶2",
+      "quote": "为了重振艺术及手工业，拉玛六世国王在1912年创办了艺术部，次年便启动了艺术及手工艺学校计划，这一计划一方面保留了传统做法，另一方面却从海外引进了新的技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "king-vajiravudh",
+      "field": "contribution_scope",
+      "span": "S1 §手工艺与经济 ¶2",
+      "quote": "为了继续父亲在暹罗现代化发展中所做的努力，同时实现自己进一步促进暹罗民族主义的理想，拉玛六世国王鼓励发展自主经济，虽然他对于工业化并没有很好的策略。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "king-vajiravudh",
+      "field": "contribution_scope",
+      "span": "S1 §手工艺与经济 ¶2",
+      "quote": "在明治变革中，日本政府及军队扮演了极为强势的角色，拉玛六世国王并不愿以此为范本，他告诫暹罗的商人和劳动者承担更多的责任，而非期望政府作为领导者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "king-vajiravudh",
+      "field": "contribution_scope",
+      "span": "S1 §手工艺与经济 ¶3",
+      "quote": "尽管如此，拉玛六世国王还是参与了各种活动以提高和推动国家的生产。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-bcac0c92",
+      "field": "founded",
+      "span": "S1 §国货运动 ¶1",
+      "quote": "历史学家卡尔·格特（Karl Gerth）曾贴切地描述，那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例，这个运动起源于一战时期对美日商品的抵制，伴随着中华民国的成立，中华国货维持会也于1911年创办起来，在它传播的观点中认为，新共和国的生存依赖于中国对自身产业的保护。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch35-ku-bcac0c92",
+      "field": "historical_role",
+      "span": "S1 §国货运动 ¶4",
+      "quote": "国货运动也影响了上海的百货商店，它们必须满足“买国货”的要求。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch35-ku-bcac0c92",
+      "field": "organizational_scope",
+      "span": "S1 §国货运动 ¶6",
+      "quote": "1934年，当新生活运动开始时，国货运动获得了地方和国家政府强有力的支持，其宗旨也变成要使国货的消费成为公民对于国家所要承担的最高职责。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-bcac0c92",
+      "field": "functions",
+      "span": "S1 §广告 ¶5",
+      "quote": "如金马（Golden Horse）和爱国者（Patriot）这类中国香烟品牌也为国货运动的成功做出了贡献，运动持续得益于中国企业越来越大胆的营销策略。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-bcac0c92",
+      "field": "organizational_scope",
+      "span": "S1 §广告 ¶6",
+      "quote": "在为南洋兄弟公司工作期间，潘达微 继续他的政治活动，招募海报艺术家将公司的烟草塑造为本土产品，以此作为国货运动的一部分。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch35-ku-3822f6ba",
+      "field": "historical_role",
+      "span": "S1 §国货运动 ¶7",
+      "quote": "五四运动后兴起的版画协会不仅重拾中国本土的复制技法，同时也受到了德国及苏联革命性图像的影响。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch35-ku-3822f6ba",
+      "field": "products_services",
+      "span": "S1 §出版业和五四运动 ¶1",
+      "quote": "五四运动后井喷的出版业为平面设计带来了新的契机，这种机遇尤为明显地表现在大量书籍和期刊的封面创作中，其中许多出版物也催生了新文化运动，这最初是由1915年创刊的极富影响力的《新青年》（Hsin ching-nien）杂志发起的。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "dongfang",
+        "field": "functions",
+        "span": "S1 §艺术教育及 1925 年国际装饰艺术博览会 ¶6",
+        "claim": "上海其他培养商业艺术家的学校包括东方和新华艺专",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dongfang",
+        "field": "products_services",
+        "span": "S1 §摩登上海 ¶1",
+        "claim": "被称为“东方巴黎”的上海是中国最具现代化的城市",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dongfang",
+        "field": "organizational_scope",
+        "span": "S1 §期刊杂志 ¶2",
+        "claim": "面对城市中产阶级的早期杂志之一——《东方杂志》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dongfang",
+        "field": "founded",
+        "span": "S1 §期刊杂志 ¶3",
+        "claim": "与《东方杂志》一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dongfang",
+        "field": "historical_role",
+        "span": "S1 §期刊杂志 ¶8",
+        "claim": "同时也质疑上海被称为“东方巴黎”是否真的是一件好事",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gongyi-meishu",
+        "field": "bibliographic_boundary",
+        "span": "S1 §摩登上海 ¶2",
+        "claim": "《工艺美术》或《工业艺术》在文章中回应国外竞争者时表明了强有力的民族身份",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gongyi-meishu",
+        "field": "publication_year",
+        "span": "S1 §摩登上海 ¶2",
+        "claim": "他出版了一本名为《近代工艺美术》的著作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "gongyi-meishu",
+        "field": "contents",
+        "span": "S1 §摩登上海 ¶3",
+        "claim": "而没有增添工艺美术课程的艺术院校也同样饱受争议",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-6d91485c",
+        "field": "bibliographic_boundary",
+        "span": "S1 §摩登上海 ¶2",
+        "claim": "另一本杂志《美术生活》研究了上海小型工厂内生产出来的装饰艺术风格产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-6d91485c",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶9",
+        "claim": "虽然这些杂志中既有发表裸体女性艺术照片的《美术生活》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-6d91485c",
+        "field": "core_arguments",
+        "span": "S1 §期刊杂志 ¶9",
+        "claim": "《美术生活》是由一家希望能够展示其先进技术的小型印刷公司出版的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sincere",
+        "field": "functions",
+        "span": "S1 §摩登上海 ¶3",
+        "claim": "这四家百货公司分别是先施、永安、新新及大新",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sincere",
+        "field": "organizational_scope",
+        "span": "S1 §摩登上海 ¶3",
+        "claim": "而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wing-on",
+        "field": "occupation",
+        "span": "S1 §摩登上海 ¶3",
+        "claim": "这四家百货公司分别是先施、永安、新新及大新",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wing-on",
+        "field": "birth_death",
+        "span": "S1 §摩登上海 ¶3",
+        "claim": "而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wing-on",
+        "field": "contribution_scope",
+        "span": "S1 §国货运动 ¶4",
+        "claim": "永安百货商场与约70家国内供应商签约",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sun-sun",
+        "field": "occupation",
+        "span": "S1 §摩登上海 ¶3",
+        "claim": "这四家百货公司分别是先施、永安、新新及大新",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sun-sun",
+        "field": "birth_death",
+        "span": "S1 §摩登上海 ¶3",
+        "claim": "被称为“尖塔商店”的新新百货由匈牙利籍建筑师C.H.贡达（C.H.Gonda",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sun-sun",
+        "field": "contribution_scope",
+        "span": "S1 §摩登上海 ¶4",
+        "claim": "新新百货商场还设有一个由知名歌手参与表演的无线电台",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sherman-cochran",
+        "field": "occupation",
+        "span": "S1 §摩登上海 ¶6",
+        "claim": "这种融合了中国传统意象与现代营销的探索支持了舍曼·科克伦的观点",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sherman-cochran",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶17",
+        "claim": "舍曼·科克伦指出",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "karl-gerth",
+        "field": "occupation",
+        "span": "S1 §国货运动 ¶1",
+        "claim": "历史学家卡尔·格特曾贴切地描述",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "karl-gerth",
+        "field": "contribution_scope",
+        "span": "S1 §国货运动 ¶3",
+        "claim": "这些标准被广泛传播并通过一系列被卡尔·格特称为“国货之镜”的专题展强化",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bat",
+        "field": "functions",
+        "span": "S1 §广告 ¶1",
+        "claim": "来自海外的英美烟草公司是第一家采用月份牌进行大众广告的客户",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bat",
+        "field": "founded",
+        "span": "S1 §广告 ¶2",
+        "claim": "英美烟草公司于1915年创建了艺术部",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bat",
+        "field": "organizational_scope",
+        "span": "S1 §漫画和讽刺期刊 ¶3",
+        "claim": "张光宇任职于英美烟草公司艺术部",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "bat",
+        "field": "organizational_scope",
+        "span": "S1 §平面设计 ¶2",
+        "claim": "绝大多数香烟广告都由英美烟草公司专门为本地市场设计",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ellen-laing",
+        "field": "occupation",
+        "span": "S1 §广告 ¶2",
+        "claim": "梁庄爱伦指出",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ellen-laing",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶23",
+        "claim": "梁庄爱伦认为",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "founded",
+        "span": "S1 §广告 ¶6",
+        "claim": "英美烟草最大的竞争对手是南洋兄弟烟草公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "functions",
+        "span": "S1 §广告 ¶6",
+        "claim": "周柏生也曾为南洋兄弟烟草公司工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "organizational_scope",
+        "span": "S1 §广告 ¶26",
+        "claim": "也曾为华成烟草公司和南洋兄弟烟草公司工作过",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "historical_role",
+        "span": "S1 §漫画和讽刺期刊 ¶3",
+        "claim": "还为南洋兄弟烟草公司绘制月份牌",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "rub-and-paint",
+        "field": "historical_role",
+        "span": "S1 §广告 ¶7",
+        "claim": "他将传统的“擦笔水彩画”技法引入到海报的设计中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "rub-and-paint",
+        "field": "functions",
+        "span": "S1 §广告 ¶8",
+        "claim": "除了擦笔水彩画法之外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "commercial-press",
+        "field": "occupation",
+        "span": "S1 §广告 ¶12",
+        "claim": "1897年成立于上海的商务印书馆也是十分重要的月份牌及广告生产者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶13",
+        "claim": "商务印书馆成立了一家名为中国宣传公司的广告代理机构",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶13",
+        "claim": "直到1915年离开商务印书馆以前",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶14",
+        "claim": "他便开始在商务印书馆的艺术部工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶22",
+        "claim": "商务印书馆通过出版书籍促进了广告技术的发展",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "occupation",
+        "span": "S1 §广告 ¶17",
+        "claim": "杭穉英工作室为中法大药房绘制的海报是受黄楚九的委托",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶18",
+        "claim": "黄楚九抓住这一时机大力发展自己的“金丹”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶20",
+        "claim": "黄楚九在广告上花费了巨大的预算",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶21",
+        "claim": "黄楚九也十分清楚设计对于成功营销的重要性",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶21",
+        "claim": "黄楚九有着极为清楚的认知",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jintan",
+        "field": "functions",
+        "span": "S1 §广告 ¶17",
+        "claim": "其制药厂内最主要的药品是模仿日本“金丹”或称“仁丹”所制的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "jintan",
+        "field": "organizational_scope",
+        "span": "S1 §广告 ¶18",
+        "claim": "黄楚九抓住这一时机大力发展自己的“金丹”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "humane-elixir",
+        "field": "occupation",
+        "span": "S1 §广告 ¶17",
+        "claim": "其制药厂内最主要的药品是模仿日本“金丹”或称“仁丹”所制的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "humane-elixir",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶18",
+        "claim": "他将原有的“仁丹”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chinese-national-goods",
+        "field": "occupation",
+        "span": "S1 §国货运动 ¶1",
+        "claim": "中华国货维持会也于1911年创办起来",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chinese-national-goods",
+        "field": "contribution_scope",
+        "span": "S1 §国货运动 ¶2",
+        "claim": "针对 “二十一条” 而掀起的抵制日货浪潮也推动了中华国货维持会与其他相关组织的工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chinese-national-goods",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶19",
+        "claim": "其上还标注着“中华国货”几个大字",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sapajou",
+        "field": "functions",
+        "span": "S1 §广告 ¶25",
+        "claim": "为克劳工作的漫画家包括有笔名为“卷尾猴”的俄罗斯人乔治·斯巴乔科夫（Georgi Sapojnikov",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sapajou",
+        "field": "organizational_scope",
+        "span": "S1 §广告 ¶25",
+        "claim": "“卷尾猴”也曾为包括克劳和他自己在内的其他作者的著作绘制插图",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "zonghua-books",
+        "field": "occupation",
+        "span": "S1 §出版业 ¶1",
+        "claim": "它最主要的竞争对手是另一些大型出版社——中华书局、世界书局以及大东书局",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "zonghua-books",
+        "field": "contribution_scope",
+        "span": "S1 §版式与字体 ¶1",
+        "claim": "三家上海的大型出版商——商务印书馆、中华书局和世界书局掌控了出版贸易",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "zonghua-books",
+        "field": "contribution_scope",
+        "span": "S1 §版式与字体 ¶1",
+        "claim": "由个人创造的仿宋体（1916）成为中华书局购买使用的最为重要的字体（图35.10）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "world-books",
+        "field": "occupation",
+        "span": "S1 §出版业 ¶1",
+        "claim": "它最主要的竞争对手是另一些大型出版社——中华书局、世界书局以及大东书局",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "world-books",
+        "field": "contribution_scope",
+        "span": "S1 §版式与字体 ¶1",
+        "claim": "三家上海的大型出版商——商务印书馆、中华书局和世界书局掌控了出版贸易",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dongfang-zazhi",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶2",
+        "claim": "面对城市中产阶级的早期杂志之一——《东方杂志》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dongfang-zazhi",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶3",
+        "claim": "与《东方杂志》一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "dongfang-zazhi",
+        "field": "bibliographic_boundary",
+        "span": "S1 §出版业和五四运动 ¶9",
+        "claim": "商务印书馆聘请他为《东方杂志》设计封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶2",
+        "claim": "每十日出一册的《真相画报》在上海出版发行",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶3",
+        "claim": "编辑高奇峰与其兄高剑父共同创办了《真相画报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "bibliographic_boundary",
+        "span": "S1 §期刊杂志 ¶3",
+        "claim": "正在书写刊名“真相画报”四个汉字",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶4",
+        "claim": "用漫画针砭时事也许是《真相画报》的首创",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶4",
+        "claim": "《真相画报》革命性地创造了更为丰富的表现手法",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-5c515b6e",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶4",
+        "claim": "它为20世纪20年代后期如《上海画报》这类讽刺杂志提供 了大量的漫画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-5c515b6e",
+        "field": "contents",
+        "span": "S1 §漫画和讽刺期刊 ¶5",
+        "claim": "在《上海画报》的影响下",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶5",
+        "claim": "曾经任职于商务印书馆的伍联德创办的《良友画报》则是一本生活杂志",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "bibliographic_boundary",
+        "span": "S1 §期刊杂志 ¶6",
+        "claim": "虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶7",
+        "claim": "《良友画报》的编辑方式和排版都是向欧洲",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶8",
+        "claim": "《良友画报》也引发了对这种生活方式优劣问题的讨论",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶9",
+        "claim": "《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-life-movement",
+        "field": "occupation",
+        "span": "S1 §国货运动 ¶6",
+        "claim": "蒋介石的“新生活运动”也敦促人们“购买国货”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-life-movement",
+        "field": "contribution_scope",
+        "span": "S1 §国货运动 ¶6",
+        "claim": "当新生活运动开始时",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-life-movement",
+        "field": "contribution_scope",
+        "span": "S1 §期刊杂志 ¶9",
+        "claim": "蒋介石希望能够通过“新生活运动”推动民族统一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-8d5a182e",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶9",
+        "claim": "也有以社会和政治主题为重心的《华中月报》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-8d5a182e",
+        "field": "bibliographic_boundary",
+        "span": "S1 §期刊杂志 ¶10",
+        "claim": "同样的设计和摄影技巧在《华中月报》和《女性生活》等出版物中亦随处可见",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-rodchenko-6",
+        "field": "occupation",
+        "span": "S1 §期刊杂志 ¶10",
+        "claim": "尤其是亚历山大·罗德琴科以及他为《建设中的苏联》等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-rodchenko-6",
+        "field": "contribution_scope",
+        "span": "S1 §出版业和五四运动 ¶12",
+        "claim": "其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科、EL·李西茨基",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "bibliographic_boundary",
+        "span": "S1 §国货运动 ¶7",
+        "claim": "同时也受到了德国及苏联革命性图像的影响",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶10",
+        "claim": "尤其是亚历山大·罗德琴科以及他为《建设中的苏联》等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶13",
+        "claim": "这种设计的影响来源已转变为苏联、荷兰以及瑞士",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "contents",
+        "span": "S1 §新兴版画运动和宣传画 ¶1",
+        "claim": "其中一册为苏联专辑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "contents",
+        "span": "S1 §新兴版画运动和宣传画 ¶2",
+        "claim": "鲁迅在上海协助组织了一场苏联版画、漫画及海报展",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ark",
+        "field": "publication_year",
+        "span": "S1 §期刊杂志 ¶11",
+        "claim": "《方舟》也许是其中最生动有趣的民族出版物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ark",
+        "field": "contents",
+        "span": "S1 §期刊杂志 ¶13",
+        "claim": "在第一年出版的《方舟》封面上时常可见源自法国时尚广告的图画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "publication_year",
+        "span": "S1 §出版业和五四运动 ¶1",
+        "claim": "这最初是由1915年创刊的极富影响力的《新青年》杂志发起的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "bibliographic_boundary",
+        "span": "S1 §出版业和五四运动 ¶1",
+        "claim": "虽然《新青年》致力于传播海外科学和进步的哲学思想",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "contents",
+        "span": "S1 §出版业和五四运动 ¶1",
+        "claim": "《新青年》开始推广马克思主义哲学",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "contents",
+        "span": "S1 §出版业和五四运动 ¶1",
+        "claim": "1926年，《新青年》停刊",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-culture",
+        "field": "occupation",
+        "span": "S1 §艺术教育及 1925 年国际装饰艺术博览会 ¶2",
+        "claim": "蔡元培也是1917年至1923年新文化运动的中坚力量",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "span": "S1 §出版业和五四运动 ¶1",
+        "claim": "其中许多出版物也催生了新文化运动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "span": "S1 §出版业和五四运动 ¶3",
+        "claim": "与之形成对比的是态度严肃的“新文化”作家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "span": "S1 §出版业和五四运动 ¶3",
+        "claim": "“新文化”作家通常在浪漫的氛围下试图将自己的故事置于现实的情景之中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "span": "S1 §出版业和五四运动 ¶6",
+        "claim": "“新文化运动”激发了鲁迅的创作激情",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "publication_year",
+        "span": "S1 §广告 ¶12",
+        "claim": "还是短篇小说杂志和特殊盈利型期刊均有涉及",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "contents",
+        "span": "S1 §出版业和五四运动 ¶4",
+        "claim": "文学社参与了商务印书馆出版物《短篇小说杂志》的编辑工作",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "bibliographic_boundary",
+        "span": "S1 §出版业和五四运动 ¶4",
+        "claim": "《短篇小说杂志》的封面采用了醒目的图形",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "contents",
+        "span": "S1 §出版业和五四运动 ¶9",
+        "claim": "印书馆另外还安排他为《短篇小说杂志》设计了系列封面",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "contents",
+        "span": "S1 §出版业和五四运动 ¶11",
+        "claim": "以及《短篇小说杂志》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-a4a46752",
+        "field": "bibliographic_boundary",
+        "span": "S1 §出版业和五四运动 ¶4",
+        "claim": "如同竞争对手创造社的《创造月刊》一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-a4a46752",
+        "field": "contents",
+        "span": "S1 §出版业和五四运动 ¶5",
+        "claim": "在《创造月刊》中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aubrey-beardsley-7",
+        "field": "occupation",
+        "span": "S1 §出版业和五四运动 ¶5",
+        "claim": "“世纪末的艺术家”奥伯利·比亚兹莱",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "aubrey-beardsley-7",
+        "field": "birth_death",
+        "span": "S1 §漫画和讽刺期刊 ¶3",
+        "claim": "但其源头依然是奥伯利·比亚兹莱（图35.11）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tokyo-academy-of-arts",
+        "field": "occupation",
+        "span": "S1 §出版业和五四运动 ¶9",
+        "claim": "曾是东京艺术大学第一位外国学生",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tokyo-academy-of-arts",
+        "field": "birth_death",
+        "span": "S1 §出版业和五四运动 ¶10",
+        "claim": "丰子恺的老师李叔同曾在东京艺术大学追随黑田清辉学习西方油画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "student",
+        "field": "publication_year",
+        "span": "S1 §出版业和五四运动 ¶9",
+        "claim": "尤其是在1931年为《现代学生》设计的封面中包含了欧洲插画的痕迹",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "student",
+        "field": "bibliographic_boundary",
+        "span": "S1 §出版业和五四运动 ¶11",
+        "claim": "由钱君匋 设计封面的期刊有《学生杂志》、《新女性》、《时与潮》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-rodchenko-7",
+        "field": "definition",
+        "span": "S1 §期刊杂志 ¶10",
+        "claim": "尤其是亚历山大·罗德琴科以及他为《建设中的苏联》等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "alexander-rodchenko-7",
+        "field": "time_range",
+        "span": "S1 §出版业和五四运动 ¶12",
+        "claim": "其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科、EL·李西茨基",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manga",
+        "field": "functions",
+        "span": "S1 §广告 ¶25",
+        "claim": "由于这些雇员多数是插画家及漫画家",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manga",
+        "field": "organizational_scope",
+        "span": "S1 §广告 ¶25",
+        "claim": "为克劳工作的漫画家包括有笔名为“卷尾猴”的俄罗斯人乔治·斯巴乔科夫（Georgi Sapojnikov",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manga",
+        "field": "organizational_scope",
+        "span": "S1 §广告 ¶25",
+        "claim": "这位布尔什维克革命的难民在上海以为《华北新闻日报》绘制漫画而闻名",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manga",
+        "field": "organizational_scope",
+        "span": "S1 §期刊杂志 ¶4",
+        "claim": "它为20世纪20年代后期如《上海画报》这类讽刺杂志提供 了大量的漫画",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "manga",
+        "field": "historical_role",
+        "span": "S1 §出版业和五四运动 ¶10",
+        "claim": "他在上海艺术师范学校学习期间受教于漫画家丰子恺",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "publication_year",
+        "span": "S1 §漫画和讽刺期刊 ¶2",
+        "claim": "对于在1927年创办了上海漫画会的年轻漫画家团体而言",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "contents",
+        "span": "S1 §漫画和讽刺期刊 ¶2",
+        "claim": "前二人曾编辑了协会的讽刺周刊《上海漫画》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "bibliographic_boundary",
+        "span": "S1 §漫画和讽刺期刊 ¶3",
+        "claim": "同时担任《上海漫画》的编辑",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "contents",
+        "span": "S1 §漫画和讽刺期刊 ¶3",
+        "claim": "《上海漫画》的另一位编辑是作家和艺术家叶灵凤（Ye Lingfeng, 1904—1975",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "contents",
+        "span": "S1 §漫画和讽刺期刊 ¶4",
+        "claim": "以小报形式出版的《上海漫画》每一期中除了四页漫画之外",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-302a61cb",
+        "field": "publication_year",
+        "span": "S1 §漫画和讽刺期刊 ¶2",
+        "claim": "虽然丰子恺可被视作中国漫画的创始人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-302a61cb",
+        "field": "contents",
+        "span": "S1 §漫画和讽刺期刊 ¶5",
+        "claim": "包括《时代漫画》、《世界知识》、《漫画生活》和《中国漫画》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "modern-woodcut",
+        "field": "publication_year",
+        "span": "S1 §新兴版画运动和宣传画 ¶4",
+        "claim": "在本领域内极具号召力的版画家李桦组织了现代版画会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "modern-woodcut",
+        "field": "contents",
+        "span": "S1 §新兴版画运动和宣传画 ¶4",
+        "claim": "现代版画会创办了一本新杂志《木刻界》",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "modern-woodcut",
+        "field": "bibliographic_boundary",
+        "span": "S1 §新兴版画运动和宣传画 ¶5",
+        "claim": "现代版画会也解散了",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "occupation",
+        "span": "S1 §手工艺与经济 ¶1",
+        "claim": "拉玛六世国王继位后发现暹罗的工艺品已经几乎完全被忽视了",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "span": "S1 §手工艺与经济 ¶2",
+        "claim": "拉玛六世国王在1912年创办了艺术部",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "span": "S1 §手工艺与经济 ¶2",
+        "claim": "拉玛六世国王鼓励发展自主经济",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "span": "S1 §手工艺与经济 ¶2",
+        "claim": "拉玛六世国王并不愿以此为范本",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "span": "S1 §手工艺与经济 ¶3",
+        "claim": "拉玛六世国王还是参与了各种活动以提高和推动国家的生产",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "founded",
+        "span": "S1 §国货运动 ¶1",
+        "claim": "那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "historical_role",
+        "span": "S1 §国货运动 ¶4",
+        "claim": "国货运动也影响了上海的百货商店",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "organizational_scope",
+        "span": "S1 §国货运动 ¶6",
+        "claim": "国货运动获得了地方和国家政府强有力的支持",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "functions",
+        "span": "S1 §广告 ¶5",
+        "claim": "如金马和爱国者这类中国香烟品牌也为国货运动的成功做出了贡献",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "organizational_scope",
+        "span": "S1 §广告 ¶6",
+        "claim": "以此作为国货运动的一部分",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-3822f6ba",
+        "field": "historical_role",
+        "span": "S1 §国货运动 ¶7",
+        "claim": "五四运动后兴起的版画协会不仅重拾中国本土的复制技法",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch35-ku-3822f6ba",
+        "field": "products_services",
+        "span": "S1 §出版业和五四运动 ¶1",
+        "claim": "五四运动后井喷的出版业为平面设计带来了新的契机",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "dongfang",
+        "field": "functions",
+        "claim": "上海其他培养商业艺术家的学校包括东方和新华艺专",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §艺术教育及1925年国际装饰艺术博览会 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dongfang",
+        "field": "products_services",
+        "claim": "被称为“东方巴黎”的上海是中国最具现代化的城市",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dongfang",
+        "field": "organizational_scope",
+        "claim": "面对城市中产阶级的早期杂志之一——《东方杂志》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dongfang",
+        "field": "founded",
+        "claim": "与《东方杂志》一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dongfang",
+        "field": "historical_role",
+        "claim": "同时也质疑上海被称为“东方巴黎”是否真的是一件好事",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gongyi-meishu",
+        "field": "bibliographic_boundary",
+        "claim": "《工艺美术》或《工业艺术》在文章中回应国外竞争者时表明了强有力的民族身份",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gongyi-meishu",
+        "field": "publication_year",
+        "claim": "他出版了一本名为《近代工艺美术》的著作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "gongyi-meishu",
+        "field": "contents",
+        "claim": "而没有增添工艺美术课程的艺术院校也同样饱受争议",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-6d91485c",
+        "field": "bibliographic_boundary",
+        "claim": "另一本杂志《美术生活》研究了上海小型工厂内生产出来的装饰艺术风格产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-6d91485c",
+        "field": "publication_year",
+        "claim": "虽然这些杂志中既有发表裸体女性艺术照片的《美术生活》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-6d91485c",
+        "field": "core_arguments",
+        "claim": "《美术生活》是由一家希望能够展示其先进技术的小型印刷公司出版的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sincere",
+        "field": "functions",
+        "claim": "这四家百货公司分别是先施、永安、新新及大新",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sincere",
+        "field": "organizational_scope",
+        "claim": "而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wing-on",
+        "field": "occupation",
+        "claim": "这四家百货公司分别是先施、永安、新新及大新",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wing-on",
+        "field": "birth_death",
+        "claim": "而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wing-on",
+        "field": "contribution_scope",
+        "claim": "永安百货商场与约70家国内供应商签约",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sun-sun",
+        "field": "occupation",
+        "claim": "这四家百货公司分别是先施、永安、新新及大新",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sun-sun",
+        "field": "birth_death",
+        "claim": "被称为“尖塔商店”的新新百货由匈牙利籍建筑师C.H.贡达（C.H.Gonda",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sun-sun",
+        "field": "contribution_scope",
+        "claim": "新新百货商场还设有一个由知名歌手参与表演的无线电台",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sherman-cochran",
+        "field": "occupation",
+        "claim": "这种融合了中国传统意象与现代营销的探索支持了舍曼·科克伦的观点",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §摩登上海 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sherman-cochran",
+        "field": "contribution_scope",
+        "claim": "舍曼·科克伦指出",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "karl-gerth",
+        "field": "occupation",
+        "claim": "历史学家卡尔·格特曾贴切地描述",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §国货运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "karl-gerth",
+        "field": "contribution_scope",
+        "claim": "这些标准被广泛传播并通过一系列被卡尔·格特称为“国货之镜”的专题展强化",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bat",
+        "field": "functions",
+        "claim": "来自海外的英美烟草公司是第一家采用月份牌进行大众广告的客户",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bat",
+        "field": "founded",
+        "claim": "英美烟草公司于1915年创建了艺术部",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bat",
+        "field": "organizational_scope",
+        "claim": "张光宇任职于英美烟草公司艺术部",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §漫画和讽刺期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "bat",
+        "field": "organizational_scope",
+        "claim": "绝大多数香烟广告都由英美烟草公司专门为本地市场设计",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §平面设计 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ellen-laing",
+        "field": "occupation",
+        "claim": "梁庄爱伦指出",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ellen-laing",
+        "field": "contribution_scope",
+        "claim": "梁庄爱伦认为",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §广告 ¶23 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "founded",
+        "claim": "英美烟草最大的竞争对手是南洋兄弟烟草公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "functions",
+        "claim": "周柏生也曾为南洋兄弟烟草公司工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "organizational_scope",
+        "claim": "也曾为华成烟草公司和南洋兄弟烟草公司工作过",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶26 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "nanyang-brothers-tobacco-company",
+        "field": "historical_role",
+        "claim": "还为南洋兄弟烟草公司绘制月份牌",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §漫画和讽刺期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "rub-and-paint",
+        "field": "historical_role",
+        "claim": "他将传统的“擦笔水彩画”技法引入到海报的设计中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "rub-and-paint",
+        "field": "functions",
+        "claim": "除了擦笔水彩画法之外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "commercial-press",
+        "field": "occupation",
+        "claim": "1897年成立于上海的商务印书馆也是十分重要的月份牌及广告生产者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "claim": "商务印书馆成立了一家名为中国宣传公司的广告代理机构",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "claim": "直到1915年离开商务印书馆以前",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "claim": "他便开始在商务印书馆的艺术部工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶14 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "commercial-press",
+        "field": "contribution_scope",
+        "claim": "商务印书馆通过出版书籍促进了广告技术的发展",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶22 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "occupation",
+        "claim": "杭穉英工作室为中法大药房绘制的海报是受黄楚九的委托",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "claim": "黄楚九抓住这一时机大力发展自己的“金丹”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "claim": "黄楚九在广告上花费了巨大的预算",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶20 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "claim": "黄楚九也十分清楚设计对于成功营销的重要性",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶21 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "huang-chiuju",
+        "field": "contribution_scope",
+        "claim": "黄楚九有着极为清楚的认知",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶21 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jintan",
+        "field": "functions",
+        "claim": "其制药厂内最主要的药品是模仿日本“金丹”或称“仁丹”所制的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "jintan",
+        "field": "organizational_scope",
+        "claim": "黄楚九抓住这一时机大力发展自己的“金丹”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "humane-elixir",
+        "field": "occupation",
+        "claim": "其制药厂内最主要的药品是模仿日本“金丹”或称“仁丹”所制的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶17 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "humane-elixir",
+        "field": "contribution_scope",
+        "claim": "他将原有的“仁丹”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶18 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chinese-national-goods",
+        "field": "occupation",
+        "claim": "中华国货维持会也于1911年创办起来",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §国货运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "chinese-national-goods",
+        "field": "contribution_scope",
+        "claim": "针对 “二十一条” 而掀起的抵制日货浪潮也推动了中华国货维持会与其他相关组织的工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chinese-national-goods",
+        "field": "contribution_scope",
+        "claim": "其上还标注着“中华国货”几个大字",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶19 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sapajou",
+        "field": "functions",
+        "claim": "为克劳工作的漫画家包括有笔名为“卷尾猴”的俄罗斯人乔治·斯巴乔科夫（Georgi Sapojnikov",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sapajou",
+        "field": "organizational_scope",
+        "claim": "“卷尾猴”也曾为包括克劳和他自己在内的其他作者的著作绘制插图",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "zonghua-books",
+        "field": "occupation",
+        "claim": "它最主要的竞争对手是另一些大型出版社——中华书局、世界书局以及大东书局",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "zonghua-books",
+        "field": "contribution_scope",
+        "claim": "三家上海的大型出版商——商务印书馆、中华书局和世界书局掌控了出版贸易",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §版式与字体 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "zonghua-books",
+        "field": "contribution_scope",
+        "claim": "由个人创造的仿宋体（1916）成为中华书局购买使用的最为重要的字体（图35.10）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §版式与字体 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "world-books",
+        "field": "occupation",
+        "claim": "它最主要的竞争对手是另一些大型出版社——中华书局、世界书局以及大东书局",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "world-books",
+        "field": "contribution_scope",
+        "claim": "三家上海的大型出版商——商务印书馆、中华书局和世界书局掌控了出版贸易",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §版式与字体 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dongfang-zazhi",
+        "field": "publication_year",
+        "claim": "面对城市中产阶级的早期杂志之一——《东方杂志》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dongfang-zazhi",
+        "field": "contents",
+        "claim": "与《东方杂志》一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "dongfang-zazhi",
+        "field": "bibliographic_boundary",
+        "claim": "商务印书馆聘请他为《东方杂志》设计封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "publication_year",
+        "claim": "每十日出一册的《真相画报》在上海出版发行",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "contents",
+        "claim": "编辑高奇峰与其兄高剑父共同创办了《真相画报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "bibliographic_boundary",
+        "claim": "正在书写刊名“真相画报”四个汉字",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "contents",
+        "claim": "用漫画针砭时事也许是《真相画报》的首创",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-3e524dd6",
+        "field": "contents",
+        "claim": "《真相画报》革命性地创造了更为丰富的表现手法",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-5c515b6e",
+        "field": "publication_year",
+        "claim": "它为20世纪20年代后期如《上海画报》这类讽刺杂志提供 了大量的漫画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-5c515b6e",
+        "field": "contents",
+        "claim": "在《上海画报》的影响下",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §漫画和讽刺期刊 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "publication_year",
+        "claim": "曾经任职于商务印书馆的伍联德创办的《良友画报》则是一本生活杂志",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "bibliographic_boundary",
+        "claim": "虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "contents",
+        "claim": "《良友画报》的编辑方式和排版都是向欧洲",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "contents",
+        "claim": "《良友画报》也引发了对这种生活方式优劣问题的讨论",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-8d420deb",
+        "field": "contents",
+        "claim": "《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-life-movement",
+        "field": "occupation",
+        "claim": "蒋介石的“新生活运动”也敦促人们“购买国货”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-life-movement",
+        "field": "contribution_scope",
+        "claim": "当新生活运动开始时",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-life-movement",
+        "field": "contribution_scope",
+        "claim": "蒋介石希望能够通过“新生活运动”推动民族统一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-8d5a182e",
+        "field": "publication_year",
+        "claim": "也有以社会和政治主题为重心的《华中月报》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-8d5a182e",
+        "field": "bibliographic_boundary",
+        "claim": "同样的设计和摄影技巧在《华中月报》和《女性生活》等出版物中亦随处可见",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-rodchenko-6",
+        "field": "occupation",
+        "claim": "尤其是亚历山大·罗德琴科以及他为《建设中的苏联》等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-rodchenko-6",
+        "field": "contribution_scope",
+        "claim": "其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科、EL·李西茨基",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "bibliographic_boundary",
+        "claim": "同时也受到了德国及苏联革命性图像的影响",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "publication_year",
+        "claim": "尤其是亚历山大·罗德琴科以及他为《建设中的苏联》等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "contents",
+        "claim": "这种设计的影响来源已转变为苏联、荷兰以及瑞士",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "contents",
+        "claim": "其中一册为苏联专辑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §新兴版画运动和宣传画 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-c69e5b0b",
+        "field": "contents",
+        "claim": "鲁迅在上海协助组织了一场苏联版画、漫画及海报展",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §新兴版画运动和宣传画 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ark",
+        "field": "publication_year",
+        "claim": "《方舟》也许是其中最生动有趣的民族出版物",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ark",
+        "field": "contents",
+        "claim": "在第一年出版的《方舟》封面上时常可见源自法国时尚广告的图画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "publication_year",
+        "claim": "这最初是由1915年创刊的极富影响力的《新青年》杂志发起的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "bibliographic_boundary",
+        "claim": "虽然《新青年》致力于传播海外科学和进步的哲学思想",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "contents",
+        "claim": "《新青年》开始推广马克思主义哲学",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-4a7bc76d",
+        "field": "contents",
+        "claim": "1926年，《新青年》停刊",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-culture",
+        "field": "occupation",
+        "claim": "蔡元培也是1917年至1923年新文化运动的中坚力量",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §艺术教育及1925年国际装饰艺术博览会 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "claim": "其中许多出版物也催生了新文化运动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "claim": "与之形成对比的是态度严肃的“新文化”作家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "claim": "“新文化”作家通常在浪漫的氛围下试图将自己的故事置于现实的情景之中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "new-culture",
+        "field": "contribution_scope",
+        "claim": "“新文化运动”激发了鲁迅的创作激情",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "publication_year",
+        "claim": "还是短篇小说杂志和特殊盈利型期刊均有涉及",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "contents",
+        "claim": "文学社参与了商务印书馆出版物《短篇小说杂志》的编辑工作",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "bibliographic_boundary",
+        "claim": "《短篇小说杂志》的封面采用了醒目的图形",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "contents",
+        "claim": "印书馆另外还安排他为《短篇小说杂志》设计了系列封面",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bda973bb",
+        "field": "contents",
+        "claim": "以及《短篇小说杂志》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-a4a46752",
+        "field": "bibliographic_boundary",
+        "claim": "如同竞争对手创造社的《创造月刊》一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-a4a46752",
+        "field": "contents",
+        "claim": "在《创造月刊》中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aubrey-beardsley-7",
+        "field": "occupation",
+        "claim": "“世纪末的艺术家”奥伯利·比亚兹莱",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "aubrey-beardsley-7",
+        "field": "birth_death",
+        "claim": "但其源头依然是奥伯利·比亚兹莱（图35.11）",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §漫画和讽刺期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "tokyo-academy-of-arts",
+        "field": "occupation",
+        "claim": "曾是东京艺术大学第一位外国学生",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tokyo-academy-of-arts",
+        "field": "birth_death",
+        "claim": "丰子恺的老师李叔同曾在东京艺术大学追随黑田清辉学习西方油画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "student",
+        "field": "publication_year",
+        "claim": "尤其是在1931年为《现代学生》设计的封面中包含了欧洲插画的痕迹",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "student",
+        "field": "bibliographic_boundary",
+        "claim": "由钱君匋 设计封面的期刊有《学生杂志》、《新女性》、《时与潮》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-rodchenko-7",
+        "field": "definition",
+        "claim": "尤其是亚历山大·罗德琴科以及他为《建设中的苏联》等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "alexander-rodchenko-7",
+        "field": "time_range",
+        "claim": "其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科、EL·李西茨基",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manga",
+        "field": "functions",
+        "claim": "由于这些雇员多数是插画家及漫画家",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manga",
+        "field": "organizational_scope",
+        "claim": "为克劳工作的漫画家包括有笔名为“卷尾猴”的俄罗斯人乔治·斯巴乔科夫（Georgi Sapojnikov",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manga",
+        "field": "organizational_scope",
+        "claim": "这位布尔什维克革命的难民在上海以为《华北新闻日报》绘制漫画而闻名",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶25 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manga",
+        "field": "organizational_scope",
+        "claim": "它为20世纪20年代后期如《上海画报》这类讽刺杂志提供 了大量的漫画",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §期刊杂志 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "manga",
+        "field": "historical_role",
+        "claim": "他在上海艺术师范学校学习期间受教于漫画家丰子恺",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "publication_year",
+        "claim": "对于在1927年创办了上海漫画会的年轻漫画家团体而言",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §漫画和讽刺期刊 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "contents",
+        "claim": "前二人曾编辑了协会的讽刺周刊《上海漫画》",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §漫画和讽刺期刊 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "bibliographic_boundary",
+        "claim": "同时担任《上海漫画》的编辑",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §漫画和讽刺期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "contents",
+        "claim": "《上海漫画》的另一位编辑是作家和艺术家叶灵凤（Ye Lingfeng, 1904—1975",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §漫画和讽刺期刊 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch35-ku-49391df2",
+        "field": "contents",
+        "claim": "以小报形式出版的《上海漫画》每一期中除了四页漫画之外",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §漫画和讽刺期刊 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-302a61cb",
+        "field": "publication_year",
+        "claim": "虽然丰子恺可被视作中国漫画的创始人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §漫画和讽刺期刊 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-302a61cb",
+        "field": "contents",
+        "claim": "包括《时代漫画》、《世界知识》、《漫画生活》和《中国漫画》",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §漫画和讽刺期刊 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "modern-woodcut",
+        "field": "publication_year",
+        "claim": "在本领域内极具号召力的版画家李桦组织了现代版画会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §新兴版画运动和宣传画 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "modern-woodcut",
+        "field": "contents",
+        "claim": "现代版画会创办了一本新杂志《木刻界》",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §新兴版画运动和宣传画 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "modern-woodcut",
+        "field": "bibliographic_boundary",
+        "claim": "现代版画会也解散了",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §新兴版画运动和宣传画 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "occupation",
+        "claim": "拉玛六世国王继位后发现暹罗的工艺品已经几乎完全被忽视了",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与经济 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "claim": "拉玛六世国王在1912年创办了艺术部",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与经济 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "claim": "拉玛六世国王鼓励发展自主经济",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与经济 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "claim": "拉玛六世国王并不愿以此为范本",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与经济 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "king-vajiravudh",
+        "field": "contribution_scope",
+        "claim": "拉玛六世国王还是参与了各种活动以提高和推动国家的生产",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §手工艺与经济 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "founded",
+        "claim": "那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "partial",
+            "reason": "S1 §国货运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "historical_role",
+        "claim": "国货运动也影响了上海的百货商店",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "organizational_scope",
+        "claim": "国货运动获得了地方和国家政府强有力的支持",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "functions",
+        "claim": "如金马和爱国者这类中国香烟品牌也为国货运动的成功做出了贡献",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-bcac0c92",
+        "field": "organizational_scope",
+        "claim": "以此作为国货运动的一部分",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-3822f6ba",
+        "field": "historical_role",
+        "claim": "五四运动后兴起的版画协会不仅重拾中国本土的复制技法",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §国货运动 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch35-ku-3822f6ba",
+        "field": "products_services",
+        "claim": "五四运动后井喷的出版业为平面设计带来了新的契机",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch35",
+            "verdict": "supported",
+            "reason": "S1 §出版业和五四运动 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

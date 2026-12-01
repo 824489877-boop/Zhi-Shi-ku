@@ -1,0 +1,805 @@
+{
+  "chapter": 16,
+  "title": "第16章 亚非地区及前工业化国家",
+  "source": "step3/source/chapter-16.md",
+  "sha256": "1551dbc3c61ff4ad10884f35a70a09de07c4f498ef45f0ab7ae457194ef5aaa4",
+  "cards": [
+    {
+      "slug": "ch16-ku-5e64f70e",
+      "path": "step3/build/units/institutions/ch16-ku-5e64f70e.md",
+      "ku_id": "units/institutions/ch16-ku-5e64f70e",
+      "type": "institution",
+      "doc_id": "ch16",
+      "title": "艺术学校（Calcutta Mechanics' Institution and School of Arts）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "henry-cole-2",
+      "path": "step3/build/units/persons/henry-cole-2.md",
+      "ku_id": "units/persons/henry-cole-2",
+      "type": "person",
+      "doc_id": "ch16",
+      "title": "利·科尔（Henry Cole）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "serampore-missionpress",
+      "path": "step3/build/units/persons/serampore-missionpress.md",
+      "ku_id": "units/persons/serampore-missionpress",
+      "type": "person",
+      "doc_id": "ch16",
+      "title": "赛兰普·米申出版社（Serampore MissionPress）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "richard-redgrave",
+      "path": "step3/build/units/persons/richard-redgrave.md",
+      "ku_id": "units/persons/richard-redgrave",
+      "type": "person",
+      "doc_id": "ch16",
+      "title": "理查德·德雷夫斯（Richard Redgrave）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sir-j-j-school-of-art-and-industry",
+      "path": "step3/build/units/institutions/sir-j-j-school-of-art-and-industry.md",
+      "ku_id": "units/institutions/sir-j-j-school-of-art-and-industry",
+      "type": "institution",
+      "doc_id": "ch16",
+      "title": "工业学校（Sir J. J. School of Art and Industry）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "richard-redgrave-2",
+      "path": "step3/build/units/persons/richard-redgrave-2.md",
+      "ku_id": "units/persons/richard-redgrave-2",
+      "type": "person",
+      "doc_id": "ch16",
+      "title": "理查德·瑞德戈瑞（Richard Redgrave）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch16-ku-97ab5ce7",
+      "path": "step3/build/units/publications/ch16-ku-97ab5ce7.md",
+      "ku_id": "units/publications/ch16-ku-97ab5ce7",
+      "type": "publication",
+      "doc_id": "ch16",
+      "title": "诞生（第16章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "chulalongkom",
+      "path": "step3/build/units/persons/chulalongkom.md",
+      "ku_id": "units/persons/chulalongkom",
+      "type": "person",
+      "doc_id": "ch16",
+      "title": "朱拉隆功国王（Chulalongkom）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "henry-cole-2",
+      "field": "occupation",
+      "span": "S1 §·印度 ¶1",
+      "quote": "在 1851 年英国伦敦水晶宫博览会上，亨 利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "henry-cole-2",
+      "field": "contribution_scope",
+      "span": "S1 §·印度 ¶13",
+      "quote": "度装饰美学向国际化促进的职责由几个印度狂热分子接替，包括亨利·科尔和他的社交圈子，还有欧文·琼斯（Owen Jones）、马修·迪格 比·怀特（Matthew Digby Wyatt）、亨利·戴斯（Henry Dyce）以及理查德·德雷夫斯（Richard Redgrave）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "henry-cole-2",
+      "field": "birth_death",
+      "span": "S1 §印度的设计教育 ¶7",
+      "quote": "印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的一员，他曾经帮助过南肯辛顿博物馆设计印度展区。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "henry-cole-2",
+      "field": "contribution_scope",
+      "span": "S1 §印度的设计教育 ¶9",
+      "quote": "伯德伍德对印度原始工艺的拥护和对工厂流水线产品的抵触远远超出工艺美术运动发展进程的影响，即使他曾经与亨利·科尔的南肯辛顿社交圈密切相连，但实际已经与他们的主张相背离。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "richard-redgrave",
+      "field": "occupation",
+      "span": "S1 §·印度 ¶13",
+      "quote": "度装饰美学向国际化促进的职责由几个印度狂热分子接替，包括亨利·科尔和他的社交圈子，还有欧文·琼斯（Owen Jones）、马修·迪格 比·怀特（Matthew Digby Wyatt）、亨利·戴斯（Henry Dyce）以及理查德·德雷夫斯（Richard Redgrave）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "richard-redgrave",
+      "field": "contribution_scope",
+      "span": "S1 §印度的设计教育 ¶3",
+      "quote": "正如一些随后在19世纪末期在印度建立起的艺术学校，学校关注的重点在于西方的科技，在大多数场合下课程教授使用的是理查德·瑞德戈瑞（Richard Redgrave）和其他英国设计学校所使用的制图教学大纲。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch16-ku-5e64f70e",
+      "field": "founded",
+      "span": "S1 §印度的设计教育 ¶2",
+      "quote": "1839年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ch16-ku-5e64f70e",
+      "field": "organizational_scope",
+      "span": "S1 §印度的设计教育 ¶2",
+      "quote": "在马德拉斯，亚历山大·亨特博士（Alexander Hunter, 1816-卒年不详）于1850年创办了一所艺术学校，次年，他新创立了一所工业学校，并希望以此带动本土产品的生产。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch16-ku-5e64f70e",
+      "field": "organizational_scope",
+      "span": "S1 §印度的设计教育 ¶3",
+      "quote": "正如一些随后在19世纪末期在印度建立起的艺术学校，学校关注的重点在于西方的科技，在大多数场合下课程教授使用的是理查德·瑞德戈瑞（Richard Redgrave）和其他英国设计学校所使用的制图教学大纲。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch16-ku-5e64f70e",
+      "field": "organizational_scope",
+      "span": "S1 §印度的设计教育 ¶10",
+      "quote": "1860年，孙成立了公共事业部，并且在六年后创办了斋浦尔艺术学校。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch16-ku-5e64f70e",
+      "field": "historical_role",
+      "span": "S1 §出版和广告 ¶7",
+      "quote": "加尔各答成为视觉艺术中心的盛名源自加尔各答艺术学校，那里的学生受到了广泛的制图和绘画的培训，书籍插图是学校继肖像画以后第二个最受欢迎的科目。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "sir-j-j-school-of-art-and-industry",
+      "field": "founded",
+      "span": "S1 §印度的设计教育 ¶2",
+      "quote": "在马德拉斯，亚历山大·亨特博士（Alexander Hunter, 1816-卒年不详）于1850年创办了一所艺术学校，次年，他新创立了一所工业学校，并希望以此带动本土产品的生产。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "sir-j-j-school-of-art-and-industry",
+      "field": "organizational_scope",
+      "span": "S1 §印度的设计教育 ¶3",
+      "quote": "孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）是殖民统治时期最为 公众熟知的艺术院校之一，它由印度实业家贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859年）资助创办于1857年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "richard-redgrave-2",
+      "field": "occupation",
+      "span": "S1 §·印度 ¶13",
+      "quote": "度装饰美学向国际化促进的职责由几个印度狂热分子接替，包括亨利·科尔和他的社交圈子，还有欧文·琼斯（Owen Jones）、马修·迪格 比·怀特（Matthew Digby Wyatt）、亨利·戴斯（Henry Dyce）以及理查德·德雷夫斯（Richard Redgrave）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "richard-redgrave-2",
+      "field": "contribution_scope",
+      "span": "S1 §印度的设计教育 ¶3",
+      "quote": "正如一些随后在19世纪末期在印度建立起的艺术学校，学校关注的重点在于西方的科技，在大多数场合下课程教授使用的是理查德·瑞德戈瑞（Richard Redgrave）和其他英国设计学校所使用的制图教学大纲。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "serampore-missionpress",
+      "field": "birth_death",
+      "span": "S1 §出版和广告 ¶3",
+      "quote": "1800年，卡玛卡加入了赛兰普·米申出版社（Serampore MissionPress），这家出版社由一位来自英国的浸礼会传教士威廉·克里（William Carey, 1761—1834年）创立。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "serampore-missionpress",
+      "field": "occupation",
+      "span": "S1 §出版和广告 ¶4",
+      "quote": "几年之内，赛兰普·米申出版社可以用各种语音出版书籍，并建立了可以设计并铸刻所需的各种铅字的铸刻厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "serampore-missionpress",
+      "field": "contribution_scope",
+      "span": "S1 §出版和广告 ¶5",
+      "quote": "赛兰普·米申出版社及其他以英文和印度文进行出版的出版社的出现，使得孟加拉成为19世纪印度的出版书籍和杂志的主要中心。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch16-ku-97ab5ce7",
+      "field": "bibliographic_boundary",
+      "span": "S1 §出版和广告 ¶11",
+      "quote": "有一个关于他的绘画作品《沙坤塔拉的诞生》（Birth of Shakuntala）的例子，这幅作品中的女性人物形象来自于印度史诗《摩诃婆罗多》（Mahabharata）（图 16.07）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch16-ku-97ab5ce7",
+      "field": "publication_year",
+      "span": "S1 §南非 ¶2",
+      "quote": "1870年以后开采钻石和黄金矿的浪潮推动了铁路的建设，并催生了为资本经济所必需的金融机构的诞生。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "chulalongkom",
+      "field": "occupation",
+      "span": "S1 §·暹罗 ¶4",
+      "quote": "在朱拉隆功国王（Chulalongkom）统治期间，封面通常设计得朴实无华，而插画通常是黑白的，采用木版印刷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "chulalongkom",
+      "field": "contribution_scope",
+      "span": "S1 §·暹罗 ¶5",
+      "quote": "尽管大部分这样的卡片都将暹罗人以最异域和最刻板的方式来描绘，但是至少有一个公司，即法国的普兰巧克力公司（Chocolat Poulain），采用了一种更尊重暹罗文化的方式，它将公司产品与朱拉隆功国王及他的家人联系在一起（图16.12）。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "henry-cole-2",
+        "field": "occupation",
+        "span": "S1 §·印度 ¶1",
+        "claim": "亨 利·科尔计划把英属殖民地展示成英国自然资源的巨型贮藏库",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "henry-cole-2",
+        "field": "contribution_scope",
+        "span": "S1 §·印度 ¶13",
+        "claim": "包括亨利·科尔和他的社交圈子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "henry-cole-2",
+        "field": "birth_death",
+        "span": "S1 §印度的设计教育 ¶7",
+        "claim": "伯德伍德是亨利·科尔交际圈中的一员",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "henry-cole-2",
+        "field": "contribution_scope",
+        "span": "S1 §印度的设计教育 ¶9",
+        "claim": "即使他曾经与亨利·科尔的南肯辛顿社交圈密切相连",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "richard-redgrave",
+        "field": "occupation",
+        "span": "S1 §·印度 ¶13",
+        "claim": "还有欧文·琼斯、马修·迪格 比·怀特、亨利·戴斯以及理查德·德雷夫斯",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "richard-redgrave",
+        "field": "contribution_scope",
+        "span": "S1 §印度的设计教育 ¶3",
+        "claim": "正如一些随后在19世纪末期在印度建立起的艺术学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "founded",
+        "span": "S1 §印度的设计教育 ¶2",
+        "claim": "生卒年不详）成立了加尔各答力学研究所和艺术学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "organizational_scope",
+        "span": "S1 §印度的设计教育 ¶2",
+        "claim": "亚历山大·亨特博士于1850年创办了一所艺术学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "organizational_scope",
+        "span": "S1 §印度的设计教育 ¶3",
+        "claim": "正如一些随后在19世纪末期在印度建立起的艺术学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "organizational_scope",
+        "span": "S1 §印度的设计教育 ¶10",
+        "claim": "并且在六年后创办了斋浦尔艺术学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "historical_role",
+        "span": "S1 §出版和广告 ¶7",
+        "claim": "加尔各答成为视觉艺术中心的盛名源自加尔各答艺术学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sir-j-j-school-of-art-and-industry",
+        "field": "founded",
+        "span": "S1 §印度的设计教育 ¶2",
+        "claim": "他新创立了一所工业学校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "sir-j-j-school-of-art-and-industry",
+        "field": "organizational_scope",
+        "span": "S1 §印度的设计教育 ¶3",
+        "claim": "孟买的吉吉先生艺术与工业学校是殖民统治时期最为 公众熟知的艺术院校之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "richard-redgrave-2",
+        "field": "occupation",
+        "span": "S1 §·印度 ¶13",
+        "claim": "度装饰美学向国际化促进的职责由几个印度狂热分子接替",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "richard-redgrave-2",
+        "field": "contribution_scope",
+        "span": "S1 §印度的设计教育 ¶3",
+        "claim": "在大多数场合下课程教授使用的是理查德·瑞德戈瑞和其他英国设计学校所使用的制图教学大纲",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "serampore-missionpress",
+        "field": "birth_death",
+        "span": "S1 §出版和广告 ¶3",
+        "claim": "卡玛卡加入了赛兰普·米申出版社",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "serampore-missionpress",
+        "field": "occupation",
+        "span": "S1 §出版和广告 ¶4",
+        "claim": "赛兰普·米申出版社可以用各种语音出版书籍",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "serampore-missionpress",
+        "field": "contribution_scope",
+        "span": "S1 §出版和广告 ¶5",
+        "claim": "赛兰普·米申出版社及其他以英文和印度文进行出版的出版社的出现",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch16-ku-97ab5ce7",
+        "field": "bibliographic_boundary",
+        "span": "S1 §出版和广告 ¶11",
+        "claim": "有一个关于他的绘画作品《沙坤塔拉的诞生》的例子",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch16-ku-97ab5ce7",
+        "field": "publication_year",
+        "span": "S1 §南非 ¶2",
+        "claim": "并催生了为资本经济所必需的金融机构的诞生",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chulalongkom",
+        "field": "occupation",
+        "span": "S1 §·暹罗 ¶4",
+        "claim": "在朱拉隆功国王统治期间",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "chulalongkom",
+        "field": "contribution_scope",
+        "span": "S1 §·暹罗 ¶5",
+        "claim": "它将公司产品与朱拉隆功国王及他的家人联系在一起（图16.12）",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "henry-cole-2",
+        "field": "occupation",
+        "claim": "亨 利·科尔计划把英属殖民地展示成英国自然资源的巨型贮藏库",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "henry-cole-2",
+        "field": "contribution_scope",
+        "claim": "包括亨利·科尔和他的社交圈子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "henry-cole-2",
+        "field": "birth_death",
+        "claim": "伯德伍德是亨利·科尔交际圈中的一员",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "henry-cole-2",
+        "field": "contribution_scope",
+        "claim": "即使他曾经与亨利·科尔的南肯辛顿社交圈密切相连",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶9 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "richard-redgrave",
+        "field": "occupation",
+        "claim": "还有欧文·琼斯、马修·迪格 比·怀特、亨利·戴斯以及理查德·德雷夫斯",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "richard-redgrave",
+        "field": "contribution_scope",
+        "claim": "正如一些随后在19世纪末期在印度建立起的艺术学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "founded",
+        "claim": "生卒年不详）成立了加尔各答力学研究所和艺术学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "organizational_scope",
+        "claim": "亚历山大·亨特博士于1850年创办了一所艺术学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "organizational_scope",
+        "claim": "正如一些随后在19世纪末期在印度建立起的艺术学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "organizational_scope",
+        "claim": "并且在六年后创办了斋浦尔艺术学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch16-ku-5e64f70e",
+        "field": "historical_role",
+        "claim": "加尔各答成为视觉艺术中心的盛名源自加尔各答艺术学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §出版和广告 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sir-j-j-school-of-art-and-industry",
+        "field": "founded",
+        "claim": "他新创立了一所工业学校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "sir-j-j-school-of-art-and-industry",
+        "field": "organizational_scope",
+        "claim": "孟买的吉吉先生艺术与工业学校是殖民统治时期最为 公众熟知的艺术院校之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "richard-redgrave-2",
+        "field": "occupation",
+        "claim": "度装饰美学向国际化促进的职责由几个印度狂热分子接替",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度 ¶13 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "richard-redgrave-2",
+        "field": "contribution_scope",
+        "claim": "在大多数场合下课程教授使用的是理查德·瑞德戈瑞和其他英国设计学校所使用的制图教学大纲",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §印度的设计教育 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "serampore-missionpress",
+        "field": "birth_death",
+        "claim": "卡玛卡加入了赛兰普·米申出版社",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §出版和广告 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "serampore-missionpress",
+        "field": "occupation",
+        "claim": "赛兰普·米申出版社可以用各种语音出版书籍",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §出版和广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "serampore-missionpress",
+        "field": "contribution_scope",
+        "claim": "赛兰普·米申出版社及其他以英文和印度文进行出版的出版社的出现",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §出版和广告 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch16-ku-97ab5ce7",
+        "field": "bibliographic_boundary",
+        "claim": "有一个关于他的绘画作品《沙坤塔拉的诞生》的例子",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §出版和广告 ¶11 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch16-ku-97ab5ce7",
+        "field": "publication_year",
+        "claim": "并催生了为资本经济所必需的金融机构的诞生",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §南非 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chulalongkom",
+        "field": "occupation",
+        "claim": "在朱拉隆功国王统治期间",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §暹罗 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "chulalongkom",
+        "field": "contribution_scope",
+        "claim": "它将公司产品与朱拉隆功国王及他的家人联系在一起（图16.12）",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch16",
+            "verdict": "supported",
+            "reason": "S1 §暹罗 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

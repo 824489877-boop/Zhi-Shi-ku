@@ -1,0 +1,2163 @@
+{
+  "chapter": 34,
+  "title": "第34章 亚洲：印度、缅甸及其他地区",
+  "source": "step3/source/chapter-34.md",
+  "sha256": "6565bc669d6027f4f1073b3a14b129cc44f1375ba7d5b2be6db2f15b9873f07f",
+  "cards": [
+    {
+      "slug": "ch34-ku-42ccd020",
+      "path": "step3/build/units/publications/ch34-ku-42ccd020.md",
+      "ku_id": "units/publications/ch34-ku-42ccd020",
+      "type": "publication",
+      "doc_id": "ch34",
+      "title": "抵制英国货运动（第34章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "maples-co",
+      "path": "step3/build/units/persons/maples-co.md",
+      "ku_id": "units/persons/maples-co",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "限公司（Maples & Co）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "indian-national-congress",
+      "path": "step3/build/units/persons/indian-national-congress.md",
+      "ku_id": "units/persons/indian-national-congress",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "印度国民大会党（Indian National Congress）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "j-j-school-of-art",
+      "path": "step3/build/units/institutions/j-j-school-of-art.md",
+      "ku_id": "units/institutions/j-j-school-of-art",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "艺校（J.J.School of Art）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ch34-ku-982bb8a3",
+      "path": "step3/build/units/publications/ch34-ku-982bb8a3.md",
+      "ku_id": "units/publications/ch34-ku-982bb8a3",
+      "type": "publication",
+      "doc_id": "ch34",
+      "title": "印度工匠（第34章原文术语）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "s-balaram",
+      "path": "step3/build/units/persons/s-balaram.md",
+      "ku_id": "units/persons/s-balaram",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "巴拉拉姆（S. Balaram）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kalyan",
+      "path": "step3/build/units/publications/kalyan.md",
+      "ku_id": "units/publications/kalyan",
+      "type": "publication",
+      "doc_id": "ch34",
+      "title": "卡利安（Kalyan）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "kodak-3",
+      "path": "step3/build/units/institutions/kodak-3.md",
+      "ku_id": "units/institutions/kodak-3",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "柯达（Kodak）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "wadia-movietone",
+      "path": "step3/build/units/persons/wadia-movietone.md",
+      "ku_id": "units/persons/wadia-movietone",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "声电影公司（Wadia Movietone）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tiger-balm",
+      "path": "step3/build/units/persons/tiger-balm.md",
+      "ku_id": "units/persons/tiger-balm",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "虎标万金油（Tiger Balm）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "r-c-dutt",
+      "path": "step3/build/units/institutions/r-c-dutt.md",
+      "ku_id": "units/institutions/r-c-dutt",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "达特（R.C.Dutt）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kipling",
+      "path": "step3/build/units/institutions/kipling.md",
+      "ku_id": "units/institutions/kipling",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "吉卜林（Kipling）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "birdwood",
+      "path": "step3/build/units/institutions/birdwood.md",
+      "ku_id": "units/institutions/birdwood",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "伯德伍德（Birdwood）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mysore",
+      "path": "step3/build/units/institutions/mysore.md",
+      "ku_id": "units/institutions/mysore",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "担任迈索尔（Mysore）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "paisa-fund-glass-works",
+      "path": "step3/build/units/persons/paisa-fund-glass-works.md",
+      "ku_id": "units/persons/paisa-fund-glass-works",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "派萨基金玻璃工坊（Paisa Fund Glass Works）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "tata-iron-and-steel-company-tisco",
+      "path": "step3/build/units/institutions/tata-iron-and-steel-company-tisco.md",
+      "ku_id": "units/institutions/tata-iron-and-steel-company-tisco",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "塔塔钢铁公司（Tata Iron and Steel Company, TISCO）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kajri-jain",
+      "path": "step3/build/units/persons/kajri-jain.md",
+      "ku_id": "units/persons/kajri-jain",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "卡贾力·杰恩（Kajri Jain）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "d-g-phalke",
+      "path": "step3/build/units/institutions/d-g-phalke.md",
+      "ku_id": "units/institutions/d-g-phalke",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "帕克（D.G.Phalke）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "baburao-painter",
+      "path": "step3/build/units/persons/baburao-painter.md",
+      "ku_id": "units/persons/baburao-painter",
+      "type": "person",
+      "doc_id": "ch34",
+      "title": "巴伯拉·佩因特（Baburao Painter）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kalyan-khajina",
+      "path": "step3/build/units/publications/kalyan-khajina.md",
+      "ku_id": "units/publications/kalyan-khajina",
+      "type": "publication",
+      "doc_id": "ch34",
+      "title": "珍宝（Kalyan Khajina）",
+      "non_factual_fields": [
+        "bibliographic_boundary"
+      ],
+      "bibliographic_fields": [
+        "publication_year"
+      ]
+    },
+    {
+      "slug": "ch34-ku-0c72d729",
+      "path": "step3/build/units/institutions/ch34-ku-0c72d729.md",
+      "ku_id": "units/institutions/ch34-ku-0c72d729",
+      "type": "institution",
+      "doc_id": "ch34",
+      "title": "电影海报（第34章原文术语）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    }
+  ],
+  "evidence": [
+    {
+      "card": "r-c-dutt",
+      "field": "historical_role",
+      "span": "S1 §抵制英国货运动 ¶2",
+      "quote": "甚至是R.C.达特（R.C.Dutt），这位早期的工业化支持者与接触的经济历史学家，在他那完成于1902年至1904年间，令人印象深刻的著作《印度的经济史》（Economic History of India）中也认为，印度人在自己的田地或织机上的工作所得，远甚于他们为地主劳动或是成为大工厂的雇工。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "r-c-dutt",
+      "field": "functions",
+      "span": "S1 §工业化：印度的回应 ¶3",
+      "quote": "1905年，当印度工业协会的活动开始减弱时，一个新的组织——印度工业会议接管了协会促进印度工业化的使命，经济历史学家和激进主义者R.C.达特是其第一任主席，成员们在年会上提交了与印度国民大会党合并的方案，由于其主导者为西化的印度商人，因此在第一年的工作中，他们尽可能地避开了遍及孟加拉地区的抵制英国货运动战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch34-ku-982bb8a3",
+      "field": "publication_year",
+      "span": "S1 §东方学专家和手工浪漫主义 ¶6",
+      "quote": "这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》（The Indian Craftsman）中，阿什比为此书撰写了前言，文中投射于印度的所有理想都是他认为欧洲已经失去了的，阿什比不仅预见了被他称为“伟大的 “机械工业城”最终的崩塌，同时也宣称印度所拥有的基本原则及持久的秩序更令人敬佩。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch34-ku-982bb8a3",
+      "field": "core_arguments",
+      "span": "S1 §东方学专家和手工浪漫主义 ¶8",
+      "quote": "库马拉斯瓦米还认为，印度工匠在迎合游客市场，以及为了满足英籍印度人的需要而制作低劣的英国品味仿制品时，已经自降身价了。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "ch34-ku-982bb8a3",
+      "field": "bibliographic_boundary",
+      "span": "S1 §工业化：英国政策 ¶8",
+      "quote": "查特顿相信，印度工匠们应当懂得所有能够获得成功的方式，如资金、组织技术以及适当的工具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch34-ku-42ccd020",
+      "field": "publication_year",
+      "span": "S1 §抵制英国货运动 ¶3",
+      "quote": "直到1903年，自19世纪晚期就已出现的“抵制英国货运动”，或称自立运动才得到了广泛传播，尤其是在孟加拉，自1905年英国政府决定将这里划分为两个区域之后，运动的火苗开始点燃。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "ch34-ku-42ccd020",
+      "field": "bibliographic_boundary",
+      "span": "S1 §抵制英国货运动 ¶4",
+      "quote": "“抵制英国货运动”并非仅有一条策略，它的部分想法是开始新工业，另一些则是倾向于强化本土手工艺人。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch34-ku-42ccd020",
+      "field": "contents",
+      "span": "S1 §抵制英国货运动 ¶4",
+      "quote": "自19世纪90年代开始，人们通过参加展览及开设类似于英国货商场的商店来推广国产货，英国货商场建立于1891年，一年之后，印度商店也随之成立，到了1905年分区之后，加尔各答的“抵制英国货运动”商店数量",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch34-ku-42ccd020",
+      "field": "contents",
+      "span": "S1 §抵制英国货运动 ¶6",
+      "quote": "在“抵制英国货运动”的店铺中销售状况最好的产品当属餐具、陶瓷及某些布料。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch34-ku-42ccd020",
+      "field": "contents",
+      "span": "S1 §抵制英国货运动 ¶6",
+      "quote": "少数纺织厂由于资金短缺而仅能勉强维持，但它们在“抵制英国货运动”中获得了最大的成功。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maples-co",
+      "field": "occupation",
+      "span": "S1 §国外设计师和印度消费者 ¶3",
+      "quote": "如华林 & 吉洛（Waring & Gillow）和梅普尔斯有限公司（Maples & Co.）这样的英国家具公司和室内装潢师都在印度设有陈列室及代理人，他们为这些宫殿提供了陈设。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maples-co",
+      "field": "contribution_scope",
+      "span": "S1 §国外设计师和印度消费者 ¶7",
+      "quote": "一战之后，中产阶级虽然在总人口中仍然仅占很少的比例，但他们的数量却有了显著的提高，他们推动了如家具、灯具这类廉价的大批量产品在市场上的发展，在上个世纪20年代末期，孟买兴建了许多有着艺术装饰风格的现代住宅，常驻印度的英国家具公司，如约翰·罗伯特有限公司（John Roberts & Co.）、麦肯齐（McKenzie's）以及威廉·杰克斯有限公司（William Jacks & Co.）都大力推动了艺术装饰风格家具进入新住宅的步伐，他们的员工中包括受过良好训练的欧洲装潢设计师，这些人能够帮助他们的客户选择购买顺应时代趋势的家具产品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maples-co",
+      "field": "contribution_scope",
+      "span": "S1 §工业化：印度的回应 ¶4",
+      "quote": "例如，印度钢铁和金属制品有限公司生产圆铁钉、铁丝网及其他相关商品，1908年成立的派萨基金玻璃工坊（the Paisa Fund Glass Works）位于马哈拉施特拉邦的德来冈市，是第一家以玻璃容 器生产为主的工厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maples-co",
+      "field": "contribution_scope",
+      "span": "S1 §工业化：印度的回应 ¶5",
+      "quote": "其他企业包括1920年成立的孟加拉防水材料有限公司，这里生产一种名为“鸭背”（Duck back）的橡胶产品；1932年成立的孟加拉电灯工坊；20世纪30年代成立的加尔各答风扇工坊；以及1933年成立的印度手电筒制造公司。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "maples-co",
+      "field": "contribution_scope",
+      "span": "S1 §工业化：印度的回应 ¶8",
+      "quote": "如同国外的大型企业一样，塔塔公司在发展中还需要一些能够生产钢铁制品的公司，其中一些也取得了显著的成功，如上述开始于20 世纪30年代的印度钢铁和金属制品有限公司，是以一家10年前倒闭的公司为基础建立的。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "indian-national-congress",
+      "field": "occupation",
+      "span": "S1 §甘地与“印度土布”的政治 ¶3",
+      "quote": "1921年，甘地说服了印度国民大会党（the Indian National Congress）不仅接受“自治”作为主要的工作目标，还认识到“抵制英国货运动”是一项具有价值的政治策略。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "indian-national-congress",
+      "field": "contribution_scope",
+      "span": "S1 §甘地与“印度土布”的政治 ¶5",
+      "quote": "到了1921年，印度国民大会党的所有成员都穿着土布服装，此后，这种服装就成了印度独立后的第一位总理贾瓦拉哈尔·尼赫鲁（Jawaharlal Nehru）所说的“自由的制服”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "indian-national-congress",
+      "field": "contribution_scope",
+      "span": "S1 §工业化：英国政策 ¶5",
+      "quote": "这个项目毫无疑问是成功的，同时也为马德拉斯的私人企业奠定了基础，在此之后，爱德利·诺顿（Eardley Norton）创立了印度铝制品公司，它是印度国民大会党的有力支持者，这也启发了其他企业在成立时便懂得以成熟的手工技巧为基础，例如，其中生产水袋、鞋子的制革厂就使用了化学制皮技术中的铬鞣法，这种技术很快就在印度得到了广泛的应用。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "indian-national-congress",
+      "field": "contribution_scope",
+      "span": "S1 §工业化：印度的回应 ¶1",
+      "quote": "在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "indian-national-congress",
+      "field": "contribution_scope",
+      "span": "S1 §工业化：印度的回应 ¶2",
+      "quote": "1900 年，印度国民大会党成立了一个工业委员会，次年开始以工业展览作为每次会议的一部分，1904 年，科学与工业教育促进协会的出现对于工业企业而言是一项重要的刺激，其主要任务是提供资金将印度学生送到海外接受技术教育，它提供了一大笔奖学金，许多学生学成回国后便开始创业，与 E. B. 哈弗尔以及其他英国的艺术教育者不同，民族主义者依然批评艺术学校将重心放在工匠技术的提高上，他们宣称，印度已经拥有足够的工匠训练了，培植大型工厂显然比技术教育更为重要，工厂中应当招聘设计师和工程师，生产出足以与英国进口商品抗衡的产品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "s-balaram",
+      "field": "occupation",
+      "span": "S1 §甘地与“印度土布”的政治 ¶6",
+      "quote": "正如设计学者 S. 巴拉拉姆（S. Balaram）所示，甘地为他身边的事物赋予了新意，印度土布就这样具有了象征性的意义。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "s-balaram",
+      "field": "contribution_scope",
+      "span": "S1 §甘地与“印度土布”的政治 ¶6",
+      "quote": "比如说，巴拉拉姆将甘地在政治动乱中的纺纱行为比作置身于战争之中的克利须那神（Lord Krishna，译者注：亦称“黑天”）在歌唱伟大史诗《摩呵婆多罗》（Mahabharataepic）中的《薄伽梵歌》（Bhagavad-Gita），他也将甘地影响上百万民众的能力归功于其运用象征及修辞手法的创举。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "s-balaram",
+      "field": "contribution_scope",
+      "span": "S1 §甘地与“印度土布”的政治 ¶7",
+      "quote": "在巴拉拉姆的辨析中，我们可以看到，甘地倡导的土布纺织并未令印度的经济得以独立，反而成为了一种自立的民族符号，从而鼓舞了无数人参与到反抗英国的斗争中来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kipling",
+      "field": "functions",
+      "span": "S1 §东方学专家和手工浪漫主义 ¶1",
+      "quote": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. 哈弗尔 在1884年至1891年担任马德拉斯的艺术学校主管时，一直强调印度设计及手工技艺的价值。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kipling",
+      "field": "historical_role",
+      "span": "S1 §甘地与“印度土布”的政治 ¶7",
+      "quote": "讽刺的是，虽然甘地借鉴了19至20世纪一些艺术院校改革者即手工艺理想主义者，如吉卜林（Kipling）、伯德伍德（Birdwood）、哈弗尔、库马拉斯瓦米对于欧洲工业文明的批判理念，但事实上，甘地对抗机器的决心与态度比这些人更大，同时，甘地也认识到，除非印度成为不再受英国统治的独立 国家，否则，就不可能有在平静村庄中吟唱着田园诗的艺术家。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "birdwood",
+      "field": "functions",
+      "span": "S1 §东方学专家和手工浪漫主义 ¶1",
+      "quote": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. 哈弗尔 在1884年至1891年担任马德拉斯的艺术学校主管时，一直强调印度设计及手工技艺的价值。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "birdwood",
+      "field": "historical_role",
+      "span": "S1 §甘地与“印度土布”的政治 ¶7",
+      "quote": "讽刺的是，虽然甘地借鉴了19至20世纪一些艺术院校改革者即手工艺理想主义者，如吉卜林（Kipling）、伯德伍德（Birdwood）、哈弗尔、库马拉斯瓦米对于欧洲工业文明的批判理念，但事实上，甘地对抗机器的决心与态度比这些人更大，同时，甘地也认识到，除非印度成为不再受英国统治的独立 国家，否则，就不可能有在平静村庄中吟唱着田园诗的艺术家。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "mysore",
+      "field": "functions",
+      "span": "S1 §工业化：英国政策 ¶6",
+      "quote": "此后，查特顿离开马德拉斯并担任迈索尔（Mysore）政府的顾问。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mysore",
+      "field": "founded",
+      "span": "S1 §工业化：印度的回应 ¶10",
+      "quote": "所有的公司都想做大，1940年，沃尔昌德还在迈索尔国王（the King of Mysore）的代表——高级官员米尔扎·伊斯梅尔（Mirza Ismail）的协助下成立了印度（斯坦）飞机公司（Hindustan Aircraft），为了在资金短缺的情况下为印度空军生产飞机，他卖掉了自己的股份，但迈索尔国王却不愿这样做，由于经验不足，他们决定将管理控制权交给英国。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "paisa-fund-glass-works",
+      "field": "occupation",
+      "span": "S1 §工业化：印度的回应 ¶4",
+      "quote": "例如，印度钢铁和金属制品有限公司生产圆铁钉、铁丝网及其他相关商品，1908年成立的派萨基金玻璃工坊（the Paisa Fund Glass Works）位于马哈拉施特拉邦的德来冈市，是第一家以玻璃容 器生产为主的工厂。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "paisa-fund-glass-works",
+      "field": "contribution_scope",
+      "span": "S1 §工业化：印度的回应 ¶4",
+      "quote": "由于重视出资训练自己的工人，派萨基金玻璃工坊逐渐扩展出多家由原雇员创建的工厂，其中包括1936年创办的印度境内最大的联合省玻璃厂，以及位于孟买地区的奥格尔和孟买玻璃工坊，此外，玻璃工业也在北方邦的菲罗扎巴德市逐渐成型，自1925年至1931年间，这里陆续成立了15家生产玻璃念珠及手镯的工厂，在灯具的生产方面也同样有了一定的进展。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tata-iron-and-steel-company-tisco",
+      "field": "products_services",
+      "span": "S1 §工业化：印度的回应 ¶6",
+      "quote": "面对众多困难，仅有少数公司能够扩展为大型企业，塔塔钢铁公司（Tata Iron and Steel Company, TISCO）是其中最为成功的，虽然它 只是一家钢铁生产者而非成品制造商，但塔塔完成并发展了众多生产钢铁制品或与之相关的子公司。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tata-iron-and-steel-company-tisco",
+      "field": "founded",
+      "span": "S1 §工业化：印度的回应 ¶7",
+      "quote": "首先，塔塔的大儿子经营着塔塔钢铁公司，他负责为公司寻找合适的成立地点，最终，工厂、职工住房以及其他设施都被安置于詹谢普尔（Jamshedpur）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "kajri-jain",
+      "field": "occupation",
+      "span": "S1 §版式、印刷以及广告 ¶4",
+      "quote": "正如卡贾力·杰恩（Kajri Jain）注意到的，这些杂志接近了更多不识字的民众，《卡利安》（Kalyan）是第一个在北印度出版并以全英文编辑为海外印度人传播宗教意象的刊物，杰恩认为它帮助解决了日常生活中的一些困境。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kajri-jain",
+      "field": "contribution_scope",
+      "span": "S1 §广告 ¶10",
+      "quote": "在故事里，黑天神被他的母亲指责，而在这幅月份牌中，母亲的形象被刻画为中产阶级家庭主妇，卡贾力·杰恩指出这种将神话与当代故事结合的",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kalyan",
+      "field": "core_arguments",
+      "span": "S1 §版式、印刷以及广告 ¶4",
+      "quote": "正如卡贾力·杰恩（Kajri Jain）注意到的，这些杂志接近了更多不识字的民众，《卡利安》（Kalyan）是第一个在北印度出版并以全英文编辑为海外印度人传播宗教意象的刊物，杰恩认为它帮助解决了日常生活中的一些困境。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "kalyan",
+      "field": "publication_year",
+      "span": "S1 §印度的电影海报 ¶3",
+      "quote": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》（Kalyan Khajina）是最早的电影海报之一，它采用了拉维·瓦尔马的审美观念，佩因特不仅是一名电影导演，还是一位海报设计师，他的图像策略沿用了19世纪戏剧海报中最为常见的手法，即对最为关键的场景进行描绘。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "kalyan",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印度的电影海报 ¶3",
+      "quote": "《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏，然后却发现其中并非藏有预期中的钱币而是一名女性（图34.08）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kodak-3",
+      "field": "products_services",
+      "span": "S1 §广告 ¶4",
+      "quote": "在英国的企业中，联合利华饼干厂（Lever and Associated Biscuit Manufacturers）旨在单独销售肥皂和饼干，捷克的巴塔公司（Bata）则致力于与本地的制革工厂和制鞋市场展开竞争，邓禄普（Dunlop）专注于轮胎制造，而通用电气（General Electric）与菲利普（Philips）则售卖灯泡，柯达（Kodak）也面对印度正处于上升期的中产阶级展开了相机的销售活动。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kodak-3",
+      "field": "functions",
+      "span": "S1 §广告 ¶15",
+      "quote": "柯达在1931年的手册中展现出了另一种不",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kodak-3",
+      "field": "historical_role",
+      "span": "S1 §广告 ¶19",
+      "quote": "同的方法，这是因为它的相机显然更具现代性而非传统性，手册中的图片描绘了一位被英国化了的印度女性手持柯达相机站立在耍蛇人的面前，在她身后，其他女性头顶陶罐正在行走，正如耍蛇人一样，他们在手持相机的现代女性形象的映衬下成为了印度文化充满异国情调的象征（图34.07）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "j-j-school-of-art",
+      "field": "functions",
+      "span": "S1 §广告 ¶12",
+      "quote": "杜兰代不仅是一位认真的画家，同时也是一位水彩艺术家，他为包括南印度铁路（South Indian Railway）在内的英国和印度公司创作了大量的广告，作为一位教科书、文学作品以及杂志的插画家，他曾就读于孟买的J.J.艺校（J.J.School of Art），之后在这里执教并担任校长，他还是印度的第一位导演。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-j-school-of-art",
+      "field": "organizational_scope",
+      "span": "S1 §印度的电影海报 ¶3",
+      "quote": "佩因特试图模仿孟买J.J.艺校中的那种现实主义风格，这也是当时许多艺术家在绘制广告海报时所使用的方法，但他没有接受过艺术训练，因此，他所表现出来的风格并非艺术学校中那些专业人士所要求的那样，其中便有在战后几年声名卓著的海报设计师拜德·维斯瓦纳坦（Bide",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-j-school-of-art",
+      "field": "organizational_scope",
+      "span": "S1 §印度的电影海报 ¶4",
+      "quote": "鉴于J.J.艺校毗邻新的电影制片厂，所以，为数众多的工业海报设计师在此学习也就不足为奇了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-j-school-of-art",
+      "field": "products_services",
+      "span": "S1 §印度的电影海报 ¶5",
+      "quote": "众多的工作室倾向于生产廉价的海报而无视视像的质量，但J.J.艺校中那些精熟于现实主义风格的艺术家们却提高了观影公众的审美水平。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "j-j-school-of-art",
+      "field": "historical_role",
+      "span": "S1 §印度的电影海报 ¶5",
+      "quote": "为了弥补没有接受过正统美术教育的缺陷，他求教于原J.J.艺校的学生，后任该校副校长的M.R.阿奇卡尔（M.R.Acharekar,1907—1979）， 为了增补收入，阿奇卡尔在受雇于普拉丹之后依然为瓦迪亚公司绘制海报，20世纪30年代期间，他与自己的一位学生莫拉克（Mirajkar）频繁地合作，把摄影与绘画合成为拼贴画。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "d-g-phalke",
+      "field": "functions",
+      "span": "S1 §印度的电影海报 ¶1",
+      "quote": "17年之后的1913年，D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja Harishchandra），其神话的戏剧视觉风格来自拉维·瓦尔马，而帕克对于瓦尔马绘画作品的了解始自其1905年在艺术家绘画工作室工作时的接触。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "d-g-phalke",
+      "field": "founded",
+      "span": "S1 §印度的电影海报 ¶1",
+      "quote": "1917年，帕克创办了印度电影公司，随后，此类公司便如雨后春笋般地出现了，如德林·甘吉林（Dhiren Ganguley）的莲花电影公司（Lotus Film Company）、巴伯拉·佩因特（Baburao Painter）的马哈施特拉邦电影公司（Maharashtra Film Company）、普拉 巴特电影公司（Prabhat Film Company）、孟买之音（Bombay Talkies）以及瓦迪亚有声电影公司（Wadia Movietone）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "baburao-painter",
+      "field": "occupation",
+      "span": "S1 §印度的电影海报 ¶1",
+      "quote": "1917年，帕克创办了印度电影公司，随后，此类公司便如雨后春笋般地出现了，如德林·甘吉林（Dhiren Ganguley）的莲花电影公司（Lotus Film Company）、巴伯拉·佩因特（Baburao Painter）的马哈施特拉邦电影公司（Maharashtra Film Company）、普拉 巴特电影公司（Prabhat Film Company）、孟买之音（Bombay Talkies）以及瓦迪亚有声电影公司（Wadia Movietone）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "baburao-painter",
+      "field": "contribution_scope",
+      "span": "S1 §印度的电影海报 ¶3",
+      "quote": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》（Kalyan Khajina）是最早的电影海报之一，它采用了拉维·瓦尔马的审美观念，佩因特不仅是一名电影导演，还是一位海报设计师，他的图像策略沿用了19世纪戏剧海报中最为常见的手法，即对最为关键的场景进行描绘。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "wadia-movietone",
+      "field": "occupation",
+      "span": "S1 §印度的电影海报 ¶1",
+      "quote": "1917年，帕克创办了印度电影公司，随后，此类公司便如雨后春笋般地出现了，如德林·甘吉林（Dhiren Ganguley）的莲花电影公司（Lotus Film Company）、巴伯拉·佩因特（Baburao Painter）的马哈施特拉邦电影公司（Maharashtra Film Company）、普拉 巴特电影公司（Prabhat Film Company）、孟买之音（Bombay Talkies）以及瓦迪亚有声电影公司（Wadia Movietone）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "wadia-movietone",
+      "field": "birth_death",
+      "span": "S1 §印度的电影海报 ¶5",
+      "quote": "1933年，在有声电影被引进两年之后，D.G.普拉丹（D.G.Pradhan，生卒不详）就为新成立的瓦迪亚有声电影公司设计了广告。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "wadia-movietone",
+      "field": "contribution_scope",
+      "span": "S1 §印度的电影海报 ¶6",
+      "quote": "在为萨加尔有声电影公司（Sagar Movitone Productions）出产的影片《麦德尔卡博士或妻子》（Dr. Madhurhika or Modern Wife）设计的手册封面上，J. 米斯特里（J. Mistry，生卒不详）运用了艺术装饰风格的字体，这种形式不仅被用于装饰英文文字，还在天城文中得到了应用，他还以喷枪表现装饰主义风格，描绘了一件近似于流线型机车的玻璃仪器。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kalyan-khajina",
+      "field": "publication_year",
+      "span": "S1 §印度的电影海报 ¶3",
+      "quote": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》（Kalyan Khajina）是最早的电影海报之一，它采用了拉维·瓦尔马的审美观念，佩因特不仅是一名电影导演，还是一位海报设计师，他的图像策略沿用了19世纪戏剧海报中最为常见的手法，即对最为关键的场景进行描绘。",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "kalyan-khajina",
+      "field": "bibliographic_boundary",
+      "span": "S1 §印度的电影海报 ¶3",
+      "quote": "《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏，然后却发现其中并非藏有预期中的钱币而是一名女性（图34.08）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tiger-balm",
+      "field": "birth_death",
+      "span": "S1 §·缅甸 ¶1",
+      "quote": "大多数中国人在东南亚从事小规模的地方贸易，但其中有一些受益于广泛的民族网络而成为了区域企业家，例如缅甸的胡文虎（Aw Boon Haw, 1882—1954），他的事业开始于仰光一家售卖传统中药的小店铺，这是他与兄弟从父亲那里继承的产业，一种名为“虎标万金油”（Tiger Balm）的缓解肌肉疼痛的药物是他的营销与传媒王国建立的中心。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "tiger-balm",
+      "field": "occupation",
+      "span": "S1 §·缅甸 ¶2",
+      "quote": "最初，胡文虎自己设计了虎标万金油的海报，但随后他便招聘了知名商业艺术家来打造自己的广告宣传，其中最为重要的便是香港月份牌设计师关蕙农。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tiger-balm",
+      "field": "contribution_scope",
+      "span": "S1 §·缅甸 ¶2",
+      "quote": "由于胡文虎积极的营销策略，虎标万金油成为了亚洲第一个在本土创始的区域性产品，随后，这种销售技巧也渐渐超越了如英美烟草公司（British American Tobacco Company）这类国外企业。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch34-ku-0c72d729",
+      "field": "functions",
+      "span": "S1 §印度的电影海报 ¶3",
+      "quote": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》（Kalyan Khajina）是最早的电影海报之一，它采用了拉维·瓦尔马的审美观念，佩因特不仅是一名电影导演，还是一位海报设计师，他的图像策略沿用了19世纪戏剧海报中最为常见的手法，即对最为关键的场景进行描绘。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ch34-ku-0c72d729",
+      "field": "organizational_scope",
+      "span": "S1 §印度的电影海报 ¶6",
+      "quote": "艺术装饰风格的图像通过电影海报进入了印度，这里的设计师们视这一风格为现代性的象征。",
+      "scope": "source_claim"
+    }
+  ],
+  "reviews": {
+    "evidence": [
+      {
+        "card": "r-c-dutt",
+        "field": "historical_role",
+        "span": "S1 §抵制英国货运动 ¶2",
+        "claim": "甚至是R.C.达特",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "r-c-dutt",
+        "field": "functions",
+        "span": "S1 §工业化：印度的回应 ¶3",
+        "claim": "经济历史学家和激进主义者R.C.达特是其第一任主席",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-982bb8a3",
+        "field": "publication_year",
+        "span": "S1 §东方学专家和手工浪漫主义 ¶6",
+        "claim": "这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-982bb8a3",
+        "field": "core_arguments",
+        "span": "S1 §东方学专家和手工浪漫主义 ¶8",
+        "claim": "印度工匠在迎合游客市场",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-982bb8a3",
+        "field": "bibliographic_boundary",
+        "span": "S1 §工业化：英国政策 ¶8",
+        "claim": "印度工匠们应当懂得所有能够获得成功的方式",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "publication_year",
+        "span": "S1 §抵制英国货运动 ¶3",
+        "claim": "自19世纪晚期就已出现的“抵制英国货运动”",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "bibliographic_boundary",
+        "span": "S1 §抵制英国货运动 ¶4",
+        "claim": "“抵制英国货运动”并非仅有一条策略",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "contents",
+        "span": "S1 §抵制英国货运动 ¶4",
+        "claim": "加尔各答的“抵制英国货运动”商店数量",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "contents",
+        "span": "S1 §抵制英国货运动 ¶6",
+        "claim": "在“抵制英国货运动”的店铺中销售状况最好的产品当属餐具、陶瓷及某些布料",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "contents",
+        "span": "S1 §抵制英国货运动 ¶6",
+        "claim": "但它们在“抵制英国货运动”中获得了最大的成功",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maples-co",
+        "field": "occupation",
+        "span": "S1 §国外设计师和印度消费者 ¶3",
+        "claim": "如华林 & 吉洛和梅普尔斯有限公司这样的英国家具公司和室内装潢师都在印度设有陈列室及代理人",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "span": "S1 §国外设计师和印度消费者 ¶7",
+        "claim": "如约翰·罗伯特有限公司、麦肯齐以及威廉·杰克斯有限公司都大力推动了艺术装饰风格家具进入新住宅的步伐",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "span": "S1 §工业化：印度的回应 ¶4",
+        "claim": "印度钢铁和金属制品有限公司生产圆铁钉、铁丝网及其他相关商品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "span": "S1 §工业化：印度的回应 ¶5",
+        "claim": "其他企业包括1920年成立的孟加拉防水材料有限公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "span": "S1 §工业化：印度的回应 ¶8",
+        "claim": "如上述开始于20 世纪30年代的印度钢铁和金属制品有限公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "occupation",
+        "span": "S1 §甘地与“印度土布”的政治 ¶3",
+        "claim": "甘地说服了印度国民大会党不仅接受“自治”作为主要的工作目标",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "span": "S1 §甘地与“印度土布”的政治 ¶5",
+        "claim": "印度国民大会党的所有成员都穿着土布服装",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "span": "S1 §工业化：英国政策 ¶5",
+        "claim": "它是印度国民大会党的有力支持者",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "span": "S1 §工业化：印度的回应 ¶1",
+        "claim": "印度国民大会党将本土手工业的衰弱归因于英国工业的入侵",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "span": "S1 §工业化：印度的回应 ¶2",
+        "claim": "印度国民大会党成立了一个工业委员会",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "s-balaram",
+        "field": "occupation",
+        "span": "S1 §甘地与“印度土布”的政治 ¶6",
+        "claim": "正如设计学者 S. 巴拉拉姆所示",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "s-balaram",
+        "field": "contribution_scope",
+        "span": "S1 §甘地与“印度土布”的政治 ¶6",
+        "claim": "巴拉拉姆将甘地在政治动乱中的纺纱行为比作置身于战争之中的克利须那神（Lord Krishna",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "s-balaram",
+        "field": "contribution_scope",
+        "span": "S1 §甘地与“印度土布”的政治 ¶7",
+        "claim": "在巴拉拉姆的辨析中",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kipling",
+        "field": "functions",
+        "span": "S1 §东方学专家和手工浪漫主义 ¶1",
+        "claim": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林和乔治·伯德伍德一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kipling",
+        "field": "historical_role",
+        "span": "S1 §甘地与“印度土布”的政治 ¶7",
+        "claim": "如吉卜林、伯德伍德、哈弗尔、库马拉斯瓦米对于欧洲工业文明的批判理念",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "birdwood",
+        "field": "functions",
+        "span": "S1 §东方学专家和手工浪漫主义 ¶1",
+        "claim": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林和乔治·伯德伍德一样",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "birdwood",
+        "field": "historical_role",
+        "span": "S1 §甘地与“印度土布”的政治 ¶7",
+        "claim": "如吉卜林、伯德伍德、哈弗尔、库马拉斯瓦米对于欧洲工业文明的批判理念",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mysore",
+        "field": "functions",
+        "span": "S1 §工业化：英国政策 ¶6",
+        "claim": "查特顿离开马德拉斯并担任迈索尔政府的顾问",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "mysore",
+        "field": "founded",
+        "span": "S1 §工业化：印度的回应 ¶10",
+        "claim": "为了在资金短缺的情况下为印度空军生产飞机",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "paisa-fund-glass-works",
+        "field": "occupation",
+        "span": "S1 §工业化：印度的回应 ¶4",
+        "claim": "1908年成立的派萨基金玻璃工坊位于马哈拉施特拉邦的德来冈市",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "paisa-fund-glass-works",
+        "field": "contribution_scope",
+        "span": "S1 §工业化：印度的回应 ¶4",
+        "claim": "派萨基金玻璃工坊逐渐扩展出多家由原雇员创建的工厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tata-iron-and-steel-company-tisco",
+        "field": "products_services",
+        "span": "S1 §工业化：印度的回应 ¶6",
+        "claim": "塔塔钢铁公司是其中最为成功的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tata-iron-and-steel-company-tisco",
+        "field": "founded",
+        "span": "S1 §工业化：印度的回应 ¶7",
+        "claim": "塔塔的大儿子经营着塔塔钢铁公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kajri-jain",
+        "field": "occupation",
+        "span": "S1 §版式、印刷以及广告 ¶4",
+        "claim": "正如卡贾力·杰恩注意到的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kajri-jain",
+        "field": "contribution_scope",
+        "span": "S1 §广告 ¶10",
+        "claim": "卡贾力·杰恩指出这种将神话与当代故事结合的",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kalyan",
+        "field": "core_arguments",
+        "span": "S1 §版式、印刷以及广告 ¶4",
+        "claim": "《卡利安》是第一个在北印度出版并以全英文编辑为海外印度人传播宗教意象的刊物",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kalyan",
+        "field": "publication_year",
+        "span": "S1 §印度的电影海报 ¶3",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kalyan",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印度的电影海报 ¶3",
+        "claim": "《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kodak-3",
+        "field": "products_services",
+        "span": "S1 §广告 ¶4",
+        "claim": "柯达也面对印度正处于上升期的中产阶级展开了相机的销售活动",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kodak-3",
+        "field": "functions",
+        "span": "S1 §广告 ¶15",
+        "claim": "柯达在1931年的手册中展现出了另一种不",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kodak-3",
+        "field": "historical_role",
+        "span": "S1 §广告 ¶19",
+        "claim": "手册中的图片描绘了一位被英国化了的印度女性手持柯达相机站立在耍蛇人的面前",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "functions",
+        "span": "S1 §广告 ¶12",
+        "claim": "他曾就读于孟买的J.J.艺校",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "organizational_scope",
+        "span": "S1 §印度的电影海报 ¶3",
+        "claim": "佩因特试图模仿孟买J.J.艺校中的那种现实主义风格",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "organizational_scope",
+        "span": "S1 §印度的电影海报 ¶4",
+        "claim": "鉴于J.J.艺校毗邻新的电影制片厂",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "products_services",
+        "span": "S1 §印度的电影海报 ¶5",
+        "claim": "但J.J.艺校中那些精熟于现实主义风格的艺术家们却提高了观影公众的审美水平",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "historical_role",
+        "span": "S1 §印度的电影海报 ¶5",
+        "claim": "他求教于原J.J.艺校的学生",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "d-g-phalke",
+        "field": "functions",
+        "span": "S1 §印度的电影海报 ¶1",
+        "claim": "而帕克对于瓦尔马绘画作品的了解始自其1905年在艺术家绘画工作室工作时的接触",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "d-g-phalke",
+        "field": "founded",
+        "span": "S1 §印度的电影海报 ¶1",
+        "claim": "帕克创办了印度电影公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "baburao-painter",
+        "field": "occupation",
+        "span": "S1 §印度的电影海报 ¶1",
+        "claim": "如德林·甘吉林的莲花电影公司、巴伯拉·佩因特的马哈施特拉邦电影公司、普拉 巴特电影公司、孟买之音以及瓦迪亚有声电影公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "baburao-painter",
+        "field": "contribution_scope",
+        "span": "S1 §印度的电影海报 ¶3",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wadia-movietone",
+        "field": "occupation",
+        "span": "S1 §印度的电影海报 ¶1",
+        "claim": "如德林·甘吉林的莲花电影公司、巴伯拉·佩因特的马哈施特拉邦电影公司、普拉 巴特电影公司、孟买之音以及瓦迪亚有声电影公司",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wadia-movietone",
+        "field": "birth_death",
+        "span": "S1 §印度的电影海报 ¶5",
+        "claim": "生卒不详）就为新成立的瓦迪亚有声电影公司设计了广告",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "wadia-movietone",
+        "field": "contribution_scope",
+        "span": "S1 §印度的电影海报 ¶6",
+        "claim": "在为萨加尔有声电影公司出产的影片《麦德尔卡博士或妻子》设计的手册封面上",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kalyan-khajina",
+        "field": "publication_year",
+        "span": "S1 §印度的电影海报 ¶3",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "kalyan-khajina",
+        "field": "bibliographic_boundary",
+        "span": "S1 §印度的电影海报 ¶3",
+        "claim": "《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tiger-balm",
+        "field": "birth_death",
+        "span": "S1 §·缅甸 ¶1",
+        "claim": "一种名为“虎标万金油”的缓解肌肉疼痛的药物是他的营销与传媒王国建立的中心",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tiger-balm",
+        "field": "occupation",
+        "span": "S1 §·缅甸 ¶2",
+        "claim": "胡文虎自己设计了虎标万金油的海报",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "tiger-balm",
+        "field": "contribution_scope",
+        "span": "S1 §·缅甸 ¶2",
+        "claim": "虎标万金油成为了亚洲第一个在本土创始的区域性产品",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-0c72d729",
+        "field": "functions",
+        "span": "S1 §印度的电影海报 ¶3",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      },
+      {
+        "card": "ch34-ku-0c72d729",
+        "field": "organizational_scope",
+        "span": "S1 §印度的电影海报 ¶6",
+        "claim": "艺术装饰风格的图像通过电影海报进入了印度",
+        "stance": "supports",
+        "support_review": "confirmed",
+        "reviewed": true,
+        "method": "quote_verbatim+semantic_reading",
+        "note": "逐字引文定位到本章节段；值为原文分句"
+      }
+    ],
+    "claims": [
+      {
+        "card": "r-c-dutt",
+        "field": "historical_role",
+        "claim": "甚至是R.C.达特",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §抵制英国货运动 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "r-c-dutt",
+        "field": "functions",
+        "claim": "经济历史学家和激进主义者R.C.达特是其第一任主席",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §工业化：印度的回应 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch34-ku-982bb8a3",
+        "field": "publication_year",
+        "claim": "这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》中",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §东方学专家和手工浪漫主义 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch34-ku-982bb8a3",
+        "field": "core_arguments",
+        "claim": "印度工匠在迎合游客市场",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §东方学专家和手工浪漫主义 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "ch34-ku-982bb8a3",
+        "field": "bibliographic_boundary",
+        "claim": "印度工匠们应当懂得所有能够获得成功的方式",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：英国政策 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "publication_year",
+        "claim": "自19世纪晚期就已出现的“抵制英国货运动”",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §抵制英国货运动 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "bibliographic_boundary",
+        "claim": "“抵制英国货运动”并非仅有一条策略",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §抵制英国货运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "contents",
+        "claim": "加尔各答的“抵制英国货运动”商店数量",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §抵制英国货运动 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "contents",
+        "claim": "在“抵制英国货运动”的店铺中销售状况最好的产品当属餐具、陶瓷及某些布料",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §抵制英国货运动 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch34-ku-42ccd020",
+        "field": "contents",
+        "claim": "但它们在“抵制英国货运动”中获得了最大的成功",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §抵制英国货运动 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maples-co",
+        "field": "occupation",
+        "claim": "如华林 & 吉洛和梅普尔斯有限公司这样的英国家具公司和室内装潢师都在印度设有陈列室及代理人",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §国外设计师和印度消费者 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "claim": "如约翰·罗伯特有限公司、麦肯齐以及威廉·杰克斯有限公司都大力推动了艺术装饰风格家具进入新住宅的步伐",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §国外设计师和印度消费者 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "claim": "印度钢铁和金属制品有限公司生产圆铁钉、铁丝网及其他相关商品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "claim": "其他企业包括1920年成立的孟加拉防水材料有限公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "maples-co",
+        "field": "contribution_scope",
+        "claim": "如上述开始于20 世纪30年代的印度钢铁和金属制品有限公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶8 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "occupation",
+        "claim": "甘地说服了印度国民大会党不仅接受“自治”作为主要的工作目标",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §甘地与“印度土布”的政治 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "claim": "印度国民大会党的所有成员都穿着土布服装",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §甘地与“印度土布”的政治 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "claim": "它是印度国民大会党的有力支持者",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：英国政策 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "claim": "印度国民大会党将本土手工业的衰弱归因于英国工业的入侵",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "indian-national-congress",
+        "field": "contribution_scope",
+        "claim": "印度国民大会党成立了一个工业委员会",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "s-balaram",
+        "field": "occupation",
+        "claim": "正如设计学者 S. 巴拉拉姆所示",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §甘地与“印度土布”的政治 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "s-balaram",
+        "field": "contribution_scope",
+        "claim": "巴拉拉姆将甘地在政治动乱中的纺纱行为比作置身于战争之中的克利须那神（Lord Krishna",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §甘地与“印度土布”的政治 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "s-balaram",
+        "field": "contribution_scope",
+        "claim": "在巴拉拉姆的辨析中",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §甘地与“印度土布”的政治 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kipling",
+        "field": "functions",
+        "claim": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林和乔治·伯德伍德一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §东方学专家和手工浪漫主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kipling",
+        "field": "historical_role",
+        "claim": "如吉卜林、伯德伍德、哈弗尔、库马拉斯瓦米对于欧洲工业文明的批判理念",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §甘地与“印度土布”的政治 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "birdwood",
+        "field": "functions",
+        "claim": "如同追随其后的艺术管理者约翰·洛克亚德·吉卜林和乔治·伯德伍德一样",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §东方学专家和手工浪漫主义 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "birdwood",
+        "field": "historical_role",
+        "claim": "如吉卜林、伯德伍德、哈弗尔、库马拉斯瓦米对于欧洲工业文明的批判理念",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §甘地与“印度土布”的政治 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "mysore",
+        "field": "functions",
+        "claim": "查特顿离开马德拉斯并担任迈索尔政府的顾问",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：英国政策 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "mysore",
+        "field": "founded",
+        "claim": "为了在资金短缺的情况下为印度空军生产飞机",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "paisa-fund-glass-works",
+        "field": "occupation",
+        "claim": "1908年成立的派萨基金玻璃工坊位于马哈拉施特拉邦的德来冈市",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "paisa-fund-glass-works",
+        "field": "contribution_scope",
+        "claim": "派萨基金玻璃工坊逐渐扩展出多家由原雇员创建的工厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tata-iron-and-steel-company-tisco",
+        "field": "products_services",
+        "claim": "塔塔钢铁公司是其中最为成功的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tata-iron-and-steel-company-tisco",
+        "field": "founded",
+        "claim": "塔塔的大儿子经营着塔塔钢铁公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §工业化：印度的回应 ¶7 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kajri-jain",
+        "field": "occupation",
+        "claim": "正如卡贾力·杰恩注意到的",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §版式、印刷以及广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "kajri-jain",
+        "field": "contribution_scope",
+        "claim": "卡贾力·杰恩指出这种将神话与当代故事结合的",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶10 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kalyan",
+        "field": "core_arguments",
+        "claim": "《卡利安》是第一个在北印度出版并以全英文编辑为海外印度人传播宗教意象的刊物",
+        "outcome": "partial",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "partial",
+            "reason": "S1 §版式、印刷以及广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+      },
+      {
+        "card": "kalyan",
+        "field": "publication_year",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kalyan",
+        "field": "bibliographic_boundary",
+        "claim": "《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kodak-3",
+        "field": "products_services",
+        "claim": "柯达也面对印度正处于上升期的中产阶级展开了相机的销售活动",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kodak-3",
+        "field": "functions",
+        "claim": "柯达在1931年的手册中展现出了另一种不",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶15 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kodak-3",
+        "field": "historical_role",
+        "claim": "手册中的图片描绘了一位被英国化了的印度女性手持柯达相机站立在耍蛇人的面前",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶19 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "functions",
+        "claim": "他曾就读于孟买的J.J.艺校",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §广告 ¶12 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "organizational_scope",
+        "claim": "佩因特试图模仿孟买J.J.艺校中的那种现实主义风格",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "organizational_scope",
+        "claim": "鉴于J.J.艺校毗邻新的电影制片厂",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶4 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "products_services",
+        "claim": "但J.J.艺校中那些精熟于现实主义风格的艺术家们却提高了观影公众的审美水平",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "j-j-school-of-art",
+        "field": "historical_role",
+        "claim": "他求教于原J.J.艺校的学生",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "d-g-phalke",
+        "field": "functions",
+        "claim": "而帕克对于瓦尔马绘画作品的了解始自其1905年在艺术家绘画工作室工作时的接触",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "d-g-phalke",
+        "field": "founded",
+        "claim": "帕克创办了印度电影公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "baburao-painter",
+        "field": "occupation",
+        "claim": "如德林·甘吉林的莲花电影公司、巴伯拉·佩因特的马哈施特拉邦电影公司、普拉 巴特电影公司、孟买之音以及瓦迪亚有声电影公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "baburao-painter",
+        "field": "contribution_scope",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wadia-movietone",
+        "field": "occupation",
+        "claim": "如德林·甘吉林的莲花电影公司、巴伯拉·佩因特的马哈施特拉邦电影公司、普拉 巴特电影公司、孟买之音以及瓦迪亚有声电影公司",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wadia-movietone",
+        "field": "birth_death",
+        "claim": "生卒不详）就为新成立的瓦迪亚有声电影公司设计了广告",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶5 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "wadia-movietone",
+        "field": "contribution_scope",
+        "claim": "在为萨加尔有声电影公司出产的影片《麦德尔卡博士或妻子》设计的手册封面上",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kalyan-khajina",
+        "field": "publication_year",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "kalyan-khajina",
+        "field": "bibliographic_boundary",
+        "claim": "《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tiger-balm",
+        "field": "birth_death",
+        "claim": "一种名为“虎标万金油”的缓解肌肉疼痛的药物是他的营销与传媒王国建立的中心",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §缅甸 ¶1 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tiger-balm",
+        "field": "occupation",
+        "claim": "胡文虎自己设计了虎标万金油的海报",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §缅甸 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "tiger-balm",
+        "field": "contribution_scope",
+        "claim": "虎标万金油成为了亚洲第一个在本土创始的区域性产品",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §缅甸 ¶2 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch34-ku-0c72d729",
+        "field": "functions",
+        "claim": "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》是最早的电影海报之一",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶3 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      },
+      {
+        "card": "ch34-ku-0c72d729",
+        "field": "organizational_scope",
+        "claim": "艺术装饰风格的图像通过电影海报进入了印度",
+        "outcome": "supported",
+        "source_reviews": [
+          {
+            "source_id": "ch34",
+            "verdict": "supported",
+            "reason": "S1 §印度的电影海报 ¶6 原文逐字可回查"
+          }
+        ],
+        "reason": "来源直接陈述，逐字引文可回查"
+      }
+    ],
+    "bundles": []
+  }
+}

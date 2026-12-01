@@ -68,7 +68,7 @@ def run(label: str, cmd: list, kind: str, verbose: bool) -> dict:
     t0 = time.time()
     try:
         p = subprocess.run([PY] + cmd, cwd=str(ROOT), capture_output=True, text=True,
-                           encoding="utf-8", errors="replace", timeout=300)
+                           encoding="utf-8", errors="replace", timeout=600)
         code, out = p.returncode, (p.stdout or "") + (p.stderr or "")
     except subprocess.TimeoutExpired:
         code, out = 124, "超时（300 秒）"

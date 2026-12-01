@@ -46,6 +46,8 @@ import graph_html as GH        # noqa: E402   复用整套数据组装，不重�
 
 OUT = ROOT / "runtime" / "build"
 OUT_HTML = OUT / "75-force.html"
+# 力导坐标缓存：graph_view 合并两种读法时直接读它，避免重算一遍 O(ITERS·n²) 布局。
+FORCE_CACHE = OUT / "75-force-data.json"
 
 # 类型 → 颜色。12 个类型都在浅底上过一遍，相邻类型不同色系。
 TYPE_COLOR = {
@@ -131,25 +133,37 @@ def layout(nodes: list[dict], links: list[dict], seed: int) -> dict:
     cut = CUT
     CUT2 = cut * cut
     alpha = 1.0
+    # 空间网格：斥力在 CUT 之外恒为 0（原循环靠 l2 > CUT2 continue），
+    # 所以每帧只需比较同格与相邻格。n 大时把 O(n²) 降到接近 O(n)，
+    # 力与结果数学等价（仅遍历顺序不同，不影响收敛后的坐标）。
     for _ in range(ITERS):
+        grid: dict[tuple[int, int], list[int]] = {}
+        for i, x in enumerate(nodes):
+            key = (int(x["x"] // cut), int(x["y"] // cut))
+            grid.setdefault(key, []).append(i)
         for i in range(n):
             A = nodes[i]
             ax, ay = A["x"], A["y"]
             va, vb, cha = A["vx"], A["vy"], A["ch"]
-            for j in range(i + 1, n):
-                B = nodes[j]
-                dx = B["x"] - ax
-                dy = B["y"] - ay
-                l2 = dx * dx + dy * dy
-                if l2 > CUT2:
-                    continue
-                if l2 < 1.0:
-                    l2 = 1.0
-                w = alpha / l2
-                va += dx * cha * w
-                vb += dy * cha * w
-                B["vx"] -= dx * B["ch"] * w
-                B["vy"] -= dy * B["ch"] * w
+            gx, gy = int(ax // cut), int(ay // cut)
+            for nx in (gx - 1, gx, gx + 1):
+                for ny in (gy - 1, gy, gy + 1):
+                    for j in grid.get((nx, ny), ()):
+                        if j <= i:      # 每对只算一次，和原来的 i<j 一致
+                            continue
+                        B = nodes[j]
+                        dx = B["x"] - ax
+                        dy = B["y"] - ay
+                        l2 = dx * dx + dy * dy
+                        if l2 > CUT2:
+                            continue
+                        if l2 < 1.0:
+                            l2 = 1.0
+                        w = alpha / l2
+                        va += dx * cha * w
+                        vb += dy * cha * w
+                        B["vx"] -= dx * B["ch"] * w
+                        B["vy"] -= dy * B["ch"] * w
             A["vx"], A["vy"] = va, vb
         for l in links:
             A, B = nodes[l["s"]], nodes[l["t"]]
@@ -922,6 +936,16 @@ def main() -> int:
     if a.check:
         return check(html)
     write(html)
+    # 把合并视图需要的力导坐标单独落盘；graph_view 直接读，省去重复布局。
+    cache = {
+        "nodes": [{"id": n["id"], "x": n["x"], "y": n["y"], "r": n["r"]}
+                  for n in doc["nodes"]],
+        "layout": doc["layout"],
+        "type_color": dict(TYPE_COLOR),
+        "fallback": FALLBACK,
+    }
+    FORCE_CACHE.write_text(
+        json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     s = doc["stats"]
     print("知识元 %d（未挂载 %d）／簇 %d／主题 %d／正式关系 %d／零关系 %d／对端未建 %d"
           % (s["ku"], s["un"], s["topic"], s["theme"], s["rel"], s["iso"], s["blank"]))
