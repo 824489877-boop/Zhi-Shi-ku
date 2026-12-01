@@ -42,6 +42,7 @@ sys.path.insert(0, str(ROOT / "step6"))
 import graph as G              # noqa: E402
 import index as IX             # noqa: E402
 import structure_build as SB   # noqa: E402
+import graph_force as GF      # noqa: E402
 
 OUT = ROOT / "runtime" / "build"
 OUT_HTML = OUT / "74-graph.html"
@@ -282,7 +283,38 @@ def build_doc() -> dict:
         "bridges": ["%s —%s→ %s" % (b["from"], b["predicate"], b["to"]) for b in g["bridges"]],
         "pairing": g["stats"]["pairing"],
     }
+
+    # —— 力导坐标：与 graph_force 同源，挂 fx/fy/fr，两套布局并存 ——
+    fd = GF.force_of(payload)
+    fn = {n["id"]: n for n in fd["nodes"]}
+
+    def _put(obj, key):
+        n = fn.get(key)
+        if n:
+            obj["fx"], obj["fy"], obj["fr"] = n["x"], n["y"], n["r"]
+
+    _put(payload["domain"], "domain")
+    for t in payload["themes"]:
+        _put(t, "theme:" + t["id"])
+    for t in payload["topics"]:
+        _put(t, "topic:" + t["id"])
+    for c in payload["cards"]:
+        _put(c, c["id"])
+    for b in payload["blanks"]:
+        _put(b, "blank:" + b["id"])
+
+    xs0 = min(n["x"] - n["r"] for n in fd["nodes"])
+    ys0 = min(n["y"] - n["r"] for n in fd["nodes"])
+    xs1 = max(n["x"] + n["r"] for n in fd["nodes"])
+    ys1 = max(n["y"] + n["r"] for n in fd["nodes"])
+    payload["force_bbox"] = {"x0": round(xs0, 1), "y0": round(ys0, 1),
+                             "w": round(xs1 - xs0, 1), "h": round(ys1 - ys0, 1)}
+    payload["force_layout"] = fd["layout"]
+    payload["type_color"] = dict(GF.TYPE_COLOR)
+    payload["type_color"]["__fallback__"] = GF.FALLBACK
+    payload["meta"]["sub"] = payload["meta"]["sub"] + " · 一页两种读法：层级／力导"
     return payload
+
 
 
 def nodes_by_ku(g: dict, ku: str) -> str:
@@ -365,8 +397,13 @@ label.chk{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:
 label.chk input{accent-color:var(--blue);margin:0}
 button{padding:6px 12px;border:1px solid #d5e0ea;border-radius:6px;background:#fff;font-size:12.5px;color:#33475b;cursor:pointer}
 button:hover{border-color:var(--blue-l);color:var(--blue)}
-a.switch{padding:6px 11px;border:1px solid #d5e0ea;border-radius:6px;font-size:12.5px;color:#33475b;text-decoration:none}
-a.switch:hover{border-color:var(--blue-l);color:var(--blue)}
+/* 一个开关两种读法：分段控件比两个链接更像「同一个东西的两种看法」 */
+.seg{display:inline-flex;border:1px solid #d5e0ea;border-radius:6px;overflow:hidden;background:#fff}
+.seg button{border:0;border-radius:0;padding:6px 13px;background:transparent;font-size:12.5px;color:#5d7085}
+.seg button+button{border-left:1px solid #e3ebf3}
+.seg button.on{background:var(--blue-d);color:#fff;font-weight:600}
+.seg button.on:hover{color:#fff}
+.seg button:hover{color:var(--blue)}
 .legend{margin-top:9px;display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted);align-items:center}
 .legend i{display:inline-block;width:26px;height:0;border-top:1.5px solid #a9bccd;vertical-align:middle;margin-right:6px}
 .legend i.rel{border-top:1.5px dashed #9db6cc}
@@ -407,6 +444,12 @@ aside .hint{font-size:12px;color:var(--faint);line-height:1.7}
 .tp text{fill:#fff;font-size:11.5px}
 .card .dot{fill:var(--leaf);stroke:#fff;stroke-width:1.2}
 .card text{fill:#3a4c60;font-size:10.5px}
+/* 161 张卡挤在一屏里，缩到底时卡名只有 3px——不是信息，是噪点。
+   所以两种读法统一：缩够近了才画卡名；勾「卡片标签」可以强制全开。 */
+svg:not(.zoomed) .card text,svg:not(.zoomed) .blank text{opacity:0;transition:opacity .12s}
+svg.zoomed .card text,svg.zoomed .blank text,
+svg.lab .card text,svg.lab .blank text,
+.node.lit text,.node.sel text,.node.hit text{opacity:1}
 .blank .dot{fill:#fff;stroke:var(--faint);stroke-width:1.2;stroke-dasharray:2 1.6}
 .blank text{fill:var(--faint);font-size:10px;font-style:italic}
 .band{fill:none;stroke:#e2eaf2;stroke-width:1;stroke-dasharray:6 5}
@@ -438,6 +481,22 @@ button.active{border-color:var(--amber);color:var(--amber);background:#fdf6ec}
 .edge-rel.path{stroke:var(--amber);stroke-width:1.6;stroke-dasharray:none;opacity:.85}
 .desc{margin:2px 0 10px;font-size:12.5px;color:#3c4f63;line-height:1.72}
 .dis{margin:0 0 10px;font-size:12px;color:var(--muted);line-height:1.6}
+/* —— 力导读法（svg.force）：同一批节点换成圆点排布 —— */
+.modehint{margin:6px 0 0;font-size:12px;color:#7b8b9c}
+svg.force .node text{paint-order:stroke;stroke:#fbfcfd;stroke-width:2.6px;stroke-linejoin:round}
+svg.force .dom .dot{fill:var(--blue-d)}
+svg.force .th .dot{fill:var(--blue)}
+svg.force .tp .dot{fill:var(--blue-l)}
+svg.force .dom text{fill:#fff;font-size:13px;font-weight:600;stroke:none}
+svg.force .th text{fill:#1f3a5f;font-size:12.5px;font-weight:600}
+svg.force .tp text{fill:#2c5a86;font-size:10.5px;font-weight:600}
+svg.force .card text{fill:#3a4c60;font-size:10px}
+svg.force .blank text{fill:var(--faint);font-size:10px;font-style:italic}
+svg.force .node.sel .dot{stroke:#1f2d3d;stroke-width:2.2;stroke-opacity:.7}
+svg.force .node.sel text{fill:#1f2d3d;font-weight:600}
+svg.force .node.un .dot{fill:#dde6ee;stroke:#7f93a6;stroke-width:1.2;stroke-dasharray:2.4 1.8}
+svg.force .blank .dot{fill:#fff;stroke:var(--faint);stroke-width:1.2;stroke-dasharray:2 1.6}
+svg.force .edge-rel{opacity:.4}
 </style>
 </head>
 <body>
@@ -451,11 +510,15 @@ button.active{border-color:var(--amber);color:var(--amber);background:#fdf6ec}
       <label class="chk"><input type="checkbox" data-layer="rel" checked>正式关系</label>
       <label class="chk"><input type="checkbox" data-layer="blank" checked>对端未建</label>
       <label class="chk"><input type="checkbox" data-layer="brg" checked>桥边</label>
+      <label class="chk" title="力导模式下卡片标签默认隐藏，缩放或勾选后显示"><input type="checkbox" id="lab">卡片标签</label>
       <select id="ftype" title="按类型过滤知识元"><option value="">全部类型</option></select>
       <select id="fpred" title="按谓词过滤关系"><option value="">全部谓词</option></select>
       <button id="pathbtn" title="点两个知识元，找最短关系链">最短路径</button>
       <button id="reset">重置视图</button>
-      <a class="switch" href="76-view.html" title="同一页里切换层级／力导">一页切换 →</a>
+      <div class="seg" id="seg" role="group" aria-label="布局读法">
+        <button data-mode="tree" class="on" title="按归属排：域 › 题 › 簇 › 卡">层级</button>
+        <button data-mode="force" title="按关系排：有什么关系就被拉成什么样">力导</button>
+      </div>
       <span class="count" id="count"></span>
     </div>
     <div class="legend">
@@ -466,6 +529,7 @@ button.active{border-color:var(--amber);color:var(--amber);background:#fdf6ec}
       <span><i class="un"></i>未挂载（还没归簇）</span>
       <span>拖动平移 · 滚轮缩放 · 点击节点看判据</span>
     </div>
+    <p class="modehint" id="modehint"></p>
   </header>
   <main>
     <div id="stage">
@@ -497,104 +561,183 @@ const texts = (n, g, root) => {
   ls.forEach((s, i) => el('text', {x: n.x, y: y0 + i * 12.4, 'text-anchor': 'middle'}, g).textContent = s);
 };
 
-const pos = {};                       // id -> {x,y}
+const pos = {};                       // id -> 画边用的当前坐标
 const byId = {};
 const E = {struct: [], rel: [], blank: []};
+let MODE = 'tree';                    // 'tree' 层级 / 'force' 力导
+let lastSel = null;
+
+// 同一份数据两套坐标：层级是排出来的（x/y），力导是算出来的（fx/fy）。
+// 取哪套只看 MODE——所以筛选、搜索、面板、深链在两种读法下走的是同一条路。
+const at = n => (MODE === 'force' && n.fx !== undefined) ? {x: n.fx, y: n.fy} : {x: n.x, y: n.y};
+
+function clearStage() {
+  ['g-struct', 'g-rel', 'g-blank', 'g-nodes'].forEach(id => {
+    const g = document.getElementById(id);
+    while (g.firstChild) g.removeChild(g.firstChild);
+  });
+  E.struct.length = E.rel.length = E.blank.length = 0;
+  Object.keys(pos).forEach(k => delete pos[k]);
+  Object.keys(byId).forEach(k => delete byId[k]);
+}
 
 function draw() {
+  clearStage();
   const gS = document.getElementById('g-struct'),
         gR = document.getElementById('g-rel'),
         gB = document.getElementById('g-blank'),
         gN = document.getElementById('g-nodes');
+  const F = MODE === 'force';
+  SVG.classList.toggle('force', F);
 
   // 领域
   D.domain.lines = [D.domain.zh];
-  pos.domain = D.domain;
-  const gd = el('g', {class: 'node dom', 'data-id': 'domain', transform: ''}, gN);
-  box(D.domain, gd); texts(D.domain, gd); byId.domain = {kind: 'domain', d: D.domain};
+  const dp = at(D.domain);
+  pos.domain = Object.assign({}, D.domain, {x: dp.x, y: dp.y});
+  const gd = el('g', {class: 'node dom', 'data-id': 'domain'}, gN);
+  if (F) {
+    el('circle', {cx: dp.x, cy: dp.y, r: D.domain.fr || 30, class: 'dot'}, gd);
+    el('text', {x: dp.x, y: dp.y + 4.5, 'text-anchor': 'middle'}, gd).textContent = D.domain.zh;
+  } else { box(D.domain, gd); texts(D.domain, gd); }
+  byId.domain = {kind: 'domain', d: D.domain};
 
   // 主题
   D.themes.forEach(t => {
-    t.lines = [t.zh]; pos['theme:' + t.id] = t;
+    t.lines = [t.zh];
+    const p = at(t);
+    pos['theme:' + t.id] = Object.assign({}, t, {x: p.x, y: p.y});
     const g = el('g', {class: 'node th', 'data-id': 'theme:' + t.id}, gN);
-    box(t, g); texts(t, g); byId['theme:' + t.id] = {kind: 'theme', d: t};
+    if (F) {
+      el('circle', {cx: p.x, cy: p.y, r: t.fr || 19, class: 'dot'}, g);
+      el('text', {x: p.x, y: p.y - (t.fr || 19) - 6, 'text-anchor': 'middle'}, g).textContent = t.zh;
+    } else { box(t, g); texts(t, g); }
+    byId['theme:' + t.id] = {kind: 'theme', d: t};
   });
   // 簇
-  D.topics.forEach(t => {
-    pos['topic:' + t.id] = t;
+  D.topics.forEach((t, i) => {
+    const p = at(t);
+    pos['topic:' + t.id] = Object.assign({}, t, {x: p.x, y: p.y});
     const g = el('g', {class: 'node tp', 'data-id': 'topic:' + t.id}, gN);
-    box(t, g); texts(t, g); byId['topic:' + t.id] = {kind: 'topic', d: t};
+    if (F) {
+      el('circle', {cx: p.x, cy: p.y, r: t.fr || 12, class: 'dot'}, g);
+      // 簇挨得近，标签一上一下错开，能少一半压字
+      const r0 = t.fr || 12, dy = (i % 2 ? r0 + 13 : -(r0 + 5));
+      el('text', {x: p.x, y: p.y + dy, 'text-anchor': 'middle'}, g).textContent = t.zh;
+    } else { box(t, g); texts(t, g); }
+    byId['topic:' + t.id] = {kind: 'topic', d: t};
   });
   // 卡
   D.cards.forEach(c => {
-    pos[c.id] = c;
+    const p = at(c);
+    pos[c.id] = Object.assign({}, c, {x: p.x, y: p.y});
     const g = el('g', {class: 'node card' + (c.un ? ' un' : ''), 'data-id': c.id}, gN);
-    el('circle', {cx: c.x, cy: c.y, r: 4.2, class: 'dot'}, g);
-    const ls = c.lines, y0 = c.y + 15.5;
-    ls.forEach((s, i) => el('text', {x: c.x, y: y0 + i * 12, 'text-anchor': 'middle'}, g).textContent = s);
+    if (F) {
+      // 圆点大小和颜色是这张卡的「类型 × 连接数」，圆点本身就是读数，别统一成小球
+      const dot = el('circle', {cx: p.x, cy: p.y, r: c.fr || 5, class: 'dot'}, g);
+      if (!c.un) dot.setAttribute('style', 'fill:' + (D.type_color[c.type] || '#8d9aa8'));
+      el('text', {x: p.x, y: p.y - (c.fr || 5) - 4, 'text-anchor': 'middle'}, g).textContent = c.s;
+    } else {
+      el('circle', {cx: c.x, cy: c.y, r: 4.2, class: 'dot'}, g);
+      const y0 = c.y + 15.5;
+      c.lines.forEach((s, i) => el('text', {x: c.x, y: y0 + i * 12, 'text-anchor': 'middle'}, g).textContent = s);
+    }
     byId[c.id] = {kind: 'card', d: c};
   });
-  // 未挂载带：卡在、图在，只是没有簇归它。单列一条，免得被当成「图里漏了」
-  if (D.un && D.un.n) {
-    const yu = D.un.y - 34;
-    el('line', {x1: D.size.w * .02, y1: yu + 18, x2: D.size.w * .98, y2: yu + 18, class: 'band'}, gB);
-    el('text', {x: D.size.w * .02, y: yu, class: 'bandlab'}, gB)
-      .textContent = '尚未挂载主题（' + D.un.n + '）——卡在库里，还没有归到任何簇';
-  }
-  // 空节点
-  const yb = D.blanks.length ? D.blanks[0].y - 34 : 0;
-  if (D.blanks.length) {
-    el('line', {x1: D.size.w * .02, y1: yb + 18, x2: D.size.w * .98, y2: yb + 18, class: 'band'}, gB);
-    el('text', {x: D.size.w * .02, y: yb, class: 'bandlab'}, gB)
-      .textContent = '对端未建卡（' + D.blanks.length + '）——卡片里写了，库里还没有这张';
-  }
+  // 空节点（对端未建卡）
   D.blanks.forEach(b => {
-    pos['blank:' + b.id] = b;
-    const g = el('g', {class: 'node blank', 'data-id': 'blank:' + b.id}, gB);
-    el('circle', {cx: b.x, cy: b.y, r: 3.4, class: 'dot'}, g);
-    b.lines.forEach((s, i) => el('text', {x: b.x, y: b.y + 14 + i * 10.5, 'text-anchor': 'middle'}, g).textContent = s);
+    const p = at(b);
+    pos['blank:' + b.id] = Object.assign({}, b, {x: p.x, y: p.y});
+    const g = el('g', {class: 'node blank', 'data-id': 'blank:' + b.id}, gN);
+    if (F) {
+      el('circle', {cx: p.x, cy: p.y, r: b.fr || 5, class: 'dot'}, g);
+      el('text', {x: p.x, y: p.y - (b.fr || 5) - 4, 'text-anchor': 'middle'}, g).textContent = b.s;
+    } else {
+      el('circle', {cx: b.x, cy: b.y, r: 3.4, class: 'dot'}, g);
+      b.lines.forEach((s, i) => el('text', {x: b.x, y: b.y + 14 + i * 10.5, 'text-anchor': 'middle'}, g).textContent = s);
+    }
     byId['blank:' + b.id] = {kind: 'blank', d: b};
   });
 
+  // 图例带：层级图才有这两条带；力导里「未挂载」是被挤到外圈，不是排在末尾
+  if (!F) {
+    if (D.un && D.un.n) {
+      const yu = D.un.y - 34;
+      el('line', {x1: D.size.w * .02, y1: yu + 18, x2: D.size.w * .98, y2: yu + 18, class: 'band'}, gB);
+      el('text', {x: D.size.w * .02, y: yu, class: 'bandlab'}, gB)
+        .textContent = '尚未挂载主题（' + D.un.n + '）——卡在库里，还没有归到任何簇';
+    }
+    if (D.blanks.length) {
+      const yb = D.blanks[0].y - 34;
+      el('line', {x1: D.size.w * .02, y1: yb + 18, x2: D.size.w * .98, y2: yb + 18, class: 'band'}, gB);
+      el('text', {x: D.size.w * .02, y: yb, class: 'bandlab'}, gB)
+        .textContent = '对端未建卡（' + D.blanks.length + '）——卡片里写了，库里还没有这张';
+    }
+  }
+
   // 边
-  const edge = (a, b, cls) => {
-    if (!a || !b) return null;
-    const y1 = a.y + (a.h ? a.h / 2 : 6), y2 = b.y - (b.h ? b.h / 2 : 6);
-    if (y1 >= y2) return null;
-    return el('path', {d: `M${a.x},${y1} L${b.x},${y2}`, class: cls}, null);
-  };
-  D.struct.forEach(s => {
-    const p = edge(pos[s.s], pos[s.t], 'edge-struct');
-    if (p) { p.dataset.s = s.s; p.dataset.t = s.t; gS.appendChild(p); E.struct.push(p); }
-  });
-  D.edges.forEach(e => {
-    const a = pos[e.s], b = pos[e.t];
-    if (!a || !b) return;
-    const cls = 'edge-' + (e.k === 'blank' ? 'blank' : (e.br ? 'brg' : 'rel'));
-    const dx = b.x - a.x, dy = b.y - a.y;
-    const sag = Math.abs(dx) * .12 + 26;
-    const p = el('path', {d: `M${a.x},${a.y + 5} C${a.x + dx * .15},${a.y + sag} ${b.x - dx * .15},${b.y - sag} ${b.x},${b.y - 5}`,
-      class: cls, 'data-p': e.p}, null);
-    p.dataset.s = e.s; p.dataset.t = e.t;
-    (e.k === 'blank' ? gB : gR).appendChild(p);
-    (e.k === 'blank' ? E.blank : E.rel).push(p);
-  });
+  const link = (p, s, t) => { p.dataset.s = s; p.dataset.t = t; return p; };
+  if (F) {
+    // 力导里两点之间就是一条线：位置本身已经表达了关系，再画曲线是装饰
+    D.struct.forEach(s => {
+      const a = pos[s.s], b = pos[s.t];
+      if (!a || !b) return;
+      const p = link(el('path', {d: `M${a.x},${a.y} L${b.x},${b.y}`, class: 'edge-struct'}, null), s.s, s.t);
+      gS.appendChild(p); E.struct.push(p);
+    });
+    D.edges.forEach(e => {
+      const a = pos[e.s], b = pos[e.t];
+      if (!a || !b) return;
+      const cls = 'edge-' + (e.k === 'blank' ? 'blank' : (e.br ? 'brg' : 'rel'));
+      const p = link(el('path', {d: `M${a.x},${a.y} L${b.x},${b.y}`, class: cls, 'data-p': e.p}, null), e.s, e.t);
+      (e.k === 'blank' ? gB : gR).appendChild(p);
+      (e.k === 'blank' ? E.blank : E.rel).push(p);
+    });
+  } else {
+    const edge = (a, b, cls) => {
+      if (!a || !b) return null;
+      const y1 = a.y + (a.h ? a.h / 2 : 6), y2 = b.y - (b.h ? b.h / 2 : 6);
+      if (y1 >= y2) return null;
+      return el('path', {d: `M${a.x},${y1} L${b.x},${y2}`, class: cls}, null);
+    };
+    D.struct.forEach(s => {
+      const p = edge(pos[s.s], pos[s.t], 'edge-struct');
+      if (p) { link(p, s.s, s.t); gS.appendChild(p); E.struct.push(p); }
+    });
+    D.edges.forEach(e => {
+      const a = pos[e.s], b = pos[e.t];
+      if (!a || !b) return;
+      const cls = 'edge-' + (e.k === 'blank' ? 'blank' : (e.br ? 'brg' : 'rel'));
+      const dx = b.x - a.x, dy = b.y - a.y;
+      const sag = Math.abs(dx) * .12 + 26;
+      const p = link(el('path', {d: `M${a.x},${a.y + 5} C${a.x + dx * .15},${a.y + sag} ${b.x - dx * .15},${b.y - sag} ${b.x},${b.y - 5}`,
+        class: cls, 'data-p': e.p}, null), e.s, e.t);
+      (e.k === 'blank' ? gB : gR).appendChild(p);
+      (e.k === 'blank' ? E.blank : E.rel).push(p);
+    });
+  }
 
   fit();
 }
 
 // —— 平移缩放 ——
 let K = 1, TX = 0, TY = 0;
-const apply = () => VP.setAttribute('transform', `translate(${TX},${TY}) scale(${K})`);
+const apply = () => {
+  VP.setAttribute('transform', `translate(${TX},${TY}) scale(${K})`);
+  // 层级图缩到底也有 10.5px 的字，但 161 张卡铺下来实际只有 3px——所以门槛比力导低，
+  // 放大约一倍就把卡名放出来；力导里节点更散，要放到 1.45 倍才不互相压字。
+  SVG.classList.toggle('zoomed', K > (MODE === 'force' ? 1.45 : .85));
+};
 function fit() {
   const r = SVG.getBoundingClientRect();
   const pad = 18;
-  K = Math.min((r.width - pad * 2) / D.size.w, (r.height - pad * 2) / D.size.h);
-  K = Math.max(.28, Math.min(1, K));
-  TX = (r.width - D.size.w * K) / 2;
-  TY = (r.height - D.size.h * K) * .4;
+  const b = MODE === 'force' ? D.force_bbox : {x0: 0, y0: 0, w: D.size.w, h: D.size.h};
+  K = Math.min((r.width - pad * 2) / b.w, (r.height - pad * 2) / b.h);
+  K = Math.max(MODE === 'force' ? .1 : .28, Math.min(1, K));
+  TX = (r.width - b.w * K) / 2 - b.x0 * K;
+  TY = (r.height - b.h * K) * (MODE === 'force' ? .5 : .4) - b.y0 * K;
   apply();
 }
+
 let drag = null;
 SVG.addEventListener('mousedown', e => { drag = {x: e.clientX - TX, y: e.clientY - TY}; SVG.classList.add('drag'); });
 window.addEventListener('mousemove', e => { if (!drag) return; TX = e.clientX - drag.x; TY = e.clientY - drag.y; apply(); });
@@ -649,7 +792,9 @@ function home() {
   <p>实线是层级，虚线是卡片自己写的关系谓词。虚线不对应主张，也不保证双向——一条边只说明
   某张卡的「## 关系」表里有这一行。</p>
   <p class="hint">共 ${D.cards.length} 张卡、${D.edges.filter(e => e.k === 'rel').length} 条正式关系、
-  ${D.blanks.length} 个对端未建。点任一节点看它的判据；滚轮缩放，拖动平移。</p>`;
+  ${D.blanks.length} 个对端未建。点任一节点看它的判据；滚轮缩放，拖动平移。</p>
+  <p class="hint">右上角「层级／力导」是同一份数据的两种排法：左边按归属排，右边按关系排。
+  换读法时，选中的卡、搜过的词、筛过的类型都跟着走。</p>`;
 }
 function relRows(id) {
   const out = D.edges.filter(e => e.s === id), inn = D.edges.filter(e => e.t === id);
@@ -663,6 +808,7 @@ function relRows(id) {
 }
 function show(id) {
   const n = byId[id]; if (!n) return home();
+  lastSel = id;
   document.querySelectorAll('.node.sel').forEach(x => x.classList.remove('sel'));
   const g = document.querySelector(`.node[data-id="${CSS.escape(id)}"]`); if (g) g.classList.add('sel');
   const d = n.d;
@@ -830,23 +976,61 @@ function renderPath(res, a, b) {
   P.innerHTML = `<h2>最短路径 · ${res.steps.length} 步</h2><p style="line-height:1.9">${rows}</p><p class="hint">${res.nodes.length} 个节点。琥珀色为路径边。</p>`;
 }
 
-draw(); home();
-// —— 交互绑定（必须在 draw() 之后：节点此刻才存在）——
-document.querySelectorAll('.node').forEach(n => {
-  const id = n.dataset.id;
-  n.addEventListener('mouseenter', () => light(id));
-  n.addEventListener('mouseleave', () => { const s = document.querySelector('.node.sel');
-    if (s) light(s.dataset.id); else clearLit(); });
-  n.addEventListener('click', ev => { ev.stopPropagation(); if (pathMode) return pathClick(id); go(id, true); });
-});
-// 深链：#节点 id 直接打开（也方便截图验收）
+// —— 交互绑定（每次 draw() 之后都要绑一遍：节点是重建的，旧监听随旧元素一起没了）——
+function bindNodes() {
+  document.querySelectorAll('.node').forEach(n => {
+    const id = n.dataset.id;
+    n.addEventListener('mouseenter', () => light(id));
+    n.addEventListener('mouseleave', () => { const s = document.querySelector('.node.sel');
+      if (s) light(s.dataset.id); else clearLit(); });
+    n.addEventListener('click', ev => { ev.stopPropagation(); if (pathMode) return pathClick(id); go(id, true); });
+  });
+}
+
+// —— 一个开关，两种读法 ——
+const SEG = document.getElementById('seg');
+const HINT = document.getElementById('modehint');
+const HINTS = {
+  tree: '层级：按归属排——域 › 题 › 簇 › 卡，位置是排版定的 · 滚轮放大显示卡名',
+  force: '力导：按关系排——被关系拉住的靠得近，没关系自己飘在外圈 · 滚轮放大显示卡名',
+};
+function syncSeg() {
+  SEG.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.mode === MODE));
+  HINT.textContent = HINTS[MODE];
+}
+function setMode(m) {
+  if (m === MODE) return;
+  MODE = m;
+  // 切换前抓住「当前看的是哪张卡、搜的什么、筛了什么」，切换后原样恢复——
+  // 否则一按按钮结论就丢了，人只会把它当成两个页面。
+  const q = Q.value, ty = FT.value, pr = FP.value;
+  pathMode = false; pathFrom = null;
+  document.getElementById('pathbtn').classList.remove('active');
+  draw();
+  bindNodes();
+  FT.value = ty; FP.value = pr; applyFilters();
+  if (q) { Q.value = q; Q.dispatchEvent(new Event('input')); }
+  if (lastSel && byId[lastSel]) { show(lastSel); light(lastSel); } else clearLit();
+  syncSeg();
+  try {
+    history.replaceState(null, '', lastSel ? '#' + (m === 'force' ? 'force/' : '') + encodeURIComponent(lastSel) : location.pathname);
+  } catch (e) {}
+}
+SEG.onclick = e => { const b = e.target.closest('button[data-mode]'); if (b) setMode(b.dataset.mode); };
+document.getElementById('lab').onchange = e => SVG.classList.toggle('lab', e.target.checked);
+
+// 深链：#卡 id，或 #force/卡 id（带模式的链接可以直接发人）
 function go(id, push) {
   if (!byId[id]) return;
+  lastSel = id;
   show(id); light(id);
-  if (push) history.replaceState(null, '', '#' + encodeURIComponent(id));
+  if (push) history.replaceState(null, '', '#' + (MODE === 'force' ? 'force/' : '') + encodeURIComponent(id));
 }
 const H0 = decodeURIComponent(location.hash.slice(1));
-if (H0) go(H0, false);
+const H0force = H0.startsWith('force/');
+if (H0force) MODE = 'force';
+draw(); bindNodes(); syncSeg(); home();
+if (H0) go(H0force ? H0.slice(6) : H0, false);
 </script>
 </body>
 </html>

@@ -207,9 +207,7 @@ def layout(nodes: list[dict], links: list[dict], seed: int) -> dict:
             "vmax": round(vmax, 2), "overlap": over, "alpha": round(alpha, 4)}
 
 
-def build_doc() -> dict:
-    p = GH.build_doc()
-
+def force_of(p: dict) -> dict:
     nodes: list[dict] = []
     index: dict[str, int] = {}
 
@@ -321,6 +319,19 @@ def build_doc() -> dict:
             n["tc"] = ""
 
     lg = layout(nodes, links, 20261130)
+    return {"nodes": nodes, "links": links, "layout": lg, "rel_of": rel_of,
+            "type_stats": type_stats}
+
+
+def build_doc() -> dict:
+    p = GH.build_doc()
+    f = force_of(p)
+    nodes = f["nodes"]
+    links = f["links"]
+    lg = f["layout"]
+    rel_of = f["rel_of"]
+    type_stats = f["type_stats"]
+    dom = p["domain"]
 
     return {
         "meta": p["meta"],
