@@ -100,7 +100,11 @@ class Source:
     def resolve(self, spec: str) -> list[Block]:
         """解析一条证据标记，返回按出现顺序的块。解析不了就抛 ValueError。"""
         out: list[Block] = []
-        for part in re.split(r"[；;、]", spec.strip()):
+        # 顿号在节名里是字（「罗马标识、海报及字体」），在 ¶ 段号后才是多段分隔（¶2、4）。
+        # 只把「数字、数字」处的顿号归一为逗号，其余顿号原样保留，再按分号/逗号切。
+        spec2 = re.sub(r"(¶\s*\d+)\s*、\s*(?=\d)", r"\1,", spec.strip())
+        last_sec: str | None = None
+        for part in re.split(r"[；;,]", spec2):
             part = part.strip()
             if not part:
                 continue
@@ -112,8 +116,15 @@ class Source:
                 out.append(cap)
                 continue
             m = RE_PARA.match(part)
+            if not m and re.fullmatch(r"\d+(?:\s*[–\-~]\s*\d+)?", part):
+                # 同节多段简写：§节 ¶2、4 → 第二段只写「4」，沿用上一节名。
+                if last_sec is None:
+                    raise ValueError(f"裸段号 {part} 前面没有节名")
+                part = "§" + last_sec + " ¶" + part
+                m = RE_PARA.match(part)
             if m:
                 sec_key = key_of(m.group(1))
+                last_sec = m.group(1).strip()
                 a = int(m.group(2))
                 b = int(m.group(3) or a)
                 sec = next((s for s in self.sections if s["key"] == sec_key), None)
@@ -149,14 +160,21 @@ class Source:
 
         这是机械选句，不是判读：选出的句子一定逐字来自原文，
         但它是否真的支持该字段，要由 `_review.yml` 的 stance 回答。
+
+        两段式打分：先逐字整值命中；再按「值的连续 4 字片段」命中数排序。
+        短值（「皇帝」「红绘法」）的 dice 会失真——它们在长句里占比极小，
+        单靠 dice 会选到不相干的一句；片段命中能抓住「康斯坦丁大帝」「绘制红色图形」。
         """
         v = norm(value)
-        best, best_score = "", -1.0
+        frags = {v[i:i + 4] for i in range(max(0, len(v) - 3))} if len(v) >= 4 else {v}
+        best, best_score = "", (-1.0, -1)
         for b in blocks:
             for s in self.sentences(b.text):
-                if v and v in norm(s):
+                ns = norm(s)
+                if v and v in ns:
                     return s
-                score = _dice(v, norm(s))
+                hit = sum(1 for f in frags if f in ns)
+                score = (hit / len(frags) if frags else 0.0, _dice(v, ns))
                 if score > best_score:
                     best, best_score = s, score
         return best

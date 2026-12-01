@@ -3,7 +3,7 @@
  "stats": {
   "cards": 220,
   "claims": 1240,
-  "evidence": 377,
+  "evidence": 641,
   "relations": 140,
   "terms": 14587,
   "types": {
@@ -88,12 +88,12 @@
     "学者"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 66
   },
@@ -170,12 +170,12 @@
     "蒸汽"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 11,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 1,
    "tokens": 92
   },
@@ -221,12 +221,12 @@
     "陶艺画家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 1,
    "tokens": 48
   },
@@ -247,12 +247,12 @@
     "容器"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 53
   },
@@ -272,12 +272,12 @@
     "发明家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 75
   },
@@ -432,12 +432,12 @@
     "自动装置"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 1,
    "tokens": 104
   },
@@ -457,12 +457,12 @@
     "社会身份"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 1,
    "tokens": 152
   },
@@ -722,12 +722,12 @@
     "城市"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 2,
    "tokens": 98
   },
@@ -747,12 +747,12 @@
     "人名"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 33
   },
@@ -798,12 +798,12 @@
     "字体"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 87
   },
@@ -879,12 +879,12 @@
     "族群"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 77
   },
@@ -1563,12 +1563,12 @@
     "罗马"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 53
   },
@@ -1588,12 +1588,12 @@
     "城市"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 1,
    "tokens": 65
   },
@@ -1668,12 +1668,12 @@
     "金属"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 97
   },
@@ -1693,12 +1693,12 @@
     "发明家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 66
   },
@@ -1718,12 +1718,12 @@
     "文字"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 97
   },
@@ -2200,12 +2200,12 @@
     "陶艺画家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 58
   },
@@ -2225,12 +2225,12 @@
     "陶艺家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 53
   },
@@ -2383,12 +2383,12 @@
     "工序"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 91
   },
@@ -2408,12 +2408,12 @@
     "族群"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 61
   },
@@ -2433,12 +2433,12 @@
     "文字"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 88
   },
@@ -2459,12 +2459,12 @@
     "机械"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 110
   },
@@ -2484,12 +2484,12 @@
     "船舶"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 11,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 84
   },
@@ -2566,12 +2566,12 @@
     "器物"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 105
   },
@@ -2619,12 +2619,12 @@
     "考古学文化"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 106
   },
@@ -2751,12 +2751,12 @@
     "遗址"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 1,
    "tokens": 61
   },
@@ -2776,12 +2776,12 @@
     "发明家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 5,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 1,
    "tokens": 72
   },
@@ -3036,12 +3036,12 @@
     "观念"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 98
   },
@@ -3224,12 +3224,12 @@
     "家具"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 7,
-   "evidence": 0,
+   "evidence": 7,
    "relations": 0,
    "tokens": 128
   },
@@ -3276,12 +3276,12 @@
     "器物"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 2,
    "tokens": 89
   },
@@ -3301,12 +3301,12 @@
     "考古学文化"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 106
   },
@@ -3495,12 +3495,12 @@
     "传播"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 94
   },
@@ -3627,12 +3627,12 @@
     "社会身份"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 1,
    "tokens": 113
   },
@@ -3652,12 +3652,12 @@
     "著作"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 1,
    "tokens": 53
   },
@@ -3678,12 +3678,12 @@
     "力学"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 1,
    "tokens": 82
   },
@@ -3754,12 +3754,12 @@
     "分期"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 112
   },
@@ -4152,12 +4152,12 @@
     "字体"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 77
   },
@@ -4229,12 +4229,12 @@
     "建筑"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 70
   },
@@ -4307,12 +4307,12 @@
     "发明家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 2,
    "tokens": 94
   },
@@ -4468,12 +4468,12 @@
     "著作"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 1,
    "tokens": 80
   },
@@ -4493,12 +4493,12 @@
     "雕塑家"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 1,
    "tokens": 69
   },
@@ -4518,12 +4518,12 @@
     "遗址"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 2,
    "tokens": 86
   },
@@ -4543,12 +4543,12 @@
     "玻璃"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 129
   },
@@ -4651,12 +4651,12 @@
     "工序"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 86
   },
@@ -4706,12 +4706,12 @@
     "机械"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 100
   },
@@ -4731,12 +4731,12 @@
     "分期"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 1,
    "tokens": 87
   },
@@ -4756,12 +4756,12 @@
     "制度"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 7,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 125
   },
@@ -4782,12 +4782,12 @@
     "视觉传播"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 129
   },
@@ -4807,12 +4807,12 @@
     "字体"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 104
   },
@@ -4833,12 +4833,12 @@
     "水力"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 11,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 1,
    "tokens": 85
   },
@@ -4912,12 +4912,12 @@
     "机械"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 1,
    "tokens": 50
   },
@@ -4966,12 +4966,12 @@
     "家具"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 51
   },
@@ -5048,12 +5048,12 @@
     "材料"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 61
   },
@@ -5128,12 +5128,12 @@
     "雕塑"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 1,
    "tokens": 58
   },
@@ -5153,12 +5153,12 @@
     "标识"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 10,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 74
   },
@@ -5558,12 +5558,12 @@
     "字体"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 8,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 78
   },
@@ -5636,12 +5636,12 @@
     "族群"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 101
   },
@@ -5661,12 +5661,12 @@
     "遗址"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 71
   },
@@ -5794,12 +5794,12 @@
     "家具"
    ],
    "doc_id": "ch03",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 9,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 84
   },

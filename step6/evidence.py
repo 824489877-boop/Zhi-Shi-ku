@@ -40,6 +40,7 @@ import yamlite                                     # noqa: E402
 from derive import claim_id, OUTCOMES, STANCES, SUPPORT_REVIEWS   # noqa: E402
 
 SRC = PKG / "step3" / "source" / "chapter-01.md"
+SOURCES = PKG / "step3" / "source"
 INPUT_EV = ROOT / "inputs" / "evidence.json"
 INPUT_RV = ROOT / "inputs" / "reviews.json"
 OUT = ROOT / "build"
@@ -48,6 +49,28 @@ OUT_EV = OUT / "evidence"
 def strip_ref(marker: str) -> str:
     """去掉证据标记前的来源序号（S1／S2），留下定位部分。"""
     return re.sub(r"^\s*S\d+\s*", "", marker or "")
+
+
+_SRC_CACHE: dict[str, Source] = {}
+
+
+def source_for(doc_id: str) -> Source:
+    """按卡片 doc_id 选来源章节；ch01 仍走 chapter-01.md，行为与旧版一致。
+
+    证据的逐字校验必须与卡片所引的那一章比对：拿第一章的正文去验第三章的引文，
+    要么全报「不是子串」，要么碰巧撞上一句相同的字——两种都是错的。
+    """
+    if doc_id not in _SRC_CACHE:
+        # ch01 / chapter-01 → chapter-01.md，取末尾两位数字。
+        m = re.search(r"(\d+)$", doc_id)
+        if not m:
+            raise FileNotFoundError(f"doc_id 里没有章号：{doc_id}")
+        num = m.group(1).zfill(2)
+        path = SOURCES / f"chapter-{num}.md"
+        if not path.exists():
+            raise FileNotFoundError(f"找不到第 {doc_id} 章的来源文件：{path}")
+        _SRC_CACHE[doc_id] = Source(path)
+    return _SRC_CACHE[doc_id]
 
 RE_ROW = re.compile(r"^\|\s*`([^`]+)`\s*\|(.*)\|\s*([^|]*?)\s*\|\s*$")
 RE_ANY_ROW = re.compile(r"^\|(.*)\|\s*$")
@@ -107,10 +130,13 @@ def type_fields(type_id: str) -> list[str]:
 
 
 # ---------------------------------------------------------------- 证据 ------
-def build_evidence(ev_cfg: dict, cards: dict, src: Source) -> tuple[list[dict], list[str]]:
+def build_evidence(ev_cfg: dict, cards: dict, src: Source,
+                   claims_by_slug: dict | None = None) -> tuple[list[dict], list[str]]:
     """把 evidence.json 的行变成 9 列记录。定位与引文都当场校验。"""
     rows, problems = [], []
     counters: dict[str, int] = {}
+    # 同字段多行时，按出现次序把陈述逐条配给证据行，供判读精确对位。
+    field_use: dict[tuple[str, str], int] = {}
     for r in ev_cfg["rows"]:
         slug = r["card"]
         if slug not in cards:
@@ -119,6 +145,7 @@ def build_evidence(ev_cfg: dict, cards: dict, src: Source) -> tuple[list[dict], 
         card = cards[slug]
         counters[slug] = counters.get(slug, 0) + 1
         eid = f"evd-{slug}-{counters[slug]:03d}"
+        src = source_for(card["doc_id"])
         try:
             blocks = src.resolve(strip_ref(r["span"]))
         except ValueError as exc:
@@ -131,11 +158,19 @@ def build_evidence(ev_cfg: dict, cards: dict, src: Source) -> tuple[list[dict], 
         if not src.has_verbatim(quote):
             problems.append(f"{slug}/{r['field']}：引文不是来源原文的子串——{quote[:24]}…")
             continue
+        fk = (slug, r["field"])
+        nth = field_use.get(fk, 0)
+        field_use[fk] = nth + 1
+        cands = ((claims_by_slug or {}).get(slug) or [])
+        same = [c for c in cands if c["field"] == r["field"]]
+        claim_val = same[nth]["value"] if nth < len(same) else ""
         rows.append({
             "evidence_id": eid,
             "ku_id": card["ku_id"],
             "slug": slug,
             "field": r["field"],
+            # 同字段多行（并列成员）时用于把判读钉到对应的那一条，不写进产物。
+            "claim_value": claim_val,
             "source_id": card["doc_id"],
             "source_span": r["span"],
             "original_quote": quote,
@@ -153,6 +188,7 @@ def auto_rows(ev_cfg: dict, cards: dict, src: Source) -> list[dict]:
     scopes = ev_cfg.get("scopes", {})
     default = ev_cfg.get("default_scope", "source_claim")
     for card in ev_cfg["cards"]:
+        src = source_for(card["doc_id"])
         for c in card_claims(card, src):
             if not c["has_evidence"]:
                 continue
@@ -175,7 +211,30 @@ def resolve_reviews(rv: dict, claims_by_slug: dict, ev_rows: list[dict]
     """
     problems: list[str] = []
     stale: list[dict] = []
-    ev_index = {(e["slug"], e["field"], e["source_span"]): e for e in ev_rows}
+    # 同字段同 span 的多条证据（并列成员）靠 claim 快照区分；第一章无快照时
+    # 退回首条命中，行为与旧版一致。
+    ev_index: dict[tuple, dict] = {}
+    for e in ev_rows:
+        ev_index.setdefault((e["slug"], e["field"], e["source_span"]), e)
+        if e.get("claim_value"):
+            ev_index.setdefault((e["slug"], e["field"], e["source_span"],
+                                 norm(e["claim_value"])), e)
+
+    def find_claim(card: str, field: str, snap) -> dict | None:
+        """同字段多行（如 includes_unit 的并列成员）时，按值快照认领对应那条。
+
+        第一章每字段只有一行，退回首条即可，行为与旧版完全一致。
+        第三章有 5 张卡的一字段多行，必须靠快照对位，否则后几行的判读
+        会被挂到第一行、指纹当场失效。
+        """
+        cands = [c for c in claims_by_slug.get(card, []) if c["field"] == field]
+        if not cands:
+            return None
+        if isinstance(snap, str) and snap.strip():
+            for c in cands:
+                if norm(snap) == norm(c["value"]):
+                    return c
+        return cands[0]
 
     def pin(entry: dict, claim: dict, where: str) -> bool:
         """快照校验。缺快照＝无法证明审的是哪句话；快照不符＝判读已失效。"""
@@ -199,7 +258,10 @@ def resolve_reviews(rv: dict, claims_by_slug: dict, ev_rows: list[dict]
     review_by_ev: dict[str, dict] = {}
     for r in rv.get("evidence", []):
         key = (r["card"], r["field"], r["span"])
-        e = ev_index.get(key)
+        snap = r.get("claim")
+        e = ev_index.get(key + (norm(snap),)) if isinstance(snap, str) and snap.strip() else None
+        if e is None:
+            e = ev_index.get(key)
         if e is None:
             problems.append(f"判读指向不存在的证据：{r['card']}/{r['field']} @ {r['span']}")
             continue
@@ -212,7 +274,7 @@ def resolve_reviews(rv: dict, claims_by_slug: dict, ev_rows: list[dict]
         if r.get("support_review") == "confirmed" and r.get("stance") == "rejects":
             problems.append(f"{e['evidence_id']}：判读自相矛盾——stance=rejects 却 support_review=confirmed")
             continue
-        claim = next((c for c in claims_by_slug[r["card"]] if c["field"] == r["field"]), None)
+        claim = find_claim(r["card"], r["field"], r.get("claim"))
         if claim is None:
             problems.append(f"证据判读指向不存在的字段：{r['card']}/{r['field']}")
             continue
@@ -231,7 +293,7 @@ def resolve_reviews(rv: dict, claims_by_slug: dict, ev_rows: list[dict]
 
     claim_reviews: dict[str, dict] = {}
     for r in rv.get("claims", []):
-        claim = next((c for c in claims_by_slug.get(r["card"], []) if c["field"] == r["field"]), None)
+        claim = find_claim(r["card"], r["field"], r.get("claim"))
         if claim is None:
             problems.append(f"陈述判读指向不存在的字段：{r['card']}/{r['field']}")
             continue
@@ -252,7 +314,7 @@ def resolve_reviews(rv: dict, claims_by_slug: dict, ev_rows: list[dict]
 
     bundles: dict[str, dict] = {}
     for b in rv.get("bundles", []):
-        claim = next((c for c in claims_by_slug.get(b["card"], []) if c["field"] == b["field"]), None)
+        claim = find_claim(b["card"], b["field"], b.get("claim"))
         if claim is None:
             problems.append(f"组合判读指向不存在的字段：{b['card']}/{b['field']}")
             continue
@@ -555,8 +617,9 @@ def compute(strict: bool = True) -> dict:
     src = Source(SRC)
 
     cards = {c["slug"]: c for c in ev_cfg["cards"]}
-    claims_by_slug = {slug: card_claims(c, src) for slug, c in cards.items()}
-    ev_rows, problems = build_evidence(ev_cfg, cards, src)
+    claims_by_slug = {slug: card_claims(c, source_for(c["doc_id"]))
+                      for slug, c in cards.items()}
+    ev_rows, problems = build_evidence(ev_cfg, cards, src, claims_by_slug)
     review_by_ev, claim_reviews, bundles, rproblems, stale = resolve_reviews(
         rv, claims_by_slug, ev_rows)
     problems += rproblems

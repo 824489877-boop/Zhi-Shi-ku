@@ -3392,3 +3392,2379 @@ evd-world-history-roberts-002:
   reviewed: true
   review_method: type_check
   note: "书目边界：陈述本章对该书的覆盖范围与不合并的边界，供检索与追补用。"
+evd-banausoi-001:
+  ku_id: units/terms/banausoi
+  field: term_original
+  claim_ids: [claim-41250f443cbdd496]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-banausoi-002:
+  ku_id: units/terms/banausoi
+  field: term_zh
+  claim_ids: [claim-df8eabc218fc2880]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-banausoi-003:
+  ku_id: units/terms/banausoi
+  field: definition
+  claim_ids: [claim-854e92c5d2511cad]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-banausoi-004:
+  ku_id: units/terms/banausoi
+  field: scope_note
+  claim_ids: [claim-08b062679083402e]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+evd-banausoi-005:
+  ku_id: units/terms/banausoi
+  field: distinctions
+  claim_ids: [claim-861ca532e42b5372]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-banausoi-006:
+  ku_id: units/terms/banausoi
+  field: boundary_note
+  claim_ids: [claim-72a09fac87f490ae]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+evd-makers-of-things-001:
+  ku_id: units/terms/makers-of-things
+  field: term_original
+  claim_ids: [claim-c07c510d04cd475f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-makers-of-things-002:
+  ku_id: units/terms/makers-of-things
+  field: term_zh
+  claim_ids: [claim-93b15e12dcb59899]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-makers-of-things-003:
+  ku_id: units/terms/makers-of-things
+  field: definition
+  claim_ids: [claim-e797827be84cf66c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-makers-of-things-004:
+  ku_id: units/terms/makers-of-things
+  field: distinctions
+  claim_ids: [claim-3a47a1da58c88b64]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-makers-of-things-005:
+  ku_id: units/terms/makers-of-things
+  field: historical_context
+  claim_ids: [claim-0f45beadfbc95be6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-legal-system-001:
+  ku_id: units/terms/roman-legal-system
+  field: term_zh
+  claim_ids: [claim-e9f2c68ae931618f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-roman-legal-system-002:
+  ku_id: units/terms/roman-legal-system
+  field: definition
+  claim_ids: [claim-5e53585678ff4ba3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-legal-system-003:
+  ku_id: units/terms/roman-legal-system
+  field: function_use
+  claim_ids: [claim-fba1679dfb020ed7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-legal-system-004:
+  ku_id: units/terms/roman-legal-system
+  field: significance
+  claim_ids: [claim-5793ca6c97816209]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-legal-system-005:
+  ku_id: units/terms/roman-legal-system
+  field: boundary_note
+  claim_ids: [claim-1321e6f0c33aa831]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+evd-invention-as-design-001:
+  ku_id: units/concepts/invention-as-design
+  field: term_zh
+  claim_ids: [claim-3ebfa254ceddaadd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-invention-as-design-002:
+  ku_id: units/concepts/invention-as-design
+  field: definition
+  claim_ids: [claim-d166b78e7511d170]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-invention-as-design-003:
+  ku_id: units/concepts/invention-as-design
+  field: scope_note
+  claim_ids: [claim-00dd2ebb6e2420e4]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+evd-invention-as-design-004:
+  ku_id: units/concepts/invention-as-design
+  field: examples
+  claim_ids: [claim-647bc3c4e216b5fd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-invention-as-design-005:
+  ku_id: units/concepts/invention-as-design
+  field: distinctions
+  claim_ids: [claim-7d9ed4651a4aebc0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-kylix-undated-001:
+  ku_id: units/works/kylix-undated
+  field: term_original
+  claim_ids: [claim-27f95fbc7da763ca]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-kylix-undated-002:
+  ku_id: units/works/kylix-undated
+  field: object_type
+  claim_ids: [claim-6d121e9a7d585a43]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-kylix-undated-003:
+  ku_id: units/works/kylix-undated
+  field: medium_material
+  claim_ids: [claim-721574fc395b4b81]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-kylix-undated-004:
+  ku_id: units/works/kylix-undated
+  field: date
+  claim_ids: [claim-0194fb8d07291954]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-kylix-undated-005:
+  ku_id: units/works/kylix-undated
+  field: scene_of
+  claim_ids: [claim-e5d776c9507abb3d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-kylix-undated-006:
+  ku_id: units/works/kylix-undated
+  field: text_author_of
+  claim_ids: [claim-e2dfa280dbb8e817]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-amphora-undated-001:
+  ku_id: units/works/amphora-undated
+  field: term_zh
+  claim_ids: [claim-b31f59df9189bccb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-amphora-undated-002:
+  ku_id: units/works/amphora-undated
+  field: object_type
+  claim_ids: [claim-c8b1caddc01dca22]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-amphora-undated-003:
+  ku_id: units/works/amphora-undated
+  field: function_use
+  claim_ids: [claim-0f32d6aa004a6b21]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-kismos-undated-001:
+  ku_id: units/works/kismos-undated
+  field: term_original
+  claim_ids: [claim-9107a9a407d70d79]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-kismos-undated-002:
+  ku_id: units/works/kismos-undated
+  field: object_type
+  claim_ids: [claim-0d8826b95b0aa084]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-kismos-undated-003:
+  ku_id: units/works/kismos-undated
+  field: purpose
+  claim_ids: [claim-a774bb13770f6c73]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-kismos-undated-004:
+  ku_id: units/works/kismos-undated
+  field: format_structure
+  claim_ids: [claim-d095deb38a9ee742]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-kismos-undated-005:
+  ku_id: units/works/kismos-undated
+  field: development_period
+  claim_ids: [claim-e55d273261ab7a3c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-kismos-undated-006:
+  ku_id: units/works/kismos-undated
+  field: visualized_in
+  claim_ids: [claim-ff62e86719194ddc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-kismos-undated-007:
+  ku_id: units/works/kismos-undated
+  field: distinctions
+  claim_ids: [claim-063fc4cbadcac693]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-x-fold-chair-undated-001:
+  ku_id: units/works/x-fold-chair-undated
+  field: term_zh
+  claim_ids: [claim-452552faed534222]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-x-fold-chair-undated-002:
+  ku_id: units/works/x-fold-chair-undated
+  field: format_structure
+  claim_ids: [claim-7983c51953b03506]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-x-fold-chair-undated-003:
+  ku_id: units/works/x-fold-chair-undated
+  field: distinctions
+  claim_ids: [claim-f190690551efb440]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-x-fold-chair-undated-004:
+  ku_id: units/works/x-fold-chair-undated
+  field: function_use
+  claim_ids: [claim-c2f6c5150c948717]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-slip-undated-001:
+  ku_id: units/materials/slip-undated
+  field: term_zh
+  claim_ids: [claim-9b33d313c252f241]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-slip-undated-002:
+  ku_id: units/materials/slip-undated
+  field: material_name_zh
+  claim_ids: [claim-7e918ceafb1c9114]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-slip-undated-003:
+  ku_id: units/materials/slip-undated
+  field: technique
+  claim_ids: [claim-1d3f36eb9ed2ba03]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-red-figure-undated-001:
+  ku_id: units/procedures/red-figure-undated
+  field: term_zh
+  claim_ids: [claim-78ade46ce65f8e18]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-red-figure-undated-002:
+  ku_id: units/procedures/red-figure-undated
+  field: technique
+  claim_ids: [claim-0bd75a1778f569de]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-red-figure-undated-003:
+  ku_id: units/procedures/red-figure-undated
+  field: function_use
+  claim_ids: [claim-3f8f5b06b22e0d7a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-red-figure-undated-004:
+  ku_id: units/procedures/red-figure-undated
+  field: usage_history
+  claim_ids: [claim-14bb1e7761684933]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-exekias-001:
+  ku_id: units/persons/exekias
+  field: name_zh
+  claim_ids: [claim-0417744a8f019403]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-exekias-002:
+  ku_id: units/persons/exekias
+  field: occupation
+  claim_ids: [claim-9301070777f1af82]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-exekias-003:
+  ku_id: units/persons/exekias
+  field: significance
+  claim_ids: [claim-40af4b5f5f049b35]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-euphronios-001:
+  ku_id: units/persons/euphronios
+  field: name_zh
+  claim_ids: [claim-139b721a7fbd9d1d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-euphronios-002:
+  ku_id: units/persons/euphronios
+  field: occupation
+  claim_ids: [claim-a07c87bdb86f694c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-euphronios-003:
+  ku_id: units/persons/euphronios
+  field: distinctions
+  claim_ids: [claim-d2150052f2161d11]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-amasis-001:
+  ku_id: units/persons/amasis
+  field: name_zh
+  claim_ids: [claim-b3fcf16e1be7ba8a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-amasis-002:
+  ku_id: units/persons/amasis
+  field: occupation
+  claim_ids: [claim-d4091ef038d72c53]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-amasis-003:
+  ku_id: units/persons/amasis
+  field: associated_work
+  claim_ids: [claim-c49e9eeb9ab4e4dc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-polykleitos-001:
+  ku_id: units/persons/polykleitos
+  field: name_zh
+  claim_ids: [claim-a023aa27680d66d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-polykleitos-002:
+  ku_id: units/persons/polykleitos
+  field: occupation
+  claim_ids: [claim-6284559fd01fa073]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-polykleitos-003:
+  ku_id: units/persons/polykleitos
+  field: associated_work
+  claim_ids: [claim-076f90ebc6906409]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-polykleitos-004:
+  ku_id: units/persons/polykleitos
+  field: located_at
+  claim_ids: [claim-61530a4baca4a78d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-spear-bearer-undated-001:
+  ku_id: units/works/spear-bearer-undated
+  field: term_zh
+  claim_ids: [claim-1f16b5748ed9afa4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-spear-bearer-undated-002:
+  ku_id: units/works/spear-bearer-undated
+  field: format_structure
+  claim_ids: [claim-a6a9edeeb5910ced]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-spear-bearer-undated-003:
+  ku_id: units/works/spear-bearer-undated
+  field: object_type
+  claim_ids: [claim-e1ba4e4b142a018e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-spear-bearer-undated-004:
+  ku_id: units/works/spear-bearer-undated
+  field: significance
+  claim_ids: [claim-756913befacdb788]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-parthenon-undated-001:
+  ku_id: units/works/parthenon-undated
+  field: term_original
+  claim_ids: [claim-fec965252ad68827]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-parthenon-undated-002:
+  ku_id: units/works/parthenon-undated
+  field: object_type
+  claim_ids: [claim-b172b0ed1da668e4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-parthenon-undated-003:
+  ku_id: units/works/parthenon-undated
+  field: design_analysis
+  claim_ids: [claim-740d16cdf4c2a210]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-philon-001:
+  ku_id: units/persons/philon
+  field: name_zh
+  claim_ids: [claim-10c9723732b5dcab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-philon-002:
+  ku_id: units/persons/philon
+  field: occupation
+  claim_ids: [claim-a2d7254f537ab4ea]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-philon-003:
+  ku_id: units/persons/philon
+  field: active_period
+  claim_ids: [claim-f18af9ab4ab66dba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-philon-004:
+  ku_id: units/persons/philon
+  field: text_author_of
+  claim_ids: [claim-d1c77c5570f75068]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-philon-005:
+  ku_id: units/persons/philon
+  field: text_author_of
+  claim_ids: [claim-56742584d323d6a3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-philon-006:
+  ku_id: units/persons/philon
+  field: major_contributions
+  claim_ids: [claim-447c1b13f3ea3325]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-ctesibius-001:
+  ku_id: units/persons/ctesibius
+  field: name_zh
+  claim_ids: [claim-26d80656c69da044]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-ctesibius-002:
+  ku_id: units/persons/ctesibius
+  field: occupation
+  claim_ids: [claim-0459f36039aeb0a1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-ctesibius-003:
+  ku_id: units/persons/ctesibius
+  field: active_period
+  claim_ids: [claim-5cabe471d4b3c8b5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-ctesibius-004:
+  ku_id: units/persons/ctesibius
+  field: major_contributions
+  claim_ids: [claim-56072b0416887a16]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-archimedes-001:
+  ku_id: units/persons/archimedes
+  field: name_zh
+  claim_ids: [claim-215caab2c44f488e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-archimedes-002:
+  ku_id: units/persons/archimedes
+  field: occupation
+  claim_ids: [claim-9f19a6f33a9b5ba8]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-archimedes-003:
+  ku_id: units/persons/archimedes
+  field: active_period
+  claim_ids: [claim-a9e8bbbe53248b50]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-archimedes-004:
+  ku_id: units/persons/archimedes
+  field: major_contributions
+  claim_ids: [claim-954d8631ff42701b]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-hero-of-alexandria-001:
+  ku_id: units/persons/hero-of-alexandria
+  field: name_zh
+  claim_ids: [claim-a24dbe3615e3a6fe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-hero-of-alexandria-002:
+  ku_id: units/persons/hero-of-alexandria
+  field: occupation
+  claim_ids: [claim-8b133599132558ee]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-hero-of-alexandria-003:
+  ku_id: units/persons/hero-of-alexandria
+  field: active_period
+  claim_ids: [claim-2a1b3134ef842b7e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-hero-of-alexandria-004:
+  ku_id: units/persons/hero-of-alexandria
+  field: text_author_of
+  claim_ids: [claim-7f903459d69d2a43]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-hero-of-alexandria-005:
+  ku_id: units/persons/hero-of-alexandria
+  field: major_contributions
+  claim_ids: [claim-482d1d43d2fa2321]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-aeolipile-undated-001:
+  ku_id: units/works/aeolipile-undated
+  field: term_original
+  claim_ids: [claim-d4ca2112c604bd55]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-aeolipile-undated-002:
+  ku_id: units/works/aeolipile-undated
+  field: object_type
+  claim_ids: [claim-65a9a6902ac55d21]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-aeolipile-undated-003:
+  ku_id: units/works/aeolipile-undated
+  field: operating_mechanism
+  claim_ids: [claim-d18b316f8995dfa8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-aeolipile-undated-004:
+  ku_id: units/works/aeolipile-undated
+  field: historical_context
+  claim_ids: [claim-94e26bf364f4d5c1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-aeolipile-undated-005:
+  ku_id: units/works/aeolipile-undated
+  field: alias
+  claim_ids: [claim-cf5e461fc9307a39]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-pneumatics-hero-001:
+  ku_id: units/publications/pneumatics-hero
+  field: title_original
+  claim_ids: [claim-5db9e4a26f442d3b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-pneumatics-hero-002:
+  ku_id: units/publications/pneumatics-hero
+  field: text_author_of
+  claim_ids: [claim-0ce709c0be653fe4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-pneumatics-hero-003:
+  ku_id: units/publications/pneumatics-hero
+  field: scope_note
+  claim_ids: [claim-7282aeecc8226305]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+evd-pneumatics-hero-004:
+  ku_id: units/publications/pneumatics-hero
+  field: disambiguation_note
+  claim_ids: [claim-95b80aae2110bf39]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+evd-mechanics-hero-001:
+  ku_id: units/publications/mechanics-hero
+  field: title_original
+  claim_ids: [claim-83ad64bf0c7c2dc3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-mechanics-hero-002:
+  ku_id: units/publications/mechanics-hero
+  field: text_author_of
+  claim_ids: [claim-879949bb3c72f683]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-mechanics-hero-003:
+  ku_id: units/publications/mechanics-hero
+  field: contents
+  claim_ids: [claim-d765a1aa5960ee97]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-screw-press-undated-001:
+  ku_id: units/works/screw-press-undated
+  field: term_zh
+  claim_ids: [claim-d27d9496821d5d06]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-screw-press-undated-002:
+  ku_id: units/works/screw-press-undated
+  field: operating_mechanism
+  claim_ids: [claim-a02158e3d8ea9bab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-screw-press-undated-003:
+  ku_id: units/works/screw-press-undated
+  field: function_use
+  claim_ids: [claim-983c81f539c3895a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-screw-press-undated-004:
+  ku_id: units/works/screw-press-undated
+  field: source_of
+  claim_ids: [claim-7b42aea8b8e06da3]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-greek-siege-engines-001:
+  ku_id: units/terms/greek-siege-engines
+  field: term_zh
+  claim_ids: [claim-4819592a1d85b23c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-greek-siege-engines-002:
+  ku_id: units/terms/greek-siege-engines
+  field: includes_unit
+  claim_ids: [claim-85799c102dbc88ea]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-greek-siege-engines-003:
+  ku_id: units/terms/greek-siege-engines
+  field: includes_unit
+  claim_ids: [claim-4759d99450ade804]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-greek-siege-engines-004:
+  ku_id: units/terms/greek-siege-engines
+  field: includes_unit
+  claim_ids: [claim-ec9d0dc0998ebeba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-greek-siege-engines-005:
+  ku_id: units/terms/greek-siege-engines
+  field: usage_history
+  claim_ids: [claim-434d3548cdc3ef25]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-greek-trireme-undated-001:
+  ku_id: units/works/greek-trireme-undated
+  field: term_original
+  claim_ids: [claim-f5e4340d2bcfbf2e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-greek-trireme-undated-002:
+  ku_id: units/works/greek-trireme-undated
+  field: object_type
+  claim_ids: [claim-0ab5e36b0bba4b0c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-greek-trireme-undated-003:
+  ku_id: units/works/greek-trireme-undated
+  field: derived_from
+  claim_ids: [claim-fa0bbad31229d1e2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-greek-trireme-undated-004:
+  ku_id: units/works/greek-trireme-undated
+  field: historical_context
+  claim_ids: [claim-8325afbb0028f12c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-greek-alphabet-001:
+  ku_id: units/terms/greek-alphabet
+  field: term_zh
+  claim_ids: [claim-5bad67a1fcd4eb0a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-greek-alphabet-002:
+  ku_id: units/terms/greek-alphabet
+  field: derived_from
+  claim_ids: [claim-3a2c3456366d0ff7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-greek-alphabet-003:
+  ku_id: units/terms/greek-alphabet
+  field: characteristics
+  claim_ids: [claim-0467814682c381a9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-greek-alphabet-004:
+  ku_id: units/terms/greek-alphabet
+  field: development_period
+  claim_ids: [claim-a02134efdbd869ca]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-greek-alphabet-005:
+  ku_id: units/terms/greek-alphabet
+  field: function_use
+  claim_ids: [claim-b5d1132c5ab958d0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-uncials-undated-001:
+  ku_id: units/works/uncials-undated
+  field: term_original
+  claim_ids: [claim-e1ae72f6c4268ca8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-uncials-undated-002:
+  ku_id: units/works/uncials-undated
+  field: format_structure
+  claim_ids: [claim-ce340fbdad6f78f1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-uncials-undated-003:
+  ku_id: units/works/uncials-undated
+  field: development_period
+  claim_ids: [claim-c6cbe6ddc74e653e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-uncials-undated-004:
+  ku_id: units/works/uncials-undated
+  field: medium_material
+  claim_ids: [claim-58219f1a30b2aceb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-uncials-undated-005:
+  ku_id: units/works/uncials-undated
+  field: function_use
+  claim_ids: [claim-5878188a08cb1fd3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-roman-water-mill-undated-001:
+  ku_id: units/works/roman-water-mill-undated
+  field: term_zh
+  claim_ids: [claim-de3c562368397978]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-roman-water-mill-undated-002:
+  ku_id: units/works/roman-water-mill-undated
+  field: operating_mechanism
+  claim_ids: [claim-1c9df67ce4931eab]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-roman-water-mill-undated-003:
+  ku_id: units/works/roman-water-mill-undated
+  field: development_period
+  claim_ids: [claim-03078d8b34a5455a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-water-mill-undated-004:
+  ku_id: units/works/roman-water-mill-undated
+  field: applications
+  claim_ids: [claim-e66ac0533c470a02]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-water-mill-undated-005:
+  ku_id: units/works/roman-water-mill-undated
+  field: source_of
+  claim_ids: [claim-4aa751fb0d7d2871]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-adam-lucas-001:
+  ku_id: units/persons/adam-lucas
+  field: name_zh
+  claim_ids: [claim-e78bed0739c522c3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-adam-lucas-002:
+  ku_id: units/persons/adam-lucas
+  field: occupation
+  claim_ids: [claim-096ff36c22ae0a60]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-adam-lucas-003:
+  ku_id: units/persons/adam-lucas
+  field: major_contributions
+  claim_ids: [claim-07b768c9a2748e62]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-crosby-garret-helmet-undated-001:
+  ku_id: units/works/crosby-garret-helmet-undated
+  field: term_original
+  claim_ids: [claim-982950173a966f6b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-crosby-garret-helmet-undated-002:
+  ku_id: units/works/crosby-garret-helmet-undated
+  field: object_type
+  claim_ids: [claim-50df7d7bdf41e5a6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-crosby-garret-helmet-undated-003:
+  ku_id: units/works/crosby-garret-helmet-undated
+  field: date
+  claim_ids: [claim-3b86e8c3ded2c001]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-crosby-garret-helmet-undated-004:
+  ku_id: units/works/crosby-garret-helmet-undated
+  field: format_structure
+  claim_ids: [claim-0ece89ff93056fb2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-crosby-garret-helmet-undated-005:
+  ku_id: units/works/crosby-garret-helmet-undated
+  field: symbolism
+  claim_ids: [claim-962bcc3600ee4b81]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-crosby-garret-helmet-undated-006:
+  ku_id: units/works/crosby-garret-helmet-undated
+  field: production_context
+  claim_ids: [claim-6349f21628456cfc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-catapults-001:
+  ku_id: units/terms/roman-catapults
+  field: term_zh
+  claim_ids: [claim-7088d93ee476b8a6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-roman-catapults-002:
+  ku_id: units/terms/roman-catapults
+  field: includes_unit
+  claim_ids: [claim-06384e3ed630f980]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-catapults-003:
+  ku_id: units/terms/roman-catapults
+  field: includes_unit
+  claim_ids: [claim-f746394482be17b7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-catapults-004:
+  ku_id: units/terms/roman-catapults
+  field: includes_unit
+  claim_ids: [claim-b392cfc4deb20c54]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-catapults-005:
+  ku_id: units/terms/roman-catapults
+  field: historical_context
+  claim_ids: [claim-6c62c40ba3c7fe24]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-glassblowing-undated-001:
+  ku_id: units/procedures/glassblowing-undated
+  field: term_zh
+  claim_ids: [claim-14a07f453b4b05c0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-glassblowing-undated-002:
+  ku_id: units/procedures/glassblowing-undated
+  field: technique
+  claim_ids: [claim-18bc1da219f7000c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-glassblowing-undated-003:
+  ku_id: units/procedures/glassblowing-undated
+  field: development_period
+  claim_ids: [claim-9062f1f5e8f5d19c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-glassblowing-undated-004:
+  ku_id: units/procedures/glassblowing-undated
+  field: outputs
+  claim_ids: [claim-2d0fc4df5544aa3a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-glassblowing-undated-005:
+  ku_id: units/procedures/glassblowing-undated
+  field: significance
+  claim_ids: [claim-71dd2ad29c57bc7b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-portland-vase-0025-001:
+  ku_id: units/works/portland-vase-0025
+  field: term_original
+  claim_ids: [claim-1c6d3da9a4d8ca26]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-portland-vase-0025-002:
+  ku_id: units/works/portland-vase-0025
+  field: date
+  claim_ids: [claim-496a075da81a00ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-portland-vase-0025-003:
+  ku_id: units/works/portland-vase-0025
+  field: medium_material
+  claim_ids: [claim-dfa4fd7a11f7ce7f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-portland-vase-0025-004:
+  ku_id: units/works/portland-vase-0025
+  field: technique
+  claim_ids: [claim-6034df0908784ea9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-portland-vase-0025-005:
+  ku_id: units/works/portland-vase-0025
+  field: visual_features
+  claim_ids: [claim-e605c38eadcc3a94]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-portland-vase-0025-006:
+  ku_id: units/works/portland-vase-0025
+  field: distinctions
+  claim_ids: [claim-cb23eafc9472b518]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-sella-curulis-undated-001:
+  ku_id: units/works/sella-curulis-undated
+  field: term_original
+  claim_ids: [claim-97a1e660acf0a997]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-sella-curulis-undated-002:
+  ku_id: units/works/sella-curulis-undated
+  field: object_type
+  claim_ids: [claim-2652fcf68bd36a76]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-sella-curulis-undated-003:
+  ku_id: units/works/sella-curulis-undated
+  field: function_use
+  claim_ids: [claim-59128ea2e04af0d3]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-sella-curulis-undated-004:
+  ku_id: units/works/sella-curulis-undated
+  field: derived_from
+  claim_ids: [claim-f3021a4b154c8479]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-shop-signs-undated-001:
+  ku_id: units/works/roman-shop-signs-undated
+  field: term_zh
+  claim_ids: [claim-216629068b28584d]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-roman-shop-signs-undated-002:
+  ku_id: units/works/roman-shop-signs-undated
+  field: visual_features
+  claim_ids: [claim-de8ddc20208958dc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-shop-signs-undated-003:
+  ku_id: units/works/roman-shop-signs-undated
+  field: examples
+  claim_ids: [claim-abb6db9f5446a5bf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-shop-signs-undated-004:
+  ku_id: units/works/roman-shop-signs-undated
+  field: medium_material
+  claim_ids: [claim-c1c1c0f92f2219ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-shop-signs-undated-005:
+  ku_id: units/works/roman-shop-signs-undated
+  field: located_at
+  claim_ids: [claim-e90766d85c573f04]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-shop-signs-undated-006:
+  ku_id: units/works/roman-shop-signs-undated
+  field: significance
+  claim_ids: [claim-2ca40f241f7f8ab0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-libelli-undated-001:
+  ku_id: units/works/libelli-undated
+  field: term_original
+  claim_ids: [claim-68e0f38bc4ff7d32]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-libelli-undated-002:
+  ku_id: units/works/libelli-undated
+  field: object_type
+  claim_ids: [claim-9be68a3298cbbc0c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-libelli-undated-003:
+  ku_id: units/works/libelli-undated
+  field: function_use
+  claim_ids: [claim-905469981e261905]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-libelli-undated-004:
+  ku_id: units/works/libelli-undated
+  field: production_context
+  claim_ids: [claim-aa8f024f452f4650]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-libelli-undated-005:
+  ku_id: units/works/libelli-undated
+  field: limitations
+  claim_ids: [claim-f0e9717a3270c389]
+  stance: unclear
+  support_review: pending
+  reviewed: true
+  review_method: type_check
+  note: "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+evd-ordinator-001:
+  ku_id: units/groups/ordinator
+  field: term_original
+  claim_ids: [claim-5c700b0a130bed09]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-ordinator-002:
+  ku_id: units/groups/ordinator
+  field: occupation
+  claim_ids: [claim-be81fa1fd8d37469]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-ordinator-003:
+  ku_id: units/groups/ordinator
+  field: process_steps
+  claim_ids: [claim-c6a439fe7d4e7e19]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-ordinator-004:
+  ku_id: units/groups/ordinator
+  field: historical_context
+  claim_ids: [claim-72d64ff53ebf80e6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-square-capitals-undated-001:
+  ku_id: units/works/roman-square-capitals-undated
+  field: term_zh
+  claim_ids: [claim-5b02362cf132ddbd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-square-capitals-undated-002:
+  ku_id: units/works/roman-square-capitals-undated
+  field: format_structure
+  claim_ids: [claim-c1eb0d7c6e176e6b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-roman-square-capitals-undated-003:
+  ku_id: units/works/roman-square-capitals-undated
+  field: medium_material
+  claim_ids: [claim-6b9dfe50cc7a4702]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-roman-square-capitals-undated-004:
+  ku_id: units/works/roman-square-capitals-undated
+  field: function_use
+  claim_ids: [claim-2f29f645e9492867]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-square-capitals-undated-005:
+  ku_id: units/works/roman-square-capitals-undated
+  field: historical_context
+  claim_ids: [claim-a9e06707357b296e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-capitalis-rustica-undated-001:
+  ku_id: units/works/capitalis-rustica-undated
+  field: term_original
+  claim_ids: [claim-fa8b63575b3b5d0e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-capitalis-rustica-undated-002:
+  ku_id: units/works/capitalis-rustica-undated
+  field: object_type
+  claim_ids: [claim-9efbd545607ffaac]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-capitalis-rustica-undated-003:
+  ku_id: units/works/capitalis-rustica-undated
+  field: function_use
+  claim_ids: [claim-e3373f31008f074e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-capitalis-rustica-undated-004:
+  ku_id: units/works/capitalis-rustica-undated
+  field: exemplified_by
+  claim_ids: [claim-c8e681eeb072c678]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-pompeii-001:
+  ku_id: units/places/pompeii
+  field: name_zh
+  claim_ids: [claim-1e57dd577940db18]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-pompeii-002:
+  ku_id: units/places/pompeii
+  field: historical_context
+  claim_ids: [claim-060c5d3f47d8c7ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-pompeii-003:
+  ku_id: units/places/pompeii
+  field: archaeological_findings
+  claim_ids: [claim-33c14a8536fccdab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-herculaneum-001:
+  ku_id: units/places/herculaneum
+  field: name_zh
+  claim_ids: [claim-9aaf4025d42086fd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-herculaneum-002:
+  ku_id: units/places/herculaneum
+  field: archaeological_findings
+  claim_ids: [claim-98d735c2be24d5e6]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-herculaneum-003:
+  ku_id: units/places/herculaneum
+  field: historical_context
+  claim_ids: [claim-9fff54b78d186119]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-vesuvius-001:
+  ku_id: units/places/vesuvius
+  field: name_zh
+  claim_ids: [claim-5fe28c316f58324a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-vesuvius-002:
+  ku_id: units/places/vesuvius
+  field: event
+  claim_ids: [claim-396e323e2ca1c0e4]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-vesuvius-003:
+  ku_id: units/places/vesuvius
+  field: historical_context
+  claim_ids: [claim-1c4ff26c5dcc03f7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-cumaean-alphabet-001:
+  ku_id: units/terms/cumaean-alphabet
+  field: term_original
+  claim_ids: [claim-e2bef416b6ef2c4d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-cumaean-alphabet-002:
+  ku_id: units/terms/cumaean-alphabet
+  field: derived_from
+  claim_ids: [claim-ec390a298acce446]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-cumaean-alphabet-003:
+  ku_id: units/terms/cumaean-alphabet
+  field: historical_context
+  claim_ids: [claim-7fbc0d2112f1efb9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-cumaean-alphabet-004:
+  ku_id: units/terms/cumaean-alphabet
+  field: development_period
+  claim_ids: [claim-2488f9108d2603a3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-hallstatt-001:
+  ku_id: units/terms/hallstatt
+  field: term_original
+  claim_ids: [claim-5522f2ff9fd7a2ba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-hallstatt-002:
+  ku_id: units/terms/hallstatt
+  field: time_range
+  claim_ids: [claim-18ba5ca1b8ccb2b4]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-hallstatt-003:
+  ku_id: units/terms/hallstatt
+  field: location
+  claim_ids: [claim-0ba8d02852906dac]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-hallstatt-004:
+  ku_id: units/terms/hallstatt
+  field: characteristics
+  claim_ids: [claim-944e9a04f3e55512]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-hallstatt-005:
+  ku_id: units/terms/hallstatt
+  field: archaeological_findings
+  claim_ids: [claim-b953abd28fcac68b]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-la-tene-001:
+  ku_id: units/terms/la-tene
+  field: term_original
+  claim_ids: [claim-cf7e1e174825e4d1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-la-tene-002:
+  ku_id: units/terms/la-tene
+  field: time_range
+  claim_ids: [claim-0b89404c9a2700ad]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-la-tene-003:
+  ku_id: units/terms/la-tene
+  field: geographic_range
+  claim_ids: [claim-bf8da19cbfbca852]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-la-tene-004:
+  ku_id: units/terms/la-tene
+  field: membership_rule
+  claim_ids: [claim-8ae621389dc5a639]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-la-tene-005:
+  ku_id: units/terms/la-tene
+  field: successor
+  claim_ids: [claim-ed3ac96214abb2b1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-la-tene-006:
+  ku_id: units/terms/la-tene
+  field: exports
+  claim_ids: [claim-3b551715581ea3c6]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-gundestrup-cauldron-undated-001:
+  ku_id: units/works/gundestrup-cauldron-undated
+  field: term_original
+  claim_ids: [claim-a3365816858b4f97]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-gundestrup-cauldron-undated-002:
+  ku_id: units/works/gundestrup-cauldron-undated
+  field: medium_material
+  claim_ids: [claim-6e02f884e117cde6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-gundestrup-cauldron-undated-003:
+  ku_id: units/works/gundestrup-cauldron-undated
+  field: date
+  claim_ids: [claim-e6c08be5e03d390e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-gundestrup-cauldron-undated-004:
+  ku_id: units/works/gundestrup-cauldron-undated
+  field: excavated_at
+  claim_ids: [claim-4e541f2729d52938]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-gundestrup-cauldron-undated-005:
+  ku_id: units/works/gundestrup-cauldron-undated
+  field: visual_features
+  claim_ids: [claim-9f2f01d116f886c4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-gundestrup-cauldron-undated-006:
+  ku_id: units/works/gundestrup-cauldron-undated
+  field: taxonomic_debate
+  claim_ids: [claim-ee04a5497151e721]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-celts-001:
+  ku_id: units/groups/celts
+  field: name_zh
+  claim_ids: [claim-77b6c4dbc6dedb64]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-celts-002:
+  ku_id: units/groups/celts
+  field: member_of
+  claim_ids: [claim-9fe180fe44bb1358]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-celts-003:
+  ku_id: units/groups/celts
+  field: historical_context
+  claim_ids: [claim-19c5af2ece2f736b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-celts-004:
+  ku_id: units/groups/celts
+  field: activity
+  claim_ids: [claim-1bea25e0eca4d06d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-migration-period-001:
+  ku_id: units/terms/migration-period
+  field: term_zh
+  claim_ids: [claim-3a172e830a934ccc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-migration-period-002:
+  ku_id: units/terms/migration-period
+  field: time_range
+  claim_ids: [claim-2790942bfe1337f7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-migration-period-003:
+  ku_id: units/terms/migration-period
+  field: alias
+  claim_ids: [claim-05d94d5e1e3b251c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-migration-period-004:
+  ku_id: units/terms/migration-period
+  field: historical_context
+  claim_ids: [claim-bfad1fc656d5ef5f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-migration-period-005:
+  ku_id: units/terms/migration-period
+  field: distinctions
+  claim_ids: [claim-c936925e05d411fd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-iron-age-001:
+  ku_id: units/terms/roman-iron-age
+  field: term_zh
+  claim_ids: [claim-cf77eef9d05a4352]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-roman-iron-age-002:
+  ku_id: units/terms/roman-iron-age
+  field: geographic_range
+  claim_ids: [claim-26ade45b056e9ae8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-roman-iron-age-003:
+  ku_id: units/terms/roman-iron-age
+  field: historical_context
+  claim_ids: [claim-bbe734bb762778bd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-roman-iron-age-004:
+  ku_id: units/terms/roman-iron-age
+  field: characteristics
+  claim_ids: [claim-e8bcfe95c8033c0e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-goths-001:
+  ku_id: units/groups/goths
+  field: term_zh
+  claim_ids: [claim-35102ca1c7040d18]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-goths-002:
+  ku_id: units/groups/goths
+  field: includes_unit
+  claim_ids: [claim-ffb8ef8b8460c7cc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-goths-003:
+  ku_id: units/groups/goths
+  field: includes_unit
+  claim_ids: [claim-260cb78778c22210]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-goths-004:
+  ku_id: units/groups/goths
+  field: historical_context
+  claim_ids: [claim-3bd6d97e4a57b77d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-goths-005:
+  ku_id: units/groups/goths
+  field: activity
+  claim_ids: [claim-cfc35e9358d22c14]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-vandals-franks-huns-001:
+  ku_id: units/groups/vandals-franks-huns
+  field: includes_unit
+  claim_ids: [claim-7054edc5c27cf9ef]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-vandals-franks-huns-002:
+  ku_id: units/groups/vandals-franks-huns
+  field: includes_unit
+  claim_ids: [claim-aed750df439a03cc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-vandals-franks-huns-003:
+  ku_id: units/groups/vandals-franks-huns
+  field: includes_unit
+  claim_ids: [claim-3b9ab3db1940bd12]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-vandals-franks-huns-004:
+  ku_id: units/groups/vandals-franks-huns
+  field: historical_context
+  claim_ids: [claim-e8cbe050b4707baa]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-vandals-franks-huns-005:
+  ku_id: units/groups/vandals-franks-huns
+  field: activity
+  claim_ids: [claim-2594e0c741236932]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-vandals-franks-huns-006:
+  ku_id: units/groups/vandals-franks-huns
+  field: technological_context
+  claim_ids: [claim-8b30be821dd89e16]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-byzantium-001:
+  ku_id: units/places/byzantium
+  field: term_zh
+  claim_ids: [claim-137410d65c8cdd75]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-byzantium-002:
+  ku_id: units/places/byzantium
+  field: date
+  claim_ids: [claim-5bfe54ebc357d94d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-byzantium-003:
+  ku_id: units/places/byzantium
+  field: etymology
+  claim_ids: [claim-d87e8ec5511c52a2]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-byzantium-004:
+  ku_id: units/places/byzantium
+  field: function_use
+  claim_ids: [claim-a9efdcb0c476a853]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-byzantium-005:
+  ku_id: units/places/byzantium
+  field: historical_context
+  claim_ids: [claim-6dad7ec40b08db55]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-byzas-001:
+  ku_id: units/persons/byzas
+  field: name_zh
+  claim_ids: [claim-369943aaa5ada127]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-byzas-002:
+  ku_id: units/persons/byzas
+  field: role_description
+  claim_ids: [claim-2f7382e3258e5d67]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-byzas-003:
+  ku_id: units/persons/byzas
+  field: name_authority_for
+  claim_ids: [claim-9639d967b0eb0c56]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-constantine-001:
+  ku_id: units/persons/constantine
+  field: name_zh
+  claim_ids: [claim-c010e560011dabe6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-constantine-002:
+  ku_id: units/persons/constantine
+  field: role_description
+  claim_ids: [claim-52307c834fa4452e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-constantine-003:
+  ku_id: units/persons/constantine
+  field: activity
+  claim_ids: [claim-48b7bac06766a9b7]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-constantine-004:
+  ku_id: units/persons/constantine
+  field: historical_context
+  claim_ids: [claim-b8f7535c38b46b42]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-constantinople-0330-001:
+  ku_id: units/places/constantinople-0330
+  field: name_zh
+  claim_ids: [claim-945e80337bf2ce05]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-constantinople-0330-002:
+  ku_id: units/places/constantinople-0330
+  field: renamed_from
+  claim_ids: [claim-c90462ad98ba08fe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-constantinople-0330-003:
+  ku_id: units/places/constantinople-0330
+  field: date
+  claim_ids: [claim-46eb8b5370881b86]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-constantinople-0330-004:
+  ku_id: units/places/constantinople-0330
+  field: time_range
+  claim_ids: [claim-2abdc55b01f1716f]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-constantinople-0330-005:
+  ku_id: units/places/constantinople-0330
+  field: historical_context
+  claim_ids: [claim-9d06d6f92bca96ab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-star-and-crescent-undated-001:
+  ku_id: units/works/star-and-crescent-undated
+  field: term_zh
+  claim_ids: [claim-da679a815757baa5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-star-and-crescent-undated-002:
+  ku_id: units/works/star-and-crescent-undated
+  field: visual_features
+  claim_ids: [claim-3ece52691b957563]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-star-and-crescent-undated-003:
+  ku_id: units/works/star-and-crescent-undated
+  field: historical_context
+  claim_ids: [claim-879cd5827ea1de2a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-star-and-crescent-undated-004:
+  ku_id: units/works/star-and-crescent-undated
+  field: precedent
+  claim_ids: [claim-210bb0b62ae662b3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-mechanike-syntaxis-001:
+  ku_id: units/publications/mechanike-syntaxis
+  field: title_original
+  claim_ids: [claim-1788913237be66d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-mechanike-syntaxis-002:
+  ku_id: units/publications/mechanike-syntaxis
+  field: text_author_of
+  claim_ids: [claim-530e7a7591c004e7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-mechanike-syntaxis-003:
+  ku_id: units/publications/mechanike-syntaxis
+  field: core_arguments
+  claim_ids: [claim-251ff0c7d3a9bca1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-mechanike-syntaxis-004:
+  ku_id: units/publications/mechanike-syntaxis
+  field: applications
+  claim_ids: [claim-498eebed4c890271]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-automatic-wine-dispenser-undated-001:
+  ku_id: units/works/automatic-wine-dispenser-undated
+  field: term_zh
+  claim_ids: [claim-38c9daeb94d212a8]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-automatic-wine-dispenser-undated-002:
+  ku_id: units/works/automatic-wine-dispenser-undated
+  field: object_type
+  claim_ids: [claim-6b138d24d6d1b93b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字给出该字段值。"
+evd-automatic-wine-dispenser-undated-003:
+  ku_id: units/works/automatic-wine-dispenser-undated
+  field: operating_mechanism
+  claim_ids: [claim-529feba189d30e88]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+evd-automatic-wine-dispenser-undated-004:
+  ku_id: units/works/automatic-wine-dispenser-undated
+  field: text_author_of
+  claim_ids: [claim-f263ca3b63f553b2]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+evd-automatic-wine-dispenser-undated-005:
+  ku_id: units/works/automatic-wine-dispenser-undated
+  field: significance
+  claim_ids: [claim-921ea5fb840816d9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"

@@ -4829,6 +4829,1854 @@
       "span": "S1 §文献综述 ¶3",
       "quote": "作为世界历史叙事的一个范例，我借鉴了克莱夫·庞廷（Clive Ponting）的《世界历史：新观点》（World History: A New Perspective）和J. M. 罗伯茨（J. M. Roberts）的《世界历史》（History of the World）这两本书。",
       "scope": "source_claim"
+    },
+    {
+      "card": "banausoi",
+      "field": "term_original",
+      "span": "S1 §简介 ¶1",
+      "quote": "希腊人把他们称为“banausoi”（意，手工匠人），或者以一项技能为生的体力劳动者。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "banausoi",
+      "field": "term_zh",
+      "span": "S1 §简介 ¶1",
+      "quote": "希腊人把他们称为“banausoi”（意，手工匠人），或者以一项技能为生的体力劳动者。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "banausoi",
+      "field": "definition",
+      "span": "S1 §简介 ¶1",
+      "quote": "所有设计或制造物品的群体都被看作手艺人，不论他们是建筑师、雕刻家、工程师、陶艺画家还是修鞋匠。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "banausoi",
+      "field": "scope_note",
+      "span": "S1 §简介 ¶1",
+      "quote": "青铜器铸造者或者石雕艺术家同那些从事编织或制陶等商业活动的匠人之间并无区别。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "banausoi",
+      "field": "distinctions",
+      "span": "S1 §简介 ¶2",
+      "quote": "然而，希腊人和罗马人均未特别重视这些手艺人，因为他们从事体力而非脑力工作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "banausoi",
+      "field": "boundary_note",
+      "span": "S1 §简介 ¶1",
+      "quote": "所有设计或制造物品的群体都被看作手艺人，不论他们是建筑师、雕刻家、工程师、陶艺画家还是修鞋匠。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "term_original",
+      "span": "S1 §简介 ¶3",
+      "quote": "尽管如此，希腊文化中手工匠人的角色与苏美尔或埃及文化中的不同，前者作为一个统一的阶层获得了身份认同，即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者（makers of things）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "term_zh",
+      "span": "S1 §简介 ¶3",
+      "quote": "尽管如此，希腊文化中手工匠人的角色与苏美尔或埃及文化中的不同，前者作为一个统一的阶层获得了身份认同，即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者（makers of things）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "definition",
+      "span": "S1 §简介 ¶3",
+      "quote": "尽管如此，希腊文化中手工匠人的角色与苏美尔或埃及文化中的不同，前者作为一个统一的阶层获得了身份认同，即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者（makers of things）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "distinctions",
+      "span": "S1 §简介 ¶3",
+      "quote": "尽管如此，希腊文化中手工匠人的角色与苏美尔或埃及文化中的不同，前者作为一个统一的阶层获得了身份认同，即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者（makers of things）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "historical_context",
+      "span": "S1 §简介 ¶3",
+      "quote": "事实上，大多数工匠都是奴隶或者被解放的奴隶，他们从家族中的长辈那里学 习手艺或者从购买他们的主人那里习得技艺。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "term_zh",
+      "span": "S1 §简介 ¶6",
+      "quote": "建立一支雄心勃勃的征战军队并维护帝国发 展需要的卓越管理才能在高度发达的罗马法律体系和罗马帝国精细的政府机构、行政结构中得到彰显。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "definition",
+      "span": "S1 §简介 ¶6",
+      "quote": "罗马法律体系是市场经济发展的主要组成部分，因为它为罗马帝国国内经济活动提供了统一且清晰的框架。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "function_use",
+      "span": "S1 §简介 ¶6",
+      "quote": "它给予个体商贩合理的自由，严格保护契约与财产，并可裁决纠纷。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "significance",
+      "span": "S1 §简介 ¶6",
+      "quote": "与此同时，通过促进遥远生产中心之间的贸易交换，罗马帝国发展成为广阔的贸易区。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "boundary_note",
+      "span": "S1 §简介 ¶6",
+      "quote": "罗马法律体系是市场经济发展的主要组成部分，因为它为罗马帝国国内经济活动提供了统一且清晰的框架。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "term_zh",
+      "span": "S1 §简介 ¶4",
+      "quote": "因此，发明作为一种设计新事物而非改进现有事物的独特思想活动出现了。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "definition",
+      "span": "S1 §简介 ¶4",
+      "quote": "因此，发明作为一种设计新事物而非改进现有事物的独特思想活动出现了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "scope_note",
+      "span": "S1 §简介 ¶4",
+      "quote": "在希腊，尽管发明并未得到广泛实践，但其已经成为一种自发性活动，而罗马人把工程设计视为发明的一种形式，实现了一些前所未有的大型技术项目，如道路、桥梁、沟渠及下水道系统。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "examples",
+      "span": "S1 §简介 ¶4",
+      "quote": "在希腊，尽管发明并未得到广泛实践，但其已经成为一种自发性活动，而罗马人把工程设计视为发明的一种形式，实现了一些前所未有的大型技术项目，如道路、桥梁、沟渠及下水道系统。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "distinctions",
+      "span": "S1 §简介 ¶4",
+      "quote": "因此，发明作为一种设计新事物而非改进现有事物的独特思想活动出现了。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "term_original",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "这其中，双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）；大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口；基里克斯（kylix）是一种颈短面宽的水杯（图3.01）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "object_type",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "这其中，双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）；大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口；基里克斯（kylix）是一种颈短面宽的水杯（图3.01）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "medium_material",
+      "span": "S1 图3.01 图注",
+      "quote": "希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "date",
+      "span": "S1 图3.01 图注",
+      "quote": "希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "scene_of",
+      "span": "S1 图3.01 图注",
+      "quote": "希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "text_author_of",
+      "span": "S1 图3.01 图注",
+      "quote": "作者为画家阿玛西斯（Amasis）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "term_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "这其中，双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）；大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口；基里克斯（kylix）是一种颈短面宽的水杯（图3.01）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "object_type",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "这其中，双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）；大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口；基里克斯（kylix）是一种颈短面宽的水杯（图3.01）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "function_use",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "这其中，双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）；大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口；基里克斯（kylix）是一种颈短面宽的水杯（图3.01）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "term_original",
+      "span": "S1 §希腊手工艺品及发明 ¶5",
+      "quote": "但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "object_type",
+      "span": "S1 §希腊手工艺品及发明 ¶5",
+      "quote": "但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "purpose",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "quote": "克里斯莫斯椅是为了居家舒适和美观需要而设计的，并非仪式所需。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "format_structure",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "quote": "从弧形椅背到曲形椅腿，所有部分比例精巧，反映了希腊人对结构元素间平衡美的关注，这种关注也体现在对帕特农神庙的设计上（彩图5）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "development_period",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "quote": "希腊早期，为设计这类座椅的形制进行了大量实验，但直到公元前5世纪才实现规格统一。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "visualized_in",
+      "span": "S1 图3.02 图注",
+      "quote": "赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "distinctions",
+      "span": "S1 §希腊手工艺品及发明 ¶5–6",
+      "quote": "克里斯莫斯椅是为了居家舒适和美观需要而设计的，并非仪式所需。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "term_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "quote": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "format_structure",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "quote": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "distinctions",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "quote": "X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "function_use",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "quote": "根据一名希腊作家记载，其轻便的设计可能是由于奴隶需要在主人外出时携带这些折叠椅，使得奴隶主在任何地方都可以歇坐。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "slip-undated",
+      "field": "term_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "quote": "他不仅仅是在烧制完成的黏土陶坯上绘制图案，还需要跟化妆土（泥土和水的混合物）打交道。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "slip-undated",
+      "field": "material_name_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "quote": "他不仅仅是在烧制完成的黏土陶坯上绘制图案，还需要跟化妆土（泥土和水的混合物）打交道。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "slip-undated",
+      "field": "technique",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "quote": "陶器烧制之前几乎看不清化妆土上绘制的图案，烧制后才会出现所需的颜色。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "term_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "quote": "49 器技师，还是一位艺术家。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "technique",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "quote": "早期画家在红色陶器上绘制黑色图形，但之后则变成了在黑色陶器上绘制红色图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "function_use",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "quote": "陶器画家描绘了希腊神话中的场景，例如阿亚克斯（Ajax）或赫拉克勒斯（Hercules）的功绩，或者日常生活中的图像，内容包括妇女们聚集在公共水井旁，或者匠人在工厂铸造不朽的铜像。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "usage_history",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "quote": "随着公众文化修养的提高，希腊陶器上的神话故 事逐渐减少，并在希腊晚期完全消失。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "exekias",
+      "field": "name_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "exekias",
+      "field": "occupation",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "exekias",
+      "field": "significance",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "euphronios",
+      "field": "name_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "euphronios",
+      "field": "occupation",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "euphronios",
+      "field": "distinctions",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "quote": "陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "amasis",
+      "field": "name_zh",
+      "span": "S1 图3.01 图注",
+      "quote": "作者为画家阿玛西斯（Amasis）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "amasis",
+      "field": "occupation",
+      "span": "S1 图3.01 图注",
+      "quote": "作者为画家阿玛西斯（Amasis）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "amasis",
+      "field": "associated_work",
+      "span": "S1 图3.01 图注",
+      "quote": "希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "polykleitos",
+      "field": "name_zh",
+      "span": "S1 §简介 ¶3",
+      "quote": "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "polykleitos",
+      "field": "occupation",
+      "span": "S1 §简介 ¶7",
+      "quote": "罗马年代史编撰者普鲁塔克（Plutarch）曾写道，一个有天分的年轻人不会渴望成为一个伟大的艺术家，尤其当他们看过雕塑家菲狄亚斯（Phidias）或奥林匹亚的波留克列特斯（Polykleitos）抑或阿格斯（Argos）之后，因为他们认为艺术家不能仅通过艺术作品给人带来愉悦感就该获得尊重。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "polykleitos",
+      "field": "associated_work",
+      "span": "S1 §简介 ¶3",
+      "quote": "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "polykleitos",
+      "field": "located_at",
+      "span": "S1 §简介 ¶7",
+      "quote": "罗马年代史编撰者普鲁塔克（Plutarch）曾写道，一个有天分的年轻人不会渴望成为一个伟大的艺术家，尤其当他们看过雕塑家菲狄亚斯（Phidias）或奥林匹亚的波留克列特斯（Polykleitos）抑或阿格斯（Argos）之后，因为他们认为艺术家不能仅通过艺术作品给人带来愉悦感就该获得尊重。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "term_zh",
+      "span": "S1 §简介 ¶3",
+      "quote": "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "format_structure",
+      "span": "S1 §简介 ¶3",
+      "quote": "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "object_type",
+      "span": "S1 §简介 ¶7",
+      "quote": "尽管原因有所不同，但罗马人与希腊人相似，也不重视艺术及手工艺品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "significance",
+      "span": "S1 §简介 ¶3",
+      "quote": "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "term_original",
+      "span": "S1 §简介 ¶3",
+      "quote": "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "object_type",
+      "span": "S1 §简介 ¶3",
+      "quote": "这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "design_analysis",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "quote": "从弧形椅背到曲形椅腿，所有部分比例精巧，反映了希腊人对结构元素间平衡美的关注，这种关注也体现在对帕特农神庙的设计上（彩图5）。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "philon",
+      "field": "name_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "philon",
+      "field": "occupation",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他们制造了如齿轮、螺丝及杠杆等基础机械装置，并在随后几个世纪中用于各种机器。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "philon",
+      "field": "active_period",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "philon",
+      "field": "text_author_of",
+      "span": "S1 §拜占庭 ¶3",
+      "quote": "拜占庭的早期居民希腊工程师菲隆（约公元前280—公元前220），编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "philon",
+      "field": "text_author_of",
+      "span": "S1 §拜占庭 ¶4",
+      "quote": "他随后又将目光转向了其他领域的物品上，如首次出现在他所著的《气体力学》（Pneumatics）一书中的水磨；弩上的链条装置，让弓可以不断射箭直到射完为止；流体动力卡纵装置，可以使得盥洗盆内的水自动流出。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "philon",
+      "field": "major_contributions",
+      "span": "S1 §拜占庭 ¶3–4",
+      "quote": "它旨在将力学的一般原理用于特定工程中，包括军事及民用项目，例如修建港口、制造大炮、建造堡垒及制作机械玩具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ctesibius",
+      "field": "name_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ctesibius",
+      "field": "occupation",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ctesibius",
+      "field": "active_period",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ctesibius",
+      "field": "major_contributions",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "archimedes",
+      "field": "name_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "archimedes",
+      "field": "occupation",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "archimedes",
+      "field": "active_period",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "archimedes",
+      "field": "major_contributions",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "name_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "occupation",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "active_period",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "text_author_of",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "major_contributions",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "term_original",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；后者包括带有底部热源的蓄水池和两喷嘴旋转球上作为旋转节点的直管。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "object_type",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；后者包括带有底部热源的蓄水池和两喷嘴旋转球上作为旋转节点的直管。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "operating_mechanism",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "当热水顺着管道流入球体中，蒸汽从喷嘴中喷出，产生助推力并使得球体滚动（图3.03）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "historical_context",
+      "span": "S1 §希腊手工艺品及发明 ¶9；图3.03 图注",
+      "quote": "许多学者认为希罗的汽转球就是早期蒸汽机。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "alias",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；后者包括带有底部热源的蓄水池和两喷嘴旋转球上作为旋转节点的直管。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "title_original",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "text_author_of",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "scope_note",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "disambiguation_note",
+      "span": "S1 §拜占庭 ¶4",
+      "quote": "他随后又将目光转向了其他领域的物品上，如首次出现在他所著的《气体力学》（Pneumatics）一书中的水磨；弩上的链条装置，让弓可以不断射箭直到射完为止；流体动力卡纵装置，可以使得盥洗盆内的水自动流出。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "title_original",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "text_author_of",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "contents",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "term_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "operating_mechanism",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "function_use",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "source_of",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "quote": "在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "term_zh",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "quote": "希腊人的确制造了大量用于战争的攻城机器，它们后来被罗马人采用并加以改进。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "quote": "这些设备包括能显著提高弓的投掷能力的投石器，以轮子驱动攻击要塞城墙的龟盾攻城车（tortoise，成一定角度的组装木板，类似房顶）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "quote": "这些设备包括能显著提高弓的投掷能力的投石器，以轮子驱动攻击要塞城墙的龟盾攻城车（tortoise，成一定角度的组装木板，类似房顶）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "quote": "希腊人还采用了古代中东文明中亚述人曾使用过的攻城槌，即一种通过绳索悬挂在木框上的大型木桩。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "usage_history",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "quote": "希腊人的确制造了大量用于战争的攻城机器，它们后来被罗马人采用并加以改进。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "term_original",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "quote": "他们对由桨手驱动的战船和帆船都进行了许多革新，但也大量借鉴了腓尼基人和埃及人的早期设计，尤其是三排桨座战船(trireme)。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "object_type",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "quote": "他们对由桨手驱动的战船和帆船都进行了许多革新，但也大量借鉴了腓尼基人和埃及人的早期设计，尤其是三排桨座战船(trireme)。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "derived_from",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "quote": "他们对由桨手驱动的战船和帆船都进行了许多革新，但也大量借鉴了腓尼基人和埃及人的早期设计，尤其是三排桨座战船(trireme)。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "historical_context",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "quote": "除了对陆战感兴趣，由于希腊人的生活与海息息相关，他们在船舶建造方面的技术也达到了较高的水平。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "term_zh",
+      "span": "S1 §希腊文字 ¶1",
+      "quote": "大约在公元前1000年，早期希腊人采用了腓尼基字母并将它传播至周围的城邦。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "derived_from",
+      "span": "S1 §希腊文字 ¶1",
+      "quote": "大约在公元前1000年，早期希腊人采用了腓尼基字母并将它传播至周围的城邦。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "characteristics",
+      "span": "S1 §希腊文字 ¶1",
+      "quote": "他们把一些腓尼基语辅音变成元音，并在公元前400年左右编制了字母表，这在整个希腊成为通用标准。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "development_period",
+      "span": "S1 §希腊文字 ¶1",
+      "quote": "他们把一些腓尼基语辅音变成元音，并在公元前400年左右编制了字母表，这在整个希腊成为通用标准。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "function_use",
+      "span": "S1 §希腊文字 ¶1",
+      "quote": "以高水平的哲学论述为特点的希腊文化依赖于音标字母，它包括同代表音节或单词结合起来的音标。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "term_original",
+      "span": "S1 §希腊文字 ¶2",
+      "quote": "到公元2世纪，希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "format_structure",
+      "span": "S1 §希腊文字 ¶2",
+      "quote": "到公元2世纪，希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "development_period",
+      "span": "S1 §希腊文字 ¶2",
+      "quote": "到公元2世纪，希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "medium_material",
+      "span": "S1 §希腊文字 ¶2",
+      "quote": "他们在莎草纸手稿上书写这些文字，这种形式成为记录希腊思想的一种主要方式，而这些字母也可见于木板、蜡板或泥板上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "function_use",
+      "span": "S1 §希腊文字 ¶2",
+      "quote": "他们在莎草纸手稿上书写这些文字，这种形式成为记录希腊思想的一种主要方式，而这些字母也可见于木板、蜡板或泥板上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "term_zh",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用；在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "operating_mechanism",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "相 比希腊人，罗马人更有意识地开发利用水力。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "development_period",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用；在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "applications",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用；在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "source_of",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用；在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "name_zh",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用；在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "occupation",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "在罗马人的日常生活中可以发现一系列早期生产技术的痕迹，例如他们用于铸造家用锡制器具的黏土模具或铸造开放式船只的石头模具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "major_contributions",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "quote": "正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用；在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "term_original",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "quote": "其中，克罗斯比·加勒特头盔（Crosby Garret Helmet）是这些装备中的最佳典范，它是一件带有自然主义特色面具的青铜阅兵头盔，最早可追溯至1世纪或2世纪。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "object_type",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "quote": "其中，克罗斯比·加勒特头盔（Crosby Garret Helmet）是这些装备中的最佳典范，它是一件带有自然主义特色面具的青铜阅兵头盔，最早可追溯至1世纪或2世纪。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "date",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "quote": "其中，克罗斯比·加勒特头盔（Crosby Garret Helmet）是这些装备中的最佳典范，它是一件带有自然主义特色面具的青铜阅兵头盔，最早可追溯至1世纪或2世纪。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "format_structure",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "quote": "面甲形似年轻男性的面庞，头盔类 似弗吉尼亚无边便帽（Phrygian cap），象征着从专制中获得自由。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "symbolism",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "quote": "面甲形似年轻男性的面庞，头盔类 似弗吉尼亚无边便帽（Phrygian cap），象征着从专制中获得自由。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "production_context",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "quote": "罗马金工及铁匠忙于军工生产任务，包括盾牌、宝剑、头盔。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "term_zh",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "quote": "罗马工程师在军事科技方面投入了很多精力，例如各种型号的弹射器，包括一种射击远程目标的投射工具床弩炮（ballista），一类由马车驱动的可移动火炮，轻弩炮（carroballista），并且同弩炮一起联合使用；蝎式弩（scorpio），是一种小型类似弹弓的武器，同其他各种弩炮相比，该武器可单人操作。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "quote": "罗马工程师在军事科技方面投入了很多精力，例如各种型号的弹射器，包括一种射击远程目标的投射工具床弩炮（ballista），一类由马车驱动的可移动火炮，轻弩炮（carroballista），并且同弩炮一起联合使用；蝎式弩（scorpio），是一种小型类似弹弓的武器，同其他各种弩炮相比，该武器可单人操作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "quote": "罗马工程师在军事科技方面投入了很多精力，例如各种型号的弹射器，包括一种射击远程目标的投射工具床弩炮（ballista），一类由马车驱动的可移动火炮，轻弩炮（carroballista），并且同弩炮一起联合使用；蝎式弩（scorpio），是一种小型类似弹弓的武器，同其他各种弩炮相比，该武器可单人操作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "quote": "罗马工程师在军事科技方面投入了很多精力，例如各种型号的弹射器，包括一种射击远程目标的投射工具床弩炮（ballista），一类由马车驱动的可移动火炮，轻弩炮（carroballista），并且同弩炮一起联合使用；蝎式弩（scorpio），是一种小型类似弹弓的武器，同其他各种弩炮相比，该武器可单人操作。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "historical_context",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "quote": "这些攻城机械设备结构十分复杂，我们可以把它们视为人力驱动的武器装备。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "term_zh",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "technique",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "融化后的玻璃通过由内而外吹胀可以被塑造成容器或其他物品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "development_period",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "outputs",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "人们有时也会将容器置于模具中塑成特殊形状。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "significance",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "然而，在罗马手工艺改革的过程中，玻璃制品再次兴起。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "term_original",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "date",
+      "span": "S1 图3.05 图注",
+      "quote": "波特兰花瓶，5-25 年。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "medium_material",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "technique",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "罗马人还精通玻璃切削，将玻璃表层制成浮雕图形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "visual_features",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "distinctions",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "quote": "公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "term_original",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "quote": "除此之外，还有一些数量较少的公务家具，如地方法官使用的克尔利斯椅（sella curulis），这种X型折叠椅类似于埃及人和希腊人此前的设计。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "object_type",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "quote": "除此之外，还有一些数量较少的公务家具，如地方法官使用的克尔利斯椅（sella curulis），这种X型折叠椅类似于埃及人和希腊人此前的设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "function_use",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "quote": "除此之外，还有一些数量较少的公务家具，如地方法官使用的克尔利斯椅（sella curulis），这种X型折叠椅类似于埃及人和希腊人此前的设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "derived_from",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "quote": "除此之外，还有一些数量较少的公务家具，如地方法官使用的克尔利斯椅（sella curulis），这种X型折叠椅类似于埃及人和希腊人此前的设计。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "term_zh",
+      "span": "S1 §罗马标识、海报及字体 ¶1",
+      "quote": "罗马的一些街道名来源于标识，例如“戴帽熊大街”。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "visual_features",
+      "span": "S1 §罗马标识、海报及字体 ¶1",
+      "quote": "所有的罗马符号都由特定图形组成，但商人开始把这些图形当作象征性标志用来传达商店、酒馆抑或整个商贸系统的特点。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "examples",
+      "span": "S1 §罗马标识、海报及字体 ¶1",
+      "quote": "灌木表示酒馆，山羊特指奶制品，而拉磨的骡子则表示面包师。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "medium_material",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "quote": "其中一部分涂有颜色，其他则由石头或赤陶浮雕制成。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "located_at",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "quote": "赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "significance",
+      "span": "S1 §罗马标识、海报及字体 ¶3",
+      "quote": "但是某些标识采用了叙事性策略，产品被嵌入某一故事或情景之中。",
+      "scope": "interpretive_claim"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "term_original",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "被称为 libelli 的罗马海报用于宣传在售地产、公布潜逃债务人及招领失物。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "object_type",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "罗马人还设计了早期的海报用于公示信息及宣传贩售商品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "function_use",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "罗马人还设计了早期的海报用于公示信息及宣传贩售商品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "production_context",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "它们通常由专业文字书写员书写在某种材料的便笺上，并被张贴于柱子上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "limitations",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "罗马公告或早期广告书写在便笺上，传播效果也因此受到了限制。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ordinator",
+      "field": "term_original",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "负责文字排布的人员被称为“造字师”（ordinator），他们先用画笔把字母形状画在石头上，之后的工作由石匠接手，最终雕刻成型的字母。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "ordinator",
+      "field": "occupation",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "负责文字排布的人员被称为“造字师”（ordinator），他们先用画笔把字母形状画在石头上，之后的工作由石匠接手，最终雕刻成型的字母。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ordinator",
+      "field": "process_steps",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "负责文字排布的人员被称为“造字师”（ordinator），他们先用画笔把字母形状画在石头上，之后的工作由石匠接手，最终雕刻成型的字母。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "ordinator",
+      "field": "historical_context",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "除了符号和宣传单，罗马人还发明了公共区域的其他传播方式，尤其通过公共纪念碑上的皇家碑文来记录庆祝军事胜利。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "term_zh",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "碑文用方形大写字母书写，石匠把这些字母雕刻在石头上。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "format_structure",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "碑文用方形大写字母书写，石匠把这些字母雕刻在石头上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "medium_material",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "碑文用方形大写字母书写，石匠把这些字母雕刻在石头上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "function_use",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "quote": "除了符号和宣传单，罗马人还发明了公共区域的其他传播方式，尤其通过公共纪念碑上的皇家碑文来记录庆祝军事胜利。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "historical_context",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "quote": "在公元1世纪到公元3世纪期间，王室碑文在整个罗马帝国兴起。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "term_original",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "quote": "除了古罗马方块大写字母，罗马人还发明了用于书面文字的其他两种简略字体：方形大写字体（capitalis quadrata）及简写大写字体（capitalis rustica，图3.07）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "object_type",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "quote": "除了古罗马方块大写字母，罗马人还发明了用于书面文字的其他两种简略字体：方形大写字体（capitalis quadrata）及简写大写字体（capitalis rustica，图3.07）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "function_use",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "quote": "这两种字体均用于非正式交流，可见于庞贝和赫库兰尼姆古城墙壁上张贴的告示。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "exemplified_by",
+      "span": "S1 图3.07 图注",
+      "quote": "维吉尔梵蒂冈抄本上的简写大写字体，约 400 年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pompeii",
+      "field": "name_zh",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "quote": "赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pompeii",
+      "field": "historical_context",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室正式开业、选举、商品广告及斗剑表演等。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "pompeii",
+      "field": "archaeological_findings",
+      "span": "S1 §罗马标识、海报及字体 ¶2、4",
+      "quote": "公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室正式开业、选举、商品广告及斗剑表演等。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "herculaneum",
+      "field": "name_zh",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "quote": "赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "herculaneum",
+      "field": "archaeological_findings",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "quote": "在赫库兰尼姆古城的废墟中，考古学家发现一个手绘标识，描绘了带着一双鞋的丘比特，一只顶在头上另一只拿在手中，这可能是鞋匠的标志。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "herculaneum",
+      "field": "historical_context",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "quote": "除了古罗马方块大写字母，罗马人还发明了用于书面文字的其他两种简略字体：方形大写字体（capitalis quadrata）及简写大写字体（capitalis rustica，图3.07）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vesuvius",
+      "field": "name_zh",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室正式开业、选举、商品广告及斗剑表演等。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vesuvius",
+      "field": "event",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室正式开业、选举、商品广告及斗剑表演等。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vesuvius",
+      "field": "historical_context",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "quote": "公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室正式开业、选举、商品广告及斗剑表演等。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "term_original",
+      "span": "S1 §罗马标识、海报及字体 ¶6",
+      "quote": "罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "derived_from",
+      "span": "S1 §罗马标识、海报及字体 ¶6",
+      "quote": "罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "historical_context",
+      "span": "S1 §罗马标识、海报及字体 ¶6",
+      "quote": "早期罗马统治者伊楚利亚人（Etruscans）采用和发展了这一文字系统。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "development_period",
+      "span": "S1 §罗马标识、海报及字体 ¶6–7",
+      "quote": "除了对某些字母进行了修改，他们还将字母表中字母数量由24个缩减至23个；",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hallstatt",
+      "field": "term_original",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "quote": "欧洲某些考古遗址已出土一批前罗马时期手工艺品，尤其是在奥地利的上奥地利州哈尔斯塔特（Hallstatt）遗址中，这里的铁剑和匕首是死者的陪葬品。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "hallstatt",
+      "field": "time_range",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "quote": "考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hallstatt",
+      "field": "location",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "quote": "欧洲某些考古遗址已出土一批前罗马时期手工艺品，尤其是在奥地利的上奥地利州哈尔斯塔特（Hallstatt）遗址中，这里的铁剑和匕首是死者的陪葬品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hallstatt",
+      "field": "characteristics",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "quote": "哈尔斯塔特文化中青铜、铁及金制品以青铜容器、头盔、盾牌及马饰为特点，制品内部刻有复杂的曲线图案，其中一些图案展现了动物或植物形象。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hallstatt",
+      "field": "archaeological_findings",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "quote": "欧洲某些考古遗址已出土一批前罗马时期手工艺品，尤其是在奥地利的上奥地利州哈尔斯塔特（Hallstatt）遗址中，这里的铁剑和匕首是死者的陪葬品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "la-tene",
+      "field": "term_original",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "la-tene",
+      "field": "time_range",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "la-tene",
+      "field": "geographic_range",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "该文化下的手工器物在多个区域内都出现过，包括爱尔兰部分地区、英国及法国、西班牙和奥 地利的部分地区。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "la-tene",
+      "field": "membership_rule",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "la-tene",
+      "field": "successor",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "la-tene",
+      "field": "exports",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "其手工艺品也出口至地中海区域，其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛（Himmerland），不过它的发源地仍极具争议。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "term_original",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "其手工艺品也出口至地中海区域，其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛（Himmerland），不过它的发源地仍极具争议。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "medium_material",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "其手工艺品也出口至地中海区域，其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛（Himmerland），不过它的发源地仍极具争议。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "date",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "它的历史要追溯到公元前1世纪时期，以一系列带有浮雕图形的面板为特点，每张面板上都有一个希腊神灵的头像，还包括现实生活和神话中出现的动物形象，例如野猪、狗和飞马。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "excavated_at",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "其手工艺品也出口至地中海区域，其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛（Himmerland），不过它的发源地仍极具争议。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "visual_features",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "它的历史要追溯到公元前1世纪时期，以一系列带有浮雕图形的面板为特点，每张面板上都有一个希腊神灵的头像，还包括现实生活和神话中出现的动物形象，例如野猪、狗和飞马。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "taxonomic_debate",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "其手工艺品也出口至地中海区域，其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛（Himmerland），不过它的发源地仍极具争议。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "celts",
+      "field": "name_zh",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "celts",
+      "field": "member_of",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "quote": "凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "celts",
+      "field": "historical_context",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "celts",
+      "field": "activity",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "migration-period",
+      "field": "term_zh",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "migration-period",
+      "field": "time_range",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "这一时期持久的战事从罗马衰落起绵延到大约公元800年。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "migration-period",
+      "field": "alias",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "migration-period",
+      "field": "historical_context",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "从某种程度上说，部分族群最终定居并逐步形成基本政治体系，这引领了欧洲中世纪时期的到来。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "migration-period",
+      "field": "distinctions",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "其后经历了中世纪中期（1000—1300年）及中世纪后期（1300—1453年），后者与欧洲文艺复兴时期重叠。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "term_zh",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "quote": "罗马铁器时代特指斯堪的纳维亚半岛、德国北部及荷兰，这反映了罗马帝国对日耳曼部族的影响。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "geographic_range",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "quote": "罗马铁器时代特指斯堪的纳维亚半岛、德国北部及荷兰，这反映了罗马帝国对日耳曼部族的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "historical_context",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "quote": "罗马铁器时代特指斯堪的纳维亚半岛、德国北部及荷兰，这反映了罗马帝国对日耳曼部族的影响。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "characteristics",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "quote": "尽管斯堪的纳维亚人制造铁制工具，但也制造铜制品，并逐步形成了一种描绘动物四肢缠绕在一起的复杂装饰风格。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "goths",
+      "field": "term_zh",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "goths",
+      "field": "includes_unit",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "goths",
+      "field": "includes_unit",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "goths",
+      "field": "historical_context",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "goths",
+      "field": "activity",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "historical_context",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "activity",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "quote": "在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "technological_context",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶5",
+      "quote": "好战的游牧民族除了打磨铁制器物，尤其是宝剑、匕首、头盔及盾牌等武器之外，工具制造未能获得大的发展。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "byzantium",
+      "field": "term_zh",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "byzantium",
+      "field": "date",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "据史料记载，公元前667年，希腊殖民者发现了后来作为拜占庭帝国首都的城市，他们以希腊国王“拜占斯”（Byzas）之名为其命名。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "byzantium",
+      "field": "etymology",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "据史料记载，公元前667年，希腊殖民者发现了后来作为拜占庭帝国首都的城市，他们以希腊国王“拜占斯”（Byzas）之名为其命名。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "byzantium",
+      "field": "function_use",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "由于占据欧洲及亚洲间有利地理位置，拜占斯起初是一个贸易城市。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "byzantium",
+      "field": "historical_context",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "byzas",
+      "field": "name_zh",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "据史料记载，公元前667年，希腊殖民者发现了后来作为拜占庭帝国首都的城市，他们以希腊国王“拜占斯”（Byzas）之名为其命名。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "byzas",
+      "field": "role_description",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "据史料记载，公元前667年，希腊殖民者发现了后来作为拜占庭帝国首都的城市，他们以希腊国王“拜占斯”（Byzas）之名为其命名。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "byzas",
+      "field": "name_authority_for",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantine",
+      "field": "name_zh",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantine",
+      "field": "role_description",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantine",
+      "field": "activity",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "其绝佳的地理位置吸引了罗马康斯坦丁（Constantine）大帝，康斯坦丁于330年在这里重建皇宫。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantine",
+      "field": "historical_context",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "name_zh",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "renamed_from",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "date",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "time_range",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "它延续了千年之久，直到1453年奥斯曼土耳其对其发动进攻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "historical_context",
+      "span": "S1 §拜占庭 ¶1",
+      "quote": "它延续了千年之久，直到1453年奥斯曼土耳其对其发动进攻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "term_zh",
+      "span": "S1 §拜占庭 ¶2",
+      "quote": "该市徽拥有很长的历史，可追溯至苏美尔时期。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "visual_features",
+      "span": "S1 §拜占庭 ¶2",
+      "quote": "拥有专属市徽的城市并不常见，但拜占庭选择将星星和新月作为标志。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "historical_context",
+      "span": "S1 §拜占庭 ¶2",
+      "quote": "该市徽拥有很长的历史，可追溯至苏美尔时期。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "precedent",
+      "span": "S1 §拜占庭 ¶2",
+      "quote": "在星月符号出现在拜占庭货币之前，波斯萨珊王朝（Sassanid Empire）就将它做在了硬币上。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "title_original",
+      "span": "S1 §拜占庭 ¶3",
+      "quote": "拜占庭的早期居民希腊工程师菲隆（约公元前280—公元前220），编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "text_author_of",
+      "span": "S1 §拜占庭 ¶3",
+      "quote": "拜占庭的早期居民希腊工程师菲隆（约公元前280—公元前220），编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "core_arguments",
+      "span": "S1 §拜占庭 ¶3",
+      "quote": "它旨在将力学的一般原理用于特定工程中，包括军事及民用项目，例如修建港口、制造大炮、建造堡垒及制作机械玩具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "applications",
+      "span": "S1 §拜占庭 ¶3",
+      "quote": "它旨在将力学的一般原理用于特定工程中，包括军事及民用项目，例如修建港口、制造大炮、建造堡垒及制作机械玩具。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "term_zh",
+      "span": "S1 §拜占庭 ¶4",
+      "quote": "他还对自动装置感兴趣，包括像机器人那样右手持有酒壶的类似人类的自动装置，当把杯子放在左手时，可激发酒壶自动倾倒装置，之后按照预期将水同酒混合在一起。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "object_type",
+      "span": "S1 §拜占庭 ¶4",
+      "quote": "他还对自动装置感兴趣，包括像机器人那样右手持有酒壶的类似人类的自动装置，当把杯子放在左手时，可激发酒壶自动倾倒装置，之后按照预期将水同酒混合在一起。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "operating_mechanism",
+      "span": "S1 §拜占庭 ¶4",
+      "quote": "他还对自动装置感兴趣，包括像机器人那样右手持有酒壶的类似人类的自动装置，当把杯子放在左手时，可激发酒壶自动倾倒装置，之后按照预期将水同酒混合在一起。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "text_author_of",
+      "span": "S1 §拜占庭 ¶4",
+      "quote": "菲隆依据基础机械原理设想了多种应用方式，这种能力是在物质世界建构多样化手工艺品综合思考的早期案例。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "significance",
+      "span": "S1 §拜占庭 ¶4",
+      "quote": "菲隆依据基础机械原理设想了多种应用方式，这种能力是在物质世界建构多样化手工艺品综合思考的早期案例。",
+      "scope": "interpretive_claim"
     }
   ]
 }

@@ -4260,24 +4260,17 @@
       "slug": "banausoi",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "term_zh",
-        "definition",
-        "scope_note",
-        "distinctions",
-        "boundary_note"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original_language` 未出现在知识主体表",
         "必填字段 `translation_status` 未出现在知识主体表",
@@ -4289,23 +4282,17 @@
       "slug": "makers-of-things",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "term_zh",
-        "definition",
-        "distinctions",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original_language` 未出现在知识主体表",
         "必填字段 `translation_status` 未出现在知识主体表",
@@ -4319,23 +4306,17 @@
       "slug": "roman-legal-system",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "definition",
-        "function_use",
-        "significance",
-        "boundary_note"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original` 未出现在知识主体表",
         "必填字段 `term_original_language` 未出现在知识主体表",
@@ -4350,23 +4331,17 @@
       "slug": "invention-as-design",
       "type": "concept",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "definition",
-        "scope_note",
-        "examples",
-        "distinctions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `concept_original` 未出现在知识主体表",
         "必填字段 `concept_zh` 未出现在知识主体表",
@@ -4384,24 +4359,17 @@
       "slug": "kylix-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "medium_material",
-        "date",
-        "scene_of",
-        "text_author_of"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `attribution_status` 未出现在知识主体表",
@@ -4418,21 +4386,17 @@
       "slug": "amphora-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "object_type",
-        "function_use"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -4450,25 +4414,17 @@
       "slug": "kismos-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "purpose",
-        "format_structure",
-        "development_period",
-        "visualized_in",
-        "distinctions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -4486,22 +4442,17 @@
       "slug": "x-fold-chair-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "format_structure",
-        "distinctions",
-        "function_use"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -4518,21 +4469,17 @@
       "slug": "slip-undated",
       "type": "material",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "material_name_zh",
-        "technique"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `material_name_original` 未出现在知识主体表",
         "必填字段 `composition` 未出现在知识主体表",
@@ -4548,22 +4495,17 @@
       "slug": "red-figure-undated",
       "type": "procedure",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "technique",
-        "function_use",
-        "usage_history"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `action_name` 未出现在知识主体表",
         "必填字段 `purpose` 未出现在知识主体表",
@@ -4581,21 +4523,17 @@
       "slug": "exekias",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "significance"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4610,21 +4548,17 @@
       "slug": "euphronios",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "distinctions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4639,21 +4573,17 @@
       "slug": "amasis",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "associated_work"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4668,22 +4598,17 @@
       "slug": "polykleitos",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "associated_work",
-        "located_at"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4698,22 +4623,17 @@
       "slug": "spear-bearer-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "format_structure",
-        "object_type",
-        "significance"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -4730,21 +4650,17 @@
       "slug": "parthenon-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "design_analysis"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -4762,23 +4678,17 @@
       "slug": "philon",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "active_period",
-        "text_author_of",
-        "major_contributions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4791,22 +4701,17 @@
       "slug": "ctesibius",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "active_period",
-        "major_contributions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4819,22 +4724,17 @@
       "slug": "archimedes",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "active_period",
-        "major_contributions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4847,23 +4747,17 @@
       "slug": "hero-of-alexandria",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "active_period",
-        "text_author_of",
-        "major_contributions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -4876,23 +4770,17 @@
       "slug": "aeolipile-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "operating_mechanism",
-        "historical_context",
-        "alias"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -4911,22 +4799,17 @@
       "slug": "pneumatics-hero",
       "type": "publication",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "title_original",
-        "text_author_of",
-        "scope_note",
-        "disambiguation_note"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `publisher` 未出现在知识主体表",
         "必填字段 `publication_place` 未出现在知识主体表",
@@ -4942,21 +4825,17 @@
       "slug": "mechanics-hero",
       "type": "publication",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "title_original",
-        "text_author_of",
-        "contents"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `publisher` 未出现在知识主体表",
         "必填字段 `publication_place` 未出现在知识主体表",
@@ -4971,22 +4850,17 @@
       "slug": "screw-press-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "operating_mechanism",
-        "function_use",
-        "source_of"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5004,21 +4878,17 @@
       "slug": "greek-siege-engines",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "includes_unit",
-        "usage_history"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original` 未出现在知识主体表",
         "必填字段 `term_original_language` 未出现在知识主体表",
@@ -5034,22 +4904,17 @@
       "slug": "greek-trireme-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "derived_from",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5068,23 +4933,17 @@
       "slug": "greek-alphabet",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "derived_from",
-        "characteristics",
-        "development_period",
-        "function_use"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original` 未出现在知识主体表",
         "必填字段 `term_original_language` 未出现在知识主体表",
@@ -5100,23 +4959,17 @@
       "slug": "uncials-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "format_structure",
-        "development_period",
-        "medium_material",
-        "function_use"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5132,23 +4985,17 @@
       "slug": "roman-water-mill-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "operating_mechanism",
-        "development_period",
-        "applications",
-        "source_of"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5167,21 +5014,17 @@
       "slug": "adam-lucas",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "occupation",
-        "major_contributions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -5195,24 +5038,17 @@
       "slug": "crosby-garret-helmet-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "date",
-        "format_structure",
-        "symbolism",
-        "production_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `attribution_status` 未出现在知识主体表",
@@ -5229,21 +5065,17 @@
       "slug": "roman-catapults",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "includes_unit",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original` 未出现在知识主体表",
         "必填字段 `term_original_language` 未出现在知识主体表",
@@ -5260,23 +5092,17 @@
       "slug": "glassblowing-undated",
       "type": "procedure",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "technique",
-        "development_period",
-        "outputs",
-        "significance"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `action_name` 未出现在知识主体表",
         "必填字段 `purpose` 未出现在知识主体表",
@@ -5293,24 +5119,17 @@
       "slug": "portland-vase-0025",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "date",
-        "medium_material",
-        "technique",
-        "visual_features",
-        "distinctions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `attribution_status` 未出现在知识主体表",
@@ -5325,22 +5144,17 @@
       "slug": "sella-curulis-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "function_use",
-        "derived_from"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5358,24 +5172,17 @@
       "slug": "roman-shop-signs-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "visual_features",
-        "examples",
-        "medium_material",
-        "located_at",
-        "significance"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5391,23 +5198,17 @@
       "slug": "libelli-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "function_use",
-        "production_context",
-        "limitations"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5425,22 +5226,17 @@
       "slug": "ordinator",
       "type": "group",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "occupation",
-        "process_steps",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `group_name_original` 未出现在知识主体表",
         "必填字段 `group_name_zh` 未出现在知识主体表",
@@ -5452,23 +5248,17 @@
       "slug": "roman-square-capitals-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "format_structure",
-        "medium_material",
-        "function_use",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5484,22 +5274,17 @@
       "slug": "capitalis-rustica-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "object_type",
-        "function_use",
-        "exemplified_by"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -5517,21 +5302,17 @@
       "slug": "pompeii",
       "type": "place",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "historical_context",
-        "archaeological_findings"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `modern_name` 未出现在知识主体表",
         "必填字段 `spatial_scope` 未出现在知识主体表",
@@ -5545,21 +5326,17 @@
       "slug": "herculaneum",
       "type": "place",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "archaeological_findings",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `modern_name` 未出现在知识主体表",
         "必填字段 `spatial_scope` 未出现在知识主体表",
@@ -5573,21 +5350,17 @@
       "slug": "vesuvius",
       "type": "place",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "event",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `modern_name` 未出现在知识主体表",
         "必填字段 `spatial_scope` 未出现在知识主体表",
@@ -5601,22 +5374,17 @@
       "slug": "cumaean-alphabet",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "derived_from",
-        "historical_context",
-        "development_period"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original_language` 未出现在知识主体表",
         "必填字段 `term_zh` 未出现在知识主体表",
@@ -5633,23 +5401,17 @@
       "slug": "hallstatt",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "time_range",
-        "location",
-        "characteristics",
-        "archaeological_findings"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original_language` 未出现在知识主体表",
         "必填字段 `term_zh` 未出现在知识主体表",
@@ -5665,24 +5427,17 @@
       "slug": "la-tene",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "time_range",
-        "geographic_range",
-        "membership_rule",
-        "successor",
-        "exports"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original_language` 未出现在知识主体表",
         "必填字段 `term_zh` 未出现在知识主体表",
@@ -5699,24 +5454,17 @@
       "slug": "gundestrup-cauldron-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_original",
-        "medium_material",
-        "date",
-        "excavated_at",
-        "visual_features",
-        "taxonomic_debate"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `attribution_status` 未出现在知识主体表",
@@ -5732,22 +5480,17 @@
       "slug": "celts",
       "type": "group",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "member_of",
-        "historical_context",
-        "activity"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `group_name_original` 未出现在知识主体表",
         "必填字段 `group_name_zh` 未出现在知识主体表",
@@ -5759,23 +5502,17 @@
       "slug": "migration-period",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "time_range",
-        "alias",
-        "historical_context",
-        "distinctions"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original` 未出现在知识主体表",
         "必填字段 `term_original_language` 未出现在知识主体表",
@@ -5791,22 +5528,17 @@
       "slug": "roman-iron-age",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "geographic_range",
-        "historical_context",
-        "characteristics"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original` 未出现在知识主体表",
         "必填字段 `term_original_language` 未出现在知识主体表",
@@ -5822,22 +5554,17 @@
       "slug": "goths",
       "type": "group",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "includes_unit",
-        "historical_context",
-        "activity"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `group_name_original` 未出现在知识主体表",
         "必填字段 `group_name_zh` 未出现在知识主体表",
@@ -5849,22 +5576,17 @@
       "slug": "vandals-franks-huns",
       "type": "group",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "includes_unit",
-        "historical_context",
-        "activity",
-        "technological_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `group_name_original` 未出现在知识主体表",
         "必填字段 `group_name_zh` 未出现在知识主体表",
@@ -5876,23 +5598,17 @@
       "slug": "byzantium",
       "type": "place",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "date",
-        "etymology",
-        "function_use",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `modern_name` 未出现在知识主体表",
         "必填字段 `spatial_scope` 未出现在知识主体表",
@@ -5906,21 +5622,17 @@
       "slug": "byzas",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "role_description",
-        "name_authority_for"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -5936,22 +5648,17 @@
       "slug": "constantine",
       "type": "person",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "role_description",
-        "activity",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `birth_death` 未出现在知识主体表",
         "必填字段 `nationality` 未出现在知识主体表",
@@ -5967,23 +5674,17 @@
       "slug": "constantinople-0330",
       "type": "place",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "name_zh",
-        "renamed_from",
-        "date",
-        "time_range",
-        "historical_context"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `modern_name` 未出现在知识主体表",
         "必填字段 `spatial_scope` 未出现在知识主体表",
@@ -5997,22 +5698,17 @@
       "slug": "star-and-crescent-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "visual_features",
-        "historical_context",
-        "precedent"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",
@@ -6030,22 +5726,17 @@
       "slug": "mechanike-syntaxis",
       "type": "publication",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "title_original",
-        "text_author_of",
-        "core_arguments",
-        "applications"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `publisher` 未出现在知识主体表",
         "必填字段 `publication_place` 未出现在知识主体表",
@@ -6060,23 +5751,17 @@
       "slug": "automatic-wine-dispenser-undated",
       "type": "work",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "term_zh",
-        "object_type",
-        "operating_mechanism",
-        "text_author_of",
-        "significance"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `title_original` 未出现在知识主体表",
         "必填字段 `date` 未出现在知识主体表",

@@ -80,17 +80,18 @@ def check() -> tuple[Result, dict]:
         if e["source_id"] != doc:
             r.err("E2", f"{e['evidence_id']}：source_id {e['source_id']} ≠ 卡片 doc_id {doc}")
 
-    # ---- E3 定位可解析
-    src = EV.Source(EV.SRC)
+    # ---- E3 定位可解析（按证据行的 source_id 选章，不能拿第一章正文验第三章）
     for e in ev_rows:
         try:
-            src.resolve(EV.strip_ref(e["source_span"]))
+            EV.source_for(e["source_id"]).resolve(EV.strip_ref(e["source_span"]))
         except ValueError as exc:
+            r.err("E3", f"{e['evidence_id']}：{exc}")
+        except FileNotFoundError as exc:
             r.err("E3", f"{e['evidence_id']}：{exc}")
 
     # ---- E4 引文逐字
     for e in ev_rows:
-        if not src.has_verbatim(e["original_quote"]):
+        if not EV.source_for(e["source_id"]).has_verbatim(e["original_quote"]):
             r.err("E4", f"{e['evidence_id']}：引文不是来源原文子串——{e['original_quote'][:20]}…")
 
     # ---- E5 受控值
@@ -175,21 +176,25 @@ def check() -> tuple[Result, dict]:
     # ---- E13 判读值快照有效（防「改值后判读被无声迁移到新陈述」）
     # 直接读判读输入，不读 ctx：ctx 是挂接后的结果，正是要验的那一步。
     raw = EV.load_json(EV.INPUT_RV)
-    by_field = {(slug, c["field"]): c
-                for slug, claims in ctx["claims_by_slug"].items() for c in claims}
+    # 同字段多行（并列成员）时，快照只要命中其中一条即算有效；
+    # 第一章每字段一行，行为与旧版一致。
+    by_field: dict[tuple, list[dict]] = {}
+    for slug, claims in ctx["claims_by_slug"].items():
+        for c in claims:
+            by_field.setdefault((slug, c["field"]), []).append(c)
     for sec in ("evidence", "claims", "bundles"):
         for i, e in enumerate(raw.get(sec) or []):
             key = (e.get("card"), e.get("field"))
-            c = by_field.get(key)
-            if c is None:
+            cands = by_field.get(key) or []
+            if not cands:
                 r.err("E13", f"{sec}[{i}] {key[0]}/{key[1]}：找不到对应陈述，无法核对快照")
                 continue
             snap = e.get("claim")
             if not isinstance(snap, str) or not snap.strip():
                 r.err("E13", f"{sec}[{i}] {key[0]}/{key[1]}：缺值快照 `claim`（无法证明审的是哪句话）")
-            elif EV.norm(snap) != EV.norm(c["value"]):
+            elif not any(EV.norm(snap) == EV.norm(c["value"]) for c in cands):
                 r.err("E13", f"{sec}[{i}] {key[0]}/{key[1]}：快照「{snap[:24]}」"
-                             f"≠ 现值「{c['value'][:24]}」，判读已失效，须重审")
+                             f"与全部 {len(cands)} 条现值都不符，判读已失效，须重审")
 
     # ---- S1–S6 状态派生
     for row in rows:

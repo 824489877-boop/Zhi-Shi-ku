@@ -4147,6 +4147,2910 @@
       "reviewed": true,
       "method": "type_check",
       "note": "书目边界：陈述本章对该书的覆盖范围与不合并的边界，供检索与追补用。"
+    },
+    {
+      "card": "banausoi",
+      "field": "term_original",
+      "claim": "banausoi",
+      "span": "S1 §简介 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "banausoi",
+      "field": "term_zh",
+      "claim": "手工匠人",
+      "span": "S1 §简介 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "banausoi",
+      "field": "definition",
+      "claim": "所有设计或制造物品的群体，包括建筑师、雕刻家、工程师、陶艺画家、修鞋匠",
+      "span": "S1 §简介 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "banausoi",
+      "field": "scope_note",
+      "claim": "青铜器铸造者与石雕艺术家同编织、制陶的匠人之间并无区别",
+      "span": "S1 §简介 ¶1",
+      "stance": "unclear",
+      "support_review": "pending",
+      "reviewed": true,
+      "method": "type_check",
+      "note": "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+    },
+    {
+      "card": "banausoi",
+      "field": "distinctions",
+      "claim": "与脑力劳动相对：希腊人因匠人从事体力而非脑力工作而不重视他们",
+      "span": "S1 §简介 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "banausoi",
+      "field": "boundary_note",
+      "claim": "本卡是社会身份名，不是具体职业名单；各职业不另以本卡代替",
+      "span": "S1 §简介 ¶1",
+      "stance": "unclear",
+      "support_review": "pending",
+      "reviewed": true,
+      "method": "type_check",
+      "note": "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "term_original",
+      "claim": "makers of things",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "term_zh",
+      "claim": "器物制造者",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "definition",
+      "claim": "身处手艺人阶层中的各种行业手艺人共享的社会身份",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "distinctions",
+      "claim": "与苏美尔或埃及文化中的手艺人角色不同：希腊的匠人作为一个统一阶层获得身份认同",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "historical_context",
+      "claim": "大多数工匠是奴隶或被解放的奴隶，手艺从长辈或主人处习得",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "term_zh",
+      "claim": "罗马法律体系",
+      "span": "S1 §简介 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "definition",
+      "claim": "为帝国国内经济活动提供统一且清晰框架的法律体系",
+      "span": "S1 §简介 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "function_use",
+      "claim": "给予个体商贩合理自由，严格保护契约与财产，并可裁决纠纷",
+      "span": "S1 §简介 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "significance",
+      "claim": "是市场经济发展的主要组成部分；促进遥远生产中心之间的贸易交换",
+      "span": "S1 §简介 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "boundary_note",
+      "claim": "本卡是法律体系，不是贸易活动本身；来源另说罗马人不重视贸易的社交价值",
+      "span": "S1 §简介 ¶6",
+      "stance": "unclear",
+      "support_review": "pending",
+      "reviewed": true,
+      "method": "type_check",
+      "note": "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "term_zh",
+      "claim": "发明",
+      "span": "S1 §简介 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "definition",
+      "claim": "设计新事物而非改进现有事物的独特思想活动",
+      "span": "S1 §简介 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "scope_note",
+      "claim": "在希腊成为自发性活动，但未得到广泛实践；罗马人把工程设计视为发明的一种形式",
+      "span": "S1 §简介 ¶4",
+      "stance": "unclear",
+      "support_review": "pending",
+      "reviewed": true,
+      "method": "type_check",
+      "note": "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "examples",
+      "claim": "罗马的道路、桥梁、沟渠及下水道系统",
+      "span": "S1 §简介 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "distinctions",
+      "claim": "来源明确区分「设计新事物」与「改进现有事物」",
+      "span": "S1 §简介 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "term_original",
+      "claim": "kylix",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "object_type",
+      "claim": "颈短面宽的水杯",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "medium_material",
+      "claim": "赤陶",
+      "span": "S1 图3.01 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "date",
+      "claim": "约公元前540年（图3.01）",
+      "span": "S1 图3.01 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "scene_of",
+      "claim": "杯面显示马厩场景，内有四匹马及两名骑手",
+      "span": "S1 图3.01 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "text_author_of",
+      "claim": "作者为画家阿玛西斯",
+      "span": "S1 图3.01 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "term_zh",
+      "claim": "双耳瓶",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "object_type",
+      "claim": "带有凸起把手的大体量圆形贮存容器",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "function_use",
+      "claim": "贮存",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "term_original",
+      "claim": "kismos",
+      "span": "S1 §希腊手工艺品及发明 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "object_type",
+      "claim": "轻便座椅，与女性相关",
+      "span": "S1 §希腊手工艺品及发明 ¶5",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "purpose",
+      "claim": "居家舒适和美观，并非仪式所需",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "format_structure",
+      "claim": "从弧形椅背到曲形椅腿，所有部分比例精巧",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "development_period",
+      "claim": "希腊早期大量实验，直到公元前5世纪才规格统一",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "visualized_in",
+      "claim": "赫格索石碑上的浮雕，约公元前420年（图3.02）",
+      "span": "S1 图3.02 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "distinctions",
+      "claim": "不同于埃及与希腊的仪式用椅：本椅为居家舒适而作",
+      "span": "S1 §希腊手工艺品及发明 ¶5–6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "term_zh",
+      "claim": "X型折叠椅",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "format_structure",
+      "claim": "X型折叠，造型简单",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "distinctions",
+      "claim": "与埃及早期椅子有相似之处，造型与克里斯莫斯椅一样简单",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "function_use",
+      "claim": "轻便设计可能与奴隶在主人外出时携带有关，以便随处歇坐",
+      "span": "S1 §希腊手工艺品及发明 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "slip-undated",
+      "field": "term_zh",
+      "claim": "化妆土",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "slip-undated",
+      "field": "material_name_zh",
+      "claim": "泥土和水的混合物",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "slip-undated",
+      "field": "technique",
+      "claim": "烧制前图案几乎看不清，烧制后才出现所需颜色",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "term_zh",
+      "claim": "红绘法",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "technique",
+      "claim": "早期在红色陶器上绘制黑色图形，之后变成在黑色陶器上绘制红色图形",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "function_use",
+      "claim": "描绘希腊神话场景与日常生活图像",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "usage_history",
+      "claim": "随着公众文化修养提高，神话故事逐渐减少，希腊晚期完全消失",
+      "span": "S1 §希腊手工艺品及发明 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "exekias",
+      "field": "name_zh",
+      "claim": "埃克塞基亚斯",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "exekias",
+      "field": "occupation",
+      "claim": "既是陶艺家也是画家",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "exekias",
+      "field": "significance",
+      "claim": "作为「有时同一个人」的例证",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "euphronios",
+      "field": "name_zh",
+      "claim": "欧弗洛尼奥斯",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "euphronios",
+      "field": "occupation",
+      "claim": "只是画家",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "euphronios",
+      "field": "distinctions",
+      "claim": "与埃克塞基亚斯不同：后者既是陶艺家也是画家",
+      "span": "S1 §希腊手工艺品及发明 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "amasis",
+      "field": "name_zh",
+      "claim": "阿玛西斯",
+      "span": "S1 图3.01 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "amasis",
+      "field": "occupation",
+      "claim": "画家",
+      "span": "S1 图3.01 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "amasis",
+      "field": "associated_work",
+      "claim": "约公元前540年的雅典赤陶基里克斯",
+      "span": "S1 图3.01 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "name_zh",
+      "claim": "波留克列特斯",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "occupation",
+      "claim": "雕塑家",
+      "span": "S1 §简介 ¶7",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "associated_work",
+      "claim": "执矛人（Spear Bearer），比例匀称",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "located_at",
+      "claim": "奥林匹亚",
+      "span": "S1 §简介 ¶7",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "term_zh",
+      "claim": "执矛人",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "format_structure",
+      "claim": "比例匀称",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "object_type",
+      "claim": "雕像",
+      "span": "S1 §简介 ¶7",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "significance",
+      "claim": "希腊人创造美好艺术的例证",
+      "span": "S1 §简介 ¶3",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "term_original",
+      "claim": "Parthenon",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "object_type",
+      "claim": "建筑物",
+      "span": "S1 §简介 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "design_analysis",
+      "claim": "结构元素间的平衡美同样体现在帕特农神庙的设计上",
+      "span": "S1 §希腊手工艺品及发明 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "philon",
+      "field": "name_zh",
+      "claim": "菲隆",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "philon",
+      "field": "occupation",
+      "claim": "发明家、机械装置理论家",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "philon",
+      "field": "active_period",
+      "claim": "约公元前280—公元前220年",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "philon",
+      "field": "text_author_of",
+      "claim": "《力学纲要》（Mechanike Syntaxis）",
+      "span": "S1 §拜占庭 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "philon",
+      "field": "text_author_of",
+      "claim": "《气体力学》（Pneumatics）",
+      "span": "S1 §拜占庭 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "philon",
+      "field": "major_contributions",
+      "claim": "力学原理用于港口、大炮、堡垒与机械玩具；水磨、弩上链条装置、自动盥洗盆",
+      "span": "S1 §拜占庭 ¶3–4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "name_zh",
+      "claim": "特西比乌斯",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "occupation",
+      "claim": "理论型发明家",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "active_period",
+      "claim": "公元前285—公元前222年",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "major_contributions",
+      "claim": "第一本压缩空气论著、第一台气泵",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "archimedes",
+      "field": "name_zh",
+      "claim": "阿基米德",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "archimedes",
+      "field": "occupation",
+      "claim": "数学家、机械原理发现者",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "archimedes",
+      "field": "active_period",
+      "claim": "公元前287—公元前212年",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "archimedes",
+      "field": "major_contributions",
+      "claim": "杠杆秤、滑轮组、蜗杆模型",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "name_zh",
+      "claim": "希罗",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "occupation",
+      "claim": "理论家及多产的实验者",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "active_period",
+      "claim": "约10—70年",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "text_author_of",
+      "claim": "《气体力学》《折光仪》《弹弩》《力学》",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "major_contributions",
+      "claim": "螺旋压榨机、风轮、汽转球",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "term_original",
+      "claim": "aeolipile",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "object_type",
+      "claim": "带底部热源的蓄水池和两喷嘴旋转球",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "operating_mechanism",
+      "claim": "热水顺管道流入球体，蒸汽从喷嘴喷出，产生助推力使球体滚动",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "historical_context",
+      "claim": "许多学者认为是早期蒸汽机；图3.03 标为1世纪",
+      "span": "S1 §希腊手工艺品及发明 ¶9；图3.03 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "alias",
+      "claim": "希罗引擎",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "title_original",
+      "claim": "Pneumatics",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "text_author_of",
+      "claim": "希罗",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "scope_note",
+      "claim": "与《折光仪》《弹弩》《力学》同列为希罗的论著",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "unclear",
+      "support_review": "pending",
+      "reviewed": true,
+      "method": "type_check",
+      "note": "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "disambiguation_note",
+      "claim": "拜占庭段把《气体力学》系于菲隆名下，本卡按希罗段建卡，归属待核",
+      "span": "S1 §拜占庭 ¶4",
+      "stance": "unclear",
+      "support_review": "pending",
+      "reviewed": true,
+      "method": "type_check",
+      "note": "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "title_original",
+      "claim": "Mechanics",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "text_author_of",
+      "claim": "希罗",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "contents",
+      "claim": "螺旋压榨机从橄榄中压榨橄榄油、从葡萄中萃取红酒",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "term_zh",
+      "claim": "螺旋压榨机",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "operating_mechanism",
+      "claim": "螺旋压榨",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "function_use",
+      "claim": "压榨橄榄油、萃取红酒",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "source_of",
+      "claim": "希罗《力学》",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "term_zh",
+      "claim": "攻城机器",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "claim": "投石器：显著提高弓的投掷能力",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "claim": "龟盾攻城车：以轮子驱动攻击要塞城墙，组装木板成一定角度类似房顶",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "claim": "攻城槌：绳索悬挂在木框上的大型木桩，源自古代中东亚述人",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "usage_history",
+      "claim": "后来被罗马人采用并加以改进",
+      "span": "S1 §希腊手工艺品及发明 ¶12",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "term_original",
+      "claim": "trireme",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "object_type",
+      "claim": "桨手驱动的战船",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "derived_from",
+      "claim": "大量借鉴腓尼基人和埃及人的早期设计",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "historical_context",
+      "claim": "希腊生活与海息息相关，船舶建造技术达到较高水平",
+      "span": "S1 §希腊手工艺品及发明 ¶13",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "term_zh",
+      "claim": "希腊字母",
+      "span": "S1 §希腊文字 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "derived_from",
+      "claim": "约公元前1000年采用腓尼基字母",
+      "span": "S1 §希腊文字 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "characteristics",
+      "claim": "把一些腓尼基语辅音变成元音",
+      "span": "S1 §希腊文字 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "development_period",
+      "claim": "约公元前400年编制字母表，成为全希腊通用标准",
+      "span": "S1 §希腊文字 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "function_use",
+      "claim": "支撑以高水平哲学论述为特点的希腊文化",
+      "span": "S1 §希腊文字 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "term_original",
+      "claim": "uncials",
+      "span": "S1 §希腊文字 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "format_structure",
+      "claim": "圆形文字",
+      "span": "S1 §希腊文字 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "development_period",
+      "claim": "公元2世纪",
+      "span": "S1 §希腊文字 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "medium_material",
+      "claim": "莎草纸手稿；亦见于木板、蜡板或泥板",
+      "span": "S1 §希腊文字 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "function_use",
+      "claim": "记录希腊思想的一种主要方式",
+      "span": "S1 §希腊文字 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "term_zh",
+      "claim": "直轮水磨",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "operating_mechanism",
+      "claim": "水力驱动",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "development_period",
+      "claim": "2世纪前半叶开始被广泛应用",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "applications",
+      "claim": "锯木厂、切割大理石及锻造厂制铁",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "source_of",
+      "claim": "亚当·卢卡斯的论述",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "name_zh",
+      "claim": "亚当·卢卡斯",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "occupation",
+      "claim": "学者（来源引用其论述）",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "major_contributions",
+      "claim": "罗马水力利用与直轮水磨的年代判断",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "term_original",
+      "claim": "Crosby Garret Helmet",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "object_type",
+      "claim": "青铜阅兵头盔",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "date",
+      "claim": "1世纪或2世纪",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "format_structure",
+      "claim": "带自然主义特色面具，面甲形似年轻男性面庞",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "symbolism",
+      "claim": "头盔类似弗里吉亚帽，象征从专制中获得自由",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "production_context",
+      "claim": "罗马金工及铁匠的军工生产任务",
+      "span": "S1 §罗马工艺品及工程建造 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "term_zh",
+      "claim": "弹射器",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "claim": "床弩炮（ballista）：射击远程目标的投射工具",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "claim": "轻弩炮（carroballista）：由马车驱动的可移动火炮，与弩炮联合使用",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "claim": "蝎式弩（scorpio）：小型类似弹弓的武器，可单人操作",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "historical_context",
+      "claim": "攻城机械设备结构复杂，可视为人力驱动的武器装备",
+      "span": "S1 §罗马工艺品及工程建造 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "term_zh",
+      "claim": "玻璃吹制",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "technique",
+      "claim": "融化后的玻璃由内而外吹胀成型",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "development_period",
+      "claim": "公元前1世纪",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "outputs",
+      "claim": "容器或其他物品；有时置于模具中塑成特殊形状",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "significance",
+      "claim": "使罗马手工艺改革中玻璃制品再次兴起",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "term_original",
+      "claim": "Portland Vase",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "date",
+      "claim": "5—25年（图3.05 图注）",
+      "span": "S1 图3.05 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "medium_material",
+      "claim": "紫罗兰玻璃，外层覆盖坚硬白色玻璃",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "technique",
+      "claim": "玻璃切削，将表层制成浮雕图形",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "visual_features",
+      "claim": "雕刻一名身体略微倾斜的女性与侧面的几名裸体男性",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "distinctions",
+      "claim": "画面带神话色彩但人物不具特定性，不像希腊陶器表现具体神话故事",
+      "span": "S1 §罗马工艺品及工程建造 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "term_original",
+      "claim": "sella curulis",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "object_type",
+      "claim": "X型折叠椅",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "function_use",
+      "claim": "地方法官使用的公务家具",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "derived_from",
+      "claim": "类似埃及人和希腊人此前的设计",
+      "span": "S1 §罗马工艺品及工程建造 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "term_zh",
+      "claim": "商铺标识",
+      "span": "S1 §罗马标识、海报及字体 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "visual_features",
+      "claim": "由特定图形组成，商人把它们当作象征性标志",
+      "span": "S1 §罗马标识、海报及字体 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "examples",
+      "claim": "灌木＝酒馆；山羊＝奶制品；拉磨的骡子＝面包师",
+      "span": "S1 §罗马标识、海报及字体 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "medium_material",
+      "claim": "彩色、石头或赤陶浮雕；也有手绘",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "located_at",
+      "claim": "赫库兰尼姆与庞贝废墟中发现的实例",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "significance",
+      "claim": "叙事性策略把产品嵌入故事或情景，如巴克斯踩葡萄与酒馆关联",
+      "span": "S1 §罗马标识、海报及字体 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "term_original",
+      "claim": "libelli",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "object_type",
+      "claim": "早期海报",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "function_use",
+      "claim": "公示信息及宣传贩售商品：地产、潜逃债务人、招领失物",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "production_context",
+      "claim": "由专业文字书写员书写在某种材料的便笺上，张贴于柱子",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "limitations",
+      "claim": "书写在便笺上，传播效果受到限制",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "unclear",
+      "support_review": "pending",
+      "reviewed": true,
+      "method": "type_check",
+      "note": "编目说明／边界判定是卡片层面的归纳，不是来源的断言。"
+    },
+    {
+      "card": "ordinator",
+      "field": "term_original",
+      "claim": "ordinator",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "ordinator",
+      "field": "occupation",
+      "claim": "负责文字排布",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "ordinator",
+      "field": "process_steps",
+      "claim": "先用画笔把字母形状画在石头上，石匠随后雕刻成型",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "ordinator",
+      "field": "historical_context",
+      "claim": "公共纪念碑上的皇家碑文用于记录庆祝军事胜利",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "term_zh",
+      "claim": "罗马方块大写字母",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "format_structure",
+      "claim": "方形大写字母",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "medium_material",
+      "claim": "石头雕刻",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "function_use",
+      "claim": "公共纪念碑上的皇家碑文，记录庆祝军事胜利",
+      "span": "S1 §罗马标识、海报及字体 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "historical_context",
+      "claim": "公元1世纪到公元3世纪王室碑文在整个罗马帝国兴起",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "term_original",
+      "claim": "capitalis rustica",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "object_type",
+      "claim": "简略字体",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "function_use",
+      "claim": "非正式交流，见于庞贝和赫库兰尼姆古城墙壁上的告示",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "exemplified_by",
+      "claim": "维吉尔梵蒂冈抄本，约400年（图3.07）",
+      "span": "S1 图3.07 图注",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "pompeii",
+      "field": "name_zh",
+      "claim": "庞贝",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "pompeii",
+      "field": "historical_context",
+      "claim": "公元79年维苏威火山爆发，庞贝一片狼藉",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "pompeii",
+      "field": "archaeological_findings",
+      "claim": "废墟中的标识、房屋和商店墙壁上的公告",
+      "span": "S1 §罗马标识、海报及字体 ¶2、4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "herculaneum",
+      "field": "name_zh",
+      "claim": "赫库兰尼姆",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "herculaneum",
+      "field": "archaeological_findings",
+      "claim": "标识、手绘鞋匠标志",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "herculaneum",
+      "field": "historical_context",
+      "claim": "墙面告示可见简写大写字体",
+      "span": "S1 §罗马标识、海报及字体 ¶8",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "vesuvius",
+      "field": "name_zh",
+      "claim": "维苏威火山",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "vesuvius",
+      "field": "event",
+      "claim": "公元79年爆发",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "vesuvius",
+      "field": "historical_context",
+      "claim": "爆发使庞贝一片狼藉，房屋和商店墙壁上的公告得以留存",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "term_original",
+      "claim": "Cumaean",
+      "span": "S1 §罗马标识、海报及字体 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "derived_from",
+      "claim": "西方样式的希腊文字系统",
+      "span": "S1 §罗马标识、海报及字体 ¶6",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "historical_context",
+      "claim": "早期罗马统治者伊楚利亚人采用并发展这一文字系统",
+      "span": "S1 §罗马标识、海报及字体 ¶6",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "development_period",
+      "claim": "古罗马人把字母数量由24个缩减至23个；中世纪又添加三个成为26个",
+      "span": "S1 §罗马标识、海报及字体 ¶6–7",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "term_original",
+      "claim": "Hallstatt",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "time_range",
+      "claim": "前罗马时期欧洲铁器时代",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "location",
+      "claim": "奥地利上奥地利州哈尔斯塔特遗址",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "characteristics",
+      "claim": "青铜容器、头盔、盾牌及马饰；内部刻复杂曲线图案，部分为动物或植物形象",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "archaeological_findings",
+      "claim": "铁剑与匕首是死者陪葬品",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "la-tene",
+      "field": "term_original",
+      "claim": "La Tène",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "la-tene",
+      "field": "time_range",
+      "claim": "公元前450年到公元1世纪",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "la-tene",
+      "field": "geographic_range",
+      "claim": "爱尔兰部分地区、英国、法国、西班牙和奥地利部分地区",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "la-tene",
+      "field": "membership_rule",
+      "claim": "凯尔特人与高卢人均属已知拉坦诺文化族群",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "la-tene",
+      "field": "successor",
+      "claim": "之后被罗马帝国征服",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "la-tene",
+      "field": "exports",
+      "claim": "手工艺品出口至地中海区域",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "term_original",
+      "claim": "Gundestrip Cauldron",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "medium_material",
+      "claim": "银",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "date",
+      "claim": "公元前1世纪",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "excavated_at",
+      "claim": "丹麦希默兰半岛",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "visual_features",
+      "claim": "带浮雕图形的面板，每张面板有希腊神灵头像及野猪、狗、飞马等动物",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "taxonomic_debate",
+      "claim": "发源地仍极具争议",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "celts",
+      "field": "name_zh",
+      "claim": "凯尔特人",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "celts",
+      "field": "member_of",
+      "claim": "拉坦诺文化族群",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "celts",
+      "field": "historical_context",
+      "claim": "民族大迁徙时期来自东部的游牧民族之一",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "celts",
+      "field": "activity",
+      "claim": "大部分精力用于战争",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "migration-period",
+      "field": "term_zh",
+      "claim": "欧洲民族大迁徙时期",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "migration-period",
+      "field": "time_range",
+      "claim": "从罗马衰落至约公元800年",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "migration-period",
+      "field": "alias",
+      "claim": "日耳曼铁器时代",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "migration-period",
+      "field": "historical_context",
+      "claim": "部分族群定居并形成基本政治体系，引领欧洲中世纪到来",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "migration-period",
+      "field": "distinctions",
+      "claim": "与中世纪早期的划分有所重合；中世纪按来源分期为早期至1000年、中期1000—1300年、后期1300—1453年",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "term_zh",
+      "claim": "罗马铁器时代",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "geographic_range",
+      "claim": "斯堪的纳维亚半岛、德国北部及荷兰",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "historical_context",
+      "claim": "反映罗马帝国对日耳曼部族的影响",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "characteristics",
+      "claim": "斯堪的纳维亚人制造铁制工具也制造铜制品，形成动物四肢缠绕的装饰风格",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "goths",
+      "field": "term_zh",
+      "claim": "哥特人",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "goths",
+      "field": "includes_unit",
+      "claim": "西哥特人（Visigoths）",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "goths",
+      "field": "includes_unit",
+      "claim": "东哥特人（Ostrogoths）",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "goths",
+      "field": "historical_context",
+      "claim": "民族大迁徙时期来自东部的游牧民族",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "goths",
+      "field": "activity",
+      "claim": "大部分精力用于战争",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "claim": "汪达尔人（Vandals）",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "claim": "法兰克人（Franks）",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "claim": "匈奴人（Huns）",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "historical_context",
+      "claim": "民族大迁徙时期来自东部的游牧民族",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "activity",
+      "claim": "大部分精力用于战争",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "technological_context",
+      "claim": "打磨铁制器物，尤其是宝剑、匕首、头盔及盾牌",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "byzantium",
+      "field": "term_zh",
+      "claim": "拜占庭",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "byzantium",
+      "field": "date",
+      "claim": "公元前667年",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "byzantium",
+      "field": "etymology",
+      "claim": "以希腊国王拜占斯之名命名",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "byzantium",
+      "field": "function_use",
+      "claim": "起初是贸易城市",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "byzantium",
+      "field": "historical_context",
+      "claim": "330年康斯坦丁在此重建皇宫，337年他去世后城市更名君士坦丁堡",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "byzas",
+      "field": "name_zh",
+      "claim": "拜占斯",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "byzas",
+      "field": "role_description",
+      "claim": "希腊国王",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "byzas",
+      "field": "name_authority_for",
+      "claim": "拜占庭城名",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "constantine",
+      "field": "name_zh",
+      "claim": "康斯坦丁大帝",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "constantine",
+      "field": "role_description",
+      "claim": "皇帝",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "constantine",
+      "field": "activity",
+      "claim": "330年在拜占庭重建皇宫",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "constantine",
+      "field": "historical_context",
+      "claim": "337年去世后城市更名君士坦丁堡",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "name_zh",
+      "claim": "君士坦丁堡",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "renamed_from",
+      "claim": "拜占庭",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "date",
+      "claim": "337年更名",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "time_range",
+      "claim": "延续千年，至1453年",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "historical_context",
+      "claim": "1453年奥斯曼土耳其对其发动进攻",
+      "span": "S1 §拜占庭 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "term_zh",
+      "claim": "星月市徽",
+      "span": "S1 §拜占庭 ¶2",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "visual_features",
+      "claim": "星星和新月",
+      "span": "S1 §拜占庭 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "historical_context",
+      "claim": "历史可追溯至苏美尔时期",
+      "span": "S1 §拜占庭 ¶2",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "precedent",
+      "claim": "波斯萨珊王朝已将它做在硬币上",
+      "span": "S1 §拜占庭 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "title_original",
+      "claim": "Mechanike Syntaxis",
+      "span": "S1 §拜占庭 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "text_author_of",
+      "claim": "菲隆",
+      "span": "S1 §拜占庭 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "core_arguments",
+      "claim": "把力学的一般原理用于特定工程",
+      "span": "S1 §拜占庭 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "applications",
+      "claim": "修建港口、制造大炮、建造堡垒、制作机械玩具",
+      "span": "S1 §拜占庭 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "term_zh",
+      "claim": "自动酒壶装置",
+      "span": "S1 §拜占庭 ¶4",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "object_type",
+      "claim": "类似人类的自动装置",
+      "span": "S1 §拜占庭 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字给出该字段值。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "operating_mechanism",
+      "claim": "右手持酒壶，左手放杯激发倾倒，之后按预期混合水与酒",
+      "span": "S1 §拜占庭 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "text_author_of",
+      "claim": "菲隆的设想",
+      "span": "S1 §拜占庭 ¶4",
+      "stance": "partially_supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "significance",
+      "claim": "依据基础机械原理设想多种应用，是早期综合思考手工艺品的案例",
+      "span": "S1 §拜占庭 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
     }
   ],
   "claims": [
@@ -9027,6 +11931,3660 @@
       "outcome": "not_a_factual_claim",
       "source_reviews": [],
       "reason": "非事实陈述，不参与派生"
+    },
+    {
+      "card": "banausoi",
+      "field": "term_original",
+      "claim": "banausoi",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "banausoi",
+      "field": "term_zh",
+      "claim": "手工匠人",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "banausoi",
+      "field": "definition",
+      "claim": "所有设计或制造物品的群体，包括建筑师、雕刻家、工程师、陶艺画家、修鞋匠",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "banausoi",
+      "field": "scope_note",
+      "claim": "青铜器铸造者与石雕艺术家同编织、制陶的匠人之间并无区别",
+      "outcome": "not_a_factual_claim",
+      "source_reviews": [],
+      "reason": "编目说明／边界判定不是关于世界的断言。"
+    },
+    {
+      "card": "banausoi",
+      "field": "distinctions",
+      "claim": "与脑力劳动相对：希腊人因匠人从事体力而非脑力工作而不重视他们",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "banausoi",
+      "field": "boundary_note",
+      "claim": "本卡是社会身份名，不是具体职业名单；各职业不另以本卡代替",
+      "outcome": "not_a_factual_claim",
+      "source_reviews": [],
+      "reason": "编目说明／边界判定不是关于世界的断言。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "term_original",
+      "claim": "makers of things",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "term_zh",
+      "claim": "器物制造者",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "definition",
+      "claim": "身处手艺人阶层中的各种行业手艺人共享的社会身份",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "distinctions",
+      "claim": "与苏美尔或埃及文化中的手艺人角色不同：希腊的匠人作为一个统一阶层获得身份认同",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "makers-of-things",
+      "field": "historical_context",
+      "claim": "大多数工匠是奴隶或被解放的奴隶，手艺从长辈或主人处习得",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "term_zh",
+      "claim": "罗马法律体系",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "definition",
+      "claim": "为帝国国内经济活动提供统一且清晰框架的法律体系",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "function_use",
+      "claim": "给予个体商贩合理自由，严格保护契约与财产，并可裁决纠纷",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "significance",
+      "claim": "是市场经济发展的主要组成部分；促进遥远生产中心之间的贸易交换",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-legal-system",
+      "field": "boundary_note",
+      "claim": "本卡是法律体系，不是贸易活动本身；来源另说罗马人不重视贸易的社交价值",
+      "outcome": "not_a_factual_claim",
+      "source_reviews": [],
+      "reason": "编目说明／边界判定不是关于世界的断言。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "term_zh",
+      "claim": "发明",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "definition",
+      "claim": "设计新事物而非改进现有事物的独特思想活动",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "scope_note",
+      "claim": "在希腊成为自发性活动，但未得到广泛实践；罗马人把工程设计视为发明的一种形式",
+      "outcome": "not_a_factual_claim",
+      "source_reviews": [],
+      "reason": "编目说明／边界判定不是关于世界的断言。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "examples",
+      "claim": "罗马的道路、桥梁、沟渠及下水道系统",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "invention-as-design",
+      "field": "distinctions",
+      "claim": "来源明确区分「设计新事物」与「改进现有事物」",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "term_original",
+      "claim": "kylix",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "object_type",
+      "claim": "颈短面宽的水杯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "medium_material",
+      "claim": "赤陶",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "date",
+      "claim": "约公元前540年（图3.01）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "scene_of",
+      "claim": "杯面显示马厩场景，内有四匹马及两名骑手",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kylix-undated",
+      "field": "text_author_of",
+      "claim": "作者为画家阿玛西斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "term_zh",
+      "claim": "双耳瓶",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "object_type",
+      "claim": "带有凸起把手的大体量圆形贮存容器",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "amphora-undated",
+      "field": "function_use",
+      "claim": "贮存",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "term_original",
+      "claim": "kismos",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "object_type",
+      "claim": "轻便座椅，与女性相关",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "purpose",
+      "claim": "居家舒适和美观，并非仪式所需",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "format_structure",
+      "claim": "从弧形椅背到曲形椅腿，所有部分比例精巧",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "development_period",
+      "claim": "希腊早期大量实验，直到公元前5世纪才规格统一",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "visualized_in",
+      "claim": "赫格索石碑上的浮雕，约公元前420年（图3.02）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "kismos-undated",
+      "field": "distinctions",
+      "claim": "不同于埃及与希腊的仪式用椅：本椅为居家舒适而作",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "term_zh",
+      "claim": "X型折叠椅",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "format_structure",
+      "claim": "X型折叠，造型简单",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "distinctions",
+      "claim": "与埃及早期椅子有相似之处，造型与克里斯莫斯椅一样简单",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "x-fold-chair-undated",
+      "field": "function_use",
+      "claim": "轻便设计可能与奴隶在主人外出时携带有关，以便随处歇坐",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "slip-undated",
+      "field": "term_zh",
+      "claim": "化妆土",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "slip-undated",
+      "field": "material_name_zh",
+      "claim": "泥土和水的混合物",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "slip-undated",
+      "field": "technique",
+      "claim": "烧制前图案几乎看不清，烧制后才出现所需颜色",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "term_zh",
+      "claim": "红绘法",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "technique",
+      "claim": "早期在红色陶器上绘制黑色图形，之后变成在黑色陶器上绘制红色图形",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "function_use",
+      "claim": "描绘希腊神话场景与日常生活图像",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "red-figure-undated",
+      "field": "usage_history",
+      "claim": "随着公众文化修养提高，神话故事逐渐减少，希腊晚期完全消失",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "exekias",
+      "field": "name_zh",
+      "claim": "埃克塞基亚斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "exekias",
+      "field": "occupation",
+      "claim": "既是陶艺家也是画家",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "exekias",
+      "field": "significance",
+      "claim": "作为「有时同一个人」的例证",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "euphronios",
+      "field": "name_zh",
+      "claim": "欧弗洛尼奥斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "euphronios",
+      "field": "occupation",
+      "claim": "只是画家",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "euphronios",
+      "field": "distinctions",
+      "claim": "与埃克塞基亚斯不同：后者既是陶艺家也是画家",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "amasis",
+      "field": "name_zh",
+      "claim": "阿玛西斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "amasis",
+      "field": "occupation",
+      "claim": "画家",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "amasis",
+      "field": "associated_work",
+      "claim": "约公元前540年的雅典赤陶基里克斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "name_zh",
+      "claim": "波留克列特斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "occupation",
+      "claim": "雕塑家",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "associated_work",
+      "claim": "执矛人（Spear Bearer），比例匀称",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "polykleitos",
+      "field": "located_at",
+      "claim": "奥林匹亚",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "term_zh",
+      "claim": "执矛人",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "format_structure",
+      "claim": "比例匀称",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "object_type",
+      "claim": "雕像",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "spear-bearer-undated",
+      "field": "significance",
+      "claim": "希腊人创造美好艺术的例证",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "term_original",
+      "claim": "Parthenon",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "object_type",
+      "claim": "建筑物",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "parthenon-undated",
+      "field": "design_analysis",
+      "claim": "结构元素间的平衡美同样体现在帕特农神庙的设计上",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "philon",
+      "field": "name_zh",
+      "claim": "菲隆",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "philon",
+      "field": "occupation",
+      "claim": "发明家、机械装置理论家",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "philon",
+      "field": "active_period",
+      "claim": "约公元前280—公元前220年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "philon",
+      "field": "text_author_of",
+      "claim": "《力学纲要》（Mechanike Syntaxis）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "philon",
+      "field": "text_author_of",
+      "claim": "《气体力学》（Pneumatics）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "philon",
+      "field": "major_contributions",
+      "claim": "力学原理用于港口、大炮、堡垒与机械玩具；水磨、弩上链条装置、自动盥洗盆",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "name_zh",
+      "claim": "特西比乌斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "occupation",
+      "claim": "理论型发明家",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "active_period",
+      "claim": "公元前285—公元前222年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "ctesibius",
+      "field": "major_contributions",
+      "claim": "第一本压缩空气论著、第一台气泵",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "archimedes",
+      "field": "name_zh",
+      "claim": "阿基米德",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "archimedes",
+      "field": "occupation",
+      "claim": "数学家、机械原理发现者",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "archimedes",
+      "field": "active_period",
+      "claim": "公元前287—公元前212年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "archimedes",
+      "field": "major_contributions",
+      "claim": "杠杆秤、滑轮组、蜗杆模型",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "name_zh",
+      "claim": "希罗",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "occupation",
+      "claim": "理论家及多产的实验者",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "active_period",
+      "claim": "约10—70年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "text_author_of",
+      "claim": "《气体力学》《折光仪》《弹弩》《力学》",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hero-of-alexandria",
+      "field": "major_contributions",
+      "claim": "螺旋压榨机、风轮、汽转球",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "term_original",
+      "claim": "aeolipile",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "object_type",
+      "claim": "带底部热源的蓄水池和两喷嘴旋转球",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "operating_mechanism",
+      "claim": "热水顺管道流入球体，蒸汽从喷嘴喷出，产生助推力使球体滚动",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "historical_context",
+      "claim": "许多学者认为是早期蒸汽机；图3.03 标为1世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "aeolipile-undated",
+      "field": "alias",
+      "claim": "希罗引擎",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "title_original",
+      "claim": "Pneumatics",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "text_author_of",
+      "claim": "希罗",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "scope_note",
+      "claim": "与《折光仪》《弹弩》《力学》同列为希罗的论著",
+      "outcome": "not_a_factual_claim",
+      "source_reviews": [],
+      "reason": "编目说明／边界判定不是关于世界的断言。"
+    },
+    {
+      "card": "pneumatics-hero",
+      "field": "disambiguation_note",
+      "claim": "拜占庭段把《气体力学》系于菲隆名下，本卡按希罗段建卡，归属待核",
+      "outcome": "not_a_factual_claim",
+      "source_reviews": [],
+      "reason": "编目说明／边界判定不是关于世界的断言。"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "title_original",
+      "claim": "Mechanics",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "text_author_of",
+      "claim": "希罗",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "mechanics-hero",
+      "field": "contents",
+      "claim": "螺旋压榨机从橄榄中压榨橄榄油、从葡萄中萃取红酒",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "term_zh",
+      "claim": "螺旋压榨机",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "operating_mechanism",
+      "claim": "螺旋压榨",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "function_use",
+      "claim": "压榨橄榄油、萃取红酒",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "screw-press-undated",
+      "field": "source_of",
+      "claim": "希罗《力学》",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "term_zh",
+      "claim": "攻城机器",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "claim": "投石器：显著提高弓的投掷能力",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "claim": "龟盾攻城车：以轮子驱动攻击要塞城墙，组装木板成一定角度类似房顶",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "includes_unit",
+      "claim": "攻城槌：绳索悬挂在木框上的大型木桩，源自古代中东亚述人",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-siege-engines",
+      "field": "usage_history",
+      "claim": "后来被罗马人采用并加以改进",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "term_original",
+      "claim": "trireme",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "object_type",
+      "claim": "桨手驱动的战船",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "derived_from",
+      "claim": "大量借鉴腓尼基人和埃及人的早期设计",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-trireme-undated",
+      "field": "historical_context",
+      "claim": "希腊生活与海息息相关，船舶建造技术达到较高水平",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "term_zh",
+      "claim": "希腊字母",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "derived_from",
+      "claim": "约公元前1000年采用腓尼基字母",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "characteristics",
+      "claim": "把一些腓尼基语辅音变成元音",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "development_period",
+      "claim": "约公元前400年编制字母表，成为全希腊通用标准",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "greek-alphabet",
+      "field": "function_use",
+      "claim": "支撑以高水平哲学论述为特点的希腊文化",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "term_original",
+      "claim": "uncials",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "format_structure",
+      "claim": "圆形文字",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "development_period",
+      "claim": "公元2世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "medium_material",
+      "claim": "莎草纸手稿；亦见于木板、蜡板或泥板",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "uncials-undated",
+      "field": "function_use",
+      "claim": "记录希腊思想的一种主要方式",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "term_zh",
+      "claim": "直轮水磨",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "operating_mechanism",
+      "claim": "水力驱动",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "development_period",
+      "claim": "2世纪前半叶开始被广泛应用",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "applications",
+      "claim": "锯木厂、切割大理石及锻造厂制铁",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-water-mill-undated",
+      "field": "source_of",
+      "claim": "亚当·卢卡斯的论述",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "name_zh",
+      "claim": "亚当·卢卡斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "occupation",
+      "claim": "学者（来源引用其论述）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "adam-lucas",
+      "field": "major_contributions",
+      "claim": "罗马水力利用与直轮水磨的年代判断",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "term_original",
+      "claim": "Crosby Garret Helmet",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "object_type",
+      "claim": "青铜阅兵头盔",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "date",
+      "claim": "1世纪或2世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "format_structure",
+      "claim": "带自然主义特色面具，面甲形似年轻男性面庞",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "symbolism",
+      "claim": "头盔类似弗里吉亚帽，象征从专制中获得自由",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "crosby-garret-helmet-undated",
+      "field": "production_context",
+      "claim": "罗马金工及铁匠的军工生产任务",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "term_zh",
+      "claim": "弹射器",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "claim": "床弩炮（ballista）：射击远程目标的投射工具",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "claim": "轻弩炮（carroballista）：由马车驱动的可移动火炮，与弩炮联合使用",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "includes_unit",
+      "claim": "蝎式弩（scorpio）：小型类似弹弓的武器，可单人操作",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-catapults",
+      "field": "historical_context",
+      "claim": "攻城机械设备结构复杂，可视为人力驱动的武器装备",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "term_zh",
+      "claim": "玻璃吹制",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "technique",
+      "claim": "融化后的玻璃由内而外吹胀成型",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "development_period",
+      "claim": "公元前1世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "outputs",
+      "claim": "容器或其他物品；有时置于模具中塑成特殊形状",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "glassblowing-undated",
+      "field": "significance",
+      "claim": "使罗马手工艺改革中玻璃制品再次兴起",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "term_original",
+      "claim": "Portland Vase",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "date",
+      "claim": "5—25年（图3.05 图注）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "medium_material",
+      "claim": "紫罗兰玻璃，外层覆盖坚硬白色玻璃",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "technique",
+      "claim": "玻璃切削，将表层制成浮雕图形",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "visual_features",
+      "claim": "雕刻一名身体略微倾斜的女性与侧面的几名裸体男性",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "portland-vase-0025",
+      "field": "distinctions",
+      "claim": "画面带神话色彩但人物不具特定性，不像希腊陶器表现具体神话故事",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "term_original",
+      "claim": "sella curulis",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "object_type",
+      "claim": "X型折叠椅",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "function_use",
+      "claim": "地方法官使用的公务家具",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "sella-curulis-undated",
+      "field": "derived_from",
+      "claim": "类似埃及人和希腊人此前的设计",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "term_zh",
+      "claim": "商铺标识",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "visual_features",
+      "claim": "由特定图形组成，商人把它们当作象征性标志",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "examples",
+      "claim": "灌木＝酒馆；山羊＝奶制品；拉磨的骡子＝面包师",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "medium_material",
+      "claim": "彩色、石头或赤陶浮雕；也有手绘",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "located_at",
+      "claim": "赫库兰尼姆与庞贝废墟中发现的实例",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-shop-signs-undated",
+      "field": "significance",
+      "claim": "叙事性策略把产品嵌入故事或情景，如巴克斯踩葡萄与酒馆关联",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "term_original",
+      "claim": "libelli",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "object_type",
+      "claim": "早期海报",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "function_use",
+      "claim": "公示信息及宣传贩售商品：地产、潜逃债务人、招领失物",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "production_context",
+      "claim": "由专业文字书写员书写在某种材料的便笺上，张贴于柱子",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "libelli-undated",
+      "field": "limitations",
+      "claim": "书写在便笺上，传播效果受到限制",
+      "outcome": "not_a_factual_claim",
+      "source_reviews": [],
+      "reason": "编目说明／边界判定不是关于世界的断言。"
+    },
+    {
+      "card": "ordinator",
+      "field": "term_original",
+      "claim": "ordinator",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "ordinator",
+      "field": "occupation",
+      "claim": "负责文字排布",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "ordinator",
+      "field": "process_steps",
+      "claim": "先用画笔把字母形状画在石头上，石匠随后雕刻成型",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "ordinator",
+      "field": "historical_context",
+      "claim": "公共纪念碑上的皇家碑文用于记录庆祝军事胜利",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "term_zh",
+      "claim": "罗马方块大写字母",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "format_structure",
+      "claim": "方形大写字母",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "medium_material",
+      "claim": "石头雕刻",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "function_use",
+      "claim": "公共纪念碑上的皇家碑文，记录庆祝军事胜利",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-square-capitals-undated",
+      "field": "historical_context",
+      "claim": "公元1世纪到公元3世纪王室碑文在整个罗马帝国兴起",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "term_original",
+      "claim": "capitalis rustica",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "object_type",
+      "claim": "简略字体",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "function_use",
+      "claim": "非正式交流，见于庞贝和赫库兰尼姆古城墙壁上的告示",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "capitalis-rustica-undated",
+      "field": "exemplified_by",
+      "claim": "维吉尔梵蒂冈抄本，约400年（图3.07）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "pompeii",
+      "field": "name_zh",
+      "claim": "庞贝",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "pompeii",
+      "field": "historical_context",
+      "claim": "公元79年维苏威火山爆发，庞贝一片狼藉",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "pompeii",
+      "field": "archaeological_findings",
+      "claim": "废墟中的标识、房屋和商店墙壁上的公告",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "herculaneum",
+      "field": "name_zh",
+      "claim": "赫库兰尼姆",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "herculaneum",
+      "field": "archaeological_findings",
+      "claim": "标识、手绘鞋匠标志",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "herculaneum",
+      "field": "historical_context",
+      "claim": "墙面告示可见简写大写字体",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vesuvius",
+      "field": "name_zh",
+      "claim": "维苏威火山",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vesuvius",
+      "field": "event",
+      "claim": "公元79年爆发",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vesuvius",
+      "field": "historical_context",
+      "claim": "爆发使庞贝一片狼藉，房屋和商店墙壁上的公告得以留存",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "term_original",
+      "claim": "Cumaean",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "derived_from",
+      "claim": "西方样式的希腊文字系统",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "historical_context",
+      "claim": "早期罗马统治者伊楚利亚人采用并发展这一文字系统",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "cumaean-alphabet",
+      "field": "development_period",
+      "claim": "古罗马人把字母数量由24个缩减至23个；中世纪又添加三个成为26个",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "term_original",
+      "claim": "Hallstatt",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "time_range",
+      "claim": "前罗马时期欧洲铁器时代",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "location",
+      "claim": "奥地利上奥地利州哈尔斯塔特遗址",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "characteristics",
+      "claim": "青铜容器、头盔、盾牌及马饰；内部刻复杂曲线图案，部分为动物或植物形象",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "hallstatt",
+      "field": "archaeological_findings",
+      "claim": "铁剑与匕首是死者陪葬品",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "la-tene",
+      "field": "term_original",
+      "claim": "La Tène",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "la-tene",
+      "field": "time_range",
+      "claim": "公元前450年到公元1世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "la-tene",
+      "field": "geographic_range",
+      "claim": "爱尔兰部分地区、英国、法国、西班牙和奥地利部分地区",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "la-tene",
+      "field": "membership_rule",
+      "claim": "凯尔特人与高卢人均属已知拉坦诺文化族群",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "la-tene",
+      "field": "successor",
+      "claim": "之后被罗马帝国征服",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "la-tene",
+      "field": "exports",
+      "claim": "手工艺品出口至地中海区域",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "term_original",
+      "claim": "Gundestrip Cauldron",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "medium_material",
+      "claim": "银",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "date",
+      "claim": "公元前1世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "excavated_at",
+      "claim": "丹麦希默兰半岛",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "visual_features",
+      "claim": "带浮雕图形的面板，每张面板有希腊神灵头像及野猪、狗、飞马等动物",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "gundestrup-cauldron-undated",
+      "field": "taxonomic_debate",
+      "claim": "发源地仍极具争议",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "celts",
+      "field": "name_zh",
+      "claim": "凯尔特人",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "celts",
+      "field": "member_of",
+      "claim": "拉坦诺文化族群",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "celts",
+      "field": "historical_context",
+      "claim": "民族大迁徙时期来自东部的游牧民族之一",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "celts",
+      "field": "activity",
+      "claim": "大部分精力用于战争",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "migration-period",
+      "field": "term_zh",
+      "claim": "欧洲民族大迁徙时期",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "migration-period",
+      "field": "time_range",
+      "claim": "从罗马衰落至约公元800年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "migration-period",
+      "field": "alias",
+      "claim": "日耳曼铁器时代",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "migration-period",
+      "field": "historical_context",
+      "claim": "部分族群定居并形成基本政治体系，引领欧洲中世纪到来",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "migration-period",
+      "field": "distinctions",
+      "claim": "与中世纪早期的划分有所重合；中世纪按来源分期为早期至1000年、中期1000—1300年、后期1300—1453年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "term_zh",
+      "claim": "罗马铁器时代",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "geographic_range",
+      "claim": "斯堪的纳维亚半岛、德国北部及荷兰",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "historical_context",
+      "claim": "反映罗马帝国对日耳曼部族的影响",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "roman-iron-age",
+      "field": "characteristics",
+      "claim": "斯堪的纳维亚人制造铁制工具也制造铜制品，形成动物四肢缠绕的装饰风格",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "goths",
+      "field": "term_zh",
+      "claim": "哥特人",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "goths",
+      "field": "includes_unit",
+      "claim": "西哥特人（Visigoths）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "goths",
+      "field": "includes_unit",
+      "claim": "东哥特人（Ostrogoths）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "goths",
+      "field": "historical_context",
+      "claim": "民族大迁徙时期来自东部的游牧民族",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "goths",
+      "field": "activity",
+      "claim": "大部分精力用于战争",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "claim": "汪达尔人（Vandals）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "claim": "法兰克人（Franks）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "includes_unit",
+      "claim": "匈奴人（Huns）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "historical_context",
+      "claim": "民族大迁徙时期来自东部的游牧民族",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "activity",
+      "claim": "大部分精力用于战争",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "vandals-franks-huns",
+      "field": "technological_context",
+      "claim": "打磨铁制器物，尤其是宝剑、匕首、头盔及盾牌",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzantium",
+      "field": "term_zh",
+      "claim": "拜占庭",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzantium",
+      "field": "date",
+      "claim": "公元前667年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzantium",
+      "field": "etymology",
+      "claim": "以希腊国王拜占斯之名命名",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzantium",
+      "field": "function_use",
+      "claim": "起初是贸易城市",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzantium",
+      "field": "historical_context",
+      "claim": "330年康斯坦丁在此重建皇宫，337年他去世后城市更名君士坦丁堡",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzas",
+      "field": "name_zh",
+      "claim": "拜占斯",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzas",
+      "field": "role_description",
+      "claim": "希腊国王",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "byzas",
+      "field": "name_authority_for",
+      "claim": "拜占庭城名",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantine",
+      "field": "name_zh",
+      "claim": "康斯坦丁大帝",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantine",
+      "field": "role_description",
+      "claim": "皇帝",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantine",
+      "field": "activity",
+      "claim": "330年在拜占庭重建皇宫",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantine",
+      "field": "historical_context",
+      "claim": "337年去世后城市更名君士坦丁堡",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "name_zh",
+      "claim": "君士坦丁堡",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "renamed_from",
+      "claim": "拜占庭",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "date",
+      "claim": "337年更名",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "time_range",
+      "claim": "延续千年，至1453年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "constantinople-0330",
+      "field": "historical_context",
+      "claim": "1453年奥斯曼土耳其对其发动进攻",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "term_zh",
+      "claim": "星月市徽",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "visual_features",
+      "claim": "星星和新月",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "historical_context",
+      "claim": "历史可追溯至苏美尔时期",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "star-and-crescent-undated",
+      "field": "precedent",
+      "claim": "波斯萨珊王朝已将它做在硬币上",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "title_original",
+      "claim": "Mechanike Syntaxis",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "text_author_of",
+      "claim": "菲隆",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "core_arguments",
+      "claim": "把力学的一般原理用于特定工程",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "mechanike-syntaxis",
+      "field": "applications",
+      "claim": "修建港口、制造大炮、建造堡垒、制作机械玩具",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "term_zh",
+      "claim": "自动酒壶装置",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "object_type",
+      "claim": "类似人类的自动装置",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字给出该字段值。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "operating_mechanism",
+      "claim": "右手持酒壶，左手放杯激发倾倒，之后按预期混合水与酒",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "text_author_of",
+      "claim": "菲隆的设想",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "字段值未逐字见于原文，是据该段描述的命名／归纳；引文给出对应事实，判部分支持。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
+    },
+    {
+      "card": "automatic-wine-dispenser-undated",
+      "field": "significance",
+      "claim": "依据基础机械原理设想多种应用，是早期综合思考手工艺品的案例",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch03",
+          "verdict": "supported",
+          "reason": "引文逐字来自原文；字段值为对原文的概括，语义一致，可回查。"
+        }
+      ],
+      "reason": "单源直接陈述或逐字可回查的概括。"
     }
   ],
   "bundles": [

@@ -8,7 +8,7 @@
 |---|---|
 | 卡片 | 220 |
 | 陈述 | 1240 |
-| 证据行 | 377 |
+| 证据行 | 641 |
 | 关系边 | 140 |
 | 索引词 | 14587 |
 
@@ -16,18 +16,18 @@
 
 | 类型 | 卡 | 陈述 | 证据 | 关系边 | 状态 |
 |---|---|---|---|---|---|
-| concept | 2 | 13 | 11 | 2 | source_backed 1、unverified 1 |
+| concept | 2 | 13 | 16 | 2 | source_backed 2 |
 | event | 1 | 4 | 0 | 0 | unverified 1 |
-| group | 9 | 39 | 5 | 1 | source_backed 1、unverified 8 |
+| group | 9 | 39 | 24 | 1 | source_backed 5、unverified 4 |
 | institution | 1 | 3 | 3 | 2 | source_backed 1 |
-| material | 9 | 40 | 14 | 5 | source_backed 2、unverified 7 |
-| person | 22 | 99 | 27 | 13 | source_backed 4、unverified 18 |
-| place | 26 | 97 | 27 | 17 | source_backed 5、unverified 21 |
-| procedure | 5 | 26 | 9 | 2 | source_backed 1、unverified 4 |
-| publication | 16 | 70 | 7 | 4 | source_backed 3、unverified 13 |
+| material | 9 | 40 | 17 | 5 | source_backed 3、unverified 6 |
+| person | 22 | 99 | 69 | 13 | source_backed 15、unverified 7 |
+| place | 26 | 97 | 46 | 17 | source_backed 10、unverified 16 |
+| procedure | 5 | 26 | 18 | 2 | source_backed 3、unverified 2 |
+| publication | 16 | 70 | 18 | 4 | source_backed 6、unverified 10 |
 | taxon | 3 | 17 | 16 | 6 | source_backed 3 |
-| term | 61 | 360 | 118 | 42 | source_backed 11、unverified 50 |
-| work | 65 | 472 | 140 | 46 | source_backed 7、unverified 58 |
+| term | 61 | 360 | 173 | 42 | source_backed 22、unverified 39 |
+| work | 65 | 472 | 241 | 46 | source_backed 28、unverified 37 |
 
 ## 状态分布
 
@@ -38,8 +38,8 @@
 
 | evidence_status | 卡 |
 |---|---|
-| `source_backed` | 39 |
-| `unverified` | 181 |
+| `source_backed` | 98 |
+| `unverified` | 122 |
 
 软缺口最多的 8 张（缺口只降 confidence，不是错误）：
 

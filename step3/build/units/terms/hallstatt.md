@@ -12,7 +12,7 @@ created: 2026-12-01
 updated: 2026-12-01
 aliases: []
 status: active
-evidence_status: unverified
+evidence_status: source_backed
 confidence: low
 consensus: tentative
 source_count: 1
