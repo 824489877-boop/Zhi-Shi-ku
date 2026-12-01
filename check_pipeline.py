@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """运行时第四件：汇总裁决。
 
-一条命令跑完全部 15 项「重算后是否与磁盘一致」与 7 项门禁，出一张表。
+一条命令跑完全部 16 项「重算后是否与磁盘一致」、7 项门禁与 1 项反测，出一张表。
 任何一项非零退出，本脚本也非零退出——它就是给「我现在能不能说这版是干净的」
 这个问题一个可执行的答案。
 
@@ -46,6 +46,7 @@ GEN = [
     ("structure_build.py", ["structure_build.py", "--check"], "生成物"),
     ("graph_html.py", ["graph_html.py", "--check"], "生成物"),
     ("graph_force.py", ["graph_force.py", "--check"], "生成物"),
+    ("graph_view.py", ["graph_view.py", "--check"], "生成物"),
 ]
 GATE = [
     ("validate_contract", ["checks/validate_contract.py"], "门禁"),

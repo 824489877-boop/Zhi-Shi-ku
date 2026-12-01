@@ -1,0 +1,174 @@
+# 怎么用这套系统
+
+一句话：**改输入 → 跑 `rebuild.py` → 看图**。你不写产物，产物是算出来的。
+
+所有命令都在 `my-agent-kds/` 目录下跑，零依赖，不需要 `pip install`。
+下面四种场景覆盖 95% 的日常，按需跳读。
+
+---
+
+## 场景 A：只想查点什么（不改任何东西）
+
+| 想干的事 | 命令 |
+|---|---|
+| 搜一张卡 | `python index.py -q 三时代` |
+| 看两个概念怎么连的 | `python graph.py --path oldowan levallois` |
+| 看某个主题归了哪些卡 | `python structure_build.py --topic 岩画` |
+| 看图 | 打开 `76-view.html`，右上角按「层级／力导」切换 |
+
+这四条都是只读，随便跑，不会改动任何文件。
+
+---
+
+## 场景 B：加一张卡
+
+四步，缺一不可。
+
+```bash
+# 1. 起骨架（自动填好 frontmatter 的必填项，正文留空）
+python new_card.py --type term --sub industry_name --slug my-new-term \
+    --title "新术语（New Term）" --en "New Term" --doc ch01
+
+# 2. 手工填：step3/build/units/terms/my-new-term.md
+#    正文四个必填小节：描述 / 知识主体 / 验证状态 / 变更记录
+#    知识主体表里每个值后面要跟证据（S1 §小节 ¶段落）
+
+# 3. 登记进库（把卡写进证据层清单，否则第 6 步归位会漏掉它）
+python new_card.py --register my-new-term
+
+# 4. 重建 + 验收
+python rebuild.py && python check_pipeline.py
+```
+
+第 3 步最容易忘。忘了的后果不是报错，而是**图里少一张卡却全绿**——所以
+`validate_registry.py` 有一条 R1 专门抓「卡在磁盘上、不在清单里」。
+
+---
+
+## 场景 C：加一章内容（比如第 3 章）
+
+```bash
+# 1. 源文件放进去：step3/source/chapter-03.md
+
+# 2. 量本章形态，生成本章约定
+python step3/probe_chapter.py
+python step3/build_annex.py
+
+# 3. 拆卡（人工或模型，产物进 step3/build/units/<类型>/）
+#    每张卡的 sources.doc_id 写 ch03
+
+# 4. 在 runtime/inputs/structure.json 里给新章补归位规则
+#    domain.chapters 加 {"id":"ch03","zh":"第3章 …"}
+#    topics 里给本章会出现的子类指定去哪个主题
+
+# 5. 重建
+python rebuild.py && python check_pipeline.py
+```
+
+**第 4 步是判断题，不是填空题。** 脚本只做机械归位；「哪个簇算一个主题」写在
+`structure.json` 里。没写规则的卡不会报错，会进 `unplaced` 池——
+重建摘要里的「已归位 127／未挂载 34」就是这个数。
+
+新章若带新子类、新关系谓词，还要回头补 `step4/inputs/pairs.json` 与
+`catalog/predicates-domain.json`，否则新边建不出来（表现为「卡在、边不在」）。
+
+---
+
+## 场景 D：改完判读 / 证据之后
+
+必须先重审再挂接，顺序不能反：
+
+```bash
+python step6/evidence.py --emit      # 按卡重新挑候选证据行（可选）
+python step6/evidence.py             # 生成证据表 + 判读三件套
+python step6/status.py --fix         # 派生状态回写卡片
+python step6/status.py               # 只看差异，不写
+```
+
+`evidence.py` 会拦「判读值快照对不上」的情况：某条判读当初记下的是
+`time_range: 公元前2300年`，现在卡上改成了 `2000`，这条判读立刻失效并被归档到
+`_claim_history.jsonl`，同时**非零退出、不出产物**。这不是 bug，是设计——
+避免旧结论被挂到新值上。正确做法是重跑判读，不是跳过。
+
+---
+
+## 看图
+
+**平时只看一个文件：`76-view.html`。** 右上角的「层级 / 力导」是同一份数据的两种排法，
+一按就换，选中的卡、搜过的词、筛过的类型都跟着走——不是两个页面，是同一页的两种看法。
+
+| 读法 | 位置怎么定 | 什么时候用 |
+|---|---|---|
+| 层级 | 排版排出来的（`graph_html.py`） | 看归属：卡 → 簇 → 题 → 域，边界清楚 |
+| 力导 | 物理算出来的（`graph_force.py`） | 看结构：谁跟谁被硬连在一起，谁孤立 |
+
+`74-graph.html` 与 `75-force.html` 是拆开的单读法版，留着给旧链接用，内容与合并页一致。
+
+点节点右侧出面板：字段值、证据定位、关系边、派生状态。地址栏会带 `#slug`（力导下是
+`#force/slug`），可以直接把某张卡的某种读法发给别人。`Esc` 关面板，点空白处复位视图。
+
+卡片名默认不画：161 张卡缩到一屏时字只有 3px，是噪点不是信息。滚轮放大到一定程度
+自动出现；也可以勾「卡片标签」强制全开。
+
+**力导图能看出、层级图看不出的东西**：大量卡零关系边。161 张卡里 **115 张
+一条对外关系都没有**，全库的 116 条边只连在 46 张卡和 13 个空节点上。层级图
+看着归类齐整，力导图会直接告诉你这座库其实是散的。
+
+---
+
+## 发到线上
+
+```bash
+python sync.py --once      # 复制两张图到根目录 + commit + push
+python sync.py             # 常驻，每 20 秒看一次改动
+```
+
+`sync.py` 做两件事：把 `runtime/build/` 的图复制到根目录（GitHub Pages 的首页
+`index.html` 就是 `76-view.html`），然后 `git add -A` 提交推送。
+
+⚠️ 仓库目前是 **private**，Pages 不会生效。要对外可见，得在 GitHub 仓库
+Settings → General 把可见性改成 Public，再 Settings → Pages 选 `main / root`。
+
+---
+
+## 状态怎么看
+
+```bash
+python check_pipeline.py     # 22 项：15 个生成物 + 7 个门禁 + 1 个反测
+```
+
+- **失败 = 改了输入没重跑生成器**，按提示跑对应命令即可，不用查代码。
+- **门禁错误 = 内容真有问题**（缺证据、状态不符、卡账不一致），要改内容。
+- `--check` 就是「产物是否等于输入算出来的样子」，防止手改产物后被当成真的。
+
+当前基线：**22 项中 17 通过，门禁错误 0**。剩余 5 项是上游
+（`adapt` / `step2` / `portable` / `test_kit` / `step4`）生成物与输入不同步，
+属于「跑一下就好」，但重跑 `step4/boundary.py` 会改动类型边界与裁决结论，
+需要人看一眼再跑。
+
+---
+
+## 三条红线
+
+1. **不手改产物**。`runtime/build/`、`step4/build/`、`step6/build/` 全是生成物，
+   手改会被下一次 `--check` 判为漂移，覆盖后你的修改就没了。要改就改输入。
+2. **不手填派生字段**。`evidence_status` / `confidence` / `source_count` 是算出来的。
+   手填会被 `status.py --fix` 改回去；人工核实过的状态只有写 `manual_verified`
+   才不会被降级。
+3. **不给判读打补丁**。值改了、判读就得重审。改判读里的 `claim` 去迎合新值，
+   等于自己伪造了指纹。
+
+---
+
+## 排错速查
+
+| 报错 | 原因 | 怎么办 |
+|---|---|---|
+| `--check` 漂移，列出文件 | 输入改了，产物没重算 | 跑它提示的那条命令 |
+| `[G3] source_count 与 sources 不一致` | 卡上源数写错，或新卡没进证据层 | 跑 `status.py --fix`；仍错就查 `sources` 条数 |
+| `[E10] 有值无证据行` | 知识主体表填了值但没给证据 | 补证据行，或把值改标「未核」 |
+| `[E13] 判读快照不符` | 被审的值改过了 | 重跑 `evidence.py`，旧判读已归档 |
+| `[R1] 卡未登记` | 新卡没进清单 | `python new_card.py --register <slug>` |
+| 重建摘要「未挂载 34」 | 这些卡没有归位规则 | 在 `structure.json` 的 topics 里补规则 |
+| 图里缺边 | 新关系谓词没在谓词表里 | 补 `catalog/predicates-domain.json` 后重跑 `graph.py` |
+| 页面白屏 | JS 语法错 | `graph_html.py` / `graph_force.py` 自带 `node --check` 门，会拦在前一步 |

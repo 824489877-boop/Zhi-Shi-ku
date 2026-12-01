@@ -10,3 +10,11 @@ step3/source/
 # 系统临时
 .DS_Store
 Thumbs.db
+
+# 本地验收临时件：截图、CDP 调试脚本与浏览器配置（不进仓库）
+.cdp-*/
+.cdp-*.js
+.js_block.txt
+shot-*.png
+cdp-*.png
+v-*.png

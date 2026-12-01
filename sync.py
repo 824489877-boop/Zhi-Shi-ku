@@ -5,9 +5,10 @@
 每 INTERVAL 秒查一次 git 改动，有改动就 commit + push；同时把两张图复制到根目录，
 保持 GitHub Pages 的在线图谱同步：
 
-    runtime/build/75-force.html   →  index.html      首页给力导版
-    runtime/build/75-force.html   →  75-force.html   让 74 的「力导图 →」链接可用
-    runtime/build/74-graph.html   →  74-graph.html   让 75 的「层级图 →」链接可用
+    runtime/build/76-view.html    →  index.html      首页：层级／力导同一页，一个开关
+    runtime/build/76-view.html    →  76-view.html    同名副本，站内链接不走首页
+    runtime/build/74-graph.html   →  74-graph.html   单读法版，旧链接还能开
+    runtime/build/75-force.html   →  75-force.html   单读法版，旧链接还能开
 
 两张图互相链接，靠的是同目录下的文件名，所以要么都在 runtime/build/，要么都在根目录，
 不能一张在这儿一张在那儿。源文件 step3/source/ 由 .gitignore 排除，不会被推上去。
@@ -33,9 +34,10 @@ ROOT = Path(__file__).resolve().parent
 BUILD = ROOT / "runtime" / "build"
 # (源, 目标)：首页给力导版；另外两张同名副本，让页面之间的跳转在 Pages 上也能用
 COPIES = [
-    (BUILD / "75-force.html", ROOT / "index.html"),
+    (BUILD / "76-view.html", ROOT / "index.html"),      # 首页：一页两种读法
+    (BUILD / "76-view.html", ROOT / "76-view.html"),
+    (BUILD / "74-graph.html", ROOT / "74-graph.html"),  # 单读法版留着，旧链接不断
     (BUILD / "75-force.html", ROOT / "75-force.html"),
-    (BUILD / "74-graph.html", ROOT / "74-graph.html"),
 ]
 INTERVAL = 20
 

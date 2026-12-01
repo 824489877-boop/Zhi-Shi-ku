@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import shutil
 import subprocess
@@ -56,6 +57,11 @@ Y_TOPIC = 214
 Y_CARD = 292
 CARD_PITCH = 42
 BLANK_GAP = 96
+# 一簇里的卡超过 PER 张就折列。161 张卡挤在 12 条 92px 的窄列里时，最长一列 27 张，
+# 整图被拉成 1700px 高的长条，缩放到底只剩 35%，卡名 3px——折列把高度换宽度，
+# 才回到「一屏能看清结构」的尺度。
+PER = 13
+SUB = 46           # 折列后每列宽（一张卡名约 5 字 × 10.5px）
 
 
 def wrap(s: str, n: int, max_lines: int) -> list[str]:
@@ -107,7 +113,21 @@ def build_doc() -> dict:
 
     # 主题层顺序：按卡数从多到少，和 73-structure.md 的排法一致
     order = sorted(st["themes"], key=lambda t: (-t["n"], t["id"]))
-    total_w = sum(len(t["topics"]) * TW + 2 * TPAD for t in order) + GAP * (len(order) - 1)
+
+    def cols_of(n: int) -> int:
+        return max(1, math.ceil(n / PER))
+
+    def topic_w(n: int) -> float:
+        c = cols_of(n)
+        return (TW - 8) if c == 1 else c * SUB + 4
+
+    def theme_w(th: dict) -> float:
+        return (sum(topic_w(len(topics[t]["cards"])) for t in th["topics"])
+                + 6 * (len(th["topics"]) - 1) + 2 * TPAD)
+
+    # 先把宽度全部算出来：总宽要用来压中域框、铺两条带，不能边排边算
+    widths = {th["id"]: theme_w(th) for th in order}
+    total_w = sum(widths[t["id"]] for t in order) + GAP * (len(order) - 1)
 
     payload: dict = {"domain": None, "themes": [], "topics": [], "cards": [],
                      "blanks": [], "edges": [], "struct": [], "types": {}}
@@ -115,24 +135,30 @@ def build_doc() -> dict:
     x0 = MARGIN
     theme_boxes = []
     for th in order:
-        w = len(th["topics"]) * TW + 2 * TPAD
+        w = widths[th["id"]]
         theme_boxes.append({"id": th["id"], "zh": th["zh"], "note": th["note"], "n": th["n"],
                             "x": x0 + w / 2, "y": Y_THEME, "w": w, "h": 34})
-        # 主题下的列
-        for j, tid in enumerate(th["topics"]):
+        # 主题下的列；一簇的卡多于 PER 张就折成多列，列宽固定 SUB
+        cur = x0 + TPAD
+        for tid in th["topics"]:
             tp = topics[tid]
-            cx = x0 + TPAD + j * TW + TW / 2
+            n = len(tp["cards"])
+            ncol, tw = cols_of(n), topic_w(n)
+            cx = cur + tw / 2
             payload["topics"].append({
                 "id": tid, "zh": tp["zh"], "n": tp["n"], "theme": th["id"],
-                "x": cx, "y": Y_TOPIC, "w": TW - 8, "h": 40,
+                "x": cx, "y": Y_TOPIC, "w": tw, "h": 40,
                 "lines": wrap(tp["zh"].split("（")[0], 6, 2),
                 "note": tp["note"],
             })
             for k, slug in enumerate(tp["cards"]):
+                col, row = divmod(k, PER)
                 payload["cards"].append({
-                    "id": slug, "x": cx, "y": Y_CARD + k * CARD_PITCH,
+                    "id": slug, "x": cx + (col - (ncol - 1) / 2) * SUB,
+                    "y": Y_CARD + row * CARD_PITCH,
                     "topic": tid, "theme": th["id"],
                 })
+            cur += tw + 6
         x0 += w + GAP
 
     # ---- 未挂载：卡已建、也在图里，但没有 Topic 可去 ----
@@ -429,7 +455,7 @@ button.active{border-color:var(--amber);color:var(--amber);background:#fdf6ec}
       <select id="fpred" title="按谓词过滤关系"><option value="">全部谓词</option></select>
       <button id="pathbtn" title="点两个知识元，找最短关系链">最短路径</button>
       <button id="reset">重置视图</button>
-      <a class="switch" href="75-force.html" title="同一份数据的力导图读法">力导图 →</a>
+      <a class="switch" href="76-view.html" title="同一页里切换层级／力导">一页切换 →</a>
       <span class="count" id="count"></span>
     </div>
     <div class="legend">

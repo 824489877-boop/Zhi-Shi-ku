@@ -14,12 +14,13 @@
     5  graph.py                  关系 → 图、连通块、配对
     6  structure_build.py        卡 → Topic → Theme → Dimension → Domain
     7  graph_html.py             上面三件 → 一个能点开看的 74-graph.html
+    8  graph_view.py             把 74 与 75 合成一页：一个开关换读法 → 76-view.html
 
 第 1 步不可省：新卡若不在台账里，第 6 步的归位会少一张，而第 4 步已经开始用它了。
 失败即停，并打印失败那步的原始输出——半套产物比没有产物更难查。
 
 用法：
-  python rebuild.py           重跑全部七步
+  python rebuild.py           重跑全部八步
   python rebuild.py --dry     只列出将执行的命令，不跑
 
 验收：
@@ -44,6 +45,7 @@ STEPS = [
     ("关系图", ["graph.py"]),
     ("五层发现", ["structure_build.py"]),
     ("可视图", ["graph_html.py"]),
+    ("双读法视图", ["graph_view.py"]),
 ]
 
 
