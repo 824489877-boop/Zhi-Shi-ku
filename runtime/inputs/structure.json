@@ -11,11 +11,153 @@
       {
         "id": "ch02",
         "zh": "第2章 早期文明"
+      },
+      {
+        "id": "ch03",
+        "zh": "第3章 古典时期和早期拜占庭"
       }
     ],
     "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
   },
   "topics": [
+    {
+      "id": "ch03-crafts",
+      "zh": "第三章·器物与工程",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "work"
+        ],
+        "sub_types": [
+          "ceramics",
+          "furniture",
+          "tool",
+          "weapon",
+          "vehicle",
+          "building",
+          "product",
+          "other",
+          "system"
+        ]
+      },
+      "note": "希腊罗马的器物、机械与工程造物：陶器、椅子、水磨、攻城器械、船舶、玻璃器。"
+    },
+    {
+      "id": "ch03-techniques",
+      "zh": "第三章·材料与工序",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "procedure",
+          "material",
+          "term"
+        ],
+        "sub_types": [
+          "craft_technique",
+          "ceramic",
+          "technical_term"
+        ]
+      },
+      "note": "化妆土、红绘法、玻璃吹制，以及希腊字母与攻城器械这类技术名。"
+    },
+    {
+      "id": "ch03-writing",
+      "zh": "第三章·文字与视觉传播",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "work"
+        ],
+        "sub_types": [
+          "typeface",
+          "poster",
+          "graphic"
+        ]
+      },
+      "note": "安色尔字体、罗马大写字体、海报与商铺标识：公共传播的物质形态。"
+    },
+    {
+      "id": "ch03-publications",
+      "zh": "第三章·论著",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "publication"
+        ]
+      },
+      "note": "希罗与菲隆的力学、气体力学著作。"
+    },
+    {
+      "id": "ch03-agents",
+      "zh": "第三章·人物与行会",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "person",
+          "group"
+        ]
+      },
+      "note": "发明家、雕塑家、陶艺家、造字师与迁徙族群。"
+    },
+    {
+      "id": "ch03-places",
+      "zh": "第三章·地点",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "place"
+        ]
+      },
+      "note": "拜占庭、君士坦丁堡、庞贝、赫库兰尼姆与维苏威火山。"
+    },
+    {
+      "id": "ch03-periods",
+      "zh": "第三章·分期与文化",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "term"
+        ],
+        "sub_types": [
+          "period_name",
+          "industry_name"
+        ]
+      },
+      "note": "罗马铁器时代、民族大迁徙时期、哈尔斯塔特与拉坦诺文化。"
+    },
+    {
+      "id": "ch03-ideas",
+      "zh": "第三章·观念与制度",
+      "rule": {
+        "tags_any": [
+          "ch03"
+        ],
+        "types": [
+          "term",
+          "concept"
+        ],
+        "sub_types": [
+          "concept_name",
+          "social_form_name",
+          "design_theory"
+        ]
+      },
+      "note": "手工匠人、器物制造者、罗马法律体系与发明作为设计新事物。"
+    },
     {
       "id": "lithic-industry",
       "zh": "石器工业（序列与工序）",
@@ -24,6 +166,9 @@
           "industry_name",
           "classification",
           "craft_technique"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "以工业名与技术编号为主的术语簇：奥杜韦、阿舍利、莫斯特、奥瑞纳、绳文，外加 Mode 1—5 的编号体系与勒瓦娄哇工序。"
@@ -35,6 +180,9 @@
         "sub_types": [
           "period_name",
           "doctrine"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "旧／中／新石器与石器时代，以及托姆森的三时代体系——分期单位与分期学说放在一起，因为它们互相定义。"
@@ -45,6 +193,9 @@
       "rule": {
         "sub_types": [
           "social_form_name"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "只有狩猎采集者一张。单卡成簇是实况：本章只给了这一个社会形态名。"
@@ -58,6 +209,9 @@
         ],
         "sub_types": [
           "tool"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "手斧、图1.01—1.04、镰刀、锛——型制层面的器物，与上一条的「工业」分开：一个是分类名，一个是具体物。"
@@ -71,6 +225,9 @@
         ],
         "sub_types": [
           "ceramics"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "陶罐与图1.05 陶制炊具。"
@@ -86,6 +243,9 @@
         "sub_types": [
           "rock_art",
           "people"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "洞穴壁画与塔西利岩画；阿纳姆地原住民艺术家（group）也归此簇——它在本章只以岩画作者的身份出现。"
@@ -100,6 +260,9 @@
         "sub_types": [
           "vehicle",
           "weapon"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "独木舟与候姆皋弓：本章唯一两件以木材为主体、且需要复合工序的器物。"
@@ -110,6 +273,9 @@
       "rule": {
         "types": [
           "place"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "5 处遗址／区域。按「地方」成簇，不按主题拆散：它们在本章的作用是给器物与岩画定位。"
@@ -120,6 +286,9 @@
       "rule": {
         "types": [
           "material"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "黏土与绿岩。"
@@ -130,6 +299,9 @@
       "rule": {
         "types": [
           "taxon"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "能人、智人、尼安德特人。"
@@ -141,6 +313,9 @@
         "types": [
           "person",
           "institution"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "利基、托姆森、威尔逊、芒福德与丹麦国家博物馆：本章的学科史线。"
@@ -151,6 +326,9 @@
       "rule": {
         "types": [
           "publication"
+        ],
+        "tags_none": [
+          "ch03"
         ]
       },
       "note": "三本专著，只有书目身份，没有内容与接受史。"
@@ -196,6 +374,21 @@
         "publications"
       ],
       "note": "我们凭什么这么说：学者、机构与文献。"
+    },
+    {
+      "id": "classical",
+      "zh": "古典与拜占庭",
+      "topics": [
+        "ch03-crafts",
+        "ch03-techniques",
+        "ch03-writing",
+        "ch03-publications",
+        "ch03-agents",
+        "ch03-places",
+        "ch03-periods",
+        "ch03-ideas"
+      ],
+      "note": "第3章单独成一支：这里的对象由希腊、罗马与拜占庭三段时间里的造物、文字和人组成。"
     }
   ],
   "dimensions": [

@@ -11,19 +11,23 @@
    {
     "id": "ch02",
     "zh": "第2章 早期文明"
+   },
+   {
+    "id": "ch03",
+    "zh": "第3章 古典时期和早期拜占庭"
    }
   ],
   "question": "人造物的形态、材料与做法，在文字出现之前如何变化，我们又是凭什么知道的"
  },
  "stats": {
-  "ku": 161,
-  "placed": 127,
+  "ku": 220,
+  "placed": 186,
   "unplaced": 34,
-  "topics": 12,
-  "themes": 4,
+  "topics": 20,
+  "themes": 5,
   "dimensions": 7,
   "topics_single": [],
-  "uncovered_fields": 36
+  "uncovered_fields": 65
  },
  "chapters": [
   {
@@ -43,9 +47,18 @@
    "docs": [
     "ch02"
    ]
+  },
+  {
+   "id": "ch03",
+   "zh": "第3章 古典时期和早期拜占庭",
+   "declared": true,
+   "n": 59,
+   "docs": [
+    "ch03"
+   ]
   }
  ],
- "domain_label": "设计史 · 第1章 史前时代、第2章 早期文明",
+ "domain_label": "设计史 · 第1章 史前时代、第2章 早期文明、第3章 古典时期和早期拜占庭",
  "themes": [
   {
    "id": "making",
@@ -225,9 +238,245 @@
     "world-history-roberts"
    ],
    "n": 25
+  },
+  {
+   "id": "classical",
+   "zh": "古典与拜占庭",
+   "note": "第3章单独成一支：这里的对象由希腊、罗马与拜占庭三段时间里的造物、文字和人组成。",
+   "topics": [
+    "ch03-crafts",
+    "ch03-techniques",
+    "ch03-writing",
+    "ch03-publications",
+    "ch03-agents",
+    "ch03-places",
+    "ch03-periods",
+    "ch03-ideas"
+   ],
+   "cards": [
+    "adam-lucas",
+    "aeolipile-undated",
+    "amasis",
+    "amphora-undated",
+    "archimedes",
+    "automatic-wine-dispenser-undated",
+    "banausoi",
+    "byzantium",
+    "byzas",
+    "capitalis-rustica-undated",
+    "celts",
+    "constantine",
+    "constantinople-0330",
+    "crosby-garret-helmet-undated",
+    "ctesibius",
+    "cumaean-alphabet",
+    "euphronios",
+    "exekias",
+    "glassblowing-undated",
+    "goths",
+    "greek-alphabet",
+    "greek-siege-engines",
+    "greek-trireme-undated",
+    "gundestrup-cauldron-undated",
+    "hallstatt",
+    "herculaneum",
+    "hero-of-alexandria",
+    "invention-as-design",
+    "kismos-undated",
+    "kylix-undated",
+    "la-tene",
+    "libelli-undated",
+    "makers-of-things",
+    "mechanics-hero",
+    "mechanike-syntaxis",
+    "migration-period",
+    "ordinator",
+    "parthenon-undated",
+    "philon",
+    "pneumatics-hero",
+    "polykleitos",
+    "pompeii",
+    "portland-vase-0025",
+    "red-figure-undated",
+    "roman-catapults",
+    "roman-iron-age",
+    "roman-legal-system",
+    "roman-shop-signs-undated",
+    "roman-square-capitals-undated",
+    "roman-water-mill-undated",
+    "screw-press-undated",
+    "sella-curulis-undated",
+    "slip-undated",
+    "spear-bearer-undated",
+    "star-and-crescent-undated",
+    "uncials-undated",
+    "vandals-franks-huns",
+    "vesuvius",
+    "x-fold-chair-undated"
+   ],
+   "n": 59
   }
  ],
  "topics": [
+  {
+   "id": "ch03-crafts",
+   "zh": "第三章·器物与工程",
+   "theme": "classical",
+   "note": "希腊罗马的器物、机械与工程造物：陶器、椅子、水磨、攻城器械、船舶、玻璃器。",
+   "cards": [
+    "aeolipile-undated",
+    "amphora-undated",
+    "automatic-wine-dispenser-undated",
+    "crosby-garret-helmet-undated",
+    "greek-trireme-undated",
+    "gundestrup-cauldron-undated",
+    "kismos-undated",
+    "kylix-undated",
+    "parthenon-undated",
+    "portland-vase-0025",
+    "roman-water-mill-undated",
+    "screw-press-undated",
+    "sella-curulis-undated",
+    "spear-bearer-undated",
+    "x-fold-chair-undated"
+   ],
+   "n": 15,
+   "types": {
+    "work": 15
+   }
+  },
+  {
+   "id": "ch03-techniques",
+   "zh": "第三章·材料与工序",
+   "theme": "classical",
+   "note": "化妆土、红绘法、玻璃吹制，以及希腊字母与攻城器械这类技术名。",
+   "cards": [
+    "cumaean-alphabet",
+    "glassblowing-undated",
+    "greek-alphabet",
+    "greek-siege-engines",
+    "red-figure-undated",
+    "roman-catapults",
+    "slip-undated"
+   ],
+   "n": 7,
+   "types": {
+    "material": 1,
+    "procedure": 2,
+    "term": 4
+   }
+  },
+  {
+   "id": "ch03-writing",
+   "zh": "第三章·文字与视觉传播",
+   "theme": "classical",
+   "note": "安色尔字体、罗马大写字体、海报与商铺标识：公共传播的物质形态。",
+   "cards": [
+    "capitalis-rustica-undated",
+    "libelli-undated",
+    "roman-shop-signs-undated",
+    "roman-square-capitals-undated",
+    "star-and-crescent-undated",
+    "uncials-undated"
+   ],
+   "n": 6,
+   "types": {
+    "work": 6
+   }
+  },
+  {
+   "id": "ch03-publications",
+   "zh": "第三章·论著",
+   "theme": "classical",
+   "note": "希罗与菲隆的力学、气体力学著作。",
+   "cards": [
+    "mechanics-hero",
+    "mechanike-syntaxis",
+    "pneumatics-hero"
+   ],
+   "n": 3,
+   "types": {
+    "publication": 3
+   }
+  },
+  {
+   "id": "ch03-agents",
+   "zh": "第三章·人物与行会",
+   "theme": "classical",
+   "note": "发明家、雕塑家、陶艺家、造字师与迁徙族群。",
+   "cards": [
+    "adam-lucas",
+    "amasis",
+    "archimedes",
+    "byzas",
+    "celts",
+    "constantine",
+    "ctesibius",
+    "euphronios",
+    "exekias",
+    "goths",
+    "hero-of-alexandria",
+    "ordinator",
+    "philon",
+    "polykleitos",
+    "vandals-franks-huns"
+   ],
+   "n": 15,
+   "types": {
+    "group": 4,
+    "person": 11
+   }
+  },
+  {
+   "id": "ch03-places",
+   "zh": "第三章·地点",
+   "theme": "classical",
+   "note": "拜占庭、君士坦丁堡、庞贝、赫库兰尼姆与维苏威火山。",
+   "cards": [
+    "byzantium",
+    "constantinople-0330",
+    "herculaneum",
+    "pompeii",
+    "vesuvius"
+   ],
+   "n": 5,
+   "types": {
+    "place": 5
+   }
+  },
+  {
+   "id": "ch03-periods",
+   "zh": "第三章·分期与文化",
+   "theme": "classical",
+   "note": "罗马铁器时代、民族大迁徙时期、哈尔斯塔特与拉坦诺文化。",
+   "cards": [
+    "hallstatt",
+    "la-tene",
+    "migration-period",
+    "roman-iron-age"
+   ],
+   "n": 4,
+   "types": {
+    "term": 4
+   }
+  },
+  {
+   "id": "ch03-ideas",
+   "zh": "第三章·观念与制度",
+   "theme": "classical",
+   "note": "手工匠人、器物制造者、罗马法律体系与发明作为设计新事物。",
+   "cards": [
+    "banausoi",
+    "invention-as-design",
+    "makers-of-things",
+    "roman-legal-system"
+   ],
+   "n": 4,
+   "types": {
+    "concept": 1,
+    "term": 3
+   }
+  },
   {
    "id": "lithic-industry",
    "zh": "石器工业（序列与工序）",
@@ -519,7 +768,7 @@
     "properties",
     "representation"
    ],
-   "cards": 89
+   "cards": 108
   },
   {
    "id": "material",
@@ -531,7 +780,7 @@
     "inputs",
     "constraints"
    ],
-   "cards": 36
+   "cards": 43
   },
   {
    "id": "technique",
@@ -547,7 +796,7 @@
     "behavior_evidence",
     "information_encoding"
    ],
-   "cards": 21
+   "cards": 34
   },
   {
    "id": "function",
@@ -559,7 +808,7 @@
     "purpose",
     "outputs"
    ],
-   "cards": 47
+   "cards": 63
   },
   {
    "id": "time",
@@ -575,7 +824,7 @@
     "historical_context",
     "period_role"
    ],
-   "cards": 103
+   "cards": 132
   },
   {
    "id": "context",
@@ -593,7 +842,7 @@
     "membership_rule",
     "context"
    ],
-   "cards": 53
+   "cards": 57
   },
   {
    "id": "meaning",
@@ -613,7 +862,7 @@
     "definition",
     "scope_note"
    ],
-   "cards": 86
+   "cards": 105
   }
  ],
  "matrix": {
@@ -652,9 +901,90 @@
    "time": 6,
    "context": 0,
    "meaning": 13
+  },
+  "classical": {
+   "form": 19,
+   "material": 7,
+   "technique": 13,
+   "function": 16,
+   "time": 29,
+   "context": 4,
+   "meaning": 19
   }
  },
  "topic_matrix": {
+  "ch03-crafts": {
+   "form": 7,
+   "material": 3,
+   "technique": 6,
+   "function": 6,
+   "time": 6,
+   "context": 1,
+   "meaning": 3
+  },
+  "ch03-techniques": {
+   "form": 1,
+   "material": 1,
+   "technique": 5,
+   "function": 3,
+   "time": 2,
+   "context": 0,
+   "meaning": 3
+  },
+  "ch03-writing": {
+   "form": 4,
+   "material": 3,
+   "technique": 1,
+   "function": 4,
+   "time": 2,
+   "context": 1,
+   "meaning": 1
+  },
+  "ch03-publications": {
+   "form": 0,
+   "material": 0,
+   "technique": 0,
+   "function": 1,
+   "time": 0,
+   "context": 0,
+   "meaning": 2
+  },
+  "ch03-agents": {
+   "form": 1,
+   "material": 0,
+   "technique": 1,
+   "function": 0,
+   "time": 9,
+   "context": 0,
+   "meaning": 6
+  },
+  "ch03-places": {
+   "form": 0,
+   "material": 0,
+   "technique": 0,
+   "function": 1,
+   "time": 5,
+   "context": 0,
+   "meaning": 0
+  },
+  "ch03-periods": {
+   "form": 3,
+   "material": 0,
+   "technique": 0,
+   "function": 0,
+   "time": 4,
+   "context": 2,
+   "meaning": 0
+  },
+  "ch03-ideas": {
+   "form": 3,
+   "material": 0,
+   "technique": 0,
+   "function": 1,
+   "time": 1,
+   "context": 0,
+   "meaning": 4
+  },
   "lithic-industry": {
    "form": 20,
    "material": 1,
@@ -1041,6 +1371,10 @@
  "warnings": [],
  "uncovered_fields": [
   "action_name",
+  "activity",
+  "alias",
+  "archaeological_findings",
+  "associated_work",
   "bibliographic_boundary",
   "birth_death",
   "boundary_note",
@@ -1048,33 +1382,58 @@
   "concept_zh",
   "constituent_terms",
   "contents",
+  "derived_from",
+  "disambiguation_note",
   "edition",
   "etymology",
+  "event",
   "event_zh",
+  "examples",
+  "excavated_at",
+  "exemplified_by",
   "expertise",
+  "exports",
   "group_name_zh",
   "image_assets",
+  "includes_unit",
   "instance_boundary",
   "key_dates",
+  "limitations",
+  "located_at",
+  "location",
   "material_name_original",
+  "member_of",
+  "name_authority_for",
   "name_original",
+  "name_zh",
   "nationality",
+  "object_type",
   "occupation",
   "official_name",
   "period_active",
   "period_developed",
+  "precedent",
   "process",
   "publication_place",
   "publication_year",
   "publisher",
+  "renamed_from",
+  "role_description",
+  "scene_of",
+  "source_of",
+  "successor",
+  "symbolism",
   "taxon_name_original",
   "taxon_name_zh",
+  "technological_context",
   "term_original",
   "term_original_language",
   "term_zh",
+  "text_author_of",
   "title_original",
   "translation_note",
   "translation_status",
+  "visualized_in",
   "volume_issue"
  ]
 }

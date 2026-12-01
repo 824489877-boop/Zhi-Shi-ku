@@ -1,0 +1,849 @@
+{
+  "source": {
+    "file": "chapter-01.md",
+    "sha256": "5d9f8d379c0a9704fc57a81d2a8a73a0d56f41152aed410be1259e518fd8cc2a",
+    "lines": 252,
+    "chars": 14470,
+    "chapter_title": "第 3 章 古典时期和早期拜占庭"
+  },
+  "sections": [
+    {
+      "title": "（章首，未分节）",
+      "line": 0,
+      "paras": 2,
+      "chars": 32
+    },
+    {
+      "title": "· 简介",
+      "line": 4,
+      "paras": 8,
+      "chars": 1779
+    },
+    {
+      "title": "· 希腊手工艺品及发明",
+      "line": 22,
+      "paras": 13,
+      "chars": 2892
+    },
+    {
+      "title": "· 希腊文字",
+      "line": 77,
+      "paras": 2,
+      "chars": 430
+    },
+    {
+      "title": "· 罗马工艺品及工程建造",
+      "line": 91,
+      "paras": 6,
+      "chars": 1386
+    },
+    {
+      "title": "· 罗马标识、海报及字体",
+      "line": 112,
+      "paras": 8,
+      "chars": 1488
+    },
+    {
+      "title": "· 欧洲铁器时代及大迁徙时期",
+      "line": 152,
+      "paras": 5,
+      "chars": 1251
+    },
+    {
+      "title": "·拜占庭",
+      "line": 164,
+      "paras": 4,
+      "chars": 766
+    },
+    {
+      "title": "· 参考文献",
+      "line": 174,
+      "paras": 0,
+      "chars": 0
+    },
+    {
+      "title": "文献综述",
+      "line": 176,
+      "paras": 1,
+      "chars": 1069
+    },
+    {
+      "title": "著作",
+      "line": 180,
+      "paras": 0,
+      "chars": 0
+    },
+    {
+      "title": "著作章节",
+      "line": 246,
+      "paras": 0,
+      "chars": 0
+    },
+    {
+      "title": "论文",
+      "line": 250,
+      "paras": 0,
+      "chars": 0
+    }
+  ],
+  "stats": {
+    "sections": 12,
+    "paragraphs": 49,
+    "paragraph_chars": 11093,
+    "avg_para": 226.4,
+    "figures": 7,
+    "figures_with_rights": 7,
+    "images": 7,
+    "images_present": 0,
+    "names": 51,
+    "unique_latin": 48,
+    "dates": 27,
+    "defects": 26,
+    "bibliography": 15
+  },
+  "headings": [
+    {
+      "level": 2,
+      "text": "· 简介",
+      "line": 4
+    },
+    {
+      "level": 2,
+      "text": "· 希腊手工艺品及发明",
+      "line": 22
+    },
+    {
+      "level": 2,
+      "text": "· 希腊文字",
+      "line": 77
+    },
+    {
+      "level": 2,
+      "text": "· 罗马工艺品及工程建造",
+      "line": 91
+    },
+    {
+      "level": 2,
+      "text": "· 罗马标识、海报及字体",
+      "line": 112
+    },
+    {
+      "level": 2,
+      "text": "· 欧洲铁器时代及大迁徙时期",
+      "line": 152
+    },
+    {
+      "level": 2,
+      "text": "·拜占庭",
+      "line": 164
+    },
+    {
+      "level": 2,
+      "text": "· 参考文献",
+      "line": 174
+    },
+    {
+      "level": 2,
+      "text": "文献综述",
+      "line": 176
+    },
+    {
+      "level": 2,
+      "text": "著作",
+      "line": 180
+    },
+    {
+      "level": 2,
+      "text": "著作章节",
+      "line": 246
+    },
+    {
+      "level": 2,
+      "text": "论文",
+      "line": 250
+    }
+  ],
+  "figures": [
+    {
+      "no": "3.01",
+      "caption": "希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。作者为画家阿玛西斯（Amasis）。",
+      "line": 34,
+      "rights": "The Metropolitan Museum of Art, Gift of Norbert Schimmel Trust, 1989 (1989.281.62)",
+      "image": "images/32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "3.02",
+      "caption": "赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年。",
+      "line": 53,
+      "rights": "DerHexer/Wikimedia Commons",
+      "image": "images/32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "3.03",
+      "caption": "汽转球，最初由希罗（亚历山大）设计，1 世纪。",
+      "line": 67,
+      "rights": "NASA",
+      "image": "images/fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "3.04",
+      "caption": "查士丁尼大帝门楣上雕刻的铭文，大理石，公元前 538 年。",
+      "line": 87,
+      "rights": "PRISMA ARCHIVO/Alamy",
+      "image": "images/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "3.05",
+      "caption": "波特兰花瓶，5-25 年。",
+      "line": 108,
+      "rights": "PRISMA ARCHIVO/Alamy 虽然这个画面带有神话色彩，但画上人物并不具有特定性，也没有像希腊陶器那样去表现某些特定的神话故事。罗马人倾向于用令人愉悦的图案来代替这些神话故事，就像波特兰花瓶上的画面或者其他赞美各朝帝王的政治故事那样。",
+      "image": "images/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "3.06",
+      "caption": "罗马石刻铭文，圣十字博物馆，法国普瓦图省。",
+      "line": 130,
+      "rights": "Ivan Vdovin/Alamy",
+      "image": "images/4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "image_exists": false
+    },
+    {
+      "no": "3.07",
+      "caption": "维吉尔梵蒂冈抄本上的简写大写字体，约 400 年。",
+      "line": 141,
+      "rights": "Heritage Image Partnership Ltd/Alamy",
+      "image": "images/b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "image_exists": false
+    }
+  ],
+  "images": [
+    {
+      "path": "images/32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "line": 30,
+      "exists": false
+    },
+    {
+      "path": "images/32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "line": 49,
+      "exists": false
+    },
+    {
+      "path": "images/fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "line": 63,
+      "exists": false
+    },
+    {
+      "path": "images/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "line": 83,
+      "exists": false
+    },
+    {
+      "path": "images/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "line": 105,
+      "exists": false
+    },
+    {
+      "path": "images/4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "line": 126,
+      "exists": false
+    },
+    {
+      "path": "images/b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "line": 137,
+      "exists": false
+    }
+  ],
+  "names": [
+    {
+      "zh": "波留克列特斯",
+      "latin": "Polykleitos",
+      "line": 10
+    },
+    {
+      "zh": "执矛人",
+      "latin": "Spear Bearer",
+      "line": 10
+    },
+    {
+      "zh": "或者帕特农神庙",
+      "latin": "Parthenon",
+      "line": 10
+    },
+    {
+      "zh": "希腊人通过伊特鲁亚人",
+      "latin": "Etruscans",
+      "line": 14
+    },
+    {
+      "zh": "雅典伯里克利",
+      "latin": "Pericles",
+      "line": 14
+    },
+    {
+      "zh": "罗马年代史编撰者普鲁塔克",
+      "latin": "Plutarch",
+      "line": 18
+    },
+    {
+      "zh": "当他们看过雕塑家菲狄亚斯",
+      "latin": "Phidias",
+      "line": 18
+    },
+    {
+      "zh": "波留克列特斯",
+      "latin": "Polykleitos",
+      "line": 18
+    },
+    {
+      "zh": "抑或阿格斯",
+      "latin": "Argos",
+      "line": 18
+    },
+    {
+      "zh": "者废黜罗慕路斯·奥古斯都",
+      "latin": "Romulus Augustus",
+      "line": 20
+    },
+    {
+      "zh": "埃克塞基亚斯",
+      "latin": "Exekias",
+      "line": 26
+    },
+    {
+      "zh": "欧弗洛尼奥斯",
+      "latin": "Euphronios",
+      "line": 26
+    },
+    {
+      "zh": "阿亚克斯",
+      "latin": "Ajax",
+      "line": 41
+    },
+    {
+      "zh": "或赫拉克勒斯",
+      "latin": "Hercules",
+      "line": 41
+    },
+    {
+      "zh": "亚当·卢卡斯",
+      "latin": "Adam Lucas",
+      "line": 93
+    },
+    {
+      "zh": "锡拉库扎",
+      "latin": "Syracuse",
+      "line": 95
+    },
+    {
+      "zh": "雷焦",
+      "latin": "Reggio",
+      "line": 95
+    },
+    {
+      "zh": "克罗斯比·加勒特头盔",
+      "latin": "Crosby Garret Helmet",
+      "line": 95
+    },
+    {
+      "zh": "似弗吉尼亚无边便帽",
+      "latin": "Phrygian cap",
+      "line": 95
+    },
+    {
+      "zh": "波特兰花瓶",
+      "latin": "Portland Vase",
+      "line": 103
+    },
+    {
+      "zh": "赫库兰尼姆",
+      "latin": "Herculaneum",
+      "line": 116
+    },
+    {
+      "zh": "庞贝",
+      "latin": "Pompeii",
+      "line": 116
+    },
+    {
+      "zh": "酒神巴克斯",
+      "latin": "Bacchus",
+      "line": 116
+    },
+    {
+      "zh": "年维苏威火山",
+      "latin": "Mt. Vesuvius",
+      "line": 120
+    },
+    {
+      "zh": "库迈字母",
+      "latin": "Cumaean",
+      "line": 124
+    },
+    {
+      "zh": "早期罗马统治者伊楚利亚人",
+      "latin": "Etruscans",
+      "line": 124
+    },
+    {
+      "zh": "上奥地利州哈尔斯塔特",
+      "latin": "Hallstatt",
+      "line": 154
+    },
+    {
+      "zh": "凯尔特人",
+      "latin": "Celts",
+      "line": 156
+    },
+    {
+      "zh": "高卢人",
+      "latin": "Gauls",
+      "line": 156
+    },
+    {
+      "zh": "金属制品古讷斯楚普大锅",
+      "latin": "Gundestrip Cauldron",
+      "line": 156
+    },
+    {
+      "zh": "器皿出土于丹麦希默兰半岛",
+      "latin": "Himmerland",
+      "line": 156
+    },
+    {
+      "zh": "凯尔特人",
+      "latin": "Celts",
+      "line": 160
+    },
+    {
+      "zh": "西哥特人",
+      "latin": "Visigoths",
+      "line": 160
+    },
+    {
+      "zh": "东哥特人",
+      "latin": "Ostrogoths",
+      "line": 160
+    },
+    {
+      "zh": "汪达尔人",
+      "latin": "Vandals",
+      "line": 160
+    },
+    {
+      "zh": "法兰克人",
+      "latin": "Franks",
+      "line": 160
+    },
+    {
+      "zh": "撒克逊人",
+      "latin": "Anglo-Saxons",
+      "line": 160
+    },
+    {
+      "zh": "匈奴人",
+      "latin": "Huns",
+      "line": 160
+    },
+    {
+      "zh": "罗马康斯坦丁",
+      "latin": "Constantine",
+      "line": 166
+    },
+    {
+      "zh": "波斯萨珊王朝",
+      "latin": "Sassanid Empire",
+      "line": 168
+    },
+    {
+      "zh": "霍伯",
+      "latin": "R.J.Hopper",
+      "line": 178
+    },
+    {
+      "zh": "埃立森·伯福德",
+      "latin": "Alison Burford",
+      "line": 178
+    },
+    {
+      "zh": "阿米蒂奇",
+      "latin": "W.H.G. Armytage",
+      "line": 178
+    },
+    {
+      "zh": "福布斯",
+      "latin": "R.J. Forbes",
+      "line": 178
+    },
+    {
+      "zh": "丹尼尔·黑德里克",
+      "latin": "Daniel Headrick",
+      "line": 178
+    },
+    {
+      "zh": "亨利·霍奇思",
+      "latin": "Henry Hodges",
+      "line": 178
+    },
+    {
+      "zh": "梅尔文·克兰兹伯格",
+      "latin": "Melvin Kranzberg",
+      "line": 178
+    },
+    {
+      "zh": "珀塞尔",
+      "latin": "Carroll W. Pursell Jr.",
+      "line": 178
+    },
+    {
+      "zh": "阿诺德·佩西",
+      "latin": "Arnold Pacey",
+      "line": 178
+    },
+    {
+      "zh": "安德鲁·威尔森",
+      "latin": "Andrew Wilson",
+      "line": 178
+    },
+    {
+      "zh": "亨利·桑普森",
+      "latin": "Henry Sampson",
+      "line": 178
+    }
+  ],
+  "dates": [
+    {
+      "kind": "bce",
+      "text": "公元前 900 ",
+      "line": 2
+    },
+    {
+      "kind": "bce",
+      "text": "公元前8",
+      "line": 6
+    },
+    {
+      "kind": "bce",
+      "text": "公元前6",
+      "line": 14
+    },
+    {
+      "kind": "bce",
+      "text": "公元前900年",
+      "line": 20
+    },
+    {
+      "kind": "bce",
+      "text": "公元前11",
+      "line": 20
+    },
+    {
+      "kind": "bce",
+      "text": "公元前5",
+      "line": 45
+    },
+    {
+      "kind": "bce",
+      "text": "公元前280",
+      "line": 59
+    },
+    {
+      "kind": "bce",
+      "text": "公元前220年",
+      "line": 59
+    },
+    {
+      "kind": "bce",
+      "text": "公元前285",
+      "line": 59
+    },
+    {
+      "kind": "bce",
+      "text": "公元前222年",
+      "line": 59
+    },
+    {
+      "kind": "bce",
+      "text": "公元前287",
+      "line": 59
+    },
+    {
+      "kind": "bce",
+      "text": "公元前212年",
+      "line": 59
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1000年",
+      "line": 79
+    },
+    {
+      "kind": "bce",
+      "text": "公元前400年",
+      "line": 79
+    },
+    {
+      "kind": "bce",
+      "text": "公元前100年",
+      "line": 95
+    },
+    {
+      "kind": "ce",
+      "text": "1500年",
+      "line": 101
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1",
+      "line": 103
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1",
+      "line": 103
+    },
+    {
+      "kind": "bce",
+      "text": "公元前450年",
+      "line": 156
+    },
+    {
+      "kind": "bce",
+      "text": "公元前1",
+      "line": 156
+    },
+    {
+      "kind": "ce",
+      "text": "1300年",
+      "line": 160
+    },
+    {
+      "kind": "ce",
+      "text": "1453年",
+      "line": 160
+    },
+    {
+      "kind": "bce",
+      "text": "公元前667年",
+      "line": 166
+    },
+    {
+      "kind": "ce",
+      "text": "1453年",
+      "line": 166
+    },
+    {
+      "kind": "bce",
+      "text": "公元前280",
+      "line": 170
+    },
+    {
+      "kind": "bce",
+      "text": "公元前220",
+      "line": 170
+    },
+    {
+      "kind": "ce",
+      "text": "1974年",
+      "line": 178
+    }
+  ],
+  "defects": [
+    {
+      "kind": "句末无标点",
+      "line": 1,
+      "text": "第 3 章 古典时期和早期拜占庭"
+    },
+    {
+      "kind": "字间空格",
+      "line": 1,
+      "text": "章 古"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 2,
+      "text": "(公元前 900 元元 800)"
+    },
+    {
+      "kind": "字间空格",
+      "line": 10,
+      "text": "学 习"
+    },
+    {
+      "kind": "字间空格",
+      "line": 16,
+      "text": "发 展"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 28,
+      "text": "事实上，陶艺画家不仅是一名技艺精湛的陶"
+    },
+    {
+      "kind": "字间空格",
+      "line": 41,
+      "text": "故 事"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 47,
+      "text": "家具设计师和建筑师都相当注重朴素之美，这对希腊人来说具有深远的哲学含义。他们的设"
+    },
+    {
+      "kind": "字间空格",
+      "line": 57,
+      "text": "发 现"
+    },
+    {
+      "kind": "字间空格",
+      "line": 61,
+      "text": "实 际"
+    },
+    {
+      "kind": "字间空格",
+      "line": 71,
+      "text": "碍 了"
+    },
+    {
+      "kind": "字间空格",
+      "line": 81,
+      "text": "称 的"
+    },
+    {
+      "kind": "字间空格",
+      "line": 93,
+      "text": "相 比"
+    },
+    {
+      "kind": "字间空格",
+      "line": 95,
+      "text": "类 似"
+    },
+    {
+      "kind": "字间空格",
+      "line": 101,
+      "text": "纪 下"
+    },
+    {
+      "kind": "字间空格",
+      "line": 118,
+      "text": "它 们"
+    },
+    {
+      "kind": "跨块断裂",
+      "line": 124,
+      "text": "拉丁语。除了对某些字母进行了修改，他们还将字母表中字母数量由24个缩减至23个；"
+    },
+    {
+      "kind": "字间空格",
+      "line": 156,
+      "text": "奥 地"
+    },
+    {
+      "kind": "字间空格",
+      "line": 160,
+      "text": "族 大"
+    },
+    {
+      "kind": "句末无标点",
+      "line": 166,
+      "text": "名为君士坦丁堡。它延续了千年之久，直到1453年奥斯曼土耳其对其发动进攻。在它矗"
+    },
+    {
+      "kind": "字间空格",
+      "line": 178,
+      "text": "和 罗"
+    },
+    {
+      "kind": "节序错乱",
+      "line": 174,
+      "text": "「文献综述」位于「参考文献」之后，正文段落被图注截断"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 176,
+      "text": "文献综述"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 180,
+      "text": "著作"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 246,
+      "text": "著作章节"
+    },
+    {
+      "kind": "节标题格式不一致",
+      "line": 250,
+      "text": "论文"
+    }
+  ],
+  "bibliography": [
+    {
+      "line": 184,
+      "text": "Armytage, W. H. G. A Social History of Engineering. Cambridge, MA: MIT Press, 1961."
+    },
+    {
+      "line": 190,
+      "text": "Burford, Alison. Craftsmen in Greek and Roman Society. Ithaca, NY: Cornell University Press, 1972."
+    },
+    {
+      "line": 196,
+      "text": "Forbes, R. J. Man the Maker: A History of Technology and Engineering. London and New York: Abelard–Schuman, 1958."
+    },
+    {
+      "line": 202,
+      "text": "Headrick, Daniel R. Technology: A World History. Oxford and New York: Oxford University Press, 2009."
+    },
+    {
+      "line": 208,
+      "text": "Hodges, Henry. Technology in the Ancient World. New York: Barnes & Noble, 1970."
+    },
+    {
+      "line": 214,
+      "text": "Hopper, R. J. Trade and Industry in Classical Greece. London: Thames and Hudson, 1979."
+    },
+    {
+      "line": 220,
+      "text": "Kranzberg, Melvin and Carroll W. Pursell Jr., eds. Technology and Western Civilization, Vol. 1. New York, London, Toronto: Oxford University Press, 1967."
+    },
+    {
+      "line": 226,
+      "text": "Landels, J. G. Engineering in the Ancient World. Berkeley and Los Angeles: University of California Press, 1978."
+    },
+    {
+      "line": 232,
+      "text": "Lévy, Jean-Philippe. The Economic Life of the Ancient World. Translated by John G. Biram. Chicago and London: University of Chicago Press, 1967."
+    },
+    {
+      "line": 236,
+      "text": "Mayor, A. Hyatt. Prints & People: A Social History of Printed Pictures. New York: Metropolitan Museum of Art, 1971."
+    },
+    {
+      "line": 238,
+      "text": "Pacey, Arnold. Technology in World Civilization. Cambridge, MA: MIT Press, 1990."
+    },
+    {
+      "line": 240,
+      "text": "—The Maze of Ingenuity; Ideas and Idealism in the Development of Technology, 2nd ed. Cambridge, MA, and London: MIT Press, 1992, c. 1974."
+    },
+    {
+      "line": 242,
+      "text": "Sampson, Henry. A History of Advertising from Earliest Times. London: Chatto and Windus, 1874 (reprinted by Gale Research Company, Detroit, 1974)."
+    },
+    {
+      "line": 244,
+      "text": "Stokstad, Marilyn. Art History. New York: Havelock, Christine Mitchell. “Art as Communication in Ancient Greece,” in Eric A. Havelock and Jackson P. Hershbell, eds. Communication Arts in the Ancient World. New York: Hastings House, 1978."
+    },
+    {
+      "line": 252,
+      "text": "Wilson, Andrew, “Machines, Power and the Ancient Economy,” Journal of Roman Studies 92 (2002)."
+    }
+  ]
+}

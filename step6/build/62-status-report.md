@@ -2,7 +2,7 @@
 
 派生规则见 `63-status-contract.md`。本报告只报差异，不改卡片；`--fix` 才回写 frontmatter。
 
-共 161 张卡，**0 张与本卡现值不一致**。
+共 220 张卡，**0 张与本卡现值不一致**。
 
 ## 一、逐卡比对
 
@@ -169,6 +169,65 @@
 | `erlitou-formation-chinese-civilization` | publication | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
 | `iron-in-sub-saharan-africa` | publication | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
 | `bevelled-rim-bowls` | publication | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `banausoi` | term | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `makers-of-things` | term | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `roman-legal-system` | term | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `invention-as-design` | concept | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `kylix-undated` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `amphora-undated` | work | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `kismos-undated` | work | 7 | 7 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `x-fold-chair-undated` | work | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `slip-undated` | material | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `red-figure-undated` | procedure | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `exekias` | person | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `euphronios` | person | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `amasis` | person | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `polykleitos` | person | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `spear-bearer-undated` | work | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `parthenon-undated` | work | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `philon` | person | 6 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `ctesibius` | person | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `archimedes` | person | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `hero-of-alexandria` | person | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `aeolipile-undated` | work | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `pneumatics-hero` | publication | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `mechanics-hero` | publication | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `screw-press-undated` | work | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `greek-siege-engines` | term | 5 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `greek-trireme-undated` | work | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `greek-alphabet` | term | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `uncials-undated` | work | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `roman-water-mill-undated` | work | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `adam-lucas` | person | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `crosby-garret-helmet-undated` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `roman-catapults` | term | 5 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `glassblowing-undated` | procedure | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `portland-vase-0025` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `sella-curulis-undated` | work | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `roman-shop-signs-undated` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `libelli-undated` | work | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `ordinator` | group | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `roman-square-capitals-undated` | work | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `capitalis-rustica-undated` | work | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `pompeii` | place | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `herculaneum` | place | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `vesuvius` | place | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `cumaean-alphabet` | term | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `hallstatt` | term | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `la-tene` | term | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `gundestrup-cauldron-undated` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `celts` | group | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `migration-period` | term | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `roman-iron-age` | term | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `goths` | group | 5 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `vandals-franks-huns` | group | 6 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `byzantium` | place | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `byzas` | person | 3 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `constantine` | person | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `constantinople-0330` | place | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `star-and-crescent-undated` | work | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `mechanike-syntaxis` | publication | 4 | 4 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `automatic-wine-dispenser-undated` | work | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
 
 ## 三、逐条陈述的账
 
@@ -2810,6 +2869,917 @@
 **缺必填字段**：必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表
 
 **未录入的条件字段**（本章无此项，不计缺口）：`edition`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `banausoi` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | banausoi | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `term_zh` | 手工匠人 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `definition` | 所有设计或制造物品的群体，包括建筑师、雕刻家、工程师、陶艺画家、修鞋匠 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `scope_note` | 青铜器铸造者与石雕艺术家同编织、制陶的匠人之间并无区别 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 与脑力劳动相对：希腊人因匠人从事体力而非脑力工作而不重视他们 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `boundary_note` | 本卡是社会身份名，不是具体职业名单；各职业不另以本卡代替 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`term_zh`、`definition`、`scope_note`、`distinctions`、`boundary_note`
+
+**缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `makers-of-things` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | makers of things | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `term_zh` | 器物制造者 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `definition` | 身处手艺人阶层中的各种行业手艺人共享的社会身份 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 与苏美尔或埃及文化中的手艺人角色不同：希腊的匠人作为一个统一阶层获得身份认同 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 大多数工匠是奴隶或被解放的奴隶，手艺从长辈或主人处习得 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`term_zh`、`definition`、`distinctions`、`historical_context`
+
+**缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `roman-legal-system` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 罗马法律体系 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `definition` | 为帝国国内经济活动提供统一且清晰框架的法律体系 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 给予个体商贩合理自由，严格保护契约与财产，并可裁决纠纷 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `significance` | 是市场经济发展的主要组成部分；促进遥远生产中心之间的贸易交换 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `boundary_note` | 本卡是法律体系，不是贸易活动本身；来源另说罗马人不重视贸易的社交价值 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`definition`、`function_use`、`significance`、`boundary_note`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `invention-as-design` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 发明 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `definition` | 设计新事物而非改进现有事物的独特思想活动 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `scope_note` | 在希腊成为自发性活动，但未得到广泛实践；罗马人把工程设计视为发明的一种形式 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `examples` | 罗马的道路、桥梁、沟渠及下水道系统 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 来源明确区分「设计新事物」与「改进现有事物」 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`definition`、`scope_note`、`examples`、`distinctions`
+
+**缺必填字段**：必填字段 `concept_original` 未出现在知识主体表；必填字段 `concept_zh` 未出现在知识主体表；必填字段 `proposition` 未出现在知识主体表；必填字段 `constituent_terms` 未出现在知识主体表；必填字段 `context` 未出现在知识主体表；必填字段 `period` 未出现在知识主体表；必填字段 `evolution` 未出现在知识主体表；必填字段 `impact` 未出现在知识主体表；必填字段 `critiques` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+### `kylix-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | kylix | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 颈短面宽的水杯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `medium_material` | 赤陶 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `date` | 约公元前540年（图3.01） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `scene_of` | 杯面显示马厩场景，内有四匹马及两名骑手 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 作者为画家阿玛西斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`medium_material`、`date`、`scene_of`、`text_author_of`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `amphora-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 双耳瓶 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 带有凸起把手的大体量圆形贮存容器 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 贮存 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`object_type`、`function_use`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `kismos-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | kismos | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 轻便座椅，与女性相关 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `purpose` | 居家舒适和美观，并非仪式所需 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `format_structure` | 从弧形椅背到曲形椅腿，所有部分比例精巧 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `development_period` | 希腊早期大量实验，直到公元前5世纪才规格统一 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `visualized_in` | 赫格索石碑上的浮雕，约公元前420年（图3.02） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 不同于埃及与希腊的仪式用椅：本椅为居家舒适而作 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`purpose`、`format_structure`、`development_period`、`visualized_in`、`distinctions`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `x-fold-chair-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | X型折叠椅 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `format_structure` | X型折叠，造型简单 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 与埃及早期椅子有相似之处，造型与克里斯莫斯椅一样简单 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 轻便设计可能与奴隶在主人外出时携带有关，以便随处歇坐 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`format_structure`、`distinctions`、`function_use`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `slip-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 化妆土 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `material_name_zh` | 泥土和水的混合物 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `technique` | 烧制前图案几乎看不清，烧制后才出现所需颜色 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`material_name_zh`、`technique`
+
+**缺必填字段**：必填字段 `material_name_original` 未出现在知识主体表；必填字段 `composition` 未出现在知识主体表；必填字段 `properties` 未出现在知识主体表；必填字段 `development_period` 未出现在知识主体表；必填字段 `applications` 未出现在知识主体表；必填字段 `constraints` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`supply_economics`、`environmental_note`
+
+### `red-figure-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 红绘法 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `technique` | 早期在红色陶器上绘制黑色图形，之后变成在黑色陶器上绘制红色图形 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 描绘希腊神话场景与日常生活图像 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `usage_history` | 随着公众文化修养提高，神话故事逐渐减少，希腊晚期完全消失 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`technique`、`function_use`、`usage_history`
+
+**缺必填字段**：必填字段 `action_name` 未出现在知识主体表；必填字段 `purpose` 未出现在知识主体表；必填字段 `inputs` 未出现在知识主体表；必填字段 `tools_equipment` 未出现在知识主体表；必填字段 `process_steps` 未出现在知识主体表；必填字段 `operating_mechanism` 未出现在知识主体表；必填字段 `outputs` 未出现在知识主体表；必填字段 `constraints` 未出现在知识主体表；必填字段 `historical_context` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`quality_criteria`、`roles`、`period_developed`
+
+### `exekias` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 埃克塞基亚斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 既是陶艺家也是画家 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `significance` | 作为「有时同一个人」的例证 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`significance`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `euphronios` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 欧弗洛尼奥斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 只是画家 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 与埃克塞基亚斯不同：后者既是陶艺家也是画家 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`distinctions`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `amasis` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 阿玛西斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 画家 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `associated_work` | 约公元前540年的雅典赤陶基里克斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`associated_work`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `polykleitos` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 波留克列特斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 雕塑家 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `associated_work` | 执矛人（Spear Bearer），比例匀称 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `located_at` | 奥林匹亚 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`associated_work`、`located_at`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `spear-bearer-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 执矛人 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `format_structure` | 比例匀称 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 雕像 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `significance` | 希腊人创造美好艺术的例证 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`format_structure`、`object_type`、`significance`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `parthenon-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | Parthenon | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 建筑物 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `design_analysis` | 结构元素间的平衡美同样体现在帕特农神庙的设计上 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`design_analysis`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `philon` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 菲隆 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 发明家、机械装置理论家 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `active_period` | 约公元前280—公元前220年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 《力学纲要》（Mechanike Syntaxis） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 《气体力学》（Pneumatics） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `major_contributions` | 力学原理用于港口、大炮、堡垒与机械玩具；水磨、弩上链条装置、自动盥洗盆 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`active_period`、`text_author_of`、`major_contributions`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `ctesibius` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 特西比乌斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 理论型发明家 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `active_period` | 公元前285—公元前222年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `major_contributions` | 第一本压缩空气论著、第一台气泵 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`active_period`、`major_contributions`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `archimedes` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 阿基米德 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 数学家、机械原理发现者 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `active_period` | 公元前287—公元前212年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `major_contributions` | 杠杆秤、滑轮组、蜗杆模型 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`active_period`、`major_contributions`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `hero-of-alexandria` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 希罗 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 理论家及多产的实验者 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `active_period` | 约10—70年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 《气体力学》《折光仪》《弹弩》《力学》 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `major_contributions` | 螺旋压榨机、风轮、汽转球 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`active_period`、`text_author_of`、`major_contributions`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `aeolipile-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | aeolipile | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 带底部热源的蓄水池和两喷嘴旋转球 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `operating_mechanism` | 热水顺管道流入球体，蒸汽从喷嘴喷出，产生助推力使球体滚动 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 许多学者认为是早期蒸汽机；图3.03 标为1世纪 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `alias` | 希罗引擎 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`operating_mechanism`、`historical_context`、`alias`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `pneumatics-hero` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `title_original` | Pneumatics | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 希罗 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `scope_note` | 与《折光仪》《弹弩》《力学》同列为希罗的论著 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `disambiguation_note` | 拜占庭段把《气体力学》系于菲隆名下，本卡按希罗段建卡，归属待核 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`title_original`、`text_author_of`、`scope_note`、`disambiguation_note`
+
+**缺必填字段**：必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `publication_year` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表；必填字段 `bibliographic_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `mechanics-hero` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `title_original` | Mechanics | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 希罗 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `contents` | 螺旋压榨机从橄榄中压榨橄榄油、从葡萄中萃取红酒 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`title_original`、`text_author_of`、`contents`
+
+**缺必填字段**：必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `publication_year` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表；必填字段 `bibliographic_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `screw-press-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 螺旋压榨机 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `operating_mechanism` | 螺旋压榨 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 压榨橄榄油、萃取红酒 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `source_of` | 希罗《力学》 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`operating_mechanism`、`function_use`、`source_of`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `greek-siege-engines` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 攻城机器 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 投石器：显著提高弓的投掷能力 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 龟盾攻城车：以轮子驱动攻击要塞城墙，组装木板成一定角度类似房顶 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 攻城槌：绳索悬挂在木框上的大型木桩，源自古代中东亚述人 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `usage_history` | 后来被罗马人采用并加以改进 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`includes_unit`、`usage_history`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `greek-trireme-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | trireme | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 桨手驱动的战船 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `derived_from` | 大量借鉴腓尼基人和埃及人的早期设计 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 希腊生活与海息息相关，船舶建造技术达到较高水平 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`derived_from`、`historical_context`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `greek-alphabet` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 希腊字母 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `derived_from` | 约公元前1000年采用腓尼基字母 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `characteristics` | 把一些腓尼基语辅音变成元音 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `development_period` | 约公元前400年编制字母表，成为全希腊通用标准 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 支撑以高水平哲学论述为特点的希腊文化 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`derived_from`、`characteristics`、`development_period`、`function_use`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `uncials-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | uncials | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `format_structure` | 圆形文字 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `development_period` | 公元2世纪 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `medium_material` | 莎草纸手稿；亦见于木板、蜡板或泥板 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 记录希腊思想的一种主要方式 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`format_structure`、`development_period`、`medium_material`、`function_use`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `roman-water-mill-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 直轮水磨 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `operating_mechanism` | 水力驱动 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `development_period` | 2世纪前半叶开始被广泛应用 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `applications` | 锯木厂、切割大理石及锻造厂制铁 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `source_of` | 亚当·卢卡斯的论述 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`operating_mechanism`、`development_period`、`applications`、`source_of`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `adam-lucas` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 亚当·卢卡斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 学者（来源引用其论述） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `major_contributions` | 罗马水力利用与直轮水磨的年代判断 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`occupation`、`major_contributions`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `crosby-garret-helmet-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | Crosby Garret Helmet | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 青铜阅兵头盔 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `date` | 1世纪或2世纪 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `format_structure` | 带自然主义特色面具，面甲形似年轻男性面庞 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `symbolism` | 头盔类似弗里吉亚帽，象征从专制中获得自由 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `production_context` | 罗马金工及铁匠的军工生产任务 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`date`、`format_structure`、`symbolism`、`production_context`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`collection_current`、`image_assets`
+
+### `roman-catapults` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 弹射器 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 床弩炮（ballista）：射击远程目标的投射工具 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 轻弩炮（carroballista）：由马车驱动的可移动火炮，与弩炮联合使用 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 蝎式弩（scorpio）：小型类似弹弓的武器，可单人操作 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 攻城机械设备结构复杂，可视为人力驱动的武器装备 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`includes_unit`、`historical_context`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `glassblowing-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 玻璃吹制 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `technique` | 融化后的玻璃由内而外吹胀成型 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `development_period` | 公元前1世纪 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `outputs` | 容器或其他物品；有时置于模具中塑成特殊形状 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `significance` | 使罗马手工艺改革中玻璃制品再次兴起 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`technique`、`development_period`、`outputs`、`significance`
+
+**缺必填字段**：必填字段 `action_name` 未出现在知识主体表；必填字段 `purpose` 未出现在知识主体表；必填字段 `inputs` 未出现在知识主体表；必填字段 `tools_equipment` 未出现在知识主体表；必填字段 `process_steps` 未出现在知识主体表；必填字段 `operating_mechanism` 未出现在知识主体表；必填字段 `constraints` 未出现在知识主体表；必填字段 `historical_context` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`quality_criteria`、`roles`、`period_developed`
+
+### `portland-vase-0025` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | Portland Vase | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `date` | 5—25年（图3.05 图注） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `medium_material` | 紫罗兰玻璃，外层覆盖坚硬白色玻璃 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `technique` | 玻璃切削，将表层制成浮雕图形 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `visual_features` | 雕刻一名身体略微倾斜的女性与侧面的几名裸体男性 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 画面带神话色彩但人物不具特定性，不像希腊陶器表现具体神话故事 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`date`、`medium_material`、`technique`、`visual_features`、`distinctions`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `sella-curulis-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | sella curulis | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | X型折叠椅 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 地方法官使用的公务家具 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `derived_from` | 类似埃及人和希腊人此前的设计 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`function_use`、`derived_from`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `roman-shop-signs-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 商铺标识 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `visual_features` | 由特定图形组成，商人把它们当作象征性标志 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `examples` | 灌木＝酒馆；山羊＝奶制品；拉磨的骡子＝面包师 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `medium_material` | 彩色、石头或赤陶浮雕；也有手绘 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `located_at` | 赫库兰尼姆与庞贝废墟中发现的实例 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `significance` | 叙事性策略把产品嵌入故事或情景，如巴克斯踩葡萄与酒馆关联 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`visual_features`、`examples`、`medium_material`、`located_at`、`significance`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `libelli-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | libelli | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 早期海报 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 公示信息及宣传贩售商品：地产、潜逃债务人、招领失物 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `production_context` | 由专业文字书写员书写在某种材料的便笺上，张贴于柱子 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `limitations` | 书写在便笺上，传播效果受到限制 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`function_use`、`production_context`、`limitations`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`collection_current`、`image_assets`
+
+### `ordinator` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | ordinator | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `occupation` | 负责文字排布 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `process_steps` | 先用画笔把字母形状画在石头上，石匠随后雕刻成型 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 公共纪念碑上的皇家碑文用于记录庆祝军事胜利 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`occupation`、`process_steps`、`historical_context`
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `membership_rule` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`composition_scale`、`period_active`、`region`、`livelihood`、`internal_organization`、`representation`
+
+### `roman-square-capitals-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 罗马方块大写字母 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `format_structure` | 方形大写字母 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `medium_material` | 石头雕刻 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 公共纪念碑上的皇家碑文，记录庆祝军事胜利 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 公元1世纪到公元3世纪王室碑文在整个罗马帝国兴起 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`format_structure`、`medium_material`、`function_use`、`historical_context`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `capitalis-rustica-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | capitalis rustica | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 简略字体 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 非正式交流，见于庞贝和赫库兰尼姆古城墙壁上的告示 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `exemplified_by` | 维吉尔梵蒂冈抄本，约400年（图3.07） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`object_type`、`function_use`、`exemplified_by`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `pompeii` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 庞贝 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 公元79年维苏威火山爆发，庞贝一片狼藉 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `archaeological_findings` | 废墟中的标识、房屋和商店墙壁上的公告 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`historical_context`、`archaeological_findings`
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `spatial_scope` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `period_role` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `herculaneum` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 赫库兰尼姆 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `archaeological_findings` | 标识、手绘鞋匠标志 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 墙面告示可见简写大写字体 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`archaeological_findings`、`historical_context`
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `spatial_scope` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `period_role` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `vesuvius` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 维苏威火山 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `event` | 公元79年爆发 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 爆发使庞贝一片狼藉，房屋和商店墙壁上的公告得以留存 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`event`、`historical_context`
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `spatial_scope` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `period_role` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `cumaean-alphabet` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | Cumaean | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `derived_from` | 西方样式的希腊文字系统 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 早期罗马统治者伊楚利亚人采用并发展这一文字系统 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `development_period` | 古罗马人把字母数量由24个缩减至23个；中世纪又添加三个成为26个 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`derived_from`、`historical_context`、`development_period`
+
+**缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `hallstatt` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | Hallstatt | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 前罗马时期欧洲铁器时代 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `location` | 奥地利上奥地利州哈尔斯塔特遗址 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `characteristics` | 青铜容器、头盔、盾牌及马饰；内部刻复杂曲线图案，部分为动物或植物形象 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `archaeological_findings` | 铁剑与匕首是死者陪葬品 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`time_range`、`location`、`characteristics`、`archaeological_findings`
+
+**缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `la-tene` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | La Tène | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前450年到公元1世纪 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `geographic_range` | 爱尔兰部分地区、英国、法国、西班牙和奥地利部分地区 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `membership_rule` | 凯尔特人与高卢人均属已知拉坦诺文化族群 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `successor` | 之后被罗马帝国征服 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `exports` | 手工艺品出口至地中海区域 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`time_range`、`geographic_range`、`membership_rule`、`successor`、`exports`
+
+**缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `gundestrup-cauldron-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_original` | Gundestrip Cauldron | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `medium_material` | 银 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `date` | 公元前1世纪 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `excavated_at` | 丹麦希默兰半岛 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `visual_features` | 带浮雕图形的面板，每张面板有希腊神灵头像及野猪、狗、飞马等动物 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `taxonomic_debate` | 发源地仍极具争议 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_original`、`medium_material`、`date`、`excavated_at`、`visual_features`、`taxonomic_debate`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `celts` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 凯尔特人 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `member_of` | 拉坦诺文化族群 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 民族大迁徙时期来自东部的游牧民族之一 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `activity` | 大部分精力用于战争 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`member_of`、`historical_context`、`activity`
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `membership_rule` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`composition_scale`、`period_active`、`region`、`livelihood`、`internal_organization`、`representation`
+
+### `migration-period` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 欧洲民族大迁徙时期 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 从罗马衰落至约公元800年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `alias` | 日耳曼铁器时代 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 部分族群定居并形成基本政治体系，引领欧洲中世纪到来 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `distinctions` | 与中世纪早期的划分有所重合；中世纪按来源分期为早期至1000年、中期1000—1300年… | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`time_range`、`alias`、`historical_context`、`distinctions`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `roman-iron-age` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 罗马铁器时代 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `geographic_range` | 斯堪的纳维亚半岛、德国北部及荷兰 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 反映罗马帝国对日耳曼部族的影响 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `characteristics` | 斯堪的纳维亚人制造铁制工具也制造铜制品，形成动物四肢缠绕的装饰风格 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`geographic_range`、`historical_context`、`characteristics`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `goths` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 哥特人 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 西哥特人（Visigoths） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 东哥特人（Ostrogoths） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 民族大迁徙时期来自东部的游牧民族 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `activity` | 大部分精力用于战争 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`includes_unit`、`historical_context`、`activity`
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `membership_rule` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`composition_scale`、`period_active`、`region`、`livelihood`、`internal_organization`、`representation`
+
+### `vandals-franks-huns` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `includes_unit` | 汪达尔人（Vandals） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 法兰克人（Franks） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `includes_unit` | 匈奴人（Huns） | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 民族大迁徙时期来自东部的游牧民族 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `activity` | 大部分精力用于战争 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `technological_context` | 打磨铁制器物，尤其是宝剑、匕首、头盔及盾牌 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`includes_unit`、`historical_context`、`activity`、`technological_context`
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `membership_rule` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`composition_scale`、`period_active`、`region`、`livelihood`、`internal_organization`、`representation`
+
+### `byzantium` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 拜占庭 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `date` | 公元前667年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `etymology` | 以希腊国王拜占斯之名命名 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `function_use` | 起初是贸易城市 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 330年康斯坦丁在此重建皇宫，337年他去世后城市更名君士坦丁堡 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`date`、`etymology`、`function_use`、`historical_context`
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `spatial_scope` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `period_role` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `byzas` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 拜占斯 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `role_description` | 希腊国王 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `name_authority_for` | 拜占庭城名 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`role_description`、`name_authority_for`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `occupation` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `constantine` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 康斯坦丁大帝 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `role_description` | 皇帝 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `activity` | 330年在拜占庭重建皇宫 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 337年去世后城市更名君士坦丁堡 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`role_description`、`activity`、`historical_context`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `occupation` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `constantinople-0330` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `name_zh` | 君士坦丁堡 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `renamed_from` | 拜占庭 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `date` | 337年更名 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 延续千年，至1453年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 1453年奥斯曼土耳其对其发动进攻 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`name_zh`、`renamed_from`、`date`、`time_range`、`historical_context`
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `spatial_scope` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `period_role` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `star-and-crescent-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 星月市徽 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `visual_features` | 星星和新月 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `historical_context` | 历史可追溯至苏美尔时期 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `precedent` | 波斯萨珊王朝已将它做在硬币上 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`visual_features`、`historical_context`、`precedent`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `mechanike-syntaxis` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `title_original` | Mechanike Syntaxis | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 菲隆 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `core_arguments` | 把力学的一般原理用于特定工程 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `applications` | 修建港口、制造大炮、建造堡垒、制作机械玩具 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`title_original`、`text_author_of`、`core_arguments`、`applications`
+
+**缺必填字段**：必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `publication_year` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表；必填字段 `bibliographic_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `automatic-wine-dispenser-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `term_zh` | 自动酒壶装置 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `object_type` | 类似人类的自动装置 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `operating_mechanism` | 右手持酒壶，左手放杯激发倾倒，之后按预期混合水与酒 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `text_author_of` | 菲隆的设想 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `significance` | 依据基础机械原理设想多种应用，是早期综合思考手工艺品的案例 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+
+**未闭合字段**：`term_zh`、`object_type`、`operating_mechanism`、`text_author_of`、`significance`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
 
 ## 四、口径说明
 

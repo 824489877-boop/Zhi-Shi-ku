@@ -8,13 +8,13 @@
 
 | 层 | 单位 | 数 | 说明 |
 |---|---|---|---|
-| L1 KU | 卡片 | 161 | 知识元，事实层 |
-| L2 Topic | 同质对象簇 | 12 | 按对象类型与子类归位，每卡恰好一簇 |
-| L3 Theme | 研究面向 | 4 | 若干 Topic 的上位并合 |
+| L1 KU | 卡片 | 220 | 知识元，事实层 |
+| L2 Topic | 同质对象簇 | 20 | 按对象类型与子类归位，每卡恰好一簇 |
+| L3 Theme | 研究面向 | 5 | 若干 Topic 的上位并合 |
 | L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
-| L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明 |
+| L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明、第3章 古典时期和早期拜占庭 |
 
-归位率 127/161：**34 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+归位率 186/220：**34 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
 
 ## 域
 
@@ -28,12 +28,13 @@
 |---|---|---|
 | 第1章 史前时代 | `ch01` | 45 |
 | 第2章 早期文明 | `ch02` | 116 |
-| **合计** | | 161 |
+| 第3章 古典时期和早期拜占庭 | `ch03` | 59 |
+| **合计** | | 220 |
 
 ## 树
 
 ```
-设计史 · 第1章 史前时代、第2章 早期文明（161 KU，其中 34 未挂载）
+设计史 · 第1章 史前时代、第2章 早期文明、第3章 古典时期和早期拜占庭（220 KU，其中 34 未挂载）
 ├─ making 造物与技术（66）
 │  ├─ lithic-industry 石器工业（序列与工序）（27）：acheulean、aegean-civilization、aurignacian、cishan-culture、cycladic、dawenkou-culture、erligang-culture、erlitou-culture、glass-blowing、harappan-culture、indus-valley-civilization、jomon、levallois、longshan-culture、minoan-civilization、mode-1-to-mode-5、mousterian、mycenaean、oldowan、olmec、peiligang-culture、piece-mold-casting、sumer、ubaid、urnfield-culture、uruk、yangshao-culture
 │  ├─ lithic-objects 石器器物（12）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、ch02-fig08-bce2500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
@@ -47,9 +48,18 @@
 │  └─ hominin 人科演化（3）：homo-habilis、homo-neanderthalensis、homo-sapiens
 ├─ space 空间与地点（21）
 │  └─ places 遗址与地点（21）：arnhem-land、banpo、byblos、cambridgeshire、carthage、cornwall、egypt、english-lake-district、fertile-crescent、harappa、isleham、knossos、langdale-pike-axe-factory、lascaux、lydia、mesopotamia、mohenjo-daro、northern-wales、olduvai-gorge、phoenicia、scandinavia
-└─ knowledge 知识生产（25）
-   ├─ scholarship 学者与学科（12）：ahiram、cheops、croesus、cyrus-the-great、daniel-wilson、hetepheres、leakey、mumford、national-museum-of-denmark、sarah-allan、thomsen、tutankhamen
-   └─ publications 文献（13）：a-short-history-of-africa、art-history、bevelled-rim-bowls、chinese-arts-and-crafts、erlitou-formation-chinese-civilization、furniture-a-concise-history、iron-in-sub-saharan-africa、kaogongji、technology-in-the-ancient-world、the-visual-arts-a-history、transformations-of-man、world-history-a-new-perspective、world-history-roberts
+├─ knowledge 知识生产（25）
+│  ├─ scholarship 学者与学科（12）：ahiram、cheops、croesus、cyrus-the-great、daniel-wilson、hetepheres、leakey、mumford、national-museum-of-denmark、sarah-allan、thomsen、tutankhamen
+│  └─ publications 文献（13）：a-short-history-of-africa、art-history、bevelled-rim-bowls、chinese-arts-and-crafts、erlitou-formation-chinese-civilization、furniture-a-concise-history、iron-in-sub-saharan-africa、kaogongji、technology-in-the-ancient-world、the-visual-arts-a-history、transformations-of-man、world-history-a-new-perspective、world-history-roberts
+└─ classical 古典与拜占庭（59）
+   ├─ ch03-crafts 第三章·器物与工程（15）：aeolipile-undated、amphora-undated、automatic-wine-dispenser-undated、crosby-garret-helmet-undated、greek-trireme-undated、gundestrup-cauldron-undated、kismos-undated、kylix-undated、parthenon-undated、portland-vase-0025、roman-water-mill-undated、screw-press-undated、sella-curulis-undated、spear-bearer-undated、x-fold-chair-undated
+   ├─ ch03-techniques 第三章·材料与工序（7）：cumaean-alphabet、glassblowing-undated、greek-alphabet、greek-siege-engines、red-figure-undated、roman-catapults、slip-undated
+   ├─ ch03-writing 第三章·文字与视觉传播（6）：capitalis-rustica-undated、libelli-undated、roman-shop-signs-undated、roman-square-capitals-undated、star-and-crescent-undated、uncials-undated
+   ├─ ch03-publications 第三章·论著（3）：mechanics-hero、mechanike-syntaxis、pneumatics-hero
+   ├─ ch03-agents 第三章·人物与行会（15）：adam-lucas、amasis、archimedes、byzas、celts、constantine、ctesibius、euphronios、exekias、goths、hero-of-alexandria、ordinator、philon、polykleitos、vandals-franks-huns
+   ├─ ch03-places 第三章·地点（5）：byzantium、constantinople-0330、herculaneum、pompeii、vesuvius
+   ├─ ch03-periods 第三章·分期与文化（4）：hallstatt、la-tene、migration-period、roman-iron-age
+   └─ ch03-ideas 第三章·观念与制度（4）：banausoi、invention-as-design、makers-of-things、roman-legal-system
 ```
 
 ## 维度覆盖（Theme × Dimension）
@@ -62,19 +72,20 @@
 | 时间与主体（15） | 10/15 | — | 4/15 | — | 13/15 | 4/15 | 9/15 |
 | 空间与地点（21） | — | — | — | — | 20/21 | 21/21 | 7/21 |
 | 知识生产（25） | — | — | — | — | 6/25 | — | 13/25 |
-| **全库** | 89/161 | 36/161 | 21/161 | 47/161 | 103/161 | 53/161 | 86/161 |
+| 古典与拜占庭（59） | 19/59 | 7/59 | 13/59 | 16/59 | 29/59 | 4/59 | 19/59 |
+| **全库** | 108/220 | 43/220 | 34/220 | 63/220 | 132/220 | 57/220 | 105/220 |
 
 ## 空在哪
 
-- **形态与结构**（全库 89/161，够）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **材料**（全库 36/161，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **技术与工序**（全库 21/161，薄）：2/4 个主题完全没有——缺 空间与地点、知识生产
-- **功能与用途**（全库 47/161，薄）：3/4 个主题完全没有——缺 时间与主体、空间与地点、知识生产
-- **时间**（全库 103/161，够）：四个主题都有材料
-- **语境与归属**（全库 53/161，薄）：1/4 个主题完全没有——缺 知识生产
-- **意义与解释**（全库 86/161，够）：四个主题都有材料
+- **形态与结构**（全库 108/220，薄）：2/5 个主题完全没有——缺 空间与地点、知识生产
+- **材料**（全库 43/220，薄）：3/5 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **技术与工序**（全库 34/220，薄）：2/5 个主题完全没有——缺 空间与地点、知识生产
+- **功能与用途**（全库 63/220，薄）：3/5 个主题完全没有——缺 时间与主体、空间与地点、知识生产
+- **时间**（全库 132/220，够）：四个主题都有材料
+- **语境与归属**（全库 57/220，薄）：1/5 个主题完全没有——缺 知识生产
+- **意义与解释**（全库 105/220，薄）：四个主题都有材料
 
-零覆盖组合共 11 个（共 28 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
+零覆盖组合共 11 个（共 35 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
 
 ## 单卡成簇
 
@@ -124,11 +135,11 @@
 最常见的成因是「新章节带来了新的子类」——第一章全是石器与陶器，第二章一讲建筑与平面，`work/building`、`work/poster` 就没有归处。此时该动的是规则，不是内容。
 
 
-## 没进维度的字段（36 个）
+## 没进维度的字段（65 个）
 
 以下是名称、身份、边界说明一类，不承担分析维度的角色：
 
-`action_name`、`bibliographic_boundary`、`birth_death`、`boundary_note`、`composition`、`concept_zh`、`constituent_terms`、`contents`、`edition`、`etymology`、`event_zh`、`expertise`、`group_name_zh`、`image_assets`、`instance_boundary`、`key_dates`、`material_name_original`、`name_original`、`nationality`、`occupation`、`official_name`、`period_active`、`period_developed`、`process`、`publication_place`、`publication_year`、`publisher`、`taxon_name_original`、`taxon_name_zh`、`term_original`、`term_original_language`、`term_zh`、`title_original`、`translation_note`、`translation_status`、`volume_issue`
+`action_name`、`activity`、`alias`、`archaeological_findings`、`associated_work`、`bibliographic_boundary`、`birth_death`、`boundary_note`、`composition`、`concept_zh`、`constituent_terms`、`contents`、`derived_from`、`disambiguation_note`、`edition`、`etymology`、`event`、`event_zh`、`examples`、`excavated_at`、`exemplified_by`、`expertise`、`exports`、`group_name_zh`、`image_assets`、`includes_unit`、`instance_boundary`、`key_dates`、`limitations`、`located_at`、`location`、`material_name_original`、`member_of`、`name_authority_for`、`name_original`、`name_zh`、`nationality`、`object_type`、`occupation`、`official_name`、`period_active`、`period_developed`、`precedent`、`process`、`publication_place`、`publication_year`、`publisher`、`renamed_from`、`role_description`、`scene_of`、`source_of`、`successor`、`symbolism`、`taxon_name_original`、`taxon_name_zh`、`technological_context`、`term_original`、`term_original_language`、`term_zh`、`text_author_of`、`title_original`、`translation_note`、`translation_status`、`visualized_in`、`volume_issue`
 
 ## 口径
 

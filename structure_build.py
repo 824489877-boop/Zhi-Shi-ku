@@ -58,6 +58,9 @@ def match(rule: dict, card: dict) -> bool:
         return False
     if rule.get("tags_any") and not (set(rule["tags_any"]) & set(card["tags"])):
         return False
+    # 旧章规则不该抢新章的卡：ch03 卡带 ch03 标签，用 tags_none 显式让开。
+    if rule.get("tags_none") and (set(rule["tags_none"]) & set(card["tags"])):
+        return False
     if rule.get("slugs") and card["slug"] not in rule["slugs"]:
         return False
     return True

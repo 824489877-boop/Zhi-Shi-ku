@@ -1,16 +1,16 @@
 {
  "note": "生成物：改卡片后重跑 `python graph.py`；空白节点是标了「待建」的端点，不是卡。",
  "stats": {
-  "nodes": 174,
-  "built": 161,
+  "nodes": 233,
+  "built": 220,
   "blank": 13,
-  "edges": 116,
-  "components": 122,
-  "bridges": 3,
+  "edges": 140,
+  "components": 164,
+  "bridges": 14,
   "pairing": {
-   "missing": 15,
-   "no_inverse": 17,
-   "paired": 48,
+   "missing": 28,
+   "no_inverse": 19,
+   "paired": 57,
    "paired_synonym": 16,
    "target_unbuilt": 20
   }
@@ -25,7 +25,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C8"
+   "component": "C16"
   },
   {
    "ku": "units/terms/acheulean",
@@ -37,6 +37,17 @@
    "in": 5,
    "out": 4,
    "component": "C2"
+  },
+  {
+   "ku": "units/persons/adam-lucas",
+   "slug": "adam-lucas",
+   "built": true,
+   "title": "亚当·卢卡斯（Adam Lucas）（Adam Lucas）",
+   "type": "person",
+   "sub_type": "scholar",
+   "in": 1,
+   "out": 0,
+   "component": "C9"
   },
   {
    "ku": "units/works/adze-bce7000",
@@ -58,7 +69,18 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C9"
+   "component": "C17"
+  },
+  {
+   "ku": "units/works/aeolipile-undated",
+   "slug": "aeolipile-undated",
+   "built": true,
+   "title": "汽转球（Aeolipile）（Aeolipile）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 1,
+   "out": 1,
+   "component": "C3"
   },
   {
    "ku": "units/persons/ahiram",
@@ -69,7 +91,40 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
+   "component": "C18"
+  },
+  {
+   "ku": "units/persons/amasis",
+   "slug": "amasis",
+   "built": true,
+   "title": "阿玛西斯（Amasis）（Amasis）",
+   "type": "person",
+   "sub_type": "artist",
+   "in": 2,
+   "out": 1,
    "component": "C10"
+  },
+  {
+   "ku": "units/works/amphora-undated",
+   "slug": "amphora-undated",
+   "built": true,
+   "title": "双耳瓶（Amphora）（Amphora）",
+   "type": "work",
+   "sub_type": "ceramics",
+   "in": 0,
+   "out": 0,
+   "component": "C19"
+  },
+  {
+   "ku": "units/persons/archimedes",
+   "slug": "archimedes",
+   "built": true,
+   "title": "阿基米德（Archimedes）（Archimedes）",
+   "type": "person",
+   "sub_type": "theorist",
+   "in": 0,
+   "out": 0,
+   "component": "C20"
   },
   {
    "ku": "units/places/arnhem-land",
@@ -80,7 +135,7 @@
    "sub_type": "region",
    "in": 1,
    "out": 1,
-   "component": "C6"
+   "component": "C11"
   },
   {
    "ku": "units/groups/arnhem-land-aboriginal-artists",
@@ -91,7 +146,7 @@
    "sub_type": "people",
    "in": 1,
    "out": 1,
-   "component": "C6"
+   "component": "C11"
   },
   {
    "ku": "units/publications/art-history",
@@ -102,7 +157,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C11"
+   "component": "C21"
   },
   {
    "ku": "units/groups/assyrians",
@@ -113,7 +168,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C12"
+   "component": "C22"
   },
   {
    "ku": "units/terms/aurignacian",
@@ -127,6 +182,28 @@
    "component": "C2"
   },
   {
+   "ku": "units/works/automatic-wine-dispenser-undated",
+   "slug": "automatic-wine-dispenser-undated",
+   "built": true,
+   "title": "自动酒壶装置（Automatic wine dispenser）（Automatic wine dispenser）",
+   "type": "work",
+   "sub_type": "system",
+   "in": 0,
+   "out": 1,
+   "component": "C3"
+  },
+  {
+   "ku": "units/terms/banausoi",
+   "slug": "banausoi",
+   "built": true,
+   "title": "手工匠人（Banausoi）（Banausoi）",
+   "type": "term",
+   "sub_type": "social_form_name",
+   "in": 1,
+   "out": 1,
+   "component": "C12"
+  },
+  {
    "ku": "units/places/banpo",
    "slug": "banpo",
    "built": true,
@@ -135,7 +212,7 @@
    "sub_type": "site",
    "in": 0,
    "out": 0,
-   "component": "C13"
+   "component": "C23"
   },
   {
    "ku": "units/events/battle-of-kadesh-bce1274",
@@ -146,7 +223,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C14"
+   "component": "C24"
   },
   {
    "ku": "units/publications/bevelled-rim-bowls",
@@ -157,7 +234,7 @@
    "sub_type": "journal_article",
    "in": 0,
    "out": 0,
-   "component": "C15"
+   "component": "C25"
   },
   {
    "ku": "units/works/bireme-undated",
@@ -168,7 +245,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C16"
+   "component": "C26"
   },
   {
    "ku": "units/works/book-of-the-dead-undated",
@@ -179,7 +256,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C17"
+   "component": "C27"
   },
   {
    "ku": "units/works/book-undated",
@@ -190,7 +267,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C18"
+   "component": "C28"
   },
   {
    "ku": "units/materials/bronze",
@@ -201,7 +278,7 @@
    "sub_type": "metal",
    "in": 0,
    "out": 0,
-   "component": "C19"
+   "component": "C29"
   },
   {
    "ku": "units/terms/bronze-script",
@@ -212,7 +289,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C20"
+   "component": "C30"
   },
   {
    "ku": "units/places/byblos",
@@ -223,7 +300,29 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C21"
+   "component": "C31"
+  },
+  {
+   "ku": "units/places/byzantium",
+   "slug": "byzantium",
+   "built": true,
+   "title": "拜占庭（Byzantium）（Byzantium）",
+   "type": "place",
+   "sub_type": "city",
+   "in": 1,
+   "out": 2,
+   "component": "C6"
+  },
+  {
+   "ku": "units/persons/byzas",
+   "slug": "byzas",
+   "built": true,
+   "title": "拜占斯（Byzas）（Byzas）",
+   "type": "person",
+   "sub_type": "other",
+   "in": 1,
+   "out": 0,
+   "component": "C6"
   },
   {
    "ku": "units/places/cambridgeshire",
@@ -234,7 +333,18 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C22"
+   "component": "C32"
+  },
+  {
+   "ku": "units/works/capitalis-rustica-undated",
+   "slug": "capitalis-rustica-undated",
+   "built": true,
+   "title": "简写大写字体（Capitalis rustica）（Capitalis rustica）",
+   "type": "work",
+   "sub_type": "typeface",
+   "in": 0,
+   "out": 0,
+   "component": "C33"
   },
   {
    "ku": "units/places/carthage",
@@ -245,7 +355,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C23"
+   "component": "C34"
   },
   {
    "ku": "units/works/cave-painting-bce40000",
@@ -257,6 +367,17 @@
    "in": 2,
    "out": 3,
    "component": "C1"
+  },
+  {
+   "ku": "units/groups/celts",
+   "slug": "celts",
+   "built": true,
+   "title": "凯尔特人（Celts）（Celts）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 0,
+   "out": 0,
+   "component": "C35"
   },
   {
    "ku": "units/works/ch01-fig01-undated",
@@ -311,7 +432,7 @@
    "sub_type": "ceramics",
    "in": 2,
    "out": 3,
-   "component": "C3"
+   "component": "C4"
   },
   {
    "ku": "units/works/ch02-fig01-bce4500",
@@ -322,7 +443,7 @@
    "sub_type": "ceramics",
    "in": 0,
    "out": 0,
-   "component": "C24"
+   "component": "C36"
   },
   {
    "ku": "units/works/ch02-fig02-bce0400",
@@ -333,7 +454,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C25"
+   "component": "C37"
   },
   {
    "ku": "units/works/ch02-fig04-bce0560",
@@ -344,7 +465,7 @@
    "sub_type": "product",
    "in": 0,
    "out": 0,
-   "component": "C26"
+   "component": "C38"
   },
   {
    "ku": "units/works/ch02-fig05-bce0400",
@@ -355,7 +476,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C27"
+   "component": "C39"
   },
   {
    "ku": "units/works/ch02-fig06-bce1000",
@@ -366,7 +487,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C28"
+   "component": "C40"
   },
   {
    "ku": "units/works/ch02-fig07-bce1333",
@@ -377,7 +498,7 @@
    "sub_type": "furniture",
    "in": 0,
    "out": 0,
-   "component": "C29"
+   "component": "C41"
   },
   {
    "ku": "units/works/ch02-fig08-bce2500",
@@ -388,7 +509,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C30"
+   "component": "C42"
   },
   {
    "ku": "units/works/ch02-fig09-bce2400",
@@ -399,7 +520,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C31"
+   "component": "C43"
   },
   {
    "ku": "units/works/ch02-fig10-bce1600",
@@ -410,7 +531,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C32"
+   "component": "C44"
   },
   {
    "ku": "units/works/ch02-fig11-undated",
@@ -421,7 +542,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C33"
+   "component": "C45"
   },
   {
    "ku": "units/works/chariot-undated",
@@ -432,7 +553,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C34"
+   "component": "C46"
   },
   {
    "ku": "units/persons/cheops",
@@ -443,7 +564,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C35"
+   "component": "C47"
   },
   {
    "ku": "units/publications/chinese-arts-and-crafts",
@@ -454,7 +575,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C36"
+   "component": "C48"
   },
   {
    "ku": "units/terms/chinese-characters",
@@ -465,7 +586,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C37"
+   "component": "C49"
   },
   {
    "ku": "units/terms/cishan-culture",
@@ -476,7 +597,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C38"
+   "component": "C50"
   },
   {
    "ku": "units/terms/city-state",
@@ -487,7 +608,7 @@
    "sub_type": "social_form_name",
    "in": 0,
    "out": 0,
-   "component": "C39"
+   "component": "C51"
   },
   {
    "ku": "units/materials/clay",
@@ -498,7 +619,7 @@
    "sub_type": "ceramic",
    "in": 1,
    "out": 2,
-   "component": "C3"
+   "component": "C4"
   },
   {
    "ku": "units/works/coin-undated",
@@ -509,7 +630,29 @@
    "sub_type": "product",
    "in": 0,
    "out": 0,
-   "component": "C40"
+   "component": "C52"
+  },
+  {
+   "ku": "units/persons/constantine",
+   "slug": "constantine",
+   "built": true,
+   "title": "康斯坦丁大帝（Constantine the Great）（Constantine the Great）",
+   "type": "person",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C53"
+  },
+  {
+   "ku": "units/places/constantinople-0330",
+   "slug": "constantinople-0330",
+   "built": true,
+   "title": "君士坦丁堡（Constantinople）（Constantinople）",
+   "type": "place",
+   "sub_type": "city",
+   "in": 1,
+   "out": 1,
+   "component": "C6"
   },
   {
    "ku": "units/places/cornwall",
@@ -520,7 +663,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C41"
+   "component": "C54"
   },
   {
    "ku": "units/persons/croesus",
@@ -531,7 +674,40 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C42"
+   "component": "C55"
+  },
+  {
+   "ku": "units/works/crosby-garret-helmet-undated",
+   "slug": "crosby-garret-helmet-undated",
+   "built": true,
+   "title": "克罗斯比·加勒特头盔（Crosby Garret Helmet）（Crosby Garret Helmet）",
+   "type": "work",
+   "sub_type": "weapon",
+   "in": 0,
+   "out": 0,
+   "component": "C56"
+  },
+  {
+   "ku": "units/persons/ctesibius",
+   "slug": "ctesibius",
+   "built": true,
+   "title": "特西比乌斯（Ctesibius）（Ctesibius）",
+   "type": "person",
+   "sub_type": "engineer",
+   "in": 0,
+   "out": 0,
+   "component": "C57"
+  },
+  {
+   "ku": "units/terms/cumaean-alphabet",
+   "slug": "cumaean-alphabet",
+   "built": true,
+   "title": "库迈字母（Cumaean alphabet）（Cumaean alphabet）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "in": 0,
+   "out": 0,
+   "component": "C58"
   },
   {
    "ku": "units/terms/cuneiform",
@@ -542,7 +718,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 1,
-   "component": "C4"
+   "component": "C7"
   },
   {
    "ku": "units/terms/cycladic",
@@ -553,7 +729,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C43"
+   "component": "C59"
   },
   {
    "ku": "units/works/cylinder-seal-bce3400",
@@ -564,7 +740,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C44"
+   "component": "C60"
   },
   {
    "ku": "units/persons/cyrus-the-great",
@@ -575,7 +751,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C45"
+   "component": "C61"
   },
   {
    "ku": "units/persons/daniel-wilson",
@@ -597,7 +773,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C46"
+   "component": "C62"
   },
   {
    "ku": "units/terms/demotic",
@@ -608,7 +784,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C47"
+   "component": "C63"
   },
   {
    "ku": "units/works/ding-undated",
@@ -619,7 +795,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C48"
+   "component": "C64"
   },
   {
    "ku": "units/works/dugout-canoe-bce9000",
@@ -630,7 +806,7 @@
    "sub_type": "vehicle",
    "in": 1,
    "out": 2,
-   "component": "C7"
+   "component": "C13"
   },
   {
    "ku": "units/places/egypt",
@@ -641,7 +817,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C49"
+   "component": "C65"
   },
   {
    "ku": "units/terms/egyptian-dynasties",
@@ -652,7 +828,7 @@
    "sub_type": "period_name",
    "in": 0,
    "out": 0,
-   "component": "C50"
+   "component": "C66"
   },
   {
    "ku": "units/works/egyptian-furniture-undated",
@@ -663,7 +839,7 @@
    "sub_type": "furniture",
    "in": 0,
    "out": 0,
-   "component": "C51"
+   "component": "C67"
   },
   {
    "ku": "units/terms/egyptian-hieroglyphs",
@@ -674,7 +850,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C52"
+   "component": "C68"
   },
   {
    "ku": "units/places/english-lake-district",
@@ -696,7 +872,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C53"
+   "component": "C69"
   },
   {
    "ku": "units/terms/erlitou-culture",
@@ -707,7 +883,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C54"
+   "component": "C70"
   },
   {
    "ku": "units/publications/erlitou-formation-chinese-civilization",
@@ -718,7 +894,29 @@
    "sub_type": "journal_article",
    "in": 0,
    "out": 0,
-   "component": "C55"
+   "component": "C71"
+  },
+  {
+   "ku": "units/persons/euphronios",
+   "slug": "euphronios",
+   "built": true,
+   "title": "欧弗洛尼奥斯（Euphronios）（Euphronios）",
+   "type": "person",
+   "sub_type": "artist",
+   "in": 0,
+   "out": 0,
+   "component": "C72"
+  },
+  {
+   "ku": "units/persons/exekias",
+   "slug": "exekias",
+   "built": true,
+   "title": "埃克塞基亚斯（Exekias）（Exekias）",
+   "type": "person",
+   "sub_type": "craftsperson",
+   "in": 0,
+   "out": 0,
+   "component": "C73"
   },
   {
    "ku": "units/places/fertile-crescent",
@@ -729,7 +927,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C56"
+   "component": "C74"
   },
   {
    "ku": "units/publications/furniture-a-concise-history",
@@ -740,7 +938,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C57"
+   "component": "C75"
   },
   {
    "ku": "units/materials/glass",
@@ -751,7 +949,7 @@
    "sub_type": "glass",
    "in": 0,
    "out": 0,
-   "component": "C58"
+   "component": "C76"
   },
   {
    "ku": "units/procedures/glass-blowing",
@@ -762,7 +960,7 @@
    "sub_type": "craft_technique",
    "in": 0,
    "out": 0,
-   "component": "C59"
+   "component": "C77"
   },
   {
    "ku": "units/works/glass-vessel-bce1500",
@@ -773,7 +971,62 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C60"
+   "component": "C78"
+  },
+  {
+   "ku": "units/procedures/glassblowing-undated",
+   "slug": "glassblowing-undated",
+   "built": true,
+   "title": "玻璃吹制（Glassblowing）（Glassblowing）",
+   "type": "procedure",
+   "sub_type": "craft_technique",
+   "in": 0,
+   "out": 0,
+   "component": "C79"
+  },
+  {
+   "ku": "units/groups/goths",
+   "slug": "goths",
+   "built": true,
+   "title": "哥特人（Goths）（Goths）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 0,
+   "out": 0,
+   "component": "C80"
+  },
+  {
+   "ku": "units/terms/greek-alphabet",
+   "slug": "greek-alphabet",
+   "built": true,
+   "title": "希腊字母（Greek alphabet）（Greek alphabet）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "in": 0,
+   "out": 0,
+   "component": "C81"
+  },
+  {
+   "ku": "units/terms/greek-siege-engines",
+   "slug": "greek-siege-engines",
+   "built": true,
+   "title": "希腊攻城机器（Greek siege engines）（Greek siege engines）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "in": 0,
+   "out": 0,
+   "component": "C82"
+  },
+  {
+   "ku": "units/works/greek-trireme-undated",
+   "slug": "greek-trireme-undated",
+   "built": true,
+   "title": "三排桨座战船（Trireme）（Trireme）",
+   "type": "work",
+   "sub_type": "vehicle",
+   "in": 0,
+   "out": 0,
+   "component": "C83"
   },
   {
    "ku": "units/materials/greenstone",
@@ -795,7 +1048,18 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C61"
+   "component": "C84"
+  },
+  {
+   "ku": "units/works/gundestrup-cauldron-undated",
+   "slug": "gundestrup-cauldron-undated",
+   "built": true,
+   "title": "古讷斯楚普大锅（Gundestrup Cauldron）（Gundestrup Cauldron）",
+   "type": "work",
+   "sub_type": "product",
+   "in": 0,
+   "out": 0,
+   "component": "C85"
   },
   {
    "ku": "units/terms/guwen",
@@ -806,7 +1070,18 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C62"
+   "component": "C86"
+  },
+  {
+   "ku": "units/terms/hallstatt",
+   "slug": "hallstatt",
+   "built": true,
+   "title": "哈尔斯塔特文化（Hallstatt culture）（Hallstatt culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C87"
   },
   {
    "ku": "units/works/handaxe-bce1700000",
@@ -828,7 +1103,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C63"
+   "component": "C88"
   },
   {
    "ku": "units/terms/harappan-culture",
@@ -839,7 +1114,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C64"
+   "component": "C89"
   },
   {
    "ku": "units/works/harvester-vase-bce1500",
@@ -850,7 +1125,29 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C65"
+   "component": "C90"
+  },
+  {
+   "ku": "units/places/herculaneum",
+   "slug": "herculaneum",
+   "built": true,
+   "title": "赫库兰尼姆（Herculaneum）（Herculaneum）",
+   "type": "place",
+   "sub_type": "city",
+   "in": 0,
+   "out": 1,
+   "component": "C5"
+  },
+  {
+   "ku": "units/persons/hero-of-alexandria",
+   "slug": "hero-of-alexandria",
+   "built": true,
+   "title": "希罗（Hero of Alexandria）（Hero of Alexandria）",
+   "type": "person",
+   "sub_type": "theorist",
+   "in": 3,
+   "out": 1,
+   "component": "C3"
   },
   {
    "ku": "units/persons/hetepheres",
@@ -861,7 +1158,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C66"
+   "component": "C91"
   },
   {
    "ku": "units/terms/hieratic",
@@ -872,7 +1169,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C67"
+   "component": "C92"
   },
   {
    "ku": "units/groups/hittites",
@@ -883,7 +1180,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C68"
+   "component": "C93"
   },
   {
    "ku": "units/works/holmgaard-bow-bce9000",
@@ -894,7 +1191,7 @@
    "sub_type": "weapon",
    "in": 1,
    "out": 3,
-   "component": "C7"
+   "component": "C13"
   },
   {
    "ku": "units/taxons/homo-habilis",
@@ -938,7 +1235,7 @@
    "sub_type": "social_form_name",
    "in": 1,
    "out": 1,
-   "component": "C5"
+   "component": "C8"
   },
   {
    "ku": "units/terms/indus-valley-civilization",
@@ -949,7 +1246,18 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C69"
+   "component": "C94"
+  },
+  {
+   "ku": "units/concepts/invention-as-design",
+   "slug": "invention-as-design",
+   "built": true,
+   "title": "发明作为设计新事物（Invention）（Invention）",
+   "type": "concept",
+   "sub_type": "design_theory",
+   "in": 0,
+   "out": 0,
+   "component": "C95"
   },
   {
    "ku": "units/materials/iron",
@@ -960,7 +1268,7 @@
    "sub_type": "metal",
    "in": 0,
    "out": 0,
-   "component": "C70"
+   "component": "C96"
   },
   {
    "ku": "units/publications/iron-in-sub-saharan-africa",
@@ -971,7 +1279,7 @@
    "sub_type": "journal_article",
    "in": 0,
    "out": 0,
-   "component": "C71"
+   "component": "C97"
   },
   {
    "ku": "units/places/isleham",
@@ -982,7 +1290,7 @@
    "sub_type": "site",
    "in": 0,
    "out": 0,
-   "component": "C72"
+   "component": "C98"
   },
   {
    "ku": "units/terms/jomon",
@@ -993,7 +1301,7 @@
    "sub_type": "industry_name",
    "in": 2,
    "out": 2,
-   "component": "C3"
+   "component": "C4"
   },
   {
    "ku": "units/works/kamares-ware-bce2000",
@@ -1004,7 +1312,7 @@
    "sub_type": "ceramics",
    "in": 0,
    "out": 0,
-   "component": "C73"
+   "component": "C99"
   },
   {
    "ku": "units/publications/kaogongji",
@@ -1015,7 +1323,18 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C74"
+   "component": "C100"
+  },
+  {
+   "ku": "units/works/kismos-undated",
+   "slug": "kismos-undated",
+   "built": true,
+   "title": "克里斯莫斯椅（Kismos）（Kismos）",
+   "type": "work",
+   "sub_type": "furniture",
+   "in": 0,
+   "out": 0,
+   "component": "C101"
   },
   {
    "ku": "units/places/knossos",
@@ -1026,7 +1345,29 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C75"
+   "component": "C102"
+  },
+  {
+   "ku": "units/works/kylix-undated",
+   "slug": "kylix-undated",
+   "built": true,
+   "title": "基里克斯（Kylix）（Kylix）",
+   "type": "work",
+   "sub_type": "ceramics",
+   "in": 1,
+   "out": 2,
+   "component": "C10"
+  },
+  {
+   "ku": "units/terms/la-tene",
+   "slug": "la-tene",
+   "built": true,
+   "title": "拉坦诺文化（La Tène culture）（La Tène culture）",
+   "type": "term",
+   "sub_type": "industry_name",
+   "in": 0,
+   "out": 0,
+   "component": "C103"
   },
   {
    "ku": "units/works/lacquerware-undated",
@@ -1037,7 +1378,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C76"
+   "component": "C104"
   },
   {
    "ku": "units/places/langdale-pike-axe-factory",
@@ -1059,7 +1400,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C77"
+   "component": "C105"
   },
   {
    "ku": "units/places/lascaux",
@@ -1095,6 +1436,17 @@
    "component": "C2"
   },
   {
+   "ku": "units/works/libelli-undated",
+   "slug": "libelli-undated",
+   "built": true,
+   "title": "罗马海报（Libelli）（Libelli）",
+   "type": "work",
+   "sub_type": "poster",
+   "in": 0,
+   "out": 0,
+   "component": "C106"
+  },
+  {
    "ku": "units/terms/linear-a",
    "slug": "linear-a",
    "built": true,
@@ -1103,7 +1455,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C78"
+   "component": "C107"
   },
   {
    "ku": "units/terms/linear-b",
@@ -1114,7 +1466,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C79"
+   "component": "C108"
   },
   {
    "ku": "units/terms/longshan-culture",
@@ -1125,7 +1477,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C80"
+   "component": "C109"
   },
   {
    "ku": "units/places/lydia",
@@ -1136,7 +1488,40 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C81"
+   "component": "C110"
+  },
+  {
+   "ku": "units/terms/makers-of-things",
+   "slug": "makers-of-things",
+   "built": true,
+   "title": "器物制造者（Makers of things）（Makers of things）",
+   "type": "term",
+   "sub_type": "social_form_name",
+   "in": 1,
+   "out": 1,
+   "component": "C12"
+  },
+  {
+   "ku": "units/publications/mechanics-hero",
+   "slug": "mechanics-hero",
+   "built": true,
+   "title": "《力学》（Mechanics）（Mechanics）",
+   "type": "publication",
+   "sub_type": "monograph",
+   "in": 1,
+   "out": 1,
+   "component": "C3"
+  },
+  {
+   "ku": "units/publications/mechanike-syntaxis",
+   "slug": "mechanike-syntaxis",
+   "built": true,
+   "title": "《力学纲要》（Mechanike Syntaxis）（Mechanike Syntaxis）",
+   "type": "publication",
+   "sub_type": "monograph",
+   "in": 1,
+   "out": 1,
+   "component": "C3"
   },
   {
    "ku": "units/terms/mesolithic",
@@ -1158,7 +1543,18 @@
    "sub_type": "region",
    "in": 1,
    "out": 1,
-   "component": "C4"
+   "component": "C7"
+  },
+  {
+   "ku": "units/terms/migration-period",
+   "slug": "migration-period",
+   "built": true,
+   "title": "欧洲民族大迁徙时期（Migration Period）（Migration Period）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 1,
+   "out": 0,
+   "component": "C14"
   },
   {
    "ku": "units/terms/minoan-civilization",
@@ -1169,7 +1565,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C82"
+   "component": "C111"
   },
   {
    "ku": "units/terms/mode-1-to-mode-5",
@@ -1191,7 +1587,7 @@
    "sub_type": "city",
    "in": 0,
    "out": 0,
-   "component": "C83"
+   "component": "C112"
   },
   {
    "ku": "units/terms/mousterian",
@@ -1213,7 +1609,7 @@
    "sub_type": "theorist",
    "in": 2,
    "out": 2,
-   "component": "C5"
+   "component": "C8"
   },
   {
    "ku": "units/terms/mycenaean",
@@ -1224,7 +1620,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C84"
+   "component": "C113"
   },
   {
    "ku": "units/works/mycenaean-dagger-bce1500",
@@ -1235,7 +1631,7 @@
    "sub_type": "weapon",
    "in": 0,
    "out": 0,
-   "component": "C85"
+   "component": "C114"
   },
   {
    "ku": "units/institutions/national-museum-of-denmark",
@@ -1268,7 +1664,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C86"
+   "component": "C115"
   },
   {
    "ku": "units/terms/oldowan",
@@ -1301,7 +1697,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C87"
+   "component": "C116"
   },
   {
    "ku": "units/terms/oracle-bone-script",
@@ -1312,7 +1708,18 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C88"
+   "component": "C117"
+  },
+  {
+   "ku": "units/groups/ordinator",
+   "slug": "ordinator",
+   "built": true,
+   "title": "造字师（Ordinator）（Ordinator）",
+   "type": "group",
+   "sub_type": "occupation_group",
+   "in": 0,
+   "out": 0,
+   "component": "C118"
   },
   {
    "ku": "units/terms/paleolithic",
@@ -1334,7 +1741,18 @@
    "sub_type": "paper",
    "in": 0,
    "out": 0,
-   "component": "C89"
+   "component": "C119"
+  },
+  {
+   "ku": "units/works/parthenon-undated",
+   "slug": "parthenon-undated",
+   "built": true,
+   "title": "帕特农神庙（Parthenon）（Parthenon）",
+   "type": "work",
+   "sub_type": "building",
+   "in": 0,
+   "out": 0,
+   "component": "C120"
   },
   {
    "ku": "units/terms/peiligang-culture",
@@ -1345,7 +1763,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C90"
+   "component": "C121"
   },
   {
    "ku": "units/groups/persians",
@@ -1356,7 +1774,18 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C91"
+   "component": "C122"
+  },
+  {
+   "ku": "units/persons/philon",
+   "slug": "philon",
+   "built": true,
+   "title": "菲隆（Philon）（Philon）",
+   "type": "person",
+   "sub_type": "engineer",
+   "in": 2,
+   "out": 2,
+   "component": "C3"
   },
   {
    "ku": "units/places/phoenicia",
@@ -1367,7 +1796,7 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C92"
+   "component": "C123"
   },
   {
    "ku": "units/terms/phoenician-alphabet",
@@ -1378,7 +1807,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C93"
+   "component": "C124"
   },
   {
    "ku": "units/groups/phoenicians",
@@ -1389,7 +1818,7 @@
    "sub_type": "people",
    "in": 0,
    "out": 0,
-   "component": "C94"
+   "component": "C125"
   },
   {
    "ku": "units/procedures/piece-mold-casting",
@@ -1400,7 +1829,7 @@
    "sub_type": "craft_technique",
    "in": 0,
    "out": 0,
-   "component": "C95"
+   "component": "C126"
   },
   {
    "ku": "units/works/plow-6000bp",
@@ -1411,7 +1840,51 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C96"
+   "component": "C127"
+  },
+  {
+   "ku": "units/publications/pneumatics-hero",
+   "slug": "pneumatics-hero",
+   "built": true,
+   "title": "《气体力学》（Pneumatics）（Pneumatics）",
+   "type": "publication",
+   "sub_type": "monograph",
+   "in": 1,
+   "out": 1,
+   "component": "C3"
+  },
+  {
+   "ku": "units/persons/polykleitos",
+   "slug": "polykleitos",
+   "built": true,
+   "title": "波留克列特斯（Polykleitos）（Polykleitos）",
+   "type": "person",
+   "sub_type": "artist",
+   "in": 1,
+   "out": 1,
+   "component": "C15"
+  },
+  {
+   "ku": "units/places/pompeii",
+   "slug": "pompeii",
+   "built": true,
+   "title": "庞贝（Pompeii）（Pompeii）",
+   "type": "place",
+   "sub_type": "city",
+   "in": 0,
+   "out": 2,
+   "component": "C5"
+  },
+  {
+   "ku": "units/works/portland-vase-0025",
+   "slug": "portland-vase-0025",
+   "built": true,
+   "title": "波特兰花瓶（Portland Vase）（Portland Vase）",
+   "type": "work",
+   "sub_type": "other",
+   "in": 0,
+   "out": 0,
+   "component": "C128"
   },
   {
    "ku": "units/works/pot-bce12000",
@@ -1422,7 +1895,7 @@
    "sub_type": "ceramics",
    "in": 2,
    "out": 4,
-   "component": "C3"
+   "component": "C4"
   },
   {
    "ku": "units/works/potters-wheel-undated",
@@ -1433,7 +1906,7 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C97"
+   "component": "C129"
   },
   {
    "ku": "units/terms/qin-dynasty",
@@ -1444,7 +1917,18 @@
    "sub_type": "period_name",
    "in": 0,
    "out": 0,
-   "component": "C98"
+   "component": "C130"
+  },
+  {
+   "ku": "units/procedures/red-figure-undated",
+   "slug": "red-figure-undated",
+   "built": true,
+   "title": "红绘法（Red-figure）（Red-figure technique）",
+   "type": "procedure",
+   "sub_type": "craft_technique",
+   "in": 0,
+   "out": 0,
+   "component": "C131"
   },
   {
    "ku": "units/terms/regular-script",
@@ -1455,7 +1939,73 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C99"
+   "component": "C132"
+  },
+  {
+   "ku": "units/terms/roman-catapults",
+   "slug": "roman-catapults",
+   "built": true,
+   "title": "罗马弹射器（Roman catapults）（Roman catapults）",
+   "type": "term",
+   "sub_type": "technical_term",
+   "in": 0,
+   "out": 0,
+   "component": "C133"
+  },
+  {
+   "ku": "units/terms/roman-iron-age",
+   "slug": "roman-iron-age",
+   "built": true,
+   "title": "罗马铁器时代（Roman Iron Age）（Roman Iron Age）",
+   "type": "term",
+   "sub_type": "period_name",
+   "in": 0,
+   "out": 1,
+   "component": "C14"
+  },
+  {
+   "ku": "units/terms/roman-legal-system",
+   "slug": "roman-legal-system",
+   "built": true,
+   "title": "罗马法律体系（Roman legal system）（Roman legal system）",
+   "type": "term",
+   "sub_type": "concept_name",
+   "in": 0,
+   "out": 0,
+   "component": "C134"
+  },
+  {
+   "ku": "units/works/roman-shop-signs-undated",
+   "slug": "roman-shop-signs-undated",
+   "built": true,
+   "title": "罗马商铺标识（Roman shop signs）（Roman shop signs）",
+   "type": "work",
+   "sub_type": "graphic",
+   "in": 2,
+   "out": 0,
+   "component": "C5"
+  },
+  {
+   "ku": "units/works/roman-square-capitals-undated",
+   "slug": "roman-square-capitals-undated",
+   "built": true,
+   "title": "罗马方块大写字母（Roman square capitals）（Roman square capitals）",
+   "type": "work",
+   "sub_type": "typeface",
+   "in": 0,
+   "out": 0,
+   "component": "C135"
+  },
+  {
+   "ku": "units/works/roman-water-mill-undated",
+   "slug": "roman-water-mill-undated",
+   "built": true,
+   "title": "罗马直轮水磨（Roman water mill）（Roman water mill）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 1,
+   "component": "C9"
   },
   {
    "ku": "units/persons/sarah-allan",
@@ -1466,7 +2016,7 @@
    "sub_type": "scholar",
    "in": 0,
    "out": 0,
-   "component": "C100"
+   "component": "C136"
   },
   {
    "ku": "units/places/scandinavia",
@@ -1477,7 +2027,18 @@
    "sub_type": "region",
    "in": 0,
    "out": 0,
-   "component": "C101"
+   "component": "C137"
+  },
+  {
+   "ku": "units/works/screw-press-undated",
+   "slug": "screw-press-undated",
+   "built": true,
+   "title": "螺旋压榨机（Screw press）（Screw press）",
+   "type": "work",
+   "sub_type": "tool",
+   "in": 0,
+   "out": 1,
+   "component": "C3"
   },
   {
    "ku": "units/works/seal-undated",
@@ -1488,7 +2049,18 @@
    "sub_type": "tool",
    "in": 0,
    "out": 0,
-   "component": "C102"
+   "component": "C138"
+  },
+  {
+   "ku": "units/works/sella-curulis-undated",
+   "slug": "sella-curulis-undated",
+   "built": true,
+   "title": "克尔利斯椅（Sella curulis）（Sella curulis）",
+   "type": "work",
+   "sub_type": "furniture",
+   "in": 0,
+   "out": 0,
+   "component": "C139"
   },
   {
    "ku": "units/terms/shang-dynasty",
@@ -1499,7 +2071,7 @@
    "sub_type": "period_name",
    "in": 0,
    "out": 0,
-   "component": "C103"
+   "component": "C140"
   },
   {
    "ku": "units/works/sickle-18000bp",
@@ -1513,6 +2085,17 @@
    "component": "C1"
   },
   {
+   "ku": "units/materials/slip-undated",
+   "slug": "slip-undated",
+   "built": true,
+   "title": "化妆土（Slip）（Slip）",
+   "type": "material",
+   "sub_type": "ceramic",
+   "in": 0,
+   "out": 0,
+   "component": "C141"
+  },
+  {
    "ku": "units/terms/small-seal-script",
    "slug": "small-seal-script",
    "built": true,
@@ -1521,7 +2104,7 @@
    "sub_type": "technical_term",
    "in": 0,
    "out": 0,
-   "component": "C104"
+   "component": "C142"
   },
   {
    "ku": "units/materials/soapstone",
@@ -1532,7 +2115,29 @@
    "sub_type": "stone",
    "in": 0,
    "out": 0,
-   "component": "C105"
+   "component": "C143"
+  },
+  {
+   "ku": "units/works/spear-bearer-undated",
+   "slug": "spear-bearer-undated",
+   "built": true,
+   "title": "执矛人（Spear Bearer）（Spear Bearer）",
+   "type": "work",
+   "sub_type": "other",
+   "in": 1,
+   "out": 1,
+   "component": "C15"
+  },
+  {
+   "ku": "units/works/star-and-crescent-undated",
+   "slug": "star-and-crescent-undated",
+   "built": true,
+   "title": "星月市徽（Star and crescent emblem）（Star and crescent emblem）",
+   "type": "work",
+   "sub_type": "graphic",
+   "in": 0,
+   "out": 0,
+   "component": "C144"
   },
   {
    "ku": "units/terms/stone-age",
@@ -1554,7 +2159,7 @@
    "sub_type": "industry_name",
    "in": 2,
    "out": 1,
-   "component": "C4"
+   "component": "C7"
   },
   {
    "ku": "units/terms/taotie",
@@ -1565,7 +2170,7 @@
    "sub_type": "style_name",
    "in": 0,
    "out": 0,
-   "component": "C106"
+   "component": "C145"
   },
   {
    "ku": "units/works/tassili-rock-art-bce2500",
@@ -1587,7 +2192,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C107"
+   "component": "C146"
   },
   {
    "ku": "units/publications/the-visual-arts-a-history",
@@ -1598,7 +2203,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C108"
+   "component": "C147"
   },
   {
    "ku": "units/persons/thomsen",
@@ -1631,7 +2236,7 @@
    "sub_type": "monograph",
    "in": 1,
    "out": 1,
-   "component": "C5"
+   "component": "C8"
   },
   {
    "ku": "units/works/trireme-undated",
@@ -1642,7 +2247,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C109"
+   "component": "C148"
   },
   {
    "ku": "units/persons/tutankhamen",
@@ -1653,7 +2258,7 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C110"
+   "component": "C149"
   },
   {
    "ku": "units/works/tutankhamen-throne-undated",
@@ -1664,7 +2269,7 @@
    "sub_type": "furniture",
    "in": 0,
    "out": 0,
-   "component": "C111"
+   "component": "C150"
   },
   {
    "ku": "units/materials/tyrian-purple",
@@ -1675,7 +2280,7 @@
    "sub_type": "textile",
    "in": 0,
    "out": 0,
-   "component": "C112"
+   "component": "C151"
   },
   {
    "ku": "units/terms/ubaid",
@@ -1686,7 +2291,18 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C113"
+   "component": "C152"
+  },
+  {
+   "ku": "units/works/uncials-undated",
+   "slug": "uncials-undated",
+   "built": true,
+   "title": "安色尔字体（Uncials）（Uncials）",
+   "type": "work",
+   "sub_type": "typeface",
+   "in": 0,
+   "out": 0,
+   "component": "C153"
   },
   {
    "ku": "units/terms/urnfield-culture",
@@ -1697,7 +2313,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C114"
+   "component": "C154"
   },
   {
    "ku": "units/terms/uruk",
@@ -1708,7 +2324,29 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C115"
+   "component": "C155"
+  },
+  {
+   "ku": "units/groups/vandals-franks-huns",
+   "slug": "vandals-franks-huns",
+   "built": true,
+   "title": "汪达尔人、法兰克人与匈奴人（Vandals, Franks and Huns）（Vandals, Franks and Huns）",
+   "type": "group",
+   "sub_type": "people",
+   "in": 0,
+   "out": 0,
+   "component": "C156"
+  },
+  {
+   "ku": "units/places/vesuvius",
+   "slug": "vesuvius",
+   "built": true,
+   "title": "维苏威火山（Mt. Vesuvius）（Mt. Vesuvius）",
+   "type": "place",
+   "sub_type": "site",
+   "in": 1,
+   "out": 0,
+   "component": "C5"
   },
   {
    "ku": "units/works/wheeled-vehicle-bce3500",
@@ -1719,7 +2357,7 @@
    "sub_type": "vehicle",
    "in": 0,
    "out": 0,
-   "component": "C116"
+   "component": "C157"
   },
   {
    "ku": "units/publications/world-history-a-new-perspective",
@@ -1730,7 +2368,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C117"
+   "component": "C158"
   },
   {
    "ku": "units/publications/world-history-roberts",
@@ -1741,7 +2379,7 @@
    "sub_type": "monograph",
    "in": 0,
    "out": 0,
-   "component": "C118"
+   "component": "C159"
   },
   {
    "ku": "units/works/writing-brush-undated",
@@ -1752,7 +2390,18 @@
    "sub_type": "other",
    "in": 0,
    "out": 0,
-   "component": "C119"
+   "component": "C160"
+  },
+  {
+   "ku": "units/works/x-fold-chair-undated",
+   "slug": "x-fold-chair-undated",
+   "built": true,
+   "title": "X型折叠椅（X-shaped folding chair）（X-shaped folding chair）",
+   "type": "work",
+   "sub_type": "furniture",
+   "in": 0,
+   "out": 0,
+   "component": "C161"
   },
   {
    "ku": "units/terms/xia-dynasty",
@@ -1763,7 +2412,7 @@
    "sub_type": "period_name",
    "in": 0,
    "out": 0,
-   "component": "C120"
+   "component": "C162"
   },
   {
    "ku": "units/terms/yangshao-culture",
@@ -1774,7 +2423,7 @@
    "sub_type": "industry_name",
    "in": 0,
    "out": 0,
-   "component": "C121"
+   "component": "C163"
   },
   {
    "ku": "units/terms/zhou-dynasty",
@@ -1785,7 +2434,7 @@
    "sub_type": "period_name",
    "in": 0,
    "out": 0,
-   "component": "C122"
+   "component": "C164"
   },
   {
    "ku": "units/places/aurignac",
@@ -2859,6 +3508,198 @@
    "inverse": "location_of",
    "built": true,
    "pending": false
+  },
+  {
+   "from": "units/terms/banausoi",
+   "to": "units/terms/makers-of-things",
+   "predicate": "member_of",
+   "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/makers-of-things",
+   "to": "units/terms/banausoi",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/kylix-undated",
+   "to": "units/persons/amasis",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/kylix-undated",
+   "to": "units/persons/amasis",
+   "predicate": "visualized_in",
+   "inverse": "visualizes",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/amasis",
+   "to": "units/works/kylix-undated",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/polykleitos",
+   "to": "units/works/spear-bearer-undated",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/spear-bearer-undated",
+   "to": "units/persons/polykleitos",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/philon",
+   "to": "units/publications/mechanike-syntaxis",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/philon",
+   "to": "units/publications/pneumatics-hero",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "to": "units/works/aeolipile-undated",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/aeolipile-undated",
+   "to": "units/persons/hero-of-alexandria",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/publications/pneumatics-hero",
+   "to": "units/persons/hero-of-alexandria",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/publications/mechanics-hero",
+   "to": "units/persons/hero-of-alexandria",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/screw-press-undated",
+   "to": "units/publications/mechanics-hero",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/roman-water-mill-undated",
+   "to": "units/persons/adam-lucas",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/pompeii",
+   "to": "units/works/roman-shop-signs-undated",
+   "predicate": "host_of",
+   "inverse": "hosted_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/pompeii",
+   "to": "units/places/vesuvius",
+   "predicate": "occurred_at",
+   "inverse": "scene_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/herculaneum",
+   "to": "units/works/roman-shop-signs-undated",
+   "predicate": "host_of",
+   "inverse": "hosted_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/roman-iron-age",
+   "to": "units/terms/migration-period",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/byzantium",
+   "to": "units/persons/byzas",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/byzantium",
+   "to": "units/places/constantinople-0330",
+   "predicate": "renamed_from",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/constantinople-0330",
+   "to": "units/places/byzantium",
+   "predicate": "renamed_from",
+   "inverse": null,
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/publications/mechanike-syntaxis",
+   "to": "units/persons/philon",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/automatic-wine-dispenser-undated",
+   "to": "units/persons/philon",
+   "predicate": "contributed_by",
+   "inverse": "contributor_to",
+   "built": true,
+   "pending": false
   }
  ],
  "components": [
@@ -2924,6 +3765,25 @@
    "id": "C2"
   },
   {
+   "size": 8,
+   "members": [
+    "aeolipile-undated",
+    "automatic-wine-dispenser-undated",
+    "hero-of-alexandria",
+    "mechanics-hero",
+    "mechanike-syntaxis",
+    "philon",
+    "pneumatics-hero",
+    "screw-press-undated"
+   ],
+   "types": {
+    "person": 2,
+    "publication": 3,
+    "work": 3
+   },
+   "id": "C3"
+  },
+  {
    "size": 4,
    "members": [
     "ch01-fig05-bce5000",
@@ -2936,7 +3796,34 @@
     "term": 1,
     "work": 2
    },
-   "id": "C3"
+   "id": "C4"
+  },
+  {
+   "size": 4,
+   "members": [
+    "herculaneum",
+    "pompeii",
+    "roman-shop-signs-undated",
+    "vesuvius"
+   ],
+   "types": {
+    "place": 3,
+    "work": 1
+   },
+   "id": "C5"
+  },
+  {
+   "size": 3,
+   "members": [
+    "byzantium",
+    "byzas",
+    "constantinople-0330"
+   ],
+   "types": {
+    "person": 1,
+    "place": 2
+   },
+   "id": "C6"
   },
   {
    "size": 3,
@@ -2949,7 +3836,7 @@
     "place": 1,
     "term": 2
    },
-   "id": "C4"
+   "id": "C7"
   },
   {
    "size": 3,
@@ -2963,7 +3850,31 @@
     "publication": 1,
     "term": 1
    },
-   "id": "C5"
+   "id": "C8"
+  },
+  {
+   "size": 2,
+   "members": [
+    "adam-lucas",
+    "roman-water-mill-undated"
+   ],
+   "types": {
+    "person": 1,
+    "work": 1
+   },
+   "id": "C9"
+  },
+  {
+   "size": 2,
+   "members": [
+    "amasis",
+    "kylix-undated"
+   ],
+   "types": {
+    "person": 1,
+    "work": 1
+   },
+   "id": "C10"
   },
   {
    "size": 2,
@@ -2975,7 +3886,18 @@
     "group": 1,
     "place": 1
    },
-   "id": "C6"
+   "id": "C11"
+  },
+  {
+   "size": 2,
+   "members": [
+    "banausoi",
+    "makers-of-things"
+   ],
+   "types": {
+    "term": 2
+   },
+   "id": "C12"
   },
   {
    "size": 2,
@@ -2986,7 +3908,30 @@
    "types": {
     "work": 2
    },
-   "id": "C7"
+   "id": "C13"
+  },
+  {
+   "size": 2,
+   "members": [
+    "migration-period",
+    "roman-iron-age"
+   ],
+   "types": {
+    "term": 2
+   },
+   "id": "C14"
+  },
+  {
+   "size": 2,
+   "members": [
+    "polykleitos",
+    "spear-bearer-undated"
+   ],
+   "types": {
+    "person": 1,
+    "work": 1
+   },
+   "id": "C15"
   },
   {
    "size": 1,
@@ -2996,7 +3941,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C8"
+   "id": "C16"
   },
   {
    "size": 1,
@@ -3006,7 +3951,7 @@
    "types": {
     "term": 1
    },
-   "id": "C9"
+   "id": "C17"
   },
   {
    "size": 1,
@@ -3016,7 +3961,27 @@
    "types": {
     "person": 1
    },
-   "id": "C10"
+   "id": "C18"
+  },
+  {
+   "size": 1,
+   "members": [
+    "amphora-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C19"
+  },
+  {
+   "size": 1,
+   "members": [
+    "archimedes"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C20"
   },
   {
    "size": 1,
@@ -3026,7 +3991,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C11"
+   "id": "C21"
   },
   {
    "size": 1,
@@ -3036,7 +4001,7 @@
    "types": {
     "group": 1
    },
-   "id": "C12"
+   "id": "C22"
   },
   {
    "size": 1,
@@ -3046,7 +4011,7 @@
    "types": {
     "place": 1
    },
-   "id": "C13"
+   "id": "C23"
   },
   {
    "size": 1,
@@ -3056,7 +4021,7 @@
    "types": {
     "event": 1
    },
-   "id": "C14"
+   "id": "C24"
   },
   {
    "size": 1,
@@ -3066,7 +4031,7 @@
    "types": {
     "publication": 1
    },
-   "id": "C15"
+   "id": "C25"
   },
   {
    "size": 1,
@@ -3076,7 +4041,7 @@
    "types": {
     "work": 1
    },
-   "id": "C16"
+   "id": "C26"
   },
   {
    "size": 1,
@@ -3086,7 +4051,7 @@
    "types": {
     "work": 1
    },
-   "id": "C17"
+   "id": "C27"
   },
   {
    "size": 1,
@@ -3096,7 +4061,7 @@
    "types": {
     "work": 1
    },
-   "id": "C18"
+   "id": "C28"
   },
   {
    "size": 1,
@@ -3106,7 +4071,7 @@
    "types": {
     "material": 1
    },
-   "id": "C19"
+   "id": "C29"
   },
   {
    "size": 1,
@@ -3116,7 +4081,7 @@
    "types": {
     "term": 1
    },
-   "id": "C20"
+   "id": "C30"
   },
   {
    "size": 1,
@@ -3126,7 +4091,7 @@
    "types": {
     "place": 1
    },
-   "id": "C21"
+   "id": "C31"
   },
   {
    "size": 1,
@@ -3136,112 +4101,12 @@
    "types": {
     "place": 1
    },
-   "id": "C22"
-  },
-  {
-   "size": 1,
-   "members": [
-    "carthage"
-   ],
-   "types": {
-    "place": 1
-   },
-   "id": "C23"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig01-bce4500"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C24"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig02-bce0400"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C25"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig04-bce0560"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C26"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig05-bce0400"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C27"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig06-bce1000"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C28"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig07-bce1333"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C29"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig08-bce2500"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C30"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig09-bce2400"
-   ],
-   "types": {
-    "work": 1
-   },
-   "id": "C31"
-  },
-  {
-   "size": 1,
-   "members": [
-    "ch02-fig10-bce1600"
-   ],
-   "types": {
-    "work": 1
-   },
    "id": "C32"
   },
   {
    "size": 1,
    "members": [
-    "ch02-fig11-undated"
+    "capitalis-rustica-undated"
    ],
    "types": {
     "work": 1
@@ -3251,67 +4116,67 @@
   {
    "size": 1,
    "members": [
-    "chariot-undated"
+    "carthage"
    ],
    "types": {
-    "work": 1
+    "place": 1
    },
    "id": "C34"
   },
   {
    "size": 1,
    "members": [
-    "cheops"
+    "celts"
    ],
    "types": {
-    "person": 1
+    "group": 1
    },
    "id": "C35"
   },
   {
    "size": 1,
    "members": [
-    "chinese-arts-and-crafts"
+    "ch02-fig01-bce4500"
    ],
    "types": {
-    "publication": 1
+    "work": 1
    },
    "id": "C36"
   },
   {
    "size": 1,
    "members": [
-    "chinese-characters"
+    "ch02-fig02-bce0400"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C37"
   },
   {
    "size": 1,
    "members": [
-    "cishan-culture"
+    "ch02-fig04-bce0560"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C38"
   },
   {
    "size": 1,
    "members": [
-    "city-state"
+    "ch02-fig05-bce0400"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C39"
   },
   {
    "size": 1,
    "members": [
-    "coin-undated"
+    "ch02-fig06-bce1000"
    ],
    "types": {
     "work": 1
@@ -3321,37 +4186,37 @@
   {
    "size": 1,
    "members": [
-    "cornwall"
+    "ch02-fig07-bce1333"
    ],
    "types": {
-    "place": 1
+    "work": 1
    },
    "id": "C41"
   },
   {
    "size": 1,
    "members": [
-    "croesus"
+    "ch02-fig08-bce2500"
    ],
    "types": {
-    "person": 1
+    "work": 1
    },
    "id": "C42"
   },
   {
    "size": 1,
    "members": [
-    "cycladic"
+    "ch02-fig09-bce2400"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C43"
   },
   {
    "size": 1,
    "members": [
-    "cylinder-seal-bce3400"
+    "ch02-fig10-bce1600"
    ],
    "types": {
     "work": 1
@@ -3361,57 +4226,57 @@
   {
    "size": 1,
    "members": [
-    "cyrus-the-great"
+    "ch02-fig11-undated"
    ],
    "types": {
-    "person": 1
+    "work": 1
    },
    "id": "C45"
   },
   {
    "size": 1,
    "members": [
-    "dawenkou-culture"
+    "chariot-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C46"
   },
   {
    "size": 1,
    "members": [
-    "demotic"
+    "cheops"
    ],
    "types": {
-    "term": 1
+    "person": 1
    },
    "id": "C47"
   },
   {
    "size": 1,
    "members": [
-    "ding-undated"
+    "chinese-arts-and-crafts"
    ],
    "types": {
-    "work": 1
+    "publication": 1
    },
    "id": "C48"
   },
   {
    "size": 1,
    "members": [
-    "egypt"
+    "chinese-characters"
    ],
    "types": {
-    "place": 1
+    "term": 1
    },
    "id": "C49"
   },
   {
    "size": 1,
    "members": [
-    "egyptian-dynasties"
+    "cishan-culture"
    ],
    "types": {
     "term": 1
@@ -3421,97 +4286,97 @@
   {
    "size": 1,
    "members": [
-    "egyptian-furniture-undated"
+    "city-state"
    ],
    "types": {
-    "work": 1
+    "term": 1
    },
    "id": "C51"
   },
   {
    "size": 1,
    "members": [
-    "egyptian-hieroglyphs"
+    "coin-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C52"
   },
   {
    "size": 1,
    "members": [
-    "erligang-culture"
+    "constantine"
    ],
    "types": {
-    "term": 1
+    "person": 1
    },
    "id": "C53"
   },
   {
    "size": 1,
    "members": [
-    "erlitou-culture"
+    "cornwall"
    ],
    "types": {
-    "term": 1
+    "place": 1
    },
    "id": "C54"
   },
   {
    "size": 1,
    "members": [
-    "erlitou-formation-chinese-civilization"
+    "croesus"
    ],
    "types": {
-    "publication": 1
+    "person": 1
    },
    "id": "C55"
   },
   {
    "size": 1,
    "members": [
-    "fertile-crescent"
+    "crosby-garret-helmet-undated"
    ],
    "types": {
-    "place": 1
+    "work": 1
    },
    "id": "C56"
   },
   {
    "size": 1,
    "members": [
-    "furniture-a-concise-history"
+    "ctesibius"
    ],
    "types": {
-    "publication": 1
+    "person": 1
    },
    "id": "C57"
   },
   {
    "size": 1,
    "members": [
-    "glass"
+    "cumaean-alphabet"
    ],
    "types": {
-    "material": 1
+    "term": 1
    },
    "id": "C58"
   },
   {
    "size": 1,
    "members": [
-    "glass-blowing"
+    "cycladic"
    ],
    "types": {
-    "procedure": 1
+    "term": 1
    },
    "id": "C59"
   },
   {
    "size": 1,
    "members": [
-    "glass-vessel-bce1500"
+    "cylinder-seal-bce3400"
    ],
    "types": {
     "work": 1
@@ -3521,17 +4386,17 @@
   {
    "size": 1,
    "members": [
-    "gui-undated"
+    "cyrus-the-great"
    ],
    "types": {
-    "work": 1
+    "person": 1
    },
    "id": "C61"
   },
   {
    "size": 1,
    "members": [
-    "guwen"
+    "dawenkou-culture"
    ],
    "types": {
     "term": 1
@@ -3541,67 +4406,67 @@
   {
    "size": 1,
    "members": [
-    "harappa"
+    "demotic"
    ],
    "types": {
-    "place": 1
+    "term": 1
    },
    "id": "C63"
   },
   {
    "size": 1,
    "members": [
-    "harappan-culture"
+    "ding-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C64"
   },
   {
    "size": 1,
    "members": [
-    "harvester-vase-bce1500"
+    "egypt"
    ],
    "types": {
-    "work": 1
+    "place": 1
    },
    "id": "C65"
   },
   {
    "size": 1,
    "members": [
-    "hetepheres"
+    "egyptian-dynasties"
    ],
    "types": {
-    "person": 1
+    "term": 1
    },
    "id": "C66"
   },
   {
    "size": 1,
    "members": [
-    "hieratic"
+    "egyptian-furniture-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C67"
   },
   {
    "size": 1,
    "members": [
-    "hittites"
+    "egyptian-hieroglyphs"
    ],
    "types": {
-    "group": 1
+    "term": 1
    },
    "id": "C68"
   },
   {
    "size": 1,
    "members": [
-    "indus-valley-civilization"
+    "erligang-culture"
    ],
    "types": {
     "term": 1
@@ -3611,17 +4476,17 @@
   {
    "size": 1,
    "members": [
-    "iron"
+    "erlitou-culture"
    ],
    "types": {
-    "material": 1
+    "term": 1
    },
    "id": "C70"
   },
   {
    "size": 1,
    "members": [
-    "iron-in-sub-saharan-africa"
+    "erlitou-formation-chinese-civilization"
    ],
    "types": {
     "publication": 1
@@ -3631,107 +4496,107 @@
   {
    "size": 1,
    "members": [
-    "isleham"
+    "euphronios"
    ],
    "types": {
-    "place": 1
+    "person": 1
    },
    "id": "C72"
   },
   {
    "size": 1,
    "members": [
-    "kamares-ware-bce2000"
+    "exekias"
    ],
    "types": {
-    "work": 1
+    "person": 1
    },
    "id": "C73"
   },
   {
    "size": 1,
    "members": [
-    "kaogongji"
+    "fertile-crescent"
    ],
    "types": {
-    "publication": 1
+    "place": 1
    },
    "id": "C74"
   },
   {
    "size": 1,
    "members": [
-    "knossos"
+    "furniture-a-concise-history"
    ],
    "types": {
-    "place": 1
+    "publication": 1
    },
    "id": "C75"
   },
   {
    "size": 1,
    "members": [
-    "lacquerware-undated"
+    "glass"
    ],
    "types": {
-    "work": 1
+    "material": 1
    },
    "id": "C76"
   },
   {
    "size": 1,
    "members": [
-    "large-seal-script"
+    "glass-blowing"
    ],
    "types": {
-    "term": 1
+    "procedure": 1
    },
    "id": "C77"
   },
   {
    "size": 1,
    "members": [
-    "linear-a"
+    "glass-vessel-bce1500"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C78"
   },
   {
    "size": 1,
    "members": [
-    "linear-b"
+    "glassblowing-undated"
    ],
    "types": {
-    "term": 1
+    "procedure": 1
    },
    "id": "C79"
   },
   {
    "size": 1,
    "members": [
-    "longshan-culture"
+    "goths"
    ],
    "types": {
-    "term": 1
+    "group": 1
    },
    "id": "C80"
   },
   {
    "size": 1,
    "members": [
-    "lydia"
+    "greek-alphabet"
    ],
    "types": {
-    "place": 1
+    "term": 1
    },
    "id": "C81"
   },
   {
    "size": 1,
    "members": [
-    "minoan-civilization"
+    "greek-siege-engines"
    ],
    "types": {
     "term": 1
@@ -3741,27 +4606,27 @@
   {
    "size": 1,
    "members": [
-    "mohenjo-daro"
+    "greek-trireme-undated"
    ],
    "types": {
-    "place": 1
+    "work": 1
    },
    "id": "C83"
   },
   {
    "size": 1,
    "members": [
-    "mycenaean"
+    "gui-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C84"
   },
   {
    "size": 1,
    "members": [
-    "mycenaean-dagger-bce1500"
+    "gundestrup-cauldron-undated"
    ],
    "types": {
     "work": 1
@@ -3771,17 +4636,17 @@
   {
    "size": 1,
    "members": [
-    "northern-wales"
+    "guwen"
    ],
    "types": {
-    "place": 1
+    "term": 1
    },
    "id": "C86"
   },
   {
    "size": 1,
    "members": [
-    "olmec"
+    "hallstatt"
    ],
    "types": {
     "term": 1
@@ -3791,157 +4656,157 @@
   {
    "size": 1,
    "members": [
-    "oracle-bone-script"
+    "harappa"
    ],
    "types": {
-    "term": 1
+    "place": 1
    },
    "id": "C88"
   },
   {
    "size": 1,
    "members": [
-    "papyrus"
+    "harappan-culture"
    ],
    "types": {
-    "material": 1
+    "term": 1
    },
    "id": "C89"
   },
   {
    "size": 1,
    "members": [
-    "peiligang-culture"
+    "harvester-vase-bce1500"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C90"
   },
   {
    "size": 1,
    "members": [
-    "persians"
+    "hetepheres"
    ],
    "types": {
-    "group": 1
+    "person": 1
    },
    "id": "C91"
   },
   {
    "size": 1,
    "members": [
-    "phoenicia"
+    "hieratic"
    ],
    "types": {
-    "place": 1
+    "term": 1
    },
    "id": "C92"
   },
   {
    "size": 1,
    "members": [
-    "phoenician-alphabet"
+    "hittites"
    ],
    "types": {
-    "term": 1
+    "group": 1
    },
    "id": "C93"
   },
   {
    "size": 1,
    "members": [
-    "phoenicians"
+    "indus-valley-civilization"
    ],
    "types": {
-    "group": 1
+    "term": 1
    },
    "id": "C94"
   },
   {
    "size": 1,
    "members": [
-    "piece-mold-casting"
+    "invention-as-design"
    ],
    "types": {
-    "procedure": 1
+    "concept": 1
    },
    "id": "C95"
   },
   {
    "size": 1,
    "members": [
-    "plow-6000bp"
+    "iron"
    ],
    "types": {
-    "work": 1
+    "material": 1
    },
    "id": "C96"
   },
   {
    "size": 1,
    "members": [
-    "potters-wheel-undated"
+    "iron-in-sub-saharan-africa"
    ],
    "types": {
-    "work": 1
+    "publication": 1
    },
    "id": "C97"
   },
   {
    "size": 1,
    "members": [
-    "qin-dynasty"
+    "isleham"
    ],
    "types": {
-    "term": 1
+    "place": 1
    },
    "id": "C98"
   },
   {
    "size": 1,
    "members": [
-    "regular-script"
+    "kamares-ware-bce2000"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C99"
   },
   {
    "size": 1,
    "members": [
-    "sarah-allan"
+    "kaogongji"
    ],
    "types": {
-    "person": 1
+    "publication": 1
    },
    "id": "C100"
   },
   {
    "size": 1,
    "members": [
-    "scandinavia"
+    "kismos-undated"
    ],
    "types": {
-    "place": 1
+    "work": 1
    },
    "id": "C101"
   },
   {
    "size": 1,
    "members": [
-    "seal-undated"
+    "knossos"
    ],
    "types": {
-    "work": 1
+    "place": 1
    },
    "id": "C102"
   },
   {
    "size": 1,
    "members": [
-    "shang-dynasty"
+    "la-tene"
    ],
    "types": {
     "term": 1
@@ -3951,97 +4816,97 @@
   {
    "size": 1,
    "members": [
-    "small-seal-script"
+    "lacquerware-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C104"
   },
   {
    "size": 1,
    "members": [
-    "soapstone"
+    "large-seal-script"
    ],
    "types": {
-    "material": 1
+    "term": 1
    },
    "id": "C105"
   },
   {
    "size": 1,
    "members": [
-    "taotie"
+    "libelli-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C106"
   },
   {
    "size": 1,
    "members": [
-    "technology-in-the-ancient-world"
+    "linear-a"
    ],
    "types": {
-    "publication": 1
+    "term": 1
    },
    "id": "C107"
   },
   {
    "size": 1,
    "members": [
-    "the-visual-arts-a-history"
+    "linear-b"
    ],
    "types": {
-    "publication": 1
+    "term": 1
    },
    "id": "C108"
   },
   {
    "size": 1,
    "members": [
-    "trireme-undated"
+    "longshan-culture"
    ],
    "types": {
-    "work": 1
+    "term": 1
    },
    "id": "C109"
   },
   {
    "size": 1,
    "members": [
-    "tutankhamen"
+    "lydia"
    ],
    "types": {
-    "person": 1
+    "place": 1
    },
    "id": "C110"
   },
   {
    "size": 1,
    "members": [
-    "tutankhamen-throne-undated"
+    "minoan-civilization"
    ],
    "types": {
-    "work": 1
+    "term": 1
    },
    "id": "C111"
   },
   {
    "size": 1,
    "members": [
-    "tyrian-purple"
+    "mohenjo-daro"
    ],
    "types": {
-    "material": 1
+    "place": 1
    },
    "id": "C112"
   },
   {
    "size": 1,
    "members": [
-    "ubaid"
+    "mycenaean"
    ],
    "types": {
     "term": 1
@@ -4051,77 +4916,77 @@
   {
    "size": 1,
    "members": [
-    "urnfield-culture"
+    "mycenaean-dagger-bce1500"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C114"
   },
   {
    "size": 1,
    "members": [
-    "uruk"
+    "northern-wales"
    ],
    "types": {
-    "term": 1
+    "place": 1
    },
    "id": "C115"
   },
   {
    "size": 1,
    "members": [
-    "wheeled-vehicle-bce3500"
+    "olmec"
    ],
    "types": {
-    "work": 1
+    "term": 1
    },
    "id": "C116"
   },
   {
    "size": 1,
    "members": [
-    "world-history-a-new-perspective"
+    "oracle-bone-script"
    ],
    "types": {
-    "publication": 1
+    "term": 1
    },
    "id": "C117"
   },
   {
    "size": 1,
    "members": [
-    "world-history-roberts"
+    "ordinator"
    ],
    "types": {
-    "publication": 1
+    "group": 1
    },
    "id": "C118"
   },
   {
    "size": 1,
    "members": [
-    "writing-brush-undated"
+    "papyrus"
    ],
    "types": {
-    "work": 1
+    "material": 1
    },
    "id": "C119"
   },
   {
    "size": 1,
    "members": [
-    "xia-dynasty"
+    "parthenon-undated"
    ],
    "types": {
-    "term": 1
+    "work": 1
    },
    "id": "C120"
   },
   {
    "size": 1,
    "members": [
-    "yangshao-culture"
+    "peiligang-culture"
    ],
    "types": {
     "term": 1
@@ -4131,12 +4996,432 @@
   {
    "size": 1,
    "members": [
+    "persians"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C122"
+  },
+  {
+   "size": 1,
+   "members": [
+    "phoenicia"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C123"
+  },
+  {
+   "size": 1,
+   "members": [
+    "phoenician-alphabet"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C124"
+  },
+  {
+   "size": 1,
+   "members": [
+    "phoenicians"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C125"
+  },
+  {
+   "size": 1,
+   "members": [
+    "piece-mold-casting"
+   ],
+   "types": {
+    "procedure": 1
+   },
+   "id": "C126"
+  },
+  {
+   "size": 1,
+   "members": [
+    "plow-6000bp"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C127"
+  },
+  {
+   "size": 1,
+   "members": [
+    "portland-vase-0025"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C128"
+  },
+  {
+   "size": 1,
+   "members": [
+    "potters-wheel-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C129"
+  },
+  {
+   "size": 1,
+   "members": [
+    "qin-dynasty"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C130"
+  },
+  {
+   "size": 1,
+   "members": [
+    "red-figure-undated"
+   ],
+   "types": {
+    "procedure": 1
+   },
+   "id": "C131"
+  },
+  {
+   "size": 1,
+   "members": [
+    "regular-script"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C132"
+  },
+  {
+   "size": 1,
+   "members": [
+    "roman-catapults"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C133"
+  },
+  {
+   "size": 1,
+   "members": [
+    "roman-legal-system"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C134"
+  },
+  {
+   "size": 1,
+   "members": [
+    "roman-square-capitals-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C135"
+  },
+  {
+   "size": 1,
+   "members": [
+    "sarah-allan"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C136"
+  },
+  {
+   "size": 1,
+   "members": [
+    "scandinavia"
+   ],
+   "types": {
+    "place": 1
+   },
+   "id": "C137"
+  },
+  {
+   "size": 1,
+   "members": [
+    "seal-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C138"
+  },
+  {
+   "size": 1,
+   "members": [
+    "sella-curulis-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C139"
+  },
+  {
+   "size": 1,
+   "members": [
+    "shang-dynasty"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C140"
+  },
+  {
+   "size": 1,
+   "members": [
+    "slip-undated"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C141"
+  },
+  {
+   "size": 1,
+   "members": [
+    "small-seal-script"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C142"
+  },
+  {
+   "size": 1,
+   "members": [
+    "soapstone"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C143"
+  },
+  {
+   "size": 1,
+   "members": [
+    "star-and-crescent-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C144"
+  },
+  {
+   "size": 1,
+   "members": [
+    "taotie"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C145"
+  },
+  {
+   "size": 1,
+   "members": [
+    "technology-in-the-ancient-world"
+   ],
+   "types": {
+    "publication": 1
+   },
+   "id": "C146"
+  },
+  {
+   "size": 1,
+   "members": [
+    "the-visual-arts-a-history"
+   ],
+   "types": {
+    "publication": 1
+   },
+   "id": "C147"
+  },
+  {
+   "size": 1,
+   "members": [
+    "trireme-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C148"
+  },
+  {
+   "size": 1,
+   "members": [
+    "tutankhamen"
+   ],
+   "types": {
+    "person": 1
+   },
+   "id": "C149"
+  },
+  {
+   "size": 1,
+   "members": [
+    "tutankhamen-throne-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C150"
+  },
+  {
+   "size": 1,
+   "members": [
+    "tyrian-purple"
+   ],
+   "types": {
+    "material": 1
+   },
+   "id": "C151"
+  },
+  {
+   "size": 1,
+   "members": [
+    "ubaid"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C152"
+  },
+  {
+   "size": 1,
+   "members": [
+    "uncials-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C153"
+  },
+  {
+   "size": 1,
+   "members": [
+    "urnfield-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C154"
+  },
+  {
+   "size": 1,
+   "members": [
+    "uruk"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C155"
+  },
+  {
+   "size": 1,
+   "members": [
+    "vandals-franks-huns"
+   ],
+   "types": {
+    "group": 1
+   },
+   "id": "C156"
+  },
+  {
+   "size": 1,
+   "members": [
+    "wheeled-vehicle-bce3500"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C157"
+  },
+  {
+   "size": 1,
+   "members": [
+    "world-history-a-new-perspective"
+   ],
+   "types": {
+    "publication": 1
+   },
+   "id": "C158"
+  },
+  {
+   "size": 1,
+   "members": [
+    "world-history-roberts"
+   ],
+   "types": {
+    "publication": 1
+   },
+   "id": "C159"
+  },
+  {
+   "size": 1,
+   "members": [
+    "writing-brush-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C160"
+  },
+  {
+   "size": 1,
+   "members": [
+    "x-fold-chair-undated"
+   ],
+   "types": {
+    "work": 1
+   },
+   "id": "C161"
+  },
+  {
+   "size": 1,
+   "members": [
+    "xia-dynasty"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C162"
+  },
+  {
+   "size": 1,
+   "members": [
+    "yangshao-culture"
+   ],
+   "types": {
+    "term": 1
+   },
+   "id": "C163"
+  },
+  {
+   "size": 1,
+   "members": [
     "zhou-dynasty"
    ],
    "types": {
     "term": 1
    },
-   "id": "C122"
+   "id": "C164"
   }
  ],
  "pairing": [
@@ -5199,6 +6484,222 @@
    "status": "missing",
    "to_type": "term",
    "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/banausoi",
+   "to": "units/terms/makers-of-things",
+   "predicate": "member_of",
+   "inverse": "contains",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "social_form_name"
+  },
+  {
+   "from": "units/terms/makers-of-things",
+   "to": "units/terms/banausoi",
+   "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "social_form_name"
+  },
+  {
+   "from": "units/works/kylix-undated",
+   "to": "units/persons/amasis",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "artist"
+  },
+  {
+   "from": "units/works/kylix-undated",
+   "to": "units/persons/amasis",
+   "predicate": "visualized_in",
+   "inverse": "visualizes",
+   "status": "missing",
+   "to_type": "person",
+   "to_sub": "artist"
+  },
+  {
+   "from": "units/persons/amasis",
+   "to": "units/works/kylix-undated",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/persons/polykleitos",
+   "to": "units/works/spear-bearer-undated",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "other"
+  },
+  {
+   "from": "units/works/spear-bearer-undated",
+   "to": "units/persons/polykleitos",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "artist"
+  },
+  {
+   "from": "units/persons/philon",
+   "to": "units/publications/mechanike-syntaxis",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "status": "paired",
+   "to_type": "publication",
+   "to_sub": "monograph"
+  },
+  {
+   "from": "units/persons/philon",
+   "to": "units/publications/pneumatics-hero",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "status": "missing",
+   "to_type": "publication",
+   "to_sub": "monograph"
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "to": "units/works/aeolipile-undated",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/works/aeolipile-undated",
+   "to": "units/persons/hero-of-alexandria",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "theorist"
+  },
+  {
+   "from": "units/publications/pneumatics-hero",
+   "to": "units/persons/hero-of-alexandria",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "status": "missing",
+   "to_type": "person",
+   "to_sub": "theorist"
+  },
+  {
+   "from": "units/publications/mechanics-hero",
+   "to": "units/persons/hero-of-alexandria",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "status": "missing",
+   "to_type": "person",
+   "to_sub": "theorist"
+  },
+  {
+   "from": "units/works/screw-press-undated",
+   "to": "units/publications/mechanics-hero",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "status": "missing",
+   "to_type": "publication",
+   "to_sub": "monograph"
+  },
+  {
+   "from": "units/works/roman-water-mill-undated",
+   "to": "units/persons/adam-lucas",
+   "predicate": "source_of",
+   "inverse": "derived_from",
+   "status": "missing",
+   "to_type": "person",
+   "to_sub": "scholar"
+  },
+  {
+   "from": "units/places/pompeii",
+   "to": "units/works/roman-shop-signs-undated",
+   "predicate": "host_of",
+   "inverse": "hosted_by",
+   "status": "missing",
+   "to_type": "work",
+   "to_sub": "graphic"
+  },
+  {
+   "from": "units/places/pompeii",
+   "to": "units/places/vesuvius",
+   "predicate": "occurred_at",
+   "inverse": "scene_of",
+   "status": "missing",
+   "to_type": "place",
+   "to_sub": "site"
+  },
+  {
+   "from": "units/places/herculaneum",
+   "to": "units/works/roman-shop-signs-undated",
+   "predicate": "host_of",
+   "inverse": "hosted_by",
+   "status": "missing",
+   "to_type": "work",
+   "to_sub": "graphic"
+  },
+  {
+   "from": "units/terms/roman-iron-age",
+   "to": "units/terms/migration-period",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "status": "missing",
+   "to_type": "term",
+   "to_sub": "period_name"
+  },
+  {
+   "from": "units/places/byzantium",
+   "to": "units/persons/byzas",
+   "predicate": "named_after",
+   "inverse": "name_source_of",
+   "status": "missing",
+   "to_type": "person",
+   "to_sub": "other"
+  },
+  {
+   "from": "units/places/byzantium",
+   "to": "units/places/constantinople-0330",
+   "predicate": "renamed_from",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "place",
+   "to_sub": "city"
+  },
+  {
+   "from": "units/places/constantinople-0330",
+   "to": "units/places/byzantium",
+   "predicate": "renamed_from",
+   "inverse": null,
+   "status": "no_inverse",
+   "to_type": "place",
+   "to_sub": "city"
+  },
+  {
+   "from": "units/publications/mechanike-syntaxis",
+   "to": "units/persons/philon",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "engineer"
+  },
+  {
+   "from": "units/works/automatic-wine-dispenser-undated",
+   "to": "units/persons/philon",
+   "predicate": "contributed_by",
+   "inverse": "contributor_to",
+   "status": "missing",
+   "to_type": "person",
+   "to_sub": "engineer"
   }
  ],
  "bridges": [
@@ -5216,6 +6717,61 @@
    "from": "cuneiform",
    "predicate": "located_at",
    "to": "sumer"
+  },
+  {
+   "from": "philon",
+   "predicate": "author_of",
+   "to": "pneumatics-hero"
+  },
+  {
+   "from": "pneumatics-hero",
+   "predicate": "authored_by",
+   "to": "hero-of-alexandria"
+  },
+  {
+   "from": "mechanics-hero",
+   "predicate": "authored_by",
+   "to": "hero-of-alexandria"
+  },
+  {
+   "from": "screw-press-undated",
+   "predicate": "source_of",
+   "to": "mechanics-hero"
+  },
+  {
+   "from": "roman-water-mill-undated",
+   "predicate": "source_of",
+   "to": "adam-lucas"
+  },
+  {
+   "from": "pompeii",
+   "predicate": "host_of",
+   "to": "roman-shop-signs-undated"
+  },
+  {
+   "from": "pompeii",
+   "predicate": "occurred_at",
+   "to": "vesuvius"
+  },
+  {
+   "from": "herculaneum",
+   "predicate": "host_of",
+   "to": "roman-shop-signs-undated"
+  },
+  {
+   "from": "roman-iron-age",
+   "predicate": "successor_of",
+   "to": "migration-period"
+  },
+  {
+   "from": "byzantium",
+   "predicate": "named_after",
+   "to": "byzas"
+  },
+  {
+   "from": "automatic-wine-dispenser-undated",
+   "predicate": "contributed_by",
+   "to": "philon"
   }
  ]
 }

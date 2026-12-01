@@ -1777,6 +1777,596 @@
       "title": "《斜缘碗及其对公元前4千纪晚期变化与经济组织的影响》（Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.）",
       "non_factual_fields": [],
       "bibliographic_fields": []
+    },
+    {
+      "slug": "banausoi",
+      "path": "step3/build/units/terms/banausoi.md",
+      "ku_id": "units/terms/banausoi",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "手工匠人（Banausoi）（Banausoi）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "makers-of-things",
+      "path": "step3/build/units/terms/makers-of-things.md",
+      "ku_id": "units/terms/makers-of-things",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "器物制造者（Makers of things）（Makers of things）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "roman-legal-system",
+      "path": "step3/build/units/terms/roman-legal-system.md",
+      "ku_id": "units/terms/roman-legal-system",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "罗马法律体系（Roman legal system）（Roman legal system）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "invention-as-design",
+      "path": "step3/build/units/concepts/invention-as-design.md",
+      "ku_id": "units/concepts/invention-as-design",
+      "type": "concept",
+      "doc_id": "ch03",
+      "title": "发明作为设计新事物（Invention）（Invention）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kylix-undated",
+      "path": "step3/build/units/works/kylix-undated.md",
+      "ku_id": "units/works/kylix-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "基里克斯（Kylix）（Kylix）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "amphora-undated",
+      "path": "step3/build/units/works/amphora-undated.md",
+      "ku_id": "units/works/amphora-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "双耳瓶（Amphora）（Amphora）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "kismos-undated",
+      "path": "step3/build/units/works/kismos-undated.md",
+      "ku_id": "units/works/kismos-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "克里斯莫斯椅（Kismos）（Kismos）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "x-fold-chair-undated",
+      "path": "step3/build/units/works/x-fold-chair-undated.md",
+      "ku_id": "units/works/x-fold-chair-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "X型折叠椅（X-shaped folding chair）（X-shaped folding chair）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "slip-undated",
+      "path": "step3/build/units/materials/slip-undated.md",
+      "ku_id": "units/materials/slip-undated",
+      "type": "material",
+      "doc_id": "ch03",
+      "title": "化妆土（Slip）（Slip）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "red-figure-undated",
+      "path": "step3/build/units/procedures/red-figure-undated.md",
+      "ku_id": "units/procedures/red-figure-undated",
+      "type": "procedure",
+      "doc_id": "ch03",
+      "title": "红绘法（Red-figure）（Red-figure technique）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "exekias",
+      "path": "step3/build/units/persons/exekias.md",
+      "ku_id": "units/persons/exekias",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "埃克塞基亚斯（Exekias）（Exekias）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "euphronios",
+      "path": "step3/build/units/persons/euphronios.md",
+      "ku_id": "units/persons/euphronios",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "欧弗洛尼奥斯（Euphronios）（Euphronios）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "amasis",
+      "path": "step3/build/units/persons/amasis.md",
+      "ku_id": "units/persons/amasis",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "阿玛西斯（Amasis）（Amasis）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "polykleitos",
+      "path": "step3/build/units/persons/polykleitos.md",
+      "ku_id": "units/persons/polykleitos",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "波留克列特斯（Polykleitos）（Polykleitos）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "spear-bearer-undated",
+      "path": "step3/build/units/works/spear-bearer-undated.md",
+      "ku_id": "units/works/spear-bearer-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "执矛人（Spear Bearer）（Spear Bearer）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "parthenon-undated",
+      "path": "step3/build/units/works/parthenon-undated.md",
+      "ku_id": "units/works/parthenon-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "帕特农神庙（Parthenon）（Parthenon）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "philon",
+      "path": "step3/build/units/persons/philon.md",
+      "ku_id": "units/persons/philon",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "菲隆（Philon）（Philon）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ctesibius",
+      "path": "step3/build/units/persons/ctesibius.md",
+      "ku_id": "units/persons/ctesibius",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "特西比乌斯（Ctesibius）（Ctesibius）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "archimedes",
+      "path": "step3/build/units/persons/archimedes.md",
+      "ku_id": "units/persons/archimedes",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "阿基米德（Archimedes）（Archimedes）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "hero-of-alexandria",
+      "path": "step3/build/units/persons/hero-of-alexandria.md",
+      "ku_id": "units/persons/hero-of-alexandria",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "希罗（Hero of Alexandria）（Hero of Alexandria）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "aeolipile-undated",
+      "path": "step3/build/units/works/aeolipile-undated.md",
+      "ku_id": "units/works/aeolipile-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "汽转球（Aeolipile）（Aeolipile）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "pneumatics-hero",
+      "path": "step3/build/units/publications/pneumatics-hero.md",
+      "ku_id": "units/publications/pneumatics-hero",
+      "type": "publication",
+      "doc_id": "ch03",
+      "title": "《气体力学》（Pneumatics）（Pneumatics）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mechanics-hero",
+      "path": "step3/build/units/publications/mechanics-hero.md",
+      "ku_id": "units/publications/mechanics-hero",
+      "type": "publication",
+      "doc_id": "ch03",
+      "title": "《力学》（Mechanics）（Mechanics）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "screw-press-undated",
+      "path": "step3/build/units/works/screw-press-undated.md",
+      "ku_id": "units/works/screw-press-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "螺旋压榨机（Screw press）（Screw press）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "greek-siege-engines",
+      "path": "step3/build/units/terms/greek-siege-engines.md",
+      "ku_id": "units/terms/greek-siege-engines",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "希腊攻城机器（Greek siege engines）（Greek siege engines）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "greek-trireme-undated",
+      "path": "step3/build/units/works/greek-trireme-undated.md",
+      "ku_id": "units/works/greek-trireme-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "三排桨座战船（Trireme）（Trireme）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "greek-alphabet",
+      "path": "step3/build/units/terms/greek-alphabet.md",
+      "ku_id": "units/terms/greek-alphabet",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "希腊字母（Greek alphabet）（Greek alphabet）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "uncials-undated",
+      "path": "step3/build/units/works/uncials-undated.md",
+      "ku_id": "units/works/uncials-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "安色尔字体（Uncials）（Uncials）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "roman-water-mill-undated",
+      "path": "step3/build/units/works/roman-water-mill-undated.md",
+      "ku_id": "units/works/roman-water-mill-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "罗马直轮水磨（Roman water mill）（Roman water mill）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "adam-lucas",
+      "path": "step3/build/units/persons/adam-lucas.md",
+      "ku_id": "units/persons/adam-lucas",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "亚当·卢卡斯（Adam Lucas）（Adam Lucas）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "crosby-garret-helmet-undated",
+      "path": "step3/build/units/works/crosby-garret-helmet-undated.md",
+      "ku_id": "units/works/crosby-garret-helmet-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "克罗斯比·加勒特头盔（Crosby Garret Helmet）（Crosby Garret Helmet）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "roman-catapults",
+      "path": "step3/build/units/terms/roman-catapults.md",
+      "ku_id": "units/terms/roman-catapults",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "罗马弹射器（Roman catapults）（Roman catapults）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "glassblowing-undated",
+      "path": "step3/build/units/procedures/glassblowing-undated.md",
+      "ku_id": "units/procedures/glassblowing-undated",
+      "type": "procedure",
+      "doc_id": "ch03",
+      "title": "玻璃吹制（Glassblowing）（Glassblowing）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "portland-vase-0025",
+      "path": "step3/build/units/works/portland-vase-0025.md",
+      "ku_id": "units/works/portland-vase-0025",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "波特兰花瓶（Portland Vase）（Portland Vase）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "sella-curulis-undated",
+      "path": "step3/build/units/works/sella-curulis-undated.md",
+      "ku_id": "units/works/sella-curulis-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "克尔利斯椅（Sella curulis）（Sella curulis）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "roman-shop-signs-undated",
+      "path": "step3/build/units/works/roman-shop-signs-undated.md",
+      "ku_id": "units/works/roman-shop-signs-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "罗马商铺标识（Roman shop signs）（Roman shop signs）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "libelli-undated",
+      "path": "step3/build/units/works/libelli-undated.md",
+      "ku_id": "units/works/libelli-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "罗马海报（Libelli）（Libelli）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "ordinator",
+      "path": "step3/build/units/groups/ordinator.md",
+      "ku_id": "units/groups/ordinator",
+      "type": "group",
+      "doc_id": "ch03",
+      "title": "造字师（Ordinator）（Ordinator）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "roman-square-capitals-undated",
+      "path": "step3/build/units/works/roman-square-capitals-undated.md",
+      "ku_id": "units/works/roman-square-capitals-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "罗马方块大写字母（Roman square capitals）（Roman square capitals）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "capitalis-rustica-undated",
+      "path": "step3/build/units/works/capitalis-rustica-undated.md",
+      "ku_id": "units/works/capitalis-rustica-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "简写大写字体（Capitalis rustica）（Capitalis rustica）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "pompeii",
+      "path": "step3/build/units/places/pompeii.md",
+      "ku_id": "units/places/pompeii",
+      "type": "place",
+      "doc_id": "ch03",
+      "title": "庞贝（Pompeii）（Pompeii）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "herculaneum",
+      "path": "step3/build/units/places/herculaneum.md",
+      "ku_id": "units/places/herculaneum",
+      "type": "place",
+      "doc_id": "ch03",
+      "title": "赫库兰尼姆（Herculaneum）（Herculaneum）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vesuvius",
+      "path": "step3/build/units/places/vesuvius.md",
+      "ku_id": "units/places/vesuvius",
+      "type": "place",
+      "doc_id": "ch03",
+      "title": "维苏威火山（Mt. Vesuvius）（Mt. Vesuvius）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "cumaean-alphabet",
+      "path": "step3/build/units/terms/cumaean-alphabet.md",
+      "ku_id": "units/terms/cumaean-alphabet",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "库迈字母（Cumaean alphabet）（Cumaean alphabet）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "hallstatt",
+      "path": "step3/build/units/terms/hallstatt.md",
+      "ku_id": "units/terms/hallstatt",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "哈尔斯塔特文化（Hallstatt culture）（Hallstatt culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "la-tene",
+      "path": "step3/build/units/terms/la-tene.md",
+      "ku_id": "units/terms/la-tene",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "拉坦诺文化（La Tène culture）（La Tène culture）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "gundestrup-cauldron-undated",
+      "path": "step3/build/units/works/gundestrup-cauldron-undated.md",
+      "ku_id": "units/works/gundestrup-cauldron-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "古讷斯楚普大锅（Gundestrup Cauldron）（Gundestrup Cauldron）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "celts",
+      "path": "step3/build/units/groups/celts.md",
+      "ku_id": "units/groups/celts",
+      "type": "group",
+      "doc_id": "ch03",
+      "title": "凯尔特人（Celts）（Celts）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "migration-period",
+      "path": "step3/build/units/terms/migration-period.md",
+      "ku_id": "units/terms/migration-period",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "欧洲民族大迁徙时期（Migration Period）（Migration Period）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "roman-iron-age",
+      "path": "step3/build/units/terms/roman-iron-age.md",
+      "ku_id": "units/terms/roman-iron-age",
+      "type": "term",
+      "doc_id": "ch03",
+      "title": "罗马铁器时代（Roman Iron Age）（Roman Iron Age）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "goths",
+      "path": "step3/build/units/groups/goths.md",
+      "ku_id": "units/groups/goths",
+      "type": "group",
+      "doc_id": "ch03",
+      "title": "哥特人（Goths）（Goths）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "vandals-franks-huns",
+      "path": "step3/build/units/groups/vandals-franks-huns.md",
+      "ku_id": "units/groups/vandals-franks-huns",
+      "type": "group",
+      "doc_id": "ch03",
+      "title": "汪达尔人、法兰克人与匈奴人（Vandals, Franks and Huns）（Vandals, Franks and Huns）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "byzantium",
+      "path": "step3/build/units/places/byzantium.md",
+      "ku_id": "units/places/byzantium",
+      "type": "place",
+      "doc_id": "ch03",
+      "title": "拜占庭（Byzantium）（Byzantium）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "byzas",
+      "path": "step3/build/units/persons/byzas.md",
+      "ku_id": "units/persons/byzas",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "拜占斯（Byzas）（Byzas）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "constantine",
+      "path": "step3/build/units/persons/constantine.md",
+      "ku_id": "units/persons/constantine",
+      "type": "person",
+      "doc_id": "ch03",
+      "title": "康斯坦丁大帝（Constantine the Great）（Constantine the Great）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "constantinople-0330",
+      "path": "step3/build/units/places/constantinople-0330.md",
+      "ku_id": "units/places/constantinople-0330",
+      "type": "place",
+      "doc_id": "ch03",
+      "title": "君士坦丁堡（Constantinople）（Constantinople）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "star-and-crescent-undated",
+      "path": "step3/build/units/works/star-and-crescent-undated.md",
+      "ku_id": "units/works/star-and-crescent-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "星月市徽（Star and crescent emblem）（Star and crescent emblem）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "mechanike-syntaxis",
+      "path": "step3/build/units/publications/mechanike-syntaxis.md",
+      "ku_id": "units/publications/mechanike-syntaxis",
+      "type": "publication",
+      "doc_id": "ch03",
+      "title": "《力学纲要》（Mechanike Syntaxis）（Mechanike Syntaxis）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
+    },
+    {
+      "slug": "automatic-wine-dispenser-undated",
+      "path": "step3/build/units/works/automatic-wine-dispenser-undated.md",
+      "ku_id": "units/works/automatic-wine-dispenser-undated",
+      "type": "work",
+      "doc_id": "ch03",
+      "title": "自动酒壶装置（Automatic wine dispenser）（Automatic wine dispenser）",
+      "non_factual_fields": [],
+      "bibliographic_fields": []
     }
   ],
   "rows": [
