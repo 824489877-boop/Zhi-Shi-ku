@@ -4,7 +4,7 @@
 >
 > 类型目录：`catalog/types.json`｜域画像：`profile/design-history.json`｜裁决输入：`step4/inputs/*.json`
 >
-> 生成器：`step4/boundary.py`｜生成日期：2026-11-27｜输入指纹：`b09b6e0a3766`
+> 生成器：`step4/boundary.py`｜输入指纹：`b09b6e0a3766`
 
 ## 1. A1 说明完整度：每类都要有回答、判据、边界、本域口径
 

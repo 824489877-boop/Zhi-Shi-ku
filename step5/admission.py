@@ -32,7 +32,6 @@ import hashlib
 import json
 import re
 import sys
-from datetime import date
 from pathlib import Path
 
 PKG = Path(__file__).resolve().parent.parent
@@ -62,8 +61,7 @@ def md_table(headers: list[str], rows: list[list]) -> str:
 
 def header(title: str, subtitle: str, digest: str) -> str:
     return (f"# {title}\n\n> {subtitle}\n>\n"
-            f"> 生成器：`step5/admission.py`｜生成日期：{date.today().isoformat()}"
-            f"｜输入指纹：`{digest[:12]}`\n")
+            f"> 生成器：`step5/admission.py`｜输入指纹：`{digest[:12]}`\n")
 
 
 def norm_ws(s: str) -> str:

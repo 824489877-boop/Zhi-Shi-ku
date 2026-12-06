@@ -4,7 +4,7 @@
 >
 > 域画像：`profile/design-history.json`｜类型目录：`catalog/types.json`｜元数据：`catalog/metadata.json`
 >
-> 生成器：`adapt.py`｜生成日期：2026-11-27｜输入指纹：`5ded3d8e4c2d`
+> 生成器：`adapt.py`｜输入指纹：`5ded3d8e4c2d`
 >
 > **本文件为生成物，请勿手改。修改输入后运行 `python adapt.py`。**
 

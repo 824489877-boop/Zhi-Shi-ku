@@ -34,7 +34,6 @@ import hashlib
 import json
 import re
 import sys
-from datetime import date
 from pathlib import Path
 
 PKG = Path(__file__).resolve().parent.parent
@@ -300,8 +299,7 @@ def head(ctx: Ctx, title: str, note: str) -> str:
     return (f"# {title}\n\n> {note}\n>\n"
             f"> 类型目录：`catalog/types.json`｜域画像：`profile/design-history.json`"
             f"｜裁决输入：`step4/inputs/*.json`\n>\n"
-            f"> 生成器：`step4/boundary.py`｜生成日期：{date.today().isoformat()}"
-            f"｜输入指纹：`{ctx.digest}`\n")
+            f"> 生成器：`step4/boundary.py`｜输入指纹：`{ctx.digest}`\n")
 
 
 def doc_audit(ctx: Ctx) -> str:
@@ -596,7 +594,6 @@ def build() -> dict[Path, str]:
     ctx = Ctx()
     audit_rows = audit(ctx)
     summary = {
-        "generated": date.today().isoformat(),
         "fingerprint": ctx.digest,
         "types": len(ctx.active),
         "sub_types": sum(len(t["sub_types"]) for t in ctx.active),

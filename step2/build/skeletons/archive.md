@@ -13,8 +13,8 @@ sources:
       doc_id: "<来源标识>"
       source_file: "<实际来源文件路径>"
       source_span: "<行段；印刷页>"
-created: "2026-11-27"
-updated: "2026-11-27"
+created: "<建卡当天，如 2026-12-02>"
+updated: "<建卡当天，如 2026-12-02>"
 ---
 
 <!-- 档案｜03-knowledge/units/archives/｜骨架由 build_instances.py 生成，只含字段名，不含任何事实 -->

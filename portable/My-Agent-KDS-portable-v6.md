@@ -1854,7 +1854,7 @@ evd-oldowan-001:
 
 四问有一问答不上，就不要交。
 
-> 本批语料：51 张卡、441 条陈述、377 条证据、
+> 本批语料：1503 张卡、6007 条陈述、5402 条证据、
 > 1 组组合。逐卡账见 `61-evidence-report.md`；状态怎么算、差异怎么判，见第 14 章。
 
 ---
@@ -1871,7 +1871,7 @@ evd-oldowan-001:
 |---|---|---|---|
 | `evidence_status` | 有没有证据、够不够独立 | 陈述级判读 + 证据判读 + 独立性分组 | `unverified` / `source_backed` / `partially_verified` / `externally_verified` |
 | `confidence` | 有没有缺口 | 未闭合字段 + 未录入字段 | `low` / `medium` / `high` |
-| `source_count` | 有几个来源 | 不同 `source_id` 计数 | 整数 |
+| `source_count` | 有几个来源 | 不同 `source_id` 计数；无证据行时取 frontmatter `sources` 条数 | 整数 |
 
 **两件事不合并**。一张卡可以 `source_backed` 而 `confidence: low`——证据成立，
 但还有字段没录。反过来 `unverified` + `high` 不存在：没证据就是有缺口。
@@ -1940,7 +1940,7 @@ evd-oldowan-001:
 
 | 项 | 值 |
 |---|---|
-| 卡 | 51 |
+| 卡 | 1503 |
 | 当前与派生不一致 | 0 |
 | 可达最高状态 | `source_backed`（本批只有一个独立性分组） |
 

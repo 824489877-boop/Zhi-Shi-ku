@@ -29,7 +29,6 @@ import hashlib
 import json
 import re
 import sys
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -307,8 +306,7 @@ def header(title: str, subtitle: str, profile: dict, digest: str, step: str) -> 
     return (f"# {title}\n\n> {subtitle}\n>\n"
             f"> 域画像：`profile/{profile['profile_id']}.json`｜类型目录：`catalog/types.json`"
             f"｜源抽取：`step2/extracted/sources.json`\n>\n"
-            f"> 生成器：`step2/build_instances.py`｜{step}｜生成日期：{date.today().isoformat()}"
-            f"｜输入指纹：`{digest[:12]}`\n")
+            f"> 生成器：`step2/build_instances.py`｜{step}｜输入指纹：`{digest[:12]}`\n")
 
 
 def section_rows(metadata: dict, info_parts: dict) -> list[dict]:
@@ -637,8 +635,8 @@ def skeleton(tid: str, m: dict, metadata: dict, src: dict, profile: dict) -> str
              '      doc_id: "<来源标识>"',
              '      source_file: "<实际来源文件路径>"',
              '      source_span: "<行段；印刷页>"',
-             'created: "' + date.today().isoformat() + '"',
-             'updated: "' + date.today().isoformat() + '"',
+             'created: "<建卡当天，如 2026-12-02>"',
+             'updated: "<建卡当天，如 2026-12-02>"',
              "---",
              "",
              f"<!-- {m['zh']}｜{m['volume']['catalog_dir'] or '目录待定'}｜骨架由 build_instances.py 生成，只含字段名，不含任何事实 -->",

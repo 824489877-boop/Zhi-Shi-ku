@@ -118,7 +118,11 @@ def main() -> int:
             print("  - %s：%s" % (r["label"], first[0] if first else "（无输出）"))
             print("    修法：先跑 `python %s` 重算，仍失败再看上面的输出。" % r["label"])
         return 1
-    print("\n这版是干净的：产物无漂移、七项门禁零错零提示、改值必被抓。")
+    if warn:
+        print(f"\n这版是干净的：产物无漂移、六项门禁零错误、改值必被抓。"
+              f"另有 {warn} 条提示——是内容欠账（有值无证据行等），不是错。")
+    else:
+        print("\n这版是干净的：产物无漂移、六项门禁零错零提示、改值必被抓。")
     return 0
 
 

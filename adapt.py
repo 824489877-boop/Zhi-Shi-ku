@@ -28,7 +28,6 @@ import argparse
 import hashlib
 import json
 import sys
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -77,8 +76,7 @@ def doc_header(title: str, subtitle: str, profile: dict, digest: str, extra: str
         f"> {subtitle}\n>\n"
         f"> 域画像：`profile/{profile['profile_id']}.json`｜类型目录：`catalog/types.json`"
         f"｜元数据：`catalog/metadata.json`\n>\n"
-        f"> 生成器：`adapt.py`｜生成日期：{date.today().isoformat()}"
-        f"｜输入指纹：`{digest[:12]}`\n>\n"
+        f"> 生成器：`adapt.py`｜输入指纹：`{digest[:12]}`\n>\n"
         f"> **本文件为生成物，请勿手改。修改输入后运行 `python adapt.py`。**"
         f"{extra}\n"
     )
