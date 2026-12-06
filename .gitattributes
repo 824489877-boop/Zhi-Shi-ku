@@ -1,0 +1,10 @@
+# 统一换行符：仓库只存 LF，检出也是 LF。
+#
+# 为什么必须钉死：`step3/make_test_kit.py` 用 `read_bytes()` 算 chapter/contract 的
+# sha256，并写进 manifest.json；`--check` 再拿同一个哈希比对。若某台机器按
+# core.autocrlf=true 检出成 CRLF，哈希就变了，测试包会报「变 manifest.json」——
+# 那是换行符差异，不是内容漂移。
+#
+# `text=auto` 让 Git 自己判断哪些是文本、哪些是二进制；`eol=lf` 保证检出后
+# 一律 LF。本仓库当前只有 md/json/py/html/yml/jsonl，没有二进制。
+* text=auto eol=lf
