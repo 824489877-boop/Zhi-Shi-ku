@@ -185,10 +185,12 @@ python check_pipeline.py     # 23 项：16 个生成物 + 6 个门禁 + 1 个反
 - **门禁提示 = 内容欠账**（`[E10]` 有值无证据行之类），不挡重建，但做完才算真的闭合。
 - `--check` 就是「产物是否等于输入算出来的样子」，防止手改产物后被当成真的。
 
-当前基线：**23 项全过，门禁错误 0，提示 531**（提示集中在 ch02 那批零证据旧卡）。
-要逐条清这些提示，先跑 `python step6/checks/list_backlog.py`：它按卡聚合 E10，
+当前基线：**23 项全过，门禁错误 0，提示 61**（conditional 57 + optional 4；core 已清零）。
+要清这些非核心提示，先跑 `python step6/checks/list_backlog.py`：它按卡聚合 E10，
 标出每条待补字段的级别（core 才卡住 `source_backed`）和卡内已记跨度，
 输出 `reports/backlog-<日期>.md` 与同名 `.csv`，补完再跑一次就能看到剩余条数。
+批量补的时候用 `step6/checks/draft_evidence.py` 生成草稿（自动取逐字整句并分 A/B/C 档），
+再用 `apply_drafts.py` 合并；C 档要人工重挑引文，不要盲合。
 产物**不写生成日期**：同一份输入今天跑和下周跑必须逐字节相同，否则 `--check`
 每天都会判一次假漂移，真漂移就没人看了。要看产物是什么时候生成的，查 git 历史；
 要认身份，看抬头里的输入指纹。卡上的 `created` / `updated` 是真实建卡日期，另算。

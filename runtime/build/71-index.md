@@ -8,7 +8,7 @@
 |---|---|
 | 卡片 | 1552 |
 | 陈述 | 6101 |
-| 证据行 | 5496 |
+| 证据行 | 5965 |
 | 关系边 | 140 |
 | 索引词 | 45298 |
 
@@ -17,18 +17,18 @@
 | 类型 | 卡 | 陈述 | 证据 | 关系边 | 状态 |
 |---|---|---|---|---|---|
 | concept | 2 | 13 | 16 | 2 | source_backed 2 |
-| event | 4 | 10 | 6 | 0 | source_backed 3、unverified 1 |
-| group | 23 | 81 | 63 | 1 | source_backed 18、unverified 5 |
+| event | 4 | 10 | 9 | 0 | source_backed 3、unverified 1 |
+| group | 23 | 81 | 73 | 1 | source_backed 18、unverified 5 |
 | institution | 370 | 1456 | 1456 | 2 | source_backed 329、unverified 41 |
-| material | 12 | 48 | 25 | 5 | source_backed 6、unverified 6 |
+| material | 12 | 48 | 49 | 5 | source_backed 6、unverified 6 |
 | movement | 50 | 198 | 198 | 0 | source_backed 47、unverified 3 |
-| person | 500 | 1798 | 1768 | 13 | source_backed 448、unverified 52 |
-| place | 42 | 145 | 94 | 17 | source_backed 25、unverified 17 |
-| procedure | 20 | 79 | 71 | 2 | source_backed 16、unverified 4 |
-| publication | 339 | 1275 | 1223 | 4 | source_backed 264、unverified 75 |
+| person | 500 | 1798 | 1791 | 13 | source_backed 448、unverified 52 |
+| place | 42 | 145 | 146 | 17 | source_backed 26、unverified 16 |
+| procedure | 20 | 79 | 78 | 2 | source_backed 16、unverified 4 |
+| publication | 339 | 1275 | 1271 | 4 | source_backed 269、unverified 70 |
 | taxon | 3 | 17 | 16 | 6 | source_backed 3 |
-| term | 85 | 411 | 221 | 42 | source_backed 42、unverified 43 |
-| work | 102 | 570 | 339 | 46 | source_backed 60、unverified 42 |
+| term | 85 | 411 | 371 | 42 | source_backed 43、unverified 42 |
+| work | 102 | 570 | 491 | 46 | source_backed 60、unverified 42 |
 
 ## 状态分布
 
@@ -39,8 +39,8 @@
 
 | evidence_status | 卡 |
 |---|---|
-| `source_backed` | 1263 |
-| `unverified` | 289 |
+| `source_backed` | 1270 |
+| `unverified` | 282 |
 
 软缺口最多的 8 张（缺口只降 confidence，不是错误）：
 

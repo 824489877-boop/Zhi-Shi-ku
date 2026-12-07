@@ -1,531 +1,62 @@
 序号,章,卡 slug,标题,类型,待补字段,级别,卡内已记跨度,当前值,卡文件,状态
-1,ch02,a-short-history-of-africa,《非洲简史》（A Short History of Africa）,publication,bibliographic_boundary,core,S1 §著作,本卡是《非洲简史》这一著作（参考文献）,step3/build/units/publications/a-short-history-of-africa.md,待补
-2,ch02,a-short-history-of-africa,《非洲简史》（A Short History of Africa）,publication,publication_place,core,S1 §著作,Baltimore,step3/build/units/publications/a-short-history-of-africa.md,待补
-3,ch02,a-short-history-of-africa,《非洲简史》（A Short History of Africa）,publication,publication_year,core,S1 §著作,1962,step3/build/units/publications/a-short-history-of-africa.md,待补
-4,ch02,a-short-history-of-africa,《非洲简史》（A Short History of Africa）,publication,publisher,core,S1 §著作,Penguin Books (Penguin African Library),step3/build/units/publications/a-short-history-of-africa.md,待补
-5,ch02,a-short-history-of-africa,《非洲简史》（A Short History of Africa）,publication,title_original,core,S1 §著作,A Short History of Africa,step3/build/units/publications/a-short-history-of-africa.md,待补
-6,ch02,aegean-civilization,爱琴海文明（Aegean civilization）,term,boundary_note,core,S1 §爱琴海文明 ¶1,本卡是爱琴海文明这一总称，不是基克拉迪/克里特/迈锡尼（另建卡）,step3/build/units/terms/aegean-civilization.md,待补
-7,ch02,aegean-civilization,爱琴海文明（Aegean civilization）,term,distinctions,core,S1 §爱琴海文明 ¶1,由基克拉迪、克里特（米诺斯）、迈锡尼三支组成（各自另建卡）,step3/build/units/terms/aegean-civilization.md,待补
-8,ch02,aegean-civilization,爱琴海文明（Aegean civilization）,term,scope_note,core,S1 §爱琴海文明 ¶1,包含基克拉迪群岛及其他岛屿、克里特岛和希腊大陆,step3/build/units/terms/aegean-civilization.md,待补
-9,ch02,aegean-civilization,爱琴海文明（Aegean civilization）,term,term_zh,core,S1 §爱琴海文明 ¶1,爱琴海文明,step3/build/units/terms/aegean-civilization.md,待补
-10,ch02,aegean-civilization,爱琴海文明（Aegean civilization）,term,usage_history,core,S1 §爱琴海文明 ¶5,到公元前1200年因政治经济不稳定开始衰落；公元前900年左右希腊再次崛起,step3/build/units/terms/aegean-civilization.md,待补
-11,ch02,ahiram,阿希雷姆（Ahiram）,person,boundary_note,core,S1 §腓尼基 ¶8,本卡是阿希雷姆本人，不是阿希雷姆石棺（work 另建卡），不是比布鲁斯（place 另建卡）,step3/build/units/persons/ahiram.md,待补
-12,ch02,ahiram,阿希雷姆（Ahiram）,person,major_contributions,core,S1 §腓尼基 ¶8,其石棺刻有现存最早的腓尼基字母，可追溯到公元前11世纪,step3/build/units/persons/ahiram.md,待补
-13,ch02,ahiram,阿希雷姆（Ahiram）,person,occupation,core,S1 §腓尼基 ¶8,比布鲁斯国王,step3/build/units/persons/ahiram.md,待补
-14,ch02,art-history,《艺术史》（Art History）,publication,bibliographic_boundary,core,S1 §著作,本卡是《艺术史》这一著作（参考文献）,step3/build/units/publications/art-history.md,待补
-15,ch02,art-history,《艺术史》（Art History）,publication,contents,core,S1 §文献综述 ¶1,为本章的叙述框架构建提供帮助,step3/build/units/publications/art-history.md,待补
-16,ch02,art-history,《艺术史》（Art History）,publication,publication_place,core,S1 §著作,New York,step3/build/units/publications/art-history.md,待补
-17,ch02,art-history,《艺术史》（Art History）,publication,publication_year,core,S1 §著作,1995,step3/build/units/publications/art-history.md,待补
-18,ch02,art-history,《艺术史》（Art History）,publication,publisher,core,S1 §著作,Harry N. Abrams,step3/build/units/publications/art-history.md,待补
-19,ch02,art-history,《艺术史》（Art History）,publication,title_original,core,S1 §著作,Art History,step3/build/units/publications/art-history.md,待补
-20,ch02,assyrians,亚述人（Assyrians）,group,boundary_note,core,S1 §美索不达米亚 ¶22,本卡是亚述人族群，不是铁（material 另建卡），不是战车（work 另建卡）,step3/build/units/groups/assyrians.md,待补
-21,ch02,assyrians,亚述人（Assyrians）,group,group_name_zh,core,S1 §美索不达米亚 ¶22,亚述人,step3/build/units/groups/assyrians.md,待补
-22,ch02,banpo,半坡（Banpo）,place,boundary_note,core,S1 §中国 ¶2,本卡是半坡这一遗址，不是仰韶文化（term 另建卡），不是半坡陶器符号（不单列）,step3/build/units/places/banpo.md,待补
-23,ch02,banpo,半坡（Banpo）,place,modern_name,core,S1 §中国 ¶2,半坡，位于西安东部,step3/build/units/places/banpo.md,待补
-24,ch02,banpo,半坡（Banpo）,place,period_role,core,S1 §中国 ¶2,存在致力于陶瓷制造的特殊地区；碗边抽象符号（早期汉字/部落图腾/陶工标志/纯装饰，有争议）,step3/build/units/places/banpo.md,待补
-25,ch02,battle-of-kadesh-bce1274,卡迭石之战（Battle of Kadesh）,event,boundary_note,core,S1 §美索不达米亚 ¶22,本卡是卡迭石之战这一事件，不是赫梯人（group 另建卡），不是战车（work 另建卡）,step3/build/units/events/battle-of-kadesh-bce1274.md,待补
-26,ch02,battle-of-kadesh-bce1274,卡迭石之战（Battle of Kadesh）,event,event_zh,core,S1 §美索不达米亚 ¶22,卡迭石之战,step3/build/units/events/battle-of-kadesh-bce1274.md,待补
-27,ch02,battle-of-kadesh-bce1274,卡迭石之战（Battle of Kadesh）,event,process,core,S1 §美索不达米亚 ¶22,赫梯人对抗埃及人，部署5000到6000辆战车用于进攻,step3/build/units/events/battle-of-kadesh-bce1274.md,待补
-28,ch02,bevelled-rim-bowls,《斜缘碗及其对公元前4千纪晚期变化与经济组织的影响》（Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.）,publication,bibliographic_boundary,core,S1 §论文,本卡是托马斯·怀特·比尔的论文（参考文献）,step3/build/units/publications/bevelled-rim-bowls.md,待补
-29,ch02,bevelled-rim-bowls,《斜缘碗及其对公元前4千纪晚期变化与经济组织的影响》（Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.）,publication,publication_year,core,S1 §论文,1978,step3/build/units/publications/bevelled-rim-bowls.md,待补
-30,ch02,bevelled-rim-bowls,《斜缘碗及其对公元前4千纪晚期变化与经济组织的影响》（Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.）,publication,title_original,core,S1 §论文,Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,step3/build/units/publications/bevelled-rim-bowls.md,待补
-31,ch02,bireme-undated,双排桨快艇（型制）,work,format_structure,core,S1 §腓尼基 ¶2–3,每边 15 到 25 个桨手；船首配锋利金属尖钉；配有桅杆和船帆,step3/build/units/works/bireme-undated.md,待补
-32,ch02,bireme-undated,双排桨快艇（型制）,work,function_use,core,S1 §腓尼基 ¶2–3,战船；有限空间内把桨手数量增加为二倍以增航速；无风时命桨手划船,step3/build/units/works/bireme-undated.md,待补
-33,ch02,bireme-undated,双排桨快艇（型制）,work,instance_boundary,core,S1 §腓尼基 ¶2–3,本卡是双排桨快艇型制，不是三排桨座战船（work 另建卡），不是腓尼基人（group 另建卡）,step3/build/units/works/bireme-undated.md,待补
-34,ch02,bireme-undated,双排桨快艇（型制）,work,title_original,core,S1 §腓尼基 ¶2,双排桨快艇,step3/build/units/works/bireme-undated.md,待补
-35,ch02,book-of-the-dead-undated,《死亡之书》（Book of the Dead）,work,format_structure,core,S1 §埃及 ¶6,埃及卷轴；象形文字文本配有限有色颜料的图片,step3/build/units/works/book-of-the-dead-undated.md,待补
-36,ch02,book-of-the-dead-undated,《死亡之书》（Book of the Dead）,work,function_use,core,S1 §埃及 ¶6,放置于死者陵墓，帮助死者在来世渡过难关的咒语,step3/build/units/works/book-of-the-dead-undated.md,待补
-37,ch02,book-of-the-dead-undated,《死亡之书》（Book of the Dead）,work,instance_boundary,core,S1 §埃及 ¶6,本卡是《死亡之书》这一卷轴，不是埃及卷轴型制（并入书卡），不是象形文字（term 另建卡）,step3/build/units/works/book-of-the-dead-undated.md,待补
-38,ch02,book-of-the-dead-undated,《死亡之书》（Book of the Dead）,work,significance,core,S1 §埃及 ¶6,最著名的埃及卷轴；文本与图片组合，图像补充抽象象形文字符号,step3/build/units/works/book-of-the-dead-undated.md,待补
-39,ch02,book-of-the-dead-undated,《死亡之书》（Book of the Dead）,work,title_original,core,S1 §埃及 ¶6,《死亡之书》（Book of the Dead）,step3/build/units/works/book-of-the-dead-undated.md,待补
-40,ch02,book-undated,书（型制）,work,format_structure,core,S1 §埃及 ¶5,过渡形式是埃及卷轴,step3/build/units/works/book-undated.md,待补
-41,ch02,book-undated,书（型制）,work,function_use,core,S1 §埃及 ¶5,保存信息,step3/build/units/works/book-undated.md,待补
-42,ch02,book-undated,书（型制）,work,instance_boundary,core,S1 §埃及 ¶5,本卡是「书」这一型制，不是纸莎草纸（material 另建卡），不是某一部具体的书,step3/build/units/works/book-undated.md,待补
-43,ch02,book-undated,书（型制）,work,medium_material,core,S1 §埃及 ¶5,纸莎草纸,step3/build/units/works/book-undated.md,待补
-44,ch02,book-undated,书（型制）,work,title_original,core,S1 §埃及 ¶5,书,step3/build/units/works/book-undated.md,待补
-45,ch02,bronze,青铜（Bronze）,material,applications,core,S1 §美索不达米亚 ¶6,公元前3000年苏美尔人引进青铜刀片，提高犁的效率,step3/build/units/materials/bronze.md,待补
-46,ch02,bronze,青铜（Bronze）,material,boundary_note,core,S1 §美索不达米亚 ¶6、¶22,本卡是青铜这一材料，不是铁（material 另建卡）；「铜」是源内与之对照的较软金属，不并入本卡,step3/build/units/materials/bronze.md,待补
-47,ch02,bronze,青铜（Bronze）,material,material_name_zh,core,S1 §美索不达米亚 ¶6,青铜,step3/build/units/materials/bronze.md,待补
-48,ch02,bronze-script,金文（bronze script）,term,boundary_note,core,S1 §中国 ¶16,本卡是金文这一文字，不是甲骨文（term 另建卡）,step3/build/units/terms/bronze-script.md,待补
-49,ch02,bronze-script,金文（bronze script）,term,definition,core,S1 §中国 ¶16,雕镌在鼎等青铜器上的文字（青铜器上的文字）,step3/build/units/terms/bronze-script.md,待补
-50,ch02,bronze-script,金文（bronze script）,term,term_zh,core,S1 §中国 ¶16,金文,step3/build/units/terms/bronze-script.md,待补
-51,ch02,bronze-script,金文（bronze script）,term,usage_history,core,S1 §中国 ¶16,还出现在钱币和印章上,step3/build/units/terms/bronze-script.md,待补
-52,ch02,byblos,比布鲁斯（Byblos）,place,boundary_note,core,S1 §腓尼基 ¶1、¶8,本卡是城市，不是阿希雷姆（person 另建卡），不是阿希雷姆石棺（work 另建卡）,step3/build/units/places/byblos.md,待补
-53,ch02,byblos,比布鲁斯（Byblos）,place,modern_name,core,S1 §腓尼基 ¶1,比布鲁斯，腓尼基的主要城市之一,step3/build/units/places/byblos.md,待补
-54,ch02,byblos,比布鲁斯（Byblos）,place,period_role,core,S1 §腓尼基 ¶1、¶8,腓尼基主要城市；现存最早腓尼基字母（阿希雷姆石棺）出土地，公元前11世纪,step3/build/units/places/byblos.md,待补
-55,ch02,cambridgeshire,剑桥郡（Cambridgeshire）,place,boundary_note,core,S1 §其他早期文化 ¶7,本卡是剑桥郡这一地区，不是埃斯勒姆（place/site 另建卡）,step3/build/units/places/cambridgeshire.md,待补
-56,ch02,cambridgeshire,剑桥郡（Cambridgeshire）,place,modern_name,core,S1 §其他早期文化 ¶7,剑桥郡，英国,step3/build/units/places/cambridgeshire.md,待补
-57,ch02,cambridgeshire,剑桥郡（Cambridgeshire）,place,period_role,core,S1 §其他早期文化 ¶7,其埃斯勒姆发现最大的青铜器宝库,step3/build/units/places/cambridgeshire.md,待补
-58,ch02,carthage,迦太基（Carthage）,place,boundary_note,core,S1 §腓尼基 ¶1、¶3,本卡是北非的迦太基，「迦太基人」按裁定并入本卡，不另建 group 卡,step3/build/units/places/carthage.md,待补
-59,ch02,carthage,迦太基（Carthage）,place,modern_name,core,S1 §腓尼基 ¶1,迦太基，腓尼基在北非的殖民地,step3/build/units/places/carthage.md,待补
-60,ch02,carthage,迦太基（Carthage）,place,period_role,core,S1 §腓尼基 ¶1、¶3,成为主要的商业力量；迦太基人与雅典人发明更大的四排桨和五排桨座帆船,step3/build/units/places/carthage.md,待补
-61,ch02,ch02-fig01-bce4500,图2.01 奥贝德碗,work,date,core,S1 图2.01 图注,公元前 4500 年,step3/build/units/works/ch02-fig01-bce4500.md,待补
-62,ch02,ch02-fig01-bce4500,图2.01 奥贝德碗,work,instance_boundary,core,S1 图2.01 图注,本卡是图2.01 所示一件奥贝德碗，不是奥贝德文明（term 另建卡），不是彩陶型制,step3/build/units/works/ch02-fig01-bce4500.md,待补
-63,ch02,ch02-fig01-bce4500,图2.01 奥贝德碗,work,medium_material,core,S1 §美索不达米亚 ¶3,彩陶（奥贝德时期工匠创造）,step3/build/units/works/ch02-fig01-bce4500.md,待补
-64,ch02,ch02-fig01-bce4500,图2.01 奥贝德碗,work,title_original,core,S1 图2.01 图注,奥贝德碗，出自《Tell Abr》，叙利亚,step3/build/units/works/ch02-fig01-bce4500.md,待补
-65,ch02,ch02-fig02-bce0400,图2.02 苏美尔文与阿卡德文双语楔形铭文,work,date,core,S1 图2.02 图注,公元前4世纪至公元前1世纪,step3/build/units/works/ch02-fig02-bce0400.md,待补
-66,ch02,ch02-fig02-bce0400,图2.02 苏美尔文与阿卡德文双语楔形铭文,work,instance_boundary,core,S1 图2.02 图注,本卡是图2.02 所示一件铭文，不是楔形文字书写系统（term 另建卡）,step3/build/units/works/ch02-fig02-bce0400.md,待补
-67,ch02,ch02-fig02-bce0400,图2.02 苏美尔文与阿卡德文双语楔形铭文,work,title_original,core,S1 图2.02 图注,苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文，美索不达米亚，巴比伦,step3/build/units/works/ch02-fig02-bce0400.md,待补
-68,ch02,ch02-fig04-bce0560,图2.04 吕底亚金币,work,date,core,S1 图2.04 图注,公元前560—公元前546年,step3/build/units/works/ch02-fig04-bce0560.md,待补
-69,ch02,ch02-fig04-bce0560,图2.04 吕底亚金币,work,format_structure,core,S1 §美索不达米亚 ¶20,描绘一头牛和一头狮子面对面的情景,step3/build/units/works/ch02-fig04-bce0560.md,待补
-70,ch02,ch02-fig04-bce0560,图2.04 吕底亚金币,work,instance_boundary,core,S1 图2.04 图注,本卡是图2.04 所示一枚金币，不是硬币型制（work 另建卡），不是克利萨斯王（person 另建卡）,step3/build/units/works/ch02-fig04-bce0560.md,待补
-71,ch02,ch02-fig04-bce0560,图2.04 吕底亚金币,work,title_original,core,S1 图2.04 图注,吕底亚金币,step3/build/units/works/ch02-fig04-bce0560.md,待补
-72,ch02,ch02-fig05-bce0400,图2.05 雅典三排桨座战船,work,date,core,S1 图2.05 图注,公元前 400 年,step3/build/units/works/ch02-fig05-bce0400.md,待补
-73,ch02,ch02-fig05-bce0400,图2.05 雅典三排桨座战船,work,instance_boundary,core,S1 图2.05 图注,本卡是图2.05 所示雅典三排桨座战船的浅浮雕，不是三排桨座战船这一船型（work 另建卡）,step3/build/units/works/ch02-fig05-bce0400.md,待补
-74,ch02,ch02-fig05-bce0400,图2.05 雅典三排桨座战船,work,title_original,core,S1 图2.05 图注,雅典三排桨座战船，浅浮雕，希腊,step3/build/units/works/ch02-fig05-bce0400.md,待补
-75,ch02,ch02-fig06-bce1000,图2.06 阿希雷姆石棺,work,date,core,S1 图2.06 图注；§腓尼基 ¶8,公元前 10 世纪（图注）；正文称可追溯到公元前11世纪,step3/build/units/works/ch02-fig06-bce1000.md,待补
-76,ch02,ch02-fig06-bce1000,图2.06 阿希雷姆石棺,work,instance_boundary,core,S1 图2.06 图注；§腓尼基 ¶8,本卡是图2.06 所示阿希雷姆石棺，不是阿希雷姆（person 另建卡），不是腓尼基字母（term 另建卡）,step3/build/units/works/ch02-fig06-bce1000.md,待补
-77,ch02,ch02-fig06-bce1000,图2.06 阿希雷姆石棺,work,medium_material,core,S1 图2.06 图注,石灰岩,step3/build/units/works/ch02-fig06-bce1000.md,待补
-78,ch02,ch02-fig06-bce1000,图2.06 阿希雷姆石棺,work,significance,core,S1 §腓尼基 ¶8,刻有现存最早的腓尼基字母，可追溯到公元前11世纪,step3/build/units/works/ch02-fig06-bce1000.md,待补
-79,ch02,ch02-fig06-bce1000,图2.06 阿希雷姆石棺,work,title_original,core,S1 图2.06 图注,比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文,step3/build/units/works/ch02-fig06-bce1000.md,待补
-80,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,date,core,S1 图2.07 图注,公元前 1333—公元前 1323 年,step3/build/units/works/ch02-fig07-bce1333.md,待补
-81,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,format_structure,core,S1 §埃及 ¶12,两个交叉相扣、带弧形支撑面的木质框架组合,step3/build/units/works/ch02-fig07-bce1333.md,待补
-82,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,function_use,core,S1 §埃及 ¶12,最可能用作军官的便椅,step3/build/units/works/ch02-fig07-bce1333.md,待补
-83,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,instance_boundary,core,S1 图2.07 图注,本卡是图2.07 所示折叠椅单件，不是埃及家具型制（work 另建卡）,step3/build/units/works/ch02-fig07-bce1333.md,待补
-84,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,significance,core,S1 §埃及 ¶12,首个可折叠、便于携带的家具；折叠床可能首次利用零散空间作为设计的一部分,step3/build/units/works/ch02-fig07-bce1333.md,待补
-85,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,title_original,core,S1 图2.07 图注,图坦卡蒙墓中出土的折叠椅,step3/build/units/works/ch02-fig07-bce1333.md,待补
-86,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,date,core,S1 图2.08 图注,公元前 2500—公元前 1700 年,step3/build/units/works/ch02-fig08-bce2500.md,待补
-87,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,format_structure,core,S1 §印度河流域文明 ¶3,图案以动物为主，最常见一头类似公牛的动物站在可能是祭坛的物体前,step3/build/units/works/ch02-fig08-bce2500.md,待补
-88,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,function_use,core,S1 §印度河流域文明 ¶3,未确定：可能是宗教护身符，或用来辨别商品,step3/build/units/works/ch02-fig08-bce2500.md,待补
-89,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,instance_boundary,core,S1 图2.08 图注,本卡是图2.08 所示印度河流域印模，不是苏美尔印章（work 另建卡），不是皂石（material 另建卡）,step3/build/units/works/ch02-fig08-bce2500.md,待补
-90,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,medium_material,core,S1 §印度河流域文明 ¶3,皂石（块滑石）,step3/build/units/works/ch02-fig08-bce2500.md,待补
-91,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,title_original,core,S1 图2.08 图注,印度河流域印模，摩亨佐达罗,step3/build/units/works/ch02-fig08-bce2500.md,待补
-92,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,date,core,S1 图2.09 图注,约公元前2400年,step3/build/units/works/ch02-fig09-bce2400.md,待补
-93,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,format_structure,core,S1 §印度河流域文明 ¶4,车箱种类不同（座椅形或带额外运输空间）；含纵横交错木梁制作的挽具,step3/build/units/works/ch02-fig09-bce2400.md,待补
-94,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,instance_boundary,core,S1 图2.09 图注,本卡是图2.09 所示牛车模型，不是印度河流域文明（term 另建卡）,step3/build/units/works/ch02-fig09-bce2400.md,待补
-95,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,medium_material,core,S1 §印度河流域文明 ¶4,黏土（赤褐色雕像）,step3/build/units/works/ch02-fig09-bce2400.md,待补
-96,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,significance,core,S1 §印度河流域文明 ¶4,证明印度河流域人民发明木轮和由公牛拉动的木轮车,step3/build/units/works/ch02-fig09-bce2400.md,待补
-97,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,title_original,core,S1 图2.09 图注,黏土牛车模型，摩亨佐达罗,step3/build/units/works/ch02-fig09-bce2400.md,待补
-98,ch02,ch02-fig10-bce1600,图2.10 青铜方鼎,work,date,core,S1 图2.10 图注,公元前 16 世纪,step3/build/units/works/ch02-fig10-bce1600.md,待补
-99,ch02,ch02-fig10-bce1600,图2.10 青铜方鼎,work,instance_boundary,core,S1 图2.10 图注,本卡是图2.10 所示青铜方鼎单件，不是鼎这一型制（work 另建卡）,step3/build/units/works/ch02-fig10-bce1600.md,待补
-100,ch02,ch02-fig10-bce1600,图2.10 青铜方鼎,work,title_original,core,S1 图2.10 图注,青铜方鼎，商朝,step3/build/units/works/ch02-fig10-bce1600.md,待补
-101,ch02,ch02-fig11-undated,图2.11 甲骨文,work,instance_boundary,core,S1 图2.11 图注,本卡是图2.11 所示甲骨实物，不是甲骨文这一文字系统（term 另建卡）,step3/build/units/works/ch02-fig11-undated.md,待补
-102,ch02,ch02-fig11-undated,图2.11 甲骨文,work,title_original,core,S1 图2.11 图注,甲骨文，商朝，中国,step3/build/units/works/ch02-fig11-undated.md,待补
-103,ch02,chariot-undated,二轮战车（型制）,work,date,core,S1 §美索不达米亚 ¶21,公元前2000年后由苏美尔人创造更轻便的两轮推车，后发展为军用二轮战车,step3/build/units/works/chariot-undated.md,待补
-104,ch02,chariot-undated,二轮战车（型制）,work,format_structure,core,S1 §美索不达米亚 ¶21,引进带辐条的轮子；车前端弯曲以防御敌人投石,step3/build/units/works/chariot-undated.md,待补
-105,ch02,chariot-undated,二轮战车（型制）,work,function_use,core,S1 §美索不达米亚 ¶21–22,军事作战；赫梯人在卡迭石之战部署5000到6000辆，亚述人为士兵装备战车,step3/build/units/works/chariot-undated.md,待补
-106,ch02,chariot-undated,二轮战车（型制）,work,instance_boundary,core,S1 §美索不达米亚 ¶21–22,本卡是二轮战车型制，不是轮车（另建卡），不是卡迭石之战（event 另建卡）,step3/build/units/works/chariot-undated.md,待补
-107,ch02,chariot-undated,二轮战车（型制）,work,title_original,core,S1 §美索不达米亚 ¶21,二轮战车,step3/build/units/works/chariot-undated.md,待补
-108,ch02,cheops,基奥普斯（Cheops）,person,boundary_note,core,S1 §埃及 ¶10,本卡是基奥普斯本人，不是赫特弗瑞丝（person 另建卡），不是金字塔,step3/build/units/persons/cheops.md,待补
-109,ch02,cheops,基奥普斯（Cheops）,person,major_contributions,core,S1 §埃及 ¶10,建造金字塔；为王后赫特弗瑞丝之子,step3/build/units/persons/cheops.md,待补
-110,ch02,cheops,基奥普斯（Cheops）,person,occupation,core,S1 §埃及 ¶10,埃及法老，金字塔的建造者,step3/build/units/persons/cheops.md,待补
-111,ch02,chinese-arts-and-crafts,"《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）",publication,bibliographic_boundary,core,S1 §著作,本卡是《中国传统工艺》这一著作（参考文献）,step3/build/units/publications/chinese-arts-and-crafts.md,待补
-112,ch02,chinese-arts-and-crafts,"《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）",publication,contents,core,S1 §文献综述 ¶1,提供关于中国早期手工艺和科技的宝贵信息,step3/build/units/publications/chinese-arts-and-crafts.md,待补
-113,ch02,chinese-arts-and-crafts,"《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）",publication,publication_place,core,S1 §著作,Beijing,step3/build/units/publications/chinese-arts-and-crafts.md,待补
-114,ch02,chinese-arts-and-crafts,"《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）",publication,publication_year,core,S1 §著作,2006,step3/build/units/publications/chinese-arts-and-crafts.md,待补
-115,ch02,chinese-arts-and-crafts,"《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）",publication,publisher,core,S1 §著作,China Intercontinental Press,step3/build/units/publications/chinese-arts-and-crafts.md,待补
-116,ch02,chinese-arts-and-crafts,"《中国传统工艺：历史、技艺与形式》（Chinese Arts & Crafts: History, Techniques and Forms）",publication,title_original,core,S1 §著作,"Chinese Arts & Crafts: History, Techniques and Forms",step3/build/units/publications/chinese-arts-and-crafts.md,待补
-117,ch02,chinese-characters,汉字（Chinese characters）,term,boundary_note,core,S1 §中国汉字 ¶1,本卡是汉字这一语标文字系统，不是甲骨文/金文/大篆/小篆/楷书（各自另建卡）,step3/build/units/terms/chinese-characters.md,待补
-118,ch02,chinese-characters,汉字（Chinese characters）,term,definition,core,S1 §中国汉字 ¶1,语标文字系统，每个文字代表一种不同的东西（物体或语法要素）,step3/build/units/terms/chinese-characters.md,待补
-119,ch02,chinese-characters,汉字（Chinese characters）,term,term_zh,core,S1 §中国汉字 ¶1,汉字,step3/build/units/terms/chinese-characters.md,待补
-120,ch02,cishan-culture,磁山文化（Cishan culture）,term,boundary_note,core,S1 §中国 ¶1,本卡是磁山文化，不是裴李岗文化（term 另建卡）,step3/build/units/terms/cishan-culture.md,待补
-121,ch02,cishan-culture,磁山文化（Cishan culture）,term,term_zh,core,S1 §中国 ¶1,磁山文化,step3/build/units/terms/cishan-culture.md,待补
-122,ch02,city-state,城邦,term,characteristics,core,S1 §美索不达米亚 ¶7、¶21,因运河和边界地区贸易增长，阶层分化的城市兴起而形成城邦；城邦聚合伴随建筑规划,step3/build/units/terms/city-state.md,待补
-123,ch02,city-state,城邦,term,definition,core,S1 §美索不达米亚 ¶7,苏美尔文明由大约 12 个城邦组成；每个城邦各有神庙，用以供奉城邦的保护神、祭司和国王,step3/build/units/terms/city-state.md,待补
-124,ch02,city-state,城邦,term,distinctions,core,S1 §美索不达米亚 ¶7,是苏美尔文明的组织形式，与埃及「没有城邦体制」形成对照,step3/build/units/terms/city-state.md,待补
-125,ch02,city-state,城邦,term,term_zh,core,S1 §美索不达米亚 ¶7,城邦,step3/build/units/terms/city-state.md,待补
-126,ch02,coin-undated,硬币（型制）,work,date,core,S1 §美索不达米亚 ¶19–20,公元前7世纪由吕底亚人制造标准重量的硬币；最早的硬币之一铸于公元前560年至公元前546年,step3/build/units/works/coin-undated.md,待补
-127,ch02,coin-undated,硬币（型制）,work,format_structure,core,S1 §美索不达米亚 ¶19,标准重量；秉承苏美尔印章的外形,step3/build/units/works/coin-undated.md,待补
-128,ch02,coin-undated,硬币（型制）,work,function_use,core,S1 §美索不达米亚 ¶19,价值的象征，用于交换货物和服务；作为经济价值的符号系统，使财富与实际货物分离、以货币积累财富,step3/build/units/works/coin-undated.md,待补
-129,ch02,coin-undated,硬币（型制）,work,instance_boundary,core,S1 §美索不达米亚 ¶19–20,本卡是硬币型制，不是图2.04 吕底亚金币单件（另建卡）,step3/build/units/works/coin-undated.md,待补
-130,ch02,coin-undated,硬币（型制）,work,significance,core,S1 §美索不达米亚 ¶19,货币作为符号系统在更广范围促进货物交换；钱币使用普及并最终成为希腊和罗马经济的一部分，划分了货币经济与以物易物社会的界限,step3/build/units/works/coin-undated.md,待补
-131,ch02,coin-undated,硬币（型制）,work,title_original,core,S1 §美索不达米亚 ¶19,硬币,step3/build/units/works/coin-undated.md,待补
-132,ch02,cornwall,康沃尔（Cornwall）,place,boundary_note,core,S1 §其他早期文化 ¶7,本卡是康沃尔这一地区，不是北威尔士（place 另建卡）,step3/build/units/places/cornwall.md,待补
-133,ch02,cornwall,康沃尔（Cornwall）,place,modern_name,core,S1 §其他早期文化 ¶7,康沃尔，英国,step3/build/units/places/cornwall.md,待补
-134,ch02,cornwall,康沃尔（Cornwall）,place,period_role,core,S1 §其他早期文化 ¶7,西欧大部分陶罐的发源地,step3/build/units/places/cornwall.md,待补
-135,ch02,croesus,克利萨斯王（Croesus）,person,active_period,core,S1 §美索不达米亚 ¶20,公元前560年至公元前546年统治时期,step3/build/units/persons/croesus.md,待补
-136,ch02,croesus,克利萨斯王（Croesus）,person,boundary_note,core,S1 §美索不达米亚 ¶20,本卡是克利萨斯王本人，不是吕底亚（place 另建卡），不是吕底亚金币（work 另建卡）,step3/build/units/persons/croesus.md,待补
-137,ch02,croesus,克利萨斯王（Croesus）,person,major_contributions,core,S1 §美索不达米亚 ¶20,其统治时期铸造最早的硬币之一，描绘牛与狮面对面；狮子可能代表他自己,step3/build/units/persons/croesus.md,待补
-138,ch02,croesus,克利萨斯王（Croesus）,person,occupation,core,S1 §美索不达米亚 ¶20,吕底亚国王,step3/build/units/persons/croesus.md,待补
-139,ch02,cuneiform,楔形文字,term,characteristics,core,S1 §美索不达米亚 ¶11–12,发源于每个单字都形似实物的象形文字系统；随时间抽象化、数量缩减近三分之二；保留下来的字带多重含义，整体愈发音韵化,step3/build/units/terms/cuneiform.md,待补
-140,ch02,cuneiform,楔形文字,term,definition,core,S1 §美索不达米亚 ¶11,苏美尔人最重要的发明；学者认为是最早有记载的文字，可追溯到公元前3000年前,step3/build/units/terms/cuneiform.md,待补
-141,ch02,cuneiform,楔形文字,term,distinctions,core,S1 §美索不达米亚 ¶11,作为「象形文字系统」的后继与抽象化（前身按裁定并入本卡）；与埃及象形文字是两套不同的文字系统,step3/build/units/terms/cuneiform.md,待补
-142,ch02,cuneiform,楔形文字,term,term_original,core,S1 §美索不达米亚 ¶11,cuneiform,step3/build/units/terms/cuneiform.md,待补
-143,ch02,cuneiform,楔形文字,term,term_zh,core,S1 §美索不达米亚 ¶11,楔形文字,step3/build/units/terms/cuneiform.md,待补
-144,ch02,cuneiform,楔形文字,term,translation_status,core,S1 §美索不达米亚 ¶11,confirmed,step3/build/units/terms/cuneiform.md,待补
-145,ch02,cuneiform,楔形文字,term,usage_history,core,S1 §美索不达米亚 ¶12、¶14,记录员用芦苇笔在湿黏土上刻写，晒干或窑烤；泥板文书主要关于商业或行政事务，学校用于书写练习，后用于皇家与私人刻印、书信、宗教宣讲,step3/build/units/terms/cuneiform.md,待补
-146,ch02,cycladic,基克拉迪（Cycladic）,term,boundary_note,core,S1 §爱琴海文明 ¶1,本卡是基克拉迪这一文明，不是爱琴海文明总称（term 另建卡）,step3/build/units/terms/cycladic.md,待补
-147,ch02,cycladic,基克拉迪（Cycladic）,term,term_original,core,S1 §爱琴海文明 ¶1,Cycladic,step3/build/units/terms/cycladic.md,待补
-148,ch02,cycladic,基克拉迪（Cycladic）,term,term_zh,core,S1 §爱琴海文明 ¶1,基克拉迪,step3/build/units/terms/cycladic.md,待补
-149,ch02,cylinder-seal-bce3400,圆柱印章（型制）,work,date,core,S1 §美索不达米亚 ¶18；图2.03 图注,大约公元前3400年以圆柱体形式重新设计；图2.03 样例为公元前2350—公元前2150年,step3/build/units/works/cylinder-seal-bce3400.md,待补
-150,ch02,cylinder-seal-bce3400,圆柱印章（型制）,work,format_structure,core,S1 §美索不达米亚 ¶18,圆柱体；刻印人类与动物斗争的类似场景，在黏土版上模印产生相同浮雕,step3/build/units/works/cylinder-seal-bce3400.md,待补
-151,ch02,cylinder-seal-bce3400,圆柱印章（型制）,work,function_use,core,S1 §美索不达米亚 ¶18,压印在广口瓶盖或房门上，证明财产属于拥有或控制刻印图像的个人,step3/build/units/works/cylinder-seal-bce3400.md,待补
-152,ch02,cylinder-seal-bce3400,圆柱印章（型制）,work,instance_boundary,core,S1 §美索不达米亚 ¶18,本卡是圆柱印章型制，不是印章（另建卡）；图2.03 是其样例，并入本卡不另建单件,step3/build/units/works/cylinder-seal-bce3400.md,待补
-153,ch02,cylinder-seal-bce3400,圆柱印章（型制）,work,medium_material,core,S1 §美索不达米亚 ¶18,硬岩,step3/build/units/works/cylinder-seal-bce3400.md,待补
-154,ch02,cylinder-seal-bce3400,圆柱印章（型制）,work,title_original,core,S1 §美索不达米亚 ¶18,印模（圆柱体）,step3/build/units/works/cylinder-seal-bce3400.md,待补
-155,ch02,cyrus-the-great,居鲁士大帝（Cyrus the Great）,person,active_period,core,S1 §美索不达米亚 ¶23,公元前539年发动战争,step3/build/units/persons/cyrus-the-great.md,待补
-156,ch02,cyrus-the-great,居鲁士大帝（Cyrus the Great）,person,boundary_note,core,S1 §美索不达米亚 ¶23,本卡是居鲁士大帝本人，不是波斯人群体（group 另建卡），不是巴比伦（源内未单列建卡）,step3/build/units/persons/cyrus-the-great.md,待补
-157,ch02,cyrus-the-great,居鲁士大帝（Cyrus the Great）,person,major_contributions,core,S1 §美索不达米亚 ¶23,公元前539年发动战争，波斯人征服巴比伦,step3/build/units/persons/cyrus-the-great.md,待补
-158,ch02,dawenkou-culture,大汶口文化（Dawenkou culture）,term,boundary_note,core,S1 §中国 ¶3,本卡是大汶口文化，不是龙山文化（term 另建卡），不是大汶口陶器（不单列）,step3/build/units/terms/dawenkou-culture.md,待补
-159,ch02,dawenkou-culture,大汶口文化（Dawenkou culture）,term,characteristics,core,S1 §中国 ¶3,独特陶器「Lou」三足大口陶器（白黏土、可能仪式用）；绿松石、玉、象牙手工艺品,step3/build/units/terms/dawenkou-culture.md,待补
-160,ch02,dawenkou-culture,大汶口文化（Dawenkou culture）,term,term_zh,core,S1 §中国 ¶3,大汶口文化,step3/build/units/terms/dawenkou-culture.md,待补
-161,ch02,demotic,世俗体（demotic）,term,boundary_note,core,S1 §埃及 ¶5,本卡是世俗体这一书写形式，不是祭祀体（term 另建卡）,step3/build/units/terms/demotic.md,待补
-162,ch02,demotic,世俗体（demotic）,term,definition,core,S1 §埃及 ¶5,祭祀体之后更受欢迎、更容易驾驭的书写形式,step3/build/units/terms/demotic.md,待补
-163,ch02,demotic,世俗体（demotic）,term,term_original,core,S1 §埃及 ¶5,demotic,step3/build/units/terms/demotic.md,待补
-164,ch02,demotic,世俗体（demotic）,term,term_zh,core,S1 §埃及 ¶5,世俗体,step3/build/units/terms/demotic.md,待补
-165,ch02,ding-undated,鼎（型制）,work,format_structure,core,S1 §中国 ¶9,立鼎：圆腹三足、三足三角分布；方鼎：方腹四足、鼎口两耳；表面饰人物肖像、抽象纹饰、兽面,step3/build/units/works/ding-undated.md,待补
-166,ch02,ding-undated,鼎（型制）,work,function_use,core,S1 §中国 ¶9,极有可能具备一些礼器功能,step3/build/units/works/ding-undated.md,待补
-167,ch02,ding-undated,鼎（型制）,work,instance_boundary,core,S1 §中国 ¶9,本卡是鼎这一型制，不是图2.10 青铜方鼎单件（另建卡），不是簋（work 另建卡）,step3/build/units/works/ding-undated.md,待补
-168,ch02,ding-undated,鼎（型制）,work,title_original,core,S1 §中国 ¶9,鼎,step3/build/units/works/ding-undated.md,待补
-169,ch02,egypt,埃及（Egypt）,place,administrative_context,core,S1 §埃及 ¶1,北非尼罗河流域,step3/build/units/places/egypt.md,待补
-170,ch02,egypt,埃及（Egypt）,place,boundary_note,core,S1 §埃及 ¶1,本卡是埃及这一地区/文明，不是埃及王朝分期（term 另建卡），不是象形文字、纸莎草纸等（另建卡）,step3/build/units/places/egypt.md,待补
-171,ch02,egypt,埃及（Egypt）,place,modern_name,core,S1 §埃及 ¶1,埃及，位于北非尼罗河流域,step3/build/units/places/egypt.md,待补
-172,ch02,egypt,埃及（Egypt）,place,period_role,core,S1 §埃及 ¶1–2,公元前3100年左右发源；城市为精英型仪礼中心、无城邦体制；经济由国家控制、统治者为法老,step3/build/units/places/egypt.md,待补
-173,ch02,egyptian-dynasties,埃及王朝分期,term,boundary_note,core,S1 §埃及 ¶1,本卡是埃及的王朝分期（时间段），不是埃及地区（place 另建卡）,step3/build/units/terms/egyptian-dynasties.md,待补
-174,ch02,egyptian-dynasties,埃及王朝分期,term,definition,core,S1 §埃及 ¶1,埃及农村公社经几个阶段演变、凝聚形成的单一王朝分期,step3/build/units/terms/egyptian-dynasties.md,待补
-175,ch02,egyptian-dynasties,埃及王朝分期,term,term_zh,core,S1 §埃及 ¶1,埃及王朝分期,step3/build/units/terms/egyptian-dynasties.md,待补
-176,ch02,egyptian-furniture-undated,埃及家具（型制）,work,format_structure,core,S1 §埃及 ¶9、¶13,椅子、桌子、床、储物箱、木质头靠；座椅一般较矮；桌子矮而少见；模拟人腿和动物足部设计,step3/build/units/works/egyptian-furniture-undated.md,待补
-177,ch02,egyptian-furniture-undated,埃及家具（型制）,work,instance_boundary,core,S1 §埃及 ¶9、¶12,本卡是埃及家具型制，不是图2.07 折叠椅单件（另建卡），不是王座（另建卡）,step3/build/units/works/egyptian-furniture-undated.md,待补
-178,ch02,egyptian-furniture-undated,埃及家具（型制）,work,medium_material,core,S1 §埃及 ¶9,木质,step3/build/units/works/egyptian-furniture-undated.md,待补
-179,ch02,egyptian-furniture-undated,埃及家具（型制）,work,significance,core,S1 §埃及 ¶9、¶14,首先将家中陈设物制造转变成一种艺术形式；家具制造是重要行业,step3/build/units/works/egyptian-furniture-undated.md,待补
-180,ch02,egyptian-furniture-undated,埃及家具（型制）,work,title_original,core,S1 §埃及 ¶9,家具,step3/build/units/works/egyptian-furniture-undated.md,待补
-181,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,boundary_note,core,S1 §埃及 ¶4,本卡是埃及象形文字（hieroglyphs），不是楔形文字（term 另建卡）,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-182,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,characteristics,core,S1 §埃及 ¶4,某些象形文字音形一致，其他则是描绘生物或物体的象形体,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-183,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,definition,core,S1 §埃及 ¶4,埃及人设计的象形文字系统，未采用楔形文字发展成的抽象音标符号,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-184,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,distinctions,core,S1 §埃及 ¶4,与楔形文字（抽象音标符号）相区分，是两套不同的文字系统,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-185,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,term_original,core,S1 §埃及 ¶4,hieroglyphs,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-186,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,term_zh,core,S1 §埃及 ¶4,象形文字,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-187,ch02,erligang-culture,二里岗文化（Erligang culture）,term,boundary_note,core,S1 §中国 ¶7,本卡是二里岗文化，不是二里头文化（term 另建卡）,step3/build/units/terms/erligang-culture.md,待补
-188,ch02,erligang-culture,二里岗文化（Erligang culture）,term,characteristics,core,S1 §中国 ¶7,青铜铸件广泛使用、器型比二里头更统一；受二里头风格和铸造技艺影响；工艺作坊、工匠成为特定社会角色,step3/build/units/terms/erligang-culture.md,待补
-189,ch02,erligang-culture,二里岗文化（Erligang culture）,term,term_zh,core,S1 §中国 ¶7,二里岗文化,step3/build/units/terms/erligang-culture.md,待补
-190,ch02,erlitou-culture,二里头文化（Erlitou culture）,term,boundary_note,core,S1 §中国 ¶5–6,本卡是二里头文化，不是二里岗文化（term 另建卡），不是范铸法（procedure 另建卡），不是漆器（work 另建卡）,step3/build/units/terms/erlitou-culture.md,待补
-191,ch02,erlitou-culture,二里头文化（Erlitou culture）,term,characteristics,core,S1 §中国 ¶5–6,带围墙中央宫殿的有序城市结构；道路显露车轮痕迹；早期漆器样例；青铜工坊现场浇铸,step3/build/units/terms/erlitou-culture.md,待补
-192,ch02,erlitou-culture,二里头文化（Erlitou culture）,term,term_zh,core,S1 §中国 ¶5,二里头文化,step3/build/units/terms/erlitou-culture.md,待补
-193,ch02,erlitou-formation-chinese-civilization,《二里头和中国文明的形成：新的范例》（Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm）,publication,bibliographic_boundary,core,S1 §论文,本卡是莎拉·艾伦的论文（参考文献）,step3/build/units/publications/erlitou-formation-chinese-civilization.md,待补
-194,ch02,erlitou-formation-chinese-civilization,《二里头和中国文明的形成：新的范例》（Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm）,publication,contents,core,S1 §文献综述 ¶1,帮助理清中国历史的多种理论,step3/build/units/publications/erlitou-formation-chinese-civilization.md,待补
-195,ch02,erlitou-formation-chinese-civilization,《二里头和中国文明的形成：新的范例》（Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm）,publication,publication_year,core,S1 §论文,2007,step3/build/units/publications/erlitou-formation-chinese-civilization.md,待补
-196,ch02,erlitou-formation-chinese-civilization,《二里头和中国文明的形成：新的范例》（Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm）,publication,title_original,core,S1 §论文,Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm,step3/build/units/publications/erlitou-formation-chinese-civilization.md,待补
-197,ch02,fertile-crescent,新月沃地（Fertile Crescent）,place,boundary_note,core,S1 §腓尼基 ¶1,本卡是新月沃地这一区域，不是美索不达米亚（place 另建卡），不是腓尼基（place 另建卡）,step3/build/units/places/fertile-crescent.md,待补
-198,ch02,fertile-crescent,新月沃地（Fertile Crescent）,place,modern_name,core,S1 §腓尼基 ¶1,新月沃地，包括美索不达米亚,step3/build/units/places/fertile-crescent.md,待补
-199,ch02,furniture-a-concise-history,《家具简史》（Furniture: A Concise History）,publication,bibliographic_boundary,core,S1 §著作,本卡是《家具简史》这一著作（参考文献）,step3/build/units/publications/furniture-a-concise-history.md,待补
-200,ch02,furniture-a-concise-history,《家具简史》（Furniture: A Concise History）,publication,contents,core,S1 §文献综述 ¶1,提供一些关于埃及家具的信息,step3/build/units/publications/furniture-a-concise-history.md,待补
-201,ch02,furniture-a-concise-history,《家具简史》（Furniture: A Concise History）,publication,publication_place,core,S1 §著作,New York and Toronto,step3/build/units/publications/furniture-a-concise-history.md,待补
-202,ch02,furniture-a-concise-history,《家具简史》（Furniture: A Concise History）,publication,publication_year,core,S1 §著作,1979,step3/build/units/publications/furniture-a-concise-history.md,待补
-203,ch02,furniture-a-concise-history,《家具简史》（Furniture: A Concise History）,publication,publisher,core,S1 §著作,Oxford University Press,step3/build/units/publications/furniture-a-concise-history.md,待补
-204,ch02,furniture-a-concise-history,《家具简史》（Furniture: A Concise History）,publication,title_original,core,S1 §著作,Furniture: A Concise History,step3/build/units/publications/furniture-a-concise-history.md,待补
-205,ch02,glass,玻璃（glass）,material,applications,core,S1 §埃及 ¶8,最早的玻璃物品大都是不透明珠子（公元前3500年，埃及和美索不达米亚东部）；玻璃花瓶约公元前1600年,step3/build/units/materials/glass.md,待补
-206,ch02,glass,玻璃（glass）,material,boundary_note,core,S1 §埃及 ¶8,本卡是玻璃这一材料，不是玻璃壶（work 另建卡），不是吹制玻璃（procedure 另建卡）,step3/build/units/materials/glass.md,待补
-207,ch02,glass,玻璃（glass）,material,material_name_zh,core,S1 §埃及 ¶8,玻璃,step3/build/units/materials/glass.md,待补
-208,ch02,glass-blowing,吹制玻璃（glass blowing）,procedure,action_name,core,S1 §腓尼基 ¶1,吹制玻璃,step3/build/units/procedures/glass-blowing.md,待补
-209,ch02,glass-blowing,吹制玻璃（glass blowing）,procedure,boundary_note,core,S1 §腓尼基 ¶1,本卡是吹制玻璃工艺，不是腓尼基人（group 另建卡），不是玻璃材料（material 另建卡）,step3/build/units/procedures/glass-blowing.md,待补
-210,ch02,glass-vessel-bce1500,玻璃壶（型制）,work,date,core,S1 §埃及 ¶8,公元前1500年左右，新王朝时期开始时发现生产方法,step3/build/units/works/glass-vessel-bce1500.md,待补
-211,ch02,glass-vessel-bce1500,玻璃壶（型制）,work,function_use,core,S1 §埃及 ¶8,含为富人客户制造的装香水小瓶子，有的作天马行空形状（如鱼形）,step3/build/units/works/glass-vessel-bce1500.md,待补
-212,ch02,glass-vessel-bce1500,玻璃壶（型制）,work,instance_boundary,core,S1 §埃及 ¶8,本卡是玻璃壶型制，不是玻璃（material 另建卡）；香水瓶一句带过、不另建卡,step3/build/units/works/glass-vessel-bce1500.md,待补
-213,ch02,glass-vessel-bce1500,玻璃壶（型制）,work,medium_material,core,S1 §埃及 ¶8,玻璃,step3/build/units/works/glass-vessel-bce1500.md,待补
-214,ch02,glass-vessel-bce1500,玻璃壶（型制）,work,title_original,core,S1 §埃及 ¶8,玻璃壶,step3/build/units/works/glass-vessel-bce1500.md,待补
-215,ch02,gui-undated,簋（型制）,work,format_structure,core,S1 §中国 ¶11,由碗和圆盘组成的盛食器，每个带三足，两个相叠能形成球体,step3/build/units/works/gui-undated.md,待补
-216,ch02,gui-undated,簋（型制）,work,function_use,core,S1 §中国 ¶11,盛食器,step3/build/units/works/gui-undated.md,待补
-217,ch02,gui-undated,簋（型制）,work,instance_boundary,core,S1 §中国 ¶11,本卡是簋这一型制，不是鼎（work 另建卡）,step3/build/units/works/gui-undated.md,待补
-218,ch02,gui-undated,簋（型制）,work,title_original,core,S1 §中国 ¶11,簋,step3/build/units/works/gui-undated.md,待补
-219,ch02,guwen,古文（guwen）,term,boundary_note,core,S1 §中国 ¶17,本卡是古文这一文字，不是甲骨文（term 另建卡），不是大篆（term 另建卡）,step3/build/units/terms/guwen.md,待补
-220,ch02,guwen,古文（guwen）,term,definition,core,S1 §中国 ¶17,与甲骨文相关的文字（古代图形文字），商朝晚期和周朝早期铭文中发现,step3/build/units/terms/guwen.md,待补
-221,ch02,guwen,古文（guwen）,term,term_zh,core,S1 §中国 ¶17,古文,step3/build/units/terms/guwen.md,待补
-222,ch02,harappa,哈拉帕（Harappa）,place,boundary_note,core,S1 §印度河流域文明 ¶2,本卡是哈拉帕这一城市，不是哈拉帕文化（term 另建卡），不是摩亨佐达罗（place 另建卡）,step3/build/units/places/harappa.md,待补
-223,ch02,harappa,哈拉帕（Harappa）,place,modern_name,core,S1 §印度河流域文明 ¶2,哈拉帕，印度河下游的城市,step3/build/units/places/harappa.md,待补
-224,ch02,harappa,哈拉帕（Harappa）,place,period_role,core,S1 §印度河流域文明 ¶2,哈拉帕文化发展出的更发达城市之一,step3/build/units/places/harappa.md,待补
-225,ch02,harappan-culture,哈拉帕文化（Harappan culture）,term,boundary_note,core,S1 §印度河流域文明 ¶2,本卡是哈拉帕文化，不是印度河流域文明（term 另建卡），不是哈拉帕城市（place 另建卡）,step3/build/units/terms/harappan-culture.md,待补
-226,ch02,harappan-culture,哈拉帕文化（Harappan culture）,term,characteristics,core,S1 §印度河流域文明 ¶2,随后沿印度河下游发展出更发达的城市（哈拉帕、摩亨佐达罗、昌胡达罗）,step3/build/units/terms/harappan-culture.md,待补
-227,ch02,harappan-culture,哈拉帕文化（Harappan culture）,term,definition,core,S1 §印度河流域文明 ¶2,许多工具和陶器来源的早期文化,step3/build/units/terms/harappan-culture.md,待补
-228,ch02,harappan-culture,哈拉帕文化（Harappan culture）,term,term_zh,core,S1 §印度河流域文明 ¶2,哈拉帕文化,step3/build/units/terms/harappan-culture.md,待补
-229,ch02,harvester-vase-bce1500,丰收者陶罐（the Harvester Vase）,work,date,core,S1 §爱琴海文明 ¶2,约公元前1500年,step3/build/units/works/harvester-vase-bce1500.md,待补
-230,ch02,harvester-vase-bce1500,丰收者陶罐（the Harvester Vase）,work,format_structure,core,S1 §爱琴海文明 ¶2,类似「古希腊角状杯」的蛋状容器,step3/build/units/works/harvester-vase-bce1500.md,待补
-231,ch02,harvester-vase-bce1500,丰收者陶罐（the Harvester Vase）,work,instance_boundary,core,S1 §爱琴海文明 ¶2,本卡是丰收者陶罐这一礼器，不是卡马瑞斯陶罐（work 另建卡），不是米诺斯文明（term 另建卡）,step3/build/units/works/harvester-vase-bce1500.md,待补
-232,ch02,harvester-vase-bce1500,丰收者陶罐（the Harvester Vase）,work,medium_material,core,S1 §爱琴海文明 ¶2,滑石（装饰性石材）,step3/build/units/works/harvester-vase-bce1500.md,待补
-233,ch02,harvester-vase-bce1500,丰收者陶罐（the Harvester Vase）,work,significance,core,S1 §爱琴海文明 ¶2,表现雕刻师精湛技艺；描绘丰收等季节性大事件的喧闹游行场景,step3/build/units/works/harvester-vase-bce1500.md,待补
-234,ch02,harvester-vase-bce1500,丰收者陶罐（the Harvester Vase）,work,title_original,core,S1 §爱琴海文明 ¶2,丰收者陶罐（the Harvester Vase）,step3/build/units/works/harvester-vase-bce1500.md,待补
-235,ch02,hetepheres,赫特弗瑞丝（Hetepheres）,person,boundary_note,core,S1 §埃及 ¶10,本卡是赫特弗瑞丝本人，不是其家具（work 另建），不是基奥普斯（person 另建卡）,step3/build/units/persons/hetepheres.md,待补
-236,ch02,hetepheres,赫特弗瑞丝（Hetepheres）,person,major_contributions,core,S1 §埃及 ¶10,金字塔建造者法老基奥普斯之母；吉萨大金字塔附近发现其一套家具（镀金扶手椅、头靠、床、储物箱等）,step3/build/units/persons/hetepheres.md,待补
-237,ch02,hetepheres,赫特弗瑞丝（Hetepheres）,person,occupation,core,S1 §埃及 ¶10,埃及王后,step3/build/units/persons/hetepheres.md,待补
-238,ch02,hieratic,祭祀体（hieratic）,term,boundary_note,core,S1 §埃及 ¶5,本卡是祭祀体这一书写形式，不是世俗体（term 另建卡），不是埃及象形文字（term 另建卡）,step3/build/units/terms/hieratic.md,待补
-239,ch02,hieratic,祭祀体（hieratic）,term,definition,core,S1 §埃及 ¶5,记录员在埃及卷轴上使用的流线型象形文字,step3/build/units/terms/hieratic.md,待补
-240,ch02,hieratic,祭祀体（hieratic）,term,term_original,core,S1 §埃及 ¶5,hieratic,step3/build/units/terms/hieratic.md,待补
-241,ch02,hieratic,祭祀体（hieratic）,term,term_zh,core,S1 §埃及 ¶5,祭祀体,step3/build/units/terms/hieratic.md,待补
-242,ch02,hittites,赫梯人（Hittites）,group,boundary_note,core,S1 §美索不达米亚 ¶22,本卡是赫梯人族群，不是卡迭石之战（event 另建卡），不是铁或铜（material 另建卡）,step3/build/units/groups/hittites.md,待补
-243,ch02,hittites,赫梯人（Hittites）,group,group_name_zh,core,S1 §美索不达米亚 ¶22,赫梯人,step3/build/units/groups/hittites.md,待补
-244,ch02,hittites,赫梯人（Hittites）,group,membership_rule,core,S1 §美索不达米亚 ¶22,定居在安纳托利亚,step3/build/units/groups/hittites.md,待补
-245,ch02,indus-valley-civilization,印度河流域文明（Indus Valley civilization）,term,boundary_note,core,S1 §印度河流域文明 ¶1,本卡是印度河流域文明，不是哈拉帕文化（term 另建卡），不是摩亨佐达罗等城市（place 另建卡）,step3/build/units/terms/indus-valley-civilization.md,待补
-246,ch02,indus-valley-civilization,印度河流域文明（Indus Valley civilization）,term,definition,core,S1 §印度河流域文明 ¶1,东南亚最早期的文明，继美索不达米亚和埃及后的第三大早期文明,step3/build/units/terms/indus-valley-civilization.md,待补
-247,ch02,indus-valley-civilization,印度河流域文明（Indus Valley civilization）,term,term_zh,core,S1 §印度河流域文明 ¶1,印度河流域文明,step3/build/units/terms/indus-valley-civilization.md,待补
-248,ch02,indus-valley-civilization,印度河流域文明（Indus Valley civilization）,term,usage_history,core,S1 §印度河流域文明 ¶6,延续约1200年；衰落原因普遍认为是环境变化,step3/build/units/terms/indus-valley-civilization.md,待补
-249,ch02,iron,铁（Iron）,material,applications,core,S1 §美索不达米亚 ¶22,制作武器：赫梯人可能第一个用铁制武器，亚述人最有效用于军事（武器、战车、盔甲）,step3/build/units/materials/iron.md,待补
-250,ch02,iron,铁（Iron）,material,boundary_note,core,S1 §美索不达米亚 ¶22,本卡是铁这一材料，不是铁匠（通用角色，按裁定不建卡），不是青铜（material 另建卡）,step3/build/units/materials/iron.md,待补
-251,ch02,iron,铁（Iron）,material,material_name_zh,core,S1 §美索不达米亚 ¶22,铁,step3/build/units/materials/iron.md,待补
-252,ch02,iron,铁（Iron）,material,properties,core,S1 §美索不达米亚 ¶22,硬金属；需先加热软化再打造形状，冷却后硬度提升,step3/build/units/materials/iron.md,待补
-253,ch02,iron-in-sub-saharan-africa,《他们是否发明了它？撒哈拉以南的非洲地区的铁》（Did They or Didn't They Invent It? Iron in Sub-Saharan Africa）,publication,bibliographic_boundary,core,S1 §论文,本卡是斯坦利·艾尔彭的论文（参考文献）,step3/build/units/publications/iron-in-sub-saharan-africa.md,待补
-254,ch02,iron-in-sub-saharan-africa,《他们是否发明了它？撒哈拉以南的非洲地区的铁》（Did They or Didn't They Invent It? Iron in Sub-Saharan Africa）,publication,contents,core,S1 §文献综述 ¶1,展示关于非洲冶铁起源的各种争论,step3/build/units/publications/iron-in-sub-saharan-africa.md,待补
-255,ch02,iron-in-sub-saharan-africa,《他们是否发明了它？撒哈拉以南的非洲地区的铁》（Did They or Didn't They Invent It? Iron in Sub-Saharan Africa）,publication,publication_year,core,S1 §论文,2005,step3/build/units/publications/iron-in-sub-saharan-africa.md,待补
-256,ch02,iron-in-sub-saharan-africa,《他们是否发明了它？撒哈拉以南的非洲地区的铁》（Did They or Didn't They Invent It? Iron in Sub-Saharan Africa）,publication,title_original,core,S1 §论文,Did They or Didn't They Invent It? Iron in Sub-Saharan Africa,step3/build/units/publications/iron-in-sub-saharan-africa.md,待补
-257,ch02,isleham,埃斯勒姆（Isleham）,place,boundary_note,core,S1 §其他早期文化 ¶7,本卡是埃斯勒姆这一遗址，不是剑桥郡（place 另建卡），也不是宝库器物本身,step3/build/units/places/isleham.md,待补
-258,ch02,isleham,埃斯勒姆（Isleham）,place,modern_name,core,S1 §其他早期文化 ¶7,埃斯勒姆，位于剑桥郡,step3/build/units/places/isleham.md,待补
-259,ch02,isleham,埃斯勒姆（Isleham）,place,period_role,core,S1 §其他早期文化 ¶7,发现最大的青铜器宝库（剑、矛头、箭头、斧子、刀、匕首、盔甲、马具），起源于公元前1000年左右,step3/build/units/places/isleham.md,待补
-260,ch02,kamares-ware-bce2000,卡马瑞斯陶罐（Kamares Ware）,work,date,core,S1 §爱琴海文明 ¶2,早在公元前2000年,step3/build/units/works/kamares-ware-bce2000.md,待补
-261,ch02,kamares-ware-bce2000,卡马瑞斯陶罐（Kamares Ware）,work,format_structure,core,S1 §爱琴海文明 ¶2,用色丰富、抽象大胆的设计形式；陶瓶形式最可能来源于植物和动物,step3/build/units/works/kamares-ware-bce2000.md,待补
-262,ch02,kamares-ware-bce2000,卡马瑞斯陶罐（Kamares Ware）,work,instance_boundary,core,S1 §爱琴海文明 ¶2,本卡是卡马瑞斯陶罐这一陶瓷形制，不是丰收者陶罐（work 另建卡）,step3/build/units/works/kamares-ware-bce2000.md,待补
-263,ch02,kamares-ware-bce2000,卡马瑞斯陶罐（Kamares Ware）,work,significance,core,S1 §爱琴海文明 ¶2,克里特人闻名的新型陶瓷,step3/build/units/works/kamares-ware-bce2000.md,待补
-264,ch02,kamares-ware-bce2000,卡马瑞斯陶罐（Kamares Ware）,work,title_original,core,S1 §爱琴海文明 ¶2,卡马瑞斯陶罐（Kamares Ware）,step3/build/units/works/kamares-ware-bce2000.md,待补
-265,ch02,kaogongji,《考工记》（Kaogongji）,publication,bibliographic_boundary,core,S1 §中国 ¶14,本卡是《考工记》这一古籍，不是周朝（term 另建卡），不是其中所列工匠（角色，不建卡）,step3/build/units/publications/kaogongji.md,待补
-266,ch02,kaogongji,《考工记》（Kaogongji）,publication,contents,core,S1 §中国 ¶14,检验和评估工匠的指南；描述6大类的30种工作（木匠、金属工、皮革工、瓷器工、画师、雕刻师）,step3/build/units/publications/kaogongji.md,待补
-267,ch02,kaogongji,《考工记》（Kaogongji）,publication,title_original,core,S1 §中国 ¶14,《考工记》（工匠检测记录）,step3/build/units/publications/kaogongji.md,待补
-268,ch02,knossos,克诺索斯（Knossos）,place,boundary_note,core,S1 §爱琴海文明 ¶1、¶5,本卡是克诺索斯这一地点，不是克里特（米诺斯）文明（term 另建卡），不是线形文字B（term 另建卡）,step3/build/units/places/knossos.md,待补
-269,ch02,knossos,克诺索斯（Knossos）,place,modern_name,core,S1 §爱琴海文明 ¶1,克诺索斯，位于克里特岛,step3/build/units/places/knossos.md,待补
-270,ch02,knossos,克诺索斯（Knossos）,place,period_role,core,S1 §爱琴海文明 ¶1、¶4、¶5,弥诺斯王的宫殿所在；有精于武器装备制造的工匠（宝剑工坊）；附近发现线形文字B泥板,step3/build/units/places/knossos.md,待补
-271,ch02,lacquerware-undated,漆器（型制）,work,date,core,S1 §中国 ¶5,最早的漆碗可追溯至公元前5000至公元前4500年间的某一时间,step3/build/units/works/lacquerware-undated.md,待补
-272,ch02,lacquerware-undated,漆器（型制）,work,instance_boundary,core,S1 §中国 ¶5,本卡是漆器这一型制，不是二里头文化（term 另建卡），不是某一具体漆器单件,step3/build/units/works/lacquerware-undated.md,待补
-273,ch02,lacquerware-undated,漆器（型制）,work,significance,core,S1 §中国 ¶5、¶12,发源于中国的器物；制造传统起源于新石器时代晚期、发展于商朝、周朝延续,step3/build/units/works/lacquerware-undated.md,待补
-274,ch02,lacquerware-undated,漆器（型制）,work,title_original,core,S1 §中国 ¶5,漆器,step3/build/units/works/lacquerware-undated.md,待补
-275,ch02,large-seal-script,大篆（large seal script）,term,boundary_note,core,S1 §中国 ¶17,本卡是大篆这一文字，不是小篆（term 另建卡），不是古文（term 另建卡）,step3/build/units/terms/large-seal-script.md,待补
-276,ch02,large-seal-script,大篆（large seal script）,term,characteristics,core,S1 §中国 ¶17,由曲线和直线组成；后来成为多种书法字体的基础,step3/build/units/terms/large-seal-script.md,待补
-277,ch02,large-seal-script,大篆（large seal script）,term,definition,core,S1 §中国 ¶17,周代主要的书写文字（也叫篆文、大印章体文字）,step3/build/units/terms/large-seal-script.md,待补
-278,ch02,large-seal-script,大篆（large seal script）,term,term_zh,core,S1 §中国 ¶17,大篆,step3/build/units/terms/large-seal-script.md,待补
-279,ch02,large-seal-script,大篆（large seal script）,term,usage_history,core,S1 §中国 ¶17,之后作为书写文字被遗弃，但长期用于中文印章的印刻文字,step3/build/units/terms/large-seal-script.md,待补
-280,ch02,linear-a,线形文字A（Linear A）,term,boundary_note,core,S1 §爱琴海文明 ¶5,本卡是线形文字A，不是线形文字B（term 另建卡）,step3/build/units/terms/linear-a.md,待补
-281,ch02,linear-a,线形文字A（Linear A）,term,definition,core,S1 §爱琴海文明 ¶5,约公元前1700至公元前1550年投入使用的连续音节文字,step3/build/units/terms/linear-a.md,待补
-282,ch02,linear-a,线形文字A（Linear A）,term,term_zh,core,S1 §爱琴海文明 ¶5,线形文字A,step3/build/units/terms/linear-a.md,待补
-283,ch02,linear-b,线形文字B（Linear B）,term,boundary_note,core,S1 §爱琴海文明 ¶5,本卡是线形文字B，不是线形文字A（term 另建卡）,step3/build/units/terms/linear-b.md,待补
-284,ch02,linear-b,线形文字B（Linear B）,term,characteristics,core,S1 §爱琴海文明 ¶5,克诺索斯附近发现其泥板，后在希腊大陆陆续发现,step3/build/units/terms/linear-b.md,待补
-285,ch02,linear-b,线形文字B（Linear B）,term,definition,core,S1 §爱琴海文明 ¶5,线形文字A的后来版本,step3/build/units/terms/linear-b.md,待补
-286,ch02,linear-b,线形文字B（Linear B）,term,term_zh,core,S1 §爱琴海文明 ¶5,线形文字B,step3/build/units/terms/linear-b.md,待补
-287,ch02,longshan-culture,龙山文化（Longshan culture）,term,boundary_note,core,S1 §中国 ¶3–4,本卡是龙山文化，不是大汶口文化（term 另建卡），不是夏朝（term 另建卡）,step3/build/units/terms/longshan-culture.md,待补
-288,ch02,longshan-culture,龙山文化（Longshan culture）,term,characteristics,core,S1 §中国 ¶3,城市附夯实土墙和护城河；高水平陶匠、磨光薄壁黑陶；饲养驯化桑蚕生产丝绸,step3/build/units/terms/longshan-culture.md,待补
-289,ch02,longshan-culture,龙山文化（Longshan culture）,term,distinctions,core,S1 §中国 ¶4,黄河流域最晚的新石器时代文化；与夏朝年代有所重叠,step3/build/units/terms/longshan-culture.md,待补
-290,ch02,longshan-culture,龙山文化（Longshan culture）,term,term_zh,core,S1 §中国 ¶3,龙山文化,step3/build/units/terms/longshan-culture.md,待补
-291,ch02,lydia,吕底亚（Lydia）,place,administrative_context,core,S1 §美索不达米亚 ¶19,安纳托利亚西部,step3/build/units/places/lydia.md,待补
-292,ch02,lydia,吕底亚（Lydia）,place,boundary_note,core,S1 §美索不达米亚 ¶19–20,本卡是地区，不是吕底亚人（按裁定并入本卡），不是克利萨斯王（person 另建卡），不是硬币（work 另建卡）,step3/build/units/places/lydia.md,待补
-293,ch02,lydia,吕底亚（Lydia）,place,modern_name,core,S1 §美索不达米亚 ¶19,吕底亚，位于安纳托利亚西部,step3/build/units/places/lydia.md,待补
-294,ch02,lydia,吕底亚（Lydia）,place,period_role,core,S1 §美索不达米亚 ¶19–20,公元前7世纪吕底亚人制造标准重量的硬币；吕底亚国王克利萨斯王统治时期（公元前560—546）铸出最早的硬币之一,step3/build/units/places/lydia.md,待补
-295,ch02,mesopotamia,美索不达米亚,place,administrative_context,core,S1 §美索不达米亚 ¶2,即现今叙利亚和土耳其的一部分以及伊拉克的大部分地区,step3/build/units/places/mesopotamia.md,待补
-296,ch02,mesopotamia,美索不达米亚,place,modern_name,core,S1 §美索不达米亚 ¶2,美索不达米亚，位于底格里斯河和幼发拉底河附近,step3/build/units/places/mesopotamia.md,待补
-297,ch02,mesopotamia,美索不达米亚,place,period_role,core,S1 §美索不达米亚 ¶2–3,「文明」概念下的生活方式首次出现的地区；黏土资源非常丰富，而石头、木材、金属则较为稀缺,step3/build/units/places/mesopotamia.md,待补
-298,ch02,minoan-civilization,克里特（米诺斯）文明（Crete / Minoan）,term,boundary_note,core,S1 §爱琴海文明 ¶1,本卡是克里特（米诺斯）文明，不是克诺索斯（place 另建卡），不是弥诺斯王（源内仅作命名来源）,step3/build/units/terms/minoan-civilization.md,待补
-299,ch02,minoan-civilization,克里特（米诺斯）文明（Crete / Minoan）,term,characteristics,core,S1 §爱琴海文明 ¶1,得名于弥诺斯王，宫殿位于克诺索斯,step3/build/units/terms/minoan-civilization.md,待补
-300,ch02,minoan-civilization,克里特（米诺斯）文明（Crete / Minoan）,term,term_zh,core,S1 §爱琴海文明 ¶1,克里特（米诺斯）文明,step3/build/units/terms/minoan-civilization.md,待补
-301,ch02,mohenjo-daro,摩亨佐达罗（Mohenjo-Daro）,place,boundary_note,core,S1 §印度河流域文明 ¶2,本卡是摩亨佐达罗这一城市，不是哈拉帕文化（term 另建卡），不是印度河流域印模（work 另建卡）,step3/build/units/places/mohenjo-daro.md,待补
-302,ch02,mohenjo-daro,摩亨佐达罗（Mohenjo-Daro）,place,modern_name,core,S1 §印度河流域文明 ¶2,摩亨佐达罗，印度河下游的城市,step3/build/units/places/mohenjo-daro.md,待补
-303,ch02,mohenjo-daro,摩亨佐达罗（Mohenjo-Daro）,place,period_role,core,S1 §印度河流域文明 ¶2,布局基于街道路网，确定大量公共建筑、设施、住宅与大型市场；因先进工程设计和城市规划，巅峰时期为南亚最发达城市,step3/build/units/places/mohenjo-daro.md,待补
-304,ch02,mohenjo-daro,摩亨佐达罗（Mohenjo-Daro）,place,relation_to_design,core,S1 §印度河流域文明 ¶2,街道路网、公共建筑与市场布局体现先进的工程设计与城市规划,step3/build/units/places/mohenjo-daro.md,待补
-305,ch02,mycenaean,迈锡尼文明（Mycenaean）,term,boundary_note,core,S1 §爱琴海文明 ¶1,本卡是迈锡尼文明，不是迈锡尼匕首（work 另建卡）,step3/build/units/terms/mycenaean.md,待补
-306,ch02,mycenaean,迈锡尼文明（Mycenaean）,term,term_original,core,S1 §爱琴海文明 ¶1,Mycenaean,step3/build/units/terms/mycenaean.md,待补
-307,ch02,mycenaean,迈锡尼文明（Mycenaean）,term,term_zh,core,S1 §爱琴海文明 ¶1,迈锡尼文明,step3/build/units/terms/mycenaean.md,待补
-308,ch02,mycenaean-dagger-bce1500,迈锡尼匕首（型制）,work,date,core,S1 §爱琴海文明 ¶4,公元前1500年左右，迈锡尼竖穴墓,step3/build/units/works/mycenaean-dagger-bce1500.md,待补
-309,ch02,mycenaean-dagger-bce1500,迈锡尼匕首（型制）,work,format_structure,core,S1 §爱琴海文明 ¶4,绘有人类和动物构成的复杂图案（猎人追踪狮群、猫科动物追逐野禽）,step3/build/units/works/mycenaean-dagger-bce1500.md,待补
-310,ch02,mycenaean-dagger-bce1500,迈锡尼匕首（型制）,work,instance_boundary,core,S1 §爱琴海文明 ¶4,本卡是迈锡尼竖穴墓匕首这一器物，不是迈锡尼文明（term 另建卡）,step3/build/units/works/mycenaean-dagger-bce1500.md,待补
-311,ch02,mycenaean-dagger-bce1500,迈锡尼匕首（型制）,work,medium_material,core,S1 §爱琴海文明 ¶4,金、银、铜等片状材料镶嵌,step3/build/units/works/mycenaean-dagger-bce1500.md,待补
-312,ch02,mycenaean-dagger-bce1500,迈锡尼匕首（型制）,work,significance,core,S1 §爱琴海文明 ¶4,图像代表与石器时代洞穴狩猎图像的显著分离，很可能来自狩猎本身发展的影响,step3/build/units/works/mycenaean-dagger-bce1500.md,待补
-313,ch02,mycenaean-dagger-bce1500,迈锡尼匕首（型制）,work,title_original,core,S1 §爱琴海文明 ¶4,匕首,step3/build/units/works/mycenaean-dagger-bce1500.md,待补
-314,ch02,northern-wales,北威尔士（northern Wales）,place,boundary_note,core,S1 §其他早期文化 ¶7,本卡是北威尔士这一地区，不是康沃尔（place 另建卡）,step3/build/units/places/northern-wales.md,待补
-315,ch02,northern-wales,北威尔士（northern Wales）,place,modern_name,core,S1 §其他早期文化 ¶7,北威尔士，英国,step3/build/units/places/northern-wales.md,待补
-316,ch02,northern-wales,北威尔士（northern Wales）,place,period_role,core,S1 §其他早期文化 ¶7,铜矿开采的重要地区,step3/build/units/places/northern-wales.md,待补
-317,ch02,olmec,奥尔梅克（Olmec）,term,boundary_note,core,S1 §其他早期文化 ¶2,本卡是奥尔梅克这一文化，不是萨巴特克文字（源内仅作比较）,step3/build/units/terms/olmec.md,待补
-318,ch02,olmec,奥尔梅克（Olmec）,term,characteristics,core,S1 §其他早期文化 ¶2,生产玉、黑曜石、磁铁矿奢侈手工艺品；可能是西半球首个发明文字系统的人种；可能是长历法的创造者,step3/build/units/terms/olmec.md,待补
-319,ch02,olmec,奥尔梅克（Olmec）,term,term_original,core,S1 §其他早期文化 ¶2,Olmec,step3/build/units/terms/olmec.md,待补
-320,ch02,olmec,奥尔梅克（Olmec）,term,term_zh,core,S1 §其他早期文化 ¶2,奥尔梅克,step3/build/units/terms/olmec.md,待补
-321,ch02,oracle-bone-script,甲骨文（oracle bone script）,term,boundary_note,core,S1 §中国 ¶16,本卡是甲骨文这一文字，不是图2.11 甲骨实物（work 另建卡），不是金文（term 另建卡）,step3/build/units/terms/oracle-bone-script.md,待补
-322,ch02,oracle-bone-script,甲骨文（oracle bone script）,term,definition,core,S1 §中国 ¶16,刻在兽骨和龟甲上、用于占卜的文辞（骨头和龟甲上的文字）,step3/build/units/terms/oracle-bone-script.md,待补
-323,ch02,oracle-bone-script,甲骨文（oracle bone script）,term,term_zh,core,S1 §中国 ¶16,甲骨文,step3/build/units/terms/oracle-bone-script.md,待补
-324,ch02,oracle-bone-script,甲骨文（oracle bone script）,term,usage_history,core,S1 §中国 ¶16,将甲骨灸热至裂纹，祭司据裂纹用青铜针刻卜辞；卜辞是极具价值的历史文献（如商朝完整王室宗谱）,step3/build/units/terms/oracle-bone-script.md,待补
-325,ch02,papyrus,纸莎草纸（papyrus）,material,applications,core,S1 §埃及 ¶5,书写材料；发展出「书」这一保存信息的新事物,step3/build/units/materials/papyrus.md,待补
-326,ch02,papyrus,纸莎草纸（papyrus）,material,boundary_note,core,S1 §埃及 ¶5,本卡是纸莎草纸这一材料，不是书（work 另建卡），不是埃及卷轴,step3/build/units/materials/papyrus.md,待补
-327,ch02,papyrus,纸莎草纸（papyrus）,material,composition,core,S1 §埃及 ¶5,纸莎草植物编制成薄条带，浸湿晒干，胶状植物汁液黏合,step3/build/units/materials/papyrus.md,待补
-328,ch02,papyrus,纸莎草纸（papyrus）,material,material_name_original,core,S1 §埃及 ¶5,papyrus,step3/build/units/materials/papyrus.md,待补
-329,ch02,papyrus,纸莎草纸（papyrus）,material,material_name_zh,core,S1 §埃及 ¶5,纸莎草纸,step3/build/units/materials/papyrus.md,待补
-330,ch02,papyrus,纸莎草纸（papyrus）,material,properties,core,S1 §埃及 ¶5,柔韧，用来代替苏美尔人笨重的泥板,step3/build/units/materials/papyrus.md,待补
-331,ch02,peiligang-culture,裴李岗文化（Peiligang culture）,term,boundary_note,core,S1 §中国 ¶1,本卡是裴李岗文化，不是磁山文化（term 另建卡）,step3/build/units/terms/peiligang-culture.md,待补
-332,ch02,peiligang-culture,裴李岗文化（Peiligang culture）,term,characteristics,core,S1 §中国 ¶1,最早生产陶器的文化之一；典型器为带小把手的朴素红陶壶,step3/build/units/terms/peiligang-culture.md,待补
-333,ch02,peiligang-culture,裴李岗文化（Peiligang culture）,term,term_zh,core,S1 §中国 ¶1,裴李岗文化,step3/build/units/terms/peiligang-culture.md,待补
-334,ch02,persians,波斯人（Persians）,group,boundary_note,core,S1 §美索不达米亚 ¶22–23,本卡是波斯人族群，不是居鲁士大帝（person 另建卡），不是硬币（work 另建卡）,step3/build/units/groups/persians.md,待补
-335,ch02,persians,波斯人（Persians）,group,group_name_zh,core,S1 §美索不达米亚 ¶22,波斯人,step3/build/units/groups/persians.md,待补
-336,ch02,phoenicia,腓尼基（Phoenicia）,place,administrative_context,core,S1 §腓尼基 ¶1,西部地区，今黎巴嫩及叙利亚和以色列部分地区,step3/build/units/places/phoenicia.md,待补
-337,ch02,phoenicia,腓尼基（Phoenicia）,place,boundary_note,core,S1 §腓尼基 ¶1,本卡是地区，不是腓尼基人（group 另建卡），不是比布鲁斯等城市（place 另建卡）,step3/build/units/places/phoenicia.md,待补
-338,ch02,phoenicia,腓尼基（Phoenicia）,place,modern_name,core,S1 §腓尼基 ¶1,腓尼基，即如今的黎巴嫩以及叙利亚和以色列部分地区,step3/build/units/places/phoenicia.md,待补
-339,ch02,phoenicia,腓尼基（Phoenicia）,place,period_role,core,S1 §腓尼基 ¶1,腓尼基人的占领地；主要城市有比布鲁斯、西顿、泰尔及北非殖民地等,step3/build/units/places/phoenicia.md,待补
-340,ch02,phoenician-alphabet,腓尼基字母（Phoenician alphabet）,term,boundary_note,core,S1 §腓尼基 ¶8,本卡是字母文字系统（term），不是阿希雷姆石棺（work 另建卡），不是楔形文字（term 另建卡）,step3/build/units/terms/phoenician-alphabet.md,待补
-341,ch02,phoenician-alphabet,腓尼基字母（Phoenician alphabet）,term,characteristics,core,S1 §腓尼基 ¶8,经腓尼基商人传播至地中海，是该时期应用最广泛的文字系统,step3/build/units/terms/phoenician-alphabet.md,待补
-342,ch02,phoenician-alphabet,腓尼基字母（Phoenician alphabet）,term,definition,core,S1 §腓尼基 ¶8,腓尼基人在叙利亚北闪米特字母基础上发明的音标字母系统，被认为是首个字母文字系统,step3/build/units/terms/phoenician-alphabet.md,待补
-343,ch02,phoenician-alphabet,腓尼基字母（Phoenician alphabet）,term,term_zh,core,S1 §腓尼基 ¶8,腓尼基字母,step3/build/units/terms/phoenician-alphabet.md,待补
-344,ch02,phoenician-alphabet,腓尼基字母（Phoenician alphabet）,term,usage_history,core,S1 §腓尼基 ¶8,是多种字母文字系统直接或间接的源头；直接促进希腊和罗马字母，后形成阿拉伯、希伯来及可能的印度婆罗米字母（后者有争议）,step3/build/units/terms/phoenician-alphabet.md,待补
-345,ch02,phoenicians,腓尼基人（Phoenicians）,group,boundary_note,core,S1 §腓尼基 ¶1,本卡是腓尼基人族群，不是腓尼基地区（place 另建卡），不是腓尼基字母（term 另建卡）,step3/build/units/groups/phoenicians.md,待补
-346,ch02,phoenicians,腓尼基人（Phoenicians）,group,group_name_zh,core,S1 §腓尼基 ¶1,腓尼基人,step3/build/units/groups/phoenicians.md,待补
-347,ch02,phoenicians,腓尼基人（Phoenicians）,group,membership_rule,core,S1 §腓尼基 ¶1,定居于新月沃地、占领西部地区（今黎巴嫩及叙利亚和以色列部分地区）,step3/build/units/groups/phoenicians.md,待补
-348,ch02,piece-mold-casting,范铸法（piece-mold casting）,procedure,action_name,core,S1 §中国 ¶6,范铸法,step3/build/units/procedures/piece-mold-casting.md,待补
-349,ch02,piece-mold-casting,范铸法（piece-mold casting）,procedure,boundary_note,core,S1 §中国 ¶6,本卡是范铸法这一工艺，不是二里头文化（term 另建卡），不是青铜（material 另建卡）,step3/build/units/procedures/piece-mold-casting.md,待补
-350,ch02,piece-mold-casting,范铸法（piece-mold casting）,procedure,historical_context,core,S1 §中国 ¶6,商朝最先应用；二里头工匠极可能沿用,step3/build/units/procedures/piece-mold-casting.md,待补
-351,ch02,piece-mold-casting,范铸法（piece-mold casting）,procedure,process_steps,core,S1 §中国 ¶6,制模→母模阴干→软黏土按压母模成陶范→剥离中心陶范表皮→倒入熔化青铜→预铸部件安插范腔、冷却与主体结合,step3/build/units/procedures/piece-mold-casting.md,待补
-352,ch02,piece-mold-casting,范铸法（piece-mold casting）,procedure,purpose,core,S1 §中国 ¶6,铸造青铜器,step3/build/units/procedures/piece-mold-casting.md,待补
-353,ch02,plow-6000bp,犁（型制）,work,date,core,S1 §美索不达米亚 ¶6,最早的犁可能追溯至 6000 年前，其发明建立在驯化牛的基础上；到公元前3000年，苏美尔人引进青铜刀片,step3/build/units/works/plow-6000bp.md,待补
-354,ch02,plow-6000bp,犁（型制）,work,format_structure,core,S1 §美索不达米亚 ¶6,框架固定的竖直木桩在拉动过程中耕翻表层土壤,step3/build/units/works/plow-6000bp.md,待补
-355,ch02,plow-6000bp,犁（型制）,work,function_use,core,S1 §美索不达米亚 ¶6,农耕：加快播种；耕翻表层土壤,step3/build/units/works/plow-6000bp.md,待补
-356,ch02,plow-6000bp,犁（型制）,work,instance_boundary,core,S1 §美索不达米亚 ¶6,本卡是犁的型制，不是某个犁单件；苏美尔人引进的青铜刀片是犁的改进部件，并入本卡,step3/build/units/works/plow-6000bp.md,待补
-357,ch02,plow-6000bp,犁（型制）,work,medium_material,core,S1 §美索不达米亚 ¶6,由套在牲口上的木质框架结构组成,step3/build/units/works/plow-6000bp.md,待补
-358,ch02,plow-6000bp,犁（型制）,work,significance,core,S1 §美索不达米亚 ¶6,对农耕的重要性相当于弓箭对狩猎；还可能是第一个由动物而非人类驱动的复合工具,step3/build/units/works/plow-6000bp.md,待补
-359,ch02,plow-6000bp,犁（型制）,work,title_original,core,S1 §美索不达米亚 ¶6,犁,step3/build/units/works/plow-6000bp.md,待补
-360,ch02,potters-wheel-undated,陶轮（型制）,work,date,core,S1 §美索不达米亚 ¶5、¶2,奥贝德人可能是最早使用陶轮的人（源内未给具体年份，奥贝德文明约公元前5300–4000年）,step3/build/units/works/potters-wheel-undated.md,待补
-361,ch02,potters-wheel-undated,陶轮（型制）,work,format_structure,core,S1 §美索不达米亚 ¶5、¶9,慢轮：以手或脚慢慢转动；快轮：应用变速轮原理的圆形装置，上紧发条储存旋转动能,step3/build/units/works/potters-wheel-undated.md,待补
-362,ch02,potters-wheel-undated,陶轮（型制）,work,function_use,core,S1 §美索不达米亚 ¶5,用泥条盘筑陶泥制壶时转动陶轮以成形,step3/build/units/works/potters-wheel-undated.md,待补
-363,ch02,potters-wheel-undated,陶轮（型制）,work,instance_boundary,core,S1 §美索不达米亚 ¶5,本卡是陶轮型制，慢轮与快轮同属本卡；中国与欧洲东南部「也被认为可能是陶轮的起源地」一句属起源争议，不据此建卡,step3/build/units/works/potters-wheel-undated.md,待补
-364,ch02,potters-wheel-undated,陶轮（型制）,work,significance,core,S1 §美索不达米亚 ¶5、¶9,一些学者将其看作第一个机械装置，因为部件可在人力驱动下转动；从机械过程中产生能量为机器发展贡献良多,step3/build/units/works/potters-wheel-undated.md,待补
-365,ch02,potters-wheel-undated,陶轮（型制）,work,title_original,core,S1 §美索不达米亚 ¶5,陶轮,step3/build/units/works/potters-wheel-undated.md,待补
-366,ch02,qin-dynasty,秦朝（Qin dynasty）,term,boundary_note,core,S1 §中国 ¶15,本卡是秦朝这一朝代，不是周朝（term 另建卡），不是法家（哲学思想，按裁定不建卡）,step3/build/units/terms/qin-dynasty.md,待补
-367,ch02,qin-dynasty,秦朝（Qin dynasty）,term,characteristics,core,S1 §中国 ¶15,取代周朝；通过法家改革强大，法家为秦帝国统治提供政治架构,step3/build/units/terms/qin-dynasty.md,待补
-368,ch02,qin-dynasty,秦朝（Qin dynasty）,term,term_zh,core,S1 §中国 ¶15,秦朝,step3/build/units/terms/qin-dynasty.md,待补
-369,ch02,regular-script,楷书（regular script）,term,boundary_note,core,S1 §中国汉字 ¶1,本卡是楷书这一文字，不是小篆（term 另建卡）,step3/build/units/terms/regular-script.md,待补
-370,ch02,regular-script,楷书（regular script）,term,characteristics,core,S1 §中国汉字 ¶1,使用近2000年；比先前更流畅；赋予书法家更大灵活性发展个人风格,step3/build/units/terms/regular-script.md,待补
-371,ch02,regular-script,楷书（regular script）,term,definition,core,S1 §中国汉字 ¶1,汉字字体的最后一阶段（真书/楷书，「规范」体）,step3/build/units/terms/regular-script.md,待补
-372,ch02,regular-script,楷书（regular script）,term,term_zh,core,S1 §中国汉字 ¶1,楷书,step3/build/units/terms/regular-script.md,待补
-373,ch02,sarah-allan,莎拉·艾兰（Sarah Allan）,person,boundary_note,core,S1 §中国 ¶4,本卡是莎拉·艾兰这一学者，不是夏朝/商朝（term 另建卡）,step3/build/units/persons/sarah-allan.md,待补
-374,ch02,sarah-allan,莎拉·艾兰（Sarah Allan）,person,major_contributions,core,S1 §中国 ¶4,对夏朝存在有很大争议；认为商朝才是考古发现能证实的第一个朝代,step3/build/units/persons/sarah-allan.md,待补
-375,ch02,sarah-allan,莎拉·艾兰（Sarah Allan）,person,occupation,core,S1 §中国 ¶4,学者,step3/build/units/persons/sarah-allan.md,待补
-376,ch02,scandinavia,斯堪的纳维亚（Scandinavia）,place,boundary_note,core,S1 §其他早期文化 ¶7,本卡是斯堪的纳维亚这一地区，不是瓮棺文化（term 另建卡）,step3/build/units/places/scandinavia.md,待补
-377,ch02,scandinavia,斯堪的纳维亚（Scandinavia）,place,modern_name,core,S1 §其他早期文化 ¶7,斯堪的纳维亚，北欧,step3/build/units/places/scandinavia.md,待补
-378,ch02,scandinavia,斯堪的纳维亚（Scandinavia）,place,period_role,core,S1 §其他早期文化 ¶7,无铜锡资源、须进口金属（约公元前1800—500年广泛应用）；手工艺工匠发展丰富装饰语汇、用铜配他金属制礼器,step3/build/units/places/scandinavia.md,待补
-379,ch02,scandinavia,斯堪的纳维亚（Scandinavia）,place,relation_to_design,core,S1 §其他早期文化 ¶7,装饰语汇灵感来自外部（如欧洲中部剑）；青铜器按性别区分使用与流通,step3/build/units/places/scandinavia.md,待补
-380,ch02,seal-undated,印章（型制）,work,date,core,S1 §美索不达米亚 ¶16,大概创制于有文字记录的早期（源内未给具体年份）,step3/build/units/works/seal-undated.md,待补
-381,ch02,seal-undated,印章（型制）,work,format_structure,core,S1 §美索不达米亚 ¶16,其中一面刻有设计样式；按压潮湿黏土表面时留下反向图案,step3/build/units/works/seal-undated.md,待补
-382,ch02,seal-undated,印章（型制）,work,function_use,core,S1 §美索不达米亚 ¶15–16,证明文件的真实性、确立财产所有权；签署文件、标记容器盖子和贮藏室门廊,step3/build/units/works/seal-undated.md,待补
-383,ch02,seal-undated,印章（型制）,work,instance_boundary,core,S1 §美索不达米亚 ¶15、¶18,本卡是印章型制，不是图2.03 的圆柱印章单件（另建卡），也不是印度河流域印模（另建卡）,step3/build/units/works/seal-undated.md,待补
-384,ch02,seal-undated,印章（型制）,work,medium_material,core,S1 §美索不达米亚 ¶16,由烘烤过的砖块制成,step3/build/units/works/seal-undated.md,待补
-385,ch02,seal-undated,印章（型制）,work,significance,core,S1 §美索不达米亚 ¶17,通过全体平民能辨识的图案证明物件的官方性，是特定图像具备公众权威性的早期例子；其以图像体现当局的功用由城市徽章、旗帜、品牌标识等继承下来,step3/build/units/works/seal-undated.md,待补
-386,ch02,seal-undated,印章（型制）,work,title_original,core,S1 §美索不达米亚 ¶15,印章,step3/build/units/works/seal-undated.md,待补
-387,ch02,shang-dynasty,商朝（Shang dynasty）,term,boundary_note,core,S1 §中国 ¶4、¶8,本卡是商朝这一朝代，不是夏朝（term 另建卡），不是鼎（work 另建卡），不是甲骨文（term 另建卡）,step3/build/units/terms/shang-dynasty.md,待补
-388,ch02,shang-dynasty,商朝（Shang dynasty）,term,characteristics,core,S1 §中国 ¶8,制造各式青铜器是核心活动；宫殿与皇家陵墓；大量玉象牙漆器金银青铜陪葬；殷人信仰祖先、定期祭祀,step3/build/units/terms/shang-dynasty.md,待补
-389,ch02,shang-dynasty,商朝（Shang dynasty）,term,distinctions,core,S1 §中国 ¶4,莎拉·艾兰认为是考古发现能证实存在的第一个朝代（区别于有争议的夏朝）,step3/build/units/terms/shang-dynasty.md,待补
-390,ch02,shang-dynasty,商朝（Shang dynasty）,term,term_zh,core,S1 §中国 ¶4,商朝,step3/build/units/terms/shang-dynasty.md,待补
-391,ch02,small-seal-script,小篆（small seal script）,term,boundary_note,core,S1 §中国汉字 ¶1,本卡是小篆这一文字，不是大篆（term 另建卡），不是楷书（term 另建卡）,step3/build/units/terms/small-seal-script.md,待补
-392,ch02,small-seal-script,小篆（small seal script）,term,characteristics,core,S1 §中国汉字 ¶1,比之前的字体更为抽象,step3/build/units/terms/small-seal-script.md,待补
-393,ch02,small-seal-script,小篆（small seal script）,term,definition,core,S1 §中国汉字 ¶1,秦始皇统一文字后的文字阶段,step3/build/units/terms/small-seal-script.md,待补
-394,ch02,small-seal-script,小篆（small seal script）,term,term_zh,core,S1 §中国汉字 ¶1,小篆,step3/build/units/terms/small-seal-script.md,待补
-395,ch02,soapstone,皂石（soapstone）,material,applications,core,S1 §印度河流域文明 ¶3,雕刻印度河流域小型印模,step3/build/units/materials/soapstone.md,待补
-396,ch02,soapstone,皂石（soapstone）,material,boundary_note,core,S1 §印度河流域文明 ¶3,本卡是皂石这一材料，不是印度河流域印模（work 另建卡）,step3/build/units/materials/soapstone.md,待补
-397,ch02,soapstone,皂石（soapstone）,material,material_name_zh,core,S1 §印度河流域文明 ¶3,皂石（块滑石）,step3/build/units/materials/soapstone.md,待补
-398,ch02,soapstone,皂石（soapstone）,material,properties,core,S1 §印度河流域文明 ¶3,硬质岩石,step3/build/units/materials/soapstone.md,待补
-399,ch02,sumer,苏美尔,term,characteristics,core,S1 §美索不达米亚 ¶7,由大约 12 个城邦组成，每个城邦都有各自的神庙，用以供奉城邦的保护神、祭司和国王；工匠能全部时间用于制造家用、战争、贸易用途的物品,step3/build/units/terms/sumer.md,待补
-400,ch02,sumer,苏美尔,term,definition,core,S1 §美索不达米亚 ¶2,美索不达米亚南部的早期文明，是首个出现文字的早期文明地,step3/build/units/terms/sumer.md,待补
-401,ch02,sumer,苏美尔,term,distinctions,core,S1 §美索不达米亚 ¶2、¶7,与奥贝德文明、乌鲁克文化同属美索不达米亚早期文化序列，源内未给苏美尔本身的统一起止年代,step3/build/units/terms/sumer.md,待补
-402,ch02,sumer,苏美尔,term,scope_note,core,S1 §美索不达米亚 ¶11、¶21,楔形文字可追溯到公元前3000年前，是苏美尔最重要的发明；印章、轮车、双轮战车等亦源于此,step3/build/units/terms/sumer.md,待补
-403,ch02,sumer,苏美尔,term,term_zh,core,S1 §美索不达米亚 ¶2,苏美尔,step3/build/units/terms/sumer.md,待补
-404,ch02,taotie,饕餮（taotie）,term,boundary_note,core,S1 §中国 ¶9,本卡是饕餮这一纹饰术语，不是鼎（work 另建卡）,step3/build/units/terms/taotie.md,待补
-405,ch02,taotie,饕餮（taotie）,term,definition,core,S1 §中国 ¶9,可能是描述商朝时期兽面形象的词,step3/build/units/terms/taotie.md,待补
-406,ch02,taotie,饕餮（taotie）,term,distinctions,core,S1 §中国 ¶9,也可能是在较晚年代才被设计出来的（两说并存）,step3/build/units/terms/taotie.md,待补
-407,ch02,taotie,饕餮（taotie）,term,term_zh,core,S1 §中国 ¶9,饕餮,step3/build/units/terms/taotie.md,待补
-408,ch02,technology-in-the-ancient-world,《古代世界的科技》（Technology in the Ancient World）,publication,bibliographic_boundary,core,S1 §著作,本卡是《古代世界的科技》这一著作（参考文献），role source_document,step3/build/units/publications/technology-in-the-ancient-world.md,待补
-409,ch02,technology-in-the-ancient-world,《古代世界的科技》（Technology in the Ancient World）,publication,contents,core,S1 §文献综述 ¶1,提供一些有用信息，重点放在之后的时期,step3/build/units/publications/technology-in-the-ancient-world.md,待补
-410,ch02,technology-in-the-ancient-world,《古代世界的科技》（Technology in the Ancient World）,publication,publication_place,core,S1 §著作,New York,step3/build/units/publications/technology-in-the-ancient-world.md,待补
-411,ch02,technology-in-the-ancient-world,《古代世界的科技》（Technology in the Ancient World）,publication,publication_year,core,S1 §著作,1970,step3/build/units/publications/technology-in-the-ancient-world.md,待补
-412,ch02,technology-in-the-ancient-world,《古代世界的科技》（Technology in the Ancient World）,publication,publisher,core,S1 §著作,Barnes & Noble,step3/build/units/publications/technology-in-the-ancient-world.md,待补
-413,ch02,technology-in-the-ancient-world,《古代世界的科技》（Technology in the Ancient World）,publication,title_original,core,S1 §著作,Technology in the Ancient World,step3/build/units/publications/technology-in-the-ancient-world.md,待补
-414,ch02,the-visual-arts-a-history,《视觉艺术史》（The Visual Arts: A History）,publication,bibliographic_boundary,core,S1 §著作,本卡是《视觉艺术史》这一著作（参考文献）,step3/build/units/publications/the-visual-arts-a-history.md,待补
-415,ch02,the-visual-arts-a-history,《视觉艺术史》（The Visual Arts: A History）,publication,publication_place,core,S1 §著作,"Englewood Cliffs, NJ",step3/build/units/publications/the-visual-arts-a-history.md,待补
-416,ch02,the-visual-arts-a-history,《视觉艺术史》（The Visual Arts: A History）,publication,publication_year,core,S1 §著作,1995,step3/build/units/publications/the-visual-arts-a-history.md,待补
-417,ch02,the-visual-arts-a-history,《视觉艺术史》（The Visual Arts: A History）,publication,publisher,core,S1 §著作,Prentice-Hall,step3/build/units/publications/the-visual-arts-a-history.md,待补
-418,ch02,the-visual-arts-a-history,《视觉艺术史》（The Visual Arts: A History）,publication,title_original,core,S1 §著作,The Visual Arts: A History,step3/build/units/publications/the-visual-arts-a-history.md,待补
-419,ch02,trireme-undated,三排桨座战船（型制）,work,date,core,S1 §腓尼基 ¶3,公元前6世纪结束前取代双排桨快艇,step3/build/units/works/trireme-undated.md,待补
-420,ch02,trireme-undated,三排桨座战船（型制）,work,format_structure,core,S1 §腓尼基 ¶3、¶5,三层桨手位；单层甲板错层设计；桨手坐皮垫、身体来回滑动,step3/build/units/works/trireme-undated.md,待补
-421,ch02,trireme-undated,三排桨座战船（型制）,work,function_use,core,S1 §腓尼基 ¶3、¶5,战船；结合船帆与桨手两种推进方式；轻便易操纵，用于岛屿海岬间短途航行,step3/build/units/works/trireme-undated.md,待补
-422,ch02,trireme-undated,三排桨座战船（型制）,work,instance_boundary,core,S1 §腓尼基 ¶3、¶5,本卡是三排桨座战船型制，不是双排桨快艇（work 另建卡），不是图2.05 雅典三排桨座战船（work 另建卡）,step3/build/units/works/trireme-undated.md,待补
-423,ch02,trireme-undated,三排桨座战船（型制）,work,significance,core,S1 §腓尼基 ¶5,腓尼基船舶中最高效者，因其结合船帆与桨手进行整体系统构思,step3/build/units/works/trireme-undated.md,待补
-424,ch02,trireme-undated,三排桨座战船（型制）,work,title_original,core,S1 §腓尼基 ¶3,三排桨座战船,step3/build/units/works/trireme-undated.md,待补
-425,ch02,tutankhamen,图坦卡蒙（Tutankhamen）,person,active_period,core,S1 §埃及 ¶11,新王朝，统治时期公元前1333至公元前1323年,step3/build/units/persons/tutankhamen.md,待补
-426,ch02,tutankhamen,图坦卡蒙（Tutankhamen）,person,boundary_note,core,S1 §埃及 ¶11–12,本卡是图坦卡蒙本人，不是其王座（work 另建卡），不是图2.07 折叠椅（work 另建卡）,step3/build/units/persons/tutankhamen.md,待补
-427,ch02,tutankhamen,图坦卡蒙（Tutankhamen）,person,major_contributions,core,S1 §埃及 ¶11,其陵墓于1922年发现，满是家具与其他物品，含木质王座,step3/build/units/persons/tutankhamen.md,待补
-428,ch02,tutankhamen,图坦卡蒙（Tutankhamen）,person,occupation,core,S1 §埃及 ¶11,法老,step3/build/units/persons/tutankhamen.md,待补
-429,ch02,tutankhamen-throne-undated,图坦卡蒙王座,work,format_structure,core,S1 §埃及 ¶11,椅靠背浮雕法老与王后；扶手镂空眼镜蛇神；前端狮头狮腿熊爪,step3/build/units/works/tutankhamen-throne-undated.md,待补
-430,ch02,tutankhamen-throne-undated,图坦卡蒙王座,work,instance_boundary,core,S1 §埃及 ¶11,本卡是图坦卡蒙王座这一单件，不是图坦卡蒙（person 另建卡），不是埃及家具型制（work 另建卡）,step3/build/units/works/tutankhamen-throne-undated.md,待补
-431,ch02,tutankhamen-throne-undated,图坦卡蒙王座,work,medium_material,core,S1 §埃及 ¶11,木质,step3/build/units/works/tutankhamen-throne-undated.md,待补
-432,ch02,tutankhamen-throne-undated,图坦卡蒙王座,work,significance,core,S1 §埃及 ¶11,精致装饰兼具叙事性与象征性，暗示其作为国王身份标志、超越普通人的重要性；象征含义为法老现世与来世所备,step3/build/units/works/tutankhamen-throne-undated.md,待补
-433,ch02,tutankhamen-throne-undated,图坦卡蒙王座,work,title_original,core,S1 §埃及 ¶11,木质王座,step3/build/units/works/tutankhamen-throne-undated.md,待补
-434,ch02,tyrian-purple,叙利亚紫（Tyrian purple）,material,applications,core,S1 §腓尼基 ¶1,用于紫色印染布匹，是腓尼基人的出口产品,step3/build/units/materials/tyrian-purple.md,待补
-435,ch02,tyrian-purple,叙利亚紫（Tyrian purple）,material,boundary_note,core,S1 §腓尼基 ¶1,本卡是染料这一材料，不是腓尼基人（group 另建卡），也不是印染布匹成品,step3/build/units/materials/tyrian-purple.md,待补
-436,ch02,tyrian-purple,叙利亚紫（Tyrian purple）,material,composition,core,S1 §腓尼基 ¶1,从海螺中提取的独有染料,step3/build/units/materials/tyrian-purple.md,待补
-437,ch02,tyrian-purple,叙利亚紫（Tyrian purple）,material,material_name_zh,core,S1 §腓尼基 ¶1,叙利亚紫,step3/build/units/materials/tyrian-purple.md,待补
-438,ch02,ubaid,奥贝德文明（Ubaid）,term,characteristics,core,S1 §美索不达米亚 ¶3,建立聚居社会；全年性稳定农业；纺织、皮革、金属制品、陶器等行业与广泛贸易网络；创造彩陶,step3/build/units/terms/ubaid.md,待补
-439,ch02,ubaid,奥贝德文明（Ubaid）,term,distinctions,core,S1 §美索不达米亚 ¶9,与乌鲁克文化同属美索不达米亚文化序列；源内以是否引入制陶快轮区分两者物质文化,step3/build/units/terms/ubaid.md,待补
-440,ch02,ubaid,奥贝德文明（Ubaid）,term,term_original,core,S1 §美索不达米亚 ¶2,Ubaid,step3/build/units/terms/ubaid.md,待补
-441,ch02,ubaid,奥贝德文明（Ubaid）,term,term_zh,core,S1 §美索不达米亚 ¶2,奥贝德文明,step3/build/units/terms/ubaid.md,待补
-442,ch02,ubaid,奥贝德文明（Ubaid）,term,usage_history,core,S1 §美索不达米亚 ¶5、¶6、¶4,可能是最早使用陶轮的人；很可能发明了犁；彩陶需制陶与上釉两道工序，精于不同工序的工匠合作完成,step3/build/units/terms/ubaid.md,待补
-443,ch02,urnfield-culture,瓮棺文化（Urnfield culture）,term,boundary_note,core,S1 §其他早期文化 ¶8,本卡是瓮棺文化，不是斯堪的纳维亚（place 另建卡）,step3/build/units/terms/urnfield-culture.md,待补
-444,ch02,urnfield-culture,瓮棺文化（Urnfield culture）,term,characteristics,core,S1 §其他早期文化 ¶8,金属器具比陶器分布更广；包含战车和带轮辐或碟形轮的丧葬马车；装饰倾向影响斯堪的纳维亚,step3/build/units/terms/urnfield-culture.md,待补
-445,ch02,urnfield-culture,瓮棺文化（Urnfield culture）,term,term_zh,core,S1 §其他早期文化 ¶8,瓮棺文化,step3/build/units/terms/urnfield-culture.md,待补
-446,ch02,uruk,乌鲁克文化（Uruk）,term,characteristics,core,S1 §美索不达米亚 ¶7,与早期苏美尔文明重叠；贸易增长、阶层分明的城市出现；确立苏美尔城市与政治模式,step3/build/units/terms/uruk.md,待补
-447,ch02,uruk,乌鲁克文化（Uruk）,term,distinctions,core,S1 §美索不达米亚 ¶9,与奥贝德文明以是否引入制陶快轮相区分；快轮从机械过程产生能量，是「机器」与「工具」的主要区别所在,step3/build/units/terms/uruk.md,待补
-448,ch02,uruk,乌鲁克文化（Uruk）,term,term_original,core,S1 §美索不达米亚 ¶7,Uruk,step3/build/units/terms/uruk.md,待补
-449,ch02,uruk,乌鲁克文化（Uruk）,term,term_zh,core,S1 §美索不达米亚 ¶7,乌鲁克文化,step3/build/units/terms/uruk.md,待补
-450,ch02,uruk,乌鲁克文化（Uruk）,term,usage_history,core,S1 §美索不达米亚 ¶9–10,引入应用变速轮原理的制陶快轮；产量增加使陶瓷装饰简化，产物为斜缘未加工碗，用途未知，后被大量遗弃,step3/build/units/terms/uruk.md,待补
-451,ch02,wheeled-vehicle-bce3500,轮车（型制）,work,date,core,S1 §美索不达米亚 ¶21,公元前3500年出现,step3/build/units/works/wheeled-vehicle-bce3500.md,待补
-452,ch02,wheeled-vehicle-bce3500,轮车（型制）,work,format_structure,core,S1 §美索不达米亚 ¶21,轮子中间有可供车轴穿过的孔洞,step3/build/units/works/wheeled-vehicle-bce3500.md,待补
-453,ch02,wheeled-vehicle-bce3500,轮车（型制）,work,function_use,core,S1 §美索不达米亚 ¶21,满足城市生活与建筑规划带来的人力和材料运输需求；牛和马先后作为拉车牲畜,step3/build/units/works/wheeled-vehicle-bce3500.md,待补
-454,ch02,wheeled-vehicle-bce3500,轮车（型制）,work,instance_boundary,core,S1 §美索不达米亚 ¶21,本卡是轮车型制，不是双轮战车（另建卡），也不是带辐条的轮子（源内归入战车演变）,step3/build/units/works/wheeled-vehicle-bce3500.md,待补
-455,ch02,wheeled-vehicle-bce3500,轮车（型制）,work,medium_material,core,S1 §美索不达米亚 ¶21,最初的轮子由木头制成,step3/build/units/works/wheeled-vehicle-bce3500.md,待补
-456,ch02,wheeled-vehicle-bce3500,轮车（型制）,work,title_original,core,S1 §美索不达米亚 ¶21,轮动车辆,step3/build/units/works/wheeled-vehicle-bce3500.md,待补
-457,ch02,writing-brush-undated,毛笔（型制）,work,function_use,core,S1 §中国汉字 ¶1,中国书法家用其书写，通过笔画变化创造书法,step3/build/units/works/writing-brush-undated.md,待补
-458,ch02,writing-brush-undated,毛笔（型制）,work,instance_boundary,core,S1 §中国汉字 ¶1,本卡是毛笔这一书写工具型制，不是汉字（term 另建卡），不是书法（艺术形式，不建卡）,step3/build/units/works/writing-brush-undated.md,待补
-459,ch02,writing-brush-undated,毛笔（型制）,work,title_original,core,S1 §中国汉字 ¶1,毛笔,step3/build/units/works/writing-brush-undated.md,待补
-460,ch02,xia-dynasty,夏朝（Xia dynasty）,term,boundary_note,core,S1 §中国 ¶4,本卡是夏朝这一朝代，不是商朝（term 另建卡），不是龙山文化（term 另建卡）,step3/build/units/terms/xia-dynasty.md,待补
-461,ch02,xia-dynasty,夏朝（Xia dynasty）,term,characteristics,core,S1 §中国 ¶4,中国第一个朝代（传统年代学与夏商周年表工程）；存在有很大争议,step3/build/units/terms/xia-dynasty.md,待补
-462,ch02,xia-dynasty,夏朝（Xia dynasty）,term,distinctions,core,S1 §中国 ¶4,莎拉·艾兰认为商朝才是考古发现能证实存在的第一个朝代,step3/build/units/terms/xia-dynasty.md,待补
-463,ch02,xia-dynasty,夏朝（Xia dynasty）,term,term_zh,core,S1 §中国 ¶4,夏朝,step3/build/units/terms/xia-dynasty.md,待补
-464,ch02,yangshao-culture,仰韶文化（Yangshao culture）,term,boundary_note,core,S1 §中国 ¶1–2,本卡是仰韶文化，不是半坡（place 另建卡），不是仰韶陶器（器物不单列）,step3/build/units/terms/yangshao-culture.md,待补
-465,ch02,yangshao-culture,仰韶文化（Yangshao culture）,term,characteristics,core,S1 §中国 ¶1–2,定居农耕；骨制工具和抛光石料；陶器制造为核心活动，模制法和泥条盘筑法，白红黑颜料饰人面动物鱼几何图形,step3/build/units/terms/yangshao-culture.md,待补
-466,ch02,yangshao-culture,仰韶文化（Yangshao culture）,term,term_zh,core,S1 §中国 ¶1,仰韶文化,step3/build/units/terms/yangshao-culture.md,待补
-467,ch02,zhou-dynasty,周朝（Zhou dynasty）,term,boundary_note,core,S1 §中国 ¶10–11、¶13,本卡是周朝这一朝代，不是簋（work 另建卡），不是考工记（publication 另建卡），不是铁（material 另建卡）,step3/build/units/terms/zhou-dynasty.md,待补
-468,ch02,zhou-dynasty,周朝（Zhou dynasty）,term,characteristics,core,S1 §中国 ¶10–11、¶13,统治800余年、最长朝代；沿用商朝技术；延续青铜器制造；自西周晚期冶铁、约早欧洲2000年；铁制农具与武器,step3/build/units/terms/zhou-dynasty.md,待补
-469,ch02,zhou-dynasty,周朝（Zhou dynasty）,term,term_zh,core,S1 §中国 ¶10,周朝,step3/build/units/terms/zhou-dynasty.md,待补
-470,ch02,aegean-civilization,爱琴海文明（Aegean civilization）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前3000年到公元前1000年间,step3/build/units/terms/aegean-civilization.md,待补
-471,ch02,ahiram,阿希雷姆（Ahiram）,person,name_original,conditional,S1 §腓尼基 ¶8,Ahiram,step3/build/units/persons/ahiram.md,待补
-472,ch02,battle-of-kadesh-bce1274,卡迭石之战（Battle of Kadesh）,event,key_dates,conditional,S1 §美索不达米亚 ¶22,公元前1274年,step3/build/units/events/battle-of-kadesh-bce1274.md,待补
-473,ch02,bevelled-rim-bowls,《斜缘碗及其对公元前4千纪晚期变化与经济组织的影响》（Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.）,publication,volume_issue,conditional,S1 §论文,"Journal of Near Eastern Studies 37, no. 4",step3/build/units/publications/bevelled-rim-bowls.md,待补
-474,ch02,ch02-fig01-bce4500,图2.01 奥贝德碗,work,image_assets,conditional,S1 图2.01 图注,images/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg；图2.01；版权信息 The Art Archive/Alamy；图像文件缺失,step3/build/units/works/ch02-fig01-bce4500.md,待补
-475,ch02,ch02-fig02-bce0400,图2.02 苏美尔文与阿卡德文双语楔形铭文,work,image_assets,conditional,S1 图2.02 图注,"images/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg；图2.02；版权信息 The Metropolitan Museum of Art, Purchase, 1886 (86.11.286a)；图像文件缺失",step3/build/units/works/ch02-fig02-bce0400.md,待补
-476,ch02,ch02-fig04-bce0560,图2.04 吕底亚金币,work,image_assets,conditional,S1 图2.04 图注,"images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg；图2.04；版权信息 The Metropolitan Museum of Art, Gift of the American Society for the Excavation of Sardis, 1926 (26.59.2)；图像文件缺失",step3/build/units/works/ch02-fig04-bce0560.md,待补
-477,ch02,ch02-fig05-bce0400,图2.05 雅典三排桨座战船,work,image_assets,conditional,S1 图2.05 图注,images/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg；图2.05；版权信息 Universal Images Group/SuperStock；图像文件缺失,step3/build/units/works/ch02-fig05-bce0400.md,待补
-478,ch02,ch02-fig06-bce1000,图2.06 阿希雷姆石棺,work,image_assets,conditional,S1 图2.06 图注,images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg；图2.06；版权信息 The Art Archive/Alamy；图像文件缺失,step3/build/units/works/ch02-fig06-bce1000.md,待补
-479,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,image_assets,conditional,S1 图2.07 图注,images/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg；图2.07；版权信息 INTERFOTO/Alamy；图像文件缺失,step3/build/units/works/ch02-fig07-bce1333.md,待补
-480,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,image_assets,conditional,S1 图2.08 图注,images/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg；图2.08；版权信息 Robert Harding Picture Library Ltd/Alamy；图像文件缺失,step3/build/units/works/ch02-fig08-bce2500.md,待补
-481,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,image_assets,conditional,S1 图2.09 图注,images/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg；图2.09；版权信息 Universal Images Group/SuperStock；图像文件缺失,step3/build/units/works/ch02-fig09-bce2400.md,待补
-482,ch02,ch02-fig10-bce1600,图2.10 青铜方鼎,work,image_assets,conditional,S1 图2.10 图注,images/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg；图2.10；版权信息 The Art Archive/Alamy；图像文件缺失,step3/build/units/works/ch02-fig10-bce1600.md,待补
-483,ch02,ch02-fig11-undated,图2.11 甲骨文,work,image_assets,conditional,S1 图2.11 图注,images/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg；图2.11；版权信息 China Images/Alamy；图像文件缺失,step3/build/units/works/ch02-fig11-undated.md,待补
-484,ch02,cheops,基奥普斯（Cheops）,person,name_original,conditional,S1 §埃及 ¶10,Cheops（译者注：即法老胡夫）,step3/build/units/persons/cheops.md,待补
-485,ch02,chinese-characters,汉字（Chinese characters）,term,time_range,conditional,S1 §中国汉字 ¶1,到公元前1400年约含2500到3000个文字,step3/build/units/terms/chinese-characters.md,待补
-486,ch02,cishan-culture,磁山文化（Cishan culture）,term,time_range,conditional,S1 §中国 ¶1,可追溯至约公元前7000年,step3/build/units/terms/cishan-culture.md,待补
-487,ch02,croesus,克利萨斯王（Croesus）,person,name_original,conditional,S1 §美索不达米亚 ¶20,Croesus,step3/build/units/persons/croesus.md,待补
-488,ch02,cuneiform,楔形文字,term,etymology,conditional,S1 §美索不达米亚 ¶11,源于拉丁词语「楔形的」（wedge-shaped），参考箭头的外形,step3/build/units/terms/cuneiform.md,待补
-489,ch02,cycladic,基克拉迪（Cycladic）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前3000年至公元前1600年,step3/build/units/terms/cycladic.md,待补
-490,ch02,cyrus-the-great,居鲁士大帝（Cyrus the Great）,person,name_original,conditional,S1 §美索不达米亚 ¶23,Cyrus the Great,step3/build/units/persons/cyrus-the-great.md,待补
-491,ch02,dawenkou-culture,大汶口文化（Dawenkou culture）,term,time_range,conditional,S1 §中国 ¶3,公元前4100—公元前2600年,step3/build/units/terms/dawenkou-culture.md,待补
-492,ch02,demotic,世俗体（demotic）,term,etymology,conditional,S1 §埃及 ¶5,「Demotic」来源于希腊词语「demos」，含义「平民」,step3/build/units/terms/demotic.md,待补
-493,ch02,egyptian-dynasties,埃及王朝分期,term,time_range,conditional,S1 §埃及 ¶1,早期王朝公元前3100年至公元前2700年；古王朝、中王朝、新王朝公元前2700年至公元前1069年,step3/build/units/terms/egyptian-dynasties.md,待补
-494,ch02,egyptian-furniture-undated,埃及家具（型制）,work,production_context,conditional,S1 §埃及 ¶14,皇室家具需木工、雕刻工、镀金工和画师；大众家具需熟练木工，雕刻师或画师被召唤添加装饰,step3/build/units/works/egyptian-furniture-undated.md,待补
-495,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,etymology,conditional,S1 §埃及 ¶4,希腊人称之为「hieroglyphs」，来源于「hieros」（神圣的）与「glyphein」（雕刻）,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-496,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,time_range,conditional,S1 §埃及 ¶4,最早可追溯至公元前3100年左右第一王朝早期；已知最晚雕刻于公元前394年,step3/build/units/terms/egyptian-hieroglyphs.md,待补
-497,ch02,erligang-culture,二里岗文化（Erligang culture）,term,time_range,conditional,S1 §中国 ¶7,公元前1600—公元前1400年,step3/build/units/terms/erligang-culture.md,待补
-498,ch02,erlitou-culture,二里头文化（Erlitou culture）,term,time_range,conditional,S1 §中国 ¶5,公元前2000到公元前1500年,step3/build/units/terms/erlitou-culture.md,待补
-499,ch02,erlitou-formation-chinese-civilization,《二里头和中国文明的形成：新的范例》（Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm）,publication,volume_issue,conditional,S1 §论文,"Journal of Asian Studies 66, no. 2",step3/build/units/publications/erlitou-formation-chinese-civilization.md,待补
-500,ch02,glass-blowing,吹制玻璃（glass blowing）,procedure,period_developed,conditional,S1 §腓尼基 ¶1,公元前50年左右（源内「一些学者认为」）,step3/build/units/procedures/glass-blowing.md,待补
-501,ch02,glass-vessel-bce1500,玻璃壶（型制）,work,production_context,conditional,S1 §埃及 ¶8,制造被严格限制在雇用了专业玻璃工人的皇家工坊；仅埃及上层社会可委托,step3/build/units/works/glass-vessel-bce1500.md,待补
-502,ch02,hetepheres,赫特弗瑞丝（Hetepheres）,person,name_original,conditional,S1 §埃及 ¶10,Hetepheres,step3/build/units/persons/hetepheres.md,待补
-503,ch02,indus-valley-civilization,印度河流域文明（Indus Valley civilization）,term,time_range,conditional,S1 §印度河流域文明 ¶1,公元前2700到公元前1500年,step3/build/units/terms/indus-valley-civilization.md,待补
-504,ch02,iron-in-sub-saharan-africa,《他们是否发明了它？撒哈拉以南的非洲地区的铁》（Did They or Didn't They Invent It? Iron in Sub-Saharan Africa）,publication,volume_issue,conditional,S1 §论文,History in Africa 32,step3/build/units/publications/iron-in-sub-saharan-africa.md,待补
-505,ch02,linear-a,线形文字A（Linear A）,term,time_range,conditional,S1 §爱琴海文明 ¶5,约公元前1700至公元前1550年,step3/build/units/terms/linear-a.md,待补
-506,ch02,linear-b,线形文字B（Linear B）,term,time_range,conditional,S1 §爱琴海文明 ¶5,约公元前1450年左右出现,step3/build/units/terms/linear-b.md,待补
-507,ch02,longshan-culture,龙山文化（Longshan culture）,term,time_range,conditional,S1 §中国 ¶3,公元前3000—公元前1900年,step3/build/units/terms/longshan-culture.md,待补
-508,ch02,minoan-civilization,克里特（米诺斯）文明（Crete / Minoan）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前3000年至公元前1400年,step3/build/units/terms/minoan-civilization.md,待补
-509,ch02,minoan-civilization,克里特（米诺斯）文明（Crete / Minoan）,term,translation_note,conditional,S1 §爱琴海文明 ¶1,源内作「克里特（Crete）文明」，得名于弥诺斯王（King Minos）；name_en 取通称 Minoan civilization,step3/build/units/terms/minoan-civilization.md,待补
-510,ch02,mycenaean,迈锡尼文明（Mycenaean）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前1400年至公元前1100年,step3/build/units/terms/mycenaean.md,待补
-511,ch02,olmec,奥尔梅克（Olmec）,term,time_range,conditional,S1 §其他早期文化 ¶2,起源于约公元前1400年,step3/build/units/terms/olmec.md,待补
-512,ch02,oracle-bone-script,甲骨文（oracle bone script）,term,time_range,conditional,S1 §中国 ¶16,起源于大约公元前1200年,step3/build/units/terms/oracle-bone-script.md,待补
-513,ch02,peiligang-culture,裴李岗文化（Peiligang culture）,term,time_range,conditional,S1 §中国 ¶1,可追溯至约公元前7000年,step3/build/units/terms/peiligang-culture.md,待补
-514,ch02,phoenician-alphabet,腓尼基字母（Phoenician alphabet）,term,time_range,conditional,S1 §腓尼基 ¶8,现存最早样例可追溯到公元前11世纪,step3/build/units/terms/phoenician-alphabet.md,待补
-515,ch02,phoenicians,腓尼基人（Phoenicians）,group,period_active,conditional,S1 §腓尼基 ¶1,公元前1550年左右开始活跃；文化高峰公元前1200年到公元前800年,step3/build/units/groups/phoenicians.md,待补
-516,ch02,sarah-allan,莎拉·艾兰（Sarah Allan）,person,name_original,conditional,S1 §中国 ¶4,Sarah Allan,step3/build/units/persons/sarah-allan.md,待补
-517,ch02,shang-dynasty,商朝（Shang dynasty）,term,time_range,conditional,S1 §中国 ¶4,公元前1600到公元前1046年,step3/build/units/terms/shang-dynasty.md,待补
-518,ch02,small-seal-script,小篆（small seal script）,term,time_range,conditional,S1 §中国汉字 ¶1,公元前2世纪秦始皇统一文字,step3/build/units/terms/small-seal-script.md,待补
-519,ch02,the-visual-arts-a-history,《视觉艺术史》（The Visual Arts: A History）,publication,edition,conditional,S1 §著作,4th ed.,step3/build/units/publications/the-visual-arts-a-history.md,待补
-520,ch02,tutankhamen,图坦卡蒙（Tutankhamen）,person,name_original,conditional,S1 §埃及 ¶11,Tutankhamen,step3/build/units/persons/tutankhamen.md,待补
-521,ch02,ubaid,奥贝德文明（Ubaid）,term,time_range,conditional,S1 §美索不达米亚 ¶2,可追溯到约公元前5300年，延续到公元前4000年,step3/build/units/terms/ubaid.md,待补
-522,ch02,urnfield-culture,瓮棺文化（Urnfield culture）,term,time_range,conditional,S1 §其他早期文化 ¶8,约公元前1300—公元前750年,step3/build/units/terms/urnfield-culture.md,待补
-523,ch02,uruk,乌鲁克文化（Uruk）,term,time_range,conditional,S1 §美索不达米亚 ¶7,约从公元前4000年延续至公元前3100年,step3/build/units/terms/uruk.md,待补
-524,ch02,xia-dynasty,夏朝（Xia dynasty）,term,time_range,conditional,S1 §中国 ¶4,公元前2070至公元前1600年,step3/build/units/terms/xia-dynasty.md,待补
-525,ch02,yangshao-culture,仰韶文化（Yangshao culture）,term,time_range,conditional,S1 §中国 ¶1,公元前5200至公元前3000年兴盛于黄河沿岸,step3/build/units/terms/yangshao-culture.md,待补
-526,ch02,zhou-dynasty,周朝（Zhou dynasty）,term,time_range,conditional,S1 §中国 ¶10,公元前1046—公元前256年,step3/build/units/terms/zhou-dynasty.md,待补
-527,ch02,assyrians,亚述人（Assyrians）,group,representation,optional,S1 §美索不达米亚 ¶22,最有效地将铁用于军事用途；为士兵装备武器、战车和耐久材料制成的盔甲,step3/build/units/groups/assyrians.md,待补
-528,ch02,hittites,赫梯人（Hittites）,group,representation,optional,S1 §美索不达米亚 ¶22,可能是第一个用铁制作武器的种族；首个在战争中成功运用战车的种族，卡迭石之战部署5000到6000辆战车,step3/build/units/groups/hittites.md,待补
-529,ch02,persians,波斯人（Persians）,group,representation,optional,S1 §美索不达米亚 ¶22、¶23、¶19,最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像,step3/build/units/groups/persians.md,待补
-530,ch02,phoenicians,腓尼基人（Phoenicians）,group,representation,optional,S1 §腓尼基 ¶1–2、¶8,作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统,step3/build/units/groups/phoenicians.md,待补
+1,ch02,aegean-civilization,爱琴海文明（Aegean civilization）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前3000年到公元前1000年间,step3/build/units/terms/aegean-civilization.md,待补
+2,ch02,ahiram,阿希雷姆（Ahiram）,person,name_original,conditional,S1 §腓尼基 ¶8,Ahiram,step3/build/units/persons/ahiram.md,待补
+3,ch02,battle-of-kadesh-bce1274,卡迭石之战（Battle of Kadesh）,event,key_dates,conditional,S1 §美索不达米亚 ¶22,公元前1274年,step3/build/units/events/battle-of-kadesh-bce1274.md,待补
+4,ch02,bevelled-rim-bowls,《斜缘碗及其对公元前4千纪晚期变化与经济组织的影响》（Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.）,publication,volume_issue,conditional,S1 §论文,"Journal of Near Eastern Studies 37, no. 4",step3/build/units/publications/bevelled-rim-bowls.md,待补
+5,ch02,ch02-fig01-bce4500,图2.01 奥贝德碗,work,image_assets,conditional,S1 图2.01 图注,images/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg；图2.01；版权信息 The Art Archive/Alamy；图像文件缺失,step3/build/units/works/ch02-fig01-bce4500.md,待补
+6,ch02,ch02-fig02-bce0400,图2.02 苏美尔文与阿卡德文双语楔形铭文,work,image_assets,conditional,S1 图2.02 图注,"images/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg；图2.02；版权信息 The Metropolitan Museum of Art, Purchase, 1886 (86.11.286a)；图像文件缺失",step3/build/units/works/ch02-fig02-bce0400.md,待补
+7,ch02,ch02-fig04-bce0560,图2.04 吕底亚金币,work,image_assets,conditional,S1 图2.04 图注,"images/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg；图2.04；版权信息 The Metropolitan Museum of Art, Gift of the American Society for the Excavation of Sardis, 1926 (26.59.2)；图像文件缺失",step3/build/units/works/ch02-fig04-bce0560.md,待补
+8,ch02,ch02-fig05-bce0400,图2.05 雅典三排桨座战船,work,image_assets,conditional,S1 图2.05 图注,images/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg；图2.05；版权信息 Universal Images Group/SuperStock；图像文件缺失,step3/build/units/works/ch02-fig05-bce0400.md,待补
+9,ch02,ch02-fig06-bce1000,图2.06 阿希雷姆石棺,work,image_assets,conditional,S1 图2.06 图注,images/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg；图2.06；版权信息 The Art Archive/Alamy；图像文件缺失,step3/build/units/works/ch02-fig06-bce1000.md,待补
+10,ch02,ch02-fig07-bce1333,图2.07 图坦卡蒙墓出土折叠椅,work,image_assets,conditional,S1 图2.07 图注,images/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg；图2.07；版权信息 INTERFOTO/Alamy；图像文件缺失,step3/build/units/works/ch02-fig07-bce1333.md,待补
+11,ch02,ch02-fig08-bce2500,图2.08 印度河流域印模,work,image_assets,conditional,S1 图2.08 图注,images/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg；图2.08；版权信息 Robert Harding Picture Library Ltd/Alamy；图像文件缺失,step3/build/units/works/ch02-fig08-bce2500.md,待补
+12,ch02,ch02-fig09-bce2400,图2.09 黏土牛车模型,work,image_assets,conditional,S1 图2.09 图注,images/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg；图2.09；版权信息 Universal Images Group/SuperStock；图像文件缺失,step3/build/units/works/ch02-fig09-bce2400.md,待补
+13,ch02,ch02-fig10-bce1600,图2.10 青铜方鼎,work,image_assets,conditional,S1 图2.10 图注,images/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg；图2.10；版权信息 The Art Archive/Alamy；图像文件缺失,step3/build/units/works/ch02-fig10-bce1600.md,待补
+14,ch02,ch02-fig11-undated,图2.11 甲骨文,work,image_assets,conditional,S1 图2.11 图注,images/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg；图2.11；版权信息 China Images/Alamy；图像文件缺失,step3/build/units/works/ch02-fig11-undated.md,待补
+15,ch02,cheops,基奥普斯（Cheops）,person,name_original,conditional,S1 §埃及 ¶10,Cheops（译者注：即法老胡夫）,step3/build/units/persons/cheops.md,待补
+16,ch02,chinese-characters,汉字（Chinese characters）,term,time_range,conditional,S1 §中国汉字 ¶1,到公元前1400年约含2500到3000个文字,step3/build/units/terms/chinese-characters.md,待补
+17,ch02,cishan-culture,磁山文化（Cishan culture）,term,time_range,conditional,S1 §中国 ¶1,可追溯至约公元前7000年,step3/build/units/terms/cishan-culture.md,待补
+18,ch02,croesus,克利萨斯王（Croesus）,person,name_original,conditional,S1 §美索不达米亚 ¶20,Croesus,step3/build/units/persons/croesus.md,待补
+19,ch02,cuneiform,楔形文字,term,etymology,conditional,S1 §美索不达米亚 ¶11,源于拉丁词语「楔形的」（wedge-shaped），参考箭头的外形,step3/build/units/terms/cuneiform.md,待补
+20,ch02,cycladic,基克拉迪（Cycladic）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前3000年至公元前1600年,step3/build/units/terms/cycladic.md,待补
+21,ch02,cyrus-the-great,居鲁士大帝（Cyrus the Great）,person,name_original,conditional,S1 §美索不达米亚 ¶23,Cyrus the Great,step3/build/units/persons/cyrus-the-great.md,待补
+22,ch02,dawenkou-culture,大汶口文化（Dawenkou culture）,term,time_range,conditional,S1 §中国 ¶3,公元前4100—公元前2600年,step3/build/units/terms/dawenkou-culture.md,待补
+23,ch02,demotic,世俗体（demotic）,term,etymology,conditional,S1 §埃及 ¶5,「Demotic」来源于希腊词语「demos」，含义「平民」,step3/build/units/terms/demotic.md,待补
+24,ch02,egyptian-dynasties,埃及王朝分期,term,time_range,conditional,S1 §埃及 ¶1,早期王朝公元前3100年至公元前2700年；古王朝、中王朝、新王朝公元前2700年至公元前1069年,step3/build/units/terms/egyptian-dynasties.md,待补
+25,ch02,egyptian-furniture-undated,埃及家具（型制）,work,production_context,conditional,S1 §埃及 ¶14,皇室家具需木工、雕刻工、镀金工和画师；大众家具需熟练木工，雕刻师或画师被召唤添加装饰,step3/build/units/works/egyptian-furniture-undated.md,待补
+26,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,etymology,conditional,S1 §埃及 ¶4,希腊人称之为「hieroglyphs」，来源于「hieros」（神圣的）与「glyphein」（雕刻）,step3/build/units/terms/egyptian-hieroglyphs.md,待补
+27,ch02,egyptian-hieroglyphs,埃及象形文字（hieroglyphs）,term,time_range,conditional,S1 §埃及 ¶4,最早可追溯至公元前3100年左右第一王朝早期；已知最晚雕刻于公元前394年,step3/build/units/terms/egyptian-hieroglyphs.md,待补
+28,ch02,erligang-culture,二里岗文化（Erligang culture）,term,time_range,conditional,S1 §中国 ¶7,公元前1600—公元前1400年,step3/build/units/terms/erligang-culture.md,待补
+29,ch02,erlitou-culture,二里头文化（Erlitou culture）,term,time_range,conditional,S1 §中国 ¶5,公元前2000到公元前1500年,step3/build/units/terms/erlitou-culture.md,待补
+30,ch02,erlitou-formation-chinese-civilization,《二里头和中国文明的形成：新的范例》（Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm）,publication,volume_issue,conditional,S1 §论文,"Journal of Asian Studies 66, no. 2",step3/build/units/publications/erlitou-formation-chinese-civilization.md,待补
+31,ch02,glass-blowing,吹制玻璃（glass blowing）,procedure,period_developed,conditional,S1 §腓尼基 ¶1,公元前50年左右（源内「一些学者认为」）,step3/build/units/procedures/glass-blowing.md,待补
+32,ch02,glass-vessel-bce1500,玻璃壶（型制）,work,production_context,conditional,S1 §埃及 ¶8,制造被严格限制在雇用了专业玻璃工人的皇家工坊；仅埃及上层社会可委托,step3/build/units/works/glass-vessel-bce1500.md,待补
+33,ch02,hetepheres,赫特弗瑞丝（Hetepheres）,person,name_original,conditional,S1 §埃及 ¶10,Hetepheres,step3/build/units/persons/hetepheres.md,待补
+34,ch02,indus-valley-civilization,印度河流域文明（Indus Valley civilization）,term,time_range,conditional,S1 §印度河流域文明 ¶1,公元前2700到公元前1500年,step3/build/units/terms/indus-valley-civilization.md,待补
+35,ch02,iron-in-sub-saharan-africa,《他们是否发明了它？撒哈拉以南的非洲地区的铁》（Did They or Didn't They Invent It? Iron in Sub-Saharan Africa）,publication,volume_issue,conditional,S1 §论文,History in Africa 32,step3/build/units/publications/iron-in-sub-saharan-africa.md,待补
+36,ch02,linear-a,线形文字A（Linear A）,term,time_range,conditional,S1 §爱琴海文明 ¶5,约公元前1700至公元前1550年,step3/build/units/terms/linear-a.md,待补
+37,ch02,linear-b,线形文字B（Linear B）,term,time_range,conditional,S1 §爱琴海文明 ¶5,约公元前1450年左右出现,step3/build/units/terms/linear-b.md,待补
+38,ch02,longshan-culture,龙山文化（Longshan culture）,term,time_range,conditional,S1 §中国 ¶3,公元前3000—公元前1900年,step3/build/units/terms/longshan-culture.md,待补
+39,ch02,minoan-civilization,克里特（米诺斯）文明（Crete / Minoan）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前3000年至公元前1400年,step3/build/units/terms/minoan-civilization.md,待补
+40,ch02,minoan-civilization,克里特（米诺斯）文明（Crete / Minoan）,term,translation_note,conditional,S1 §爱琴海文明 ¶1,源内作「克里特（Crete）文明」，得名于弥诺斯王（King Minos）；name_en 取通称 Minoan civilization,step3/build/units/terms/minoan-civilization.md,待补
+41,ch02,mycenaean,迈锡尼文明（Mycenaean）,term,time_range,conditional,S1 §爱琴海文明 ¶1,公元前1400年至公元前1100年,step3/build/units/terms/mycenaean.md,待补
+42,ch02,olmec,奥尔梅克（Olmec）,term,time_range,conditional,S1 §其他早期文化 ¶2,起源于约公元前1400年,step3/build/units/terms/olmec.md,待补
+43,ch02,oracle-bone-script,甲骨文（oracle bone script）,term,time_range,conditional,S1 §中国 ¶16,起源于大约公元前1200年,step3/build/units/terms/oracle-bone-script.md,待补
+44,ch02,peiligang-culture,裴李岗文化（Peiligang culture）,term,time_range,conditional,S1 §中国 ¶1,可追溯至约公元前7000年,step3/build/units/terms/peiligang-culture.md,待补
+45,ch02,phoenician-alphabet,腓尼基字母（Phoenician alphabet）,term,time_range,conditional,S1 §腓尼基 ¶8,现存最早样例可追溯到公元前11世纪,step3/build/units/terms/phoenician-alphabet.md,待补
+46,ch02,phoenicians,腓尼基人（Phoenicians）,group,period_active,conditional,S1 §腓尼基 ¶1,公元前1550年左右开始活跃；文化高峰公元前1200年到公元前800年,step3/build/units/groups/phoenicians.md,待补
+47,ch02,sarah-allan,莎拉·艾兰（Sarah Allan）,person,name_original,conditional,S1 §中国 ¶4,Sarah Allan,step3/build/units/persons/sarah-allan.md,待补
+48,ch02,shang-dynasty,商朝（Shang dynasty）,term,time_range,conditional,S1 §中国 ¶4,公元前1600到公元前1046年,step3/build/units/terms/shang-dynasty.md,待补
+49,ch02,small-seal-script,小篆（small seal script）,term,time_range,conditional,S1 §中国汉字 ¶1,公元前2世纪秦始皇统一文字,step3/build/units/terms/small-seal-script.md,待补
+50,ch02,the-visual-arts-a-history,《视觉艺术史》（The Visual Arts: A History）,publication,edition,conditional,S1 §著作,4th ed.,step3/build/units/publications/the-visual-arts-a-history.md,待补
+51,ch02,tutankhamen,图坦卡蒙（Tutankhamen）,person,name_original,conditional,S1 §埃及 ¶11,Tutankhamen,step3/build/units/persons/tutankhamen.md,待补
+52,ch02,ubaid,奥贝德文明（Ubaid）,term,time_range,conditional,S1 §美索不达米亚 ¶2,可追溯到约公元前5300年，延续到公元前4000年,step3/build/units/terms/ubaid.md,待补
+53,ch02,urnfield-culture,瓮棺文化（Urnfield culture）,term,time_range,conditional,S1 §其他早期文化 ¶8,约公元前1300—公元前750年,step3/build/units/terms/urnfield-culture.md,待补
+54,ch02,uruk,乌鲁克文化（Uruk）,term,time_range,conditional,S1 §美索不达米亚 ¶7,约从公元前4000年延续至公元前3100年,step3/build/units/terms/uruk.md,待补
+55,ch02,xia-dynasty,夏朝（Xia dynasty）,term,time_range,conditional,S1 §中国 ¶4,公元前2070至公元前1600年,step3/build/units/terms/xia-dynasty.md,待补
+56,ch02,yangshao-culture,仰韶文化（Yangshao culture）,term,time_range,conditional,S1 §中国 ¶1,公元前5200至公元前3000年兴盛于黄河沿岸,step3/build/units/terms/yangshao-culture.md,待补
+57,ch02,zhou-dynasty,周朝（Zhou dynasty）,term,time_range,conditional,S1 §中国 ¶10,公元前1046—公元前256年,step3/build/units/terms/zhou-dynasty.md,待补
+58,ch02,assyrians,亚述人（Assyrians）,group,representation,optional,S1 §美索不达米亚 ¶22,最有效地将铁用于军事用途；为士兵装备武器、战车和耐久材料制成的盔甲,step3/build/units/groups/assyrians.md,待补
+59,ch02,hittites,赫梯人（Hittites）,group,representation,optional,S1 §美索不达米亚 ¶22,可能是第一个用铁制作武器的种族；首个在战争中成功运用战车的种族，卡迭石之战部署5000到6000辆战车,step3/build/units/groups/hittites.md,待补
+60,ch02,persians,波斯人（Persians）,group,representation,optional,S1 §美索不达米亚 ¶22、¶23、¶19,最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像,step3/build/units/groups/persians.md,待补
+61,ch02,phoenicians,腓尼基人（Phoenicians）,group,representation,optional,S1 §腓尼基 ¶1–2、¶8,作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统,step3/build/units/groups/phoenicians.md,待补

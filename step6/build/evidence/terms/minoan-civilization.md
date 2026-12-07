@@ -1,6 +1,9 @@
 # 证据表 · 克里特（米诺斯）文明（Crete / Minoan）
 
-卡片：`step3/build/units/terms/minoan-civilization.md`　｜　0 条　｜　定位方式：`§节名 ¶段序`（本章 OCR 无页码）
+卡片：`step3/build/units/terms/minoan-civilization.md`　｜　3 条　｜　定位方式：`§节名 ¶段序`（本章 OCR 无页码）
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
+| evd-minoan-civilization-001 | units/terms/minoan-civilization | characteristics | ch02 | S1 §爱琴海文明 ¶1 | 克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。 | interpretive_claim | book_ch02 | — |
+| evd-minoan-civilization-002 | units/terms/minoan-civilization | boundary_note | ch02 | S1 §爱琴海文明 ¶1 | 克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。 | interpretive_claim | book_ch02 | — |
+| evd-minoan-civilization-003 | units/terms/minoan-civilization | term_zh | ch02 | S1 §爱琴海文明 ¶1 | 克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。 | entity_identity_only | book_ch02 | — |

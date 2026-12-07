@@ -12,7 +12,7 @@ created: 2026-11-27
 updated: 2026-11-27
 aliases: [两河流域]
 status: active
-evidence_status: unverified
+evidence_status: source_backed
 confidence: low
 consensus: tentative
 source_count: 1

@@ -49463,3 +49463,4224 @@ evd-bantu-2-003:
   reviewed: true
   review_method: "quote_verbatim+semantic_reading"
   note: "逐字引文定位到本章节段；值为原文分句"
+evd-a-short-history-of-africa-001:
+  ku_id: units/publications/a-short-history-of-africa
+  field: bibliographic_boundary
+  claim_ids: [claim-9b70c1dd4ed516d1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶5）"
+evd-a-short-history-of-africa-002:
+  ku_id: units/publications/a-short-history-of-africa
+  field: publication_place
+  claim_ids: [claim-547d8bb74877ed7e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶5）"
+evd-a-short-history-of-africa-003:
+  ku_id: units/publications/a-short-history-of-africa
+  field: publication_year
+  claim_ids: [claim-85c0cebdb2b13635]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶5）"
+evd-a-short-history-of-africa-004:
+  ku_id: units/publications/a-short-history-of-africa
+  field: publisher
+  claim_ids: [claim-0911c863344b5c23]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶5）"
+evd-a-short-history-of-africa-005:
+  ku_id: units/publications/a-short-history-of-africa
+  field: title_original
+  claim_ids: [claim-d803705d610ad467]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶5）"
+evd-aegean-civilization-001:
+  ku_id: units/terms/aegean-civilization
+  field: term_zh
+  claim_ids: [claim-81183c3a4cebdf51]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶1）"
+evd-art-history-001:
+  ku_id: units/publications/art-history
+  field: bibliographic_boundary
+  claim_ids: [claim-2ae6a2e6a6e53c05]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶7）"
+evd-art-history-002:
+  ku_id: units/publications/art-history
+  field: publication_place
+  claim_ids: [claim-b9eb4adb31b1f16d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶7）"
+evd-art-history-003:
+  ku_id: units/publications/art-history
+  field: publication_year
+  claim_ids: [claim-b4306086bd17346f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶7）"
+evd-art-history-004:
+  ku_id: units/publications/art-history
+  field: publisher
+  claim_ids: [claim-b210fd3d4c6d5f77]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶7）"
+evd-art-history-005:
+  ku_id: units/publications/art-history
+  field: title_original
+  claim_ids: [claim-78e5a816bb7bbb06]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶7）"
+evd-assyrians-001:
+  ku_id: units/groups/assyrians
+  field: group_name_zh
+  claim_ids: [claim-87ec737540360d61]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶22）"
+evd-battle-of-kadesh-bce1274-001:
+  ku_id: units/events/battle-of-kadesh-bce1274
+  field: event_zh
+  claim_ids: [claim-b9680e8d51b86798]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶22）"
+evd-bevelled-rim-bowls-001:
+  ku_id: units/publications/bevelled-rim-bowls
+  field: bibliographic_boundary
+  claim_ids: [claim-73582c38e9c76e11]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶3）"
+evd-bevelled-rim-bowls-002:
+  ku_id: units/publications/bevelled-rim-bowls
+  field: publication_year
+  claim_ids: [claim-e1d764e3dab06e85]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶3）"
+evd-bevelled-rim-bowls-003:
+  ku_id: units/publications/bevelled-rim-bowls
+  field: title_original
+  claim_ids: [claim-bf2e592f35de28b9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶3）"
+evd-bireme-undated-001:
+  ku_id: units/works/bireme-undated
+  field: title_original
+  claim_ids: [claim-412f79e650712f30]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§腓尼基 ¶2）"
+evd-book-of-the-dead-undated-001:
+  ku_id: units/works/book-of-the-dead-undated
+  field: title_original
+  claim_ids: [claim-c7b292e9e0e91dcf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶6）"
+evd-book-undated-001:
+  ku_id: units/works/book-undated
+  field: format_structure
+  claim_ids: [claim-66c3adb864546e66]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-book-undated-002:
+  ku_id: units/works/book-undated
+  field: function_use
+  claim_ids: [claim-b45117935483706b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-book-undated-003:
+  ku_id: units/works/book-undated
+  field: medium_material
+  claim_ids: [claim-5e5c780dcad9bc33]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-book-undated-004:
+  ku_id: units/works/book-undated
+  field: title_original
+  claim_ids: [claim-b01d43c3b6693940]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-bronze-001:
+  ku_id: units/materials/bronze
+  field: material_name_zh
+  claim_ids: [claim-585b6744aa3fd8b3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶6）"
+evd-bronze-script-001:
+  ku_id: units/terms/bronze-script
+  field: term_zh
+  claim_ids: [claim-93c578f2dd61f7ad]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶16）"
+evd-bronze-script-002:
+  ku_id: units/terms/bronze-script
+  field: usage_history
+  claim_ids: [claim-8a24086304bb2f17]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶16）"
+evd-ch02-fig01-bce4500-001:
+  ku_id: units/works/ch02-fig01-bce4500
+  field: date
+  claim_ids: [claim-06333fa868e8d5ea]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.01 图注）"
+evd-ch02-fig02-bce0400-001:
+  ku_id: units/works/ch02-fig02-bce0400
+  field: date
+  claim_ids: [claim-28ba7ad51d8aca16]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.02 图注）"
+evd-ch02-fig02-bce0400-002:
+  ku_id: units/works/ch02-fig02-bce0400
+  field: title_original
+  claim_ids: [claim-c12df469aacd48b9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.02 图注）"
+evd-ch02-fig04-bce0560-001:
+  ku_id: units/works/ch02-fig04-bce0560
+  field: date
+  claim_ids: [claim-c19ea9b3132af00e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.04 图注）"
+evd-ch02-fig04-bce0560-002:
+  ku_id: units/works/ch02-fig04-bce0560
+  field: title_original
+  claim_ids: [claim-50ee0c72147f6885]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.04 图注）"
+evd-ch02-fig05-bce0400-001:
+  ku_id: units/works/ch02-fig05-bce0400
+  field: date
+  claim_ids: [claim-eae37fcaee1a4db4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.05 图注）"
+evd-ch02-fig05-bce0400-002:
+  ku_id: units/works/ch02-fig05-bce0400
+  field: title_original
+  claim_ids: [claim-6f5dc94f8dfcee23]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.05 图注）"
+evd-ch02-fig06-bce1000-001:
+  ku_id: units/works/ch02-fig06-bce1000
+  field: medium_material
+  claim_ids: [claim-cbb8bcb1e8b52aad]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.06 图注）"
+evd-ch02-fig06-bce1000-002:
+  ku_id: units/works/ch02-fig06-bce1000
+  field: title_original
+  claim_ids: [claim-cf695a702bdc5e01]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.06 图注）"
+evd-ch02-fig07-bce1333-001:
+  ku_id: units/works/ch02-fig07-bce1333
+  field: date
+  claim_ids: [claim-9b4dc8a3877ca3b3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.07 图注）"
+evd-ch02-fig07-bce1333-002:
+  ku_id: units/works/ch02-fig07-bce1333
+  field: title_original
+  claim_ids: [claim-5f6316303570b18a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.07 图注）"
+evd-ch02-fig08-bce2500-001:
+  ku_id: units/works/ch02-fig08-bce2500
+  field: date
+  claim_ids: [claim-83f90f690e9c9b1b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.08 图注）"
+evd-ch02-fig08-bce2500-002:
+  ku_id: units/works/ch02-fig08-bce2500
+  field: title_original
+  claim_ids: [claim-98b83aa940191a10]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.08 图注）"
+evd-ch02-fig09-bce2400-001:
+  ku_id: units/works/ch02-fig09-bce2400
+  field: date
+  claim_ids: [claim-fadabe5512a3c5a4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.09 图注）"
+evd-ch02-fig09-bce2400-002:
+  ku_id: units/works/ch02-fig09-bce2400
+  field: title_original
+  claim_ids: [claim-40e77caf9923d3ba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.09 图注）"
+evd-ch02-fig10-bce1600-001:
+  ku_id: units/works/ch02-fig10-bce1600
+  field: date
+  claim_ids: [claim-c798652d7e90224a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.10 图注）"
+evd-ch02-fig10-bce1600-002:
+  ku_id: units/works/ch02-fig10-bce1600
+  field: title_original
+  claim_ids: [claim-fdb762a33b5d4e1d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.10 图注）"
+evd-ch02-fig11-undated-001:
+  ku_id: units/works/ch02-fig11-undated
+  field: title_original
+  claim_ids: [claim-714a9feb117e8a2d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（图2.11 图注）"
+evd-chariot-undated-001:
+  ku_id: units/works/chariot-undated
+  field: title_original
+  claim_ids: [claim-323c1dc4fc74bff7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶21）"
+evd-chinese-arts-and-crafts-001:
+  ku_id: units/publications/chinese-arts-and-crafts
+  field: bibliographic_boundary
+  claim_ids: [claim-15dfd6bed4eadf8e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶3）"
+evd-chinese-arts-and-crafts-002:
+  ku_id: units/publications/chinese-arts-and-crafts
+  field: publication_place
+  claim_ids: [claim-328be4d6686568a6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶3）"
+evd-chinese-arts-and-crafts-003:
+  ku_id: units/publications/chinese-arts-and-crafts
+  field: publication_year
+  claim_ids: [claim-e89ea8c55a5fdda9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶3）"
+evd-chinese-arts-and-crafts-004:
+  ku_id: units/publications/chinese-arts-and-crafts
+  field: publisher
+  claim_ids: [claim-34e71421d46234bc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶3）"
+evd-chinese-arts-and-crafts-005:
+  ku_id: units/publications/chinese-arts-and-crafts
+  field: title_original
+  claim_ids: [claim-a71d838cb5d5956d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶3）"
+evd-cishan-culture-001:
+  ku_id: units/terms/cishan-culture
+  field: term_zh
+  claim_ids: [claim-064f69f5d00191f9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶1）"
+evd-city-state-001:
+  ku_id: units/terms/city-state
+  field: term_zh
+  claim_ids: [claim-94dcc38b144fbb64]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶7）"
+evd-coin-undated-001:
+  ku_id: units/works/coin-undated
+  field: title_original
+  claim_ids: [claim-aaca56322e2d6d2f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶19）"
+evd-cornwall-001:
+  ku_id: units/places/cornwall
+  field: period_role
+  claim_ids: [claim-4f8285dc7039671b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§其他早期文化 ¶7）"
+evd-croesus-001:
+  ku_id: units/persons/croesus
+  field: occupation
+  claim_ids: [claim-49a26fd43f9f0016]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶20）"
+evd-cuneiform-001:
+  ku_id: units/terms/cuneiform
+  field: term_original
+  claim_ids: [claim-3d3e4339bdcd22a8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶11）"
+evd-cuneiform-002:
+  ku_id: units/terms/cuneiform
+  field: term_zh
+  claim_ids: [claim-29fce39a113efac5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶11）"
+evd-cycladic-001:
+  ku_id: units/terms/cycladic
+  field: term_original
+  claim_ids: [claim-c9a3c8dc6ee2049d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶1）"
+evd-cycladic-002:
+  ku_id: units/terms/cycladic
+  field: term_zh
+  claim_ids: [claim-c9f1ca69189ca3fe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶1）"
+evd-cylinder-seal-bce3400-001:
+  ku_id: units/works/cylinder-seal-bce3400
+  field: medium_material
+  claim_ids: [claim-ffb561688f32b6aa]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶18）"
+evd-dawenkou-culture-001:
+  ku_id: units/terms/dawenkou-culture
+  field: term_zh
+  claim_ids: [claim-5e2dbd6b29bb4ab7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶3）"
+evd-demotic-001:
+  ku_id: units/terms/demotic
+  field: term_original
+  claim_ids: [claim-8eefce5076dc5f67]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-demotic-002:
+  ku_id: units/terms/demotic
+  field: term_zh
+  claim_ids: [claim-45df655ad833cf44]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-ding-undated-001:
+  ku_id: units/works/ding-undated
+  field: function_use
+  claim_ids: [claim-6902c7840c79bcfa]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶9）"
+evd-ding-undated-002:
+  ku_id: units/works/ding-undated
+  field: title_original
+  claim_ids: [claim-e16c04069c53c98d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶9）"
+evd-egypt-001:
+  ku_id: units/places/egypt
+  field: administrative_context
+  claim_ids: [claim-e2fd0c72d9d5978a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶1）"
+evd-egyptian-furniture-undated-001:
+  ku_id: units/works/egyptian-furniture-undated
+  field: medium_material
+  claim_ids: [claim-4e83fda2f6a077f5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶9）"
+evd-egyptian-furniture-undated-002:
+  ku_id: units/works/egyptian-furniture-undated
+  field: title_original
+  claim_ids: [claim-8fa1232db7aa2339]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶9）"
+evd-egyptian-hieroglyphs-001:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: term_original
+  claim_ids: [claim-a9cc14bc1c948207]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶4）"
+evd-egyptian-hieroglyphs-002:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: term_zh
+  claim_ids: [claim-64d174b7ea9b648a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶4）"
+evd-erligang-culture-001:
+  ku_id: units/terms/erligang-culture
+  field: term_zh
+  claim_ids: [claim-e20d2a9976e53c48]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶7）"
+evd-erlitou-culture-001:
+  ku_id: units/terms/erlitou-culture
+  field: term_zh
+  claim_ids: [claim-a1a7a6b8c1519618]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶5）"
+evd-erlitou-formation-chinese-civilization-001:
+  ku_id: units/publications/erlitou-formation-chinese-civilization
+  field: bibliographic_boundary
+  claim_ids: [claim-9b8fc4403f80348d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶1）"
+evd-erlitou-formation-chinese-civilization-002:
+  ku_id: units/publications/erlitou-formation-chinese-civilization
+  field: publication_year
+  claim_ids: [claim-8e23828c99564f3e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶1）"
+evd-erlitou-formation-chinese-civilization-003:
+  ku_id: units/publications/erlitou-formation-chinese-civilization
+  field: title_original
+  claim_ids: [claim-9b91e5ebad898306]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶1）"
+evd-furniture-a-concise-history-001:
+  ku_id: units/publications/furniture-a-concise-history
+  field: bibliographic_boundary
+  claim_ids: [claim-51064d59d8cc7ce2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶4）"
+evd-furniture-a-concise-history-002:
+  ku_id: units/publications/furniture-a-concise-history
+  field: publication_place
+  claim_ids: [claim-9d27106d065ccff2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶4）"
+evd-furniture-a-concise-history-003:
+  ku_id: units/publications/furniture-a-concise-history
+  field: publication_year
+  claim_ids: [claim-591e70ed431a8a8f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶4）"
+evd-furniture-a-concise-history-004:
+  ku_id: units/publications/furniture-a-concise-history
+  field: publisher
+  claim_ids: [claim-06eff5fc0ef4e047]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶4）"
+evd-furniture-a-concise-history-005:
+  ku_id: units/publications/furniture-a-concise-history
+  field: title_original
+  claim_ids: [claim-6cb7a07a4e2d7413]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶4）"
+evd-glass-001:
+  ku_id: units/materials/glass
+  field: material_name_zh
+  claim_ids: [claim-80ee1e80e0949220]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶8）"
+evd-glass-blowing-001:
+  ku_id: units/procedures/glass-blowing
+  field: action_name
+  claim_ids: [claim-23a8a8bdff55f8ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§腓尼基 ¶1）"
+evd-glass-vessel-bce1500-001:
+  ku_id: units/works/glass-vessel-bce1500
+  field: medium_material
+  claim_ids: [claim-1e344d9bb82affd5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶8）"
+evd-glass-vessel-bce1500-002:
+  ku_id: units/works/glass-vessel-bce1500
+  field: title_original
+  claim_ids: [claim-93fd321b028df4b9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶8）"
+evd-gui-undated-001:
+  ku_id: units/works/gui-undated
+  field: function_use
+  claim_ids: [claim-4d1badf049c71837]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶11）"
+evd-gui-undated-002:
+  ku_id: units/works/gui-undated
+  field: title_original
+  claim_ids: [claim-f54ed6ba7bd09a68]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶11）"
+evd-guwen-001:
+  ku_id: units/terms/guwen
+  field: term_zh
+  claim_ids: [claim-779e3b541845148e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶17）"
+evd-harvester-vase-bce1500-001:
+  ku_id: units/works/harvester-vase-bce1500
+  field: date
+  claim_ids: [claim-e9182b7b9e2df053]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶2）"
+evd-hieratic-001:
+  ku_id: units/terms/hieratic
+  field: term_original
+  claim_ids: [claim-0bcbf03836f23235]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-hieratic-002:
+  ku_id: units/terms/hieratic
+  field: term_zh
+  claim_ids: [claim-98c2e7dc02e1d3b4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-hittites-001:
+  ku_id: units/groups/hittites
+  field: group_name_zh
+  claim_ids: [claim-8f8f7c9ea979609c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶22）"
+evd-hittites-002:
+  ku_id: units/groups/hittites
+  field: membership_rule
+  claim_ids: [claim-a1e4c77b372b5c34]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶22）"
+evd-indus-valley-civilization-001:
+  ku_id: units/terms/indus-valley-civilization
+  field: term_zh
+  claim_ids: [claim-6b21e66f14151c77]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§印度河流域文明 ¶1）"
+evd-iron-001:
+  ku_id: units/materials/iron
+  field: material_name_zh
+  claim_ids: [claim-b7e2656190198eff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶22）"
+evd-iron-in-sub-saharan-africa-001:
+  ku_id: units/publications/iron-in-sub-saharan-africa
+  field: bibliographic_boundary
+  claim_ids: [claim-b06740227ab3935c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶2）"
+evd-iron-in-sub-saharan-africa-002:
+  ku_id: units/publications/iron-in-sub-saharan-africa
+  field: publication_year
+  claim_ids: [claim-4f429da7dadd195f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶2）"
+evd-iron-in-sub-saharan-africa-003:
+  ku_id: units/publications/iron-in-sub-saharan-africa
+  field: title_original
+  claim_ids: [claim-25ad70f7345ad54f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶2）"
+evd-kamares-ware-bce2000-001:
+  ku_id: units/works/kamares-ware-bce2000
+  field: date
+  claim_ids: [claim-8d6e8d1dc2911511]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶2）"
+evd-kamares-ware-bce2000-002:
+  ku_id: units/works/kamares-ware-bce2000
+  field: title_original
+  claim_ids: [claim-85ed51735f4be0a8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶2）"
+evd-kaogongji-001:
+  ku_id: units/publications/kaogongji
+  field: title_original
+  claim_ids: [claim-d2b9471828b31e90]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶14）"
+evd-lacquerware-undated-001:
+  ku_id: units/works/lacquerware-undated
+  field: date
+  claim_ids: [claim-9194c7685798aa79]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶5）"
+evd-lacquerware-undated-002:
+  ku_id: units/works/lacquerware-undated
+  field: title_original
+  claim_ids: [claim-34d5711d9ec9bd93]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶5）"
+evd-large-seal-script-001:
+  ku_id: units/terms/large-seal-script
+  field: term_zh
+  claim_ids: [claim-cda78c12a8c7af84]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶17）"
+evd-linear-a-001:
+  ku_id: units/terms/linear-a
+  field: term_zh
+  claim_ids: [claim-bca23e3f1057cd29]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶5）"
+evd-linear-b-001:
+  ku_id: units/terms/linear-b
+  field: term_zh
+  claim_ids: [claim-3e434db4a95ec8dc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶5）"
+evd-longshan-culture-001:
+  ku_id: units/terms/longshan-culture
+  field: term_zh
+  claim_ids: [claim-80091bad147e9cd5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶3）"
+evd-lydia-001:
+  ku_id: units/places/lydia
+  field: administrative_context
+  claim_ids: [claim-ae95d6ec7bb8d6da]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶19）"
+evd-mesopotamia-001:
+  ku_id: units/places/mesopotamia
+  field: administrative_context
+  claim_ids: [claim-a6f0ceba00f54452]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶2）"
+evd-mycenaean-001:
+  ku_id: units/terms/mycenaean
+  field: term_original
+  claim_ids: [claim-2a6ace2f4e17ccf9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶1）"
+evd-mycenaean-dagger-bce1500-001:
+  ku_id: units/works/mycenaean-dagger-bce1500
+  field: medium_material
+  claim_ids: [claim-5636e02594e321f3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶4）"
+evd-mycenaean-dagger-bce1500-002:
+  ku_id: units/works/mycenaean-dagger-bce1500
+  field: title_original
+  claim_ids: [claim-edd3f476f09d71bf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶4）"
+evd-northern-wales-001:
+  ku_id: units/places/northern-wales
+  field: period_role
+  claim_ids: [claim-f6e79356a0ad7f39]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§其他早期文化 ¶7）"
+evd-olmec-001:
+  ku_id: units/terms/olmec
+  field: term_original
+  claim_ids: [claim-9e6044899c9759d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§其他早期文化 ¶2）"
+evd-olmec-002:
+  ku_id: units/terms/olmec
+  field: term_zh
+  claim_ids: [claim-ac7644ad2b545c51]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§其他早期文化 ¶2）"
+evd-oracle-bone-script-001:
+  ku_id: units/terms/oracle-bone-script
+  field: term_zh
+  claim_ids: [claim-937053c7784be3fb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶16）"
+evd-papyrus-001:
+  ku_id: units/materials/papyrus
+  field: material_name_original
+  claim_ids: [claim-f62aaec7b93d1ef3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-papyrus-002:
+  ku_id: units/materials/papyrus
+  field: material_name_zh
+  claim_ids: [claim-367b6ff787fb4102]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶5）"
+evd-peiligang-culture-001:
+  ku_id: units/terms/peiligang-culture
+  field: term_zh
+  claim_ids: [claim-3c82767180239e88]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶1）"
+evd-persians-001:
+  ku_id: units/groups/persians
+  field: group_name_zh
+  claim_ids: [claim-5e13b5030c74b5bd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶22）"
+evd-phoenician-alphabet-001:
+  ku_id: units/terms/phoenician-alphabet
+  field: term_zh
+  claim_ids: [claim-7ec5db879822b072]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§腓尼基 ¶8）"
+evd-phoenicians-001:
+  ku_id: units/groups/phoenicians
+  field: group_name_zh
+  claim_ids: [claim-66747a21d971c597]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§腓尼基 ¶1）"
+evd-piece-mold-casting-001:
+  ku_id: units/procedures/piece-mold-casting
+  field: action_name
+  claim_ids: [claim-5f5a6b39d0b843c0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶6）"
+evd-piece-mold-casting-002:
+  ku_id: units/procedures/piece-mold-casting
+  field: purpose
+  claim_ids: [claim-a99dd5a517dd126a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶6）"
+evd-plow-6000bp-001:
+  ku_id: units/works/plow-6000bp
+  field: medium_material
+  claim_ids: [claim-64f6c65eb0b9aeab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶6）"
+evd-plow-6000bp-002:
+  ku_id: units/works/plow-6000bp
+  field: title_original
+  claim_ids: [claim-1cebab808784e973]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶6）"
+evd-potters-wheel-undated-001:
+  ku_id: units/works/potters-wheel-undated
+  field: title_original
+  claim_ids: [claim-a7826653fb754ae4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶5）"
+evd-qin-dynasty-001:
+  ku_id: units/terms/qin-dynasty
+  field: term_zh
+  claim_ids: [claim-2f7653ac1b87f7b5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶15）"
+evd-regular-script-001:
+  ku_id: units/terms/regular-script
+  field: term_zh
+  claim_ids: [claim-5381695b6c73312c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国汉字 ¶1）"
+evd-sarah-allan-001:
+  ku_id: units/persons/sarah-allan
+  field: occupation
+  claim_ids: [claim-ce77f78a77e3184a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶4）"
+evd-seal-undated-001:
+  ku_id: units/works/seal-undated
+  field: medium_material
+  claim_ids: [claim-3c7e6ce1ee92c14b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶16）"
+evd-seal-undated-002:
+  ku_id: units/works/seal-undated
+  field: title_original
+  claim_ids: [claim-4ad3ba503c5286d8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶15）"
+evd-shang-dynasty-001:
+  ku_id: units/terms/shang-dynasty
+  field: term_zh
+  claim_ids: [claim-98f6320bef9aa5ee]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶4）"
+evd-small-seal-script-001:
+  ku_id: units/terms/small-seal-script
+  field: characteristics
+  claim_ids: [claim-c1b7d3f82b49302d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国汉字 ¶1）"
+evd-small-seal-script-002:
+  ku_id: units/terms/small-seal-script
+  field: term_zh
+  claim_ids: [claim-7117a09d92598c44]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国汉字 ¶1）"
+evd-soapstone-001:
+  ku_id: units/materials/soapstone
+  field: properties
+  claim_ids: [claim-62b792d693b5212a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§印度河流域文明 ¶3）"
+evd-sumer-001:
+  ku_id: units/terms/sumer
+  field: term_zh
+  claim_ids: [claim-62b9c8bf72bc2ce1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶2）"
+evd-taotie-001:
+  ku_id: units/terms/taotie
+  field: term_zh
+  claim_ids: [claim-1e81d367e398300a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶9）"
+evd-technology-in-the-ancient-world-001:
+  ku_id: units/publications/technology-in-the-ancient-world
+  field: bibliographic_boundary
+  claim_ids: [claim-e9ae22dbf6d3604e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶1）"
+evd-technology-in-the-ancient-world-002:
+  ku_id: units/publications/technology-in-the-ancient-world
+  field: publication_place
+  claim_ids: [claim-bcefc7ea563039f3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶1）"
+evd-technology-in-the-ancient-world-003:
+  ku_id: units/publications/technology-in-the-ancient-world
+  field: publication_year
+  claim_ids: [claim-f082342d1c057fde]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶1）"
+evd-technology-in-the-ancient-world-004:
+  ku_id: units/publications/technology-in-the-ancient-world
+  field: publisher
+  claim_ids: [claim-bb0978eac2b2627f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶1）"
+evd-technology-in-the-ancient-world-005:
+  ku_id: units/publications/technology-in-the-ancient-world
+  field: title_original
+  claim_ids: [claim-3e2da44e749929f4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶1）"
+evd-the-visual-arts-a-history-001:
+  ku_id: units/publications/the-visual-arts-a-history
+  field: bibliographic_boundary
+  claim_ids: [claim-144431eebb893b5b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶2）"
+evd-the-visual-arts-a-history-002:
+  ku_id: units/publications/the-visual-arts-a-history
+  field: publication_place
+  claim_ids: [claim-6f68f8d586435699]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶2）"
+evd-the-visual-arts-a-history-003:
+  ku_id: units/publications/the-visual-arts-a-history
+  field: publication_year
+  claim_ids: [claim-d26362ff4c80dda0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶2）"
+evd-the-visual-arts-a-history-004:
+  ku_id: units/publications/the-visual-arts-a-history
+  field: publisher
+  claim_ids: [claim-6ee08c8ffad2b8c0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶2）"
+evd-the-visual-arts-a-history-005:
+  ku_id: units/publications/the-visual-arts-a-history
+  field: title_original
+  claim_ids: [claim-b61764a11a49e6b6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶2）"
+evd-trireme-undated-001:
+  ku_id: units/works/trireme-undated
+  field: title_original
+  claim_ids: [claim-4be0ec3f11dfd3bc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§腓尼基 ¶3）"
+evd-tutankhamen-001:
+  ku_id: units/persons/tutankhamen
+  field: occupation
+  claim_ids: [claim-8cd4c4a71a601ef4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶11）"
+evd-tutankhamen-throne-undated-001:
+  ku_id: units/works/tutankhamen-throne-undated
+  field: medium_material
+  claim_ids: [claim-04e5673bdf2def4f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶11）"
+evd-tutankhamen-throne-undated-002:
+  ku_id: units/works/tutankhamen-throne-undated
+  field: title_original
+  claim_ids: [claim-388f5c7801a492b0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶11）"
+evd-tyrian-purple-001:
+  ku_id: units/materials/tyrian-purple
+  field: material_name_zh
+  claim_ids: [claim-40a57c5b3e7c1f60]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§腓尼基 ¶1）"
+evd-ubaid-001:
+  ku_id: units/terms/ubaid
+  field: term_original
+  claim_ids: [claim-b640b4f4623cdfc9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶2）"
+evd-ubaid-002:
+  ku_id: units/terms/ubaid
+  field: term_zh
+  claim_ids: [claim-2ac674e6282798f1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶2）"
+evd-urnfield-culture-001:
+  ku_id: units/terms/urnfield-culture
+  field: term_zh
+  claim_ids: [claim-fe68d17927c326e9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§其他早期文化 ¶8）"
+evd-uruk-001:
+  ku_id: units/terms/uruk
+  field: term_original
+  claim_ids: [claim-c9dc99b7e2a61d21]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶7）"
+evd-uruk-002:
+  ku_id: units/terms/uruk
+  field: term_zh
+  claim_ids: [claim-4182454877a331ac]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶7）"
+evd-wheeled-vehicle-bce3500-001:
+  ku_id: units/works/wheeled-vehicle-bce3500
+  field: date
+  claim_ids: [claim-dc74c9ddf51e8fed]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶21）"
+evd-wheeled-vehicle-bce3500-002:
+  ku_id: units/works/wheeled-vehicle-bce3500
+  field: title_original
+  claim_ids: [claim-3e8afea521abaae2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶21）"
+evd-writing-brush-undated-001:
+  ku_id: units/works/writing-brush-undated
+  field: title_original
+  claim_ids: [claim-7fedffe6823abcab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国汉字 ¶1）"
+evd-xia-dynasty-001:
+  ku_id: units/terms/xia-dynasty
+  field: term_zh
+  claim_ids: [claim-cbe68947f09d8236]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶4）"
+evd-yangshao-culture-001:
+  ku_id: units/terms/yangshao-culture
+  field: term_zh
+  claim_ids: [claim-cd7bd9cc4aba77a9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶1）"
+evd-zhou-dynasty-001:
+  ku_id: units/terms/zhou-dynasty
+  field: term_zh
+  claim_ids: [claim-b0aca014e14db444]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶10）"
+evd-aegean-civilization-002:
+  ku_id: units/terms/aegean-civilization
+  field: scope_note
+  claim_ids: [claim-d4cdf1f802f6b1a8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+evd-art-history-006:
+  ku_id: units/publications/art-history
+  field: contents
+  claim_ids: [claim-586a9bb05ce05d0b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§文献综述 ¶1）"
+evd-book-of-the-dead-undated-002:
+  ku_id: units/works/book-of-the-dead-undated
+  field: function_use
+  claim_ids: [claim-9c6a5bd96a3aa3de]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶6）"
+evd-bronze-script-003:
+  ku_id: units/terms/bronze-script
+  field: definition
+  claim_ids: [claim-31c63facc4a4e6fc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶16）"
+evd-ch02-fig04-bce0560-003:
+  ku_id: units/works/ch02-fig04-bce0560
+  field: format_structure
+  claim_ids: [claim-1321b1c07e3aa2d7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶20）"
+evd-ch02-fig06-bce1000-003:
+  ku_id: units/works/ch02-fig06-bce1000
+  field: significance
+  claim_ids: [claim-f05a0754815b792a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§腓尼基 ¶8）"
+evd-ch02-fig07-bce1333-003:
+  ku_id: units/works/ch02-fig07-bce1333
+  field: format_structure
+  claim_ids: [claim-e8cd31e58288f4d4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶12）"
+evd-ch02-fig07-bce1333-004:
+  ku_id: units/works/ch02-fig07-bce1333
+  field: function_use
+  claim_ids: [claim-fa554c33d2e075dd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶12）"
+evd-ch02-fig07-bce1333-005:
+  ku_id: units/works/ch02-fig07-bce1333
+  field: significance
+  claim_ids: [claim-f3c20c84f977df22]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶12）"
+evd-ch02-fig09-bce2400-003:
+  ku_id: units/works/ch02-fig09-bce2400
+  field: significance
+  claim_ids: [claim-a0c59f0e45dbc9af]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§印度河流域文明 ¶4）"
+evd-chinese-arts-and-crafts-006:
+  ku_id: units/publications/chinese-arts-and-crafts
+  field: contents
+  claim_ids: [claim-d634ea4beed65b31]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§文献综述 ¶1）"
+evd-cyrus-the-great-001:
+  ku_id: units/persons/cyrus-the-great
+  field: active_period
+  claim_ids: [claim-90c4b7234d96cd24]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶23）"
+evd-cyrus-the-great-002:
+  ku_id: units/persons/cyrus-the-great
+  field: major_contributions
+  claim_ids: [claim-157f174af3a660ee]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶23）"
+evd-egyptian-hieroglyphs-003:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: characteristics
+  claim_ids: [claim-227df91dab0b903d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶4）"
+evd-erlitou-formation-chinese-civilization-004:
+  ku_id: units/publications/erlitou-formation-chinese-civilization
+  field: contents
+  claim_ids: [claim-f942c66abce735f8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§文献综述 ¶1）"
+evd-fertile-crescent-001:
+  ku_id: units/places/fertile-crescent
+  field: modern_name
+  claim_ids: [claim-2a1d1a3f6d9c591e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§腓尼基 ¶1）"
+evd-furniture-a-concise-history-006:
+  ku_id: units/publications/furniture-a-concise-history
+  field: contents
+  claim_ids: [claim-cbd74ad97e6e2e17]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§文献综述 ¶1）"
+evd-glass-002:
+  ku_id: units/materials/glass
+  field: applications
+  claim_ids: [claim-d35adc72f01b19cc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶8）"
+evd-glass-vessel-bce1500-003:
+  ku_id: units/works/glass-vessel-bce1500
+  field: date
+  claim_ids: [claim-ac1e525e15bad0c6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶8）"
+evd-guwen-002:
+  ku_id: units/terms/guwen
+  field: definition
+  claim_ids: [claim-68938ff3072f7fd0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶17）"
+evd-harvester-vase-bce1500-002:
+  ku_id: units/works/harvester-vase-bce1500
+  field: title_original
+  claim_ids: [claim-b2fa3251bb8cbd28]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶2）"
+evd-iron-in-sub-saharan-africa-004:
+  ku_id: units/publications/iron-in-sub-saharan-africa
+  field: contents
+  claim_ids: [claim-c7f41c34264aedd6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§文献综述 ¶1）"
+evd-isleham-001:
+  ku_id: units/places/isleham
+  field: period_role
+  claim_ids: [claim-eed5bb3e83a3e57b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§其他早期文化 ¶7）"
+evd-large-seal-script-002:
+  ku_id: units/terms/large-seal-script
+  field: characteristics
+  claim_ids: [claim-4e9831f7f631993d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶17）"
+evd-large-seal-script-003:
+  ku_id: units/terms/large-seal-script
+  field: usage_history
+  claim_ids: [claim-e05a052143675ab6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶17）"
+evd-linear-a-002:
+  ku_id: units/terms/linear-a
+  field: definition
+  claim_ids: [claim-23e4bed6028d6780]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶5）"
+evd-mesopotamia-002:
+  ku_id: units/places/mesopotamia
+  field: modern_name
+  claim_ids: [claim-e0176631cbf220cb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶2）"
+evd-minoan-civilization-001:
+  ku_id: units/terms/minoan-civilization
+  field: characteristics
+  claim_ids: [claim-6bb378c3a65123db]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+evd-mycenaean-dagger-bce1500-003:
+  ku_id: units/works/mycenaean-dagger-bce1500
+  field: date
+  claim_ids: [claim-0d07b6d064bd750d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶4）"
+evd-mycenaean-dagger-bce1500-004:
+  ku_id: units/works/mycenaean-dagger-bce1500
+  field: format_structure
+  claim_ids: [claim-3d62c69aedf02b9c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶4）"
+evd-mycenaean-dagger-bce1500-005:
+  ku_id: units/works/mycenaean-dagger-bce1500
+  field: significance
+  claim_ids: [claim-cfa224577930dde3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶4）"
+evd-papyrus-003:
+  ku_id: units/materials/papyrus
+  field: properties
+  claim_ids: [claim-a17b4c432b4a9e90]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文说「他们创造了一种柔韧的材料来代替苏美尔人的泥板」，柔韧与替代两义俱在，但未点名纸莎草；段落主题为纸莎草，按部分支持记"
+evd-peiligang-culture-002:
+  ku_id: units/terms/peiligang-culture
+  field: characteristics
+  claim_ids: [claim-596a884caaa7bab3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶1）"
+evd-phoenicia-001:
+  ku_id: units/places/phoenicia
+  field: administrative_context
+  claim_ids: [claim-425afdd99c7b8e5a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§腓尼基 ¶1）"
+evd-phoenicia-002:
+  ku_id: units/places/phoenicia
+  field: modern_name
+  claim_ids: [claim-51fac9d9e7f531e0]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文主语是占领西部地区的腓尼基人，落脚点「今黎巴嫩及叙利亚、以色列部分地区」与值对得上，但未直说「腓尼基＝该地区」，故判部分支持"
+evd-sumer-002:
+  ku_id: units/terms/sumer
+  field: definition
+  claim_ids: [claim-5090cb4539020a28]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶2）"
+evd-taotie-002:
+  ku_id: units/terms/taotie
+  field: distinctions
+  claim_ids: [claim-439c16f8e0abdebe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "前句「『饕餮』一词可能是用来描述商朝时期的兽面形象」与后句「也有可能是在较晚年代才被设计出来的」合起来正是两说并存"
+evd-trireme-undated-002:
+  ku_id: units/works/trireme-undated
+  field: date
+  claim_ids: [claim-8a7b7408a047645c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§腓尼基 ¶3）"
+evd-xia-dynasty-002:
+  ku_id: units/terms/xia-dynasty
+  field: distinctions
+  claim_ids: [claim-ef69d37a0afc6605]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶4）"
+evd-aegean-civilization-003:
+  ku_id: units/terms/aegean-civilization
+  field: boundary_note
+  claim_ids: [claim-22c31a968f09c601]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ahiram-001:
+  ku_id: units/persons/ahiram
+  field: boundary_note
+  claim_ids: [claim-2058baed5b06278b]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-assyrians-002:
+  ku_id: units/groups/assyrians
+  field: boundary_note
+  claim_ids: [claim-1a5000217bc6b41c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-banpo-001:
+  ku_id: units/places/banpo
+  field: boundary_note
+  claim_ids: [claim-52f3a1df5d2de70e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-battle-of-kadesh-bce1274-002:
+  ku_id: units/events/battle-of-kadesh-bce1274
+  field: boundary_note
+  claim_ids: [claim-0acb93a2d2826b24]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-bireme-undated-002:
+  ku_id: units/works/bireme-undated
+  field: instance_boundary
+  claim_ids: [claim-f5fbb04867f9d6ef]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-book-of-the-dead-undated-003:
+  ku_id: units/works/book-of-the-dead-undated
+  field: instance_boundary
+  claim_ids: [claim-c7990d78910efcf4]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-book-undated-005:
+  ku_id: units/works/book-undated
+  field: instance_boundary
+  claim_ids: [claim-aba962add8752535]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-bronze-script-004:
+  ku_id: units/terms/bronze-script
+  field: boundary_note
+  claim_ids: [claim-fea67bc93b2bacdb]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-byblos-001:
+  ku_id: units/places/byblos
+  field: boundary_note
+  claim_ids: [claim-f0460f2ee21fcc6c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-cambridgeshire-001:
+  ku_id: units/places/cambridgeshire
+  field: boundary_note
+  claim_ids: [claim-51849da5065e250a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-carthage-001:
+  ku_id: units/places/carthage
+  field: boundary_note
+  claim_ids: [claim-ac651b205aec370a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig01-bce4500-002:
+  ku_id: units/works/ch02-fig01-bce4500
+  field: instance_boundary
+  claim_ids: [claim-171fc43313d432f3]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig02-bce0400-003:
+  ku_id: units/works/ch02-fig02-bce0400
+  field: instance_boundary
+  claim_ids: [claim-8bfbf7ca879d2276]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig04-bce0560-004:
+  ku_id: units/works/ch02-fig04-bce0560
+  field: instance_boundary
+  claim_ids: [claim-e69f2e52528ee9f3]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig05-bce0400-003:
+  ku_id: units/works/ch02-fig05-bce0400
+  field: instance_boundary
+  claim_ids: [claim-16dbb8725a694f81]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig06-bce1000-004:
+  ku_id: units/works/ch02-fig06-bce1000
+  field: instance_boundary
+  claim_ids: [claim-c4f6e0607b81cd30]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig07-bce1333-006:
+  ku_id: units/works/ch02-fig07-bce1333
+  field: instance_boundary
+  claim_ids: [claim-59b30c22f4124653]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig08-bce2500-003:
+  ku_id: units/works/ch02-fig08-bce2500
+  field: instance_boundary
+  claim_ids: [claim-2735f4048753ffd0]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig09-bce2400-004:
+  ku_id: units/works/ch02-fig09-bce2400
+  field: instance_boundary
+  claim_ids: [claim-d95dd9efe2af9d2c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig10-bce1600-003:
+  ku_id: units/works/ch02-fig10-bce1600
+  field: instance_boundary
+  claim_ids: [claim-f2d265729ab9a4f5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ch02-fig11-undated-002:
+  ku_id: units/works/ch02-fig11-undated
+  field: instance_boundary
+  claim_ids: [claim-1ea80eecfa9b9f32]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-chariot-undated-002:
+  ku_id: units/works/chariot-undated
+  field: instance_boundary
+  claim_ids: [claim-74d1f4c461ca76d4]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-cheops-001:
+  ku_id: units/persons/cheops
+  field: boundary_note
+  claim_ids: [claim-b626a76ed242a36e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-chinese-characters-001:
+  ku_id: units/terms/chinese-characters
+  field: boundary_note
+  claim_ids: [claim-814ce14413bb0415]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-cishan-culture-002:
+  ku_id: units/terms/cishan-culture
+  field: boundary_note
+  claim_ids: [claim-f7b337999134c334]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-coin-undated-002:
+  ku_id: units/works/coin-undated
+  field: instance_boundary
+  claim_ids: [claim-7da6a280fdeaa6cb]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-cornwall-002:
+  ku_id: units/places/cornwall
+  field: boundary_note
+  claim_ids: [claim-f67403d7de960cb5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-croesus-002:
+  ku_id: units/persons/croesus
+  field: boundary_note
+  claim_ids: [claim-ec30cf776450e772]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-cycladic-003:
+  ku_id: units/terms/cycladic
+  field: boundary_note
+  claim_ids: [claim-6129fe8df4fa322f]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-cylinder-seal-bce3400-002:
+  ku_id: units/works/cylinder-seal-bce3400
+  field: instance_boundary
+  claim_ids: [claim-da578e222aa2cdb5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-cyrus-the-great-003:
+  ku_id: units/persons/cyrus-the-great
+  field: boundary_note
+  claim_ids: [claim-b2b405385e27caa7]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-dawenkou-culture-002:
+  ku_id: units/terms/dawenkou-culture
+  field: boundary_note
+  claim_ids: [claim-c87822a81aedf41e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-demotic-003:
+  ku_id: units/terms/demotic
+  field: boundary_note
+  claim_ids: [claim-2b6aab8549078d3f]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-ding-undated-003:
+  ku_id: units/works/ding-undated
+  field: instance_boundary
+  claim_ids: [claim-bcbb8a1a9b609ebf]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-egypt-002:
+  ku_id: units/places/egypt
+  field: boundary_note
+  claim_ids: [claim-635b595ba62dc71e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-egyptian-dynasties-001:
+  ku_id: units/terms/egyptian-dynasties
+  field: boundary_note
+  claim_ids: [claim-45fcb82bffa0adb7]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-egyptian-furniture-undated-003:
+  ku_id: units/works/egyptian-furniture-undated
+  field: instance_boundary
+  claim_ids: [claim-1008afcaf0dd3781]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-egyptian-hieroglyphs-004:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: boundary_note
+  claim_ids: [claim-b2bc675adbdfd8d6]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-erligang-culture-002:
+  ku_id: units/terms/erligang-culture
+  field: boundary_note
+  claim_ids: [claim-14ae22ea6ae62294]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-erlitou-culture-002:
+  ku_id: units/terms/erlitou-culture
+  field: boundary_note
+  claim_ids: [claim-e28187ab3770978e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-fertile-crescent-002:
+  ku_id: units/places/fertile-crescent
+  field: boundary_note
+  claim_ids: [claim-8f233395c0831f95]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-glass-003:
+  ku_id: units/materials/glass
+  field: boundary_note
+  claim_ids: [claim-f52b686f26bcdb2c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-glass-blowing-002:
+  ku_id: units/procedures/glass-blowing
+  field: boundary_note
+  claim_ids: [claim-760f345f373f8760]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-glass-vessel-bce1500-004:
+  ku_id: units/works/glass-vessel-bce1500
+  field: instance_boundary
+  claim_ids: [claim-be7daaffe17ee894]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-gui-undated-003:
+  ku_id: units/works/gui-undated
+  field: instance_boundary
+  claim_ids: [claim-2c7b3e908f70e1b8]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-guwen-003:
+  ku_id: units/terms/guwen
+  field: boundary_note
+  claim_ids: [claim-b6e532964b9f9abe]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-harappa-001:
+  ku_id: units/places/harappa
+  field: boundary_note
+  claim_ids: [claim-43f840546d936d10]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-harappan-culture-001:
+  ku_id: units/terms/harappan-culture
+  field: boundary_note
+  claim_ids: [claim-ee4d61f75b6a856c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-harvester-vase-bce1500-003:
+  ku_id: units/works/harvester-vase-bce1500
+  field: instance_boundary
+  claim_ids: [claim-003e013b622d2254]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-hetepheres-001:
+  ku_id: units/persons/hetepheres
+  field: boundary_note
+  claim_ids: [claim-5a09334a5b13fd2a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-hieratic-003:
+  ku_id: units/terms/hieratic
+  field: boundary_note
+  claim_ids: [claim-9223837f5a11c815]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-hittites-003:
+  ku_id: units/groups/hittites
+  field: boundary_note
+  claim_ids: [claim-8b792e227f382686]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-indus-valley-civilization-002:
+  ku_id: units/terms/indus-valley-civilization
+  field: boundary_note
+  claim_ids: [claim-00ab693a7f9f73ad]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-iron-002:
+  ku_id: units/materials/iron
+  field: boundary_note
+  claim_ids: [claim-da6111d6e2643866]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-isleham-002:
+  ku_id: units/places/isleham
+  field: boundary_note
+  claim_ids: [claim-61d4255b2a4d6470]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-kamares-ware-bce2000-003:
+  ku_id: units/works/kamares-ware-bce2000
+  field: instance_boundary
+  claim_ids: [claim-ff78179e2ad5ad7f]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-kaogongji-002:
+  ku_id: units/publications/kaogongji
+  field: bibliographic_boundary
+  claim_ids: [claim-5dd26d633d982aaf]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-knossos-001:
+  ku_id: units/places/knossos
+  field: boundary_note
+  claim_ids: [claim-ab4ab7f1929bcda5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-lacquerware-undated-003:
+  ku_id: units/works/lacquerware-undated
+  field: instance_boundary
+  claim_ids: [claim-7617645575933eb1]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-large-seal-script-004:
+  ku_id: units/terms/large-seal-script
+  field: boundary_note
+  claim_ids: [claim-81768b29d0a35a2b]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-linear-a-003:
+  ku_id: units/terms/linear-a
+  field: boundary_note
+  claim_ids: [claim-868b928f4780ec58]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-linear-b-002:
+  ku_id: units/terms/linear-b
+  field: boundary_note
+  claim_ids: [claim-4fc2e682e92025fc]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-longshan-culture-002:
+  ku_id: units/terms/longshan-culture
+  field: boundary_note
+  claim_ids: [claim-51e7ebd60e698bb8]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-lydia-002:
+  ku_id: units/places/lydia
+  field: boundary_note
+  claim_ids: [claim-2f8970b5163ed99d]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-minoan-civilization-002:
+  ku_id: units/terms/minoan-civilization
+  field: boundary_note
+  claim_ids: [claim-094df68dd6229477]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-mohenjo-daro-001:
+  ku_id: units/places/mohenjo-daro
+  field: boundary_note
+  claim_ids: [claim-e7bf644895dbcfac]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-mycenaean-002:
+  ku_id: units/terms/mycenaean
+  field: boundary_note
+  claim_ids: [claim-3fc48cf261982341]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-mycenaean-dagger-bce1500-006:
+  ku_id: units/works/mycenaean-dagger-bce1500
+  field: instance_boundary
+  claim_ids: [claim-71424851eceb9d82]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-northern-wales-002:
+  ku_id: units/places/northern-wales
+  field: boundary_note
+  claim_ids: [claim-c9ae1248fe34fe4c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-olmec-003:
+  ku_id: units/terms/olmec
+  field: boundary_note
+  claim_ids: [claim-dc5df49d57072ae1]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-oracle-bone-script-002:
+  ku_id: units/terms/oracle-bone-script
+  field: boundary_note
+  claim_ids: [claim-6eb387106f1dca87]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-papyrus-004:
+  ku_id: units/materials/papyrus
+  field: boundary_note
+  claim_ids: [claim-e8698f263d7a0780]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-peiligang-culture-003:
+  ku_id: units/terms/peiligang-culture
+  field: boundary_note
+  claim_ids: [claim-bbff3ef69c2335aa]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-persians-002:
+  ku_id: units/groups/persians
+  field: boundary_note
+  claim_ids: [claim-1bbfde603d06f66e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-phoenicia-003:
+  ku_id: units/places/phoenicia
+  field: boundary_note
+  claim_ids: [claim-40d5d510b2abf1db]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-phoenician-alphabet-002:
+  ku_id: units/terms/phoenician-alphabet
+  field: boundary_note
+  claim_ids: [claim-e106e8ff32360adf]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-phoenicians-002:
+  ku_id: units/groups/phoenicians
+  field: boundary_note
+  claim_ids: [claim-3cb9aca93fcbcd0a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-piece-mold-casting-003:
+  ku_id: units/procedures/piece-mold-casting
+  field: boundary_note
+  claim_ids: [claim-d6f5b3f729075df1]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-plow-6000bp-003:
+  ku_id: units/works/plow-6000bp
+  field: instance_boundary
+  claim_ids: [claim-94fabea72b309b6f]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-potters-wheel-undated-002:
+  ku_id: units/works/potters-wheel-undated
+  field: instance_boundary
+  claim_ids: [claim-4f94ab895f7972a1]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-qin-dynasty-002:
+  ku_id: units/terms/qin-dynasty
+  field: boundary_note
+  claim_ids: [claim-0d0be351a29be83f]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-regular-script-002:
+  ku_id: units/terms/regular-script
+  field: boundary_note
+  claim_ids: [claim-5e97fd7d0daf5e73]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-sarah-allan-002:
+  ku_id: units/persons/sarah-allan
+  field: boundary_note
+  claim_ids: [claim-d46377b0aee72a29]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-scandinavia-001:
+  ku_id: units/places/scandinavia
+  field: boundary_note
+  claim_ids: [claim-ddf4e2726e65eeea]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-seal-undated-003:
+  ku_id: units/works/seal-undated
+  field: instance_boundary
+  claim_ids: [claim-81cac3f436494fdb]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-shang-dynasty-002:
+  ku_id: units/terms/shang-dynasty
+  field: boundary_note
+  claim_ids: [claim-967960236ff18b12]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-small-seal-script-003:
+  ku_id: units/terms/small-seal-script
+  field: boundary_note
+  claim_ids: [claim-2fcc287197926522]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-soapstone-002:
+  ku_id: units/materials/soapstone
+  field: boundary_note
+  claim_ids: [claim-8c14dcd3048fd787]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-sumer-003:
+  ku_id: units/terms/sumer
+  field: scope_note
+  claim_ids: [claim-9c86080403dc50cf]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-taotie-003:
+  ku_id: units/terms/taotie
+  field: boundary_note
+  claim_ids: [claim-7495bd08366cc13b]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-trireme-undated-003:
+  ku_id: units/works/trireme-undated
+  field: instance_boundary
+  claim_ids: [claim-894a8f73c3f57be9]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-tutankhamen-002:
+  ku_id: units/persons/tutankhamen
+  field: boundary_note
+  claim_ids: [claim-e2875a0363d34d40]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-tutankhamen-throne-undated-003:
+  ku_id: units/works/tutankhamen-throne-undated
+  field: instance_boundary
+  claim_ids: [claim-80face722a58e611]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-tyrian-purple-002:
+  ku_id: units/materials/tyrian-purple
+  field: boundary_note
+  claim_ids: [claim-a7f1f3958a684f63]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-urnfield-culture-002:
+  ku_id: units/terms/urnfield-culture
+  field: boundary_note
+  claim_ids: [claim-b23fbfa158324a2c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-wheeled-vehicle-bce3500-003:
+  ku_id: units/works/wheeled-vehicle-bce3500
+  field: instance_boundary
+  claim_ids: [claim-e1fc1c727e74e3e6]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-writing-brush-undated-002:
+  ku_id: units/works/writing-brush-undated
+  field: instance_boundary
+  claim_ids: [claim-c5b53def69981e59]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-xia-dynasty-003:
+  ku_id: units/terms/xia-dynasty
+  field: boundary_note
+  claim_ids: [claim-65649018584026c1]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-yangshao-culture-002:
+  ku_id: units/terms/yangshao-culture
+  field: boundary_note
+  claim_ids: [claim-81f4bb0504c71920]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-zhou-dynasty-002:
+  ku_id: units/terms/zhou-dynasty
+  field: boundary_note
+  claim_ids: [claim-7314b9bf6667fe4e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原文此句界定该对象的身份／范围；值中的排他部分（「不是 Y，另建卡」）是本库分卡裁定，原文不作此断言"
+evd-bronze-002:
+  ku_id: units/materials/bronze
+  field: boundary_note
+  claim_ids: [claim-88c980ae8218ef64]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "¶22 给出铁与「较软材料铜」的对照，正对应值中「铜是源内与之对照的较软金属」；「青铜不并入本卡」属分卡裁定。¶6 只讲犁与青铜刀片，不是本条落点"
+evd-chariot-undated-003:
+  ku_id: units/works/chariot-undated
+  field: date
+  claim_ids: [claim-d16c91d8bf73677f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶21）"
+evd-chariot-undated-004:
+  ku_id: units/works/chariot-undated
+  field: function_use
+  claim_ids: [claim-85cc95ac045df162]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶21–22）"
+evd-city-state-002:
+  ku_id: units/terms/city-state
+  field: characteristics
+  claim_ids: [claim-b40b54c3fdf3364c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶7、21）"
+evd-city-state-003:
+  ku_id: units/terms/city-state
+  field: distinctions
+  claim_ids: [claim-fd2bf14a440fe340]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶7）"
+evd-coin-undated-003:
+  ku_id: units/works/coin-undated
+  field: date
+  claim_ids: [claim-44e78c722bcaf22c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶19–20）"
+evd-coin-undated-004:
+  ku_id: units/works/coin-undated
+  field: format_structure
+  claim_ids: [claim-a557aadcbf2e279d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶19）"
+evd-coin-undated-005:
+  ku_id: units/works/coin-undated
+  field: function_use
+  claim_ids: [claim-e006d4febc9ebabe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶19）"
+evd-coin-undated-006:
+  ku_id: units/works/coin-undated
+  field: significance
+  claim_ids: [claim-8e605c29fee08155]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶19）"
+evd-cuneiform-003:
+  ku_id: units/terms/cuneiform
+  field: characteristics
+  claim_ids: [claim-7dfbbfb660077953]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶11–12）"
+evd-cuneiform-004:
+  ku_id: units/terms/cuneiform
+  field: distinctions
+  claim_ids: [claim-02e4487929c7fd5a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶11）"
+evd-cuneiform-005:
+  ku_id: units/terms/cuneiform
+  field: translation_status
+  claim_ids: [claim-5eabcf13a0796c7a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶11）"
+evd-cuneiform-006:
+  ku_id: units/terms/cuneiform
+  field: usage_history
+  claim_ids: [claim-ef149391254e867d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶12、14）"
+evd-mesopotamia-003:
+  ku_id: units/places/mesopotamia
+  field: period_role
+  claim_ids: [claim-84a163385111a508]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶2–3）"
+evd-plow-6000bp-004:
+  ku_id: units/works/plow-6000bp
+  field: format_structure
+  claim_ids: [claim-7a5c66ed1327a5a8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶6）"
+evd-plow-6000bp-005:
+  ku_id: units/works/plow-6000bp
+  field: function_use
+  claim_ids: [claim-dd5c66a320d11228]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶6）"
+evd-potters-wheel-undated-003:
+  ku_id: units/works/potters-wheel-undated
+  field: date
+  claim_ids: [claim-b998894c3c60bfee]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶5、2）"
+evd-potters-wheel-undated-004:
+  ku_id: units/works/potters-wheel-undated
+  field: format_structure
+  claim_ids: [claim-31444a615934d476]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶5、9）"
+evd-potters-wheel-undated-005:
+  ku_id: units/works/potters-wheel-undated
+  field: function_use
+  claim_ids: [claim-0a9ca0bf6078c804]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶5）"
+evd-potters-wheel-undated-006:
+  ku_id: units/works/potters-wheel-undated
+  field: significance
+  claim_ids: [claim-c9636609f105e049]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶5、9）"
+evd-seal-undated-004:
+  ku_id: units/works/seal-undated
+  field: date
+  claim_ids: [claim-409feafdd9bad4a4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶16）"
+evd-seal-undated-005:
+  ku_id: units/works/seal-undated
+  field: format_structure
+  claim_ids: [claim-4cb80996cd027997]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶16）"
+evd-seal-undated-006:
+  ku_id: units/works/seal-undated
+  field: function_use
+  claim_ids: [claim-6b96b1e8171b28f9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶15–16）"
+evd-seal-undated-007:
+  ku_id: units/works/seal-undated
+  field: significance
+  claim_ids: [claim-f796e3aef4af2114]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶17）"
+evd-sumer-004:
+  ku_id: units/terms/sumer
+  field: distinctions
+  claim_ids: [claim-b70cfa89b9ae6ba2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶2、7）"
+evd-ubaid-003:
+  ku_id: units/terms/ubaid
+  field: characteristics
+  claim_ids: [claim-a20e8ec85c19a359]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶3）"
+evd-ubaid-004:
+  ku_id: units/terms/ubaid
+  field: distinctions
+  claim_ids: [claim-b586fd02bf5356f8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶9）"
+evd-ubaid-005:
+  ku_id: units/terms/ubaid
+  field: usage_history
+  claim_ids: [claim-0bea44945098f30c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶5、6、4）"
+evd-uruk-003:
+  ku_id: units/terms/uruk
+  field: characteristics
+  claim_ids: [claim-c80efb9faf444b8a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶7）"
+evd-uruk-004:
+  ku_id: units/terms/uruk
+  field: distinctions
+  claim_ids: [claim-aa749f72d77d5b5c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶9）"
+evd-uruk-005:
+  ku_id: units/terms/uruk
+  field: usage_history
+  claim_ids: [claim-6abf65286e87115f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶9–10）"
+evd-wheeled-vehicle-bce3500-004:
+  ku_id: units/works/wheeled-vehicle-bce3500
+  field: format_structure
+  claim_ids: [claim-331e86c6aa92668a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶21）"
+evd-wheeled-vehicle-bce3500-005:
+  ku_id: units/works/wheeled-vehicle-bce3500
+  field: function_use
+  claim_ids: [claim-82957e16cb005abd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶21）"
+evd-wheeled-vehicle-bce3500-006:
+  ku_id: units/works/wheeled-vehicle-bce3500
+  field: medium_material
+  claim_ids: [claim-b7c3747af9155523]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶21）"
+evd-chariot-undated-005:
+  ku_id: units/works/chariot-undated
+  field: format_structure
+  claim_ids: [claim-bf9267ed02995343]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶21）"
+evd-city-state-004:
+  ku_id: units/terms/city-state
+  field: definition
+  claim_ids: [claim-d025cc81e0912121]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶7）"
+evd-cuneiform-007:
+  ku_id: units/terms/cuneiform
+  field: definition
+  claim_ids: [claim-3a76fee8b64995d4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶11）"
+evd-cylinder-seal-bce3400-003:
+  ku_id: units/works/cylinder-seal-bce3400
+  field: function_use
+  claim_ids: [claim-490821a87ac5a936]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶18）"
+evd-egyptian-hieroglyphs-005:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: definition
+  claim_ids: [claim-91bd370999c08029]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶4）"
+evd-kamares-ware-bce2000-004:
+  ku_id: units/works/kamares-ware-bce2000
+  field: format_structure
+  claim_ids: [claim-d1a5ba0f94f96126]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶2）"
+evd-kaogongji-003:
+  ku_id: units/publications/kaogongji
+  field: contents
+  claim_ids: [claim-1b07fdb4bece6896]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶14）"
+evd-longshan-culture-003:
+  ku_id: units/terms/longshan-culture
+  field: distinctions
+  claim_ids: [claim-c1412f09cd9a248b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§中国 ¶4）"
+evd-olmec-004:
+  ku_id: units/terms/olmec
+  field: characteristics
+  claim_ids: [claim-fe42a5cfa4f36467]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§其他早期文化 ¶2）"
+evd-plow-6000bp-006:
+  ku_id: units/works/plow-6000bp
+  field: date
+  claim_ids: [claim-e3366cb1b8646387]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶6）"
+evd-plow-6000bp-007:
+  ku_id: units/works/plow-6000bp
+  field: significance
+  claim_ids: [claim-245a24603dadc885]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶6）"
+evd-sumer-005:
+  ku_id: units/terms/sumer
+  field: characteristics
+  claim_ids: [claim-b689fe59295e0326]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶7）"
+evd-ahiram-002:
+  ku_id: units/persons/ahiram
+  field: major_contributions
+  claim_ids: [claim-adcdcf4c04fbe219]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶8）"
+evd-ahiram-003:
+  ku_id: units/persons/ahiram
+  field: occupation
+  claim_ids: [claim-46de113181045320]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶8）"
+evd-battle-of-kadesh-bce1274-003:
+  ku_id: units/events/battle-of-kadesh-bce1274
+  field: process
+  claim_ids: [claim-3d862e84e90be50f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶22）"
+evd-bireme-undated-003:
+  ku_id: units/works/bireme-undated
+  field: format_structure
+  claim_ids: [claim-e310bc28130c63e6]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-bireme-undated-004:
+  ku_id: units/works/bireme-undated
+  field: function_use
+  claim_ids: [claim-743470e992dff06b]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-bronze-003:
+  ku_id: units/materials/bronze
+  field: applications
+  claim_ids: [claim-506083e9a55c0173]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶6）"
+evd-byblos-002:
+  ku_id: units/places/byblos
+  field: modern_name
+  claim_ids: [claim-8717dc5a8c2322c5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶1）"
+evd-byblos-003:
+  ku_id: units/places/byblos
+  field: period_role
+  claim_ids: [claim-d3ac53bada0c988a]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-carthage-002:
+  ku_id: units/places/carthage
+  field: modern_name
+  claim_ids: [claim-5f3b3dc00186f55c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-carthage-003:
+  ku_id: units/places/carthage
+  field: period_role
+  claim_ids: [claim-d8a08bf1ea3a871c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-ch02-fig01-bce4500-003:
+  ku_id: units/works/ch02-fig01-bce4500
+  field: medium_material
+  claim_ids: [claim-8094e64ab926fefa]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶3）"
+evd-ch02-fig01-bce4500-004:
+  ku_id: units/works/ch02-fig01-bce4500
+  field: title_original
+  claim_ids: [claim-51c0bc6eb6f6f9b7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（图2.01 图注）"
+evd-ch02-fig06-bce1000-005:
+  ku_id: units/works/ch02-fig06-bce1000
+  field: date
+  claim_ids: [claim-ec47142515f56358]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-croesus-003:
+  ku_id: units/persons/croesus
+  field: active_period
+  claim_ids: [claim-2c47018b59c1be40]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶20）"
+evd-croesus-004:
+  ku_id: units/persons/croesus
+  field: major_contributions
+  claim_ids: [claim-e9c2a0d02650fbe1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶20）"
+evd-cylinder-seal-bce3400-004:
+  ku_id: units/works/cylinder-seal-bce3400
+  field: date
+  claim_ids: [claim-95cc76441d1f7061]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-cylinder-seal-bce3400-005:
+  ku_id: units/works/cylinder-seal-bce3400
+  field: format_structure
+  claim_ids: [claim-832c874dc78e6fd8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶18）"
+evd-cylinder-seal-bce3400-006:
+  ku_id: units/works/cylinder-seal-bce3400
+  field: title_original
+  claim_ids: [claim-27408116d9cccf35]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶18）"
+evd-egypt-003:
+  ku_id: units/places/egypt
+  field: modern_name
+  claim_ids: [claim-67b23a5c9beb3429]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶1）"
+evd-egypt-004:
+  ku_id: units/places/egypt
+  field: period_role
+  claim_ids: [claim-433ce9ed73283099]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-egyptian-dynasties-002:
+  ku_id: units/terms/egyptian-dynasties
+  field: definition
+  claim_ids: [claim-bd0703aa461e362e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶1）"
+evd-egyptian-dynasties-003:
+  ku_id: units/terms/egyptian-dynasties
+  field: term_zh
+  claim_ids: [claim-63ab38fce26a7628]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶1）"
+evd-egyptian-hieroglyphs-006:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: distinctions
+  claim_ids: [claim-9371c00b23a0ed7e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶4）"
+evd-iron-003:
+  ku_id: units/materials/iron
+  field: applications
+  claim_ids: [claim-3b87803360f1d339]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶22）"
+evd-iron-004:
+  ku_id: units/materials/iron
+  field: properties
+  claim_ids: [claim-78dbfbb660938f04]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-lydia-003:
+  ku_id: units/places/lydia
+  field: modern_name
+  claim_ids: [claim-9a843091ee90d803]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶19）"
+evd-lydia-004:
+  ku_id: units/places/lydia
+  field: period_role
+  claim_ids: [claim-287f02c7cded9fb3]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-papyrus-005:
+  ku_id: units/materials/papyrus
+  field: applications
+  claim_ids: [claim-214908e3e71a8051]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶5）"
+evd-papyrus-006:
+  ku_id: units/materials/papyrus
+  field: composition
+  claim_ids: [claim-32490f9e43b402f4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶5）"
+evd-phoenicia-004:
+  ku_id: units/places/phoenicia
+  field: period_role
+  claim_ids: [claim-7b93afe62ac0dcb5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-phoenician-alphabet-003:
+  ku_id: units/terms/phoenician-alphabet
+  field: characteristics
+  claim_ids: [claim-56738043e7a8f9f8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶8）"
+evd-phoenician-alphabet-004:
+  ku_id: units/terms/phoenician-alphabet
+  field: definition
+  claim_ids: [claim-d4c14ea6c9667912]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶8）"
+evd-phoenician-alphabet-005:
+  ku_id: units/terms/phoenician-alphabet
+  field: usage_history
+  claim_ids: [claim-738090c6873fa391]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶8）"
+evd-phoenicians-003:
+  ku_id: units/groups/phoenicians
+  field: membership_rule
+  claim_ids: [claim-c1871ce2f7f4f366]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶1）"
+evd-trireme-undated-004:
+  ku_id: units/works/trireme-undated
+  field: format_structure
+  claim_ids: [claim-8c38b0f81b67dd09]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-trireme-undated-005:
+  ku_id: units/works/trireme-undated
+  field: function_use
+  claim_ids: [claim-c7017096cde47988]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-trireme-undated-006:
+  ku_id: units/works/trireme-undated
+  field: significance
+  claim_ids: [claim-9a95096130ae3cfb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶5）"
+evd-tyrian-purple-003:
+  ku_id: units/materials/tyrian-purple
+  field: applications
+  claim_ids: [claim-0b72984ae14521bf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶1）"
+evd-tyrian-purple-004:
+  ku_id: units/materials/tyrian-purple
+  field: composition
+  claim_ids: [claim-fafe4b8cf686a4af]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶1）"
+evd-aegean-civilization-004:
+  ku_id: units/terms/aegean-civilization
+  field: distinctions
+  claim_ids: [claim-4729140d31e133e1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶1）"
+evd-aegean-civilization-005:
+  ku_id: units/terms/aegean-civilization
+  field: usage_history
+  claim_ids: [claim-701ff2a3c7f3e51c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶5）"
+evd-book-of-the-dead-undated-004:
+  ku_id: units/works/book-of-the-dead-undated
+  field: format_structure
+  claim_ids: [claim-39bad926bcbde069]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶6）"
+evd-book-of-the-dead-undated-005:
+  ku_id: units/works/book-of-the-dead-undated
+  field: significance
+  claim_ids: [claim-744c39dfe95baffe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶6）"
+evd-ch02-fig08-bce2500-004:
+  ku_id: units/works/ch02-fig08-bce2500
+  field: format_structure
+  claim_ids: [claim-1a931e14acee3e68]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶3）"
+evd-ch02-fig08-bce2500-005:
+  ku_id: units/works/ch02-fig08-bce2500
+  field: function_use
+  claim_ids: [claim-c771c3e0a3ac98b9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶3）"
+evd-ch02-fig08-bce2500-006:
+  ku_id: units/works/ch02-fig08-bce2500
+  field: medium_material
+  claim_ids: [claim-e4161ede0eb23972]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶3）"
+evd-cheops-002:
+  ku_id: units/persons/cheops
+  field: major_contributions
+  claim_ids: [claim-0ac81dd9e6ce530a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶10）"
+evd-cheops-003:
+  ku_id: units/persons/cheops
+  field: occupation
+  claim_ids: [claim-75002679cb22d311]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶10）"
+evd-demotic-004:
+  ku_id: units/terms/demotic
+  field: definition
+  claim_ids: [claim-d5cd4225f7132d84]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶5）"
+evd-egyptian-furniture-undated-004:
+  ku_id: units/works/egyptian-furniture-undated
+  field: format_structure
+  claim_ids: [claim-329237c22af80e6e]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-egyptian-furniture-undated-005:
+  ku_id: units/works/egyptian-furniture-undated
+  field: significance
+  claim_ids: [claim-75eaa46d35537e4f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶9、14）"
+evd-glass-vessel-bce1500-005:
+  ku_id: units/works/glass-vessel-bce1500
+  field: function_use
+  claim_ids: [claim-ec554510ff984711]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶8）"
+evd-harappa-002:
+  ku_id: units/places/harappa
+  field: modern_name
+  claim_ids: [claim-cef420deb2f2ff32]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶2）"
+evd-harappa-003:
+  ku_id: units/places/harappa
+  field: period_role
+  claim_ids: [claim-2946d6032690052e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶2）"
+evd-harappan-culture-002:
+  ku_id: units/terms/harappan-culture
+  field: characteristics
+  claim_ids: [claim-704ecf48dcae195b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶2）"
+evd-harappan-culture-003:
+  ku_id: units/terms/harappan-culture
+  field: definition
+  claim_ids: [claim-0e4e1e5790e8202c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶2）"
+evd-harappan-culture-004:
+  ku_id: units/terms/harappan-culture
+  field: term_zh
+  claim_ids: [claim-70a3aca1ceea6400]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "原选句是 ¶2 首句（农耕聚居），不含所指术语；改取第 2 句，术语「哈拉帕文化」与其英文名形俱在"
+evd-harvester-vase-bce1500-004:
+  ku_id: units/works/harvester-vase-bce1500
+  field: format_structure
+  claim_ids: [claim-d25700fee5969f0b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶2）"
+evd-harvester-vase-bce1500-005:
+  ku_id: units/works/harvester-vase-bce1500
+  field: medium_material
+  claim_ids: [claim-ebdcc1603255ee6f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶2）"
+evd-harvester-vase-bce1500-006:
+  ku_id: units/works/harvester-vase-bce1500
+  field: significance
+  claim_ids: [claim-0ecfced7513566d5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶2）"
+evd-hetepheres-002:
+  ku_id: units/persons/hetepheres
+  field: major_contributions
+  claim_ids: [claim-728a4e7d91f1d2ff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶10）"
+evd-hetepheres-003:
+  ku_id: units/persons/hetepheres
+  field: occupation
+  claim_ids: [claim-0e5b9babc6eff82c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶10）"
+evd-hieratic-004:
+  ku_id: units/terms/hieratic
+  field: definition
+  claim_ids: [claim-c5b7856243f65b4b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶5）"
+evd-indus-valley-civilization-003:
+  ku_id: units/terms/indus-valley-civilization
+  field: definition
+  claim_ids: [claim-0ab7311abb50ba58]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶1）"
+evd-indus-valley-civilization-004:
+  ku_id: units/terms/indus-valley-civilization
+  field: usage_history
+  claim_ids: [claim-dbb8dc1de08d0252]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶6）"
+evd-kamares-ware-bce2000-005:
+  ku_id: units/works/kamares-ware-bce2000
+  field: significance
+  claim_ids: [claim-d18ddf38d1cf8b07]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶2）"
+evd-knossos-002:
+  ku_id: units/places/knossos
+  field: modern_name
+  claim_ids: [claim-9be0e08eca819467]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-knossos-003:
+  ku_id: units/places/knossos
+  field: period_role
+  claim_ids: [claim-54d9b3941df90933]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-linear-b-003:
+  ku_id: units/terms/linear-b
+  field: characteristics
+  claim_ids: [claim-9ca1610207e1f82a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶5）"
+evd-linear-b-004:
+  ku_id: units/terms/linear-b
+  field: definition
+  claim_ids: [claim-87aa0f8c8093af4e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶5）"
+evd-minoan-civilization-003:
+  ku_id: units/terms/minoan-civilization
+  field: term_zh
+  claim_ids: [claim-8e0c10f2c1e34602]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶1）"
+evd-mohenjo-daro-002:
+  ku_id: units/places/mohenjo-daro
+  field: modern_name
+  claim_ids: [claim-996823fe9387f860]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶2）"
+evd-mohenjo-daro-003:
+  ku_id: units/places/mohenjo-daro
+  field: period_role
+  claim_ids: [claim-d46428a764b473c4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶2）"
+evd-mohenjo-daro-004:
+  ku_id: units/places/mohenjo-daro
+  field: relation_to_design
+  claim_ids: [claim-c461b81cf8228796]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶2）"
+evd-mycenaean-003:
+  ku_id: units/terms/mycenaean
+  field: term_zh
+  claim_ids: [claim-047fb9271ebba6b6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶1）"
+evd-soapstone-003:
+  ku_id: units/materials/soapstone
+  field: applications
+  claim_ids: [claim-4adb98a49d83271e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶3）"
+evd-soapstone-004:
+  ku_id: units/materials/soapstone
+  field: material_name_zh
+  claim_ids: [claim-35f05ad0dc01e805]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§印度河流域文明 ¶3）"
+evd-tutankhamen-003:
+  ku_id: units/persons/tutankhamen
+  field: active_period
+  claim_ids: [claim-b3a38474b74b8a2a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶11）"
+evd-tutankhamen-004:
+  ku_id: units/persons/tutankhamen
+  field: major_contributions
+  claim_ids: [claim-1350512e457bfa21]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶11）"
+evd-tutankhamen-throne-undated-004:
+  ku_id: units/works/tutankhamen-throne-undated
+  field: format_structure
+  claim_ids: [claim-61a603e7cde92447]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-tutankhamen-throne-undated-005:
+  ku_id: units/works/tutankhamen-throne-undated
+  field: significance
+  claim_ids: [claim-e962cc76993f7b63]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶11）"
+evd-banpo-002:
+  ku_id: units/places/banpo
+  field: modern_name
+  claim_ids: [claim-1d42ac8f0e76033f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶2）"
+evd-banpo-003:
+  ku_id: units/places/banpo
+  field: period_role
+  claim_ids: [claim-b88aa23aa526d38c]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-cambridgeshire-002:
+  ku_id: units/places/cambridgeshire
+  field: modern_name
+  claim_ids: [claim-d38004f38bcb2c77]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-cambridgeshire-003:
+  ku_id: units/places/cambridgeshire
+  field: period_role
+  claim_ids: [claim-b2f59f6353aee6e0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§其他早期文化 ¶7）"
+evd-ch02-fig09-bce2400-005:
+  ku_id: units/works/ch02-fig09-bce2400
+  field: format_structure
+  claim_ids: [claim-be7f2e40a9ecc7bd]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-ch02-fig09-bce2400-006:
+  ku_id: units/works/ch02-fig09-bce2400
+  field: medium_material
+  claim_ids: [claim-e46bc2db4d275e33]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-chinese-characters-002:
+  ku_id: units/terms/chinese-characters
+  field: definition
+  claim_ids: [claim-0f5a458cc93bf7a3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国汉字 ¶1）"
+evd-chinese-characters-003:
+  ku_id: units/terms/chinese-characters
+  field: term_zh
+  claim_ids: [claim-a09857f020f6e3a4]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-cornwall-003:
+  ku_id: units/places/cornwall
+  field: modern_name
+  claim_ids: [claim-ad8a4461285172e6]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-dawenkou-culture-003:
+  ku_id: units/terms/dawenkou-culture
+  field: characteristics
+  claim_ids: [claim-0628472c3d7f0fd1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶3）"
+evd-ding-undated-004:
+  ku_id: units/works/ding-undated
+  field: format_structure
+  claim_ids: [claim-b89b4cce7a601565]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶9）"
+evd-erligang-culture-003:
+  ku_id: units/terms/erligang-culture
+  field: characteristics
+  claim_ids: [claim-b70f7ac9d720863d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶7）"
+evd-erlitou-culture-003:
+  ku_id: units/terms/erlitou-culture
+  field: characteristics
+  claim_ids: [claim-5f3e6013579aacb0]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-gui-undated-004:
+  ku_id: units/works/gui-undated
+  field: format_structure
+  claim_ids: [claim-000983f3ee4d83b4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶11）"
+evd-isleham-003:
+  ku_id: units/places/isleham
+  field: modern_name
+  claim_ids: [claim-c9bbab74a0fa5475]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§其他早期文化 ¶7）"
+evd-lacquerware-undated-004:
+  ku_id: units/works/lacquerware-undated
+  field: significance
+  claim_ids: [claim-4b54e8b6e111e2ea]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶5、12）"
+evd-large-seal-script-005:
+  ku_id: units/terms/large-seal-script
+  field: definition
+  claim_ids: [claim-3df773c29ec7db30]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶17）"
+evd-longshan-culture-004:
+  ku_id: units/terms/longshan-culture
+  field: characteristics
+  claim_ids: [claim-2cdcb5b0355fa4b4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶3）"
+evd-northern-wales-003:
+  ku_id: units/places/northern-wales
+  field: modern_name
+  claim_ids: [claim-014e6c5cd21e6d0f]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-oracle-bone-script-003:
+  ku_id: units/terms/oracle-bone-script
+  field: definition
+  claim_ids: [claim-2bd42a25c7287d5c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶16）"
+evd-oracle-bone-script-004:
+  ku_id: units/terms/oracle-bone-script
+  field: usage_history
+  claim_ids: [claim-d74b9fd85c005679]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-piece-mold-casting-004:
+  ku_id: units/procedures/piece-mold-casting
+  field: historical_context
+  claim_ids: [claim-d8cb12c909de37ca]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶6）"
+evd-piece-mold-casting-005:
+  ku_id: units/procedures/piece-mold-casting
+  field: process_steps
+  claim_ids: [claim-04aca370a5d959b9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶6）"
+evd-qin-dynasty-003:
+  ku_id: units/terms/qin-dynasty
+  field: characteristics
+  claim_ids: [claim-35c99c076f0898e6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶15）"
+evd-regular-script-003:
+  ku_id: units/terms/regular-script
+  field: characteristics
+  claim_ids: [claim-7e667b2c0b2980fa]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国汉字 ¶1）"
+evd-regular-script-004:
+  ku_id: units/terms/regular-script
+  field: definition
+  claim_ids: [claim-5648c3d778d39f66]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国汉字 ¶1）"
+evd-sarah-allan-003:
+  ku_id: units/persons/sarah-allan
+  field: major_contributions
+  claim_ids: [claim-472eca060cdeeac0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶4）"
+evd-scandinavia-002:
+  ku_id: units/places/scandinavia
+  field: modern_name
+  claim_ids: [claim-0fabf79549c693ba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§其他早期文化 ¶7）"
+evd-scandinavia-003:
+  ku_id: units/places/scandinavia
+  field: period_role
+  claim_ids: [claim-531794a0688c5a62]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-scandinavia-004:
+  ku_id: units/places/scandinavia
+  field: relation_to_design
+  claim_ids: [claim-1e683808dad7a0c1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§其他早期文化 ¶7）"
+evd-shang-dynasty-003:
+  ku_id: units/terms/shang-dynasty
+  field: characteristics
+  claim_ids: [claim-2fd215af331d711b]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-shang-dynasty-004:
+  ku_id: units/terms/shang-dynasty
+  field: distinctions
+  claim_ids: [claim-7dad5258db63b122]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶4）"
+evd-small-seal-script-004:
+  ku_id: units/terms/small-seal-script
+  field: definition
+  claim_ids: [claim-34d85f4f5e836ad3]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-taotie-004:
+  ku_id: units/terms/taotie
+  field: definition
+  claim_ids: [claim-d48ed8886c0bd885]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶9）"
+evd-technology-in-the-ancient-world-006:
+  ku_id: units/publications/technology-in-the-ancient-world
+  field: contents
+  claim_ids: [claim-bc1a206235aa180b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§文献综述 ¶1）"
+evd-urnfield-culture-003:
+  ku_id: units/terms/urnfield-culture
+  field: characteristics
+  claim_ids: [claim-f52b812500e2f9b5]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-writing-brush-undated-003:
+  ku_id: units/works/writing-brush-undated
+  field: function_use
+  claim_ids: [claim-3ccedf3d10ce5779]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国汉字 ¶1）"
+evd-xia-dynasty-004:
+  ku_id: units/terms/xia-dynasty
+  field: characteristics
+  claim_ids: [claim-9810d9152bc3ab05]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§中国 ¶4）"
+evd-yangshao-culture-003:
+  ku_id: units/terms/yangshao-culture
+  field: characteristics
+  claim_ids: [claim-2b38b9bc7c674556]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-zhou-dynasty-003:
+  ku_id: units/terms/zhou-dynasty
+  field: characteristics
+  claim_ids: [claim-b92c19c1a2753490]
+  stance: partially_supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"

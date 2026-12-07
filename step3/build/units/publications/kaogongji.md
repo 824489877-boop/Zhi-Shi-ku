@@ -3,7 +3,7 @@ title: 《考工记》（Kaogongji）
 name_en: Kaogongji
 type: publication
 sub_type: monograph
-role: subject
+role: source_document
 sources:
   - citation: 来源文件 MinerU_markdown_202611272128464_d61312c5.md，第2章 早期文明（书名与出版信息未载）
     location: §中国 ¶14

@@ -31,6 +31,12 @@ RE_IMAGE = re.compile(r"^!\[\]\((images/[^)]+)\)$")
 RE_FIG = re.compile(r"^图\s*(\d+\.\d+)\s*[：:]\s*(.+)$")
 RE_RIGHTS = re.compile(r"^版权信息[：:]\s*(.+)$")
 RE_BIB_START = re.compile(r"^[A-Z][A-Za-z.\-']+,\s")
+# 书目节：正文不引用，但出版物卡片的证据（出版社、年份、题名原形）就在这里。
+# 这几节原本 paras=0，把条目收成 bib 块不会改动任何已存在的 ¶ 编号。
+BIB_SECTIONS = ("参考文献", "著作", "论文", "网络资料")
+# 书目条目首行：姓（可带 ø/é 等变音与连字符）、逗号、空格。
+# 不能复用 RE_BIB_START——「Stig-Sørensen,」的 ø 不在 [A-Za-z] 里，会被误并入上条。
+RE_BIB_NEW = re.compile(r"^[A-Z][\w.\-']*,\s")
 RE_PARA = re.compile(r"^§\s*(.+?)(?:#(\d+))?\s*¶\s*([\d\s,、–\-~]+)$")
 RE_CAPTION = re.compile(r"^图\s*(\d+\.\d+)\s*图注$")
 SENT_END = "。！？"
@@ -75,7 +81,8 @@ class Source:
 
     # ---- 扫描 -----------------------------------------------------------
     def _scan(self) -> None:
-        cur = {"title": "章首", "key": "章首", "line": 0, "paras": [], "ordinal": 1}
+        cur = {"title": "章首", "key": "章首", "line": 0, "paras": [], "ordinal": 1,
+               "bib": False, "pending": None}
         self.sections.append(cur)
         ordinals: dict[str, int] = {"章首": 1}
         fig: dict | None = None
@@ -88,7 +95,8 @@ class Source:
                     key = key_of(title)
                     ordinals[key] = ordinals.get(key, 0) + 1
                     cur = {"title": title, "key": key, "line": i, "paras": [],
-                           "ordinal": ordinals[key]}
+                           "ordinal": ordinals[key], "bib": key in BIB_SECTIONS,
+                           "pending": None}
                     self.sections.append(cur)
                 continue
             if not t or RE_IMAGE.match(t) or RE_RIGHTS.match(t):
@@ -98,6 +106,19 @@ class Source:
                 fig = {"no": m.group(1), "line": i, "text": t}
                 cap = Block("caption", i, m.group(2).strip(), section=cur["key"])
                 self.captions[m.group(1)] = cap
+                continue
+            if cur["bib"]:
+                # 条目首行开新块，其余非空行并进上一条：OCR 会把长条目断成多行，
+                # 如「Beale, …“Bevelled Rim Bowls」与「and Their Implications …」。
+                # 拼接用空格，比对时的 norm() 去空白，逐字口径不受影响。
+                if RE_BIB_NEW.match(t) or cur["pending"] is None:
+                    blk = Block("bib", i, t, section=cur["key"],
+                                index=len(cur["paras"]) + 1,
+                                section_ordinal=cur["ordinal"])
+                    cur["paras"].append(blk)
+                    cur["pending"] = blk
+                else:
+                    cur["pending"].text = (cur["pending"].text + " " + t).strip()
                 continue
             if RE_BIB_START.match(t) or (
                     not re.search(r"[\u4e00-\u9fa5]", t) and re.search(r"(19|20)\d{2}", t)):

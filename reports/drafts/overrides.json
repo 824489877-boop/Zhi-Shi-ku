@@ -1,0 +1,31 @@
+{
+ "_note": "人工核验结论覆盖草稿的默认判读。键为 card/field；重跑 draft_evidence.py 不影响本文件。",
+ "phoenicia/modern_name": {
+  "stance": "partially_supports",
+  "support_review": "confirmed",
+  "outcome": "partial",
+  "note": "引文主语是占领西部地区的腓尼基人，落脚点「今黎巴嫩及叙利亚、以色列部分地区」与值对得上，但未直说「腓尼基＝该地区」，故判部分支持"
+ },
+ "papyrus/properties": {
+  "stance": "partially_supports",
+  "support_review": "confirmed",
+  "outcome": "partial",
+  "note": "引文说「他们创造了一种柔韧的材料来代替苏美尔人的泥板」，柔韧与替代两义俱在，但未点名纸莎草；段落主题为纸莎草，按部分支持记"
+ },
+ "taotie/distinctions": {
+  "note": "前句「『饕餮』一词可能是用来描述商朝时期的兽面形象」与后句「也有可能是在较晚年代才被设计出来的」合起来正是两说并存"
+ },
+ "bronze/boundary_note": {
+  "span": "§美索不达米亚 ¶22",
+  "quote": "赫梯人可能是第一个用铁制作武器的种族，从而使其军队与使用较软材料铜制作盾牌和武器的敌军相比更有军事优越性。",
+  "stance": "partially_supports",
+  "support_review": "confirmed",
+  "outcome": "partial",
+  "note": "¶22 给出铁与「较软材料铜」的对照，正对应值中「铜是源内与之对照的较软金属」；「青铜不并入本卡」属分卡裁定。¶6 只讲犁与青铜刀片，不是本条落点"
+ },
+ "harappan-culture/term_zh": {
+  "span": "§印度河流域文明 ¶2",
+  "quote": "许多工具和陶器来源于早期的哈拉帕（Harappan）文化，该文化随后沿印度河下游发展出更为发达的城市，即哈拉帕（Harappa）、摩亨佐达罗（Mohenjo-Daro）和昌胡达罗（Chanhu-Daro）。",
+  "note": "原选句是 ¶2 首句（农耕聚居），不含所指术语；改取第 2 句，术语「哈拉帕文化」与其英文名形俱在"
+ }
+}

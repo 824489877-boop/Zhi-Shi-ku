@@ -3,7 +3,7 @@
  "stats": {
   "cards": 1552,
   "claims": 6101,
-  "evidence": 5496,
+  "evidence": 5965,
   "relations": 140,
   "terms": 45298,
   "types": {
@@ -131,12 +131,12 @@
     "非洲史"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 43
   },
@@ -518,7 +518,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 149
   },
@@ -593,7 +593,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 77
   },
@@ -1871,12 +1871,12 @@
     "艺术史"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 3,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 54
   },
@@ -2270,7 +2270,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 2,
    "relations": 0,
    "tokens": 85
   },
@@ -2884,7 +2884,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 172
   },
@@ -3048,7 +3048,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 93
   },
@@ -3304,7 +3304,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 87
   },
@@ -3493,7 +3493,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 159
   },
@@ -3728,7 +3728,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 180
   },
@@ -3754,7 +3754,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 93
   },
@@ -4102,7 +4102,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 136
   },
@@ -4128,7 +4128,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 65
   },
@@ -4337,7 +4337,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 91
   },
@@ -4528,7 +4528,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 55
   },
@@ -4901,7 +4901,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 101
   },
@@ -5424,7 +5424,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 9,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 121
   },
@@ -5454,7 +5454,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 8,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 111
   },
@@ -5483,7 +5483,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 9,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 142
   },
@@ -5513,7 +5513,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 8,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 72
   },
@@ -5543,7 +5543,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 10,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 114
   },
@@ -5574,7 +5574,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 10,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 176
   },
@@ -5603,7 +5603,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 10,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 176
   },
@@ -5633,7 +5633,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 11,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 168
   },
@@ -5664,7 +5664,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 8,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 69
   },
@@ -5694,7 +5694,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 7,
-   "evidence": 0,
+   "evidence": 2,
    "relations": 0,
    "tokens": 76
   },
@@ -11219,7 +11219,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 190
   },
@@ -11294,7 +11294,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 79
   },
@@ -11337,12 +11337,12 @@
     "中国传统工艺"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 3,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 84
   },
@@ -11370,7 +11370,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 100
   },
@@ -11695,7 +11695,7 @@
    "derived": true,
    "soft_gaps": 8,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 2,
    "relations": 0,
    "tokens": 73
   },
@@ -11716,12 +11716,12 @@
     "社会组织"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 192
   },
@@ -11894,7 +11894,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 234
   },
@@ -12338,7 +12338,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 57
   },
@@ -12550,7 +12550,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 112
   },
@@ -12744,7 +12744,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 9,
-   "evidence": 0,
+   "evidence": 7,
    "relations": 1,
    "tokens": 294
   },
@@ -12815,7 +12815,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 58
   },
@@ -12843,7 +12843,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 193
   },
@@ -12917,7 +12917,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 72
   },
@@ -13338,7 +13338,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 128
   },
@@ -13479,7 +13479,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 73
   },
@@ -13943,7 +13943,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 145
   },
@@ -14803,7 +14803,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 150
   },
@@ -14831,7 +14831,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 112
   },
@@ -14857,7 +14857,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 248
   },
@@ -14885,7 +14885,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 8,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 164
   },
@@ -15423,7 +15423,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 154
   },
@@ -15449,7 +15449,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 167
   },
@@ -15475,7 +15475,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 93
   },
@@ -15897,7 +15897,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 2,
-   "evidence": 0,
+   "evidence": 2,
    "relations": 0,
    "tokens": 62
   },
@@ -16423,12 +16423,12 @@
     "家具史"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 3,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 59
   },
@@ -17006,7 +17006,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 96
   },
@@ -17034,7 +17034,7 @@
    "derived": true,
    "soft_gaps": 8,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 2,
    "relations": 0,
    "tokens": 71
   },
@@ -17060,7 +17060,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 199
   },
@@ -17726,7 +17726,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 97
   },
@@ -17918,7 +17918,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 63
   },
@@ -18250,7 +18250,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 63
   },
@@ -18275,7 +18275,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 89
   },
@@ -18326,7 +18326,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 148
   },
@@ -18724,7 +18724,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 144
   },
@@ -18773,7 +18773,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 61
   },
@@ -19029,7 +19029,7 @@
    "derived": true,
    "soft_gaps": 1,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 150
   },
@@ -19968,7 +19968,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 153
   },
@@ -20249,7 +20249,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 135
   },
@@ -20275,7 +20275,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 89
   },
@@ -20324,7 +20324,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 122
   },
@@ -21599,7 +21599,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 152
   },
@@ -21609,7 +21609,7 @@
    "path": "step3/build/units/publications/kaogongji.md",
    "type": "publication",
    "sub_type": "monograph",
-   "role": "subject",
+   "role": "source_document",
    "title": "《考工记》（Kaogongji）",
    "name_en": "Kaogongji",
    "aliases": [
@@ -21628,7 +21628,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 117
   },
@@ -22070,7 +22070,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 100
   },
@@ -22630,7 +22630,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 127
   },
@@ -22759,7 +22759,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 113
   },
@@ -23399,7 +23399,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 65
   },
@@ -23425,7 +23425,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 82
   },
@@ -23613,7 +23613,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 148
   },
@@ -24078,7 +24078,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 111
   },
@@ -25350,12 +25350,12 @@
     "区域"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 2,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 1,
    "tokens": 173
   },
@@ -25615,7 +25615,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 85
   },
@@ -25899,7 +25899,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 148
   },
@@ -26439,7 +26439,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 52
   },
@@ -26465,7 +26465,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 155
   },
@@ -27140,7 +27140,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 45
   },
@@ -27609,7 +27609,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 135
   },
@@ -27730,7 +27730,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 178
   },
@@ -28153,7 +28153,7 @@
    "derived": true,
    "soft_gaps": 3,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 127
   },
@@ -28388,7 +28388,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 94
   },
@@ -28483,7 +28483,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 2,
    "relations": 0,
    "tokens": 108
   },
@@ -28603,7 +28603,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 101
   },
@@ -28631,7 +28631,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 212
   },
@@ -28657,7 +28657,7 @@
    "derived": true,
    "soft_gaps": 1,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 176
   },
@@ -28732,7 +28732,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 182
   },
@@ -28852,7 +28852,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 7,
-   "evidence": 0,
+   "evidence": 7,
    "relations": 0,
    "tokens": 237
   },
@@ -29123,7 +29123,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 265
   },
@@ -29333,7 +29333,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 83
   },
@@ -29664,7 +29664,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 107
   },
@@ -30719,7 +30719,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 97
   },
@@ -30791,7 +30791,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 221
   },
@@ -31006,7 +31006,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 7,
-   "evidence": 0,
+   "evidence": 7,
    "relations": 0,
    "tokens": 293
   },
@@ -31426,7 +31426,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 199
   },
@@ -31899,7 +31899,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 68
   },
@@ -31973,7 +31973,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 63
   },
@@ -32719,7 +32719,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 7,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 1,
    "tokens": 262
   },
@@ -33139,7 +33139,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 74
   },
@@ -33280,12 +33280,12 @@
     "科技史"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 3,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 70
   },
@@ -33356,7 +33356,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 52
   },
@@ -34040,7 +34040,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 232
   },
@@ -34160,7 +34160,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 110
   },
@@ -34186,7 +34186,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 204
   },
@@ -34238,7 +34238,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 88
   },
@@ -34312,7 +34312,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 7,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 231
   },
@@ -34569,7 +34569,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 115
   },
@@ -34597,7 +34597,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 7,
-   "evidence": 0,
+   "evidence": 5,
    "relations": 0,
    "tokens": 251
   },
@@ -35710,7 +35710,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 0,
+   "evidence": 6,
    "relations": 0,
    "tokens": 161
   },
@@ -36204,7 +36204,7 @@
    "derived": true,
    "soft_gaps": 8,
    "claims": 3,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 96
   },
@@ -36301,7 +36301,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 0,
+   "evidence": 4,
    "relations": 0,
    "tokens": 118
   },
@@ -36328,7 +36328,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 210
   },
@@ -36447,7 +36447,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 0,
+   "evidence": 3,
    "relations": 0,
    "tokens": 208
   },
