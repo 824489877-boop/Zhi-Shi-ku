@@ -1048,19 +1048,17 @@
       "slug": "ubaid",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "time_range"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original_language` 未出现在知识主体表",
         "必填字段 `translation_status` 未出现在知识主体表",
@@ -1072,19 +1070,17 @@
       "slug": "uruk",
       "type": "term",
       "derived": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": 1
       },
       "current": {
-        "evidence_status": "unverified",
+        "evidence_status": "source_backed",
         "confidence": "low",
         "source_count": "1"
       },
       "diffs": [],
-      "hard_gaps": [
-        "time_range"
-      ],
+      "hard_gaps": [],
       "soft_gaps": [
         "必填字段 `term_original_language` 未出现在知识主体表",
         "必填字段 `translation_status` 未出现在知识主体表",
@@ -1781,7 +1777,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -1910,7 +1905,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -1939,7 +1933,6 @@
       "diffs": [],
       "hard_gaps": [
         "etymology",
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2306,7 +2299,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2332,7 +2324,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2361,7 +2352,6 @@
       "diffs": [],
       "hard_gaps": [
         "translation_note",
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2389,7 +2379,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2493,7 +2482,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2521,7 +2509,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2573,7 +2560,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2754,7 +2740,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2783,7 +2768,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2811,7 +2795,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "characteristics",
         "boundary_note"
       ],
@@ -2864,7 +2847,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2892,7 +2874,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2919,7 +2900,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -2946,7 +2926,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "characteristics",
         "boundary_note"
       ],
@@ -2974,7 +2953,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "characteristics",
         "boundary_note"
       ],
@@ -3003,7 +2981,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -3031,7 +3008,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "characteristics",
         "boundary_note"
       ],
@@ -3172,7 +3148,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "usage_history",
         "boundary_note"
       ],
@@ -3311,7 +3286,6 @@
       "diffs": [],
       "hard_gaps": [
         "definition",
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -3365,7 +3339,6 @@
       "diffs": [],
       "hard_gaps": [
         "term_zh",
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -3551,7 +3524,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "boundary_note"
       ],
       "soft_gaps": [
@@ -3578,7 +3550,6 @@
       },
       "diffs": [],
       "hard_gaps": [
-        "time_range",
         "characteristics",
         "boundary_note"
       ],

@@ -58375,6 +58375,195 @@
       "span": "S1 §中国 ¶10–11、13",
       "quote": "继商朝之后，周朝（公元前1046—公元前256年）统治中国800余年，是中国历史上最长的朝代。",
       "scope": "interpretive_claim"
+    },
+    {
+      "card": "aegean-civilization",
+      "field": "time_range",
+      "span": "S1 §爱琴海文明 ¶1",
+      "quote": "公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "chinese-characters",
+      "field": "time_range",
+      "span": "S1 §中国汉字 ¶1",
+      "quote": "到公元前1400年，这一系统包含了大约2,500到3,000个 文字。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "cishan-culture",
+      "field": "time_range",
+      "span": "S1 §中国 ¶1",
+      "quote": "数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "cycladic",
+      "field": "time_range",
+      "span": "S1 §爱琴海文明 ¶1",
+      "quote": "爱琴海文明时期发源于基克拉迪（Cycladic，公元前3000年—公元前1600年），克里特文明也处于同时期。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "dawenkou-culture",
+      "field": "time_range",
+      "span": "S1 §中国 ¶3",
+      "quote": "大汶口文化（公元前4100—公元前2600年）独特的陶器是一种称作“ Lou”的三足大口陶器，它们是由白黏土制成的，很可能被用于仪式目的。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "egyptian-dynasties",
+      "field": "time_range",
+      "span": "S1 §埃及 ¶1",
+      "quote": "相反，其农村公社经过几个阶段的演变，凝聚形成单一的埃及王朝：公元前3100年至公元前2700年的早期王朝，之后是公元前2700年至公元前1069年间的古王朝、中王朝和新王朝。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "egyptian-hieroglyphs",
+      "field": "time_range",
+      "span": "S1 §埃及 ¶4",
+      "quote": "相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。最早的象形文字可以追溯至公元前3100年左右的第一王朝早期，而已知最晚的象形文字雕刻于公元前394年，远晚于埃及沦为罗马殖民地。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "erligang-culture",
+      "field": "time_range",
+      "span": "S1 §中国 ¶7",
+      "quote": "青铜器制造在二里头文化之后的二里岗文化（公元前1600—公元前1400年）时期依然延续存在。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "erlitou-culture",
+      "field": "time_range",
+      "span": "S1 §中国 ¶5",
+      "quote": "然而在商朝之前是二里头文化，即一个存在于公元前2000到公元前1500年间的早期青铜时代社会，位于华中北部的黄河附近地区。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "indus-valley-civilization",
+      "field": "time_range",
+      "span": "S1 §印度河流域文明 ¶1",
+      "quote": "印度河流域文明繁荣于公元前2700到公元前1500年间，这一时期对应美索不达米亚社会晚期和埃及的古王朝时期。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "linear-a",
+      "field": "time_range",
+      "span": "S1 §爱琴海文明 ¶5",
+      "quote": "约公元前1700至公元前1550年，一种被称作“线形文字A”的连续音节文字投入使用，而其后来的版本，即“线形文字B”于公元前1450年左右出现。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "linear-b",
+      "field": "time_range",
+      "span": "S1 §爱琴海文明 ¶5",
+      "quote": "约公元前1700至公元前1550年，一种被称作“线形文字A”的连续音节文字投入使用，而其后来的版本，即“线形文字B”于公元前1450年左右出现。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "longshan-culture",
+      "field": "time_range",
+      "span": "S1 §中国 ¶3",
+      "quote": "龙山文化（公元前3000—公元前1900年）的特征是城市附有夯实土墙和护城河。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "minoan-civilization",
+      "field": "time_range",
+      "span": "S1 §爱琴海文明 ¶1",
+      "quote": "爱琴海文明时期发源于基克拉迪（Cycladic，公元前3000年—公元前1600年），克里特文明也处于同时期。克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "mycenaean",
+      "field": "time_range",
+      "span": "S1 §爱琴海文明 ¶1",
+      "quote": "克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。随后是希腊大陆上短命的迈锡尼（Mycenaean）文明（公元前1400—公元前1100年）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "olmec",
+      "field": "time_range",
+      "span": "S1 §其他早期文化 ¶2",
+      "quote": "在中美洲，起源于约公元前1400年的奥尔梅克（Olmec）文化因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "oracle-bone-script",
+      "field": "time_range",
+      "span": "S1 §中国 ¶16",
+      "quote": "它们是刻在兽骨和龟甲上用来占卜的文辞，起源于大约公元前1200年。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "peiligang-culture",
+      "field": "time_range",
+      "span": "S1 §中国 ¶1",
+      "quote": "数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "phoenician-alphabet",
+      "field": "time_range",
+      "span": "S1 §腓尼基 ¶8",
+      "quote": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上，它可以追溯到公元前11世纪（图2.06）。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "shang-dynasty",
+      "field": "time_range",
+      "span": "S1 §中国 ¶4",
+      "quote": "然而，诸多学者如莎拉·艾兰（Sarah Allan）对夏朝的存在还有很大争议，艾兰教授认为，商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期，是考古发现能证实存在的第一个朝代。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "small-seal-script",
+      "field": "time_range",
+      "span": "S1 §中国汉字 ¶1",
+      "quote": "中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "ubaid",
+      "field": "time_range",
+      "span": "S1 §美索不达米亚 ¶2",
+      "quote": "在其之前出现过奥贝德文明（Ubaid），可追溯到约公元前5300年，并一直延续到公元前4000年。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "urnfield-culture",
+      "field": "time_range",
+      "span": "S1 §其他早期文化 ¶8",
+      "quote": "其装饰倾向受到从匈牙利西部延伸到法国东部的瓮棺（Umfield）文化（约公元前1300—公元前750年）的影响。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "uruk",
+      "field": "time_range",
+      "span": "S1 §美索不达米亚 ¶7",
+      "quote": "约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "xia-dynasty",
+      "field": "time_range",
+      "span": "S1 §中国 ¶4",
+      "quote": "根据传统年代学和中国夏商周年表工程的发现得知，中国第一个朝代是公元前2070至公元前1600年的夏朝，与龙山文化的年代有所重叠。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "yangshao-culture",
+      "field": "time_range",
+      "span": "S1 §中国 ¶1",
+      "quote": "在这些早期新石器文化之后的定居农耕文化，例如在公元前5200至公元前3000年兴盛于黄河沿岸的仰韶文化。",
+      "scope": "basic_fact"
+    },
+    {
+      "card": "zhou-dynasty",
+      "field": "time_range",
+      "span": "S1 §中国 ¶10",
+      "quote": "继商朝之后，周朝（公元前1046—公元前256年）统治中国800余年，是中国历史上最长的朝代。",
+      "scope": "basic_fact"
     }
   ]
 }

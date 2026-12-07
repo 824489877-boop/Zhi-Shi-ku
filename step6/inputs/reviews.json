@@ -65681,6 +65681,303 @@
       "reviewed": true,
       "method": "quote_verbatim+semantic_reading",
       "note": "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+    },
+    {
+      "card": "aegean-civilization",
+      "field": "time_range",
+      "claim": "公元前3000年到公元前1000年间",
+      "span": "S1 §爱琴海文明 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§爱琴海文明 ¶1）"
+    },
+    {
+      "card": "chinese-characters",
+      "field": "time_range",
+      "claim": "到公元前1400年约含2500到3000个文字",
+      "span": "S1 §中国汉字 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "C 档仅因数字写法（2,500 带千分位与空格）未字面命中；引文与值在年代和数量上完全等价"
+    },
+    {
+      "card": "cishan-culture",
+      "field": "time_range",
+      "claim": "可追溯至约公元前7000年",
+      "span": "S1 §中国 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶1）"
+    },
+    {
+      "card": "cycladic",
+      "field": "time_range",
+      "claim": "公元前3000年至公元前1600年",
+      "span": "S1 §爱琴海文明 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+    },
+    {
+      "card": "dawenkou-culture",
+      "field": "time_range",
+      "claim": "公元前4100—公元前2600年",
+      "span": "S1 §中国 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶3）"
+    },
+    {
+      "card": "egyptian-dynasties",
+      "field": "time_range",
+      "claim": "早期王朝公元前3100年至公元前2700年；古王朝、中王朝、新王朝公元前2700年至公元前1069年",
+      "span": "S1 §埃及 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§埃及 ¶1）"
+    },
+    {
+      "card": "egyptian-hieroglyphs",
+      "field": "time_range",
+      "claim": "最早可追溯至公元前3100年左右第一王朝早期；已知最晚雕刻于公元前394年",
+      "span": "S1 §埃及 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§埃及 ¶4）"
+    },
+    {
+      "card": "erligang-culture",
+      "field": "time_range",
+      "claim": "公元前1600—公元前1400年",
+      "span": "S1 §中国 ¶7",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶7）"
+    },
+    {
+      "card": "erlitou-culture",
+      "field": "time_range",
+      "claim": "公元前2000到公元前1500年",
+      "span": "S1 §中国 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶5）"
+    },
+    {
+      "card": "indus-valley-civilization",
+      "field": "time_range",
+      "claim": "公元前2700到公元前1500年",
+      "span": "S1 §印度河流域文明 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§印度河流域文明 ¶1）"
+    },
+    {
+      "card": "linear-a",
+      "field": "time_range",
+      "claim": "约公元前1700至公元前1550年",
+      "span": "S1 §爱琴海文明 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§爱琴海文明 ¶5）"
+    },
+    {
+      "card": "linear-b",
+      "field": "time_range",
+      "claim": "约公元前1450年左右出现",
+      "span": "S1 §爱琴海文明 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§爱琴海文明 ¶5）"
+    },
+    {
+      "card": "longshan-culture",
+      "field": "time_range",
+      "claim": "公元前3000—公元前1900年",
+      "span": "S1 §中国 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶3）"
+    },
+    {
+      "card": "minoan-civilization",
+      "field": "time_range",
+      "claim": "公元前3000年至公元前1400年",
+      "span": "S1 §爱琴海文明 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+    },
+    {
+      "card": "mycenaean",
+      "field": "time_range",
+      "claim": "公元前1400年至公元前1100年",
+      "span": "S1 §爱琴海文明 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+    },
+    {
+      "card": "olmec",
+      "field": "time_range",
+      "claim": "起源于约公元前1400年",
+      "span": "S1 §其他早期文化 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§其他早期文化 ¶2）"
+    },
+    {
+      "card": "oracle-bone-script",
+      "field": "time_range",
+      "claim": "起源于大约公元前1200年",
+      "span": "S1 §中国 ¶16",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶16）"
+    },
+    {
+      "card": "peiligang-culture",
+      "field": "time_range",
+      "claim": "可追溯至约公元前7000年",
+      "span": "S1 §中国 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶1）"
+    },
+    {
+      "card": "phoenician-alphabet",
+      "field": "time_range",
+      "claim": "现存最早样例可追溯到公元前11世纪",
+      "span": "S1 §腓尼基 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "C 档仅因值把「最早的腓尼基字母雕刻在阿希雷姆石棺上」压缩成「现存最早样例」；引文逐字给出公元前11世纪，语义等价"
+    },
+    {
+      "card": "shang-dynasty",
+      "field": "time_range",
+      "claim": "公元前1600到公元前1046年",
+      "span": "S1 §中国 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶4）"
+    },
+    {
+      "card": "small-seal-script",
+      "field": "time_range",
+      "claim": "公元前2世纪秦始皇统一文字",
+      "span": "S1 §中国汉字 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国汉字 ¶1）"
+    },
+    {
+      "card": "ubaid",
+      "field": "time_range",
+      "claim": "可追溯到约公元前5300年，延续到公元前4000年",
+      "span": "S1 §美索不达米亚 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§美索不达米亚 ¶2）"
+    },
+    {
+      "card": "urnfield-culture",
+      "field": "time_range",
+      "claim": "约公元前1300—公元前750年",
+      "span": "S1 §其他早期文化 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§其他早期文化 ¶8）"
+    },
+    {
+      "card": "uruk",
+      "field": "time_range",
+      "claim": "约从公元前4000年延续至公元前3100年",
+      "span": "S1 §美索不达米亚 ¶7",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§美索不达米亚 ¶7）"
+    },
+    {
+      "card": "xia-dynasty",
+      "field": "time_range",
+      "claim": "公元前2070至公元前1600年",
+      "span": "S1 §中国 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶4）"
+    },
+    {
+      "card": "yangshao-culture",
+      "field": "time_range",
+      "claim": "公元前5200至公元前3000年兴盛于黄河沿岸",
+      "span": "S1 §中国 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶1）"
+    },
+    {
+      "card": "zhou-dynasty",
+      "field": "time_range",
+      "claim": "公元前1046—公元前256年",
+      "span": "S1 §中国 ¶10",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶10）"
     }
   ],
   "claims": [
@@ -148835,6 +149132,384 @@
         }
       ],
       "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "aegean-civilization",
+      "field": "time_range",
+      "claim": "公元前3000年到公元前1000年间",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "chinese-characters",
+      "field": "time_range",
+      "claim": "到公元前1400年约含2500到3000个文字",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "cishan-culture",
+      "field": "time_range",
+      "claim": "可追溯至约公元前7000年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "cycladic",
+      "field": "time_range",
+      "claim": "公元前3000年至公元前1600年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "dawenkou-culture",
+      "field": "time_range",
+      "claim": "公元前4100—公元前2600年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "egyptian-dynasties",
+      "field": "time_range",
+      "claim": "早期王朝公元前3100年至公元前2700年；古王朝、中王朝、新王朝公元前2700年至公元前1069年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "egyptian-hieroglyphs",
+      "field": "time_range",
+      "claim": "最早可追溯至公元前3100年左右第一王朝早期；已知最晚雕刻于公元前394年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "erligang-culture",
+      "field": "time_range",
+      "claim": "公元前1600—公元前1400年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "erlitou-culture",
+      "field": "time_range",
+      "claim": "公元前2000到公元前1500年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "indus-valley-civilization",
+      "field": "time_range",
+      "claim": "公元前2700到公元前1500年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "linear-a",
+      "field": "time_range",
+      "claim": "约公元前1700至公元前1550年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "linear-b",
+      "field": "time_range",
+      "claim": "约公元前1450年左右出现",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "longshan-culture",
+      "field": "time_range",
+      "claim": "公元前3000—公元前1900年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "minoan-civilization",
+      "field": "time_range",
+      "claim": "公元前3000年至公元前1400年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "mycenaean",
+      "field": "time_range",
+      "claim": "公元前1400年至公元前1100年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "olmec",
+      "field": "time_range",
+      "claim": "起源于约公元前1400年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "oracle-bone-script",
+      "field": "time_range",
+      "claim": "起源于大约公元前1200年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "peiligang-culture",
+      "field": "time_range",
+      "claim": "可追溯至约公元前7000年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "phoenician-alphabet",
+      "field": "time_range",
+      "claim": "现存最早样例可追溯到公元前11世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "shang-dynasty",
+      "field": "time_range",
+      "claim": "公元前1600到公元前1046年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "small-seal-script",
+      "field": "time_range",
+      "claim": "公元前2世纪秦始皇统一文字",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "ubaid",
+      "field": "time_range",
+      "claim": "可追溯到约公元前5300年，延续到公元前4000年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "urnfield-culture",
+      "field": "time_range",
+      "claim": "约公元前1300—公元前750年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "uruk",
+      "field": "time_range",
+      "claim": "约从公元前4000年延续至公元前3100年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "xia-dynasty",
+      "field": "time_range",
+      "claim": "公元前2070至公元前1600年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "yangshao-culture",
+      "field": "time_range",
+      "claim": "公元前5200至公元前3000年兴盛于黄河沿岸",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "zhou-dynasty",
+      "field": "time_range",
+      "claim": "公元前1046—公元前256年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
     }
   ],
   "bundles": [

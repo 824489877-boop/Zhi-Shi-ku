@@ -3,7 +3,7 @@
  "stats": {
   "cards": 1552,
   "claims": 6101,
-  "evidence": 5965,
+  "evidence": 5992,
   "relations": 140,
   "terms": 45298,
   "types": {
@@ -518,7 +518,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 5,
+   "evidence": 6,
    "relations": 0,
    "tokens": 149
   },
@@ -11370,7 +11370,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 100
   },
@@ -11695,7 +11695,7 @@
    "derived": true,
    "soft_gaps": 8,
    "claims": 3,
-   "evidence": 2,
+   "evidence": 3,
    "relations": 0,
    "tokens": 73
   },
@@ -12815,7 +12815,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 58
   },
@@ -13338,7 +13338,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 128
   },
@@ -14831,7 +14831,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 112
   },
@@ -14885,7 +14885,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 8,
-   "evidence": 6,
+   "evidence": 7,
    "relations": 0,
    "tokens": 164
   },
@@ -15423,7 +15423,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 154
   },
@@ -15449,7 +15449,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 167
   },
@@ -19968,7 +19968,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 153
   },
@@ -23399,7 +23399,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 65
   },
@@ -23425,7 +23425,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 82
   },
@@ -23613,7 +23613,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 148
   },
@@ -25615,7 +25615,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 5,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 85
   },
@@ -26439,7 +26439,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 52
   },
@@ -27609,7 +27609,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 135
   },
@@ -27730,7 +27730,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 178
   },
@@ -28388,7 +28388,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 94
   },
@@ -28631,7 +28631,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 6,
-   "evidence": 5,
+   "evidence": 6,
    "relations": 0,
    "tokens": 212
   },
@@ -31426,7 +31426,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 199
   },
@@ -31899,7 +31899,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 68
   },
@@ -34307,12 +34307,12 @@
     "彩陶"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 7,
-   "evidence": 5,
+   "evidence": 6,
    "relations": 0,
    "tokens": 231
   },
@@ -34569,7 +34569,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 115
   },
@@ -34592,12 +34592,12 @@
     "快轮"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 7,
-   "evidence": 5,
+   "evidence": 6,
    "relations": 0,
    "tokens": 251
   },
@@ -36301,7 +36301,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 118
   },
@@ -36328,7 +36328,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 210
   },
@@ -36447,7 +36447,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 208
   },

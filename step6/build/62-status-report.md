@@ -59,8 +59,8 @@
 | `potters-wheel-undated` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
 | `plow-6000bp` | work | 7 | 7 | `unverified` | `unverified` | `low` | `low` | 1 | — |
 | `seal-undated` | work | 7 | 7 | `unverified` | `unverified` | `low` | `low` | 1 | — |
-| `ubaid` | term | 7 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
-| `uruk` | term | 7 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `ubaid` | term | 7 | 6 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `uruk` | term | 7 | 6 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
 | `city-state` | term | 6 | 4 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
 | `coin-undated` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
 | `wheeled-vehicle-bce3500` | work | 6 | 6 | `unverified` | `unverified` | `low` | `low` | 1 | — |
@@ -2454,37 +2454,33 @@
 
 **未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
 
-### `ubaid` · `unverified` / `low`
+### `ubaid` · `source_backed` / `low`
 
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_original` | Ubaid | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `term_zh` | 奥贝德文明 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 可追溯到约公元前5300年，延续到公元前4000年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 可追溯到约公元前5300年，延续到公元前4000年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 建立聚居社会；全年性稳定农业；纺织、皮革、金属制品、陶器等行业与广泛贸易网络；创造彩陶 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `usage_history` | 可能是最早使用陶轮的人；很可能发明了犁；彩陶需制陶与上釉两道工序，精于不同工序的工匠合作… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `distinctions` | 与乌鲁克文化同属美索不达米亚文化序列；源内以是否引入制陶快轮区分两者物质文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是考古文化名，不是奥贝德人群体（按裁定并入本卡），不是彩陶、陶轮、犁（work 另建… | 0 | 0 | `未判` | `n/a` | 非事实陈述，不参与派生 |
 
-**未闭合字段**：`time_range`
-
 **缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表
 
 **未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
 
-### `uruk` · `unverified` / `low`
+### `uruk` · `source_backed` / `low`
 
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_original` | Uruk | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `term_zh` | 乌鲁克文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 约从公元前4000年延续至公元前3100年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 约从公元前4000年延续至公元前3100年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 与早期苏美尔文明重叠；贸易增长、阶层分明的城市出现；确立苏美尔城市与政治模式 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `usage_history` | 引入应用变速轮原理的制陶快轮；产量增加使陶瓷装饰简化，产物为斜缘未加工碗，用途未知，后被… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `distinctions` | 与奥贝德文明以是否引入制陶快轮相区分；快轮从机械过程产生能量，是「机器」与「工具」的主要… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是考古文化名，不是斜缘碗（器物，源内未单列建卡）、制陶快轮（并入陶轮卡）、苏美尔文明… | 0 | 0 | `未判` | `n/a` | 非事实陈述，不参与派生 |
-
-**未闭合字段**：`time_range`
 
 **缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表
 
@@ -2909,12 +2905,12 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 腓尼基字母 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 腓尼基人在叙利亚北闪米特字母基础上发明的音标字母系统，被认为是首个字母文字系统 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 现存最早样例可追溯到公元前11世纪 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 现存最早样例可追溯到公元前11世纪 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 经腓尼基商人传播至地中海，是该时期应用最广泛的文字系统 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `usage_history` | 是多种字母文字系统直接或间接的源头；直接促进希腊和罗马字母，后形成阿拉伯、希伯来及可能的… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是字母文字系统（term），不是阿希雷姆石棺（work 另建卡），不是楔形文字（te… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -2990,10 +2986,10 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 埃及王朝分期 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 埃及农村公社经几个阶段演变、凝聚形成的单一王朝分期 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 早期王朝公元前3100年至公元前2700年；古王朝、中王朝、新王朝公元前2700年至公元… | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 早期王朝公元前3100年至公元前2700年；古王朝、中王朝、新王朝公元前2700年至公元… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是埃及的王朝分期（时间段），不是埃及地区（place 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3007,12 +3003,12 @@
 | `term_zh` | 象形文字 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 埃及人设计的象形文字系统，未采用楔形文字发展成的抽象音标符号 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `etymology` | 希腊人称之为「hieroglyphs」，来源于「hieros」（神圣的）与「glyphe… | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
-| `time_range` | 最早可追溯至公元前3100年左右第一王朝早期；已知最晚雕刻于公元前394年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 最早可追溯至公元前3100年左右第一王朝早期；已知最晚雕刻于公元前394年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 某些象形文字音形一致，其他则是描绘生物或物体的象形体 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `distinctions` | 与楔形文字（抽象音标符号）相区分，是两套不同的文字系统 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是埃及象形文字（hieroglyphs），不是楔形文字（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`etymology`、`time_range`、`boundary_note`
+**未闭合字段**：`etymology`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表
 
@@ -3234,13 +3230,13 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 爱琴海文明 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前3000年到公元前1000年间 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前3000年到公元前1000年间 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `scope_note` | 包含基克拉迪群岛及其他岛屿、克里特岛和希腊大陆 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `usage_history` | 到公元前1200年因政治经济不稳定开始衰落；公元前900年左右希腊再次崛起 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `distinctions` | 由基克拉迪、克里特（米诺斯）、迈锡尼三支组成（各自另建卡） | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是爱琴海文明这一总称，不是基克拉迪/克里特/迈锡尼（另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表
 
@@ -3252,10 +3248,10 @@
 |---|---|---|---|---|---|---|
 | `term_original` | Cycladic | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `term_zh` | 基克拉迪 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前3000年至公元前1600年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前3000年至公元前1600年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是基克拉迪这一文明，不是爱琴海文明总称（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3267,11 +3263,11 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 克里特（米诺斯）文明 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `translation_note` | 源内作「克里特（Crete）文明」，得名于弥诺斯王（King Minos）；name_e… | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
-| `time_range` | 公元前3000年至公元前1400年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前3000年至公元前1400年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 得名于弥诺斯王，宫殿位于克诺索斯 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是克里特（米诺斯）文明，不是克诺索斯（place 另建卡），不是弥诺斯王（源内仅作命… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`translation_note`、`time_range`、`boundary_note`
+**未闭合字段**：`translation_note`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3283,10 +3279,10 @@
 |---|---|---|---|---|---|---|
 | `term_original` | Mycenaean | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `term_zh` | 迈锡尼文明 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前1400年至公元前1100年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前1400年至公元前1100年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是迈锡尼文明，不是迈锡尼匕首（work 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3345,10 +3341,10 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 线形文字A | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 约公元前1700至公元前1550年投入使用的连续音节文字 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 约公元前1700至公元前1550年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 约公元前1700至公元前1550年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是线形文字A，不是线形文字B（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3360,11 +3356,11 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 线形文字B | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 线形文字A的后来版本 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 约公元前1450年左右出现 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 约公元前1450年左右出现 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 克诺索斯附近发现其泥板，后在希腊大陆陆续发现 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是线形文字B，不是线形文字A（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3393,11 +3389,11 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 印度河流域文明 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 东南亚最早期的文明，继美索不达米亚和埃及后的第三大早期文明 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前2700到公元前1500年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前2700到公元前1500年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `usage_history` | 延续约1200年；衰落原因普遍认为是环境变化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是印度河流域文明，不是哈拉帕文化（term 另建卡），不是摩亨佐达罗等城市（plac… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3510,10 +3506,10 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 磁山文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 可追溯至约公元前7000年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 可追溯至约公元前7000年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是磁山文化，不是裴李岗文化（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3524,11 +3520,11 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 裴李岗文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 可追溯至约公元前7000年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 可追溯至约公元前7000年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 最早生产陶器的文化之一；典型器为带小把手的朴素红陶壶 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是裴李岗文化，不是磁山文化（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3539,11 +3535,11 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 仰韶文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前5200至公元前3000年兴盛于黄河沿岸 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前5200至公元前3000年兴盛于黄河沿岸 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 定居农耕；骨制工具和抛光石料；陶器制造为核心活动，模制法和泥条盘筑法，白红黑颜料饰人面动… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 | `boundary_note` | 本卡是仰韶文化，不是半坡（place 另建卡），不是仰韶陶器（器物不单列） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`characteristics`、`boundary_note`
+**未闭合字段**：`characteristics`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3568,11 +3564,11 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 大汶口文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前4100—公元前2600年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前4100—公元前2600年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 独特陶器「Lou」三足大口陶器（白黏土、可能仪式用）；绿松石、玉、象牙手工艺品 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是大汶口文化，不是龙山文化（term 另建卡），不是大汶口陶器（不单列） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3583,12 +3579,12 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 龙山文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前3000—公元前1900年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前3000—公元前1900年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 城市附夯实土墙和护城河；高水平陶匠、磨光薄壁黑陶；饲养驯化桑蚕生产丝绸 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `distinctions` | 黄河流域最晚的新石器时代文化；与夏朝年代有所重叠 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是龙山文化，不是大汶口文化（term 另建卡），不是夏朝（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表
 
@@ -3599,12 +3595,12 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 夏朝 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前2070至公元前1600年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前2070至公元前1600年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 中国第一个朝代（传统年代学与夏商周年表工程）；存在有很大争议 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `distinctions` | 莎拉·艾兰认为商朝才是考古发现能证实存在的第一个朝代 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是夏朝这一朝代，不是商朝（term 另建卡），不是龙山文化（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表
 
@@ -3615,12 +3611,12 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 商朝 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前1600到公元前1046年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前1600到公元前1046年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 制造各式青铜器是核心活动；宫殿与皇家陵墓；大量玉象牙漆器金银青铜陪葬；殷人信仰祖先、定期… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 | `distinctions` | 莎拉·艾兰认为是考古发现能证实存在的第一个朝代（区别于有争议的夏朝） | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是商朝这一朝代，不是夏朝（term 另建卡），不是鼎（work 另建卡），不是甲骨文… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`characteristics`、`boundary_note`
+**未闭合字段**：`characteristics`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表
 
@@ -3631,11 +3627,11 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 二里头文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前2000到公元前1500年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前2000到公元前1500年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 带围墙中央宫殿的有序城市结构；道路显露车轮痕迹；早期漆器样例；青铜工坊现场浇铸 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 | `boundary_note` | 本卡是二里头文化，不是二里岗文化（term 另建卡），不是范铸法（procedure 另… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`characteristics`、`boundary_note`
+**未闭合字段**：`characteristics`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3646,11 +3642,11 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 二里岗文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前1600—公元前1400年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前1600—公元前1400年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 青铜铸件广泛使用、器型比二里头更统一；受二里头风格和铸造技艺影响；工艺作坊、工匠成为特定… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是二里岗文化，不是二里头文化（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3661,11 +3657,11 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 周朝 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 公元前1046—公元前256年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前1046—公元前256年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 统治800余年、最长朝代；沿用商朝技术；延续青铜器制造；自西周晚期冶铁、约早欧洲2000… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 | `boundary_note` | 本卡是周朝这一朝代，不是簋（work 另建卡），不是考工记（publication 另建… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`characteristics`、`boundary_note`
+**未闭合字段**：`characteristics`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3740,11 +3736,11 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 甲骨文 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 刻在兽骨和龟甲上、用于占卜的文辞（骨头和龟甲上的文字） | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 起源于大约公元前1200年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 起源于大约公元前1200年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `usage_history` | 将甲骨灸热至裂纹，祭司据裂纹用青铜针刻卜辞；卜辞是极具价值的历史文献（如商朝完整王室宗谱… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 | `boundary_note` | 本卡是甲骨文这一文字，不是图2.11 甲骨实物（work 另建卡），不是金文（term … | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`usage_history`、`boundary_note`
+**未闭合字段**：`usage_history`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3819,11 +3815,11 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 小篆 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `definition` | 秦始皇统一文字后的文字阶段 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
-| `time_range` | 公元前2世纪秦始皇统一文字 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 公元前2世纪秦始皇统一文字 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 比之前的字体更为抽象 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是小篆这一文字，不是大篆（term 另建卡），不是楷书（term 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`definition`、`time_range`、`boundary_note`
+**未闭合字段**：`definition`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3850,10 +3846,10 @@
 |---|---|---|---|---|---|---|
 | `term_zh` | 汉字 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 | `definition` | 语标文字系统，每个文字代表一种不同的东西（物体或语法要素） | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 到公元前1400年约含2500到3000个文字 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 到公元前1400年约含2500到3000个文字 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是汉字这一语标文字系统，不是甲骨文/金文/大篆/小篆/楷书（各自另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`term_zh`、`time_range`、`boundary_note`
+**未闭合字段**：`term_zh`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3954,11 +3950,11 @@
 |---|---|---|---|---|---|---|
 | `term_original` | Olmec | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `term_zh` | 奥尔梅克 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 起源于约公元前1400年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 起源于约公元前1400年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 生产玉、黑曜石、磁铁矿奢侈手工艺品；可能是西半球首个发明文字系统的人种；可能是长历法的创… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `boundary_note` | 本卡是奥尔梅克这一文化，不是萨巴特克文字（源内仅作比较） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`boundary_note`
+**未闭合字段**：`boundary_note`
 
 **缺必填字段**：必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -3969,11 +3965,11 @@
 | 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
 |---|---|---|---|---|---|---|
 | `term_zh` | 瓮棺文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
-| `time_range` | 约公元前1300—公元前750年 | 0 | 0 | `未判` | `unverified` | 无证据行（字段标 未核/未载 或未登记） |
+| `time_range` | 约公元前1300—公元前750年 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
 | `characteristics` | 金属器具比陶器分布更广；包含战车和带轮辐或碟形轮的丧葬马车；装饰倾向影响斯堪的纳维亚 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 | `boundary_note` | 本卡是瓮棺文化，不是斯堪的纳维亚（place 另建卡） | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
 
-**未闭合字段**：`time_range`、`characteristics`、`boundary_note`
+**未闭合字段**：`characteristics`、`boundary_note`
 
 **缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表
 
@@ -21996,8 +21992,6 @@
 - `potters-wheel-undated`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句
 - `plow-6000bp`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句
 - `seal-undated`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句
-- `ubaid`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句
-- `uruk`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句
 - `coin-undated`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句
 - `wheeled-vehicle-bce3500`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句
 - `chariot-undated`：正文写 `source_backed`，派生为 `unverified`，按派生改写正文那一句

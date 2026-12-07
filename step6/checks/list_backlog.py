@@ -133,9 +133,7 @@ def main() -> int:
            f"- 按字段级别：**core {by_level.get('core', 0)} 条**（卡住 `source_backed`）、"
            f"conditional {by_level.get('conditional', 0)} 条、"
            f"optional {by_level.get('optional', 0)} 条。先把 core 补完，状态就能转正；"
-           "conditional/optional 补不补只影响这两类提示是否消失。", "",
-           "- 另 1 条实例层提示：`publications/kaogongji.md` 的 `role: subject` "
-           "与 `type: publication` 非常见搭配（常见应为 work / concept / term）。", ""]
+           "conditional/optional 补不补只影响这两类提示是否消失。", ""]
     md += ["## 字段频次", "", "| 字段 | 条数 | core 条数 |", "|---|---:|---:|"]
     core_by_field = collections.Counter(r["field"] for r in rows if r["level"] == "core")
     for k, v in by_field.most_common():

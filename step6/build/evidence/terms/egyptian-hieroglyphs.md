@@ -1,6 +1,6 @@
 # 证据表 · 埃及象形文字（hieroglyphs）
 
-卡片：`step3/build/units/terms/egyptian-hieroglyphs.md`　｜　6 条　｜　定位方式：`§节名 ¶段序`（本章 OCR 无页码）
+卡片：`step3/build/units/terms/egyptian-hieroglyphs.md`　｜　7 条　｜　定位方式：`§节名 ¶段序`（本章 OCR 无页码）
 
 | evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
 |---|---|---|---|---|---|---|---|---|
@@ -10,3 +10,4 @@
 | evd-egyptian-hieroglyphs-004 | units/terms/egyptian-hieroglyphs | boundary_note | ch02 | S1 §埃及 ¶4 | 相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。 | interpretive_claim | book_ch02 | — |
 | evd-egyptian-hieroglyphs-005 | units/terms/egyptian-hieroglyphs | definition | ch02 | S1 §埃及 ¶4 | 作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。最早的象形文字可以追溯至公元前3100年左右的第一王朝早期，而已知最晚的象形文字雕刻于公元前394年，远晚于埃及沦为罗马殖民地。 | interpretive_claim | book_ch02 | — |
 | evd-egyptian-hieroglyphs-006 | units/terms/egyptian-hieroglyphs | distinctions | ch02 | S1 §埃及 ¶4 | 作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。 | interpretive_claim | book_ch02 | — |
+| evd-egyptian-hieroglyphs-007 | units/terms/egyptian-hieroglyphs | time_range | ch02 | S1 §埃及 ¶4 | 相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。最早的象形文字可以追溯至公元前3100年左右的第一王朝早期，而已知最晚的象形文字雕刻于公元前394年，远晚于埃及沦为罗马殖民地。 | basic_fact | book_ch02 | — |

@@ -12,7 +12,7 @@ created: 2026-11-28
 updated: 2026-11-28
 aliases: [奥贝德]
 status: active
-evidence_status: unverified
+evidence_status: source_backed
 confidence: low
 consensus: tentative
 source_count: 1

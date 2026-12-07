@@ -8,7 +8,7 @@
 |---|---|
 | 卡片 | 1552 |
 | 陈述 | 6101 |
-| 证据行 | 5965 |
+| 证据行 | 5992 |
 | 关系边 | 140 |
 | 索引词 | 45298 |
 
@@ -27,7 +27,7 @@
 | procedure | 20 | 79 | 78 | 2 | source_backed 16、unverified 4 |
 | publication | 339 | 1275 | 1271 | 4 | source_backed 269、unverified 70 |
 | taxon | 3 | 17 | 16 | 6 | source_backed 3 |
-| term | 85 | 411 | 371 | 42 | source_backed 43、unverified 42 |
+| term | 85 | 411 | 398 | 42 | source_backed 45、unverified 40 |
 | work | 102 | 570 | 491 | 46 | source_backed 60、unverified 42 |
 
 ## 状态分布
@@ -39,8 +39,8 @@
 
 | evidence_status | 卡 |
 |---|---|
-| `source_backed` | 1270 |
-| `unverified` | 282 |
+| `source_backed` | 1272 |
+| `unverified` | 280 |
 
 软缺口最多的 8 张（缺口只降 confidence，不是错误）：
 

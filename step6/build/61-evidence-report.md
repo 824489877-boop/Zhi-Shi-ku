@@ -56,8 +56,8 @@
 | `potters-wheel-undated` | work | 6 | 6 | 0 | 6 | 0 | 0 |
 | `plow-6000bp` | work | 7 | 7 | 0 | 7 | 0 | 0 |
 | `seal-undated` | work | 7 | 7 | 0 | 7 | 0 | 0 |
-| `ubaid` | term | 7 | 5 | 2 | 5 | 0 | 0 |
-| `uruk` | term | 7 | 5 | 2 | 5 | 0 | 0 |
+| `ubaid` | term | 7 | 6 | 1 | 6 | 0 | 0 |
+| `uruk` | term | 7 | 6 | 1 | 6 | 0 | 0 |
 | `city-state` | term | 6 | 4 | 2 | 4 | 0 | 0 |
 | `coin-undated` | work | 6 | 6 | 0 | 6 | 0 | 0 |
 | `wheeled-vehicle-bce3500` | work | 6 | 6 | 0 | 6 | 0 | 0 |
@@ -84,13 +84,13 @@
 | `bireme-undated` | work | 4 | 4 | 0 | 4 | 0 | 0 |
 | `trireme-undated` | work | 6 | 6 | 0 | 6 | 0 | 0 |
 | `ch02-fig05-bce0400` | work | 8 | 3 | 5 | 3 | 0 | 0 |
-| `phoenician-alphabet` | term | 6 | 5 | 1 | 5 | 0 | 0 |
+| `phoenician-alphabet` | term | 6 | 6 | 0 | 6 | 0 | 0 |
 | `ahiram` | person | 4 | 3 | 1 | 3 | 0 | 0 |
 | `ch02-fig06-bce1000` | work | 10 | 5 | 5 | 5 | 0 | 0 |
 | `fertile-crescent` | place | 2 | 2 | 0 | 2 | 0 | 0 |
 | `egypt` | place | 4 | 4 | 0 | 4 | 0 | 0 |
-| `egyptian-dynasties` | term | 4 | 3 | 1 | 3 | 0 | 0 |
-| `egyptian-hieroglyphs` | term | 8 | 6 | 2 | 6 | 0 | 0 |
+| `egyptian-dynasties` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `egyptian-hieroglyphs` | term | 8 | 7 | 1 | 7 | 0 | 0 |
 | `papyrus` | material | 6 | 6 | 0 | 6 | 0 | 0 |
 | `book-undated` | work | 5 | 5 | 0 | 5 | 0 | 0 |
 | `hieratic` | term | 4 | 4 | 0 | 4 | 0 | 0 |
@@ -104,54 +104,54 @@
 | `tutankhamen` | person | 5 | 4 | 1 | 4 | 0 | 0 |
 | `tutankhamen-throne-undated` | work | 5 | 5 | 0 | 5 | 0 | 0 |
 | `ch02-fig07-bce1333` | work | 10 | 6 | 4 | 6 | 0 | 0 |
-| `aegean-civilization` | term | 6 | 5 | 1 | 5 | 0 | 0 |
-| `cycladic` | term | 4 | 3 | 1 | 3 | 0 | 0 |
-| `minoan-civilization` | term | 5 | 3 | 2 | 3 | 0 | 0 |
-| `mycenaean` | term | 4 | 3 | 1 | 3 | 0 | 0 |
+| `aegean-civilization` | term | 6 | 6 | 0 | 6 | 0 | 0 |
+| `cycladic` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `minoan-civilization` | term | 5 | 4 | 1 | 4 | 0 | 0 |
+| `mycenaean` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `knossos` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `harvester-vase-bce1500` | work | 6 | 6 | 0 | 6 | 0 | 0 |
 | `kamares-ware-bce2000` | work | 5 | 5 | 0 | 5 | 0 | 0 |
-| `linear-a` | term | 4 | 3 | 1 | 3 | 0 | 0 |
-| `linear-b` | term | 5 | 4 | 1 | 4 | 0 | 0 |
+| `linear-a` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `linear-b` | term | 5 | 5 | 0 | 5 | 0 | 0 |
 | `mycenaean-dagger-bce1500` | work | 6 | 6 | 0 | 6 | 0 | 0 |
-| `indus-valley-civilization` | term | 5 | 4 | 1 | 4 | 0 | 0 |
+| `indus-valley-civilization` | term | 5 | 5 | 0 | 5 | 0 | 0 |
 | `harappan-culture` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `harappa` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `mohenjo-daro` | place | 4 | 4 | 0 | 4 | 0 | 0 |
 | `ch02-fig08-bce2500` | work | 10 | 6 | 4 | 6 | 0 | 0 |
 | `soapstone` | material | 4 | 4 | 0 | 4 | 0 | 0 |
 | `ch02-fig09-bce2400` | work | 11 | 6 | 5 | 6 | 0 | 0 |
-| `cishan-culture` | term | 3 | 2 | 1 | 2 | 0 | 0 |
-| `peiligang-culture` | term | 4 | 3 | 1 | 3 | 0 | 0 |
-| `yangshao-culture` | term | 4 | 3 | 1 | 3 | 0 | 0 |
+| `cishan-culture` | term | 3 | 3 | 0 | 3 | 0 | 0 |
+| `peiligang-culture` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `yangshao-culture` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `banpo` | place | 3 | 3 | 0 | 3 | 0 | 0 |
-| `dawenkou-culture` | term | 4 | 3 | 1 | 3 | 0 | 0 |
-| `longshan-culture` | term | 5 | 4 | 1 | 4 | 0 | 0 |
-| `xia-dynasty` | term | 5 | 4 | 1 | 4 | 0 | 0 |
-| `shang-dynasty` | term | 5 | 4 | 1 | 4 | 0 | 0 |
-| `erlitou-culture` | term | 4 | 3 | 1 | 3 | 0 | 0 |
-| `erligang-culture` | term | 4 | 3 | 1 | 3 | 0 | 0 |
-| `zhou-dynasty` | term | 4 | 3 | 1 | 3 | 0 | 0 |
+| `dawenkou-culture` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `longshan-culture` | term | 5 | 5 | 0 | 5 | 0 | 0 |
+| `xia-dynasty` | term | 5 | 5 | 0 | 5 | 0 | 0 |
+| `shang-dynasty` | term | 5 | 5 | 0 | 5 | 0 | 0 |
+| `erlitou-culture` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `erligang-culture` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `zhou-dynasty` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `qin-dynasty` | term | 3 | 3 | 0 | 3 | 0 | 0 |
 | `ding-undated` | work | 4 | 4 | 0 | 4 | 0 | 0 |
 | `ch02-fig10-bce1600` | work | 8 | 3 | 5 | 3 | 0 | 0 |
 | `gui-undated` | work | 4 | 4 | 0 | 4 | 0 | 0 |
-| `oracle-bone-script` | term | 5 | 4 | 1 | 4 | 0 | 0 |
+| `oracle-bone-script` | term | 5 | 5 | 0 | 5 | 0 | 0 |
 | `ch02-fig11-undated` | work | 7 | 2 | 5 | 2 | 0 | 0 |
 | `bronze-script` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `guwen` | term | 3 | 3 | 0 | 3 | 0 | 0 |
 | `large-seal-script` | term | 5 | 5 | 0 | 5 | 0 | 0 |
-| `small-seal-script` | term | 5 | 4 | 1 | 4 | 0 | 0 |
+| `small-seal-script` | term | 5 | 5 | 0 | 5 | 0 | 0 |
 | `regular-script` | term | 4 | 4 | 0 | 4 | 0 | 0 |
-| `chinese-characters` | term | 4 | 3 | 1 | 3 | 0 | 0 |
+| `chinese-characters` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `kaogongji` | publication | 3 | 3 | 0 | 3 | 0 | 0 |
 | `piece-mold-casting` | procedure | 5 | 5 | 0 | 5 | 0 | 0 |
 | `lacquerware-undated` | work | 4 | 4 | 0 | 4 | 0 | 0 |
 | `sarah-allan` | person | 4 | 3 | 1 | 3 | 0 | 0 |
 | `taotie` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `writing-brush-undated` | work | 3 | 3 | 0 | 3 | 0 | 0 |
-| `olmec` | term | 5 | 4 | 1 | 4 | 0 | 0 |
-| `urnfield-culture` | term | 4 | 3 | 1 | 3 | 0 | 0 |
+| `olmec` | term | 5 | 5 | 0 | 5 | 0 | 0 |
+| `urnfield-culture` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `cornwall` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `northern-wales` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `cambridgeshire` | place | 3 | 3 | 0 | 3 | 0 | 0 |
@@ -1562,7 +1562,7 @@
 
 | outcome | 条数 |
 |---|---|
-| `supported` | 5562 |
+| `supported` | 5589 |
 | `partial` | 338 |
 | `not_a_factual_claim` | 51 |
 
@@ -1574,4 +1574,4 @@
 
 ## 失效判读
 
-无。5951 条陈述判读、5965 条证据判读的值快照与卡内现值逐条一致。
+无。5978 条陈述判读、5992 条证据判读的值快照与卡内现值逐条一致。

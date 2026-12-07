@@ -53684,3 +53684,246 @@ evd-zhou-dynasty-003:
   reviewed: true
   review_method: "quote_verbatim+semantic_reading"
   note: "引文覆盖值的主要断言之一；值的其余并列项在同一跨度内另句给出"
+evd-aegean-civilization-006:
+  ku_id: units/terms/aegean-civilization
+  field: time_range
+  claim_ids: [claim-f5de0441be65b9ec]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶1）"
+evd-chinese-characters-004:
+  ku_id: units/terms/chinese-characters
+  field: time_range
+  claim_ids: [claim-d0d90c5ad1350ffc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "C 档仅因数字写法（2,500 带千分位与空格）未字面命中；引文与值在年代和数量上完全等价"
+evd-cishan-culture-003:
+  ku_id: units/terms/cishan-culture
+  field: time_range
+  claim_ids: [claim-15980ba9ddfa8f1f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶1）"
+evd-cycladic-004:
+  ku_id: units/terms/cycladic
+  field: time_range
+  claim_ids: [claim-2ed2f270c99a792d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+evd-dawenkou-culture-004:
+  ku_id: units/terms/dawenkou-culture
+  field: time_range
+  claim_ids: [claim-abbd41626dee3b5d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶3）"
+evd-egyptian-dynasties-004:
+  ku_id: units/terms/egyptian-dynasties
+  field: time_range
+  claim_ids: [claim-e3ee335172a18bb4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶1）"
+evd-egyptian-hieroglyphs-007:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: time_range
+  claim_ids: [claim-8aefdf325cff7da7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶4）"
+evd-erligang-culture-004:
+  ku_id: units/terms/erligang-culture
+  field: time_range
+  claim_ids: [claim-78d3ff74ad322f23]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶7）"
+evd-erlitou-culture-004:
+  ku_id: units/terms/erlitou-culture
+  field: time_range
+  claim_ids: [claim-fbba64cb3cecec5d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶5）"
+evd-indus-valley-civilization-005:
+  ku_id: units/terms/indus-valley-civilization
+  field: time_range
+  claim_ids: [claim-48c217de4e9cb44c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§印度河流域文明 ¶1）"
+evd-linear-a-004:
+  ku_id: units/terms/linear-a
+  field: time_range
+  claim_ids: [claim-cf59c5543d8b03c8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§爱琴海文明 ¶5）"
+evd-linear-b-005:
+  ku_id: units/terms/linear-b
+  field: time_range
+  claim_ids: [claim-812600d59cb16b45]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶5）"
+evd-longshan-culture-005:
+  ku_id: units/terms/longshan-culture
+  field: time_range
+  claim_ids: [claim-14dcaa7a21966da4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶3）"
+evd-minoan-civilization-004:
+  ku_id: units/terms/minoan-civilization
+  field: time_range
+  claim_ids: [claim-b9a5850c69b64f19]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+evd-mycenaean-004:
+  ku_id: units/terms/mycenaean
+  field: time_range
+  claim_ids: [claim-bd686d1099e02f30]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§爱琴海文明 ¶1）"
+evd-olmec-005:
+  ku_id: units/terms/olmec
+  field: time_range
+  claim_ids: [claim-593f4b28d0c42f93]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§其他早期文化 ¶2）"
+evd-oracle-bone-script-005:
+  ku_id: units/terms/oracle-bone-script
+  field: time_range
+  claim_ids: [claim-a5e62da81da0c21b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶16）"
+evd-peiligang-culture-004:
+  ku_id: units/terms/peiligang-culture
+  field: time_range
+  claim_ids: [claim-caabca5fb2ab5bc9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶1）"
+evd-phoenician-alphabet-006:
+  ku_id: units/terms/phoenician-alphabet
+  field: time_range
+  claim_ids: [claim-5b51fe30cf56bd51]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "C 档仅因值把「最早的腓尼基字母雕刻在阿希雷姆石棺上」压缩成「现存最早样例」；引文逐字给出公元前11世纪，语义等价"
+evd-shang-dynasty-005:
+  ku_id: units/terms/shang-dynasty
+  field: time_range
+  claim_ids: [claim-7ba2de5b9ff35517]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶4）"
+evd-small-seal-script-005:
+  ku_id: units/terms/small-seal-script
+  field: time_range
+  claim_ids: [claim-ed86fc16008daf28]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国汉字 ¶1）"
+evd-ubaid-006:
+  ku_id: units/terms/ubaid
+  field: time_range
+  claim_ids: [claim-77f3cf4cf46bd8c7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§美索不达米亚 ¶2）"
+evd-urnfield-culture-004:
+  ku_id: units/terms/urnfield-culture
+  field: time_range
+  claim_ids: [claim-762ac4feb280c8a5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§其他早期文化 ¶8）"
+evd-uruk-006:
+  ku_id: units/terms/uruk
+  field: time_range
+  claim_ids: [claim-55497b5ef380503b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶7）"
+evd-xia-dynasty-005:
+  ku_id: units/terms/xia-dynasty
+  field: time_range
+  claim_ids: [claim-ead693eac3af2378]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶4）"
+evd-yangshao-culture-004:
+  ku_id: units/terms/yangshao-culture
+  field: time_range
+  claim_ids: [claim-58aad0845efdb2f6]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶1）"
+evd-zhou-dynasty-004:
+  ku_id: units/terms/zhou-dynasty
+  field: time_range
+  claim_ids: [claim-a3e1564f8512b550]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶10）"
