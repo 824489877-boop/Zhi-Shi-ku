@@ -1,0 +1,1544 @@
+{
+  "reviews": [
+    {
+      "from": "units/terms/oldowan",
+      "predicate": "exemplified_by",
+      "to": "works/ch01-fig01-undated",
+      "doc_id": "ch01",
+      "span": "S1 图1.01 图注",
+      "verdict": "supported",
+      "note": "图1.01 为奥杜韦文化砍斫器（反向补边）"
+    },
+    {
+      "from": "units/terms/oldowan",
+      "predicate": "predecessor_of",
+      "to": "terms/acheulean",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶4",
+      "verdict": "supported",
+      "note": "奥杜韦之后的新式工具属阿舍利；阿舍利在奥杜韦工具制造逐渐衰落的时期开始传播"
+    },
+    {
+      "from": "units/terms/oldowan",
+      "predicate": "named_after",
+      "to": "places/olduvai-gorge",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "文化得名于坦桑尼亚的奥杜韦峡谷"
+    },
+    {
+      "from": "units/terms/oldowan",
+      "predicate": "discovered_by",
+      "to": "persons/leakey",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "在那里，考古学家路易斯·利基于 20 世纪 30 年代发现第一批这种类型的工具"
+    },
+    {
+      "from": "units/terms/oldowan",
+      "predicate": "part_of",
+      "to": "terms/mode-1-to-mode-5",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶3",
+      "verdict": "supported",
+      "note": "奥杜韦工具另一个更具时代感的名称是 Mode 1"
+    },
+    {
+      "from": "units/terms/acheulean",
+      "predicate": "successor_of",
+      "to": "terms/oldowan",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶4",
+      "verdict": "supported",
+      "note": "奥杜韦之后的新式工具属阿舍利；阿舍利在奥杜韦工具制造逐渐衰落的时期开始传播（反向补边）"
+    },
+    {
+      "from": "units/terms/acheulean",
+      "predicate": "contains",
+      "to": "works/handaxe-bce1700000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶4",
+      "verdict": "supported",
+      "note": "与「Mode 2」工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧（反向补边）"
+    },
+    {
+      "from": "units/terms/acheulean",
+      "predicate": "named_after",
+      "to": "places/saint-acheul",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶4",
+      "verdict": "supported",
+      "note": "名字起源于法国亚眠的圣阿舍利郊区"
+    },
+    {
+      "from": "units/terms/acheulean",
+      "predicate": "predecessor_of",
+      "to": "terms/mousterian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶5",
+      "verdict": "supported",
+      "note": "莫斯特类型由阿舍利石器演变而来"
+    },
+    {
+      "from": "units/terms/acheulean",
+      "predicate": "part_of",
+      "to": "terms/mode-1-to-mode-5",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶3",
+      "verdict": "supported",
+      "note": "Mode 1 用以与阿舍利石器 Mode 2 相区分"
+    },
+    {
+      "from": "units/terms/acheulean",
+      "predicate": "exemplified_by",
+      "to": "works/ch01-fig02-bce500000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶4；图1.02 图注",
+      "verdict": "supported",
+      "note": "图1.02 的手斧即阿舍利工业的代表器形"
+    },
+    {
+      "from": "units/works/ch01-fig02-bce500000",
+      "predicate": "instantiates",
+      "to": "terms/acheulean",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶4；图1.02 图注",
+      "verdict": "supported",
+      "note": "图1.02 手斧属阿舍利工业的代表器形"
+    },
+    {
+      "from": "units/works/ch01-fig02-bce500000",
+      "predicate": "instantiates",
+      "to": "works/handaxe-bce1700000",
+      "doc_id": "ch01",
+      "span": "S1 图1.02 图注",
+      "verdict": "supported",
+      "note": "图1.02 即阿舍利手斧（反向补边）"
+    },
+    {
+      "from": "units/taxons/homo-habilis",
+      "predicate": "predecessor_of",
+      "to": "taxons/homo-sapiens",
+      "doc_id": "ch01",
+      "span": "S1 §简介 ¶6",
+      "verdict": "supported",
+      "note": "人类祖先经石器时代的数个阶段逐渐进化成智人"
+    },
+    {
+      "from": "units/taxons/homo-habilis",
+      "predicate": "associated_person",
+      "to": "persons/leakey",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "与其相关的奥杜韦工具由利基在奥杜韦峡谷首次发现"
+    },
+    {
+      "from": "units/taxons/homo-sapiens",
+      "predicate": "creator_of",
+      "to": "works/ch01-fig03-bce37000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "在那段时期迁徙到欧洲的智人制造了这些工具（反向补边）"
+    },
+    {
+      "from": "units/taxons/homo-sapiens",
+      "predicate": "successor_of",
+      "to": "taxons/homo-habilis",
+      "doc_id": "ch01",
+      "span": "S1 §简介 ¶6",
+      "verdict": "supported",
+      "note": "经过石器时代的数个阶段，人类祖先逐渐进化成智人"
+    },
+    {
+      "from": "units/taxons/homo-sapiens",
+      "predicate": "creator_of",
+      "to": "terms/aurignacian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "迁徙到欧洲的智人制造了 Mode 4 奥瑞纳工具"
+    },
+    {
+      "from": "units/taxons/homo-neanderthalensis",
+      "predicate": "creator_of",
+      "to": "terms/mousterian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "这种技术与穴居人有关（反向补边）"
+    },
+    {
+      "from": "units/taxons/homo-neanderthalensis",
+      "predicate": "part_of",
+      "to": "taxons/homo-sapiens",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "穴居人是现代人或智人的一个亚种群（源内措辞；按域内层属关系处理，不作生物分类断言）"
+    },
+    {
+      "from": "units/taxons/homo-neanderthalensis",
+      "predicate": "uses_procedure",
+      "to": "procedures/levallois",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "这种技术与穴居人有关"
+    },
+    {
+      "from": "units/terms/aurignacian",
+      "predicate": "created_by",
+      "to": "taxons/homo-sapiens",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "在那段时期迁徙到欧洲的智人制造了这些工具"
+    },
+    {
+      "from": "units/terms/aurignacian",
+      "predicate": "successor_of",
+      "to": "terms/mousterian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7–8",
+      "verdict": "supported",
+      "note": "Mode 3 之后为 Mode 4，Mode 4 与奥瑞纳文化有关"
+    },
+    {
+      "from": "units/terms/aurignacian",
+      "predicate": "part_of",
+      "to": "terms/mode-1-to-mode-5",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "Mode 4 工具与 47,000 到 41,000 年前欧洲和西南亚的奥瑞纳文化有关"
+    },
+    {
+      "from": "units/terms/aurignacian",
+      "predicate": "named_after",
+      "to": "places/aurignac",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "对奥瑞纳期的命名源于其最早发现于法国南部的村庄奥瑞纳克"
+    },
+    {
+      "from": "units/terms/aurignacian",
+      "predicate": "exemplified_by",
+      "to": "works/ch01-fig03-bce37000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8；图1.03 图注",
+      "verdict": "supported",
+      "note": "图1.03 即奥瑞纳 Mode 4 工具"
+    },
+    {
+      "from": "units/terms/mousterian",
+      "predicate": "successor_of",
+      "to": "terms/acheulean",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "由阿舍利石器演变而来"
+    },
+    {
+      "from": "units/terms/mousterian",
+      "predicate": "predecessor_of",
+      "to": "terms/aurignacian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7–8",
+      "verdict": "supported",
+      "note": "Mode 3 之后为 Mode 4，Mode 4 与奥瑞纳文化有关"
+    },
+    {
+      "from": "units/terms/mousterian",
+      "predicate": "part_of",
+      "to": "terms/mode-1-to-mode-5",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "Mode 3，亦即莫斯特类型"
+    },
+    {
+      "from": "units/terms/mousterian",
+      "predicate": "uses_procedure",
+      "to": "procedures/levallois",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "其特点是由一种被称为勒瓦卢瓦技术的复杂工序制作而成"
+    },
+    {
+      "from": "units/terms/mousterian",
+      "predicate": "created_by",
+      "to": "taxons/homo-neanderthalensis",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "这种技术与穴居人有关"
+    },
+    {
+      "from": "units/terms/jomon",
+      "predicate": "exemplified_by",
+      "to": "works/ch01-fig05-bce5000",
+      "doc_id": "ch01",
+      "span": "S1 图1.05 图注",
+      "verdict": "supported",
+      "note": "图1.05 为早期绳文文化时期的陶制炊具"
+    },
+    {
+      "from": "units/terms/jomon",
+      "predicate": "uses_procedure",
+      "to": "procedures/pottery",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用"
+    },
+    {
+      "from": "units/terms/jomon",
+      "predicate": "contains",
+      "to": "works/pot-bce12000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "可以说绳文陶罐代表的是早期工艺而不是工具制造（反向补边）"
+    },
+    {
+      "from": "units/terms/stone-age",
+      "predicate": "includes_unit",
+      "to": "terms/paleolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "学者将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代"
+    },
+    {
+      "from": "units/terms/stone-age",
+      "predicate": "includes_unit",
+      "to": "terms/mesolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "同上，三段之首为中石器时代"
+    },
+    {
+      "from": "units/terms/stone-age",
+      "predicate": "includes_unit",
+      "to": "terms/neolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "同上，三段之末为新石器时代"
+    },
+    {
+      "from": "units/terms/stone-age",
+      "predicate": "part_of",
+      "to": "concepts/three-age-system",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "石器时代是托姆森系统总结的三个时代之一"
+    },
+    {
+      "from": "units/terms/paleolithic",
+      "predicate": "contains",
+      "to": "works/cave-painting-bce40000",
+      "doc_id": "ch01",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "verdict": "supported",
+      "note": "学者们将它们的起源归于旧石器时代晚期（反向补边）"
+    },
+    {
+      "from": "units/terms/paleolithic",
+      "predicate": "part_of",
+      "to": "terms/stone-age",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "学者将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代"
+    },
+    {
+      "from": "units/terms/paleolithic",
+      "predicate": "predecessor_of",
+      "to": "terms/mesolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "旧石器时代从 200 万年前延伸到公元前 10000 年，中石器时代自公元前 10000 年起"
+    },
+    {
+      "from": "units/terms/mesolithic",
+      "predicate": "contains",
+      "to": "works/adze-bce7000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用（反向补边）"
+    },
+    {
+      "from": "units/terms/mesolithic",
+      "predicate": "part_of",
+      "to": "terms/stone-age",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "学者将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代"
+    },
+    {
+      "from": "units/terms/mesolithic",
+      "predicate": "successor_of",
+      "to": "terms/paleolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "中石器时代是从公元前 10000 年到公元前 7000 年"
+    },
+    {
+      "from": "units/terms/mesolithic",
+      "predicate": "predecessor_of",
+      "to": "terms/neolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "新石器时代为公元前 7000 年到公元前 2300 年"
+    },
+    {
+      "from": "units/terms/neolithic",
+      "predicate": "exemplified_by",
+      "to": "works/ch01-fig04-bce3500",
+      "doc_id": "ch01",
+      "span": "S1 图1.04 图注",
+      "verdict": "supported",
+      "note": "新石器时代，公元前 3500—公元前 2100 年（反向补边）"
+    },
+    {
+      "from": "units/terms/neolithic",
+      "predicate": "contains",
+      "to": "works/sickle-18000bp",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶14",
+      "verdict": "supported",
+      "note": "在新石器时代末期，无论是用来敲击或捣碎的锤子状物品，抑或是狩猎所用的箭头等火石工具都很普遍（反向补边）"
+    },
+    {
+      "from": "units/terms/neolithic",
+      "predicate": "part_of",
+      "to": "terms/stone-age",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "学者将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代"
+    },
+    {
+      "from": "units/terms/neolithic",
+      "predicate": "successor_of",
+      "to": "terms/mesolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶11",
+      "verdict": "supported",
+      "note": "新石器时代为公元前 7000 年到公元前 2300 年"
+    },
+    {
+      "from": "units/terms/neolithic",
+      "predicate": "uses_procedure",
+      "to": "procedures/grinding-polishing",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"
+    },
+    {
+      "from": "units/works/handaxe-bce1700000",
+      "predicate": "part_of",
+      "to": "terms/acheulean",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶4",
+      "verdict": "supported",
+      "note": "与「Mode 2」工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧"
+    },
+    {
+      "from": "units/works/handaxe-bce1700000",
+      "predicate": "variant_of",
+      "to": "works/ch01-fig01-undated",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶5",
+      "verdict": "supported",
+      "note": "同为石核类砍斫工具，阿舍利在手斧上另加两面对称处理（反向补边）"
+    },
+    {
+      "from": "units/works/handaxe-bce1700000",
+      "predicate": "exemplified_by",
+      "to": "works/ch01-fig02-bce500000",
+      "doc_id": "ch01",
+      "span": "S1 图1.02 图注",
+      "verdict": "supported",
+      "note": "图1.02 即阿舍利手斧"
+    },
+    {
+      "from": "units/works/handaxe-bce1700000",
+      "predicate": "uses_procedure",
+      "to": "procedures/bifacial-flaking",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶5",
+      "verdict": "supported",
+      "note": "阿舍利工具在石头的两端经过了对称处理，因此人们用两面器这个名称来描绘其特征"
+    },
+    {
+      "from": "units/works/ch01-fig01-undated",
+      "predicate": "instantiates",
+      "to": "terms/oldowan",
+      "doc_id": "ch01",
+      "span": "S1 图1.01 图注",
+      "verdict": "supported",
+      "note": "图1.01 为奥杜韦文化砍斫器"
+    },
+    {
+      "from": "units/works/ch01-fig01-undated",
+      "predicate": "located_at",
+      "to": "places/melka-kunrure",
+      "doc_id": "ch01",
+      "span": "S1 图1.01 图注",
+      "verdict": "supported",
+      "note": "玛卡龚杜雷（Melka Kunrure）出土"
+    },
+    {
+      "from": "units/works/ch01-fig01-undated",
+      "predicate": "variant_of",
+      "to": "works/handaxe-bce1700000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶5",
+      "verdict": "supported",
+      "note": "同为石核类砍斫工具，阿舍利在手斧上另加两面对称处理"
+    },
+    {
+      "from": "units/works/ch01-fig03-bce37000",
+      "predicate": "instantiates",
+      "to": "terms/aurignacian",
+      "doc_id": "ch01",
+      "span": "S1 图1.03 图注 ；§最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "图1.03 为奥瑞纳 Mode4 工具"
+    },
+    {
+      "from": "units/works/ch01-fig03-bce37000",
+      "predicate": "created_by",
+      "to": "taxons/homo-sapiens",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "在那段时期迁徙到欧洲的智人制造了这些工具"
+    },
+    {
+      "from": "units/works/ch01-fig03-bce37000",
+      "predicate": "uses_procedure",
+      "to": "procedures/prepared-core",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀"
+    },
+    {
+      "from": "units/works/ch01-fig04-bce3500",
+      "predicate": "produced_at",
+      "to": "places/langdale-pike-axe-factory",
+      "doc_id": "ch01",
+      "span": "S1 图1.04 图注",
+      "verdict": "supported",
+      "note": "兰代尔派克（Langdale Pike）斧头工场产品"
+    },
+    {
+      "from": "units/works/ch01-fig04-bce3500",
+      "predicate": "located_at",
+      "to": "places/english-lake-district",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料"
+    },
+    {
+      "from": "units/works/ch01-fig04-bce3500",
+      "predicate": "derived_from",
+      "to": "materials/greenstone",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料"
+    },
+    {
+      "from": "units/works/ch01-fig04-bce3500",
+      "predicate": "uses_procedure",
+      "to": "procedures/grinding-polishing",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"
+    },
+    {
+      "from": "units/works/ch01-fig04-bce3500",
+      "predicate": "instantiates",
+      "to": "terms/neolithic",
+      "doc_id": "ch01",
+      "span": "S1 图1.04 图注",
+      "verdict": "supported",
+      "note": "新石器时代，公元前 3500—公元前 2100 年"
+    },
+    {
+      "from": "units/works/ch01-fig04-bce3500",
+      "predicate": "variant_of",
+      "to": "works/adze-bce7000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（反向补边）"
+    },
+    {
+      "from": "units/works/ch01-fig05-bce5000",
+      "predicate": "instantiates",
+      "to": "terms/jomon",
+      "doc_id": "ch01",
+      "span": "S1 图1.05 图注",
+      "verdict": "supported",
+      "note": "陶制炊具，早期绳文文化时期"
+    },
+    {
+      "from": "units/works/ch01-fig05-bce5000",
+      "predicate": "instantiates",
+      "to": "works/pot-bce12000",
+      "doc_id": "ch01",
+      "span": "S1 图1.05 图注",
+      "verdict": "supported",
+      "note": "图1.05 为早期绳文文化时期的陶制炊具（反向补边）"
+    },
+    {
+      "from": "units/works/ch01-fig05-bce5000",
+      "predicate": "variant_of",
+      "to": "works/pot-bce12000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "陶罐作为满足人类需求的新型器物，在设计上有所突破"
+    },
+    {
+      "from": "units/works/ch01-fig05-bce5000",
+      "predicate": "uses_procedure",
+      "to": "procedures/pottery",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "这是对黏土这一材料的成功运用"
+    },
+    {
+      "from": "units/works/pot-bce12000",
+      "predicate": "variant_of",
+      "to": "works/ch01-fig05-bce5000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "陶罐作为满足人类需求的新型器物，在设计上有所突破（反向补边）"
+    },
+    {
+      "from": "units/works/pot-bce12000",
+      "predicate": "exemplified_by",
+      "to": "works/ch01-fig05-bce5000",
+      "doc_id": "ch01",
+      "span": "S1 图1.05 图注",
+      "verdict": "supported",
+      "note": "图1.05 为早期绳文文化时期的陶制炊具"
+    },
+    {
+      "from": "units/works/pot-bce12000",
+      "predicate": "part_of",
+      "to": "terms/jomon",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "可以说绳文陶罐代表的是早期工艺而不是工具制造"
+    },
+    {
+      "from": "units/works/pot-bce12000",
+      "predicate": "derived_from",
+      "to": "materials/clay",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "这是对黏土这一材料的成功运用"
+    },
+    {
+      "from": "units/works/pot-bce12000",
+      "predicate": "uses_procedure",
+      "to": "procedures/pottery",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "这是对黏土这一材料的成功运用"
+    },
+    {
+      "from": "units/works/dugout-canoe-bce9000",
+      "predicate": "uses_procedure",
+      "to": "procedures/mode5-microlith",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶9",
+      "verdict": "supported",
+      "note": "智人还发明了“Mode 5”工具，即一种细石器"
+    },
+    {
+      "from": "units/works/dugout-canoe-bce9000",
+      "predicate": "associated_work",
+      "to": "works/holmgaard-bow-bce9000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶9",
+      "verdict": "supported",
+      "note": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期"
+    },
+    {
+      "from": "units/works/holmgaard-bow-bce9000",
+      "predicate": "located_at",
+      "to": "places/denmark",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶9",
+      "verdict": "supported",
+      "note": "现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow）"
+    },
+    {
+      "from": "units/works/holmgaard-bow-bce9000",
+      "predicate": "associated_work",
+      "to": "works/dugout-canoe-bce9000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶9",
+      "verdict": "supported",
+      "note": "学者们认为第一艘船——由空心树干制成的独木舟——也出现于这一时期"
+    },
+    {
+      "from": "units/works/holmgaard-bow-bce9000",
+      "predicate": "uses_procedure",
+      "to": "procedures/wood-shaping",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶9",
+      "verdict": "supported",
+      "note": "基础的木条必须由大木块削制，之后塑形以便赋予它拉伸的强度"
+    },
+    {
+      "from": "units/works/sickle-18000bp",
+      "predicate": "part_of",
+      "to": "terms/neolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶14",
+      "verdict": "supported",
+      "note": "在新石器时代末期，无论是用来敲击或捣碎的锤子状物品，抑或是狩猎所用的箭头等火石工具都很普遍"
+    },
+    {
+      "from": "units/works/sickle-18000bp",
+      "predicate": "uses_procedure",
+      "to": "procedures/composite-hafting",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶14",
+      "verdict": "supported",
+      "note": "这些镰刀有用火石制成的锯齿形刀片，插入弯曲的木头或骨头块里"
+    },
+    {
+      "from": "units/works/adze-bce7000",
+      "predicate": "uses_procedure",
+      "to": "procedures/grinding-polishing",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"
+    },
+    {
+      "from": "units/works/adze-bce7000",
+      "predicate": "part_of",
+      "to": "terms/mesolithic",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用"
+    },
+    {
+      "from": "units/works/adze-bce7000",
+      "predicate": "variant_of",
+      "to": "works/ch01-fig04-bce3500",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一"
+    },
+    {
+      "from": "units/works/cave-painting-bce40000",
+      "predicate": "located_at",
+      "to": "places/lascaux",
+      "doc_id": "ch01",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "verdict": "supported",
+      "note": "这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）和西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）地区发现的首批岩画"
+    },
+    {
+      "from": "units/works/cave-painting-bce40000",
+      "predicate": "associated_work",
+      "to": "works/tassili-rock-art-bce2500",
+      "doc_id": "ch01",
+      "span": "S1 §文献综述 ¶1",
+      "verdict": "supported",
+      "note": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子"
+    },
+    {
+      "from": "units/works/cave-painting-bce40000",
+      "predicate": "part_of",
+      "to": "terms/paleolithic",
+      "doc_id": "ch01",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "verdict": "supported",
+      "note": "学者们将它们的起源归于旧石器时代晚期"
+    },
+    {
+      "from": "units/works/tassili-rock-art-bce2500",
+      "predicate": "located_at",
+      "to": "places/tassili-n-ajjer",
+      "doc_id": "ch01",
+      "span": "S1 §文献综述 ¶1",
+      "verdict": "supported",
+      "note": "在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子"
+    },
+    {
+      "from": "units/works/tassili-rock-art-bce2500",
+      "predicate": "associated_work",
+      "to": "works/cave-painting-bce40000",
+      "doc_id": "ch01",
+      "span": "S1 §文献综述 ¶1",
+      "verdict": "supported",
+      "note": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子"
+    },
+    {
+      "from": "units/works/tassili-rock-art-bce2500",
+      "predicate": "associated_work",
+      "to": "places/lascaux",
+      "doc_id": "ch01",
+      "span": "S1 §文献综述 ¶1",
+      "verdict": "supported",
+      "note": "与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物"
+    },
+    {
+      "from": "units/works/tassili-rock-art-bce2500",
+      "predicate": "part_of",
+      "to": "terms/rock-art",
+      "doc_id": "ch01",
+      "span": "S1 §文献综述 ¶1",
+      "verdict": "supported",
+      "note": "欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子"
+    },
+    {
+      "from": "units/places/olduvai-gorge",
+      "predicate": "name_source_of",
+      "to": "terms/oldowan",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "该文化得名于坦桑尼亚的奥杜韦峡谷"
+    },
+    {
+      "from": "units/places/olduvai-gorge",
+      "predicate": "excavation_site_of",
+      "to": "persons/leakey",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "在那里，考古学家路易斯·利基于20世纪30年代发现第一批这种类型的工具"
+    },
+    {
+      "from": "units/places/english-lake-district",
+      "predicate": "source_of",
+      "to": "materials/greenstone",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料"
+    },
+    {
+      "from": "units/places/english-lake-district",
+      "predicate": "location_of",
+      "to": "works/ch01-fig04-bce3500",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料（反向补边）"
+    },
+    {
+      "from": "units/places/english-lake-district",
+      "predicate": "contains",
+      "to": "places/langdale-pike-axe-factory",
+      "doc_id": "ch01",
+      "span": "S1 图1.04 图注；§最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "绿岩斧，兰代尔派克斧头工场产品"
+    },
+    {
+      "from": "units/places/english-lake-district",
+      "predicate": "location_of",
+      "to": "procedures/grinding-polishing",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一"
+    },
+    {
+      "from": "units/places/langdale-pike-axe-factory",
+      "predicate": "part_of",
+      "to": "places/english-lake-district",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料"
+    },
+    {
+      "from": "units/places/langdale-pike-axe-factory",
+      "predicate": "production_site_of",
+      "to": "works/ch01-fig04-bce3500",
+      "doc_id": "ch01",
+      "span": "S1 图1.04 图注",
+      "verdict": "supported",
+      "note": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品"
+    },
+    {
+      "from": "units/places/lascaux",
+      "predicate": "location_of",
+      "to": "works/cave-painting-bce40000",
+      "doc_id": "ch01",
+      "span": "S1 §洞穴和岩石绘画 ¶2",
+      "verdict": "supported",
+      "note": "学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年"
+    },
+    {
+      "from": "units/places/lascaux",
+      "predicate": "associated_work",
+      "to": "works/tassili-rock-art-bce2500",
+      "doc_id": "ch01",
+      "span": "S1 §文献综述 ¶1",
+      "verdict": "supported",
+      "note": "与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物"
+    },
+    {
+      "from": "units/places/arnhem-land",
+      "predicate": "location_of",
+      "to": "groups/arnhem-land-aboriginal-artists",
+      "doc_id": "ch01",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "verdict": "supported",
+      "note": "澳大利亚北部阿纳姆地的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹"
+    },
+    {
+      "from": "units/materials/clay",
+      "predicate": "source_of",
+      "to": "works/pot-bce12000",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用"
+    },
+    {
+      "from": "units/materials/clay",
+      "predicate": "uses_procedure",
+      "to": "procedures/pottery",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶15",
+      "verdict": "supported",
+      "note": "在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同"
+    },
+    {
+      "from": "units/materials/greenstone",
+      "predicate": "derived_from",
+      "to": "places/english-lake-district",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料"
+    },
+    {
+      "from": "units/materials/greenstone",
+      "predicate": "uses_procedure",
+      "to": "procedures/grinding-polishing",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶13",
+      "verdict": "supported",
+      "note": "工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光"
+    },
+    {
+      "from": "units/materials/greenstone",
+      "predicate": "source_of",
+      "to": "works/ch01-fig04-bce3500",
+      "doc_id": "ch01",
+      "span": "S1 图1.04 图注",
+      "verdict": "supported",
+      "note": "绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品"
+    },
+    {
+      "from": "units/procedures/levallois",
+      "predicate": "procedure_used_by",
+      "to": "terms/mousterian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "莫斯特（Mousterian）类型……其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成"
+    },
+    {
+      "from": "units/procedures/levallois",
+      "predicate": "procedure_used_by",
+      "to": "taxons/homo-neanderthalensis",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "这种技术与穴居人有关"
+    },
+    {
+      "from": "units/terms/mode-1-to-mode-5",
+      "predicate": "includes_unit",
+      "to": "terms/oldowan",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶3",
+      "verdict": "supported",
+      "note": "奥杜韦工具另一个更具时代感的名称是 Mode 1"
+    },
+    {
+      "from": "units/terms/mode-1-to-mode-5",
+      "predicate": "includes_unit",
+      "to": "terms/acheulean",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶3",
+      "verdict": "supported",
+      "note": "Mode 1 用以与阿舍利石器 Mode 2 相区分"
+    },
+    {
+      "from": "units/terms/mode-1-to-mode-5",
+      "predicate": "includes_unit",
+      "to": "terms/mousterian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "Mode 3，亦即莫斯特类型"
+    },
+    {
+      "from": "units/terms/mode-1-to-mode-5",
+      "predicate": "includes_unit",
+      "to": "terms/aurignacian",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶8",
+      "verdict": "supported",
+      "note": "Mode 4 工具与 47,000 到 41,000 年前欧洲和西南亚的奥瑞纳文化有关"
+    },
+    {
+      "from": "units/concepts/three-age-system",
+      "predicate": "contains",
+      "to": "terms/stone-age",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "石器时代是托姆森系统总结的三个时代之一，另两个时代是青铜时代和铁器时代"
+    },
+    {
+      "from": "units/concepts/three-age-system",
+      "predicate": "introduced_by",
+      "to": "persons/thomsen",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森于19世纪初系统总结的三个时代之一"
+    },
+    {
+      "from": "units/institutions/national-museum-of-denmark",
+      "predicate": "associated_person",
+      "to": "persons/daniel-wilson",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "威尔逊以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式"
+    },
+    {
+      "from": "units/institutions/national-museum-of-denmark",
+      "predicate": "associated_person",
+      "to": "persons/thomsen",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "被模仿的是托姆森的古器排列方式"
+    },
+    {
+      "from": "units/terms/hunters-and-gatherers",
+      "predicate": "associated_person",
+      "to": "persons/mumford",
+      "doc_id": "ch01",
+      "span": "S1 §简介 ¶5",
+      "verdict": "supported",
+      "note": "芒福德将文化定义为与组织化生活方式的分离，这种组织方式指的是狩猎者和采集者组成的小社会"
+    },
+    {
+      "from": "units/persons/leakey",
+      "predicate": "discoverer_of",
+      "to": "terms/oldowan",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "在奥杜韦峡谷，利基于 20 世纪 30 年代发现第一批这种类型的工具"
+    },
+    {
+      "from": "units/persons/leakey",
+      "predicate": "excavated_at",
+      "to": "places/olduvai-gorge",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "该文化得名于坦桑尼亚的奥杜韦峡谷，在那里利基发现第一批这种类型的工具"
+    },
+    {
+      "from": "units/persons/leakey",
+      "predicate": "associated_person",
+      "to": "taxons/homo-habilis",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶2",
+      "verdict": "supported",
+      "note": "与其相关的奥杜韦工具由利基在奥杜韦峡谷首次发现"
+    },
+    {
+      "from": "units/persons/thomsen",
+      "predicate": "introducer_of",
+      "to": "concepts/three-age-system",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "石器时代是托姆森于 19 世纪初系统总结的三个时代之一，另两个是青铜时代和铁器时代"
+    },
+    {
+      "from": "units/persons/thomsen",
+      "predicate": "associated_institution",
+      "to": "institutions/national-museum-of-denmark",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "威尔逊在丹麦国家博物馆模仿了托姆森的古器排列方式"
+    },
+    {
+      "from": "units/persons/daniel-wilson",
+      "predicate": "associated_institution",
+      "to": "institutions/national-museum-of-denmark",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶10",
+      "verdict": "supported",
+      "note": "威尔逊在丹麦国家博物馆模仿了托姆森的古器排列方式"
+    },
+    {
+      "from": "units/persons/mumford",
+      "predicate": "author_of",
+      "to": "publications/transformations-of-man",
+      "doc_id": "ch01",
+      "span": "S1 §简介 ¶5",
+      "verdict": "supported",
+      "note": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现"
+    },
+    {
+      "from": "units/persons/mumford",
+      "predicate": "associated_person",
+      "to": "terms/hunters-and-gatherers",
+      "doc_id": "ch01",
+      "span": "S1 §简介 ¶5",
+      "verdict": "supported",
+      "note": "他把文化定义为与组织化生活方式的分离，那种组织方式是狩猎者和采集者组成的小社会"
+    },
+    {
+      "from": "units/groups/arnhem-land-aboriginal-artists",
+      "predicate": "located_at",
+      "to": "places/arnhem-land",
+      "doc_id": "ch01",
+      "span": "S1 §洞穴和岩石绘画 ¶1",
+      "verdict": "supported",
+      "note": "澳大利亚北部阿纳姆地的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹"
+    },
+    {
+      "from": "units/publications/transformations-of-man",
+      "predicate": "authored_by",
+      "to": "persons/mumford",
+      "doc_id": "ch01",
+      "span": "S1 §简介 ¶5",
+      "verdict": "supported",
+      "note": "刘易斯·芒福德在《人类进化过程》（The Transformations of Man）一书中将早期文明相关的活动视作文明的表现"
+    },
+    {
+      "from": "units/places/mesopotamia",
+      "predicate": "location_of",
+      "to": "terms/sumer",
+      "doc_id": "ch02",
+      "span": "S1 §美索不达米亚 ¶2",
+      "verdict": "supported",
+      "note": "美索不达米亚南部的苏美尔是首个出现文字的早期文明地"
+    },
+    {
+      "from": "units/terms/sumer",
+      "predicate": "located_at",
+      "to": "places/mesopotamia",
+      "doc_id": "ch02",
+      "span": "S1 §美索不达米亚 ¶2",
+      "verdict": "supported",
+      "note": "美索不达米亚南部的苏美尔"
+    },
+    {
+      "from": "units/terms/cuneiform",
+      "predicate": "created_by",
+      "to": "terms/sumer",
+      "doc_id": "ch02",
+      "span": "S1 §美索不达米亚 ¶11",
+      "verdict": "supported",
+      "note": "苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明"
+    },
+    {
+      "from": "units/terms/banausoi",
+      "predicate": "member_of",
+      "to": "terms/makers-of-things",
+      "doc_id": "ch03",
+      "span": "S1 §简介 ¶3",
+      "verdict": "supported",
+      "note": "手工匠人共享同一个社会身份——器物制造者"
+    },
+    {
+      "from": "units/terms/makers-of-things",
+      "predicate": "includes_unit",
+      "to": "terms/banausoi",
+      "doc_id": "ch03",
+      "span": "S1 §简介 ¶1、3",
+      "verdict": "supported",
+      "note": "手工匠人是这一阶层的自称"
+    },
+    {
+      "from": "units/terms/makers-of-things",
+      "predicate": "contains",
+      "to": "terms/banausoi",
+      "doc_id": "ch03",
+      "span": "S1 §简介 ¶3",
+      "verdict": "supported",
+      "note": "手工匠人共享同一个社会身份——器物制造者（反向补边）"
+    },
+    {
+      "from": "units/works/kylix-undated",
+      "predicate": "created_by",
+      "to": "persons/amasis",
+      "doc_id": "ch03",
+      "span": "S1 图3.01 图注",
+      "verdict": "supported",
+      "note": "图3.01 图注写明作者为画家阿玛西斯"
+    },
+    {
+      "from": "units/works/kylix-undated",
+      "predicate": "illustrated_by",
+      "to": "persons/amasis",
+      "doc_id": "ch03",
+      "span": "S1 图3.01 图注",
+      "verdict": "supported",
+      "note": "图3.01 图注：杯面作者为画家阿玛西斯"
+    },
+    {
+      "from": "units/persons/amasis",
+      "predicate": "creator_of",
+      "to": "works/kylix-undated",
+      "doc_id": "ch03",
+      "span": "S1 图3.01 图注",
+      "verdict": "supported",
+      "note": "图注写明杯面作者"
+    },
+    {
+      "from": "units/persons/polykleitos",
+      "predicate": "creator_of",
+      "to": "works/spear-bearer-undated",
+      "doc_id": "ch03",
+      "span": "S1 §简介 ¶3",
+      "verdict": "supported",
+      "note": "执矛人由波留克列特斯设计"
+    },
+    {
+      "from": "units/works/spear-bearer-undated",
+      "predicate": "created_by",
+      "to": "persons/polykleitos",
+      "doc_id": "ch03",
+      "span": "S1 §简介 ¶3",
+      "verdict": "supported",
+      "note": "由波留克列特斯设计"
+    },
+    {
+      "from": "units/persons/philon",
+      "predicate": "author_of",
+      "to": "publications/mechanike-syntaxis",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶3",
+      "verdict": "supported",
+      "note": "¶3 明写编撰"
+    },
+    {
+      "from": "units/persons/philon",
+      "predicate": "author_of",
+      "to": "publications/pneumatics-hero",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶4",
+      "verdict": "disputed",
+      "note": "¶4 称水磨载于菲隆《气体力学》，但同名著作亦列为希罗论著；源内两说并存，书名归属待核"
+    },
+    {
+      "from": "units/persons/philon",
+      "predicate": "contributor_to",
+      "to": "works/automatic-wine-dispenser-undated",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶4",
+      "verdict": "supported",
+      "note": "¶4 明写菲隆对自动装置的兴趣（反向补边）"
+    },
+    {
+      "from": "units/persons/hero-of-alexandria",
+      "predicate": "creator_of",
+      "to": "works/aeolipile-undated",
+      "doc_id": "ch03",
+      "span": "S1 图3.03 图注",
+      "verdict": "supported",
+      "note": "汽转球最初由希罗设计"
+    },
+    {
+      "from": "units/persons/hero-of-alexandria",
+      "predicate": "author_of",
+      "to": "publications/pneumatics-hero",
+      "doc_id": "ch03",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "verdict": "supported",
+      "note": "¶9 列为希罗论著（反向补边）"
+    },
+    {
+      "from": "units/persons/hero-of-alexandria",
+      "predicate": "author_of",
+      "to": "publications/mechanics-hero",
+      "doc_id": "ch03",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "verdict": "supported",
+      "note": "¶9 列为希罗论著（反向补边）"
+    },
+    {
+      "from": "units/works/aeolipile-undated",
+      "predicate": "created_by",
+      "to": "persons/hero-of-alexandria",
+      "doc_id": "ch03",
+      "span": "S1 图3.03 图注",
+      "verdict": "supported",
+      "note": "图注写明最初由希罗（亚历山大）设计"
+    },
+    {
+      "from": "units/publications/pneumatics-hero",
+      "predicate": "authored_by",
+      "to": "persons/hero-of-alexandria",
+      "doc_id": "ch03",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "verdict": "supported",
+      "note": "¶9 列为希罗论著"
+    },
+    {
+      "from": "units/publications/mechanics-hero",
+      "predicate": "authored_by",
+      "to": "persons/hero-of-alexandria",
+      "doc_id": "ch03",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "verdict": "supported",
+      "note": "¶9 列为希罗论著"
+    },
+    {
+      "from": "units/publications/mechanics-hero",
+      "predicate": "derived_from",
+      "to": "works/screw-press-undated",
+      "doc_id": "ch03",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "verdict": "supported",
+      "note": "见希罗《力学》（反向补边）"
+    },
+    {
+      "from": "units/works/screw-press-undated",
+      "predicate": "source_of",
+      "to": "publications/mechanics-hero",
+      "doc_id": "ch03",
+      "span": "S1 §希腊手工艺品及发明 ¶9",
+      "verdict": "supported",
+      "note": "见希罗《力学》"
+    },
+    {
+      "from": "units/works/roman-water-mill-undated",
+      "predicate": "source_of",
+      "to": "persons/adam-lucas",
+      "doc_id": "ch03",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "verdict": "supported",
+      "note": "¶1 明确引用其说法"
+    },
+    {
+      "from": "units/persons/adam-lucas",
+      "predicate": "derived_from",
+      "to": "works/roman-water-mill-undated",
+      "doc_id": "ch03",
+      "span": "S1 §罗马工艺品及工程建造 ¶1",
+      "verdict": "supported",
+      "note": "¶1 明确引用其说法（反向补边）"
+    },
+    {
+      "from": "units/works/roman-shop-signs-undated",
+      "predicate": "hosted_by",
+      "to": "places/pompeii",
+      "doc_id": "ch03",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "verdict": "supported",
+      "note": "标识发现于庞贝废墟（反向补边）"
+    },
+    {
+      "from": "units/works/roman-shop-signs-undated",
+      "predicate": "hosted_by",
+      "to": "places/herculaneum",
+      "doc_id": "ch03",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "verdict": "supported",
+      "note": "标识发现于赫库兰尼姆（反向补边）"
+    },
+    {
+      "from": "units/places/pompeii",
+      "predicate": "host_of",
+      "to": "works/roman-shop-signs-undated",
+      "doc_id": "ch03",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "verdict": "supported",
+      "note": "标识发现于庞贝废墟"
+    },
+    {
+      "from": "units/places/pompeii",
+      "predicate": "located_at",
+      "to": "places/vesuvius",
+      "doc_id": "ch03",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "verdict": "supported",
+      "note": "庞贝邻近维苏威火山，公元79年毁于其爆发"
+    },
+    {
+      "from": "units/places/herculaneum",
+      "predicate": "host_of",
+      "to": "works/roman-shop-signs-undated",
+      "doc_id": "ch03",
+      "span": "S1 §罗马标识、海报及字体 ¶2",
+      "verdict": "supported",
+      "note": "标识发现于赫库兰尼姆"
+    },
+    {
+      "from": "units/terms/migration-period",
+      "predicate": "predecessor_of",
+      "to": "terms/roman-iron-age",
+      "doc_id": "ch03",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "verdict": "supported",
+      "note": "来源称罗马铁器时代之后是日耳曼铁器时代，即民族大迁徙时期（反向补边）"
+    },
+    {
+      "from": "units/terms/roman-iron-age",
+      "predicate": "successor_of",
+      "to": "terms/migration-period",
+      "doc_id": "ch03",
+      "span": "S1 §欧洲铁器时代及大迁徙时期 ¶4",
+      "verdict": "supported",
+      "note": "来源称罗马铁器时代之后是日耳曼铁器时代，即民族大迁徙时期"
+    },
+    {
+      "from": "units/places/byzantium",
+      "predicate": "named_after",
+      "to": "persons/byzas",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶1",
+      "verdict": "supported",
+      "note": "以希腊国王拜占斯之名命名"
+    },
+    {
+      "from": "units/places/byzantium",
+      "predicate": "renamed_to",
+      "to": "places/constantinople-0330",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶1",
+      "verdict": "supported",
+      "note": "337年后更名：拜占庭是旧名，君士坦丁堡是新名"
+    },
+    {
+      "from": "units/persons/byzas",
+      "predicate": "name_source_of",
+      "to": "places/byzantium",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶1",
+      "verdict": "supported",
+      "note": "以希腊国王拜占斯之名命名（反向补边）"
+    },
+    {
+      "from": "units/places/constantinople-0330",
+      "predicate": "renamed_from",
+      "to": "places/byzantium",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶1",
+      "verdict": "supported",
+      "note": "337年后更名"
+    },
+    {
+      "from": "units/publications/mechanike-syntaxis",
+      "predicate": "authored_by",
+      "to": "persons/philon",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶3",
+      "verdict": "supported",
+      "note": "¶3 明写菲隆编撰"
+    },
+    {
+      "from": "units/works/automatic-wine-dispenser-undated",
+      "predicate": "contributed_by",
+      "to": "persons/philon",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶4",
+      "verdict": "supported",
+      "note": "¶4 明写菲隆对自动装置的兴趣"
+    },
+    {
+      "from": "units/taxons/homo-sapiens",
+      "predicate": "contains",
+      "to": "taxons/homo-neanderthalensis",
+      "doc_id": "ch01",
+      "span": "S1 §最早的工具 ¶7",
+      "verdict": "supported",
+      "note": "穴居人是现代人或智人的一个亚种群（源内措辞；按域内层属关系处理，不作生物分类断言）（反向补边）"
+    },
+    {
+      "from": "units/terms/sumer",
+      "predicate": "creator_of",
+      "to": "terms/cuneiform",
+      "doc_id": "ch02",
+      "span": "S1 §美索不达米亚 ¶11",
+      "verdict": "supported",
+      "note": "苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明（反向补边）"
+    },
+    {
+      "from": "units/persons/amasis",
+      "predicate": "illustrator_of",
+      "to": "works/kylix-undated",
+      "doc_id": "ch03",
+      "span": "S1 图3.01 图注",
+      "verdict": "supported",
+      "note": "图3.01 图注：杯面作者为画家阿玛西斯（反向补边）"
+    },
+    {
+      "from": "units/publications/pneumatics-hero",
+      "predicate": "authored_by",
+      "to": "persons/philon",
+      "doc_id": "ch03",
+      "span": "S1 §拜占庭 ¶4",
+      "verdict": "supported",
+      "note": "¶4 称水磨等「首次出现在他所著的《气体力学》」；书名与希罗著作重名，待核（反向补边）"
+    },
+    {
+      "from": "units/places/vesuvius",
+      "predicate": "location_of",
+      "to": "places/pompeii",
+      "doc_id": "ch03",
+      "span": "S1 §罗马标识、海报及字体 ¶4",
+      "verdict": "supported",
+      "note": "庞贝邻近维苏威火山，公元79年毁于其爆发（反向补边）"
+    }
+  ],
+  "note": "关系判读台账：每条边一条。--init 从卡内关系行取跨度与理由，之后人工维护；verdict 受控 supported／partially_supported／disputed／unverifiable。"
+}

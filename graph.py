@@ -43,6 +43,10 @@ ACCEPT = {
     "part_of": ("contains", "includes_unit"),
     "includes_unit": ("part_of", "member_of"),
     "contains": ("part_of",),
+    # 相关人物／机构是对称弱关联，卡片两侧有时用不同的 associated_* 词，
+    # 两种写法都算配上；不是「缺反向」。
+    "associated_person": ("associated_person", "associated_institution"),
+    "associated_institution": ("associated_institution", "associated_person"),
 }
 
 

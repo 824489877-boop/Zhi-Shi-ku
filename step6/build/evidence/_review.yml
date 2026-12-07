@@ -53927,3 +53927,255 @@ evd-zhou-dynasty-004:
   reviewed: true
   review_method: "quote_verbatim+semantic_reading"
   note: "引文逐字含该值（§中国 ¶10）"
+evd-ahiram-004:
+  ku_id: units/persons/ahiram
+  field: name_original
+  claim_ids: [claim-1a7706a5e320c129]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§腓尼基 ¶8）"
+evd-battle-of-kadesh-bce1274-004:
+  ku_id: units/events/battle-of-kadesh-bce1274
+  field: key_dates
+  claim_ids: [claim-b4c5ba1ffe836b42]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶22）"
+evd-bevelled-rim-bowls-004:
+  ku_id: units/publications/bevelled-rim-bowls
+  field: volume_issue
+  claim_ids: [claim-91fab019bd5064a7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶3）"
+evd-cheops-004:
+  ku_id: units/persons/cheops
+  field: name_original
+  claim_ids: [claim-2cd8c0bc94a71e54]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶10）"
+evd-croesus-005:
+  ku_id: units/persons/croesus
+  field: name_original
+  claim_ids: [claim-2a4f21b1afdb80e3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶20）"
+evd-cuneiform-008:
+  ku_id: units/terms/cuneiform
+  field: etymology
+  claim_ids: [claim-9280a2b5fc742927]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶11）"
+evd-cyrus-the-great-004:
+  ku_id: units/persons/cyrus-the-great
+  field: name_original
+  claim_ids: [claim-0f43d609e52bb16e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§美索不达米亚 ¶23）"
+evd-demotic-005:
+  ku_id: units/terms/demotic
+  field: etymology
+  claim_ids: [claim-339aadd7ad938fba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶5）"
+evd-egyptian-furniture-undated-006:
+  ku_id: units/works/egyptian-furniture-undated
+  field: production_context
+  claim_ids: [claim-c76c02952ee35e43]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶14）"
+evd-egyptian-hieroglyphs-008:
+  ku_id: units/terms/egyptian-hieroglyphs
+  field: etymology
+  claim_ids: [claim-3d533dbf4f4128d1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶4）"
+evd-erlitou-formation-chinese-civilization-005:
+  ku_id: units/publications/erlitou-formation-chinese-civilization
+  field: volume_issue
+  claim_ids: [claim-155a46f20e21f7e4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶1）"
+evd-glass-blowing-003:
+  ku_id: units/procedures/glass-blowing
+  field: period_developed
+  claim_ids: [claim-b2bf6dd6ebb37874]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶1）"
+evd-glass-vessel-bce1500-006:
+  ku_id: units/works/glass-vessel-bce1500
+  field: production_context
+  claim_ids: [claim-a64ecb630a2eeec9]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§埃及 ¶8）"
+evd-hetepheres-004:
+  ku_id: units/persons/hetepheres
+  field: name_original
+  claim_ids: [claim-efcd74db0aa3bc55]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶10）"
+evd-iron-in-sub-saharan-africa-005:
+  ku_id: units/publications/iron-in-sub-saharan-africa
+  field: volume_issue
+  claim_ids: [claim-a279bf1bb382f2ee]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§论文 ¶2）"
+evd-minoan-civilization-005:
+  ku_id: units/terms/minoan-civilization
+  field: translation_note
+  claim_ids: [claim-ace6cc3ecea09741]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶1）"
+evd-phoenicians-004:
+  ku_id: units/groups/phoenicians
+  field: period_active
+  claim_ids: [claim-240cf4c7678c1197]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文为同义改写，语义等价（§腓尼基 ¶1）"
+evd-sarah-allan-004:
+  ku_id: units/persons/sarah-allan
+  field: name_original
+  claim_ids: [claim-ba58fbdfcee6667b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§中国 ¶4）"
+evd-the-visual-arts-a-history-006:
+  ku_id: units/publications/the-visual-arts-a-history
+  field: edition
+  claim_ids: [claim-8fe8a1f4ef8eb204]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§著作 ¶2）"
+evd-tutankhamen-005:
+  ku_id: units/persons/tutankhamen
+  field: name_original
+  claim_ids: [claim-70a727c6aa02707e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "引文逐字含该值（§埃及 ¶11）"
+evd-assyrians-003:
+  ku_id: units/groups/assyrians
+  field: representation
+  claim_ids: [claim-0ea78d82970c785f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同段连续两句逐字给出该族群的两项作为，覆盖整值"
+evd-hittites-004:
+  ku_id: units/groups/hittites
+  field: representation
+  claim_ids: [claim-dccbf55ab1fc7dcf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "同段连续两句逐字给出该族群的两项作为，覆盖整值"
+evd-persians-003:
+  ku_id: units/groups/persians
+  field: representation
+  claim_ids: [claim-0bd0eb5cf3629bcc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "组合成员：本行只确认「波斯是最终征服整个地区的族群」，值的其余项由同组合其他成员确认"
+evd-persians-004:
+  ku_id: units/groups/persians
+  field: representation
+  claim_ids: [claim-0bd0eb5cf3629bcc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "组合成员：本行只确认「公元前539年征服巴比伦的具体时间」，值的其余项由同组合其他成员确认"
+evd-persians-005:
+  ku_id: units/groups/persians
+  field: representation
+  claim_ids: [claim-0bd0eb5cf3629bcc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "组合成员：本行只确认「大流士一世统治初期硬币刻国王肖像」，值的其余项由同组合其他成员确认"
+evd-phoenicians-005:
+  ku_id: units/groups/phoenicians
+  field: representation
+  claim_ids: [claim-f440f4daa0ddfd0d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "组合成员：本行只确认「船员、贸易商、殖民者三种已知身份」，值的其余项由同组合其他成员确认"
+evd-phoenicians-006:
+  ku_id: units/groups/phoenicians
+  field: representation
+  claim_ids: [claim-f440f4daa0ddfd0d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "组合成员：本行只确认「造船技艺与多种船型」，值的其余项由同组合其他成员确认"
+evd-phoenicians-007:
+  ku_id: units/groups/phoenicians
+  field: representation
+  claim_ids: [claim-f440f4daa0ddfd0d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "组合成员：本行只确认「发明首个字母文字系统的音标字母」，值的其余项由同组合其他成员确认"

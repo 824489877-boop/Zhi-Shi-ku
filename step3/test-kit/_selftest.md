@@ -89,6 +89,8 @@ change_log:
 
 | 方向与关系 | 关联知识元 | 语境与证据 |
 |---|---|---|
+| `successor_of` | 奥杜韦文化（`terms/oldowan.md`） | 奥杜韦之后的新式工具属阿舍利；阿舍利在奥杜韦工具制造逐渐衰落的时期开始传播（反向补边） [S1 §最早的工具 ¶4] |
+| `contains` | 手斧（`works/handaxe-bce1700000.md`） | 与「Mode 2」工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧（反向补边） [S1 §最早的工具 ¶4] |
 | `named_after` | 圣阿舍利（`places/saint-acheul.md`，待建） | 名字起源于法国亚眠的圣阿舍利郊区 [S1 §最早的工具 ¶4] |
 | `predecessor_of` | 莫斯特（`terms/mousterian.md`） | 莫斯特类型由阿舍利石器演变而来 [S1 §最早的工具 ¶5] |
 | `part_of` | Mode 1—Mode 5（`terms/mode-1-to-mode-5.md`） | Mode 1 用以与阿舍利石器 Mode 2 相区分 [S1 §最早的工具 ¶3] |
@@ -216,6 +218,12 @@ change_log:
 |---|---|---|
 | `instantiates` | [阿舍利](acheulean.md) | 图1.02 手斧属阿舍利工业的代表器形 [S1 §最早的工具 ¶4；图1.02 图注] |
 
+
+**与作品**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `instantiates` | 手斧（`works/handaxe-bce1700000.md`） | 图1.02 即阿舍利手斧（反向补边） [S1 图1.02 图注] |
 ## 验证状态
 
 单源（S1 图1.02 图注与 §最早的工具 ¶4–6），`unverified`——`visual_features` 与 `attribution_status` 两个核心字段未核，整卡按最低取值；这两项补齐前不到 `source_backed`。图像未见，`dimensions`、`collection_current` 亦未核。
@@ -315,6 +323,7 @@ change_log:
 
 | 方向与关系 | 关联知识元 | 语境与证据 |
 |---|---|---|
+| `exemplified_by` | 图1.01 奥杜韦砍斫器（`works/ch01-fig01-undated.md`） | 图1.01 为奥杜韦文化砍斫器（反向补边） [S1 图1.01 图注] |
 | `predecessor_of` | [阿舍利](acheulean.md) | 奥杜韦之后的新式工具属阿舍利；阿舍利在奥杜韦工具制造逐渐衰落的时期开始传播 [S1 §最早的工具 ¶4] |
 | `named_after` | 奥杜韦峡谷（`places/olduvai-gorge.md`） | 文化得名于坦桑尼亚的奥杜韦峡谷 [S1 §最早的工具 ¶2] |
 | `discovered_by` | 路易斯·利基（`persons/leakey.md`） | 在那里，考古学家路易斯·利基于 20 世纪 30 年代发现第一批这种类型的工具 [S1 §最早的工具 ¶2] |

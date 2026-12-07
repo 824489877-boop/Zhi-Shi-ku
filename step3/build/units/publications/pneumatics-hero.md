@@ -63,6 +63,12 @@ change_log:
 |---|---|---|
 | `authored_by` | [希罗](persons/hero-of-alexandria.md) | ¶9 列为希罗论著 [S1 §希腊手工艺品及发明 ¶9] |
 
+
+**与出版物**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `authored_by` | 菲隆（`persons/philon.md`） | ¶4 称水磨等「首次出现在他所著的《气体力学》」；书名与希罗著作重名，待核（反向补边） [S1 §拜占庭 ¶4] |
 ## 验证状态
 
 单源（S1），来源为第3章正文／图注，定位到节与段序。尚未进入证据判读层，`evidence_status` 为 `unverified`、`confidence` 为 `low`。来源未给的信息不据常识补写。

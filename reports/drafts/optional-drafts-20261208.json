@@ -1,0 +1,79 @@
+{
+ "from": "C:\\Users\\Administrator\\WorkBuddy\\2026-11-27-00-38-20\\my-agent-kds\\reports\\backlog-20261207.csv",
+ "level": "optional",
+ "count": 4,
+ "grades": {
+  "B": 2,
+  "C": 2
+ },
+ "modes": {
+  "exact": 4
+ },
+ "fails": [],
+ "items": [
+  {
+   "card": "assyrians",
+   "field": "representation",
+   "level": "optional",
+   "type": "group",
+   "value": "最有效地将铁用于军事用途；为士兵装备武器、战车和耐久材料制成的盔甲",
+   "scope": "source_claim",
+   "span": "§美索不达米亚 ¶22",
+   "span_card": "§美索不达米亚 ¶22",
+   "quote": "然而，亚述人是最有效地将铁用于军事用途的种族，他们还为士兵装备上武器、战车和耐久材料 制成的盔甲。",
+   "line": 89,
+   "mode": "exact",
+   "verbatim": true,
+   "grade": "B",
+   "reason": "片段命中 77%"
+  },
+  {
+   "card": "hittites",
+   "field": "representation",
+   "level": "optional",
+   "type": "group",
+   "value": "可能是第一个用铁制作武器的种族；首个在战争中成功运用战车的种族，卡迭石之战部署5000到6000辆战车",
+   "scope": "source_claim",
+   "span": "§美索不达米亚 ¶22",
+   "span_card": "§美索不达米亚 ¶22",
+   "quote": "赫梯人可能是第一个用铁制作武器的种族，从而使其军队与使用较软材料铜制作盾牌和武器的敌军相比更有军事优越性。赫梯人也是首个在战争中成功运用战车的种族，在公元前1274年对抗埃及人的卡迭石之战中，他们部署了5,000到6,000辆战车用于进攻。",
+   "line": 89,
+   "mode": "exact",
+   "verbatim": true,
+   "grade": "B",
+   "reason": "片段命中 67%"
+  },
+  {
+   "card": "persians",
+   "field": "representation",
+   "level": "optional",
+   "type": "group",
+   "value": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像",
+   "scope": "source_claim",
+   "span": "§美索不达米亚 ¶22、23、19",
+   "span_card": "§美索不达米亚 ¶22、23、19",
+   "quote": "继苏美尔人之后，其他种族也被吸引到美索不达米亚平原上，他们之中有阿卡德人、巴比伦人、赫梯人（定居在安纳托利亚）、亚述人和最终征服整个地区的波斯人。",
+   "line": 89,
+   "mode": "exact",
+   "verbatim": true,
+   "grade": "C",
+   "reason": "片段命中 15%"
+  },
+  {
+   "card": "phoenicians",
+   "field": "representation",
+   "level": "optional",
+   "type": "group",
+   "value": "作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统",
+   "scope": "source_claim",
+   "span": "§腓尼基 ¶1–2、8",
+   "span_card": "§腓尼基 ¶1–2、8",
+   "quote": "定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。他们占领了西部地区，即如今的黎巴嫩以及叙利亚和以色列部分地区。腓尼基人作为船员、贸易商和殖民者而为人熟知。",
+   "line": 95,
+   "mode": "exact",
+   "verbatim": true,
+   "grade": "C",
+   "reason": "片段命中 23%"
+  }
+ ]
+}

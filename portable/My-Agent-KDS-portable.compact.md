@@ -2,7 +2,7 @@
 
 > 用法：整份粘贴为系统提示词，再逐条发送来源文本。
 > 本文件只定义结构与判定规则，**不含任何史实**；知识内容必须来自你提供的来源。
-> 指纹 `d569e101c9e4`｜类型 14 类｜子类 123 个｜内容字段 166 个｜知识主体小节 86 个｜元数据 23 个｜谓词 97 个｜证据 9 列
+> 指纹 `50993331843a`｜类型 14 类｜子类 123 个｜内容字段 166 个｜知识主体小节 86 个｜元数据 23 个｜谓词 105 个｜证据 9 列
 
 ---
 
@@ -102,11 +102,11 @@ frontmatter 只放身份与治理，23 个字段：
 
 ## 5 关系
 
-谓词只能取受控表，共 97 个：
+谓词只能取受控表，共 105 个：
 
-`associated_institution`、`associated_person`、`associated_work`、`author_of`、`authored_by`、`challenged_by`、`challenges_claim`、`cited_by`、`cites`、`commentary_by`、`commentator_on`、`commissioned_by`、`commissioner_of`、`compiled_by`、`compiler_of`、`contains`、`contributed_by`、`contributor_to`、`created_by`、`creator_of`、`derived_from`、`disambiguates`、`exemplified_by`、`has_subject`、`host_of`、`hosted_by`、`illustrated_by`、`illustrator_of`、`includes_unit`、`influenced`、`influenced_by`、`instantiates`、`introduced_by`、`introducer_of`、`located_at`、`location_of`、`member_of`、`merged_into`、`name_authority_for`、`occurred_at`、`operated_by`、`operates`、`operationalized_by`、`operationalizes`、`part_of`、`popularized_by`、`popularizer_of`、`predecessor_of`、`procedure_used_by`、`published_by`、`publisher_of`、`renamed_from`、`replaces`、`same_as`、`scene_of`、`source_of`、`subject_of`、`successor_of`、`supported_by`、`supports_claim`、`text_author_of`、`text_authored_by`、`translation_of`、`uses_procedure`、`variant_of`、`visualized_in`、`visualizes`、`patronized_by`、`patron_of`、`installed_at`、`installation_of`、`trained_by`、`trainer_of`、`employed_by`、`employer_of`、`friend_of`、`supplied_by`、`supplier_of`、`held_by`、`holder_of`、`acquired_by`、`acquirer_of`、`advised_by`、`adviser_of`、`spouse_of`、`educated_at`、`alumnus_of`、`owned_by`、`owner_of`、`named_after`、`name_source_of`、`excavated_at`、`excavation_site_of`、`discovered_by`、`discoverer_of`、`produced_at`、`production_site_of`
+`associated_institution`、`associated_person`、`associated_work`、`author_of`、`authored_by`、`challenged_by`、`challenges_claim`、`cited_by`、`cites`、`commentary_by`、`commentator_on`、`commissioned_by`、`commissioner_of`、`compiled_by`、`compiler_of`、`contains`、`contributed_by`、`contributor_to`、`created_by`、`creator_of`、`derived_from`、`disambiguates`、`exemplified_by`、`has_subject`、`host_of`、`hosted_by`、`illustrated_by`、`illustrator_of`、`includes_unit`、`influenced`、`influenced_by`、`instantiates`、`introduced_by`、`introducer_of`、`located_at`、`location_of`、`member_of`、`merged_into`、`name_authority_for`、`occurred_at`、`operated_by`、`operates`、`operationalized_by`、`operationalizes`、`part_of`、`popularized_by`、`popularizer_of`、`predecessor_of`、`procedure_used_by`、`published_by`、`publisher_of`、`renamed_from`、`replaces`、`same_as`、`scene_of`、`source_of`、`subject_of`、`successor_of`、`supported_by`、`supports_claim`、`text_author_of`、`text_authored_by`、`translation_of`、`uses_procedure`、`variant_of`、`visualized_in`、`visualizes`、`patronized_by`、`patron_of`、`installed_at`、`installation_of`、`trained_by`、`trainer_of`、`employed_by`、`employer_of`、`friend_of`、`supplied_by`、`supplier_of`、`held_by`、`holder_of`、`acquired_by`、`acquirer_of`、`advised_by`、`adviser_of`、`spouse_of`、`educated_at`、`alumnus_of`、`owned_by`、`owner_of`、`named_after`、`name_source_of`、`excavated_at`、`excavation_site_of`、`discovered_by`、`discoverer_of`、`produced_at`、`production_site_of`、`associated_person`、`associated_work`、`associated_institution`、`variant_of`、`dated_to`、`dated_from`、`renamed_to`、`renamed_from`
 
-本域补充的 30 个必须成对使用，方向不得反。
+本域补充的 38 个必须成对使用，方向不得反。
 
 每条关系写全：`relation_type`、`target`、`relation_source`、`review_status`，以及 `evidence_ref` 或 `needs_evidence`。
 共现、同章、同标签、正文链接都不是关系。

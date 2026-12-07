@@ -1,10 +1,10 @@
 # 第四步 · 硬案例词典
 
-> 33 个真实出现过的歧义对象，逐条给强制裁决。这些不是示例卡，是判定规则的判例。
+> 34 个真实出现过的歧义对象，逐条给强制裁决。这些不是示例卡，是判定规则的判例。
 >
 > 类型目录：`catalog/types.json`｜域画像：`profile/design-history.json`｜裁决输入：`step4/inputs/*.json`
 >
-> 生成器：`step4/boundary.py`｜输入指纹：`b09b6e0a3766`
+> 生成器：`step4/boundary.py`｜输入指纹：`f45568936161`
 
 ## 一、总览
 
@@ -34,6 +34,7 @@
 | `material/ceramic` | 1 |
 | `publication/edited_volume` | 1 |
 | `procedure/design_method` | 1 |
+| `institution/workshop` | 1 |
 ## 二、逐条
 
 | # | 对象 | 候选 | 裁决 | 判据 | 出处 |
@@ -71,6 +72,7 @@
 | H31 | 《Patrons and Painters》（源卡作 archive） | `archive`／`publication` | `publication/monograph` | 已刊行、有出版与版本信息的书，按本契约归 publication；源卡归 archive 属旧范式遗留。archive 只收未刊、需档号或叶码定位的材料。迁移时改类型并保留原证据。 | cards:11-archive-patrons-and-painters.md |
 | H32 | 已编校出版的通信集 | `archive`／`publication` | `publication/edited_volume` | 有编者与版次的通信集是出版物；未刊原件、单封信归 archive。判断只看出版状态，不看主题是不是「通信」。 | cards:12-archive-montaiglon-academy-correspondence.md |
 | H33 | 委托契约程序 | `procedure`／`event` | `procedure/design_method` | 可重复的缔约做法，有角色、协商事项与产出，归 procedure；某一次具体委托的谈判与签署才是 event。 | cards:15-procedure-commission-contracting.md |
+| H34 | 莫卧儿宫廷工坊（阿克巴、贾汉吉、沙贾汗） | `institution`／`place`／`procedure` | `institution/workshop` | H03 的对照例：源内明说「为艺术家设置宫廷工坊」「皇室主导工艺品制造」，有成员（艺术家）与职务（君主委派、连续三世设立），归 institution/workshop。世袭职位不改变机构身份——它不是只有地名与产出的生产点，而是持续用工与委派的組織。宫廷驻地另建 place，工坊产品另建 work，用 located_at／produced_at 连接；判断次序仍是先看成员与职务，再看形制，最后才按空间归 place。 | ch07:L394、cards:step3/build/units/institutions/akbar-2.md |
 ---
 
 ## 三、复用规则

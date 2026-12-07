@@ -64,6 +64,13 @@ change_log:
 |---|---|---|
 | `creator_of` | [汽转球](works/aeolipile-undated.md) | 汽转球最初由希罗设计 [S1 图3.03 图注] |
 
+
+**与人物**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `author_of` | 《气体力学》（`publications/pneumatics-hero.md`） | ¶9 列为希罗论著（反向补边） [S1 §希腊手工艺品及发明 ¶9] |
+| `author_of` | 《力学》（`publications/mechanics-hero.md`） | ¶9 列为希罗论著（反向补边） [S1 §希腊手工艺品及发明 ¶9] |
 ## 验证状态
 
 单源（S1），来源为第3章正文／图注，定位到节与段序。尚未进入证据判读层，`evidence_status` 为 `unverified`、`confidence` 为 `low`。来源未给的信息不据常识补写。

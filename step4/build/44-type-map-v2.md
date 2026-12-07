@@ -4,7 +4,7 @@
 >
 > 类型目录：`catalog/types.json`｜域画像：`profile/design-history.json`｜裁决输入：`step4/inputs/*.json`
 >
-> 生成器：`step4/boundary.py`｜输入指纹：`b09b6e0a3766`
+> 生成器：`step4/boundary.py`｜输入指纹：`f45568936161`
 
 ## 一、总量
 

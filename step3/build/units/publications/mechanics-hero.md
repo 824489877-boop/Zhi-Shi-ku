@@ -62,6 +62,12 @@ change_log:
 |---|---|---|
 | `authored_by` | [希罗](persons/hero-of-alexandria.md) | ¶9 列为希罗论著 [S1 §希腊手工艺品及发明 ¶9] |
 
+
+**与出版物**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `derived_from` | 螺旋压榨机（`works/screw-press-undated.md`） | 见希罗《力学》（反向补边） [S1 §希腊手工艺品及发明 ¶9] |
 ## 验证状态
 
 单源（S1），来源为第3章正文／图注，定位到节与段序。尚未进入证据判读层，`evidence_status` 为 `unverified`、`confidence` 为 `low`。来源未给的信息不据常识补写。

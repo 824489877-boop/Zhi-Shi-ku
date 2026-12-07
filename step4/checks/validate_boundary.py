@@ -17,6 +17,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -172,27 +173,51 @@ def main() -> int:
     return 0
 
 
+def _chapter_lines(kind: str) -> list[str] | None:
+    """chNN:Lx 引用任意章；ch01 仍走 Ctx 已加载的那份，避免重复读盘。"""
+    m = re.fullmatch(r"ch(\d{2})", kind)
+    if not m:
+        return None
+    p = PKG / "step3" / "source" / f"chapter-{m.group(1)}.md"
+    return p.read_text(encoding="utf-8").splitlines() if p.exists() else None
+
+
+def _line_of(loc: str, lines: list[str]) -> str | None:
+    m = re.fullmatch(r"L(\d+)", loc)
+    if not m or not (1 <= int(m.group(1)) <= len(lines)):
+        return None
+    return lines[int(m.group(1)) - 1]
+
+
 def ref_ok(ctx: Ctx, ref: str) -> bool:
     kind, _, loc = ref.partition(":")
     if kind == "ch01":
-        if not loc.startswith("L"):
-            return False
-        n = int(loc[1:])
-        return 1 <= n <= len(ctx.ch_lines) and bool(ctx.ch_lines[n - 1].strip())
+        line = _line_of(loc, ctx.ch_lines)
+        return bool(line and line.strip())
+    lines = _chapter_lines(kind)
+    if lines is not None:
+        line = _line_of(loc, lines)
+        return bool(line and line.strip())
     if kind == "cards":
-        return any(c["file"] == loc for c in ctx.src["pnp_cards"])
+        if any(c["file"] == loc for c in ctx.src["pnp_cards"]):
+            return True
+        p = PKG / loc
+        return p.is_file() and p.suffix == ".md"
     return False
 
 
 def quote_ok(ctx: Ctx, ref: str, quote: str) -> bool:
     kind, _, loc = ref.partition(":")
-    if kind == "ch01":
-        line = ctx.ch_lines[int(loc[1:]) - 1]
+    line = _line_of(loc, ctx.ch_lines if kind == "ch01" else (_chapter_lines(kind) or []))
+    if line is not None:
         return quote in line
     for c in ctx.src["pnp_cards"]:
         if c["file"] == loc:
             hay = " ".join(c["h2"] + c["h3"] + c["table_headers"])
             return quote in hay
+    p = PKG / loc
+    if p.is_file() and p.suffix == ".md":
+        return quote in p.read_text(encoding="utf-8")
     return False
 
 

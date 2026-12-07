@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """运行时第四件：汇总裁决。
 
-一条命令跑完全部 16 项「重算后是否与磁盘一致」、7 项门禁与 1 项反测，出一张表。
+一条命令跑完全部 17 项「重算后是否与磁盘一致」、7 项门禁、1 项关系门禁与 1 项反测，出一张表。
 任何一项非零退出，本脚本也非零退出——它就是给「我现在能不能说这版是干净的」
 这个问题一个可执行的答案。
 
@@ -41,6 +41,7 @@ GEN = [
     ("step5/admission.py", ["step5/admission.py", "--check"], "生成物"),
     ("step6/evidence.py", ["step6/evidence.py", "--check"], "生成物"),
     ("step6/status.py", ["step6/status.py", "--check"], "生成物"),
+    ("step6/relation_reviews.py", ["step6/relation_reviews.py", "--check"], "生成物"),
     ("index.py", ["index.py", "--check"], "生成物"),
     ("graph.py", ["graph.py", "--check"], "生成物"),
     ("structure_build.py", ["structure_build.py", "--check"], "生成物"),
@@ -55,6 +56,7 @@ GATE = [
     ("validate_boundary", ["step4/checks/validate_boundary.py"], "门禁"),
     ("validate_catalog", ["step5/checks/validate_catalog.py"], "门禁"),
     ("validate_evidence", ["step6/checks/validate_evidence.py"], "门禁"),
+    ("validate_relations", ["step6/checks/validate_relations.py"], "门禁"),
     ("validate_registry", ["step6/checks/validate_registry.py"], "门禁"),
     ("selftest_fingerprint", ["step6/checks/selftest_fingerprint.py"], "反测"),
 ]

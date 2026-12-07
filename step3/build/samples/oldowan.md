@@ -85,6 +85,7 @@ change_log:
 
 | 方向与关系 | 关联知识元 | 语境与证据 |
 |---|---|---|
+| `exemplified_by` | 图1.01 奥杜韦砍斫器（`works/ch01-fig01-undated.md`） | 图1.01 为奥杜韦文化砍斫器（反向补边） [S1 图1.01 图注] |
 | `predecessor_of` | [阿舍利](acheulean.md) | 奥杜韦之后的新式工具属阿舍利；阿舍利在奥杜韦工具制造逐渐衰落的时期开始传播 [S1 §最早的工具 ¶4] |
 | `named_after` | 奥杜韦峡谷（`places/olduvai-gorge.md`） | 文化得名于坦桑尼亚的奥杜韦峡谷 [S1 §最早的工具 ¶2] |
 | `discovered_by` | 路易斯·利基（`persons/leakey.md`） | 在那里，考古学家路易斯·利基于 20 世纪 30 年代发现第一批这种类型的工具 [S1 §最早的工具 ¶2] |

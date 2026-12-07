@@ -3,8 +3,8 @@
  "stats": {
   "cards": 1552,
   "claims": 6101,
-  "evidence": 5992,
-  "relations": 140,
+  "evidence": 6020,
+  "relations": 171,
   "terms": 45298,
   "types": {
    "concept": 2,
@@ -254,8 +254,8 @@
    "soft_gaps": 0,
    "claims": 13,
    "evidence": 13,
-   "relations": 4,
-   "tokens": 298
+   "relations": 6,
+   "tokens": 300
   },
   {
    "slug": "achimota-college",
@@ -325,8 +325,8 @@
    "soft_gaps": 6,
    "claims": 3,
    "evidence": 3,
-   "relations": 0,
-   "tokens": 66
+   "relations": 1,
+   "tokens": 68
   },
   {
    "slug": "adam-lucas-2",
@@ -593,7 +593,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 77
   },
@@ -1263,7 +1263,7 @@
    "soft_gaps": 7,
    "claims": 3,
    "evidence": 3,
-   "relations": 1,
+   "relations": 2,
    "tokens": 48
   },
   {
@@ -2270,7 +2270,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 3,
-   "evidence": 2,
+   "evidence": 3,
    "relations": 0,
    "tokens": 85
   },
@@ -3048,7 +3048,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 93
   },
@@ -3299,12 +3299,12 @@
     "斜缘碗"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 6,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 87
   },
@@ -4388,7 +4388,7 @@
    "soft_gaps": 8,
    "claims": 3,
    "evidence": 3,
-   "relations": 0,
+   "relations": 1,
    "tokens": 33
   },
   {
@@ -5309,7 +5309,7 @@
    "soft_gaps": 0,
    "claims": 14,
    "evidence": 11,
-   "relations": 1,
+   "relations": 2,
    "tokens": 306
   },
   {
@@ -5367,7 +5367,7 @@
    "soft_gaps": 0,
    "claims": 15,
    "evidence": 11,
-   "relations": 5,
+   "relations": 6,
    "tokens": 265
   },
   {
@@ -5395,7 +5395,7 @@
    "soft_gaps": 0,
    "claims": 15,
    "evidence": 12,
-   "relations": 3,
+   "relations": 4,
    "tokens": 265
   },
   {
@@ -11294,7 +11294,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 79
   },
@@ -12550,7 +12550,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 112
   },
@@ -12739,12 +12739,12 @@
     "楔形文字"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 2,
    "claims": 9,
-   "evidence": 7,
+   "evidence": 8,
    "relations": 1,
    "tokens": 294
   },
@@ -12917,7 +12917,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 72
   },
@@ -13479,7 +13479,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 73
   },
@@ -14857,7 +14857,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 6,
-   "evidence": 5,
+   "evidence": 6,
    "relations": 0,
    "tokens": 248
   },
@@ -14885,7 +14885,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 8,
-   "evidence": 7,
+   "evidence": 8,
    "relations": 0,
    "tokens": 164
   },
@@ -15306,8 +15306,8 @@
    "soft_gaps": 1,
    "claims": 5,
    "evidence": 5,
-   "relations": 3,
-   "tokens": 165
+   "relations": 4,
+   "tokens": 166
   },
   {
    "slug": "enid-marx",
@@ -15470,12 +15470,12 @@
     "二里头"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 5,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 93
   },
@@ -17034,7 +17034,7 @@
    "derived": true,
    "soft_gaps": 8,
    "claims": 3,
-   "evidence": 2,
+   "evidence": 3,
    "relations": 0,
    "tokens": 71
   },
@@ -17060,7 +17060,7 @@
    "derived": true,
    "soft_gaps": 6,
    "claims": 6,
-   "evidence": 5,
+   "evidence": 6,
    "relations": 0,
    "tokens": 199
   },
@@ -18134,8 +18134,8 @@
    "soft_gaps": 0,
    "claims": 12,
    "evidence": 12,
-   "relations": 3,
-   "tokens": 418
+   "relations": 4,
+   "tokens": 421
   },
   {
    "slug": "handicraft",
@@ -18699,7 +18699,7 @@
    "soft_gaps": 5,
    "claims": 5,
    "evidence": 5,
-   "relations": 1,
+   "relations": 3,
    "tokens": 72
   },
   {
@@ -18724,7 +18724,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 144
   },
@@ -19029,7 +19029,7 @@
    "derived": true,
    "soft_gaps": 1,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 150
   },
@@ -19271,8 +19271,8 @@
    "soft_gaps": 1,
    "claims": 6,
    "evidence": 5,
-   "relations": 2,
-   "tokens": 179
+   "relations": 3,
+   "tokens": 180
   },
   {
    "slug": "homo-sapiens",
@@ -19298,8 +19298,8 @@
    "soft_gaps": 1,
    "claims": 5,
    "evidence": 5,
-   "relations": 2,
-   "tokens": 200
+   "relations": 4,
+   "tokens": 207
   },
   {
    "slug": "horseshoe-undated",
@@ -20270,12 +20270,12 @@
     "冶铁"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 5,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 89
   },
@@ -21089,7 +21089,7 @@
    "soft_gaps": 0,
    "claims": 13,
    "evidence": 12,
-   "relations": 2,
+   "relations": 3,
    "tokens": 271
   },
   {
@@ -24242,7 +24242,7 @@
    "soft_gaps": 6,
    "claims": 5,
    "evidence": 5,
-   "relations": 1,
+   "relations": 2,
    "tokens": 113
   },
   {
@@ -25118,8 +25118,8 @@
    "soft_gaps": 7,
    "claims": 3,
    "evidence": 3,
-   "relations": 1,
-   "tokens": 53
+   "relations": 2,
+   "tokens": 54
   },
   {
    "slug": "mechanike-syntaxis",
@@ -25329,7 +25329,7 @@
    "soft_gaps": 3,
    "claims": 9,
    "evidence": 8,
-   "relations": 3,
+   "relations": 4,
    "tokens": 231
   },
   {
@@ -25496,8 +25496,8 @@
    "soft_gaps": 8,
    "claims": 5,
    "evidence": 5,
-   "relations": 0,
-   "tokens": 112
+   "relations": 1,
+   "tokens": 113
   },
   {
    "slug": "miguel-cervantes",
@@ -25615,7 +25615,7 @@
    "derived": true,
    "soft_gaps": 7,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 85
   },
@@ -26770,8 +26770,8 @@
    "soft_gaps": 3,
    "claims": 9,
    "evidence": 8,
-   "relations": 3,
-   "tokens": 284
+   "relations": 5,
+   "tokens": 289
   },
   {
    "slug": "neue-jugend",
@@ -27557,8 +27557,8 @@
    "soft_gaps": 0,
    "claims": 13,
    "evidence": 13,
-   "relations": 4,
-   "tokens": 308
+   "relations": 5,
+   "tokens": 312
   },
   {
    "slug": "olduvai-gorge",
@@ -28126,8 +28126,8 @@
    "soft_gaps": 3,
    "claims": 10,
    "evidence": 8,
-   "relations": 2,
-   "tokens": 203
+   "relations": 3,
+   "tokens": 207
   },
   {
    "slug": "papyrus",
@@ -28483,7 +28483,7 @@
    "derived": true,
    "soft_gaps": 2,
    "claims": 3,
-   "evidence": 2,
+   "evidence": 5,
    "relations": 0,
    "tokens": 108
   },
@@ -28579,8 +28579,8 @@
    "soft_gaps": 5,
    "claims": 6,
    "evidence": 6,
-   "relations": 2,
-   "tokens": 94
+   "relations": 3,
+   "tokens": 98
   },
   {
    "slug": "phoenicia",
@@ -28657,7 +28657,7 @@
    "derived": true,
    "soft_gaps": 1,
    "claims": 5,
-   "evidence": 3,
+   "evidence": 7,
    "relations": 0,
    "tokens": 176
   },
@@ -28901,7 +28901,7 @@
    "soft_gaps": 8,
    "claims": 4,
    "evidence": 4,
-   "relations": 1,
+   "relations": 2,
    "tokens": 80
   },
   {
@@ -29096,7 +29096,7 @@
    "soft_gaps": 0,
    "claims": 13,
    "evidence": 12,
-   "relations": 4,
+   "relations": 5,
    "tokens": 324
   },
   {
@@ -30089,8 +30089,8 @@
    "soft_gaps": 8,
    "claims": 6,
    "evidence": 6,
-   "relations": 0,
-   "tokens": 129
+   "relations": 2,
+   "tokens": 130
   },
   {
    "slug": "roman-square-capitals-undated",
@@ -30719,7 +30719,7 @@
    "derived": true,
    "soft_gaps": 5,
    "claims": 4,
-   "evidence": 3,
+   "evidence": 4,
    "relations": 0,
    "tokens": 97
   },
@@ -32720,8 +32720,8 @@
    "soft_gaps": 4,
    "claims": 7,
    "evidence": 5,
-   "relations": 1,
-   "tokens": 262
+   "relations": 2,
+   "tokens": 263
   },
   {
    "slug": "sumerbank",
@@ -33351,12 +33351,12 @@
     "艺术史"
    ],
    "doc_id": "ch02",
-   "evidence_status": "unverified",
+   "evidence_status": "source_backed",
    "confidence": "low",
    "derived": true,
    "soft_gaps": 4,
    "claims": 6,
-   "evidence": 5,
+   "evidence": 6,
    "relations": 0,
    "tokens": 52
   },
@@ -34160,7 +34160,7 @@
    "derived": true,
    "soft_gaps": 4,
    "claims": 5,
-   "evidence": 4,
+   "evidence": 5,
    "relations": 0,
    "tokens": 110
   },
@@ -34855,7 +34855,7 @@
    "soft_gaps": 6,
    "claims": 3,
    "evidence": 3,
-   "relations": 0,
+   "relations": 1,
    "tokens": 71
   },
   {
@@ -67288,6 +67288,18 @@
   {
    "from": "units/terms/oldowan",
    "card": "oldowan",
+   "predicate": "exemplified_by",
+   "group": "与术语",
+   "to": "works/ch01-fig01-undated.md",
+   "to_name": "图1.01 奥杜韦砍斫器",
+   "pending": false,
+   "note": "图1.01 为奥杜韦文化砍斫器（反向补边） [S1 图1.01 图注]",
+   "to_ku": "works/ch01-fig01-undated",
+   "built": true
+  },
+  {
+   "from": "units/terms/oldowan",
+   "card": "oldowan",
    "predicate": "predecessor_of",
    "group": "与术语",
    "to": "acheulean.md",
@@ -67331,6 +67343,30 @@
    "pending": false,
    "note": "奥杜韦工具另一个更具时代感的名称是 Mode 1 [S1 §最早的工具 ¶3]",
    "to_ku": "terms/mode-1-to-mode-5",
+   "built": true
+  },
+  {
+   "from": "units/terms/acheulean",
+   "card": "acheulean",
+   "predicate": "successor_of",
+   "group": "与术语",
+   "to": "terms/oldowan.md",
+   "to_name": "奥杜韦文化",
+   "pending": false,
+   "note": "奥杜韦之后的新式工具属阿舍利；阿舍利在奥杜韦工具制造逐渐衰落的时期开始传播（反向补边） [S1 §最早的工具 ¶4]",
+   "to_ku": "terms/oldowan",
+   "built": true
+  },
+  {
+   "from": "units/terms/acheulean",
+   "card": "acheulean",
+   "predicate": "contains",
+   "group": "与术语",
+   "to": "works/handaxe-bce1700000.md",
+   "to_name": "手斧",
+   "pending": false,
+   "note": "与「Mode 2」工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧（反向补边） [S1 §最早的工具 ¶4]",
+   "to_ku": "works/handaxe-bce1700000",
    "built": true
   },
   {
@@ -67394,6 +67430,18 @@
    "built": true
   },
   {
+   "from": "units/works/ch01-fig02-bce500000",
+   "card": "ch01-fig02-bce500000",
+   "predicate": "instantiates",
+   "group": "与作品",
+   "to": "works/handaxe-bce1700000.md",
+   "to_name": "手斧",
+   "pending": false,
+   "note": "图1.02 即阿舍利手斧（反向补边） [S1 图1.02 图注]",
+   "to_ku": "works/handaxe-bce1700000",
+   "built": true
+  },
+  {
    "from": "units/taxons/homo-habilis",
    "card": "homo-habilis",
    "predicate": "predecessor_of",
@@ -67415,6 +67463,30 @@
    "pending": false,
    "note": "与其相关的奥杜韦工具由利基在奥杜韦峡谷首次发现 [S1 §最早的工具 ¶2]",
    "to_ku": "persons/leakey",
+   "built": true
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "card": "homo-sapiens",
+   "predicate": "contains",
+   "group": "与分类单元",
+   "to": "taxons/homo-neanderthalensis.md",
+   "to_name": "穴居人",
+   "pending": false,
+   "note": "穴居人是现代人或智人的一个亚种群（源内措辞；按域内层属关系处理，不作生物分类断言）（反向补边） [S1 §最早的工具 ¶7]",
+   "to_ku": "taxons/homo-neanderthalensis",
+   "built": true
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "card": "homo-sapiens",
+   "predicate": "creator_of",
+   "group": "与分类单元",
+   "to": "works/ch01-fig03-bce37000.md",
+   "to_name": "图1.03 奥瑞纳 Mode 4 长火石刀",
+   "pending": false,
+   "note": "在那段时期迁徙到欧洲的智人制造了这些工具（反向补边） [S1 §最早的工具 ¶8]",
+   "to_ku": "works/ch01-fig03-bce37000",
    "built": true
   },
   {
@@ -67444,12 +67516,24 @@
   {
    "from": "units/taxons/homo-neanderthalensis",
    "card": "homo-neanderthalensis",
+   "predicate": "creator_of",
+   "group": "与分类单元",
+   "to": "terms/mousterian.md",
+   "to_name": "莫斯特",
+   "pending": false,
+   "note": "这种技术与穴居人有关（反向补边） [S1 §最早的工具 ¶7]",
+   "to_ku": "terms/mousterian",
+   "built": true
+  },
+  {
+   "from": "units/taxons/homo-neanderthalensis",
+   "card": "homo-neanderthalensis",
    "predicate": "part_of",
    "group": "与分类单元",
    "to": "taxons/homo-sapiens.md",
    "to_name": "智人",
    "pending": false,
-   "note": "穴居人是现代人或智人的一个亚种群 [S1 §最早的工具 ¶7]",
+   "note": "穴居人是现代人或智人的一个亚种群（源内措辞；按域内层属关系处理，不作生物分类断言） [S1 §最早的工具 ¶7]",
    "to_ku": "taxons/homo-sapiens",
    "built": true
   },
@@ -67610,6 +67694,18 @@
    "built": false
   },
   {
+   "from": "units/terms/jomon",
+   "card": "jomon",
+   "predicate": "contains",
+   "group": "与术语",
+   "to": "works/pot-bce12000.md",
+   "to_name": "陶罐",
+   "pending": false,
+   "note": "可以说绳文陶罐代表的是早期工艺而不是工具制造（反向补边） [S1 §最早的工具 ¶15]",
+   "to_ku": "works/pot-bce12000",
+   "built": true
+  },
+  {
    "from": "units/terms/stone-age",
    "card": "stone-age",
    "predicate": "includes_unit",
@@ -67660,6 +67756,18 @@
   {
    "from": "units/terms/paleolithic",
    "card": "paleolithic",
+   "predicate": "contains",
+   "group": "与术语",
+   "to": "works/cave-painting-bce40000.md",
+   "to_name": "洞穴壁画",
+   "pending": false,
+   "note": "学者们将它们的起源归于旧石器时代晚期（反向补边） [S1 §洞穴和岩石绘画 ¶2]",
+   "to_ku": "works/cave-painting-bce40000",
+   "built": true
+  },
+  {
+   "from": "units/terms/paleolithic",
+   "card": "paleolithic",
    "predicate": "part_of",
    "group": "与术语",
    "to": "terms/stone-age.md",
@@ -67679,6 +67787,18 @@
    "pending": false,
    "note": "旧石器时代从 200 万年前延伸到公元前 10000 年，中石器时代自公元前 10000 年起 [S1 §最早的工具 ¶11]",
    "to_ku": "terms/mesolithic",
+   "built": true
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "card": "mesolithic",
+   "predicate": "contains",
+   "group": "与术语",
+   "to": "works/adze-bce7000.md",
+   "to_name": "扁斧",
+   "pending": false,
+   "note": "在中欧，扁斧从中石器时代后期一直被使用，在早期东南亚文化中也有使用（反向补边） [S1 §最早的工具 ¶13]",
+   "to_ku": "works/adze-bce7000",
    "built": true
   },
   {
@@ -67715,6 +67835,30 @@
    "pending": false,
    "note": "新石器时代为公元前 7000 年到公元前 2300 年 [S1 §最早的工具 ¶11]",
    "to_ku": "terms/neolithic",
+   "built": true
+  },
+  {
+   "from": "units/terms/neolithic",
+   "card": "neolithic",
+   "predicate": "exemplified_by",
+   "group": "与术语",
+   "to": "works/ch01-fig04-bce3500.md",
+   "to_name": "图1.04 绿岩斧",
+   "pending": false,
+   "note": "新石器时代，公元前 3500—公元前 2100 年（反向补边） [S1 图1.04 图注]",
+   "to_ku": "works/ch01-fig04-bce3500",
+   "built": true
+  },
+  {
+   "from": "units/terms/neolithic",
+   "card": "neolithic",
+   "predicate": "contains",
+   "group": "与术语",
+   "to": "works/sickle-18000bp.md",
+   "to_name": "镰刀",
+   "pending": false,
+   "note": "在新石器时代末期，无论是用来敲击或捣碎的锤子状物品，抑或是狩猎所用的箭头等火石工具都很普遍（反向补边） [S1 §最早的工具 ¶14]",
+   "to_ku": "works/sickle-18000bp",
    "built": true
   },
   {
@@ -67763,6 +67907,18 @@
    "pending": false,
    "note": "与「Mode 2」工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧 [S1 §最早的工具 ¶4]",
    "to_ku": "terms/acheulean",
+   "built": true
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "card": "handaxe-bce1700000",
+   "predicate": "variant_of",
+   "group": "与作品",
+   "to": "works/ch01-fig01-undated.md",
+   "to_name": "图1.01 奥杜韦砍斫器",
+   "pending": false,
+   "note": "同为石核类砍斫工具，阿舍利在手斧上另加两面对称处理（反向补边） [S1 §最早的工具 ¶5]",
+   "to_ku": "works/ch01-fig01-undated",
    "built": true
   },
   {
@@ -67922,6 +68078,18 @@
    "built": true
   },
   {
+   "from": "units/works/ch01-fig04-bce3500",
+   "card": "ch01-fig04-bce3500",
+   "predicate": "variant_of",
+   "group": "与作品",
+   "to": "works/adze-bce7000.md",
+   "to_name": "扁斧",
+   "pending": false,
+   "note": "湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一（反向补边） [S1 §最早的工具 ¶13]",
+   "to_ku": "works/adze-bce7000",
+   "built": true
+  },
+  {
    "from": "units/works/ch01-fig05-bce5000",
    "card": "ch01-fig05-bce5000",
    "predicate": "instantiates",
@@ -67931,6 +68099,18 @@
    "pending": false,
    "note": "陶制炊具，早期绳文文化时期 [S1 图1.05 图注]",
    "to_ku": "terms/jomon",
+   "built": true
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "card": "ch01-fig05-bce5000",
+   "predicate": "instantiates",
+   "group": "与作品",
+   "to": "works/pot-bce12000.md",
+   "to_name": "陶罐",
+   "pending": false,
+   "note": "图1.05 为早期绳文文化时期的陶制炊具（反向补边） [S1 图1.05 图注]",
+   "to_ku": "works/pot-bce12000",
    "built": true
   },
   {
@@ -67956,6 +68136,18 @@
    "note": "这是对黏土这一材料的成功运用 [S1 §最早的工具 ¶15]",
    "to_ku": "procedures/pottery",
    "built": false
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "card": "pot-bce12000",
+   "predicate": "variant_of",
+   "group": "与作品",
+   "to": "works/ch01-fig05-bce5000.md",
+   "to_name": "图1.05 陶制炊具",
+   "pending": false,
+   "note": "陶罐作为满足人类需求的新型器物，在设计上有所突破（反向补边） [S1 §最早的工具 ¶15]",
+   "to_ku": "works/ch01-fig05-bce5000",
+   "built": true
   },
   {
    "from": "units/works/pot-bce12000",
@@ -68243,6 +68435,18 @@
    "pending": false,
    "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料 [S1 §最早的工具 ¶13]",
    "to_ku": "materials/greenstone",
+   "built": true
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "card": "english-lake-district",
+   "predicate": "location_of",
+   "group": "与地点",
+   "to": "works/ch01-fig04-bce3500.md",
+   "to_name": "图1.04 绿岩斧",
+   "pending": false,
+   "note": "在英国湖区，绿岩为兰代尔斧子制造提供原材料（反向补边） [S1 §最早的工具 ¶13]",
+   "to_ku": "works/ch01-fig04-bce3500",
    "built": true
   },
   {
@@ -68666,9 +68870,21 @@
    "built": true
   },
   {
+   "from": "units/terms/sumer",
+   "card": "sumer",
+   "predicate": "creator_of",
+   "group": "与术语",
+   "to": "terms/cuneiform.md",
+   "to_name": "楔形文字",
+   "pending": false,
+   "note": "苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明（反向补边） [S1 §美索不达米亚 ¶11]",
+   "to_ku": "terms/cuneiform",
+   "built": true
+  },
+  {
    "from": "units/terms/cuneiform",
    "card": "cuneiform",
-   "predicate": "located_at",
+   "predicate": "created_by",
    "group": "与术语",
    "to": "terms/sumer.md",
    "to_name": "苏美尔",
@@ -68702,6 +68918,18 @@
    "built": true
   },
   {
+   "from": "units/terms/makers-of-things",
+   "card": "makers-of-things",
+   "predicate": "contains",
+   "group": "与术语",
+   "to": "terms/banausoi.md",
+   "to_name": "手工匠人",
+   "pending": false,
+   "note": "手工匠人共享同一个社会身份——器物制造者（反向补边） [S1 §简介 ¶3]",
+   "to_ku": "terms/banausoi",
+   "built": true
+  },
+  {
    "from": "units/works/kylix-undated",
    "card": "kylix-undated",
    "predicate": "created_by",
@@ -68716,12 +68944,12 @@
   {
    "from": "units/works/kylix-undated",
    "card": "kylix-undated",
-   "predicate": "visualized_in",
+   "predicate": "illustrated_by",
    "group": "visualized_in",
    "to": "persons/amasis.md",
    "to_name": "阿玛西斯",
    "pending": false,
-   "note": "画家署名见 ¶2 [S1 §希腊手工艺品及发明 ¶2]",
+   "note": "图3.01 图注：杯面作者为画家阿玛西斯 [S1 图3.01 图注]",
    "to_ku": "persons/amasis",
    "built": true
   },
@@ -68734,6 +68962,18 @@
    "to_name": "基里克斯",
    "pending": false,
    "note": "图注写明杯面作者 [S1 图3.01 图注]",
+   "to_ku": "works/kylix-undated",
+   "built": true
+  },
+  {
+   "from": "units/persons/amasis",
+   "card": "amasis",
+   "predicate": "illustrator_of",
+   "group": "与人物",
+   "to": "works/kylix-undated.md",
+   "to_name": "基里克斯",
+   "pending": false,
+   "note": "图3.01 图注：杯面作者为画家阿玛西斯（反向补边） [S1 图3.01 图注]",
    "to_ku": "works/kylix-undated",
    "built": true
   },
@@ -68786,6 +69026,18 @@
    "built": true
   },
   {
+   "from": "units/persons/philon",
+   "card": "philon",
+   "predicate": "contributor_to",
+   "group": "与人物",
+   "to": "works/automatic-wine-dispenser-undated.md",
+   "to_name": "自动酒壶装置",
+   "pending": false,
+   "note": "¶4 明写菲隆对自动装置的兴趣（反向补边） [S1 §拜占庭 ¶4]",
+   "to_ku": "works/automatic-wine-dispenser-undated",
+   "built": true
+  },
+  {
    "from": "units/persons/hero-of-alexandria",
    "card": "hero-of-alexandria",
    "predicate": "creator_of",
@@ -68795,6 +69047,30 @@
    "pending": false,
    "note": "汽转球最初由希罗设计 [S1 图3.03 图注]",
    "to_ku": "works/aeolipile-undated",
+   "built": true
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "card": "hero-of-alexandria",
+   "predicate": "author_of",
+   "group": "与人物",
+   "to": "publications/pneumatics-hero.md",
+   "to_name": "《气体力学》",
+   "pending": false,
+   "note": "¶9 列为希罗论著（反向补边） [S1 §希腊手工艺品及发明 ¶9]",
+   "to_ku": "publications/pneumatics-hero",
+   "built": true
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "card": "hero-of-alexandria",
+   "predicate": "author_of",
+   "group": "与人物",
+   "to": "publications/mechanics-hero.md",
+   "to_name": "《力学》",
+   "pending": false,
+   "note": "¶9 列为希罗论著（反向补边） [S1 §希腊手工艺品及发明 ¶9]",
+   "to_ku": "publications/mechanics-hero",
    "built": true
   },
   {
@@ -68822,6 +69098,18 @@
    "built": true
   },
   {
+   "from": "units/publications/pneumatics-hero",
+   "card": "pneumatics-hero",
+   "predicate": "authored_by",
+   "group": "与出版物",
+   "to": "persons/philon.md",
+   "to_name": "菲隆",
+   "pending": false,
+   "note": "¶4 称水磨等「首次出现在他所著的《气体力学》」；书名与希罗著作重名，待核（反向补边） [S1 §拜占庭 ¶4]",
+   "to_ku": "persons/philon",
+   "built": true
+  },
+  {
    "from": "units/publications/mechanics-hero",
    "card": "mechanics-hero",
    "predicate": "authored_by",
@@ -68831,6 +69119,18 @@
    "pending": false,
    "note": "¶9 列为希罗论著 [S1 §希腊手工艺品及发明 ¶9]",
    "to_ku": "persons/hero-of-alexandria",
+   "built": true
+  },
+  {
+   "from": "units/publications/mechanics-hero",
+   "card": "mechanics-hero",
+   "predicate": "derived_from",
+   "group": "与出版物",
+   "to": "works/screw-press-undated.md",
+   "to_name": "螺旋压榨机",
+   "pending": false,
+   "note": "见希罗《力学》（反向补边） [S1 §希腊手工艺品及发明 ¶9]",
+   "to_ku": "works/screw-press-undated",
    "built": true
   },
   {
@@ -68858,6 +69158,42 @@
    "built": true
   },
   {
+   "from": "units/persons/adam-lucas",
+   "card": "adam-lucas",
+   "predicate": "derived_from",
+   "group": "与人物",
+   "to": "works/roman-water-mill-undated.md",
+   "to_name": "罗马直轮水磨",
+   "pending": false,
+   "note": "¶1 明确引用其说法（反向补边） [S1 §罗马工艺品及工程建造 ¶1]",
+   "to_ku": "works/roman-water-mill-undated",
+   "built": true
+  },
+  {
+   "from": "units/works/roman-shop-signs-undated",
+   "card": "roman-shop-signs-undated",
+   "predicate": "hosted_by",
+   "group": "与作品",
+   "to": "places/pompeii.md",
+   "to_name": "庞贝",
+   "pending": false,
+   "note": "标识发现于庞贝废墟（反向补边） [S1 §罗马标识、海报及字体 ¶2]",
+   "to_ku": "places/pompeii",
+   "built": true
+  },
+  {
+   "from": "units/works/roman-shop-signs-undated",
+   "card": "roman-shop-signs-undated",
+   "predicate": "hosted_by",
+   "group": "与作品",
+   "to": "places/herculaneum.md",
+   "to_name": "赫库兰尼姆",
+   "pending": false,
+   "note": "标识发现于赫库兰尼姆（反向补边） [S1 §罗马标识、海报及字体 ¶2]",
+   "to_ku": "places/herculaneum",
+   "built": true
+  },
+  {
    "from": "units/places/pompeii",
    "card": "pompeii",
    "predicate": "host_of",
@@ -68872,12 +69208,12 @@
   {
    "from": "units/places/pompeii",
    "card": "pompeii",
-   "predicate": "occurred_at",
+   "predicate": "located_at",
    "group": "occurred_at",
    "to": "places/vesuvius.md",
    "to_name": "维苏威火山",
    "pending": false,
-   "note": "公元79年火山爆发 [S1 §罗马标识、海报及字体 ¶4]",
+   "note": "庞贝邻近维苏威火山，公元79年毁于其爆发 [S1 §罗马标识、海报及字体 ¶4]",
    "to_ku": "places/vesuvius",
    "built": true
   },
@@ -68891,6 +69227,30 @@
    "pending": false,
    "note": "标识发现于赫库兰尼姆 [S1 §罗马标识、海报及字体 ¶2]",
    "to_ku": "works/roman-shop-signs-undated",
+   "built": true
+  },
+  {
+   "from": "units/places/vesuvius",
+   "card": "vesuvius",
+   "predicate": "location_of",
+   "group": "与地点",
+   "to": "places/pompeii.md",
+   "to_name": "庞贝",
+   "pending": false,
+   "note": "庞贝邻近维苏威火山，公元79年毁于其爆发（反向补边） [S1 §罗马标识、海报及字体 ¶4]",
+   "to_ku": "places/pompeii",
+   "built": true
+  },
+  {
+   "from": "units/terms/migration-period",
+   "card": "migration-period",
+   "predicate": "predecessor_of",
+   "group": "与术语",
+   "to": "terms/roman-iron-age.md",
+   "to_name": "罗马铁器时代",
+   "pending": false,
+   "note": "来源称罗马铁器时代之后是日耳曼铁器时代，即民族大迁徙时期（反向补边） [S1 §欧洲铁器时代及大迁徙时期 ¶4]",
+   "to_ku": "terms/roman-iron-age",
    "built": true
   },
   {
@@ -68920,13 +69280,25 @@
   {
    "from": "units/places/byzantium",
    "card": "byzantium",
-   "predicate": "renamed_from",
+   "predicate": "renamed_to",
    "group": "renamed_from",
    "to": "places/constantinople-0330.md",
    "to_name": "君士坦丁堡",
    "pending": false,
-   "note": "337年后更名 [S1 §拜占庭 ¶1]",
+   "note": "337年后更名：拜占庭是旧名，君士坦丁堡是新名 [S1 §拜占庭 ¶1]",
    "to_ku": "places/constantinople-0330",
+   "built": true
+  },
+  {
+   "from": "units/persons/byzas",
+   "card": "byzas",
+   "predicate": "name_source_of",
+   "group": "与人物",
+   "to": "places/byzantium.md",
+   "to_name": "拜占庭",
+   "pending": false,
+   "note": "以希腊国王拜占斯之名命名（反向补边） [S1 §拜占庭 ¶1]",
+   "to_ku": "places/byzantium",
    "built": true
   },
   {
@@ -69017,7 +69389,9 @@
    "roman-square-capitals-undated": 2
   },
   "1.01": {
-   "ch01-fig01-undated": 21
+   "ch01-fig01-undated": 21,
+   "handaxe-bce1700000": 2,
+   "oldowan": 2
   },
   "1.02": {
    "ch01-fig02-bce500000": 9,
@@ -69025,20 +69399,22 @@
   },
   "1.03": {
    "aurignacian": 4,
-   "ch01-fig03-bce37000": 21
+   "ch01-fig03-bce37000": 21,
+   "homo-sapiens": 2
   },
   "1.04": {
    "adze-bce7000": 5,
    "ch01-fig04-bce3500": 21,
-   "english-lake-district": 2,
+   "english-lake-district": 4,
    "greenstone": 8,
-   "langdale-pike-axe-factory": 8
+   "langdale-pike-axe-factory": 8,
+   "neolithic": 2
   },
   "1.05": {
    "ch01-fig05-bce5000": 21,
    "clay": 2,
    "jomon": 4,
-   "pot-bce12000": 5
+   "pot-bce12000": 7
   },
   "1.7": {
    "homo-habilis": 1
@@ -71943,7 +72319,7 @@
    "cupboard-undated": 1,
    "guild": 1,
    "heavy-wheel-plough-undated": 1,
-   "homo-sapiens": 2,
+   "homo-sapiens": 4,
    "horseshoe-undated": 1,
    "ibn-al-bawwab": 1,
    "jean-gimpel": 1,
@@ -86627,7 +87003,7 @@
    "dugout-canoe-bce9000": 8,
    "handaxe-bce1700000": 8,
    "homo-neanderthalensis": 4,
-   "homo-sapiens": 4,
+   "homo-sapiens": 6,
    "levallois": 13,
    "mode-1-to-mode-5": 86,
    "mousterian": 26,
@@ -123594,7 +123970,7 @@
   },
   "体力": {
    "banausoi": 3,
-   "hero-of-alexandria": 3,
+   "hero-of-alexandria": 5,
    "philon": 4,
    "pneumatics-hero": 11
   },
@@ -127966,7 +128342,7 @@
    "langdale-pike-axe-factory": 8
   },
   "克斯": {
-   "amasis": 5,
+   "amasis": 7,
    "art-history": 2,
    "art-nouveau-2": 2,
    "austro-hungarian-empire": 2,
@@ -129681,7 +130057,7 @@
    "capitalis-rustica-undated": 3,
    "cyrenaica-2": 14,
    "herculaneum": 10,
-   "roman-shop-signs-undated": 2,
+   "roman-shop-signs-undated": 4,
    "tripoli": 2,
    "tripoli-trade-fair": 2,
    "tripolitania-3": 2
@@ -137481,7 +137857,7 @@
    "ch01-fig05-bce5000": 12,
    "clay": 2,
    "jomon": 2,
-   "pot-bce12000": 2
+   "pot-bce12000": 4
   },
   "制片": {
    "j-j-school-of-art": 2
@@ -138840,7 +139216,7 @@
   "力学": {
    "biomechanics-undated": 13,
    "ch16-ku-5e64f70e": 3,
-   "hero-of-alexandria": 9,
+   "hero-of-alexandria": 15,
    "mechanics-hero": 16,
    "mechanike-syntaxis": 18,
    "philon": 13,
@@ -140077,7 +140453,8 @@
    "constantinople-0330": 2
   },
   "动酒": {
-   "automatic-wine-dispenser-undated": 10
+   "automatic-wine-dispenser-undated": 10,
+   "philon": 2
   },
   "动陶": {
    "potters-wheel-undated": 2
@@ -141523,7 +141900,7 @@
   },
   "匠人": {
    "banausoi": 14,
-   "makers-of-things": 5,
+   "makers-of-things": 7,
    "peyer-behrens": 2
   },
   "匠们": {
@@ -142721,7 +143098,7 @@
   "占庭": {
    "automatic-wine-dispenser-undated": 3,
    "byzantium": 14,
-   "byzas": 6,
+   "byzas": 8,
    "constantine": 6,
    "constantinople-0330": 8,
    "mechanike-syntaxis": 3,
@@ -144683,7 +145060,7 @@
   },
   "压榨": {
    "hero-of-alexandria": 3,
-   "mechanics-hero": 6,
+   "mechanics-hero": 8,
    "screw-press-undated": 15
   },
   "压榨橄榄油": {
@@ -156522,7 +156899,7 @@
    "levallois": 2,
    "longshan-culture": 3,
    "mesolithic": 39,
-   "migration-period": 7,
+   "migration-period": 9,
    "mode-1-to-mode-5": 9,
    "mumford": 2,
    "mycenaean-dagger-bce1500": 3,
@@ -158291,14 +158668,15 @@
    "diego-rivera": 2,
    "dome-of-the-rock": 3,
    "don-quichotte": 2,
-   "english-lake-district": 2,
+   "english-lake-district": 4,
    "greenstone": 7,
    "gyorgy-stenberg": 2,
    "halle-2": 2,
-   "handaxe-bce1700000": 5,
+   "handaxe-bce1700000": 7,
    "henry": 2,
    "hiawatha": 3,
    "his-master-s-voice": 2,
+   "homo-sapiens": 2,
    "james-watt": 2,
    "jomon": 4,
    "kismos-undated": 2,
@@ -158307,12 +158685,14 @@
    "merz": 2,
    "miguel-cervantes": 2,
    "mission": 3,
+   "neolithic": 2,
+   "oldowan": 2,
    "opel-2": 2,
    "perpetual-motion-machine-undated": 5,
    "peter-behrens": 2,
    "plains": 3,
    "portland-vase-0025": 2,
-   "pot-bce12000": 2,
+   "pot-bce12000": 4,
    "richard-riemerschmid-2": 2,
    "richard-riemerschmid-3": 2,
    "sears-roebuck": 2,
@@ -163418,12 +163798,12 @@
    "boggeri": 3
   },
   "基里": {
-   "amasis": 5,
+   "amasis": 7,
    "hobby-horse": 2,
    "kylix-undated": 9
   },
   "基里克斯": {
-   "amasis": 2,
+   "amasis": 4,
    "kylix-undated": 8
   },
   "基里安": {
@@ -164260,6 +164640,7 @@
    "douglas-annand": 4,
    "lascaux": 14,
    "multicolor-2": 2,
+   "paleolithic": 2,
    "tassili-rock-art-bce2500": 11
   },
   "壁画另建": {
@@ -164529,7 +164910,8 @@
    "glass-vessel-bce1500": 1
   },
   "壶装": {
-   "automatic-wine-dispenser-undated": 10
+   "automatic-wine-dispenser-undated": 10,
+   "philon": 2
   },
   "壶这": {
    "glass-vessel-bce1500": 1
@@ -167814,14 +168196,14 @@
    "ch18-ku-06badb0e": 3
   },
   "奥杜": {
-   "acheulean": 5,
+   "acheulean": 7,
    "ch01-fig01-undated": 23,
-   "handaxe-bce1700000": 4,
+   "handaxe-bce1700000": 6,
    "homo-habilis": 5,
    "leakey": 23,
    "mode-1-to-mode-5": 22,
    "mousterian": 2,
-   "oldowan": 27,
+   "oldowan": 29,
    "olduvai-gorge": 29
   },
   "奥杜韦": {
@@ -167836,13 +168218,16 @@
    "olduvai-gorge": 10
   },
   "奥杜韦文化": {
+   "acheulean": 2,
    "leakey": 2,
    "mode-1-to-mode-5": 2,
    "oldowan": 12,
    "olduvai-gorge": 5
   },
   "奥杜韦砍斫器": {
-   "ch01-fig01-undated": 8
+   "ch01-fig01-undated": 8,
+   "handaxe-bce1700000": 2,
+   "oldowan": 2
   },
   "奥杰": {
    "gyorgy-kepes": 17
@@ -167897,7 +168282,7 @@
   "奥瑞": {
    "aurignacian": 35,
    "ch01-fig03-bce37000": 23,
-   "homo-sapiens": 3,
+   "homo-sapiens": 5,
    "levallois": 2,
    "mode-1-to-mode-5": 12,
    "mousterian": 4
@@ -167905,7 +168290,7 @@
   "奥瑞纳": {
    "aurignacian": 14,
    "ch01-fig03-bce37000": 15,
-   "homo-sapiens": 2,
+   "homo-sapiens": 4,
    "levallois": 2,
    "mode-1-to-mode-5": 2,
    "mousterian": 4
@@ -177448,7 +177833,7 @@
   "尼姆": {
    "capitalis-rustica-undated": 3,
    "herculaneum": 10,
-   "roman-shop-signs-undated": 2
+   "roman-shop-signs-undated": 4
   },
   "尼安": {
    "homo-neanderthalensis": 6
@@ -177865,7 +178250,7 @@
   },
   "居人": {
    "homo-neanderthalensis": 10,
-   "homo-sapiens": 6,
+   "homo-sapiens": 8,
    "hunters-and-gatherers": 2,
    "levallois": 12,
    "mode-1-to-mode-5": 2,
@@ -178905,9 +179290,10 @@
   "岩斧": {
    "adze-bce7000": 5,
    "ch01-fig04-bce3500": 14,
-   "english-lake-district": 2,
+   "english-lake-district": 4,
    "greenstone": 7,
-   "langdale-pike-axe-factory": 8
+   "langdale-pike-axe-factory": 8,
+   "neolithic": 2
   },
   "岩画": {
    "arnhem-land": 9,
@@ -179540,7 +179926,7 @@
    "lacquerware-2-undated": 2,
    "levallois": 2,
    "louis-xv-and-louis-xvi": 2,
-   "makers-of-things": 4,
+   "makers-of-things": 6,
    "menuisiers": 2,
    "nederland": 2,
    "nupe-2": 2,
@@ -185763,7 +186149,7 @@
   "库兰": {
    "capitalis-rustica-undated": 3,
    "herculaneum": 10,
-   "roman-shop-signs-undated": 2
+   "roman-shop-signs-undated": 4
   },
   "库出": {
    "isleham": 1
@@ -186241,8 +186627,8 @@
   "庞贝": {
    "capitalis-rustica-undated": 3,
    "pompeii": 22,
-   "roman-shop-signs-undated": 2,
-   "vesuvius": 3
+   "roman-shop-signs-undated": 6,
+   "vesuvius": 7
   },
   "庞贝一片狼藉": {
    "pompeii": 2
@@ -189309,7 +189695,7 @@
    "linear-a": 21,
    "linear-b": 22,
    "phoenician-alphabet": 3,
-   "sumer": 6,
+   "sumer": 8,
    "tutankhamen-throne-undated": 1,
    "uncials-undated": 3
   },
@@ -195451,11 +195837,11 @@
   },
   "扁斧": {
    "adze-bce7000": 36,
-   "ch01-fig04-bce3500": 8,
+   "ch01-fig04-bce3500": 12,
    "english-lake-district": 3,
    "greenstone": 2,
    "jomon": 2,
-   "mesolithic": 5,
+   "mesolithic": 9,
    "neolithic": 2,
    "pot-bce12000": 3
   },
@@ -195603,7 +195989,7 @@
    "libyan-tourism-and-hotel-association": 2,
    "lyautey": 2,
    "lyautey-2": 2,
-   "makers-of-things": 2,
+   "makers-of-things": 4,
    "meyerowitz": 5,
    "meyerowitz-2": 5,
    "miller-richard": 2,
@@ -195631,7 +196017,7 @@
   },
   "手工匠人": {
    "banausoi": 10,
-   "makers-of-things": 2
+   "makers-of-things": 4
   },
   "手工艺": {
    "handicraft": 8
@@ -195689,9 +196075,9 @@
    "levallois": 2
   },
   "手斧": {
-   "acheulean": 12,
+   "acheulean": 16,
    "ch01-fig01-undated": 4,
-   "ch01-fig02-bce500000": 30,
+   "ch01-fig02-bce500000": 34,
    "handaxe-bce1700000": 51,
    "oldowan": 2
   },
@@ -198260,7 +198646,7 @@
   "拜占": {
    "automatic-wine-dispenser-undated": 3,
    "byzantium": 19,
-   "byzas": 16,
+   "byzas": 18,
    "constantine": 6,
    "constantinople-0330": 8,
    "mechanike-syntaxis": 3,
@@ -198272,7 +198658,7 @@
   "拜占庭": {
    "automatic-wine-dispenser-undated": 3,
    "byzantium": 13,
-   "byzas": 3,
+   "byzas": 5,
    "constantine": 3,
    "constantinople-0330": 7,
    "mechanike-syntaxis": 3,
@@ -201963,7 +202349,7 @@
   },
   "文化": {
    "abo": 6,
-   "acheulean": 5,
+   "acheulean": 7,
    "adolf-loos": 2,
    "adze-bce7000": 3,
    "anton-lavinsky": 2,
@@ -202192,7 +202578,7 @@
    "sachplakat-5": 2,
    "seal-undated": 3,
    "small-seal-script": 17,
-   "sumer": 15,
+   "sumer": 17,
    "tughra-undated": 2,
    "tutankhamen-throne-undated": 1,
    "uncials-undated": 3,
@@ -203084,8 +203470,8 @@
   },
   "斫器": {
    "ch01-fig01-undated": 17,
-   "handaxe-bce1700000": 1,
-   "oldowan": 2
+   "handaxe-bce1700000": 3,
+   "oldowan": 4
   },
   "断为": {
    "sarah-allan": 1
@@ -204209,7 +204595,7 @@
    "hausrat": 11,
    "hera-roberts": 2,
    "hollerbaum": 3,
-   "homo-neanderthalensis": 5,
+   "homo-neanderthalensis": 7,
    "iittala-2": 2,
    "jacob-tostrup": 13,
    "jeanneret": 4,
@@ -205819,7 +206205,7 @@
   },
   "旋压": {
    "hero-of-alexandria": 3,
-   "mechanics-hero": 3,
+   "mechanics-hero": 5,
    "screw-press-undated": 12
   },
   "旋涡": {
@@ -206933,7 +207319,7 @@
    "levallois": 2,
    "longshan-culture": 3,
    "mesolithic": 39,
-   "migration-period": 7,
+   "migration-period": 9,
    "mode-1-to-mode-5": 16,
    "mumford": 2,
    "muromachi": 8,
@@ -217486,14 +217872,14 @@
    "ch01-fig01-undated": 15
   },
   "杜韦": {
-   "acheulean": 5,
+   "acheulean": 7,
    "ch01-fig01-undated": 23,
-   "handaxe-bce1700000": 4,
+   "handaxe-bce1700000": 6,
    "homo-habilis": 5,
    "leakey": 23,
    "mode-1-to-mode-5": 22,
    "mousterian": 2,
-   "oldowan": 27,
+   "oldowan": 29,
    "olduvai-gorge": 29
   },
   "束了": {
@@ -221423,11 +221809,12 @@
    "cuneiform": 17,
    "egyptian-hieroglyphs": 8,
    "phoenician-alphabet": 3,
-   "sumer": 6
+   "sumer": 8
   },
   "楔形文字": {
    "ch02-fig02-bce0400": 3,
-   "cuneiform": 13
+   "cuneiform": 13,
+   "sumer": 2
   },
   "楔形的": {
    "cuneiform": 3
@@ -221524,7 +221911,7 @@
   },
   "榨机": {
    "hero-of-alexandria": 3,
-   "mechanics-hero": 3,
+   "mechanics-hero": 5,
    "screw-press-undated": 10
   },
   "榨橄": {
@@ -223756,12 +224143,12 @@
    "popular-front-2": 8
   },
   "气体": {
-   "hero-of-alexandria": 3,
+   "hero-of-alexandria": 5,
    "philon": 4,
    "pneumatics-hero": 11
   },
   "气体力学": {
-   "hero-of-alexandria": 3,
+   "hero-of-alexandria": 5,
    "philon": 4,
    "pneumatics-hero": 11
   },
@@ -223889,7 +224276,7 @@
    "water-clock-undated": 3
   },
   "水磨": {
-   "adam-lucas": 3,
+   "adam-lucas": 5,
    "philon": 4,
    "roman-water-mill-undated": 11,
    "water-mill-undated": 27
@@ -226101,11 +226488,13 @@
    "kamares-ware-bce2000": 1,
    "lascaux": 5,
    "mycenaean-dagger-bce1500": 3,
+   "paleolithic": 2,
    "tassili-rock-art-bce2500": 9
   },
   "洞穴壁画": {
    "cave-painting-bce40000": 16,
    "lascaux": 2,
+   "paleolithic": 2,
    "tassili-rock-art-bce2500": 2
   },
   "洞穴壁面与岩面": {
@@ -228741,6 +229130,7 @@
    "ch01-fig02-bce500000": 2,
    "ch01-fig03-bce37000": 24,
    "handaxe-bce1700000": 3,
+   "homo-sapiens": 2,
    "mode-1-to-mode-5": 2,
    "sickle-18000bp": 11
   },
@@ -228861,7 +229251,7 @@
    "ch01-fig05-bce5000": 18,
    "clay": 2,
    "jomon": 2,
-   "pot-bce12000": 2,
+   "pot-bce12000": 4,
    "r-haughton-james": 2
   },
   "炭提": {
@@ -233740,7 +234130,7 @@
   "瑞纳": {
    "aurignacian": 35,
    "ch01-fig03-bce37000": 23,
-   "homo-sapiens": 3,
+   "homo-sapiens": 5,
    "levallois": 2,
    "mode-1-to-mode-5": 12,
    "mousterian": 4
@@ -245805,7 +246195,7 @@
    "ch32-ku-01cf52a8": 2
   },
   "直轮": {
-   "adam-lucas": 3,
+   "adam-lucas": 5,
    "roman-water-mill-undated": 11
   },
   "直轮水磨": {
@@ -246665,6 +247055,7 @@
   "石刀": {
    "aurignacian": 7,
    "ch01-fig03-bce37000": 14,
+   "homo-sapiens": 2,
    "mode-1-to-mode-5": 2,
    "sickle-18000bp": 5
   },
@@ -247014,8 +247405,8 @@
   },
   "砍斫": {
    "ch01-fig01-undated": 17,
-   "handaxe-bce1700000": 1,
-   "oldowan": 2
+   "handaxe-bce1700000": 3,
+   "oldowan": 4
   },
   "砍斫器": {
    "ch01-fig01-undated": 1
@@ -249796,11 +250187,12 @@
   "穴壁": {
    "cave-painting-bce40000": 21,
    "lascaux": 4,
+   "paleolithic": 2,
    "tassili-rock-art-bce2500": 9
   },
   "穴居": {
    "homo-neanderthalensis": 10,
-   "homo-sapiens": 6,
+   "homo-sapiens": 8,
    "hunters-and-gatherers": 2,
    "levallois": 12,
    "mode-1-to-mode-5": 2,
@@ -249808,6 +250200,7 @@
   },
   "穴居人": {
    "homo-neanderthalensis": 10,
+   "homo-sapiens": 2,
    "levallois": 2,
    "mousterian": 2
   },
@@ -257382,16 +257775,18 @@
   "绿岩": {
    "adze-bce7000": 5,
    "ch01-fig04-bce3500": 31,
-   "english-lake-district": 13,
+   "english-lake-district": 15,
    "greenstone": 43,
    "langdale-pike-axe-factory": 13,
-   "neolithic": 2
+   "neolithic": 4
   },
   "绿岩斧": {
    "adze-bce7000": 2,
    "ch01-fig04-bce3500": 10,
+   "english-lake-district": 2,
    "greenstone": 2,
-   "langdale-pike-axe-factory": 2
+   "langdale-pike-axe-factory": 2,
+   "neolithic": 2
   },
   "绿岩斧另建": {
    "greenstone": 2,
@@ -258262,7 +258657,7 @@
    "trowell": 19
   },
   "罗马": {
-   "adam-lucas": 9,
+   "adam-lucas": 11,
    "bucolica": 5,
    "capitalis-rustica-undated": 7,
    "ch27-ku-b0c0dba6": 2,
@@ -258285,7 +258680,7 @@
    "libelli-undated": 15,
    "lutetia": 2,
    "mexica": 2,
-   "migration-period": 4,
+   "migration-period": 6,
    "old-style": 2,
    "ordinator": 6,
    "phoenician-alphabet": 3,
@@ -258336,9 +258731,11 @@
    "constantine": 1
   },
   "罗马直轮水磨": {
+   "adam-lucas": 2,
    "roman-water-mill-undated": 8
   },
   "罗马铁器时代": {
+   "migration-period": 2,
    "roman-iron-age": 10
   },
   "罪杂": {
@@ -261495,7 +261892,7 @@
   "自动": {
    "automatic-wine-dispenser-undated": 16,
    "libbey-glass-company": 2,
-   "philon": 2
+   "philon": 4
   },
   "自动盥洗盆": {
    "philon": 2
@@ -261504,7 +261901,8 @@
    "automatic-wine-dispenser-undated": 3
   },
   "自动酒壶装置": {
-   "automatic-wine-dispenser-undated": 10
+   "automatic-wine-dispenser-undated": 10,
+   "philon": 2
   },
   "自助": {
    "al-buffet-della-stazione": 13,
@@ -264907,7 +265305,7 @@
    "gosizdat-2": 2,
    "gum": 2,
    "gyorgy-stenberg": 2,
-   "homo-neanderthalensis": 5,
+   "homo-neanderthalensis": 7,
    "kismos-undated": 8,
    "levallois": 14,
    "manchester": 2,
@@ -264926,6 +265324,7 @@
   "莫斯特": {
    "acheulean": 2,
    "aurignacian": 2,
+   "homo-neanderthalensis": 2,
    "levallois": 5,
    "mode-1-to-mode-5": 5,
    "mousterian": 12
@@ -265436,7 +265835,7 @@
    "automatic-wine-dispenser-undated": 7,
    "mechanike-syntaxis": 9,
    "philon": 20,
-   "pneumatics-hero": 3
+   "pneumatics-hero": 7
   },
   "菲隆的设想": {
    "automatic-wine-dispenser-undated": 2
@@ -266567,7 +266966,7 @@
   "螺旋": {
    "esquire-coronet": 2,
    "hero-of-alexandria": 3,
-   "mechanics-hero": 3,
+   "mechanics-hero": 5,
    "screw-press-undated": 12
   },
   "螺旋压榨": {
@@ -266575,6 +266974,7 @@
   },
   "螺旋压榨机": {
    "hero-of-alexandria": 2,
+   "mechanics-hero": 2,
    "screw-press-undated": 10
   },
   "螺柱": {
@@ -267971,7 +268371,7 @@
    "aeolipile-undated": 1,
    "automatic-wine-dispenser-undated": 17,
    "ch23-ku-c2bcee7a": 2,
-   "philon": 4,
+   "philon": 6,
    "potters-wheel-undated": 6,
    "savoy-2": 3,
    "screw-press-undated": 1,
@@ -275216,10 +275616,11 @@
   "赫库": {
    "capitalis-rustica-undated": 3,
    "herculaneum": 10,
-   "roman-shop-signs-undated": 2
+   "roman-shop-signs-undated": 4
   },
   "赫库兰尼姆": {
-   "herculaneum": 10
+   "herculaneum": 10,
+   "roman-shop-signs-undated": 2
   },
   "赫引": {
    "new-ways-of-the-word": 2
@@ -276716,7 +277117,7 @@
    "waterwheel-undated": 3
   },
   "轮水": {
-   "adam-lucas": 3,
+   "adam-lucas": 5,
    "roman-water-mill-undated": 11
   },
   "轮犁": {
@@ -281886,7 +282287,8 @@
   },
   "酒壶": {
    "automatic-wine-dispenser-undated": 13,
-   "birmingham": 2
+   "birmingham": 2,
+   "philon": 2
   },
   "酒宣": {
    "ch36-ku-cf340b9c": 3
@@ -282134,7 +282536,7 @@
    "louis-xiv": 2
   },
   "里克": {
-   "amasis": 5,
+   "amasis": 7,
    "audac": 2,
    "ch10-ku-a80eda8c": 2,
    "ch15-ku-46137d7b": 2,
@@ -283697,7 +284099,7 @@
    "hittites": 6,
    "iron": 4,
    "la-tene": 3,
-   "migration-period": 7,
+   "migration-period": 9,
    "roman-iron-age": 14,
    "stone-age": 6,
    "three-age-system": 2,
@@ -284432,6 +284834,7 @@
   },
   "镰刀": {
    "agit-porcelain": 3,
+   "neolithic": 4,
    "sickle-18000bp": 42
   },
   "镰刀型制": {
@@ -284529,11 +284932,13 @@
   "长火": {
    "aurignacian": 7,
    "ch01-fig03-bce37000": 14,
+   "homo-sapiens": 2,
    "mode-1-to-mode-5": 2
   },
   "长火石刀": {
    "aurignacian": 2,
-   "ch01-fig03-bce37000": 10
+   "ch01-fig03-bce37000": 10,
+   "homo-sapiens": 2
   },
   "长生": {
    "white-porcelain-undated": 2
@@ -286463,13 +286868,13 @@
    "ch01-fig05-bce5000": 16,
    "clay": 2,
    "jomon": 2,
-   "pot-bce12000": 2,
+   "pot-bce12000": 4,
    "staffordshire": 2
   },
   "陶制炊具": {
    "ch01-fig05-bce5000": 10,
    "jomon": 2,
-   "pot-bce12000": 2
+   "pot-bce12000": 4
   },
   "陶制炊具另建": {
    "clay": 2
@@ -286625,11 +287030,11 @@
    "ch02-fig01-bce4500": 6
   },
   "陶罐": {
-   "ch01-fig05-bce5000": 7,
+   "ch01-fig05-bce5000": 11,
    "clay": 13,
    "cornwall": 3,
    "harvester-vase-bce1500": 16,
-   "jomon": 6,
+   "jomon": 10,
    "kamares-ware-bce2000": 16,
    "pot-bce12000": 41
   },
@@ -288683,6 +289088,7 @@
    "ludwig-hohlwein": 17
   },
   "韦文": {
+   "acheulean": 2,
    "ch01-fig01-undated": 3,
    "homo-habilis": 3,
    "leakey": 6,
@@ -288700,7 +289106,9 @@
    "oldowan": 2
   },
   "韦砍": {
-   "ch01-fig01-undated": 8
+   "ch01-fig01-undated": 8,
+   "handaxe-bce1700000": 2,
+   "oldowan": 2
   },
   "韦类": {
    "leakey": 5,
@@ -290903,6 +291311,7 @@
    "constantine": 1
   },
   "马直": {
+   "adam-lucas": 2,
    "roman-water-mill-undated": 8
   },
   "马福": {
@@ -291076,7 +291485,7 @@
    "crosby-garret-helmet-undated": 2
   },
   "马铁": {
-   "migration-period": 1,
+   "migration-period": 3,
    "roman-iron-age": 10
   },
   "马镫": {
@@ -292456,6 +292865,9 @@
   "advised_by": "adviser_of",
   "adviser_of": "advised_by",
   "alumnus_of": "educated_at",
+  "associated_institution": "associated_institution",
+  "associated_person": "associated_person",
+  "associated_work": "associated_work",
   "author_of": "authored_by",
   "authored_by": "author_of",
   "challenged_by": "challenges_claim",
@@ -292473,6 +292885,8 @@
   "contributor_to": "contributed_by",
   "created_by": "creator_of",
   "creator_of": "created_by",
+  "dated_from": "dated_to",
+  "dated_to": "dated_from",
   "derived_from": "source_of",
   "discovered_by": "discoverer_of",
   "discoverer_of": "discovered_by",
@@ -292521,6 +292935,8 @@
   "production_site_of": "produced_at",
   "published_by": "publisher_of",
   "publisher_of": "published_by",
+  "renamed_from": "renamed_to",
+  "renamed_to": "renamed_from",
   "scene_of": "occurred_at",
   "source_of": "derived_from",
   "spouse_of": "spouse_of",
@@ -292535,6 +292951,7 @@
   "trained_by": "trainer_of",
   "trainer_of": "trained_by",
   "uses_procedure": "procedure_used_by",
+  "variant_of": "variant_of",
   "visualized_in": "visualizes",
   "visualizes": "visualized_in"
  }

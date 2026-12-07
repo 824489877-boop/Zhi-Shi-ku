@@ -11,3 +11,31 @@ claim-937a65ad63dfc8d5:
   reviewed: true
   review_method: multi_span_joint_reading
   reason: "¶4 只给形制分类，图注才指明图中是阿舍利手斧；拆开任一条都不足以支撑「图1.02 所示器形属三种形制之一」。"
+claim-0bd0eb5cf3629bcc:
+  ku_id: units/groups/persians
+  field: representation
+  members:
+    - evidence: evd-persians-003
+      role: "波斯是最终征服整个地区的族群"
+    - evidence: evd-persians-004
+      role: "公元前539年征服巴比伦的具体时间"
+    - evidence: evd-persians-005
+      role: "大流士一世统治初期硬币刻国王肖像"
+  joint: supported
+  reviewed: true
+  review_method: multi_span_joint_reading
+  reason: "值把三项并列断言压在一句里，原文分别落在三段（¶22 身份、¶23 征服时间、¶20 硬币肖像）；三成员各确认一项，缺任一项整句都不完整。"
+claim-f440f4daa0ddfd0d:
+  ku_id: units/groups/phoenicians
+  field: representation
+  members:
+    - evidence: evd-phoenicians-005
+      role: "船员、贸易商、殖民者三种已知身份"
+    - evidence: evd-phoenicians-006
+      role: "造船技艺与多种船型"
+    - evidence: evd-phoenicians-007
+      role: "发明首个字母文字系统的音标字母"
+  joint: supported
+  reviewed: true
+  review_method: multi_span_joint_reading
+  reason: "值把三项并列断言压在一句里，原文分别落在三段；三成员各确认一项，缺任一项整句都不完整。三项角色互相依赖：先说身份（¶1），再说技术（¶2），最后说文字发明（¶8），共同构成「腓尼基人作为…而为人熟知」的完整画像。"

@@ -66,6 +66,12 @@ change_log:
 | `author_of` | [《力学纲要》](publications/mechanike-syntaxis.md) | ¶3 明写编撰 [S1 §拜占庭 ¶3] |
 | `author_of` | [《气体力学》](publications/pneumatics-hero.md) | ¶4 称水磨等「首次出现在他所著的《气体力学》」；书名与希罗著作重名，待核 [S1 §拜占庭 ¶4] |
 
+
+**与人物**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `contributor_to` | 自动酒壶装置（`works/automatic-wine-dispenser-undated.md`） | ¶4 明写菲隆对自动装置的兴趣（反向补边） [S1 §拜占庭 ¶4] |
 ## 验证状态
 
 单源（S1），来源为第3章正文／图注，定位到节与段序。尚未进入证据判读层，`evidence_status` 为 `unverified`、`confidence` 为 `low`。来源未给的信息不据常识补写。

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "note": "本域补充谓词。来源不是想象：18 张真实知识元卡里实际使用、但 relation-types.yml 未覆盖的 8 个谓词，逐一补出方向、端点与反向。手册另称有 44 个正向谓词，但只给了禁令未给清单，无法逐条合并，故以工作流 67 个为基底。",
+  "note": "本域补充谓词。来源不是想象：18 张真实知识元卡里实际使用、但 relation-types.yml 未覆盖的 8 个谓词，逐一补出方向、端点与反向。手册另称有 44 个正向谓词，但只给了禁令未给清单，无法逐条合并，故以工作流 67 个为基底。 2026-12-08 补 6 个真实语料用到但受控表未覆盖的谓词：associated_* 一族与 variant_of 取自身为逆；dated_to／dated_from 补上原先缺的年代归属对。",
   "base_total": 67,
   "predicates": [
     {
@@ -410,6 +410,164 @@
       ],
       "inverse": "produced_at",
       "note": "produced_at 的反向。"
+    },
+    {
+      "id": "associated_person",
+      "zh": "相关人物",
+      "domain": [
+        "term",
+        "work",
+        "place",
+        "person",
+        "group",
+        "institution",
+        "material",
+        "procedure",
+        "taxon",
+        "publication",
+        "concept",
+        "event",
+        "movement",
+        "archive"
+      ],
+      "range": [
+        "person",
+        "institution",
+        "term",
+        "taxon",
+        "work"
+      ],
+      "inverse": "associated_person",
+      "note": "对称的弱关联：源内只说两者有关，不给施受方向。真实卡 7 次；与 employed_by／patron_of 等强关系区分。"
+    },
+    {
+      "id": "associated_work",
+      "zh": "相关作品",
+      "domain": [
+        "term",
+        "work",
+        "place",
+        "person",
+        "group",
+        "institution",
+        "material",
+        "procedure",
+        "taxon",
+        "publication",
+        "concept",
+        "event",
+        "movement",
+        "archive"
+      ],
+      "range": [
+        "work",
+        "place",
+        "term"
+      ],
+      "inverse": "associated_work",
+      "note": "对称的弱关联：真实卡 6 次；用于同题材、同出土地或形制对照，不替代 part_of。"
+    },
+    {
+      "id": "associated_institution",
+      "zh": "相关机构",
+      "domain": [
+        "term",
+        "work",
+        "place",
+        "person",
+        "group",
+        "institution",
+        "material",
+        "procedure",
+        "taxon",
+        "publication",
+        "concept",
+        "event",
+        "movement",
+        "archive"
+      ],
+      "range": [
+        "institution",
+        "person"
+      ],
+      "inverse": "associated_institution",
+      "note": "对称的弱关联：真实卡 2 次；与 employed_by（有薪酬）区分。"
+    },
+    {
+      "id": "variant_of",
+      "zh": "变体为",
+      "domain": [
+        "work",
+        "term"
+      ],
+      "range": [
+        "work",
+        "term"
+      ],
+      "inverse": "variant_of",
+      "note": "对称的形制／文本变体关系：真实卡 3 次；逆词取自身，双方互指即为同一变体族。"
+    },
+    {
+      "id": "dated_to",
+      "zh": "年代归属于",
+      "domain": [
+        "work",
+        "event",
+        "term"
+      ],
+      "range": [
+        "term",
+        "event"
+      ],
+      "inverse": "dated_from",
+      "note": "器物／事件归属某时代（真实卡 3 次用 part_of 表达，语义并非组成部分）。补这一对后时代卡可写自然反向。"
+    },
+    {
+      "id": "dated_from",
+      "zh": "以此器物断代",
+      "domain": [
+        "term",
+        "event"
+      ],
+      "range": [
+        "work",
+        "event",
+        "term"
+      ],
+      "inverse": "dated_to",
+      "note": "dated_to 的反向：某时代由这些器物／事件标定。不是「包含」，避免时代卡写出无信息量的 contains。"
+    },
+    {
+      "id": "renamed_to",
+      "zh": "改名为",
+      "domain": [
+        "place",
+        "institution",
+        "term"
+      ],
+      "range": [
+        "place",
+        "institution",
+        "term"
+      ],
+      "inverse": "renamed_from",
+      "note": "renamed_from 的反向：旧名改为此名。原文「337年后更名」在两卡互写 renamed_from，方向自相矛盾；补这一对后可各自写对方向。"
+    },
+    {
+      "id": "renamed_from",
+      "zh": "改名自",
+      "domain": [
+        "place",
+        "institution",
+        "term"
+      ],
+      "range": [
+        "place",
+        "institution",
+        "term"
+      ],
+      "inverse": "renamed_to",
+      "note": "旧名来自此名；与 renamed_to 成对。补上后原先两条互写 renamed_from 的方向矛盾可被检出。"
     }
   ],
   "updated": "2026-11-27",

@@ -58,6 +58,12 @@ change_log:
 
 （暂无）
 
+
+**与人物**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `derived_from` | 罗马直轮水磨（`works/roman-water-mill-undated.md`） | ¶1 明确引用其说法（反向补边） [S1 §罗马工艺品及工程建造 ¶1] |
 ## 验证状态
 
 单源（S1），来源为第3章正文／图注，定位到节与段序。尚未进入证据判读层，`evidence_status` 为 `unverified`、`confidence` 为 `low`。来源未给的信息不据常识补写。

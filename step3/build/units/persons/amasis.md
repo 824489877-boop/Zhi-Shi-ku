@@ -62,6 +62,12 @@ change_log:
 |---|---|---|
 | `creator_of` | [基里克斯](works/kylix-undated.md) | 图注写明杯面作者 [S1 图3.01 图注] |
 
+
+**与人物**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `illustrator_of` | 基里克斯（`works/kylix-undated.md`） | 图3.01 图注：杯面作者为画家阿玛西斯（反向补边） [S1 图3.01 图注] |
 ## 验证状态
 
 单源（S1），来源为第3章正文／图注，定位到节与段序。尚未进入证据判读层，`evidence_status` 为 `unverified`、`confidence` 为 `low`。来源未给的信息不据常识补写。

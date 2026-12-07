@@ -1,5 +1,5 @@
 {
-  "fingerprint": "b09b6e0a3766",
+  "fingerprint": "f45568936161",
   "types": 14,
   "sub_types": 123,
   "content_fields": 166,
@@ -8,7 +8,7 @@
   "pairs_hard": 21,
   "risk_pairs": 30,
   "risk_uncovered": [],
-  "cases": 33,
+  "cases": 34,
   "verdicts": {
     "add": 2,
     "hold": 1,

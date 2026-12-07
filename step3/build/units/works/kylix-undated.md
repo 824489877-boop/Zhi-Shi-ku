@@ -69,7 +69,7 @@ change_log:
 
 | 方向与关系 | 关联知识元 | 语境与证据 |
 |---|---|---|
-| `visualized_in` | [阿玛西斯](persons/amasis.md) | 画家署名见 ¶2 [S1 §希腊手工艺品及发明 ¶2] |
+| `illustrated_by` | [阿玛西斯](persons/amasis.md) | 图3.01 图注：杯面作者为画家阿玛西斯 [S1 图3.01 图注] |
 
 ## 验证状态
 

@@ -829,42 +829,37 @@ python rebuild.py
 
 ## 还悬着的事
 
-1. `publication` 的「内容与论证」「接受与研究」两节是第四步之前新设的，仍缺真实出版物检验。第 1 章的出版物只有书目信息，两节必须整节省略。
+1. `publication` 的「内容与论证」「接受与研究」两节仍缺真实出版物检验。第 1 章的出版物只有书目信息，两节按实况整节省略，不靠书名推测。
 2. `movement` 仍是 hold。触发条件写在 `discovery.json`：任一章出现 ≥5 个有主张与形式语汇的流派，即转正式域层。
-3. `place` ≠ `institution` 的判据（成员与职务）只在 3 个案例上验证过；遇到「世袭职位 + 驻地」这类对象（如宫廷工坊）需要补判例。
-4. `claim_scope` 存在两套枚举（手册 5 级 / 治理契约 14 值），当前卡片用 5 级，14 值作流程态兼容。
-5. 源材料（`知识元分析.rar`、`copys.rar`）已不在本机：`extract_sources.py` 会报缺失并保留 `sources.json` 原样，其余环节不受影响。
-6. 图1.02 卡停在 `unverified`：`visual_features`、`attribution_status` 两个核心字段未核，`dimensions`、`collection_current` 亦然。
-   图像文件没随来源提供，补图才能动；改判读改不动它。
-7. 组合支持只有 1 个实例。`_support_bundles.yml` 的格式经这一次验证，但「成员各自只确认局部」这条
-   在 3 个成员以上、角色互相依赖的情形下还没试过。
-8. **第 2 章 116 张卡的证据层已补齐（2026-12-07）**：469 条 core 字段全部配上逐字引文与判读，
-   这批卡由 `unverified` 转 `source_backed`。补的时候顺手修了一个结构性缺口——`§著作`／`§论文`／
-   `§网络资料` 里的书目条目原先被扫描器跳过（这几节 `paras=0`），出版物卡根本无段可指，
-   `step6/span.py` 现在把书目条目收成 `bib` 块，`§著作 ¶5` 这样的跨度可以回查了。
-   余下 57 条 `conditional`（`image_assets`、`time_range`、`etymology` 等）与 4 条 `optional`
-   `representation` 未补，不影响任何卡的状态。
-9. 关系判读门禁仍未建：96 条边一条都没经过判读，图上虚线只说明「某张卡的 `## 关系` 表写了这行」。
+3. 源材料（`知识元分析.rar`、`copys.rar`）已不在本机：`extract_sources.py` 会报缺失并保留 `sources.json` 原样，其余环节不受影响。
+4. 图1.02 卡停在 `unverified`：`visual_features`、`attribution_status` 两个核心字段未核，`dimensions`、`collection_current` 亦然。图像文件没随来源提供，补图才能动；改判读改不动它。
+5. **第 2 章证据层已清零到只剩图版（2026-12-08）**：469 条 core + 27 条 `time_range` + 20 条其他
+   conditional + 4 条 `representation` 全部配上逐字引文与判读。补 core 时修了书目节 `paras=0`
+   的结构缺口（`step6/span.py` 现在把书目条目收成 `bib` 块）；4 条 `representation` 值跨三段，
+   用 3 成员组合支持联合支撑。余下 10 条 `image_assets` 的值是「图像文件缺失」状态，
+   原文取不到证，等图到位再补。
+6. **关系层已闭环（2026-12-08）**：171 条边逐条有判读台账（`step6/inputs/relation_reviews.json`），
+   `validate_relations` 检查覆盖、受控值、跨度回查与 doc_id 一致。补了 31 条反向边，
+   `missing`／`no_inverse` 均归零；3 条谓词用错已按原文改正，菲隆《气体力学》作者两说标 `disputed`。
+   余 20 条 `target_unbuilt` 全是卡片里明确标「待建」的端点，源内只给地名或工序名，按不硬造内容的原则保留占位。
 
 ---
 
 ## 下一步
 
-**当前状态：23 项全过、门禁 0 错，core 字段已无欠账。** 1552 张卡（36 章）、5992 条证据行、6101 条陈述、
-140 条关系（第 5 章 2026-12-06 补入，49 张卡、94 条证据）；`rebuild.py` 九步与六道门禁全部通过，
-`check_pipeline.py` 的 34 条提示全是 `[E10] 有值无证据行`，且全部落在非核心字段
-（conditional 30／optional 4），没有一条卡住 `source_backed`。这批提示里 10 条是图版卡的
-`image_assets`（图没随来源提供），其余多为原书名、词源、卷期号这类「值本身就是书目信息」的字段。
+**当前状态：25 项全过、门禁 0 错，core 字段已无欠账。** 1552 张卡（36 章）、6020 条证据行、6101 条陈述、
+171 条关系（第 5 章 2026-12-06 补入，49 张卡、94 条证据）、3 组组合支持、34 条硬案例；
+`rebuild.py` 十步与门禁全部通过，`check_pipeline.py` 的 10 条提示全是 `[E10] 有值无证据行`，
+全部是图版卡的 `image_assets`（图没随来源提供），没有一条卡住 `source_backed`。
+关系层：`paired` 125、`paired_synonym` 26、`target_unbuilt` 20（有意占位），`missing`／`no_inverse` 归零。
 产物不写生成日期——同一输入必得同一字节，否则 `--check` 每天都会报假漂移。
 
-再往下有四件，性质各不相同：
+再往下三件，性质各不相同：
 
-1. **补对端与反向边**（运行时跑出来的，见 `72-graph.md`）：当前 140 条边里 `no_inverse` 19、`missing` 28、
-   `target_unbuilt` 20。改卡要重同步五个批次包并重跑运行时，所以留成单独一轮，不夹在别的改动里。
-2. **三处契约问题等裁定**：逆词表 `part_of / contains / member_of` 那一族不是对合、`includes_unit` 与 `contains` 同义并存、
-   缺 `dated_to` 这一对。**没有擅自改 schema**——它同时驱动门禁，改之前要知道会影响哪些卡。
-3. **补内容只能换来源**。材料 16/45、技术与工序 20/45、功能与用途 15/45 偏薄，
+1. **补内容只能换来源**。材料 16/45、技术与工序 20/45、功能与用途 15/45 偏薄，
    六张图版卡停在 `unverified`（图没随来源提供），这些改判读改不动。
-4. **第二篇／第二卷进来时**，先跑 `python check_pipeline.py` 确认这版是干净的，再动卡片。
+2. **20 条待建端点**：全是卡片里标了「待建」的地名与工序名，源内只给名称不给内容，
+   按「不硬造内容」保留占位；等第二篇／第二卷或图像资料到位再逐条建。
+3. **第二篇／第二卷进来时**，先跑 `python check_pipeline.py` 确认这版是干净的，再动卡片。
 
 `step2/extract_sources.py` 在源材料（那三个 rar）不在本机时返回 2 并保留 `sources.json` 原样，其余环节不受影响。

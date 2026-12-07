@@ -12,7 +12,7 @@ created: 2026-11-27
 updated: 2026-11-27
 aliases: []
 status: active
-evidence_status: unverified
+evidence_status: source_backed
 confidence: low
 consensus: tentative
 source_count: 1
@@ -81,7 +81,7 @@ change_log:
 
 | 方向与关系 | 关联知识元 | 语境与证据 |
 |---|---|---|
-| `located_at` | 苏美尔（`terms/sumer.md`） | 苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明 [S1 §美索不达米亚 ¶11] |
+| `created_by` | 苏美尔（`terms/sumer.md`） | 苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明 [S1 §美索不达米亚 ¶11] |
 
 ## 验证状态
 

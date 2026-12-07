@@ -4,7 +4,7 @@
 >
 > 域画像：`profile/design-history.json`｜类型目录：`catalog/types.json`｜源抽取：`step2/extracted/sources.json`
 >
-> 生成器：`step2/build_instances.py`｜第二步｜输入指纹：`fc13d3c96a1c`
+> 生成器：`step2/build_instances.py`｜第二步｜输入指纹：`eeaca8636f71`
 
 
 ## 一、总览

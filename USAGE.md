@@ -185,9 +185,9 @@ python check_pipeline.py     # 23 项：16 个生成物 + 6 个门禁 + 1 个反
 - **门禁提示 = 内容欠账**（`[E10]` 有值无证据行之类），不挡重建，但做完才算真的闭合。
 - `--check` 就是「产物是否等于输入算出来的样子」，防止手改产物后被当成真的。
 
-当前基线：**23 项全过，门禁错误 0，提示 34**（conditional 30 + optional 4；core 已清零，
-conditional 里的 `time_range` 27 条也已补齐，剩下的是 `image_assets`、`name_original`、
-`representation`、`etymology`、`volume_issue` 这几类）。
+当前基线：**25 项全过，门禁错误 0，提示 10**（全是图版卡的 `image_assets`；core 与其余
+conditional／optional 字段均已补齐）。关系层另有 171 条边的判读账，
+`validate_relations` 检查覆盖与跨度回查。
 要清这些非核心提示，先跑 `python step6/checks/list_backlog.py`：它按卡聚合 E10，
 标出每条待补字段的级别（core 才卡住 `source_backed`）和卡内已记跨度，
 输出 `reports/backlog-<日期>.md` 与同名 `.csv`，补完再跑一次就能看到剩余条数。

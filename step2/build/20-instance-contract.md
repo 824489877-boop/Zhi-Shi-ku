@@ -4,7 +4,7 @@
 >
 > 域画像：`profile/design-history.json`｜类型目录：`catalog/types.json`｜源抽取：`step2/extracted/sources.json`
 >
-> 生成器：`step2/build_instances.py`｜第二步｜输入指纹：`fc13d3c96a1c`
+> 生成器：`step2/build_instances.py`｜第二步｜输入指纹：`eeaca8636f71`
 
 
 ## 一、一条知识元由四层构成
@@ -162,11 +162,11 @@
 | `source_span` | 具体页段、行段或记录位置 |
 | `source_file` | 实际证据文件或所采用的来源定位 |
 | `note` | 必要的事实限定与说明；详细裁决理由仍在过程 |
-受控谓词共 97 个＝源侧 67 个 + 本域补充 30 个；历史泛型 6 个只读不可新增；inverse 映射 86 条。
+受控谓词共 105 个＝源侧 67 个 + 本域补充 38 个；历史泛型 6 个只读不可新增；inverse 映射 94 条。
 
 源侧谓词：`associated_institution`、`associated_person`、`associated_work`、`author_of`、`authored_by`、`challenged_by`、`challenges_claim`、`cited_by`、`cites`、`commentary_by`、`commentator_on`、`commissioned_by`、`commissioner_of`、`compiled_by`、`compiler_of`、`contains`、`contributed_by`、`contributor_to`、`created_by`、`creator_of`、`derived_from`、`disambiguates`、`exemplified_by`、`has_subject` 等。
 
-本域补充谓词（全部来自 18 张真实卡的实际用法，见 `catalog/predicates-domain.json`）：`patronized_by`（受赞助于）、`patron_of`（赞助）、`installed_at`（安置于）、`installation_of`（安置对象为）、`trained_by`（受训于）、`trainer_of`（训练）、`employed_by`（受雇于）、`employer_of`（雇佣）、`friend_of`（朋友）、`supplied_by`（由…供给）、`supplier_of`（供给）、`held_by`（由…持有）、`holder_of`（持有）、`acquired_by`（由…购得）、`acquirer_of`（购得）、`advised_by`（获其建议）、`adviser_of`（提供建议）、`spouse_of`（配偶）、`educated_at`（就读于）、`alumnus_of`（校友）、`owned_by`（所有权属于）、`owner_of`（拥有）、`named_after`（得名于）、`name_source_of`（为…提供名称）、`excavated_at`（出土于）、`excavation_site_of`（出土有）、`discovered_by`（由…发现）、`discoverer_of`（发现）、`produced_at`（产自）、`production_site_of`（出产）。
+本域补充谓词（全部来自 18 张真实卡的实际用法，见 `catalog/predicates-domain.json`）：`patronized_by`（受赞助于）、`patron_of`（赞助）、`installed_at`（安置于）、`installation_of`（安置对象为）、`trained_by`（受训于）、`trainer_of`（训练）、`employed_by`（受雇于）、`employer_of`（雇佣）、`friend_of`（朋友）、`supplied_by`（由…供给）、`supplier_of`（供给）、`held_by`（由…持有）、`holder_of`（持有）、`acquired_by`（由…购得）、`acquirer_of`（购得）、`advised_by`（获其建议）、`adviser_of`（提供建议）、`spouse_of`（配偶）、`educated_at`（就读于）、`alumnus_of`（校友）、`owned_by`（所有权属于）、`owner_of`（拥有）、`named_after`（得名于）、`name_source_of`（为…提供名称）、`excavated_at`（出土于）、`excavation_site_of`（出土有）、`discovered_by`（由…发现）、`discoverer_of`（发现）、`produced_at`（产自）、`production_site_of`（出产）、`associated_person`（相关人物）、`associated_work`（相关作品）、`associated_institution`（相关机构）、`variant_of`（变体为）、`dated_to`（年代归属于）、`dated_from`（以此器物断代）、`renamed_to`（改名为）、`renamed_from`（改名自）。
 
 审查状态与来源（源：`relation-types.md`）：
 
@@ -190,7 +190,7 @@
 | `independence_group` | 独立性分组 |
 | `accessed_date` | 外部来源必填 |
 
-`claim_scope` 五级（源：`知识蒸馏系统搭建手册` 6.2）：
+`claim_scope` 五级（源：`知识蒸馏系统搭建手册` 6.2；是治理契约 13 值的真子集，卡内证据固定用这五级，余下 8 值属跨源流程态）：
 
 | 级别 | 能证明什么 |
 |---|---|

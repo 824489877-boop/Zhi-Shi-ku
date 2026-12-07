@@ -58564,6 +58564,202 @@
       "span": "S1 §中国 ¶10",
       "quote": "继商朝之后，周朝（公元前1046—公元前256年）统治中国800余年，是中国历史上最长的朝代。",
       "scope": "basic_fact"
+    },
+    {
+      "card": "ahiram",
+      "field": "name_original",
+      "span": "S1 §腓尼基 ¶8",
+      "quote": "现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上，它可以追溯到公元前11世纪（图2.06）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "battle-of-kadesh-bce1274",
+      "field": "key_dates",
+      "span": "S1 §美索不达米亚 ¶22",
+      "quote": "赫梯人也是首个在战争中成功运用战车的种族，在公元前1274年对抗埃及人的卡迭石之战中，他们部署了5,000到6,000辆战车用于进攻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "bevelled-rim-bowls",
+      "field": "volume_issue",
+      "span": "S1 §论文 ¶3",
+      "quote": "Beale, Thomas Wight, \"Bevelled Rim Bowls and Their Implications for Change and Economic Organization in the later Fourth Millennium B.C.,\" Journal of Near Eastern Studies 37, no. 4 (October 1978).",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "cheops",
+      "field": "name_original",
+      "span": "S1 §埃及 ¶10",
+      "quote": "在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "croesus",
+      "field": "name_original",
+      "span": "S1 §美索不达米亚 ¶20",
+      "quote": "最早的硬币之一铸造于公元前560年到公元前546年间的吕底亚国王克利萨斯王（Croesus）统治时期，它描绘了一头牛和一头狮子面对面的情景（图2.04）。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "cuneiform",
+      "field": "etymology",
+      "span": "S1 §美索不达米亚 ¶11",
+      "quote": "术语“楔形文字”（cuneiform）源于拉丁词语“楔形的”（wedge-shaped），这参考了箭头的外形。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "cyrus-the-great",
+      "field": "name_original",
+      "span": "S1 §美索不达米亚 ¶23",
+      "quote": "公元前539年，居鲁士大帝（Cyrus the Great）发动战争，波斯人征服了巴比伦。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "demotic",
+      "field": "etymology",
+      "span": "S1 §埃及 ¶5",
+      "quote": "这使得之后出现的更受欢迎且更容易驾驭的书写形式被希腊人称为“世俗体”（demotic）。“Demotic”来源于希腊词语“demos”，含义是“平民”。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "egyptian-furniture-undated",
+      "field": "production_context",
+      "span": "S1 §埃及 ¶14",
+      "quote": "对于皇室家具来说，需要有木工、雕刻工、镀金工和画师；而对于应用范围更广的家具，则需要熟练掌握木材制造技术的工匠，而雕刻师或画师可能被召唤来添加观赏性或叙事性的装饰。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "egyptian-hieroglyphs",
+      "field": "etymology",
+      "span": "S1 §埃及 ¶4",
+      "quote": "相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "erlitou-formation-chinese-civilization",
+      "field": "volume_issue",
+      "span": "S1 §论文 ¶1",
+      "quote": "Allan, Sarah, “Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm,” Journal of Asian Studies 66, no. 2 (May 2007).",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "glass-blowing",
+      "field": "period_developed",
+      "span": "S1 §腓尼基 ¶1",
+      "quote": "一些学者认为腓尼基人在公元前50年左右发明了吹制玻璃技术。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "glass-vessel-bce1500",
+      "field": "production_context",
+      "span": "S1 §埃及 ¶8",
+      "quote": "然而，玻璃物品的制造被严格限制在雇用了专业玻璃工人的皇家工坊中进行，并不向普通民众提供，只有包括祭司阶层成员在内的埃及上层社会才能委托工坊制造这些物品。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hetepheres",
+      "field": "name_original",
+      "span": "S1 §埃及 ¶10",
+      "quote": "在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "iron-in-sub-saharan-africa",
+      "field": "volume_issue",
+      "span": "S1 §论文 ¶2",
+      "quote": "Alpern, Stanley B., \"Did They or Didn't They Invent It? Iron in Sub-Saharan Africa,\" History in Africa 32 (2005).",
+      "scope": "bibliographic_fact"
+    },
+    {
+      "card": "minoan-civilization",
+      "field": "translation_note",
+      "span": "S1 §爱琴海文明 ¶1",
+      "quote": "克里特（Crete）文明（公元前3000—公元前1400年）得名于弥诺斯王（King Minos），其宫殿位于克诺索斯（Knossos）。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "phoenicians",
+      "field": "period_active",
+      "span": "S1 §腓尼基 ¶1",
+      "quote": "他们从公元前1550年左右开始活跃，直到波斯人占领巴比伦同期的波斯人统治时代。腓尼基文化的高峰出现于公元前1200年到公元前800年间。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "sarah-allan",
+      "field": "name_original",
+      "span": "S1 §中国 ¶4",
+      "quote": "然而，诸多学者如莎拉·艾兰（Sarah Allan）对夏朝的存在还有很大争议，艾兰教授认为，商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期，是考古发现能证实存在的第一个朝代。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "the-visual-arts-a-history",
+      "field": "edition",
+      "span": "S1 §著作 ¶2",
+      "quote": "Honour, Hugh and John Fleming. The Visual Arts: A History, 4th ed. Englewood Cliffs, NJ: Prentice-Hall, 1995.",
+      "scope": "source_claim"
+    },
+    {
+      "card": "tutankhamen",
+      "field": "name_original",
+      "span": "S1 §埃及 ¶11",
+      "quote": "在王后赫特弗瑞丝生活的第四王朝（公元前2686—公元前2613年）和法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333— 公元前1323年）之间的千年时间里，皇室家具的风格基本没有变化。",
+      "scope": "entity_identity_only"
+    },
+    {
+      "card": "assyrians",
+      "field": "representation",
+      "span": "S1 §美索不达米亚 ¶22",
+      "quote": "然而，亚述人是最有效地将铁用于军事用途的种族，他们还为士兵装备上武器、战车和耐久材料 制成的盔甲。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "hittites",
+      "field": "representation",
+      "span": "S1 §美索不达米亚 ¶22",
+      "quote": "赫梯人可能是第一个用铁制作武器的种族，从而使其军队与使用较软材料铜制作盾牌和武器的敌军相比更有军事优越性。赫梯人也是首个在战争中成功运用战车的种族，在公元前1274年对抗埃及人的卡迭石之战中，他们部署了5,000到6,000辆战车用于进攻。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "span": "S1 §美索不达米亚 ¶22",
+      "quote": "继苏美尔人之后，其他种族也被吸引到美索不达米亚平原上，他们之中有阿卡德人、巴比伦人、赫梯人（定居在安纳托利亚）、亚述人和最终征服整个地区的波斯人。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "span": "S1 §美索不达米亚 ¶23",
+      "quote": "公元前539年，居鲁士大帝（Cyrus the Great）发动战争，波斯人征服了巴比伦。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "span": "S1 §美索不达米亚 ¶20",
+      "quote": "波斯大流士一世统治伊始，硬币上便刻有国王的肖像，从而表明经济是在他的控制之下。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "span": "S1 §腓尼基 ¶1",
+      "quote": "腓尼基人作为船员、贸易商和殖民者而为人熟知。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "span": "S1 §腓尼基 ¶2",
+      "quote": "腓尼基人擅长造船，发明了多种船舶，使他们在该地区无论是军事还是商业贸易方面都能保持霸权地位。",
+      "scope": "source_claim"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "span": "S1 §腓尼基 ¶8",
+      "quote": "除了船的创造，腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统。",
+      "scope": "source_claim"
     }
   ]
 }

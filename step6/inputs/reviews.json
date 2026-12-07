@@ -65978,6 +65978,314 @@
       "reviewed": true,
       "method": "quote_verbatim+semantic_reading",
       "note": "引文逐字含该值（§中国 ¶10）"
+    },
+    {
+      "card": "ahiram",
+      "field": "name_original",
+      "claim": "Ahiram",
+      "span": "S1 §腓尼基 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§腓尼基 ¶8）"
+    },
+    {
+      "card": "battle-of-kadesh-bce1274",
+      "field": "key_dates",
+      "claim": "公元前1274年",
+      "span": "S1 §美索不达米亚 ¶22",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§美索不达米亚 ¶22）"
+    },
+    {
+      "card": "bevelled-rim-bowls",
+      "field": "volume_issue",
+      "claim": "Journal of Near Eastern Studies 37, no. 4",
+      "span": "S1 §论文 ¶3",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§论文 ¶3）"
+    },
+    {
+      "card": "cheops",
+      "field": "name_original",
+      "claim": "Cheops（译者注：即法老胡夫）",
+      "span": "S1 §埃及 ¶10",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§埃及 ¶10）"
+    },
+    {
+      "card": "croesus",
+      "field": "name_original",
+      "claim": "Croesus",
+      "span": "S1 §美索不达米亚 ¶20",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§美索不达米亚 ¶20）"
+    },
+    {
+      "card": "cuneiform",
+      "field": "etymology",
+      "claim": "源于拉丁词语「楔形的」（wedge-shaped），参考箭头的外形",
+      "span": "S1 §美索不达米亚 ¶11",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文覆盖该值的一部分，其余为上下文推出（§美索不达米亚 ¶11）"
+    },
+    {
+      "card": "cyrus-the-great",
+      "field": "name_original",
+      "claim": "Cyrus the Great",
+      "span": "S1 §美索不达米亚 ¶23",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§美索不达米亚 ¶23）"
+    },
+    {
+      "card": "demotic",
+      "field": "etymology",
+      "claim": "「Demotic」来源于希腊词语「demos」，含义「平民」",
+      "span": "S1 §埃及 ¶5",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶5）"
+    },
+    {
+      "card": "egyptian-furniture-undated",
+      "field": "production_context",
+      "claim": "皇室家具需木工、雕刻工、镀金工和画师；大众家具需熟练木工，雕刻师或画师被召唤添加装饰",
+      "span": "S1 §埃及 ¶14",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶14）"
+    },
+    {
+      "card": "egyptian-hieroglyphs",
+      "field": "etymology",
+      "claim": "希腊人称之为「hieroglyphs」，来源于「hieros」（神圣的）与「glyphein」（雕刻）",
+      "span": "S1 §埃及 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文覆盖该值的一部分，其余为上下文推出（§埃及 ¶4）"
+    },
+    {
+      "card": "erlitou-formation-chinese-civilization",
+      "field": "volume_issue",
+      "claim": "Journal of Asian Studies 66, no. 2",
+      "span": "S1 §论文 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§论文 ¶1）"
+    },
+    {
+      "card": "glass-blowing",
+      "field": "period_developed",
+      "claim": "公元前50年左右（源内「一些学者认为」）",
+      "span": "S1 §腓尼基 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文覆盖该值的一部分，其余为上下文推出（§腓尼基 ¶1）"
+    },
+    {
+      "card": "glass-vessel-bce1500",
+      "field": "production_context",
+      "claim": "制造被严格限制在雇用了专业玻璃工人的皇家工坊；仅埃及上层社会可委托",
+      "span": "S1 §埃及 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§埃及 ¶8）"
+    },
+    {
+      "card": "hetepheres",
+      "field": "name_original",
+      "claim": "Hetepheres",
+      "span": "S1 §埃及 ¶10",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§埃及 ¶10）"
+    },
+    {
+      "card": "iron-in-sub-saharan-africa",
+      "field": "volume_issue",
+      "claim": "History in Africa 32",
+      "span": "S1 §论文 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§论文 ¶2）"
+    },
+    {
+      "card": "minoan-civilization",
+      "field": "translation_note",
+      "claim": "源内作「克里特（Crete）文明」，得名于弥诺斯王（King Minos）；name_en 取通称 Minoan civilization",
+      "span": "S1 §爱琴海文明 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文覆盖该值的一部分，其余为上下文推出（§爱琴海文明 ¶1）"
+    },
+    {
+      "card": "phoenicians",
+      "field": "period_active",
+      "claim": "公元前1550年左右开始活跃；文化高峰公元前1200年到公元前800年",
+      "span": "S1 §腓尼基 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文为同义改写，语义等价（§腓尼基 ¶1）"
+    },
+    {
+      "card": "sarah-allan",
+      "field": "name_original",
+      "claim": "Sarah Allan",
+      "span": "S1 §中国 ¶4",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§中国 ¶4）"
+    },
+    {
+      "card": "the-visual-arts-a-history",
+      "field": "edition",
+      "claim": "4th ed.",
+      "span": "S1 §著作 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§著作 ¶2）"
+    },
+    {
+      "card": "tutankhamen",
+      "field": "name_original",
+      "claim": "Tutankhamen",
+      "span": "S1 §埃及 ¶11",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "引文逐字含该值（§埃及 ¶11）"
+    },
+    {
+      "card": "assyrians",
+      "field": "representation",
+      "claim": "最有效地将铁用于军事用途；为士兵装备武器、战车和耐久材料制成的盔甲",
+      "span": "S1 §美索不达米亚 ¶22",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "同段连续两句逐字给出该族群的两项作为，覆盖整值"
+    },
+    {
+      "card": "hittites",
+      "field": "representation",
+      "claim": "可能是第一个用铁制作武器的种族；首个在战争中成功运用战车的种族，卡迭石之战部署5000到6000辆战车",
+      "span": "S1 §美索不达米亚 ¶22",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "同段连续两句逐字给出该族群的两项作为，覆盖整值"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "claim": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像",
+      "span": "S1 §美索不达米亚 ¶22",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "组合成员：本行只确认「波斯是最终征服整个地区的族群」，值的其余项由同组合其他成员确认"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "claim": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像",
+      "span": "S1 §美索不达米亚 ¶23",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "组合成员：本行只确认「公元前539年征服巴比伦的具体时间」，值的其余项由同组合其他成员确认"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "claim": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像",
+      "span": "S1 §美索不达米亚 ¶20",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "组合成员：本行只确认「大流士一世统治初期硬币刻国王肖像」，值的其余项由同组合其他成员确认"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "claim": "作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统",
+      "span": "S1 §腓尼基 ¶1",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "组合成员：本行只确认「船员、贸易商、殖民者三种已知身份」，值的其余项由同组合其他成员确认"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "claim": "作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统",
+      "span": "S1 §腓尼基 ¶2",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "组合成员：本行只确认「造船技艺与多种船型」，值的其余项由同组合其他成员确认"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "claim": "作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统",
+      "span": "S1 §腓尼基 ¶8",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "组合成员：本行只确认「发明首个字母文字系统的音标字母」，值的其余项由同组合其他成员确认"
     }
   ],
   "claims": [
@@ -149510,6 +149818,342 @@
         }
       ],
       "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "ahiram",
+      "field": "name_original",
+      "claim": "Ahiram",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "battle-of-kadesh-bce1274",
+      "field": "key_dates",
+      "claim": "公元前1274年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "bevelled-rim-bowls",
+      "field": "volume_issue",
+      "claim": "Journal of Near Eastern Studies 37, no. 4",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "cheops",
+      "field": "name_original",
+      "claim": "Cheops（译者注：即法老胡夫）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "croesus",
+      "field": "name_original",
+      "claim": "Croesus",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "cuneiform",
+      "field": "etymology",
+      "claim": "源于拉丁词语「楔形的」（wedge-shaped），参考箭头的外形",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "cyrus-the-great",
+      "field": "name_original",
+      "claim": "Cyrus the Great",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "demotic",
+      "field": "etymology",
+      "claim": "「Demotic」来源于希腊词语「demos」，含义「平民」",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "egyptian-furniture-undated",
+      "field": "production_context",
+      "claim": "皇室家具需木工、雕刻工、镀金工和画师；大众家具需熟练木工，雕刻师或画师被召唤添加装饰",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "egyptian-hieroglyphs",
+      "field": "etymology",
+      "claim": "希腊人称之为「hieroglyphs」，来源于「hieros」（神圣的）与「glyphein」（雕刻）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "erlitou-formation-chinese-civilization",
+      "field": "volume_issue",
+      "claim": "Journal of Asian Studies 66, no. 2",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "glass-blowing",
+      "field": "period_developed",
+      "claim": "公元前50年左右（源内「一些学者认为」）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "glass-vessel-bce1500",
+      "field": "production_context",
+      "claim": "制造被严格限制在雇用了专业玻璃工人的皇家工坊；仅埃及上层社会可委托",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "hetepheres",
+      "field": "name_original",
+      "claim": "Hetepheres",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "iron-in-sub-saharan-africa",
+      "field": "volume_issue",
+      "claim": "History in Africa 32",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "minoan-civilization",
+      "field": "translation_note",
+      "claim": "源内作「克里特（Crete）文明」，得名于弥诺斯王（King Minos）；name_en 取通称 Minoan civilization",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "phoenicians",
+      "field": "period_active",
+      "claim": "公元前1550年左右开始活跃；文化高峰公元前1200年到公元前800年",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同义改写，语义等价"
+        }
+      ],
+      "reason": "同源改写，语义未变"
+    },
+    {
+      "card": "sarah-allan",
+      "field": "name_original",
+      "claim": "Sarah Allan",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "the-visual-arts-a-history",
+      "field": "edition",
+      "claim": "4th ed.",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "tutankhamen",
+      "field": "name_original",
+      "claim": "Tutankhamen",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "claim": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "三段联合判读，逐字可回查"
+        }
+      ],
+      "reason": "组合支持：三段各确认一项，联合支撑整句"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "claim": "作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "三段联合判读，逐字可回查"
+        }
+      ],
+      "reason": "组合支持：三段各确认一项，联合支撑整句"
+    },
+    {
+      "card": "assyrians",
+      "field": "representation",
+      "claim": "最有效地将铁用于军事用途；为士兵装备武器、战车和耐久材料制成的盔甲",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同段连续两句逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
+    },
+    {
+      "card": "hittites",
+      "field": "representation",
+      "claim": "可能是第一个用铁制作武器的种族；首个在战争中成功运用战车的种族，卡迭石之战部署5000到6000辆战车",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch02",
+          "verdict": "supported",
+          "reason": "同段连续两句逐字直述"
+        }
+      ],
+      "reason": "单源直接陈述，逐字可回查"
     }
   ],
   "bundles": [
@@ -149531,6 +150175,52 @@
       "reviewed": true,
       "method": "multi_span_joint_reading",
       "reason": "¶4 只给形制分类，图注才指明图中是阿舍利手斧；拆开任一条都不足以支撑「图1.02 所示器形属三种形制之一」。"
+    },
+    {
+      "card": "persians",
+      "field": "representation",
+      "claim": "最终征服整个地区的族群；公元前539年征服巴比伦；大流士一世统治伊始硬币上刻国王肖像",
+      "members": [
+        {
+          "span": "S1 §美索不达米亚 ¶22",
+          "role": "波斯是最终征服整个地区的族群"
+        },
+        {
+          "span": "S1 §美索不达米亚 ¶23",
+          "role": "公元前539年征服巴比伦的具体时间"
+        },
+        {
+          "span": "S1 §美索不达米亚 ¶20",
+          "role": "大流士一世统治初期硬币刻国王肖像"
+        }
+      ],
+      "joint": "supported",
+      "reviewed": true,
+      "method": "multi_span_joint_reading",
+      "reason": "值把三项并列断言压在一句里，原文分别落在三段（¶22 身份、¶23 征服时间、¶20 硬币肖像）；三成员各确认一项，缺任一项整句都不完整。"
+    },
+    {
+      "card": "phoenicians",
+      "field": "representation",
+      "claim": "作为船员、贸易商和殖民者为人熟知；擅长造船，发明多种船舶；发明首个字母文字系统的音标字母系统",
+      "members": [
+        {
+          "span": "S1 §腓尼基 ¶1",
+          "role": "船员、贸易商、殖民者三种已知身份"
+        },
+        {
+          "span": "S1 §腓尼基 ¶2",
+          "role": "造船技艺与多种船型"
+        },
+        {
+          "span": "S1 §腓尼基 ¶8",
+          "role": "发明首个字母文字系统的音标字母"
+        }
+      ],
+      "joint": "supported",
+      "reviewed": true,
+      "method": "multi_span_joint_reading",
+      "reason": "值把三项并列断言压在一句里，原文分别落在三段；三成员各确认一项，缺任一项整句都不完整。三项角色互相依赖：先说身份（¶1），再说技术（¶2），最后说文字发明（¶8），共同构成「腓尼基人作为…而为人熟知」的完整画像。"
     }
   ]
 }

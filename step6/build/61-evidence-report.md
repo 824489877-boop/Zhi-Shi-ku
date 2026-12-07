@@ -52,7 +52,7 @@
 | `world-history-roberts` | publication | 2 | 2 | 0 | 2 | 0 | 1 |
 | `mesopotamia` | place | 4 | 3 | 1 | 3 | 0 | 0 |
 | `sumer` | term | 7 | 5 | 2 | 5 | 0 | 0 |
-| `cuneiform` | term | 9 | 7 | 2 | 7 | 0 | 0 |
+| `cuneiform` | term | 9 | 8 | 1 | 8 | 0 | 0 |
 | `potters-wheel-undated` | work | 6 | 6 | 0 | 6 | 0 | 0 |
 | `plow-6000bp` | work | 7 | 7 | 0 | 7 | 0 | 0 |
 | `seal-undated` | work | 7 | 7 | 0 | 7 | 0 | 0 |
@@ -67,46 +67,46 @@
 | `ch02-fig02-bce0400` | work | 8 | 3 | 5 | 3 | 0 | 0 |
 | `ch02-fig04-bce0560` | work | 9 | 4 | 5 | 4 | 0 | 0 |
 | `lydia` | place | 4 | 4 | 0 | 4 | 0 | 0 |
-| `croesus` | person | 5 | 4 | 1 | 4 | 0 | 0 |
-| `cyrus-the-great` | person | 4 | 3 | 1 | 3 | 0 | 0 |
-| `hittites` | group | 4 | 3 | 1 | 3 | 0 | 0 |
-| `assyrians` | group | 3 | 2 | 1 | 2 | 0 | 0 |
-| `persians` | group | 3 | 2 | 1 | 2 | 0 | 0 |
-| `battle-of-kadesh-bce1274` | event | 4 | 3 | 1 | 3 | 0 | 0 |
+| `croesus` | person | 5 | 5 | 0 | 5 | 0 | 0 |
+| `cyrus-the-great` | person | 4 | 4 | 0 | 4 | 0 | 0 |
+| `hittites` | group | 4 | 4 | 0 | 4 | 0 | 0 |
+| `assyrians` | group | 3 | 3 | 0 | 3 | 0 | 0 |
+| `persians` | group | 3 | 3 | 0 | 3 | 1 | 0 |
+| `battle-of-kadesh-bce1274` | event | 4 | 4 | 0 | 4 | 0 | 0 |
 | `iron` | material | 4 | 4 | 0 | 4 | 0 | 0 |
 | `bronze` | material | 3 | 3 | 0 | 3 | 0 | 0 |
-| `phoenicians` | group | 5 | 3 | 2 | 3 | 0 | 0 |
+| `phoenicians` | group | 5 | 5 | 0 | 5 | 1 | 0 |
 | `phoenicia` | place | 4 | 4 | 0 | 4 | 0 | 0 |
 | `byblos` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `carthage` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `tyrian-purple` | material | 4 | 4 | 0 | 4 | 0 | 0 |
-| `glass-blowing` | procedure | 3 | 2 | 1 | 2 | 0 | 0 |
+| `glass-blowing` | procedure | 3 | 3 | 0 | 3 | 0 | 0 |
 | `bireme-undated` | work | 4 | 4 | 0 | 4 | 0 | 0 |
 | `trireme-undated` | work | 6 | 6 | 0 | 6 | 0 | 0 |
 | `ch02-fig05-bce0400` | work | 8 | 3 | 5 | 3 | 0 | 0 |
 | `phoenician-alphabet` | term | 6 | 6 | 0 | 6 | 0 | 0 |
-| `ahiram` | person | 4 | 3 | 1 | 3 | 0 | 0 |
+| `ahiram` | person | 4 | 4 | 0 | 4 | 0 | 0 |
 | `ch02-fig06-bce1000` | work | 10 | 5 | 5 | 5 | 0 | 0 |
 | `fertile-crescent` | place | 2 | 2 | 0 | 2 | 0 | 0 |
 | `egypt` | place | 4 | 4 | 0 | 4 | 0 | 0 |
 | `egyptian-dynasties` | term | 4 | 4 | 0 | 4 | 0 | 0 |
-| `egyptian-hieroglyphs` | term | 8 | 7 | 1 | 7 | 0 | 0 |
+| `egyptian-hieroglyphs` | term | 8 | 8 | 0 | 8 | 0 | 0 |
 | `papyrus` | material | 6 | 6 | 0 | 6 | 0 | 0 |
 | `book-undated` | work | 5 | 5 | 0 | 5 | 0 | 0 |
 | `hieratic` | term | 4 | 4 | 0 | 4 | 0 | 0 |
-| `demotic` | term | 5 | 4 | 1 | 4 | 0 | 0 |
+| `demotic` | term | 5 | 5 | 0 | 5 | 0 | 0 |
 | `book-of-the-dead-undated` | work | 5 | 5 | 0 | 5 | 0 | 0 |
 | `glass` | material | 3 | 3 | 0 | 3 | 0 | 0 |
-| `glass-vessel-bce1500` | work | 6 | 5 | 1 | 5 | 0 | 0 |
-| `egyptian-furniture-undated` | work | 6 | 5 | 1 | 5 | 0 | 0 |
-| `hetepheres` | person | 4 | 3 | 1 | 3 | 0 | 0 |
-| `cheops` | person | 4 | 3 | 1 | 3 | 0 | 0 |
-| `tutankhamen` | person | 5 | 4 | 1 | 4 | 0 | 0 |
+| `glass-vessel-bce1500` | work | 6 | 6 | 0 | 6 | 0 | 0 |
+| `egyptian-furniture-undated` | work | 6 | 6 | 0 | 6 | 0 | 0 |
+| `hetepheres` | person | 4 | 4 | 0 | 4 | 0 | 0 |
+| `cheops` | person | 4 | 4 | 0 | 4 | 0 | 0 |
+| `tutankhamen` | person | 5 | 5 | 0 | 5 | 0 | 0 |
 | `tutankhamen-throne-undated` | work | 5 | 5 | 0 | 5 | 0 | 0 |
 | `ch02-fig07-bce1333` | work | 10 | 6 | 4 | 6 | 0 | 0 |
 | `aegean-civilization` | term | 6 | 6 | 0 | 6 | 0 | 0 |
 | `cycladic` | term | 4 | 4 | 0 | 4 | 0 | 0 |
-| `minoan-civilization` | term | 5 | 4 | 1 | 4 | 0 | 0 |
+| `minoan-civilization` | term | 5 | 5 | 0 | 5 | 0 | 0 |
 | `mycenaean` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `knossos` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `harvester-vase-bce1500` | work | 6 | 6 | 0 | 6 | 0 | 0 |
@@ -147,7 +147,7 @@
 | `kaogongji` | publication | 3 | 3 | 0 | 3 | 0 | 0 |
 | `piece-mold-casting` | procedure | 5 | 5 | 0 | 5 | 0 | 0 |
 | `lacquerware-undated` | work | 4 | 4 | 0 | 4 | 0 | 0 |
-| `sarah-allan` | person | 4 | 3 | 1 | 3 | 0 | 0 |
+| `sarah-allan` | person | 4 | 4 | 0 | 4 | 0 | 0 |
 | `taotie` | term | 4 | 4 | 0 | 4 | 0 | 0 |
 | `writing-brush-undated` | work | 3 | 3 | 0 | 3 | 0 | 0 |
 | `olmec` | term | 5 | 5 | 0 | 5 | 0 | 0 |
@@ -158,14 +158,14 @@
 | `isleham` | place | 3 | 3 | 0 | 3 | 0 | 0 |
 | `scandinavia` | place | 4 | 4 | 0 | 4 | 0 | 0 |
 | `technology-in-the-ancient-world` | publication | 6 | 6 | 0 | 6 | 0 | 0 |
-| `the-visual-arts-a-history` | publication | 6 | 5 | 1 | 5 | 0 | 0 |
+| `the-visual-arts-a-history` | publication | 6 | 6 | 0 | 6 | 0 | 0 |
 | `chinese-arts-and-crafts` | publication | 6 | 6 | 0 | 6 | 0 | 0 |
 | `furniture-a-concise-history` | publication | 6 | 6 | 0 | 6 | 0 | 0 |
 | `a-short-history-of-africa` | publication | 5 | 5 | 0 | 5 | 0 | 0 |
 | `art-history` | publication | 6 | 6 | 0 | 6 | 0 | 0 |
-| `erlitou-formation-chinese-civilization` | publication | 5 | 4 | 1 | 4 | 0 | 0 |
-| `iron-in-sub-saharan-africa` | publication | 5 | 4 | 1 | 4 | 0 | 0 |
-| `bevelled-rim-bowls` | publication | 4 | 3 | 1 | 3 | 0 | 0 |
+| `erlitou-formation-chinese-civilization` | publication | 5 | 5 | 0 | 5 | 0 | 0 |
+| `iron-in-sub-saharan-africa` | publication | 5 | 5 | 0 | 5 | 0 | 0 |
+| `bevelled-rim-bowls` | publication | 4 | 4 | 0 | 4 | 0 | 0 |
 | `banausoi` | term | 6 | 6 | 0 | 6 | 0 | 2 |
 | `makers-of-things` | term | 5 | 5 | 0 | 5 | 0 | 0 |
 | `roman-legal-system` | term | 5 | 5 | 0 | 5 | 0 | 1 |
@@ -1562,7 +1562,7 @@
 
 | outcome | 条数 |
 |---|---|
-| `supported` | 5589 |
+| `supported` | 5613 |
 | `partial` | 338 |
 | `not_a_factual_claim` | 51 |
 
@@ -1571,7 +1571,9 @@
 | 陈述 | 字段 | 成员 | joint | 理由 |
 |---|---|---|---|---|
 | `claim-937a65ad63dfc8d5` | format_structure | 2 | supported | ¶4 只给形制分类，图注才指明图中是阿舍利手斧；拆开任一条都不足以支撑「图1.02 所示器形属三种形制之一」。 |
+| `claim-0bd0eb5cf3629bcc` | representation | 3 | supported | 值把三项并列断言压在一句里，原文分别落在三段（¶22 身份、¶23 征服时间、¶20 硬币肖像）；三成员各确认一项，缺任一项整句都不完整。 |
+| `claim-f440f4daa0ddfd0d` | representation | 3 | supported | 值把三项并列断言压在一句里，原文分别落在三段；三成员各确认一项，缺任一项整句都不完整。三项角色互相依赖：先说身份（¶1），再说技术（¶2），最后说文字发明（¶8），共同构成「腓尼基人作为…而为人熟知」的完整画像。 |
 
 ## 失效判读
 
-无。5978 条陈述判读、5992 条证据判读的值快照与卡内现值逐条一致。
+无。6002 条陈述判读、6020 条证据判读的值快照与卡内现值逐条一致。

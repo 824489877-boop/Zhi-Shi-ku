@@ -11,13 +11,14 @@
     2  step6/evidence.py         证据行 → 证据表 + 判读三件套（指纹不对会在这里拦下）
     3  step6/status.py --fix     派生状态 → 回写卡片 frontmatter
     4  index.py                  卡片 → 索引与倒排
-    5  graph.py                  关系 → 图、连通块、配对
-    6  structure_build.py        卡 → Topic → Theme → Dimension → Domain
-    7  graph_html.py             上面三件 → 一个能点开看的 74-graph.html
-    8  graph_force.py            同一份数据的力导读法 → 75-force.html
-    9  graph_view.py             把 74 与 75 合成一页：一个开关换读法 → 76-view.html
+    5  step6/relation_reviews.py 关系判读台账 → 逐边判读账（依赖第 4 步的边）
+    6  graph.py                  关系 → 图、连通块、配对
+    7  structure_build.py        卡 → Topic → Theme → Dimension → Domain
+    8  graph_html.py             上面三件 → 一个能点开看的 74-graph.html
+    9  graph_force.py            同一份数据的力导读法 → 75-force.html
+   10  graph_view.py             把 74 与 75 合成一页：一个开关换读法 → 76-view.html
 
-第 1 步不可省：新卡若不在台账里，第 6 步的归位会少一张，而第 4 步已经开始用它了。
+第 1 步不可省：新卡若不在台账里，第 7 步的归位会少一张，而第 4 步已经开始用它了。
 失败即停，并打印失败那步的原始输出——半套产物比没有产物更难查。
 
 用法：
@@ -43,6 +44,7 @@ STEPS = [
     ("证据与判读", ["step6/evidence.py"]),
     ("派生状态回写", ["step6/status.py", "--fix"]),
     ("索引与倒排", ["index.py"]),
+    ("关系判读", ["step6/relation_reviews.py"]),
     ("关系图", ["graph.py"]),
     ("五层发现", ["structure_build.py"]),
     ("可视图", ["graph_html.py"]),

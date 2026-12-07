@@ -85,6 +85,8 @@ change_log:
 
 | 方向与关系 | 关联知识元 | 语境与证据 |
 |---|---|---|
+| `successor_of` | 奥杜韦文化（`terms/oldowan.md`） | 奥杜韦之后的新式工具属阿舍利；阿舍利在奥杜韦工具制造逐渐衰落的时期开始传播（反向补边） [S1 §最早的工具 ¶4] |
+| `contains` | 手斧（`works/handaxe-bce1700000.md`） | 与「Mode 2」工具相关的是以心形、锥形、卵形等形状划分的几种类型的手斧（反向补边） [S1 §最早的工具 ¶4] |
 | `named_after` | 圣阿舍利（`places/saint-acheul.md`，待建） | 名字起源于法国亚眠的圣阿舍利郊区 [S1 §最早的工具 ¶4] |
 | `predecessor_of` | 莫斯特（`terms/mousterian.md`） | 莫斯特类型由阿舍利石器演变而来 [S1 §最早的工具 ¶5] |
 | `part_of` | Mode 1—Mode 5（`terms/mode-1-to-mode-5.md`） | Mode 1 用以与阿舍利石器 Mode 2 相区分 [S1 §最早的工具 ¶3] |

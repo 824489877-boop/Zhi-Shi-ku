@@ -4,14 +4,12 @@
   "nodes": 1565,
   "built": 1552,
   "blank": 13,
-  "edges": 140,
+  "edges": 171,
   "components": 1496,
-  "bridges": 14,
+  "bridges": 0,
   "pairing": {
-   "missing": 28,
-   "no_inverse": 19,
-   "paired": 57,
-   "paired_synonym": 16,
+   "paired": 125,
+   "paired_synonym": 26,
    "target_unbuilt": 20
   }
  },
@@ -123,7 +121,7 @@
    "type": "term",
    "sub_type": "industry_name",
    "in": 5,
-   "out": 4,
+   "out": 6,
    "component": "C2"
   },
   {
@@ -156,7 +154,7 @@
    "type": "person",
    "sub_type": "scholar",
    "in": 1,
-   "out": 0,
+   "out": 1,
    "component": "C9"
   },
   {
@@ -221,7 +219,7 @@
    "title": "扁斧（型制）",
    "type": "work",
    "sub_type": "tool",
-   "in": 0,
+   "in": 2,
    "out": 3,
    "component": "C1"
   },
@@ -596,7 +594,7 @@
    "type": "person",
    "sub_type": "artist",
    "in": 2,
-   "out": 1,
+   "out": 2,
    "component": "C10"
   },
   {
@@ -1277,7 +1275,7 @@
    "title": "自动酒壶装置（Automatic wine dispenser）（Automatic wine dispenser）",
    "type": "work",
    "sub_type": "system",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "component": "C3"
   },
@@ -1343,7 +1341,7 @@
    "title": "手工匠人（Banausoi）（Banausoi）",
    "type": "term",
    "sub_type": "social_form_name",
-   "in": 1,
+   "in": 2,
    "out": 1,
    "component": "C12"
   },
@@ -2047,7 +2045,7 @@
    "title": "拜占庭（Byzantium）（Byzantium）",
    "type": "place",
    "sub_type": "city",
-   "in": 1,
+   "in": 2,
    "out": 2,
    "component": "C6"
   },
@@ -2059,7 +2057,7 @@
    "type": "person",
    "sub_type": "other",
    "in": 1,
-   "out": 0,
+   "out": 1,
    "component": "C6"
   },
   {
@@ -2366,7 +2364,7 @@
    "title": "洞穴壁画（型制）",
    "type": "work",
    "sub_type": "rock_art",
-   "in": 2,
+   "in": 3,
    "out": 3,
    "component": "C1"
   },
@@ -2476,7 +2474,7 @@
    "title": "图1.01 奥杜韦砍斫器（玛卡龚杜雷出土）",
    "type": "work",
    "sub_type": "tool",
-   "in": 0,
+   "in": 2,
    "out": 3,
    "component": "C2"
   },
@@ -2488,7 +2486,7 @@
    "type": "work",
    "sub_type": "tool",
    "in": 2,
-   "out": 1,
+   "out": 2,
    "component": "C2"
   },
   {
@@ -2498,7 +2496,7 @@
    "title": "图1.03 奥瑞纳 Mode 4 长火石刀",
    "type": "work",
    "sub_type": "tool",
-   "in": 1,
+   "in": 2,
    "out": 3,
    "component": "C2"
   },
@@ -2509,8 +2507,8 @@
    "title": "图1.04 绿岩斧（兰代尔派克工场产品）",
    "type": "work",
    "sub_type": "tool",
-   "in": 3,
-   "out": 5,
+   "in": 5,
+   "out": 6,
    "component": "C1"
   },
   {
@@ -2520,8 +2518,8 @@
    "title": "图1.05 陶制炊具（绳文）",
    "type": "work",
    "sub_type": "ceramics",
-   "in": 2,
-   "out": 3,
+   "in": 3,
+   "out": 4,
    "component": "C4"
   },
   {
@@ -5974,7 +5972,7 @@
    "title": "楔形文字",
    "type": "term",
    "sub_type": "technical_term",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "component": "C7"
   },
@@ -7174,7 +7172,7 @@
    "type": "place",
    "sub_type": "region",
    "in": 3,
-   "out": 3,
+   "out": 4,
    "component": "C1"
   },
   {
@@ -8493,8 +8491,8 @@
    "title": "手斧（型制）",
    "type": "work",
    "sub_type": "tool",
-   "in": 1,
-   "out": 3,
+   "in": 3,
+   "out": 4,
    "component": "C2"
   },
   {
@@ -8724,7 +8722,7 @@
    "title": "赫库兰尼姆（Herculaneum）（Herculaneum）",
    "type": "place",
    "sub_type": "city",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "component": "C5"
   },
@@ -8758,7 +8756,7 @@
    "type": "person",
    "sub_type": "theorist",
    "in": 3,
-   "out": 1,
+   "out": 3,
    "component": "C3"
   },
   {
@@ -9021,8 +9019,8 @@
    "title": "穴居人（Neanderthal）",
    "type": "taxon",
    "sub_type": "subspecies",
-   "in": 2,
-   "out": 2,
+   "in": 3,
+   "out": 3,
    "component": "C2"
   },
   {
@@ -9033,7 +9031,7 @@
    "type": "taxon",
    "sub_type": "species",
    "in": 4,
-   "out": 2,
+   "out": 4,
    "component": "C2"
   },
   {
@@ -9880,7 +9878,7 @@
    "type": "term",
    "sub_type": "industry_name",
    "in": 2,
-   "out": 2,
+   "out": 3,
    "component": "C4"
   },
   {
@@ -10473,7 +10471,7 @@
    "title": "基里克斯（Kylix）（Kylix）",
    "type": "work",
    "sub_type": "ceramics",
-   "in": 1,
+   "in": 2,
    "out": 2,
    "component": "C10"
   },
@@ -11354,7 +11352,7 @@
    "type": "term",
    "sub_type": "social_form_name",
    "in": 1,
-   "out": 1,
+   "out": 2,
    "component": "C12"
   },
   {
@@ -11771,8 +11769,8 @@
    "title": "《力学》（Mechanics）（Mechanics）",
    "type": "publication",
    "sub_type": "monograph",
-   "in": 1,
-   "out": 1,
+   "in": 2,
+   "out": 2,
    "component": "C3"
   },
   {
@@ -11871,7 +11869,7 @@
    "type": "term",
    "sub_type": "period_name",
    "in": 4,
-   "out": 3,
+   "out": 4,
    "component": "C1"
   },
   {
@@ -11948,7 +11946,7 @@
    "type": "term",
    "sub_type": "period_name",
    "in": 1,
-   "out": 0,
+   "out": 1,
    "component": "C14"
   },
   {
@@ -12233,7 +12231,7 @@
    "title": "莫斯特（Mousterian）",
    "type": "term",
    "sub_type": "industry_name",
-   "in": 4,
+   "in": 5,
    "out": 5,
    "component": "C2"
   },
@@ -12542,7 +12540,7 @@
    "type": "term",
    "sub_type": "period_name",
    "in": 4,
-   "out": 3,
+   "out": 5,
    "component": "C1"
   },
   {
@@ -12915,8 +12913,8 @@
    "title": "奥杜韦文化（Oldowan）",
    "type": "term",
    "sub_type": "industry_name",
-   "in": 4,
-   "out": 4,
+   "in": 5,
+   "out": 5,
    "component": "C2"
   },
   {
@@ -13180,7 +13178,7 @@
    "type": "term",
    "sub_type": "period_name",
    "in": 3,
-   "out": 2,
+   "out": 3,
    "component": "C1"
   },
   {
@@ -13388,8 +13386,8 @@
    "title": "菲隆（Philon）（Philon）",
    "type": "person",
    "sub_type": "engineer",
-   "in": 2,
-   "out": 2,
+   "in": 3,
+   "out": 3,
    "component": "C3"
   },
   {
@@ -13531,8 +13529,8 @@
    "title": "《气体力学》（Pneumatics）（Pneumatics）",
    "type": "publication",
    "sub_type": "monograph",
-   "in": 1,
-   "out": 1,
+   "in": 2,
+   "out": 2,
    "component": "C3"
   },
   {
@@ -13575,7 +13573,7 @@
    "title": "庞贝（Pompeii）（Pompeii）",
    "type": "place",
    "sub_type": "city",
-   "in": 0,
+   "in": 2,
    "out": 2,
    "component": "C5"
   },
@@ -13619,8 +13617,8 @@
    "title": "陶罐（型制）",
    "type": "work",
    "sub_type": "ceramics",
-   "in": 2,
-   "out": 4,
+   "in": 4,
+   "out": 5,
    "component": "C4"
   },
   {
@@ -14059,7 +14057,7 @@
    "title": "罗马铁器时代（Roman Iron Age）（Roman Iron Age）",
    "type": "term",
    "sub_type": "period_name",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "component": "C14"
   },
@@ -14082,7 +14080,7 @@
    "type": "work",
    "sub_type": "graphic",
    "in": 2,
-   "out": 0,
+   "out": 2,
    "component": "C5"
   },
   {
@@ -14103,7 +14101,7 @@
    "title": "罗马直轮水磨（Roman water mill）（Roman water mill）",
    "type": "work",
    "sub_type": "tool",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "component": "C9"
   },
@@ -14477,7 +14475,7 @@
    "title": "螺旋压榨机（Screw press）（Screw press）",
    "type": "work",
    "sub_type": "tool",
-   "in": 0,
+   "in": 1,
    "out": 1,
    "component": "C3"
   },
@@ -14785,7 +14783,7 @@
    "title": "镰刀（型制）",
    "type": "work",
    "sub_type": "tool",
-   "in": 0,
+   "in": 1,
    "out": 2,
    "component": "C1"
   },
@@ -15314,7 +15312,7 @@
    "type": "term",
    "sub_type": "industry_name",
    "in": 2,
-   "out": 1,
+   "out": 2,
    "component": "C7"
   },
   {
@@ -16304,7 +16302,7 @@
    "type": "place",
    "sub_type": "site",
    "in": 1,
-   "out": 0,
+   "out": 1,
    "component": "C5"
   },
   {
@@ -17235,6 +17233,14 @@
  "edges": [
   {
    "from": "units/terms/oldowan",
+   "to": "units/works/ch01-fig01-undated",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/oldowan",
    "to": "units/terms/acheulean",
    "predicate": "predecessor_of",
    "inverse": "successor_of",
@@ -17262,6 +17268,22 @@
    "to": "units/terms/mode-1-to-mode-5",
    "predicate": "part_of",
    "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/terms/oldowan",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/works/handaxe-bce1700000",
+   "predicate": "contains",
+   "inverse": "member_of",
    "built": true,
    "pending": false
   },
@@ -17306,6 +17328,14 @@
    "pending": false
   },
   {
+   "from": "units/works/ch01-fig02-bce500000",
+   "to": "units/works/handaxe-bce1700000",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/taxons/homo-habilis",
    "to": "units/taxons/homo-sapiens",
    "predicate": "predecessor_of",
@@ -17317,7 +17347,23 @@
    "from": "units/taxons/homo-habilis",
    "to": "units/persons/leakey",
    "predicate": "associated_person",
-   "inverse": null,
+   "inverse": "associated_person",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/taxons/homo-neanderthalensis",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/works/ch01-fig03-bce37000",
+   "predicate": "creator_of",
+   "inverse": "created_by",
    "built": true,
    "pending": false
   },
@@ -17332,6 +17378,14 @@
   {
    "from": "units/taxons/homo-sapiens",
    "to": "units/terms/aurignacian",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/taxons/homo-neanderthalensis",
+   "to": "units/terms/mousterian",
    "predicate": "creator_of",
    "inverse": "created_by",
    "built": true,
@@ -17450,6 +17504,14 @@
    "pending": true
   },
   {
+   "from": "units/terms/jomon",
+   "to": "units/works/pot-bce12000",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/terms/stone-age",
    "to": "units/terms/paleolithic",
    "predicate": "includes_unit",
@@ -17483,6 +17545,14 @@
   },
   {
    "from": "units/terms/paleolithic",
+   "to": "units/works/cave-painting-bce40000",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/paleolithic",
    "to": "units/terms/stone-age",
    "predicate": "part_of",
    "inverse": "contains",
@@ -17494,6 +17564,14 @@
    "to": "units/terms/mesolithic",
    "predicate": "predecessor_of",
    "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/works/adze-bce7000",
+   "predicate": "contains",
+   "inverse": "member_of",
    "built": true,
    "pending": false
   },
@@ -17518,6 +17596,22 @@
    "to": "units/terms/neolithic",
    "predicate": "predecessor_of",
    "inverse": "successor_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/works/sickle-18000bp",
+   "predicate": "contains",
+   "inverse": "member_of",
    "built": true,
    "pending": false
   },
@@ -17550,6 +17644,14 @@
    "to": "units/terms/acheulean",
    "predicate": "part_of",
    "inverse": "contains",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/works/ch01-fig01-undated",
+   "predicate": "variant_of",
+   "inverse": "variant_of",
    "built": true,
    "pending": false
   },
@@ -17589,7 +17691,7 @@
    "from": "units/works/ch01-fig01-undated",
    "to": "units/works/handaxe-bce1700000",
    "predicate": "variant_of",
-   "inverse": null,
+   "inverse": "variant_of",
    "built": true,
    "pending": false
   },
@@ -17658,6 +17760,14 @@
    "pending": false
   },
   {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/works/adze-bce7000",
+   "predicate": "variant_of",
+   "inverse": "variant_of",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/works/ch01-fig05-bce5000",
    "to": "units/terms/jomon",
    "predicate": "instantiates",
@@ -17668,8 +17778,16 @@
   {
    "from": "units/works/ch01-fig05-bce5000",
    "to": "units/works/pot-bce12000",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/works/pot-bce12000",
    "predicate": "variant_of",
-   "inverse": null,
+   "inverse": "variant_of",
    "built": true,
    "pending": false
   },
@@ -17680,6 +17798,14 @@
    "inverse": "procedure_used_by",
    "built": false,
    "pending": true
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/works/ch01-fig05-bce5000",
+   "predicate": "variant_of",
+   "inverse": "variant_of",
+   "built": true,
+   "pending": false
   },
   {
    "from": "units/works/pot-bce12000",
@@ -17725,7 +17851,7 @@
    "from": "units/works/dugout-canoe-bce9000",
    "to": "units/works/holmgaard-bow-bce9000",
    "predicate": "associated_work",
-   "inverse": null,
+   "inverse": "associated_work",
    "built": true,
    "pending": false
   },
@@ -17741,7 +17867,7 @@
    "from": "units/works/holmgaard-bow-bce9000",
    "to": "units/works/dugout-canoe-bce9000",
    "predicate": "associated_work",
-   "inverse": null,
+   "inverse": "associated_work",
    "built": true,
    "pending": false
   },
@@ -17789,7 +17915,7 @@
    "from": "units/works/adze-bce7000",
    "to": "units/works/ch01-fig04-bce3500",
    "predicate": "variant_of",
-   "inverse": null,
+   "inverse": "variant_of",
    "built": true,
    "pending": false
   },
@@ -17805,7 +17931,7 @@
    "from": "units/works/cave-painting-bce40000",
    "to": "units/works/tassili-rock-art-bce2500",
    "predicate": "associated_work",
-   "inverse": null,
+   "inverse": "associated_work",
    "built": true,
    "pending": false
   },
@@ -17829,7 +17955,7 @@
    "from": "units/works/tassili-rock-art-bce2500",
    "to": "units/works/cave-painting-bce40000",
    "predicate": "associated_work",
-   "inverse": null,
+   "inverse": "associated_work",
    "built": true,
    "pending": false
   },
@@ -17837,7 +17963,7 @@
    "from": "units/works/tassili-rock-art-bce2500",
    "to": "units/places/lascaux",
    "predicate": "associated_work",
-   "inverse": null,
+   "inverse": "associated_work",
    "built": true,
    "pending": false
   },
@@ -17870,6 +17996,14 @@
    "to": "units/materials/greenstone",
    "predicate": "source_of",
    "inverse": "derived_from",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "location_of",
+   "inverse": "located_at",
    "built": true,
    "pending": false
   },
@@ -17917,7 +18051,7 @@
    "from": "units/places/lascaux",
    "to": "units/works/tassili-rock-art-bce2500",
    "predicate": "associated_work",
-   "inverse": null,
+   "inverse": "associated_work",
    "built": true,
    "pending": false
   },
@@ -18037,7 +18171,7 @@
    "from": "units/institutions/national-museum-of-denmark",
    "to": "units/persons/daniel-wilson",
    "predicate": "associated_person",
-   "inverse": null,
+   "inverse": "associated_person",
    "built": true,
    "pending": false
   },
@@ -18045,7 +18179,7 @@
    "from": "units/institutions/national-museum-of-denmark",
    "to": "units/persons/thomsen",
    "predicate": "associated_person",
-   "inverse": null,
+   "inverse": "associated_person",
    "built": true,
    "pending": false
   },
@@ -18053,7 +18187,7 @@
    "from": "units/terms/hunters-and-gatherers",
    "to": "units/persons/mumford",
    "predicate": "associated_person",
-   "inverse": null,
+   "inverse": "associated_person",
    "built": true,
    "pending": false
   },
@@ -18077,7 +18211,7 @@
    "from": "units/persons/leakey",
    "to": "units/taxons/homo-habilis",
    "predicate": "associated_person",
-   "inverse": null,
+   "inverse": "associated_person",
    "built": true,
    "pending": false
   },
@@ -18093,7 +18227,7 @@
    "from": "units/persons/thomsen",
    "to": "units/institutions/national-museum-of-denmark",
    "predicate": "associated_institution",
-   "inverse": null,
+   "inverse": "associated_institution",
    "built": true,
    "pending": false
   },
@@ -18101,7 +18235,7 @@
    "from": "units/persons/daniel-wilson",
    "to": "units/institutions/national-museum-of-denmark",
    "predicate": "associated_institution",
-   "inverse": null,
+   "inverse": "associated_institution",
    "built": true,
    "pending": false
   },
@@ -18117,7 +18251,7 @@
    "from": "units/persons/mumford",
    "to": "units/terms/hunters-and-gatherers",
    "predicate": "associated_person",
-   "inverse": null,
+   "inverse": "associated_person",
    "built": true,
    "pending": false
   },
@@ -18154,10 +18288,18 @@
    "pending": false
   },
   {
+   "from": "units/terms/sumer",
+   "to": "units/terms/cuneiform",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/terms/cuneiform",
    "to": "units/terms/sumer",
-   "predicate": "located_at",
-   "inverse": "location_of",
+   "predicate": "created_by",
+   "inverse": "creator_of",
    "built": true,
    "pending": false
   },
@@ -18178,6 +18320,14 @@
    "pending": false
   },
   {
+   "from": "units/terms/makers-of-things",
+   "to": "units/terms/banausoi",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/works/kylix-undated",
    "to": "units/persons/amasis",
    "predicate": "created_by",
@@ -18188,8 +18338,8 @@
   {
    "from": "units/works/kylix-undated",
    "to": "units/persons/amasis",
-   "predicate": "visualized_in",
-   "inverse": "visualizes",
+   "predicate": "illustrated_by",
+   "inverse": "illustrator_of",
    "built": true,
    "pending": false
   },
@@ -18198,6 +18348,14 @@
    "to": "units/works/kylix-undated",
    "predicate": "creator_of",
    "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/amasis",
+   "to": "units/works/kylix-undated",
+   "predicate": "illustrator_of",
+   "inverse": "illustrated_by",
    "built": true,
    "pending": false
   },
@@ -18234,10 +18392,34 @@
    "pending": false
   },
   {
+   "from": "units/persons/philon",
+   "to": "units/works/automatic-wine-dispenser-undated",
+   "predicate": "contributor_to",
+   "inverse": "contributed_by",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/persons/hero-of-alexandria",
    "to": "units/works/aeolipile-undated",
    "predicate": "creator_of",
    "inverse": "created_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "to": "units/publications/pneumatics-hero",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "to": "units/publications/mechanics-hero",
+   "predicate": "author_of",
+   "inverse": "authored_by",
    "built": true,
    "pending": false
   },
@@ -18258,10 +18440,26 @@
    "pending": false
   },
   {
+   "from": "units/publications/pneumatics-hero",
+   "to": "units/persons/philon",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/publications/mechanics-hero",
    "to": "units/persons/hero-of-alexandria",
    "predicate": "authored_by",
    "inverse": "author_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/publications/mechanics-hero",
+   "to": "units/works/screw-press-undated",
+   "predicate": "derived_from",
+   "inverse": "source_of",
    "built": true,
    "pending": false
   },
@@ -18282,6 +18480,30 @@
    "pending": false
   },
   {
+   "from": "units/persons/adam-lucas",
+   "to": "units/works/roman-water-mill-undated",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/roman-shop-signs-undated",
+   "to": "units/places/pompeii",
+   "predicate": "hosted_by",
+   "inverse": "host_of",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/works/roman-shop-signs-undated",
+   "to": "units/places/herculaneum",
+   "predicate": "hosted_by",
+   "inverse": "host_of",
+   "built": true,
+   "pending": false
+  },
+  {
    "from": "units/places/pompeii",
    "to": "units/works/roman-shop-signs-undated",
    "predicate": "host_of",
@@ -18292,8 +18514,8 @@
   {
    "from": "units/places/pompeii",
    "to": "units/places/vesuvius",
-   "predicate": "occurred_at",
-   "inverse": "scene_of",
+   "predicate": "located_at",
+   "inverse": "location_of",
    "built": true,
    "pending": false
   },
@@ -18302,6 +18524,22 @@
    "to": "units/works/roman-shop-signs-undated",
    "predicate": "host_of",
    "inverse": "hosted_by",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/places/vesuvius",
+   "to": "units/places/pompeii",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/terms/migration-period",
+   "to": "units/terms/roman-iron-age",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
    "built": true,
    "pending": false
   },
@@ -18324,8 +18562,16 @@
   {
    "from": "units/places/byzantium",
    "to": "units/places/constantinople-0330",
-   "predicate": "renamed_from",
-   "inverse": null,
+   "predicate": "renamed_to",
+   "inverse": "renamed_from",
+   "built": true,
+   "pending": false
+  },
+  {
+   "from": "units/persons/byzas",
+   "to": "units/places/byzantium",
+   "predicate": "name_source_of",
+   "inverse": "named_after",
    "built": true,
    "pending": false
   },
@@ -18333,7 +18579,7 @@
    "from": "units/places/constantinople-0330",
    "to": "units/places/byzantium",
    "predicate": "renamed_from",
-   "inverse": null,
+   "inverse": "renamed_to",
    "built": true,
    "pending": false
   },
@@ -33399,10 +33645,19 @@
  "pairing": [
   {
    "from": "units/terms/oldowan",
+   "to": "units/works/ch01-fig01-undated",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/terms/oldowan",
    "to": "units/terms/acheulean",
    "predicate": "predecessor_of",
    "inverse": "successor_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "industry_name"
   },
@@ -33433,6 +33688,25 @@
    "via": "includes_unit",
    "to_type": "term",
    "to_sub": "classification"
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/terms/oldowan",
+   "predicate": "successor_of",
+   "inverse": "predecessor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/terms/acheulean",
+   "to": "units/works/handaxe-bce1700000",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/terms/acheulean",
@@ -33481,6 +33755,15 @@
    "to_sub": "industry_name"
   },
   {
+   "from": "units/works/ch01-fig02-bce500000",
+   "to": "units/works/handaxe-bce1700000",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
    "from": "units/taxons/homo-habilis",
    "to": "units/taxons/homo-sapiens",
    "predicate": "predecessor_of",
@@ -33493,10 +33776,29 @@
    "from": "units/taxons/homo-habilis",
    "to": "units/persons/leakey",
    "predicate": "associated_person",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_person",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "scholar"
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/taxons/homo-neanderthalensis",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "taxon",
+   "to_sub": "subspecies"
+  },
+  {
+   "from": "units/taxons/homo-sapiens",
+   "to": "units/works/ch01-fig03-bce37000",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/taxons/homo-sapiens",
@@ -33518,10 +33820,19 @@
   },
   {
    "from": "units/taxons/homo-neanderthalensis",
+   "to": "units/terms/mousterian",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "industry_name"
+  },
+  {
+   "from": "units/taxons/homo-neanderthalensis",
    "to": "units/taxons/homo-sapiens",
    "predicate": "part_of",
    "inverse": "contains",
-   "status": "missing",
+   "status": "paired",
    "to_type": "taxon",
    "to_sub": "species"
   },
@@ -33622,7 +33933,7 @@
    "to": "units/taxons/homo-neanderthalensis",
    "predicate": "created_by",
    "inverse": "creator_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "taxon",
    "to_sub": "subspecies"
   },
@@ -33643,6 +33954,16 @@
    "status": "target_unbuilt",
    "to_type": null,
    "to_sub": null
+  },
+  {
+   "from": "units/terms/jomon",
+   "to": "units/works/pot-bce12000",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "work",
+   "to_sub": "ceramics"
   },
   {
    "from": "units/terms/stone-age",
@@ -33685,6 +34006,16 @@
   },
   {
    "from": "units/terms/paleolithic",
+   "to": "units/works/cave-painting-bce40000",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "work",
+   "to_sub": "rock_art"
+  },
+  {
+   "from": "units/terms/paleolithic",
    "to": "units/terms/stone-age",
    "predicate": "part_of",
    "inverse": "contains",
@@ -33701,6 +34032,16 @@
    "status": "paired",
    "to_type": "term",
    "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/mesolithic",
+   "to": "units/works/adze-bce7000",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/terms/mesolithic",
@@ -33729,6 +34070,25 @@
    "status": "paired",
    "to_type": "term",
    "to_sub": "period_name"
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "exemplified_by",
+   "inverse": "instantiates",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/terms/neolithic",
+   "to": "units/works/sickle-18000bp",
+   "predicate": "contains",
+   "inverse": "member_of",
+   "status": "paired_synonym",
+   "via": "part_of",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/terms/neolithic",
@@ -33763,16 +34123,25 @@
    "to": "units/terms/acheulean",
    "predicate": "part_of",
    "inverse": "contains",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "industry_name"
+  },
+  {
+   "from": "units/works/handaxe-bce1700000",
+   "to": "units/works/ch01-fig01-undated",
+   "predicate": "variant_of",
+   "inverse": "variant_of",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/works/handaxe-bce1700000",
    "to": "units/works/ch01-fig02-bce500000",
    "predicate": "exemplified_by",
    "inverse": "instantiates",
-   "status": "missing",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "tool"
   },
@@ -33790,7 +34159,7 @@
    "to": "units/terms/oldowan",
    "predicate": "instantiates",
    "inverse": "exemplified_by",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "industry_name"
   },
@@ -33807,8 +34176,8 @@
    "from": "units/works/ch01-fig01-undated",
    "to": "units/works/handaxe-bce1700000",
    "predicate": "variant_of",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "variant_of",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "tool"
   },
@@ -33826,7 +34195,7 @@
    "to": "units/taxons/homo-sapiens",
    "predicate": "created_by",
    "inverse": "creator_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "taxon",
    "to_sub": "species"
   },
@@ -33853,7 +34222,7 @@
    "to": "units/places/english-lake-district",
    "predicate": "located_at",
    "inverse": "location_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "place",
    "to_sub": "region"
   },
@@ -33880,9 +34249,18 @@
    "to": "units/terms/neolithic",
    "predicate": "instantiates",
    "inverse": "exemplified_by",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "period_name"
+  },
+  {
+   "from": "units/works/ch01-fig04-bce3500",
+   "to": "units/works/adze-bce7000",
+   "predicate": "variant_of",
+   "inverse": "variant_of",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/works/ch01-fig05-bce5000",
@@ -33896,9 +34274,18 @@
   {
    "from": "units/works/ch01-fig05-bce5000",
    "to": "units/works/pot-bce12000",
+   "predicate": "instantiates",
+   "inverse": "exemplified_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/works/ch01-fig05-bce5000",
+   "to": "units/works/pot-bce12000",
    "predicate": "variant_of",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "variant_of",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "ceramics"
   },
@@ -33914,9 +34301,18 @@
   {
    "from": "units/works/pot-bce12000",
    "to": "units/works/ch01-fig05-bce5000",
+   "predicate": "variant_of",
+   "inverse": "variant_of",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/works/pot-bce12000",
+   "to": "units/works/ch01-fig05-bce5000",
    "predicate": "exemplified_by",
    "inverse": "instantiates",
-   "status": "missing",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "ceramics"
   },
@@ -33925,7 +34321,7 @@
    "to": "units/terms/jomon",
    "predicate": "part_of",
    "inverse": "contains",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "industry_name"
   },
@@ -33960,8 +34356,8 @@
    "from": "units/works/dugout-canoe-bce9000",
    "to": "units/works/holmgaard-bow-bce9000",
    "predicate": "associated_work",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_work",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "weapon"
   },
@@ -33978,8 +34374,8 @@
    "from": "units/works/holmgaard-bow-bce9000",
    "to": "units/works/dugout-canoe-bce9000",
    "predicate": "associated_work",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_work",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "vehicle"
   },
@@ -33997,7 +34393,7 @@
    "to": "units/terms/neolithic",
    "predicate": "part_of",
    "inverse": "contains",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "period_name"
   },
@@ -34024,7 +34420,7 @@
    "to": "units/terms/mesolithic",
    "predicate": "part_of",
    "inverse": "contains",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "period_name"
   },
@@ -34032,8 +34428,8 @@
    "from": "units/works/adze-bce7000",
    "to": "units/works/ch01-fig04-bce3500",
    "predicate": "variant_of",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "variant_of",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "tool"
   },
@@ -34050,8 +34446,8 @@
    "from": "units/works/cave-painting-bce40000",
    "to": "units/works/tassili-rock-art-bce2500",
    "predicate": "associated_work",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_work",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "rock_art"
   },
@@ -34060,7 +34456,7 @@
    "to": "units/terms/paleolithic",
    "predicate": "part_of",
    "inverse": "contains",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "period_name"
   },
@@ -34077,8 +34473,8 @@
    "from": "units/works/tassili-rock-art-bce2500",
    "to": "units/works/cave-painting-bce40000",
    "predicate": "associated_work",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_work",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "rock_art"
   },
@@ -34086,8 +34482,8 @@
    "from": "units/works/tassili-rock-art-bce2500",
    "to": "units/places/lascaux",
    "predicate": "associated_work",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_work",
+   "status": "paired",
    "to_type": "place",
    "to_sub": "site"
   },
@@ -34126,6 +34522,15 @@
    "status": "paired",
    "to_type": "material",
    "to_sub": "stone"
+  },
+  {
+   "from": "units/places/english-lake-district",
+   "to": "units/works/ch01-fig04-bce3500",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/places/english-lake-district",
@@ -34177,8 +34582,8 @@
    "from": "units/places/lascaux",
    "to": "units/works/tassili-rock-art-bce2500",
    "predicate": "associated_work",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_work",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "rock_art"
   },
@@ -34317,8 +34722,9 @@
    "from": "units/institutions/national-museum-of-denmark",
    "to": "units/persons/daniel-wilson",
    "predicate": "associated_person",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_person",
+   "status": "paired_synonym",
+   "via": "associated_institution",
    "to_type": "person",
    "to_sub": "scholar"
   },
@@ -34326,8 +34732,9 @@
    "from": "units/institutions/national-museum-of-denmark",
    "to": "units/persons/thomsen",
    "predicate": "associated_person",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_person",
+   "status": "paired_synonym",
+   "via": "associated_institution",
    "to_type": "person",
    "to_sub": "scholar"
   },
@@ -34335,8 +34742,8 @@
    "from": "units/terms/hunters-and-gatherers",
    "to": "units/persons/mumford",
    "predicate": "associated_person",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_person",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "theorist"
   },
@@ -34362,8 +34769,8 @@
    "from": "units/persons/leakey",
    "to": "units/taxons/homo-habilis",
    "predicate": "associated_person",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_person",
+   "status": "paired",
    "to_type": "taxon",
    "to_sub": "species"
   },
@@ -34380,8 +34787,9 @@
    "from": "units/persons/thomsen",
    "to": "units/institutions/national-museum-of-denmark",
    "predicate": "associated_institution",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_institution",
+   "status": "paired_synonym",
+   "via": "associated_person",
    "to_type": "institution",
    "to_sub": "museum"
   },
@@ -34389,8 +34797,9 @@
    "from": "units/persons/daniel-wilson",
    "to": "units/institutions/national-museum-of-denmark",
    "predicate": "associated_institution",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_institution",
+   "status": "paired_synonym",
+   "via": "associated_person",
    "to_type": "institution",
    "to_sub": "museum"
   },
@@ -34407,8 +34816,8 @@
    "from": "units/persons/mumford",
    "to": "units/terms/hunters-and-gatherers",
    "predicate": "associated_person",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "associated_person",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "social_form_name"
   },
@@ -34449,11 +34858,20 @@
    "to_sub": "region"
   },
   {
+   "from": "units/terms/sumer",
+   "to": "units/terms/cuneiform",
+   "predicate": "creator_of",
+   "inverse": "created_by",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "technical_term"
+  },
+  {
    "from": "units/terms/cuneiform",
    "to": "units/terms/sumer",
-   "predicate": "located_at",
-   "inverse": "location_of",
-   "status": "missing",
+   "predicate": "created_by",
+   "inverse": "creator_of",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "industry_name"
   },
@@ -34462,7 +34880,7 @@
    "to": "units/terms/makers-of-things",
    "predicate": "member_of",
    "inverse": "contains",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "social_form_name"
   },
@@ -34470,6 +34888,15 @@
    "from": "units/terms/makers-of-things",
    "to": "units/terms/banausoi",
    "predicate": "includes_unit",
+   "inverse": "member_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "social_form_name"
+  },
+  {
+   "from": "units/terms/makers-of-things",
+   "to": "units/terms/banausoi",
+   "predicate": "contains",
    "inverse": "member_of",
    "status": "paired",
    "to_type": "term",
@@ -34487,9 +34914,9 @@
   {
    "from": "units/works/kylix-undated",
    "to": "units/persons/amasis",
-   "predicate": "visualized_in",
-   "inverse": "visualizes",
-   "status": "missing",
+   "predicate": "illustrated_by",
+   "inverse": "illustrator_of",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "artist"
   },
@@ -34498,6 +34925,15 @@
    "to": "units/works/kylix-undated",
    "predicate": "creator_of",
    "inverse": "created_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "ceramics"
+  },
+  {
+   "from": "units/persons/amasis",
+   "to": "units/works/kylix-undated",
+   "predicate": "illustrator_of",
+   "inverse": "illustrated_by",
    "status": "paired",
    "to_type": "work",
    "to_sub": "ceramics"
@@ -34534,9 +34970,18 @@
    "to": "units/publications/pneumatics-hero",
    "predicate": "author_of",
    "inverse": "authored_by",
-   "status": "missing",
+   "status": "paired",
    "to_type": "publication",
    "to_sub": "monograph"
+  },
+  {
+   "from": "units/persons/philon",
+   "to": "units/works/automatic-wine-dispenser-undated",
+   "predicate": "contributor_to",
+   "inverse": "contributed_by",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "system"
   },
   {
    "from": "units/persons/hero-of-alexandria",
@@ -34546,6 +34991,24 @@
    "status": "paired",
    "to_type": "work",
    "to_sub": "tool"
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "to": "units/publications/pneumatics-hero",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "status": "paired",
+   "to_type": "publication",
+   "to_sub": "monograph"
+  },
+  {
+   "from": "units/persons/hero-of-alexandria",
+   "to": "units/publications/mechanics-hero",
+   "predicate": "author_of",
+   "inverse": "authored_by",
+   "status": "paired",
+   "to_type": "publication",
+   "to_sub": "monograph"
   },
   {
    "from": "units/works/aeolipile-undated",
@@ -34561,25 +35024,43 @@
    "to": "units/persons/hero-of-alexandria",
    "predicate": "authored_by",
    "inverse": "author_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "theorist"
+  },
+  {
+   "from": "units/publications/pneumatics-hero",
+   "to": "units/persons/philon",
+   "predicate": "authored_by",
+   "inverse": "author_of",
+   "status": "paired",
+   "to_type": "person",
+   "to_sub": "engineer"
   },
   {
    "from": "units/publications/mechanics-hero",
    "to": "units/persons/hero-of-alexandria",
    "predicate": "authored_by",
    "inverse": "author_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "theorist"
+  },
+  {
+   "from": "units/publications/mechanics-hero",
+   "to": "units/works/screw-press-undated",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
   },
   {
    "from": "units/works/screw-press-undated",
    "to": "units/publications/mechanics-hero",
    "predicate": "source_of",
    "inverse": "derived_from",
-   "status": "missing",
+   "status": "paired",
    "to_type": "publication",
    "to_sub": "monograph"
   },
@@ -34588,25 +35069,52 @@
    "to": "units/persons/adam-lucas",
    "predicate": "source_of",
    "inverse": "derived_from",
-   "status": "missing",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "scholar"
+  },
+  {
+   "from": "units/persons/adam-lucas",
+   "to": "units/works/roman-water-mill-undated",
+   "predicate": "derived_from",
+   "inverse": "source_of",
+   "status": "paired",
+   "to_type": "work",
+   "to_sub": "tool"
+  },
+  {
+   "from": "units/works/roman-shop-signs-undated",
+   "to": "units/places/pompeii",
+   "predicate": "hosted_by",
+   "inverse": "host_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "city"
+  },
+  {
+   "from": "units/works/roman-shop-signs-undated",
+   "to": "units/places/herculaneum",
+   "predicate": "hosted_by",
+   "inverse": "host_of",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "city"
   },
   {
    "from": "units/places/pompeii",
    "to": "units/works/roman-shop-signs-undated",
    "predicate": "host_of",
    "inverse": "hosted_by",
-   "status": "missing",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "graphic"
   },
   {
    "from": "units/places/pompeii",
    "to": "units/places/vesuvius",
-   "predicate": "occurred_at",
-   "inverse": "scene_of",
-   "status": "missing",
+   "predicate": "located_at",
+   "inverse": "location_of",
+   "status": "paired",
    "to_type": "place",
    "to_sub": "site"
   },
@@ -34615,16 +35123,34 @@
    "to": "units/works/roman-shop-signs-undated",
    "predicate": "host_of",
    "inverse": "hosted_by",
-   "status": "missing",
+   "status": "paired",
    "to_type": "work",
    "to_sub": "graphic"
+  },
+  {
+   "from": "units/places/vesuvius",
+   "to": "units/places/pompeii",
+   "predicate": "location_of",
+   "inverse": "located_at",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "city"
+  },
+  {
+   "from": "units/terms/migration-period",
+   "to": "units/terms/roman-iron-age",
+   "predicate": "predecessor_of",
+   "inverse": "successor_of",
+   "status": "paired",
+   "to_type": "term",
+   "to_sub": "period_name"
   },
   {
    "from": "units/terms/roman-iron-age",
    "to": "units/terms/migration-period",
    "predicate": "successor_of",
    "inverse": "predecessor_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "term",
    "to_sub": "period_name"
   },
@@ -34633,16 +35159,25 @@
    "to": "units/persons/byzas",
    "predicate": "named_after",
    "inverse": "name_source_of",
-   "status": "missing",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "other"
   },
   {
    "from": "units/places/byzantium",
    "to": "units/places/constantinople-0330",
-   "predicate": "renamed_from",
-   "inverse": null,
-   "status": "no_inverse",
+   "predicate": "renamed_to",
+   "inverse": "renamed_from",
+   "status": "paired",
+   "to_type": "place",
+   "to_sub": "city"
+  },
+  {
+   "from": "units/persons/byzas",
+   "to": "units/places/byzantium",
+   "predicate": "name_source_of",
+   "inverse": "named_after",
+   "status": "paired",
    "to_type": "place",
    "to_sub": "city"
   },
@@ -34650,8 +35185,8 @@
    "from": "units/places/constantinople-0330",
    "to": "units/places/byzantium",
    "predicate": "renamed_from",
-   "inverse": null,
-   "status": "no_inverse",
+   "inverse": "renamed_to",
+   "status": "paired",
    "to_type": "place",
    "to_sub": "city"
   },
@@ -34669,81 +35204,10 @@
    "to": "units/persons/philon",
    "predicate": "contributed_by",
    "inverse": "contributor_to",
-   "status": "missing",
+   "status": "paired",
    "to_type": "person",
    "to_sub": "engineer"
   }
  ],
- "bridges": [
-  {
-   "from": "sickle-18000bp",
-   "predicate": "part_of",
-   "to": "neolithic"
-  },
-  {
-   "from": "cave-painting-bce40000",
-   "predicate": "part_of",
-   "to": "paleolithic"
-  },
-  {
-   "from": "cuneiform",
-   "predicate": "located_at",
-   "to": "sumer"
-  },
-  {
-   "from": "philon",
-   "predicate": "author_of",
-   "to": "pneumatics-hero"
-  },
-  {
-   "from": "pneumatics-hero",
-   "predicate": "authored_by",
-   "to": "hero-of-alexandria"
-  },
-  {
-   "from": "mechanics-hero",
-   "predicate": "authored_by",
-   "to": "hero-of-alexandria"
-  },
-  {
-   "from": "screw-press-undated",
-   "predicate": "source_of",
-   "to": "mechanics-hero"
-  },
-  {
-   "from": "roman-water-mill-undated",
-   "predicate": "source_of",
-   "to": "adam-lucas"
-  },
-  {
-   "from": "pompeii",
-   "predicate": "host_of",
-   "to": "roman-shop-signs-undated"
-  },
-  {
-   "from": "pompeii",
-   "predicate": "occurred_at",
-   "to": "vesuvius"
-  },
-  {
-   "from": "herculaneum",
-   "predicate": "host_of",
-   "to": "roman-shop-signs-undated"
-  },
-  {
-   "from": "roman-iron-age",
-   "predicate": "successor_of",
-   "to": "migration-period"
-  },
-  {
-   "from": "byzantium",
-   "predicate": "named_after",
-   "to": "byzas"
-  },
-  {
-   "from": "automatic-wine-dispenser-undated",
-   "predicate": "contributed_by",
-   "to": "philon"
-  }
- ]
+ "bridges": []
 }

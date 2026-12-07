@@ -2,7 +2,7 @@
 
 > 用法：整份粘贴为系统提示词或首条消息，之后逐条发送来源文本，模型按本契约输出卡片。
 > 本文件只定义结构与判定规则，**不含任何史实**；知识内容必须来自你提供的来源。
-> 指纹 `d569e101c9e4`｜类型 14 类｜子类 123 个｜内容字段 166 个｜知识主体小节 86 个｜元数据 23 个｜谓词 97 个｜证据 9 列
+> 指纹 `50993331843a`｜类型 14 类｜子类 123 个｜内容字段 166 个｜知识主体小节 86 个｜元数据 23 个｜谓词 105 个｜证据 9 列
 
 ---
 
@@ -1046,11 +1046,11 @@ change_log: []
 
 ### 5.1 谓词只能取自受控表
 
-共 97 个＝源侧 67 个 ＋ 本域补充 30 个。不得自造谓词，不得用「相关」「有关」代替。
+共 105 个＝源侧 67 个 ＋ 本域补充 38 个。不得自造谓词，不得用「相关」「有关」代替。
 
 源侧谓词：
 
-`associated_institution`、`associated_person`、`associated_work`、`author_of`、`authored_by`、`challenged_by`、`challenges_claim`、`cited_by`、`cites`、`commentary_by`、`commentator_on`、`commissioned_by`、`commissioner_of`、`compiled_by`、`compiler_of`、`contains`、`contributed_by`、`contributor_to`、`created_by`、`creator_of`、`derived_from`、`disambiguates`、`exemplified_by`、`has_subject`、`host_of`、`hosted_by`、`illustrated_by`、`illustrator_of`、`includes_unit`、`influenced`、`influenced_by`、`instantiates`、`introduced_by`、`introducer_of`、`located_at`、`location_of`、`member_of`、`merged_into`、`name_authority_for`、`occurred_at`、`operated_by`、`operates`、`operationalized_by`、`operationalizes`、`part_of`、`popularized_by`、`popularizer_of`、`predecessor_of`、`procedure_used_by`、`published_by`、`publisher_of`、`renamed_from`、`replaces`、`same_as`、`scene_of`、`source_of`、`subject_of`、`successor_of`、`supported_by`、`supports_claim`、`text_author_of`、`text_authored_by`、`translation_of`、`uses_procedure`、`variant_of`、`visualized_in`、`visualizes`
+`author_of`、`authored_by`、`challenged_by`、`challenges_claim`、`cited_by`、`cites`、`commentary_by`、`commentator_on`、`commissioned_by`、`commissioner_of`、`compiled_by`、`compiler_of`、`contains`、`contributed_by`、`contributor_to`、`created_by`、`creator_of`、`derived_from`、`disambiguates`、`exemplified_by`、`has_subject`、`host_of`、`hosted_by`、`illustrated_by`、`illustrator_of`、`includes_unit`、`influenced`、`influenced_by`、`instantiates`、`introduced_by`、`introducer_of`、`located_at`、`location_of`、`member_of`、`merged_into`、`name_authority_for`、`occurred_at`、`operated_by`、`operates`、`operationalized_by`、`operationalizes`、`part_of`、`popularized_by`、`popularizer_of`、`predecessor_of`、`procedure_used_by`、`published_by`、`publisher_of`、`replaces`、`same_as`、`scene_of`、`source_of`、`subject_of`、`successor_of`、`supported_by`、`supports_claim`、`text_author_of`、`text_authored_by`、`translation_of`、`uses_procedure`、`visualized_in`、`visualizes`
 
 本域补充谓词（每条都有反向，方向写反即为错误）：
 
@@ -1086,6 +1086,14 @@ change_log: []
 | `discoverer_of` | 发现 | `discovered_by` |
 | `produced_at` | 产自 | `production_site_of` |
 | `production_site_of` | 出产 | `produced_at` |
+| `associated_person` | 相关人物 | `associated_person` |
+| `associated_work` | 相关作品 | `associated_work` |
+| `associated_institution` | 相关机构 | `associated_institution` |
+| `variant_of` | 变体为 | `variant_of` |
+| `dated_to` | 年代归属于 | `dated_from` |
+| `dated_from` | 以此器物断代 | `dated_to` |
+| `renamed_to` | 改名为 | `renamed_from` |
+| `renamed_from` | 改名自 | `renamed_to` |
 
 历史泛型 `involves_person`、`relates_to_event`、`relates_to_publication`、`relates_to_term`、`relates_to_work`、`related_to` 只读，不得新增。
 
@@ -1117,7 +1125,7 @@ change_log: []
 
 ### 5.3 四道门禁
 
-1. 谓词在受控表内（97 个之一），否则不写。
+1. 谓词在受控表内（105 个之一），否则不写。
 2. 方向与反向谓词一致：A `patronized_by` B 等价于 B `patron_of` A，不得两边都写主谓颠倒的句子。
 3. 每条关系带 `evidence_ref` 或显式 `needs_evidence`，不靠上下文默认。
 4. 共现、同章、同标签、正文链接都不是关系；不升级为正式关系。
@@ -1533,6 +1541,7 @@ change_log: []
 | 《Patrons and Painters》（源卡作 archive） | `archive`／`publication` | `publication/monograph` | 已刊行、有出版与版本信息的书，按本契约归 publication；源卡归 archive 属旧范式遗留。archive 只收未刊、需档号或叶码定位的材料。迁移时改类型并保留原证据。 |
 | 已编校出版的通信集 | `archive`／`publication` | `publication/edited_volume` | 有编者与版次的通信集是出版物；未刊原件、单封信归 archive。判断只看出版状态，不看主题是不是「通信」。 |
 | 委托契约程序 | `procedure`／`event` | `procedure/design_method` | 可重复的缔约做法，有角色、协商事项与产出，归 procedure；某一次具体委托的谈判与签署才是 event。 |
+| 莫卧儿宫廷工坊（阿克巴、贾汉吉、沙贾汗） | `institution`／`place`／`procedure` | `institution/workshop` | H03 的对照例：源内明说「为艺术家设置宫廷工坊」「皇室主导工艺品制造」，有成员（艺术家）与职务（君主委派、连续三世设立），归 institution/workshop。世袭职位不改变机构身份——它不是只有地名与产出的生产点，而是持续用工与委派的組織。宫廷驻地另建 place，工坊产品另建 work，用 located_at／produced_at 连接；判断次序仍是先看成员与职务，再看形制，最后才按空间归 place。 |
 
 ### 11.5 第四步新增的两类
 
@@ -1854,8 +1863,8 @@ evd-oldowan-001:
 
 四问有一问答不上，就不要交。
 
-> 本批语料：1552 张卡、6101 条陈述、5992 条证据、
-> 1 组组合。逐卡账见 `61-evidence-report.md`；状态怎么算、差异怎么判，见第 14 章。
+> 本批语料：1552 张卡、6101 条陈述、6020 条证据、
+> 3 组组合。逐卡账见 `61-evidence-report.md`；状态怎么算、差异怎么判，见第 14 章。
 
 ---
 

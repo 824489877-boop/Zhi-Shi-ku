@@ -1,7 +1,7 @@
 {
   "schema": "my-agent-kds/instance/1.0",
   "domain": "设计史论",
-  "fingerprint": "fc13d3c96a1c5633544db4398bfcd8ccb295e52b57191495ae24323306361e5c",
+  "fingerprint": "eeaca8636f71d1a3ae04f02ffcda791c4a793a97409ffaec2690926c4402a916",
   "card": {
     "path": "03-knowledge/units/<dir>/<slug>.md",
     "evidence_sidecar": "03-knowledge/evidence/<type>/<slug>.md",
@@ -2661,7 +2661,15 @@
       "discovered_by",
       "discoverer_of",
       "produced_at",
-      "production_site_of"
+      "production_site_of",
+      "associated_person",
+      "associated_work",
+      "associated_institution",
+      "variant_of",
+      "dated_to",
+      "dated_from",
+      "renamed_to",
+      "renamed_from"
     ],
     "predicates_base": [
       "associated_institution",
@@ -2882,6 +2890,46 @@
         "id": "production_site_of",
         "zh": "出产",
         "inverse": "produced_at"
+      },
+      {
+        "id": "associated_person",
+        "zh": "相关人物",
+        "inverse": "associated_person"
+      },
+      {
+        "id": "associated_work",
+        "zh": "相关作品",
+        "inverse": "associated_work"
+      },
+      {
+        "id": "associated_institution",
+        "zh": "相关机构",
+        "inverse": "associated_institution"
+      },
+      {
+        "id": "variant_of",
+        "zh": "变体为",
+        "inverse": "variant_of"
+      },
+      {
+        "id": "dated_to",
+        "zh": "年代归属于",
+        "inverse": "dated_from"
+      },
+      {
+        "id": "dated_from",
+        "zh": "以此器物断代",
+        "inverse": "dated_to"
+      },
+      {
+        "id": "renamed_to",
+        "zh": "改名为",
+        "inverse": "renamed_from"
+      },
+      {
+        "id": "renamed_from",
+        "zh": "改名自",
+        "inverse": "renamed_to"
       }
     ],
     "legacy": [
@@ -2978,7 +3026,15 @@
       "discovered_by": "discoverer_of",
       "discoverer_of": "discovered_by",
       "produced_at": "production_site_of",
-      "production_site_of": "produced_at"
+      "production_site_of": "produced_at",
+      "associated_person": "associated_person",
+      "associated_work": "associated_work",
+      "associated_institution": "associated_institution",
+      "variant_of": "variant_of",
+      "dated_to": "dated_from",
+      "dated_from": "dated_to",
+      "renamed_to": "renamed_from",
+      "renamed_from": "renamed_to"
     },
     "relation_source": [
       "explicit",

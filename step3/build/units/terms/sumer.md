@@ -76,6 +76,12 @@ change_log:
 |---|---|---|
 | `located_at` | 美索不达米亚（`places/mesopotamia.md`） | 美索不达米亚南部的苏美尔 [S1 §美索不达米亚 ¶2] |
 
+
+**与术语**
+
+| 方向与关系 | 关联知识元 | 语境与证据 |
+|---|---|---|
+| `creator_of` | 楔形文字（`terms/cuneiform.md`） | 苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明（反向补边） [S1 §美索不达米亚 ¶11] |
 ## 验证状态
 
 单源（S1 §美索不达米亚 ¶2、7、39、65），`evidence_status` 为 `source_backed`，`confidence` 为 `low`：`time_range` 源内无，未录；name_en 为通行英文名，计备注。

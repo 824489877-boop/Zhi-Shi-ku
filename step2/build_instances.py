@@ -448,7 +448,7 @@ def gen_instance_contract(profile: dict, metadata: dict, src: dict, model: dict,
     parts.append("\n## 六、证据层：一个值一行，九列\n")
     parts.append(md_table(["列", "要求"], ev_rows))
     parts.append(f"""
-`claim_scope` 五级（源：`知识蒸馏系统搭建手册` 6.2）：
+`claim_scope` 五级（源：`知识蒸馏系统搭建手册` 6.2；是治理契约 13 值的真子集，卡内证据固定用这五级，余下 8 值属跨源流程态）：
 
 """ + md_table(["级别", "能证明什么"],
               [[f"`{c['value']}`", c["desc"]] for c in manual["claim_scope"]]) + f"""
@@ -862,7 +862,7 @@ def gen_report(profile: dict, model: dict, src: dict, digest: str) -> str:
 | 正文范式 | PNP 真实卡：`## 内容` + 自由小节 | INFO-KU：描述/核心内容/外部补足/历史意义/比较与研究问题/层级位置/相关知识元/验证状态/参考文献 | 取并集，定为十二节 | 两者互有缺项，合并后不丢知识 |
 | 正文表头 | `字段|值|证据` | `字段|内容|依据` | 统一为 `字段|值|证据`，迁移时按列名映射 | 三列语义一致，只是命名不同 |
 | 关系位置 | PNP：frontmatter `relations` 数组 | 手册：独立关系记录表 | 机器层用关系记录表，卡内 `## 关系` 只作展示 | 避免两套事实源 |
-| claim_scope 取值 | 手册 5 级 | 治理契约 14 值 | 卡内证据用 5 级，14 值作兼容扩展 | 5 级足够卡片粒度，14 值是流程态 |
+| claim_scope 取值 | 手册 5 级 | 治理契约 13 值（旧文档误记 14） | 卡内证据固定用 5 级；5 级是 13 值的真子集 | 两套枚举是包含关系而非冲突：5 级足够卡片粒度，治理契约其余 8 值（term_existence／event_identity_only／bibliographic_hint／domain_relevance／historiographic_claim／synthetic_claim／evaluative_claim／contested_claim）是跨源流程态，不进卡内证据 |
 | 验证历史 | INFO-KU 单列 | PNP 无 | 设为可选节 | 有历史才写，不为格式造节 |
 | 建筑 | PNP：place 的 building 子类 | 手册：独立类；第一步：work 的 building 子类 | 归 work 子类，所在城市／地段另建 place | 建筑要与产品、室内、展览同框比较；PNP 的 place 分组因此不启用 |
 """)
@@ -911,7 +911,7 @@ def gen_report(profile: dict, model: dict, src: dict, digest: str) -> str:
 1. `publication`、`archive` 共用 PNP 06 文献分册：分册里「通信对象」「成文」两组只适用于档案。出版物的语义字段（contents、core_arguments、methodology、key_concepts、reception）在源侧没有对应分组，第三步需要用真实出版物检验。
 2. `concept` / `movement` / `material` 三类没有独立分册，暂借术语卷。按第一步规则，第三步语料出现 ≥5 个可区分实例就必须单列，否则降级为 `term`。
 3. 字段落位表 `step2/section-map.json` 是人工适配件，不是从源文件抽出来的：源文件给的是分组名与条目，字段归属哪一节由本域裁决。改字段或改小节，只改这个文件，重建即同步。
-4. `claim_scope` 的 5 级与 14 值并存，尚未合并为单一枚举。
+4. `claim_scope` 已裁定（以 `step2/extracted/sources.json` 实提取为准）：手册 5 级是治理契约 13 值（旧文档误记 14）的真子集，卡内证据固定用 5 级；余下 8 值是跨源流程态，不进卡内证据。两套枚举不再并存冲突。
 """)
     return "\n".join(parts)
 

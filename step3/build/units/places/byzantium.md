@@ -68,7 +68,7 @@ change_log:
 
 | 方向与关系 | 关联知识元 | 语境与证据 |
 |---|---|---|
-| `renamed_from` | [君士坦丁堡](places/constantinople-0330.md) | 337年后更名 [S1 §拜占庭 ¶1] |
+| `renamed_to` | [君士坦丁堡](places/constantinople-0330.md) | 337年后更名：拜占庭是旧名，君士坦丁堡是新名 [S1 §拜占庭 ¶1] |
 
 ## 验证状态
 
