@@ -1,93 +1,896 @@
 {
-  "note": "逐章人工校订：skip=不建卡的误抽词；rename=把括注前的引导语换成对象名；force=原文有词但无括注、须补建的对象。global 对全部章生效。改这里再重跑 step3/build_chapter_cards.py。",
-  "global": {
-    "skip": ["对照", "逆天", "斯克", "·德·托马斯", "同步画派", "插图年代"],
-    "rename": {"画杂志": "如画杂志"}
-  },
-  "19": {
-    "force": [
-      {"zh": "第一次世界大战", "en": "World War I", "type": "event", "sub": "other", "role": "context"},
-      {"zh": "马克沁机枪", "en": "Maxim gun", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "维氏机枪", "en": "Vickers machine gun", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "贝尔莎大炮", "en": "Big Bertha", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "长马克斯", "en": "Long Max", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "坦克", "en": "tank", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "小威利", "en": "Little Willie", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "马克I型坦克", "en": "Mark I tank", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "惠比特型坦克", "en": "Whippet tank", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "U型潜水艇", "en": "U-boat", "type": "work", "sub": "vehicle", "role": "subject"},
-      {"zh": "深水炸弹", "en": "depth charge", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "西线无战事", "en": "All Quiet on the Western Front", "type": "publication", "sub": "monograph", "role": "source_document"},
-      {"zh": "协约国", "en": "Allies", "type": "group", "sub": "other", "role": "actor"},
-      {"zh": "同盟国", "en": "Central Powers", "type": "group", "sub": "other", "role": "actor"},
-      {"zh": "堑壕战", "en": "trench warfare", "type": "procedure", "sub": "design_method", "role": "subject"}
-    ]
-  },
-  "22": {
-    "force": [
-      {"zh": "艺术家-装饰家协会", "en": "Société des Artistes Décorateurs", "type": "institution", "sub": "association", "role": "actor"},
-      {"zh": "国际装饰艺术展", "en": "Exposition Internationale des Arts Décoratifs", "type": "event", "sub": "exhibition", "role": "context"},
-      {"zh": "回归秩序", "en": "return to order", "type": "movement", "sub": "movement", "role": "subject"},
-      {"zh": "装饰艺术风格", "en": "Art Deco", "type": "movement", "sub": "style", "role": "subject"},
-      {"zh": "法国艺术品公司", "en": "Compagnie des Arts Français", "type": "institution", "sub": "company", "role": "actor"},
-      {"zh": "慕尼黑工坊", "en": "Munich Workshop", "type": "institution", "sub": "workshop", "role": "actor"},
-      {"zh": "秋季沙龙", "en": "Salon d'Automne", "type": "event", "sub": "exhibition", "role": "context"},
-      {"zh": "普里马韦拉", "en": "Primavera", "type": "institution", "sub": "workshop", "role": "actor"},
-      {"zh": "波莫纳", "en": "Pomone", "type": "institution", "sub": "workshop", "role": "actor"},
-      {"zh": "现代艺术联盟", "en": "UAM", "type": "institution", "sub": "association", "role": "actor"},
-      {"zh": "凡尔赛条约", "en": "Treaty of Versailles", "type": "publication", "sub": "other", "role": "source_document"}
-    ]
-  },
-  "12": {
-    "rename": {"明天": "今天和明天", "法国作家于斯曼": "于斯曼"}
-  },
-  "4": {
-    "skip": ["作家", "公元初年", "力量"],
-    "rename": {
-      "库尔": "维拉尔·德·奥内库尔",
-      "本书可能于8世纪在苏格兰爱奥那": "爱奥那",
-      "德国斯瓦比亚": "斯瓦比亚",
-      "公爵": "贝里公爵",
-      "公爵招募了来自荷兰林堡家": "林堡兄弟",
-      "如布鲁斯·罗杰": "布鲁斯·罗杰",
-      "比罗马方正字体": "罗马方正字体",
-      "现今小写字母的鼻祖便是卡洛林王朝": "卡洛林小草书体",
-      "先知穆罕默德": "穆罕默德",
-      "来自伊本·巴瓦卜": "伊本·巴瓦卜",
-      "哈尼体": "雷哈尼体",
-      "类似林堡": "林堡兄弟",
-      "西班牙": "摩尔人统治下的西班牙",
-      "岛首府巴勒莫": "巴勒莫",
-      "它还启发了法国墨洛温王朝": "墨洛温王朝"
-    },
-    "force": [
-      {"zh": "重轮犁", "en": "heavy wheel plough", "type": "work", "sub": "tool", "role": "subject"},
-      {"zh": "马蹄铁", "en": "horseshoe", "type": "work", "sub": "tool", "role": "subject"},
-      {"zh": "马镫", "en": "stirrup", "type": "work", "sub": "tool", "role": "subject"},
-      {"zh": "锁子甲", "en": "chain mail", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "抛石机", "en": "trebuchet", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "投石机", "en": "sling", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "弩炮", "en": "ballista", "type": "work", "sub": "weapon", "role": "subject"},
-      {"zh": "水磨", "en": "water mill", "type": "work", "sub": "tool", "role": "subject"},
-      {"zh": "眼镜", "en": "spectacles", "type": "work", "sub": "product", "role": "subject"},
-      {"zh": "机械钟表", "en": "mechanical clock", "type": "work", "sub": "tool", "role": "subject"},
-      {"zh": "行会", "en": "guild", "type": "institution", "sub": "association", "role": "actor"},
-      {"zh": "雇佣工", "en": "journeyman", "type": "group", "sub": "occupation_group", "role": "actor"},
-      {"zh": "学徒", "en": "apprentice", "type": "group", "sub": "occupation_group", "role": "actor"},
-      {"zh": "行会大师", "en": "master craftsman", "type": "group", "sub": "occupation_group", "role": "actor"},
-      {"zh": "哥特式教堂", "en": "Gothic cathedral", "type": "work", "sub": "building", "role": "subject"},
-      {"zh": "床头柜", "en": "chest", "type": "work", "sub": "furniture", "role": "subject"},
-      {"zh": "橱柜", "en": "cupboard", "type": "work", "sub": "furniture", "role": "subject"},
-      {"zh": "诵经台", "en": "lectern", "type": "work", "sub": "furniture", "role": "subject"},
-      {"zh": "泥金手抄本", "en": "illuminated manuscript", "type": "archive", "sub": "manuscript", "role": "source_document"},
-      {"zh": "库法体", "en": "Kufic", "type": "work", "sub": "typeface", "role": "subject"},
-      {"zh": "阿拉伯书法", "en": "Arabic calligraphy", "type": "procedure", "sub": "craft_technique", "role": "subject"},
-      {"zh": "光瓷", "en": "lustreware", "type": "work", "sub": "ceramics", "role": "subject"},
-      {"zh": "彩釉", "en": "stanniferous glaze", "type": "material", "sub": "ceramic", "role": "subject"},
-      {"zh": "阿尔巴雷洛罐", "en": "albarello", "type": "work", "sub": "ceramics", "role": "subject"},
-      {"zh": "水钟", "en": "water clock", "type": "work", "sub": "tool", "role": "subject"},
-      {"zh": "机械鹰", "en": "mechanical eagle", "type": "work", "sub": "tool", "role": "subject"},
-      {"zh": "永动机", "en": "perpetual motion machine", "type": "work", "sub": "tool", "role": "subject"}
-    ]
+ "note": "逐章人工校订：skip=不建卡的误抽词；rename=把括注前的引导语换成对象名；force=原文有词但无括注、须补建的对象。global 对全部章生效。改这里再重跑 step3/build_chapter_cards.py。",
+ "global": {
+  "skip": [
+   "对照",
+   "逆天",
+   "斯克",
+   "·德·托马斯",
+   "同步画派",
+   "插图年代"
+  ],
+  "rename": {
+   "画杂志": "如画杂志"
   }
+ },
+ "19": {
+  "force": [
+   {
+    "zh": "第一次世界大战",
+    "en": "World War I",
+    "type": "event",
+    "sub": "other",
+    "role": "context"
+   },
+   {
+    "zh": "马克沁机枪",
+    "en": "Maxim gun",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "维氏机枪",
+    "en": "Vickers machine gun",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "贝尔莎大炮",
+    "en": "Big Bertha",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "长马克斯",
+    "en": "Long Max",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "坦克",
+    "en": "tank",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "小威利",
+    "en": "Little Willie",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "马克I型坦克",
+    "en": "Mark I tank",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "惠比特型坦克",
+    "en": "Whippet tank",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "U型潜水艇",
+    "en": "U-boat",
+    "type": "work",
+    "sub": "vehicle",
+    "role": "subject"
+   },
+   {
+    "zh": "深水炸弹",
+    "en": "depth charge",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "西线无战事",
+    "en": "All Quiet on the Western Front",
+    "type": "publication",
+    "sub": "monograph",
+    "role": "source_document"
+   },
+   {
+    "zh": "协约国",
+    "en": "Allies",
+    "type": "group",
+    "sub": "other",
+    "role": "actor"
+   },
+   {
+    "zh": "同盟国",
+    "en": "Central Powers",
+    "type": "group",
+    "sub": "other",
+    "role": "actor"
+   },
+   {
+    "zh": "堑壕战",
+    "en": "trench warfare",
+    "type": "procedure",
+    "sub": "design_method",
+    "role": "subject"
+   }
+  ]
+ },
+ "22": {
+  "force": [
+   {
+    "zh": "艺术家-装饰家协会",
+    "en": "Société des Artistes Décorateurs",
+    "type": "institution",
+    "sub": "association",
+    "role": "actor"
+   },
+   {
+    "zh": "国际装饰艺术展",
+    "en": "Exposition Internationale des Arts Décoratifs",
+    "type": "event",
+    "sub": "exhibition",
+    "role": "context"
+   },
+   {
+    "zh": "回归秩序",
+    "en": "return to order",
+    "type": "movement",
+    "sub": "movement",
+    "role": "subject"
+   },
+   {
+    "zh": "装饰艺术风格",
+    "en": "Art Deco",
+    "type": "movement",
+    "sub": "style",
+    "role": "subject"
+   },
+   {
+    "zh": "法国艺术品公司",
+    "en": "Compagnie des Arts Français",
+    "type": "institution",
+    "sub": "company",
+    "role": "actor"
+   },
+   {
+    "zh": "慕尼黑工坊",
+    "en": "Munich Workshop",
+    "type": "institution",
+    "sub": "workshop",
+    "role": "actor"
+   },
+   {
+    "zh": "秋季沙龙",
+    "en": "Salon d'Automne",
+    "type": "event",
+    "sub": "exhibition",
+    "role": "context"
+   },
+   {
+    "zh": "普里马韦拉",
+    "en": "Primavera",
+    "type": "institution",
+    "sub": "workshop",
+    "role": "actor"
+   },
+   {
+    "zh": "波莫纳",
+    "en": "Pomone",
+    "type": "institution",
+    "sub": "workshop",
+    "role": "actor"
+   },
+   {
+    "zh": "现代艺术联盟",
+    "en": "UAM",
+    "type": "institution",
+    "sub": "association",
+    "role": "actor"
+   },
+   {
+    "zh": "凡尔赛条约",
+    "en": "Treaty of Versailles",
+    "type": "publication",
+    "sub": "other",
+    "role": "source_document"
+   }
+  ]
+ },
+ "12": {
+  "rename": {
+   "明天": "今天和明天",
+   "法国作家于斯曼": "于斯曼"
+  }
+ },
+ "4": {
+  "skip": [
+   "作家",
+   "公元初年",
+   "力量"
+  ],
+  "rename": {
+   "库尔": "维拉尔·德·奥内库尔",
+   "本书可能于8世纪在苏格兰爱奥那": "爱奥那",
+   "德国斯瓦比亚": "斯瓦比亚",
+   "公爵": "贝里公爵",
+   "公爵招募了来自荷兰林堡家": "林堡兄弟",
+   "如布鲁斯·罗杰": "布鲁斯·罗杰",
+   "比罗马方正字体": "罗马方正字体",
+   "现今小写字母的鼻祖便是卡洛林王朝": "卡洛林小草书体",
+   "先知穆罕默德": "穆罕默德",
+   "来自伊本·巴瓦卜": "伊本·巴瓦卜",
+   "哈尼体": "雷哈尼体",
+   "类似林堡": "林堡兄弟",
+   "西班牙": "摩尔人统治下的西班牙",
+   "岛首府巴勒莫": "巴勒莫",
+   "它还启发了法国墨洛温王朝": "墨洛温王朝"
+  },
+  "force": [
+   {
+    "zh": "重轮犁",
+    "en": "heavy wheel plough",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "马蹄铁",
+    "en": "horseshoe",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "马镫",
+    "en": "stirrup",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "锁子甲",
+    "en": "chain mail",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "抛石机",
+    "en": "trebuchet",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "投石机",
+    "en": "sling",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "弩炮",
+    "en": "ballista",
+    "type": "work",
+    "sub": "weapon",
+    "role": "subject"
+   },
+   {
+    "zh": "水磨",
+    "en": "water mill",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "眼镜",
+    "en": "spectacles",
+    "type": "work",
+    "sub": "product",
+    "role": "subject"
+   },
+   {
+    "zh": "机械钟表",
+    "en": "mechanical clock",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "行会",
+    "en": "guild",
+    "type": "institution",
+    "sub": "association",
+    "role": "actor"
+   },
+   {
+    "zh": "雇佣工",
+    "en": "journeyman",
+    "type": "group",
+    "sub": "occupation_group",
+    "role": "actor"
+   },
+   {
+    "zh": "学徒",
+    "en": "apprentice",
+    "type": "group",
+    "sub": "occupation_group",
+    "role": "actor"
+   },
+   {
+    "zh": "行会大师",
+    "en": "master craftsman",
+    "type": "group",
+    "sub": "occupation_group",
+    "role": "actor"
+   },
+   {
+    "zh": "哥特式教堂",
+    "en": "Gothic cathedral",
+    "type": "work",
+    "sub": "building",
+    "role": "subject"
+   },
+   {
+    "zh": "床头柜",
+    "en": "chest",
+    "type": "work",
+    "sub": "furniture",
+    "role": "subject"
+   },
+   {
+    "zh": "橱柜",
+    "en": "cupboard",
+    "type": "work",
+    "sub": "furniture",
+    "role": "subject"
+   },
+   {
+    "zh": "诵经台",
+    "en": "lectern",
+    "type": "work",
+    "sub": "furniture",
+    "role": "subject"
+   },
+   {
+    "zh": "泥金手抄本",
+    "en": "illuminated manuscript",
+    "type": "archive",
+    "sub": "manuscript",
+    "role": "source_document"
+   },
+   {
+    "zh": "库法体",
+    "en": "Kufic",
+    "type": "work",
+    "sub": "typeface",
+    "role": "subject"
+   },
+   {
+    "zh": "阿拉伯书法",
+    "en": "Arabic calligraphy",
+    "type": "procedure",
+    "sub": "craft_technique",
+    "role": "subject"
+   },
+   {
+    "zh": "光瓷",
+    "en": "lustreware",
+    "type": "work",
+    "sub": "ceramics",
+    "role": "subject"
+   },
+   {
+    "zh": "彩釉",
+    "en": "stanniferous glaze",
+    "type": "material",
+    "sub": "ceramic",
+    "role": "subject"
+   },
+   {
+    "zh": "阿尔巴雷洛罐",
+    "en": "albarello",
+    "type": "work",
+    "sub": "ceramics",
+    "role": "subject"
+   },
+   {
+    "zh": "水钟",
+    "en": "water clock",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "机械鹰",
+    "en": "mechanical eagle",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "永动机",
+    "en": "perpetual motion machine",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   }
+  ]
+ },
+ "5": {
+  "skip": [
+   "风",
+   "汉字",
+   "绿咬鹃"
+  ],
+  "rename": {
+   "青花": "青花瓷",
+   "乔瑟芬·李约瑟": "李约瑟",
+   "舢板": "中式帆船",
+   "列传": "廉颇蔺相如列传",
+   "孝谦": "孝谦天皇",
+   "阿伊努": "阿伊努人",
+   "当源赖朝": "源赖朝",
+   "哲学和文学在笈多王朝": "笈多王朝",
+   "昌德拉": "昌德拉王朝",
+   "罗湿陀罗拘陀": "罗湿陀罗拘陀王朝",
+   "瞿折罗-普腊蒂哈腊": "瞿折罗-普腊蒂哈腊王朝",
+   "波罗": "波罗王朝",
+   "朱罗": "朱罗王朝",
+   "土著泰米尔族": "泰米尔人",
+   "作大马士革钢": "大马士革钢",
+   "工匠们自称维什瓦卡玛": "维什瓦卡玛",
+   "个文字系统婆罗米文": "婆罗米文",
+   "阿育": "阿育王",
+   "摩揭陀": "孔雀王朝",
+   "用来书写梵文": "天城文",
+   "小镇伊博乌科渥": "伊博乌科渥",
+   "本土准文字柏柏尔语": "柏柏尔语",
+   "伊索闪米特": "埃塞俄比亚闪米特语",
+   "倭马亚": "倭马亚王朝",
+   "托勒密": "托勒密王朝",
+   "大清真寺": "凯鲁万大清真寺",
+   "奥卡巴": "奥卡巴清真寺",
+   "代阿拉伯统治者都试图征服马格利布": "马格利布",
+   "法蒂玛": "法蒂玛王朝",
+   "穆拉比特": "穆拉比特王朝",
+   "索宁克": "索宁克人",
+   "手伊斯兰贸易帝国台克鲁尔": "台克鲁尔",
+   "新马": "马里帝国",
+   "加涅姆": "加涅姆王国",
+   "现今南非夸祖鲁-纳塔尔省": "夸祖鲁-纳塔尔",
+   "起源于瓦哈卡": "瓦哈卡",
+   "萨巴特克": "萨巴特克人",
+   "换取绿咬鹃": "绿咬鹃",
+   "莫希": "莫希文化",
+   "林地": "林地文化",
+   "多塞特": "多塞特文化",
+   "图勒": "图勒文化"
+  },
+  "force": [
+   {
+    "zh": "兵马俑",
+    "en": "Terracotta Army",
+    "type": "work",
+    "sub": "other",
+    "role": "subject"
+   },
+   {
+    "zh": "漆器",
+    "en": "lacquerware",
+    "type": "work",
+    "sub": "other",
+    "role": "subject"
+   },
+   {
+    "zh": "雕版印刷",
+    "en": "woodblock printing",
+    "type": "procedure",
+    "sub": "manufacturing",
+    "role": "subject"
+   },
+   {
+    "zh": "活字印刷",
+    "en": "movable type",
+    "type": "procedure",
+    "sub": "manufacturing",
+    "role": "subject"
+   },
+   {
+    "zh": "白瓷",
+    "en": "white porcelain",
+    "type": "work",
+    "sub": "ceramics",
+    "role": "subject"
+   },
+   {
+    "zh": "水车",
+    "en": "waterwheel",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "胸带马具",
+    "en": "breast harness",
+    "type": "work",
+    "sub": "tool",
+    "role": "subject"
+   },
+   {
+    "zh": "特奥蒂瓦坎",
+    "en": "Teotihuacan",
+    "type": "place",
+    "sub": "city",
+    "role": "context"
+   },
+   {
+    "zh": "班图",
+    "en": "Bantu",
+    "type": "group",
+    "sub": "people",
+    "role": "actor"
+   },
+   {
+    "zh": "青花瓷",
+    "en": "blue-and-white",
+    "type": "work",
+    "sub": "ceramics",
+    "role": "subject"
+   },
+   {
+    "zh": "梦溪笔谈",
+    "en": "Dream Pool Essays",
+    "type": "publication",
+    "sub": "monograph",
+    "role": "subject"
+   },
+   {
+    "zh": "廉颇蔺相如列传",
+    "en": "Biographies of Lian Po and Lin Xiangru",
+    "type": "publication",
+    "sub": "monograph",
+    "role": "subject"
+   },
+   {
+    "zh": "李约瑟",
+    "en": "Joseph Needham",
+    "type": "person",
+    "sub": "scholar",
+    "role": "actor"
+   },
+   {
+    "zh": "孝谦天皇",
+    "en": "Empress Koken",
+    "type": "person",
+    "sub": "other",
+    "role": "actor"
+   },
+   {
+    "zh": "阿伊努人",
+    "en": "Ainu",
+    "type": "group",
+    "sub": "people",
+    "role": "actor"
+   },
+   {
+    "zh": "源赖朝",
+    "en": "Minamoto Yoritomo",
+    "type": "person",
+    "sub": "other",
+    "role": "subject"
+   },
+   {
+    "zh": "男手",
+    "en": "otokode",
+    "type": "term",
+    "sub": "technical_term",
+    "role": "subject"
+   },
+   {
+    "zh": "清少纳言",
+    "en": "Sei Shonagon",
+    "type": "person",
+    "sub": "artist",
+    "role": "subject"
+   },
+   {
+    "zh": "源氏物语",
+    "en": "The Tale of Genji",
+    "type": "publication",
+    "sub": "monograph",
+    "role": "subject"
+   },
+   {
+    "zh": "枕草子",
+    "en": "The Pillow Book",
+    "type": "publication",
+    "sub": "monograph",
+    "role": "subject"
+   },
+   {
+    "zh": "笈多王朝",
+    "en": "Gupta",
+    "type": "term",
+    "sub": "period_name",
+    "role": "context"
+   },
+   {
+    "zh": "德里苏丹国",
+    "en": "Delhi Sultanate",
+    "type": "term",
+    "sub": "period_name",
+    "role": "context"
+   },
+   {
+    "zh": "大马士革钢",
+    "en": "Damascus steel",
+    "type": "material",
+    "sub": "metal",
+    "role": "subject"
+   },
+   {
+    "zh": "天城文",
+    "en": "Devanagari",
+    "type": "term",
+    "sub": "technical_term",
+    "role": "subject"
+   },
+   {
+    "zh": "孔雀王朝",
+    "en": "Maurya",
+    "type": "term",
+    "sub": "period_name",
+    "role": "context"
+   },
+   {
+    "zh": "凯鲁万",
+    "en": "Kairouan",
+    "type": "place",
+    "sub": "city",
+    "role": "context"
+   },
+   {
+    "zh": "凯鲁万大清真寺",
+    "en": "Great Mosque of Kairouan",
+    "type": "work",
+    "sub": "building",
+    "role": "subject"
+   },
+   {
+    "zh": "马里帝国",
+    "en": "Mali",
+    "type": "term",
+    "sub": "period_name",
+    "role": "context"
+   },
+   {
+    "zh": "索宁克人",
+    "en": "Soninke",
+    "type": "group",
+    "sub": "people",
+    "role": "actor"
+   },
+   {
+    "zh": "奥尔梅克文明",
+    "en": "Olmec culture",
+    "type": "term",
+    "sub": "industry_name",
+    "role": "context"
+   },
+   {
+    "zh": "多塞特文化",
+    "en": "Dorset culture",
+    "type": "term",
+    "sub": "industry_name",
+    "role": "context"
+   },
+   {
+    "zh": "图勒文化",
+    "en": "Thule culture",
+    "type": "term",
+    "sub": "industry_name",
+    "role": "context"
+   }
+  ],
+  "types": {
+   "青花瓷": {
+    "type": "work",
+    "sub": "ceramics"
+   },
+   "孝谦天皇": {
+    "type": "person",
+    "sub": "other",
+    "role": "actor"
+   },
+   "笈多王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "孔雀王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "昌德拉王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "罗湿陀罗拘陀王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "瞿折罗-普腊蒂哈腊王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "波罗王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "朱罗王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "德里苏丹国": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "倭马亚王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "托勒密王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "法蒂玛王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "穆拉比特王朝": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "台克鲁尔": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "马里帝国": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "加涅姆王国": {
+    "type": "term",
+    "sub": "period_name"
+   },
+   "克久拉霍": {
+    "type": "place",
+    "sub": "site",
+    "role": "context"
+   },
+   "伊博乌科渥": {
+    "type": "place",
+    "sub": "site",
+    "role": "context"
+   },
+   "凯鲁万": {
+    "type": "place",
+    "sub": "city",
+    "role": "context"
+   },
+   "昆比撒勒城": {
+    "type": "place",
+    "sub": "city",
+    "role": "context"
+   },
+   "马格利布": {
+    "type": "place",
+    "sub": "region",
+    "role": "context"
+   },
+   "夸祖鲁-纳塔尔": {
+    "type": "place",
+    "sub": "region",
+    "role": "context"
+   },
+   "瓦哈卡": {
+    "type": "place",
+    "sub": "region",
+    "role": "context"
+   },
+   "凯鲁万大清真寺": {
+    "type": "work",
+    "sub": "building"
+   },
+   "奥卡巴清真寺": {
+    "type": "work",
+    "sub": "building"
+   },
+   "大马士革钢": {
+    "type": "material",
+    "sub": "metal"
+   },
+   "婆罗米文": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "婆罗米文 ": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "阿拉姆语": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "佉卢文": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "天城文": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "柏柏尔语": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "提非纳文": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "吉兹语": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "埃塞俄比亚闪米特语": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "男手": {
+    "type": "term",
+    "sub": "technical_term"
+   },
+   "维什瓦卡玛": {
+    "type": "group",
+    "sub": "occupation_group",
+    "role": "actor"
+   },
+   "图瓦雷克": {
+    "type": "group",
+    "sub": "people",
+    "role": "actor"
+   },
+   "莫希文化": {
+    "type": "term",
+    "sub": "industry_name"
+   },
+   "奥尔梅克文明": {
+    "type": "term",
+    "sub": "industry_name"
+   },
+   "林地文化": {
+    "type": "term",
+    "sub": "industry_name"
+   },
+   "多塞特文化": {
+    "type": "term",
+    "sub": "industry_name"
+   },
+   "图勒文化": {
+    "type": "term",
+    "sub": "industry_name"
+   },
+   "中式帆船": {
+    "type": "work",
+    "sub": "vehicle"
+   }
+  }
+ }
 }

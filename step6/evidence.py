@@ -673,7 +673,7 @@ def build(ctx: dict | None = None) -> dict[Path, str]:
 def write(out: dict[Path, str]) -> None:
     for p, text in out.items():
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(text, encoding="utf-8")
+        p.write_text(text, encoding="utf-8", newline="\n")
     print(f"已生成 {len(out)} 个文件")
 
 
@@ -698,7 +698,8 @@ def emit() -> None:
     src = Source(SRC)
     cards = {c["slug"]: c for c in ev_cfg["cards"]}
     ev_cfg["rows"] = auto_rows(ev_cfg, cards, src)
-    INPUT_EV.write_text(json.dumps(ev_cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    INPUT_EV.write_text(json.dumps(ev_cfg, ensure_ascii=False, indent=2) + "\n",
+                        encoding="utf-8", newline="\n")
     print(f"已写入候选证据行 {len(ev_cfg['rows'])} 条 → {INPUT_EV.relative_to(PKG)}")
     print("候选引文是机械选句，须逐条复核后再当判据用。")
 
@@ -715,7 +716,8 @@ def main() -> int:
     ctx = compute(strict=False)          # 先不崩：失效条目要落盘归档，不能一报了之
     if ctx["stale"]:
         OUT_EV.mkdir(parents=True, exist_ok=True)
-        (OUT_EV / "_claim_history.jsonl").write_text(render_history(ctx["stale"]), encoding="utf-8")
+        (OUT_EV / "_claim_history.jsonl").write_text(render_history(ctx["stale"]),
+                                                     encoding="utf-8", newline="\n")
         print(f"  已归档 {len(ctx['stale'])} 条失效判读 → "
               f"{(OUT_EV / '_claim_history.jsonl').relative_to(PKG)}")
     if ctx["problems"]:

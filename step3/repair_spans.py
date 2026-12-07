@@ -83,7 +83,7 @@ def patch_card(path: Path, changes: dict[tuple[str, str], str]) -> int:
     # frontmatter location 用第一条证据的位置
     if changes:  # 还有未消费的项：可能是同值多行，按字段顺序补
         pass
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     return n
 
 

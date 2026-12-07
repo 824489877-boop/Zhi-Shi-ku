@@ -1508,13 +1508,62 @@
 | `ch36-ku-c48c0a4b` | publication | 2 | 2 | 0 | 2 | 0 | 0 |
 | `ch36-ku-98da31e6` | publication | 2 | 2 | 0 | 2 | 0 | 0 |
 | `ch36-ku-d864a54a` | publication | 2 | 2 | 0 | 2 | 0 | 0 |
+| `lacquerware-2-undated` | work | 5 | 5 | 0 | 5 | 0 | 0 |
+| `woodblock-printing` | procedure | 4 | 4 | 0 | 4 | 0 | 0 |
+| `white-porcelain-undated` | work | 4 | 4 | 0 | 4 | 0 | 0 |
+| `teotihuacan` | place | 4 | 4 | 0 | 4 | 0 | 0 |
+| `bantu-2` | group | 3 | 3 | 0 | 3 | 0 | 0 |
+| `movable-type` | procedure | 2 | 2 | 0 | 2 | 0 | 0 |
+| `waterwheel-undated` | work | 2 | 2 | 0 | 2 | 0 | 0 |
+| `blue-and-white-undated` | work | 1 | 1 | 0 | 1 | 0 | 0 |
+| `joseph-needham` | person | 1 | 1 | 0 | 1 | 0 | 0 |
+| `ch05-ku-b5caa3e7` | publication | 1 | 1 | 0 | 1 | 0 | 0 |
+| `ch05-ku-4b9aae71` | publication | 1 | 1 | 0 | 1 | 0 | 0 |
+| `shotuku` | person | 1 | 1 | 0 | 1 | 0 | 0 |
+| `ainu` | group | 1 | 1 | 0 | 1 | 0 | 0 |
+| `minamoto-yoritomo` | person | 1 | 1 | 0 | 1 | 0 | 0 |
+| `otokode` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `sei-shonagon` | person | 1 | 1 | 0 | 1 | 0 | 0 |
+| `ch05-ku-4cf1517c` | publication | 1 | 1 | 0 | 1 | 0 | 0 |
+| `ch05-ku-9b53183e` | publication | 1 | 1 | 0 | 1 | 0 | 0 |
+| `gupta` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `delhi-sultanate` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `damascus-steel` | material | 1 | 1 | 0 | 1 | 0 | 0 |
+| `maura` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `devanagari` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `kairouan` | place | 1 | 1 | 0 | 1 | 0 | 0 |
+| `great-mosque-undated` | work | 1 | 1 | 0 | 1 | 0 | 0 |
+| `soninke` | group | 1 | 1 | 0 | 1 | 0 | 0 |
+| `mali` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `olmec-culture` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `dorset` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `thule` | term | 1 | 1 | 0 | 1 | 0 | 0 |
+| `terracotta-army-undated` | work | 1 | 1 | 0 | 1 | 0 | 0 |
+| `breast-harness-undated` | work | 1 | 1 | 0 | 1 | 0 | 0 |
+| `brahmi` | term | 5 | 5 | 0 | 5 | 0 | 0 |
+| `umayyad` | term | 4 | 4 | 0 | 4 | 0 | 0 |
+| `zapotec` | group | 4 | 4 | 0 | 4 | 0 | 0 |
+| `junk-undated` | work | 3 | 3 | 0 | 3 | 0 | 0 |
+| `rashtrakutas` | term | 3 | 3 | 0 | 3 | 0 | 0 |
+| `chola` | term | 3 | 3 | 0 | 3 | 0 | 0 |
+| `vishwakarma` | group | 3 | 3 | 0 | 3 | 0 | 0 |
+| `diamond-sutra` | publication | 2 | 2 | 0 | 2 | 0 | 0 |
+| `aramaic` | term | 2 | 2 | 0 | 2 | 0 | 0 |
+| `ashoka` | person | 2 | 2 | 0 | 2 | 0 | 0 |
+| `igbo-ukwu` | place | 2 | 2 | 0 | 2 | 0 | 0 |
+| `berber` | term | 2 | 2 | 0 | 2 | 0 | 0 |
+| `tifinagh` | term | 2 | 2 | 0 | 2 | 0 | 0 |
+| `almoravid` | term | 2 | 2 | 0 | 2 | 0 | 0 |
+| `kumbi-saleh` | place | 2 | 2 | 0 | 2 | 0 | 0 |
+| `takrur` | term | 2 | 2 | 0 | 2 | 0 | 0 |
+| `moche` | term | 2 | 2 | 0 | 2 | 0 | 0 |
 
 ## 判读结论分布
 
 | outcome | 条数 |
 |---|---|
-| `supported` | 5146 |
-| `partial` | 191 |
+| `supported` | 5229 |
+| `partial` | 202 |
 | `not_a_factual_claim` | 51 |
 
 ## 组合支持
@@ -1525,4 +1574,4 @@
 
 ## 失效判读
 
-无。5388 条陈述判读、5402 条证据判读的值快照与卡内现值逐条一致。
+无。5482 条陈述判读、5496 条证据判读的值快照与卡内现值逐条一致。

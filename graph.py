@@ -304,8 +304,9 @@ def path_of(g: dict, a: str, b: str) -> list:
 
 def write(g: dict, md: str) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "72-graph.json").write_text(json.dumps(g, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (OUT / "72-graph.md").write_text(md, encoding="utf-8")
+    (OUT / "72-graph.json").write_text(json.dumps(g, ensure_ascii=False, indent=1) + "\n",
+                                       encoding="utf-8", newline="\n")
+    (OUT / "72-graph.md").write_text(md, encoding="utf-8", newline="\n")
     s = g["stats"]
     print("已生成 2 个文件：节点 %d（空 %d）／边 %d／块 %d／桥 %d｜配对 %s"
           % (s["nodes"], s["blank"], s["edges"], s["components"], s["bridges"],

@@ -59488,6 +59488,1040 @@
       "reviewed": true,
       "method": "quote_verbatim+semantic_reading",
       "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "blue-and-white-undated",
+      "field": "date",
+      "span": "S1 §早期系列生产和发明 ¶4",
+      "claim": "这就是欧洲人梦寐以求的著名“青花”制品",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "junk-undated",
+      "field": "format_structure",
+      "span": "S1 §早期系列生产和发明 ¶6",
+      "claim": "一个明显的例子是被称为“舢板”的中国船舶设计",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "junk-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶6",
+      "claim": "中式帆船是一种高效的设计",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "junk-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶6",
+      "claim": "中式帆船的帆可以向内转向以适应顶风航行",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "joseph-needham",
+      "field": "occupation",
+      "span": "S1 §早期系列生产和发明 ¶19",
+      "claim": "乔瑟芬·李约瑟认为",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "diamond-sutra",
+      "field": "publication_year",
+      "span": "S1 §印刷和书法 ¶2",
+      "claim": "雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "diamond-sutra",
+      "field": "contents",
+      "span": "S1 §印刷和书法 ¶2",
+      "claim": "中国的日 图 5.04:《金刚经》",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "ch05-ku-b5caa3e7",
+      "field": "publication_year",
+      "span": "S1 §印刷和书法 ¶5",
+      "claim": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "ch05-ku-4b9aae71",
+      "field": "publication_year",
+      "span": "S1 §印刷和书法 ¶8",
+      "claim": "他的主要作品是《廉颇蔺相如列传》（1095年）",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "shotuku",
+      "field": "occupation",
+      "span": "S1 §· 日本 ¶3",
+      "claim": "孝谦天皇于764年命令将这种卷轴放于木塔之中",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "ainu",
+      "field": "membership_rule",
+      "span": "S1 §· 日本 ¶4",
+      "claim": "铸剑工匠还通过与唐朝、西伯利亚和占据日本北部领土的阿伊努人之间进行贸易来获得他们的技术",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "minamoto-yoritomo",
+      "field": "occupation",
+      "span": "S1 §· 日本 ¶5",
+      "claim": "当源赖朝在长期的部落战争中胜利后",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "otokode",
+      "field": "definition",
+      "span": "S1 §写作和书法 ¶2",
+      "claim": "这被称为“男手”或男性书写",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "sei-shonagon",
+      "field": "occupation",
+      "span": "S1 §写作和书法 ¶3",
+      "claim": "以及清少纳言的宫廷生活回忆录《枕草子》都是突出的代表",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "ch05-ku-4cf1517c",
+      "field": "bibliographic_boundary",
+      "span": "S1 §写作和书法 ¶3",
+      "claim": "藤原紫式部的长篇小说《源氏物语》",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "ch05-ku-9b53183e",
+      "field": "bibliographic_boundary",
+      "span": "S1 §写作和书法 ¶3",
+      "claim": "以及清少纳言的宫廷生活回忆录《枕草子》都是突出的代表",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "gupta",
+      "field": "time_range",
+      "span": "S1 §·印度 ¶1",
+      "claim": "印度的艺术、哲学和文学在笈多王朝时期（320—500年）繁荣起来",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "rashtrakutas",
+      "field": "scope_note",
+      "span": "S1 §·印度 ¶3",
+      "claim": "罗湿陀罗拘陀、瞿折罗-普腊蒂哈腊和波罗三个王朝争夺着北方的控制权",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "rashtrakutas",
+      "field": "scope_note",
+      "span": "S1 §·印度 ¶5",
+      "claim": "北方罗湿陀罗拘陀王朝的经济严重依赖棉花和棉布的生产",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "rashtrakutas",
+      "field": "definition",
+      "span": "S1 §·印度 ¶5",
+      "claim": "罗湿陀罗拘陀王朝的工匠不是单独的生产商",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "delhi-sultanate",
+      "field": "time_range",
+      "span": "S1 §·印度 ¶3",
+      "claim": "约1206年德里苏丹国成 立",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "chola",
+      "field": "definition",
+      "span": "S1 §·印度 ¶3",
+      "claim": "南方的主导力量是朱罗王朝",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "chola",
+      "field": "scope_note",
+      "span": "S1 §·印度 ¶3",
+      "claim": "朱罗王朝正是以精心雕刻人像的寺庙而闻名",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "chola",
+      "field": "scope_note",
+      "span": "S1 §·印度 ¶7",
+      "claim": "维贾雅·拉马斯瓦米描述了印度南部朱罗王朝工匠的生活",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "damascus-steel",
+      "field": "development_period",
+      "span": "S1 §·印度 ¶6",
+      "claim": "这种钢被称作大马士革钢",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "vishwakarma",
+      "field": "membership_rule",
+      "span": "S1 §·印度 ¶7",
+      "claim": "建筑师和工匠们自称维什瓦卡玛",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "vishwakarma",
+      "field": "period_active",
+      "span": "S1 §·印度 ¶7",
+      "claim": "维什瓦卡玛是一个在12世纪开始出现在铭文上的术语",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "vishwakarma",
+      "field": "composition_scale",
+      "span": "S1 §·印度 ¶8",
+      "claim": "维什瓦卡玛工匠的凝聚力下降",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "brahmi",
+      "field": "definition",
+      "span": "S1 §·印度 ¶9",
+      "claim": "印度的第一个文字系统婆罗米文是阿拉姆语派生出来的语言",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "brahmi",
+      "field": "scope_note",
+      "span": "S1 §·印度 ¶9",
+      "claim": "在一枚大概是4世纪阿育王统治时期发行的硬币上也发现了婆罗米文",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "brahmi",
+      "field": "time_range",
+      "span": "S1 §·印度 ¶9",
+      "claim": "和婆罗米文类似，它起源于印度之外，最有可能源自于公元前5世纪波斯人占领印度期间的阿拉姆语字母表",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "brahmi",
+      "field": "significance",
+      "span": "S1 §·印度 ¶9",
+      "claim": "但随着婆罗米文的广泛使用而逐渐衰落下去",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "brahmi",
+      "field": "characteristics",
+      "span": "S1 §·印度 ¶10",
+      "claim": "它发源于婆罗米文并且影响了其他的印度文字",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "aramaic",
+      "field": "definition",
+      "span": "S1 §·印度 ¶9",
+      "claim": "印度的第一个文字系统婆罗米文是阿拉姆语派生出来的语言",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "aramaic",
+      "field": "time_range",
+      "span": "S1 §·印度 ¶9",
+      "claim": "最有可能源自于公元前5世纪波斯人占领印度期间的阿拉姆语字母表",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "ashoka",
+      "field": "occupation",
+      "span": "S1 §·印度 ¶9",
+      "claim": "阿育王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀王朝皇帝",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "ashoka",
+      "field": "contribution_scope",
+      "span": "S1 §·印度 ¶9",
+      "claim": "在一枚大概是4世纪阿育王统治时期发行的硬币上也发现了婆罗米文",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "maura",
+      "field": "definition",
+      "span": "S1 §·印度 ¶9",
+      "claim": "阿育王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀王朝皇帝",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "devanagari",
+      "field": "characteristics",
+      "span": "S1 §·印度 ¶10",
+      "claim": "包括用来书写梵文字母、印地语和其他各种语言",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "igbo-ukwu",
+      "field": "period_role",
+      "span": "S1 §·非洲 ¶2",
+      "claim": "在尼日利亚东南部的一个小镇伊博乌科渥和其他附近的遗址考古发掘中",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "igbo-ukwu",
+      "field": "spatial_scope",
+      "span": "S1 §·非洲 ¶2",
+      "claim": "伊博乌科渥的铁匠率先在西非使用了铜及其合金",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "berber",
+      "field": "definition",
+      "span": "S1 §·非洲 ¶3",
+      "claim": "古老的本土准文字柏柏尔语则是一个例外",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "berber",
+      "field": "scope_note",
+      "span": "S1 §·非洲 ¶3",
+      "claim": "柏柏尔语被认为是提非纳文的起源",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "tifinagh",
+      "field": "definition",
+      "span": "S1 §·非洲 ¶3",
+      "claim": "柏柏尔语被认为是提非纳文的起源",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "tifinagh",
+      "field": "time_range",
+      "span": "S1 §·非洲 ¶3",
+      "claim": "提非纳文被发现于公元前3世纪",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "umayyad",
+      "field": "definition",
+      "span": "S1 §·非洲 ¶4",
+      "claim": "成立于661年的倭马亚王朝的统治者是其中的第二任",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "umayyad",
+      "field": "time_range",
+      "span": "S1 §·非洲 ¶4",
+      "claim": "倭马亚王朝的军队负责将伊斯兰教引进北非",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "umayyad",
+      "field": "scope_note",
+      "span": "S1 §·非洲 ¶6",
+      "claim": "它建造于670年左右的倭马亚王朝",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "umayyad",
+      "field": "scope_note",
+      "span": "S1 §·非洲 ¶8",
+      "claim": "倭马亚王朝在756年瓦解",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "kairouan",
+      "field": "period_role",
+      "span": "S1 §·非洲 ¶6",
+      "claim": "凯鲁万的大清真寺是阿拉伯建筑技术和设计的代表",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "great-mosque-undated",
+      "field": "date",
+      "span": "S1 §·非洲 ¶6",
+      "claim": "凯鲁万的大清真寺是阿拉伯建筑技术和设计的代表",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "almoravid",
+      "field": "time_range",
+      "span": "S1 §·非洲 ¶9",
+      "claim": "穆拉比特王朝强大起来",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "almoravid",
+      "field": "definition",
+      "span": "S1 §·非洲 ¶10",
+      "claim": "也许部分原因是来自北方穆拉比特王朝的突袭",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "soninke",
+      "field": "membership_rule",
+      "span": "S1 §·非洲 ¶9",
+      "claim": "加纳由索宁克人的先民建立",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "kumbi-saleh",
+      "field": "spatial_scope",
+      "span": "S1 §·非洲 ¶9",
+      "claim": "帝国 的首都是昆比撒勒城",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "kumbi-saleh",
+      "field": "period_role",
+      "span": "S1 §·非洲 ¶9",
+      "claim": "昆比撒勒城是这里的贸易中心",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "takrur",
+      "field": "definition",
+      "span": "S1 §·非洲 ¶10",
+      "claim": "加纳的竞争对手伊斯兰贸易帝国台克鲁尔在1230年占领其首都",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "takrur",
+      "field": "time_range",
+      "span": "S1 §·非洲 ¶10",
+      "claim": "台克鲁尔的权力已经被在西非传播其文化的新马里帝国所取代",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "mali",
+      "field": "time_range",
+      "span": "S1 §·非洲 ¶10",
+      "claim": "台克鲁尔的权力已经被在西非传播其文化的新马里帝国所取代",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "zapotec",
+      "field": "membership_rule",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "claim": "起源于瓦哈卡山谷的早期萨巴特克文化就是其中之一",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "zapotec",
+      "field": "composition_scale",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "claim": "尽管早期的萨巴特克人也有金匠和陶工等工匠",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "zapotec",
+      "field": "composition_scale",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "claim": "他们的祖先崇拜是萨巴特克人的中心信仰",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "zapotec",
+      "field": "composition_scale",
+      "span": "S1 §·拉丁美洲 ¶1",
+      "claim": "萨巴特克 人的文字系统是中美洲最早的文字系统之一",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "moche",
+      "field": "time_range",
+      "span": "S1 §·拉丁美洲 ¶4",
+      "claim": "莫希文化主导着秘鲁北海岸",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "moche",
+      "field": "scope_note",
+      "span": "S1 §·拉丁美洲 ¶4",
+      "claim": "只有玛雅文化比莫希文化的故事性更强",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "olmec-culture",
+      "field": "usage_history",
+      "span": "S1 §·拉丁美洲 ¶5",
+      "claim": "在特奥蒂瓦坎文明和早期奥尔梅克文明的强烈影响下",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "dorset",
+      "field": "definition",
+      "span": "S1 §·北美洲 ¶2",
+      "claim": "被称为多塞特文化",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "thule",
+      "field": "scope_note",
+      "span": "S1 §·北美洲 ¶2",
+      "claim": "他们最终被图勒的原始因纽特人",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "terracotta-army-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶1",
+      "claim": "里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队（图5.01）",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "date",
+      "span": "S1 §早期系列生产和发明 ¶3",
+      "claim": "它在汉代漆器的生产中同样发挥着显著作用",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶3",
+      "claim": "漆器作为奢侈品，主要由朝廷控制的工厂生产并供给皇室和各 种朝廷机构的官员使用",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "medium_material",
+      "span": "S1 §早期系列生产和发明 ¶3",
+      "claim": "在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶6",
+      "claim": "除了陶瓷和漆器的批量生产之外",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "design_analysis",
+      "span": "S1 §· 日本 ¶4",
+      "claim": "木材和金属加工、陶瓷、漆器和纺织生产等工艺技巧都与朝廷相关",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "historical_context",
+      "span": "S1 §早期系列生产和发明 ¶17",
+      "claim": "同时也是令人印象深刻的雕版印刷代表作",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "period_developed",
+      "span": "S1 §印刷和书法 ¶2",
+      "claim": "雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "historical_context",
+      "span": "S1 §印刷和书法 ¶4",
+      "claim": "雕版印刷并没有取代书法",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "historical_context",
+      "span": "S1 §· 日本 ¶3",
+      "claim": "日本最早雕版印刷的范本是佛教经文的微型卷轴",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "movable-type",
+      "field": "process_steps",
+      "span": "S1 §印刷和书法 ¶5",
+      "claim": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "movable-type",
+      "field": "historical_context",
+      "span": "S1 §印刷和书法 ¶8",
+      "claim": "尽管印刷术在向活字印刷升级",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "date",
+      "span": "S1 §早期系列生产和发明 ¶4",
+      "claim": "在陶瓷行业已经能够生产出一种称之为白瓷的瓷器",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "medium_material",
+      "span": "S1 §早期系列生产和发明 ¶12",
+      "claim": "而定窑则以生产纯净的白瓷闻名",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶14",
+      "claim": "擅长生产黑白花瓷器的磁州窑以及将有色釉料添加到白瓷中的青白窑",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶14",
+      "claim": "它和青白瓷一样是由老百姓使用的",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "waterwheel-undated",
+      "field": "date",
+      "span": "S1 §早期系列生产和发明 ¶7",
+      "claim": "中国才将装有水平和垂直水轮机的水车应用于工业用途",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "waterwheel-undated",
+      "field": "function_use",
+      "span": "S1 §早期系列生产和发明 ¶15",
+      "claim": "而木制翻水车则被用来提水灌溉农田",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "breast-harness-undated",
+      "field": "design_analysis",
+      "span": "S1 §早期系列生产和发明 ¶7",
+      "claim": "中国还发明了防止马匹窒息的胸带马具",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "spatial_scope",
+      "span": "S1 §·拉丁美洲 ¶2",
+      "claim": "而位于今天的墨西哥城不远的特奥蒂瓦坎是一个可能有多达20万居民的大都市",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "relation_to_design",
+      "span": "S1 §·拉丁美洲 ¶3",
+      "claim": "特奥蒂瓦坎的陶工生产了各种各样的物品",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "period_role",
+      "span": "S1 §·拉丁美洲 ¶3",
+      "claim": "不过特奥蒂瓦坎陶瓷曾在中美洲被广泛用于交易",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "period_role",
+      "span": "S1 §·拉丁美洲 ¶5",
+      "claim": "在特奥蒂瓦坎文明和早期奥尔梅克文明的强烈影响下",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "bantu-2",
+      "field": "membership_rule",
+      "span": "S1 §·非洲 ¶12",
+      "claim": "班图部落继承铁器时代的技术",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "bantu-2",
+      "field": "period_active",
+      "span": "S1 §·非洲 ¶12",
+      "claim": "班图人在公元500年引入了铁器时代的文化",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
+    },
+    {
+      "card": "bantu-2",
+      "field": "composition_scale",
+      "span": "S1 §·非洲 ¶12",
+      "claim": "一些班图人部落并没有像其他地区一样发展出农业文化",
+      "stance": "supports",
+      "support_review": "confirmed",
+      "reviewed": true,
+      "method": "quote_verbatim+semantic_reading",
+      "note": "逐字引文定位到本章节段；值为原文分句"
     }
   ],
   "claims": [
@@ -134757,6 +135791,1322 @@
           "source_id": "ch36",
           "verdict": "supported",
           "reason": "S1 §美人画海报 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "blue-and-white-undated",
+      "field": "date",
+      "claim": "这就是欧洲人梦寐以求的著名“青花”制品",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "junk-undated",
+      "field": "format_structure",
+      "claim": "一个明显的例子是被称为“舢板”的中国船舶设计",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "junk-undated",
+      "field": "design_analysis",
+      "claim": "中式帆船是一种高效的设计",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §早期系列生产和发明 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "junk-undated",
+      "field": "design_analysis",
+      "claim": "中式帆船的帆可以向内转向以适应顶风航行",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "joseph-needham",
+      "field": "occupation",
+      "claim": "乔瑟芬·李约瑟认为",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §早期系列生产和发明 ¶19 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "diamond-sutra",
+      "field": "publication_year",
+      "claim": "雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "diamond-sutra",
+      "field": "contents",
+      "claim": "中国的日 图 5.04:《金刚经》",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "ch05-ku-b5caa3e7",
+      "field": "publication_year",
+      "claim": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "ch05-ku-4b9aae71",
+      "field": "publication_year",
+      "claim": "他的主要作品是《廉颇蔺相如列传》（1095年）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶8 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "shotuku",
+      "field": "occupation",
+      "claim": "孝谦天皇于764年命令将这种卷轴放于木塔之中",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §日本 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "ainu",
+      "field": "membership_rule",
+      "claim": "铸剑工匠还通过与唐朝、西伯利亚和占据日本北部领土的阿伊努人之间进行贸易来获得他们的技术",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §日本 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "minamoto-yoritomo",
+      "field": "occupation",
+      "claim": "当源赖朝在长期的部落战争中胜利后",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §日本 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "otokode",
+      "field": "definition",
+      "claim": "这被称为“男手”或男性书写",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §写作和书法 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "sei-shonagon",
+      "field": "occupation",
+      "claim": "以及清少纳言的宫廷生活回忆录《枕草子》都是突出的代表",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §写作和书法 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "ch05-ku-4cf1517c",
+      "field": "bibliographic_boundary",
+      "claim": "藤原紫式部的长篇小说《源氏物语》",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §写作和书法 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "ch05-ku-9b53183e",
+      "field": "bibliographic_boundary",
+      "claim": "以及清少纳言的宫廷生活回忆录《枕草子》都是突出的代表",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §写作和书法 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "gupta",
+      "field": "time_range",
+      "claim": "印度的艺术、哲学和文学在笈多王朝时期（320—500年）繁荣起来",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶1 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "rashtrakutas",
+      "field": "scope_note",
+      "claim": "罗湿陀罗拘陀、瞿折罗-普腊蒂哈腊和波罗三个王朝争夺着北方的控制权",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "rashtrakutas",
+      "field": "scope_note",
+      "claim": "北方罗湿陀罗拘陀王朝的经济严重依赖棉花和棉布的生产",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "rashtrakutas",
+      "field": "definition",
+      "claim": "罗湿陀罗拘陀王朝的工匠不是单独的生产商",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "delhi-sultanate",
+      "field": "time_range",
+      "claim": "约1206年德里苏丹国成 立",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "chola",
+      "field": "definition",
+      "claim": "南方的主导力量是朱罗王朝",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "chola",
+      "field": "scope_note",
+      "claim": "朱罗王朝正是以精心雕刻人像的寺庙而闻名",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "chola",
+      "field": "scope_note",
+      "claim": "维贾雅·拉马斯瓦米描述了印度南部朱罗王朝工匠的生活",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶7 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "damascus-steel",
+      "field": "development_period",
+      "claim": "这种钢被称作大马士革钢",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "vishwakarma",
+      "field": "membership_rule",
+      "claim": "建筑师和工匠们自称维什瓦卡玛",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶7 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "vishwakarma",
+      "field": "period_active",
+      "claim": "维什瓦卡玛是一个在12世纪开始出现在铭文上的术语",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶7 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "vishwakarma",
+      "field": "composition_scale",
+      "claim": "维什瓦卡玛工匠的凝聚力下降",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶8 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "brahmi",
+      "field": "definition",
+      "claim": "印度的第一个文字系统婆罗米文是阿拉姆语派生出来的语言",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "brahmi",
+      "field": "scope_note",
+      "claim": "在一枚大概是4世纪阿育王统治时期发行的硬币上也发现了婆罗米文",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "brahmi",
+      "field": "time_range",
+      "claim": "和婆罗米文类似，它起源于印度之外，最有可能源自于公元前5世纪波斯人占领印度期间的阿拉姆语字母表",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "brahmi",
+      "field": "significance",
+      "claim": "但随着婆罗米文的广泛使用而逐渐衰落下去",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "brahmi",
+      "field": "characteristics",
+      "claim": "它发源于婆罗米文并且影响了其他的印度文字",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶10 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "aramaic",
+      "field": "definition",
+      "claim": "印度的第一个文字系统婆罗米文是阿拉姆语派生出来的语言",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "aramaic",
+      "field": "time_range",
+      "claim": "最有可能源自于公元前5世纪波斯人占领印度期间的阿拉姆语字母表",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "ashoka",
+      "field": "occupation",
+      "claim": "阿育王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀王朝皇帝",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "ashoka",
+      "field": "contribution_scope",
+      "claim": "在一枚大概是4世纪阿育王统治时期发行的硬币上也发现了婆罗米文",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "maura",
+      "field": "definition",
+      "claim": "阿育王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀王朝皇帝",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "devanagari",
+      "field": "characteristics",
+      "claim": "包括用来书写梵文字母、印地语和其他各种语言",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印度 ¶10 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "igbo-ukwu",
+      "field": "period_role",
+      "claim": "在尼日利亚东南部的一个小镇伊博乌科渥和其他附近的遗址考古发掘中",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "igbo-ukwu",
+      "field": "spatial_scope",
+      "claim": "伊博乌科渥的铁匠率先在西非使用了铜及其合金",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "berber",
+      "field": "definition",
+      "claim": "古老的本土准文字柏柏尔语则是一个例外",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "berber",
+      "field": "scope_note",
+      "claim": "柏柏尔语被认为是提非纳文的起源",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §非洲 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "tifinagh",
+      "field": "definition",
+      "claim": "柏柏尔语被认为是提非纳文的起源",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §非洲 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "tifinagh",
+      "field": "time_range",
+      "claim": "提非纳文被发现于公元前3世纪",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "umayyad",
+      "field": "definition",
+      "claim": "成立于661年的倭马亚王朝的统治者是其中的第二任",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "umayyad",
+      "field": "time_range",
+      "claim": "倭马亚王朝的军队负责将伊斯兰教引进北非",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "umayyad",
+      "field": "scope_note",
+      "claim": "它建造于670年左右的倭马亚王朝",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "umayyad",
+      "field": "scope_note",
+      "claim": "倭马亚王朝在756年瓦解",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶8 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "kairouan",
+      "field": "period_role",
+      "claim": "凯鲁万的大清真寺是阿拉伯建筑技术和设计的代表",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "great-mosque-undated",
+      "field": "date",
+      "claim": "凯鲁万的大清真寺是阿拉伯建筑技术和设计的代表",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "almoravid",
+      "field": "time_range",
+      "claim": "穆拉比特王朝强大起来",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "almoravid",
+      "field": "definition",
+      "claim": "也许部分原因是来自北方穆拉比特王朝的突袭",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶10 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "soninke",
+      "field": "membership_rule",
+      "claim": "加纳由索宁克人的先民建立",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "kumbi-saleh",
+      "field": "spatial_scope",
+      "claim": "帝国 的首都是昆比撒勒城",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "kumbi-saleh",
+      "field": "period_role",
+      "claim": "昆比撒勒城是这里的贸易中心",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶9 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "takrur",
+      "field": "definition",
+      "claim": "加纳的竞争对手伊斯兰贸易帝国台克鲁尔在1230年占领其首都",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶10 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "takrur",
+      "field": "time_range",
+      "claim": "台克鲁尔的权力已经被在西非传播其文化的新马里帝国所取代",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶10 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "mali",
+      "field": "time_range",
+      "claim": "台克鲁尔的权力已经被在西非传播其文化的新马里帝国所取代",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶10 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "zapotec",
+      "field": "membership_rule",
+      "claim": "起源于瓦哈卡山谷的早期萨巴特克文化就是其中之一",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "zapotec",
+      "field": "composition_scale",
+      "claim": "尽管早期的萨巴特克人也有金匠和陶工等工匠",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "zapotec",
+      "field": "composition_scale",
+      "claim": "他们的祖先崇拜是萨巴特克人的中心信仰",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "zapotec",
+      "field": "composition_scale",
+      "claim": "萨巴特克 人的文字系统是中美洲最早的文字系统之一",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶1 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "moche",
+      "field": "time_range",
+      "claim": "莫希文化主导着秘鲁北海岸",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "moche",
+      "field": "scope_note",
+      "claim": "只有玛雅文化比莫希文化的故事性更强",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "olmec-culture",
+      "field": "usage_history",
+      "claim": "在特奥蒂瓦坎文明和早期奥尔梅克文明的强烈影响下",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "dorset",
+      "field": "definition",
+      "claim": "被称为多塞特文化",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §北美洲 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "thule",
+      "field": "scope_note",
+      "claim": "他们最终被图勒的原始因纽特人",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §北美洲 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "terracotta-army-undated",
+      "field": "design_analysis",
+      "claim": "里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队（图5.01）",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶1 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "date",
+      "claim": "它在汉代漆器的生产中同样发挥着显著作用",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "design_analysis",
+      "claim": "漆器作为奢侈品，主要由朝廷控制的工厂生产并供给皇室和各 种朝廷机构的官员使用",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "medium_material",
+      "claim": "在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "design_analysis",
+      "claim": "除了陶瓷和漆器的批量生产之外",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶6 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "lacquerware-2-undated",
+      "field": "design_analysis",
+      "claim": "木材和金属加工、陶瓷、漆器和纺织生产等工艺技巧都与朝廷相关",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §日本 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "historical_context",
+      "claim": "同时也是令人印象深刻的雕版印刷代表作",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶17 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "period_developed",
+      "claim": "雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "historical_context",
+      "claim": "雕版印刷并没有取代书法",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "woodblock-printing",
+      "field": "historical_context",
+      "claim": "日本最早雕版印刷的范本是佛教经文的微型卷轴",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §日本 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "movable-type",
+      "field": "process_steps",
+      "claim": "宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "movable-type",
+      "field": "historical_context",
+      "claim": "尽管印刷术在向活字印刷升级",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §印刷和书法 ¶8 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "date",
+      "claim": "在陶瓷行业已经能够生产出一种称之为白瓷的瓷器",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶4 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "medium_material",
+      "claim": "而定窑则以生产纯净的白瓷闻名",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶12 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "design_analysis",
+      "claim": "擅长生产黑白花瓷器的磁州窑以及将有色釉料添加到白瓷中的青白窑",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶14 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "white-porcelain-undated",
+      "field": "design_analysis",
+      "claim": "它和青白瓷一样是由老百姓使用的",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §早期系列生产和发明 ¶14 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "waterwheel-undated",
+      "field": "date",
+      "claim": "中国才将装有水平和垂直水轮机的水车应用于工业用途",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §早期系列生产和发明 ¶7 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "waterwheel-undated",
+      "field": "function_use",
+      "claim": "而木制翻水车则被用来提水灌溉农田",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶15 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "breast-harness-undated",
+      "field": "design_analysis",
+      "claim": "中国还发明了防止马匹窒息的胸带马具",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §早期系列生产和发明 ¶7 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "spatial_scope",
+      "claim": "而位于今天的墨西哥城不远的特奥蒂瓦坎是一个可能有多达20万居民的大都市",
+      "outcome": "partial",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "partial",
+          "reason": "S1 §拉丁美洲 ¶2 原文逐字可回查"
+        }
+      ],
+      "reason": "来源以推测或转述语气表述，仅支持「来源如此表述」"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "relation_to_design",
+      "claim": "特奥蒂瓦坎的陶工生产了各种各样的物品",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "period_role",
+      "claim": "不过特奥蒂瓦坎陶瓷曾在中美洲被广泛用于交易",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶3 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "teotihuacan",
+      "field": "period_role",
+      "claim": "在特奥蒂瓦坎文明和早期奥尔梅克文明的强烈影响下",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §拉丁美洲 ¶5 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "bantu-2",
+      "field": "membership_rule",
+      "claim": "班图部落继承铁器时代的技术",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶12 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "bantu-2",
+      "field": "period_active",
+      "claim": "班图人在公元500年引入了铁器时代的文化",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶12 原文逐字可回查"
+        }
+      ],
+      "reason": "来源直接陈述，逐字引文可回查"
+    },
+    {
+      "card": "bantu-2",
+      "field": "composition_scale",
+      "claim": "一些班图人部落并没有像其他地区一样发展出农业文化",
+      "outcome": "supported",
+      "source_reviews": [
+        {
+          "source_id": "ch05",
+          "verdict": "supported",
+          "reason": "S1 §非洲 ¶12 原文逐字可回查"
         }
       ],
       "reason": "来源直接陈述，逐字引文可回查"

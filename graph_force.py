@@ -905,7 +905,7 @@ if (window.ResizeObserver) new ResizeObserver(() => { if (!userMoved) fit(0.97);
 
 def write(html: str) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    OUT_HTML.write_text(html, encoding="utf-8")
+    OUT_HTML.write_text(html, encoding="utf-8", newline="\n")
     print("已写出 %s（%.0f KB）" % (OUT_HTML.relative_to(ROOT), len(html.encode("utf-8")) / 1024))
 
 
@@ -945,7 +945,8 @@ def main() -> int:
         "fallback": FALLBACK,
     }
     FORCE_CACHE.write_text(
-        json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8",
+        newline="\n")
     s = doc["stats"]
     print("知识元 %d（未挂载 %d）／簇 %d／主题 %d／正式关系 %d／零关系 %d／对端未建 %d"
           % (s["ku"], s["un"], s["topic"], s["theme"], s["rel"], s["iso"], s["blank"]))

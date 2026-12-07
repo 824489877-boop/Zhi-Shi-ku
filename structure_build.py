@@ -337,8 +337,8 @@ def render_md(d: dict) -> str:
 def write(doc: dict, md: str) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "73-structure.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n",
-                                           encoding="utf-8")
-    (OUT / "73-structure.md").write_text(md, encoding="utf-8")
+                                           encoding="utf-8", newline="\n")
+    (OUT / "73-structure.md").write_text(md, encoding="utf-8", newline="\n")
     s = doc["stats"]
     print("已生成 2 个文件：KU %d（已归位 %d／未挂载 %d）／Topic %d／Theme %d／Dimension %d" %
           (s["ku"], s["placed"], s["unplaced"], s["topics"], s["themes"], s["dimensions"]))

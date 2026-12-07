@@ -333,8 +333,9 @@ def main() -> None:
         ok = cur_j == json.dumps(data, ensure_ascii=False, indent=2) + "\n" and cur_m == md
         print("一致：探测结果与源文件一致" if ok else "漂移：源文件或探测逻辑已变，需重跑")
         raise SystemExit(0 if ok else 1)
-    out_json.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    out_md.write_text(md, encoding="utf-8")
+    out_json.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+                        encoding="utf-8", newline="\n")
+    out_md.write_text(md, encoding="utf-8", newline="\n")
     s = data["stats"]
     print(f"节 {s['sections']}｜段 {s['paragraphs']}｜图 {s['figures']}｜名对 {s['names']}｜"
           f"年代 {s['dates']}｜缺陷 {s['defects']}｜文献 {s['bibliography']}")

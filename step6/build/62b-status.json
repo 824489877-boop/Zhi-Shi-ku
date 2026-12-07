@@ -1,7 +1,7 @@
 {
   "note": "状态派生的机器摘要；供下游脚本与检查器读，不手改。",
   "summary": {
-    "cards": 1503,
+    "cards": 1552,
     "drift": 0
   },
   "cards": [
@@ -36262,6 +36262,1278 @@
         "必填字段 `contents` 未出现在知识主体表",
         "必填字段 `core_arguments` 未出现在知识主体表",
         "必填字段 `reception` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "lacquerware-2-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `format_structure` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "woodblock-printing",
+      "type": "procedure",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `action_name` 未出现在知识主体表",
+        "必填字段 `purpose` 未出现在知识主体表",
+        "必填字段 `inputs` 未出现在知识主体表",
+        "必填字段 `tools_equipment` 未出现在知识主体表",
+        "必填字段 `process_steps` 未出现在知识主体表",
+        "必填字段 `operating_mechanism` 未出现在知识主体表",
+        "必填字段 `outputs` 未出现在知识主体表",
+        "必填字段 `constraints` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "white-porcelain-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "design_analysis"
+      ],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `format_structure` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "teotihuacan",
+      "type": "place",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "spatial_scope"
+      ],
+      "soft_gaps": [
+        "必填字段 `modern_name` 未出现在知识主体表",
+        "必填字段 `administrative_context` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "bantu-2",
+      "type": "group",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `group_name_original` 未出现在知识主体表",
+        "必填字段 `group_name_zh` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "movable-type",
+      "type": "procedure",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `action_name` 未出现在知识主体表",
+        "必填字段 `purpose` 未出现在知识主体表",
+        "必填字段 `inputs` 未出现在知识主体表",
+        "必填字段 `tools_equipment` 未出现在知识主体表",
+        "必填字段 `operating_mechanism` 未出现在知识主体表",
+        "必填字段 `outputs` 未出现在知识主体表",
+        "必填字段 `constraints` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "waterwheel-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "date"
+      ],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `medium_material` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `format_structure` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `design_analysis` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "blue-and-white-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `medium_material` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `format_structure` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表",
+        "必填字段 `design_analysis` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "joseph-needham",
+      "type": "person",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "occupation"
+      ],
+      "soft_gaps": [
+        "必填字段 `birth_death` 未出现在知识主体表",
+        "必填字段 `nationality` 未出现在知识主体表",
+        "必填字段 `active_period` 未出现在知识主体表",
+        "必填字段 `expertise` 未出现在知识主体表",
+        "必填字段 `contribution_scope` 未出现在知识主体表",
+        "必填字段 `major_contributions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "ch05-ku-b5caa3e7",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `contents` 未出现在知识主体表",
+        "必填字段 `core_arguments` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表",
+        "必填字段 `bibliographic_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "ch05-ku-4b9aae71",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `contents` 未出现在知识主体表",
+        "必填字段 `core_arguments` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表",
+        "必填字段 `bibliographic_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "shotuku",
+      "type": "person",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `birth_death` 未出现在知识主体表",
+        "必填字段 `nationality` 未出现在知识主体表",
+        "必填字段 `active_period` 未出现在知识主体表",
+        "必填字段 `expertise` 未出现在知识主体表",
+        "必填字段 `contribution_scope` 未出现在知识主体表",
+        "必填字段 `major_contributions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "ainu",
+      "type": "group",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `group_name_original` 未出现在知识主体表",
+        "必填字段 `group_name_zh` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "minamoto-yoritomo",
+      "type": "person",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `birth_death` 未出现在知识主体表",
+        "必填字段 `nationality` 未出现在知识主体表",
+        "必填字段 `active_period` 未出现在知识主体表",
+        "必填字段 `expertise` 未出现在知识主体表",
+        "必填字段 `contribution_scope` 未出现在知识主体表",
+        "必填字段 `major_contributions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "otokode",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "sei-shonagon",
+      "type": "person",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `birth_death` 未出现在知识主体表",
+        "必填字段 `nationality` 未出现在知识主体表",
+        "必填字段 `active_period` 未出现在知识主体表",
+        "必填字段 `expertise` 未出现在知识主体表",
+        "必填字段 `contribution_scope` 未出现在知识主体表",
+        "必填字段 `major_contributions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "ch05-ku-4cf1517c",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `publication_year` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `contents` 未出现在知识主体表",
+        "必填字段 `core_arguments` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "ch05-ku-9b53183e",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `publication_year` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `contents` 未出现在知识主体表",
+        "必填字段 `core_arguments` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "gupta",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `definition` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "delhi-sultanate",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `definition` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "damascus-steel",
+      "type": "material",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `material_name_original` 未出现在知识主体表",
+        "必填字段 `material_name_zh` 未出现在知识主体表",
+        "必填字段 `composition` 未出现在知识主体表",
+        "必填字段 `properties` 未出现在知识主体表",
+        "必填字段 `applications` 未出现在知识主体表",
+        "必填字段 `constraints` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "maura",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "devanagari",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `definition` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "kairouan",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `modern_name` 未出现在知识主体表",
+        "必填字段 `spatial_scope` 未出现在知识主体表",
+        "必填字段 `administrative_context` 未出现在知识主体表",
+        "必填字段 `relation_to_design` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "great-mosque-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `medium_material` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `format_structure` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表",
+        "必填字段 `design_analysis` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "soninke",
+      "type": "group",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `group_name_original` 未出现在知识主体表",
+        "必填字段 `group_name_zh` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "mali",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `definition` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "olmec-culture",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `definition` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "dorset",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "thule",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `definition` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "terracotta-army-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `date` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `medium_material` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `format_structure` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "breast-harness-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `date` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `medium_material` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `format_structure` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "brahmi",
+      "type": "term",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "scope_note",
+        "time_range"
+      ],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "umayyad",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "zapotec",
+      "type": "group",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `group_name_original` 未出现在知识主体表",
+        "必填字段 `group_name_zh` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "junk-undated",
+      "type": "work",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `date` 未出现在知识主体表",
+        "必填字段 `attribution_status` 未出现在知识主体表",
+        "必填字段 `medium_material` 未出现在知识主体表",
+        "必填字段 `technique` 未出现在知识主体表",
+        "必填字段 `visual_features` 未出现在知识主体表",
+        "必填字段 `function_use` 未出现在知识主体表",
+        "必填字段 `significance` 未出现在知识主体表",
+        "必填字段 `instance_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "rashtrakutas",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "chola",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "vishwakarma",
+      "type": "group",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `group_name_original` 未出现在知识主体表",
+        "必填字段 `group_name_zh` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "diamond-sutra",
+      "type": "publication",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `title_original` 未出现在知识主体表",
+        "必填字段 `publisher` 未出现在知识主体表",
+        "必填字段 `publication_place` 未出现在知识主体表",
+        "必填字段 `language` 未出现在知识主体表",
+        "必填字段 `core_arguments` 未出现在知识主体表",
+        "必填字段 `reception` 未出现在知识主体表",
+        "必填字段 `bibliographic_boundary` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "aramaic",
+      "type": "term",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "time_range"
+      ],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "ashoka",
+      "type": "person",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "contribution_scope"
+      ],
+      "soft_gaps": [
+        "必填字段 `birth_death` 未出现在知识主体表",
+        "必填字段 `nationality` 未出现在知识主体表",
+        "必填字段 `active_period` 未出现在知识主体表",
+        "必填字段 `expertise` 未出现在知识主体表",
+        "必填字段 `major_contributions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "igbo-ukwu",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `modern_name` 未出现在知识主体表",
+        "必填字段 `administrative_context` 未出现在知识主体表",
+        "必填字段 `relation_to_design` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "berber",
+      "type": "term",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "scope_note"
+      ],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "tifinagh",
+      "type": "term",
+      "derived": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "unverified",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [
+        "definition"
+      ],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "almoravid",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "kumbi-saleh",
+      "type": "place",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `modern_name` 未出现在知识主体表",
+        "必填字段 `administrative_context` 未出现在知识主体表",
+        "必填字段 `relation_to_design` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "takrur",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `scope_note` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
+      ]
+    },
+    {
+      "slug": "moche",
+      "type": "term",
+      "derived": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": 1
+      },
+      "current": {
+        "evidence_status": "source_backed",
+        "confidence": "low",
+        "source_count": "1"
+      },
+      "diffs": [],
+      "hard_gaps": [],
+      "soft_gaps": [
+        "必填字段 `term_original` 未出现在知识主体表",
+        "必填字段 `term_original_language` 未出现在知识主体表",
+        "必填字段 `term_zh` 未出现在知识主体表",
+        "必填字段 `translation_status` 未出现在知识主体表",
+        "必填字段 `definition` 未出现在知识主体表",
+        "必填字段 `characteristics` 未出现在知识主体表",
+        "必填字段 `usage_history` 未出现在知识主体表",
+        "必填字段 `distinctions` 未出现在知识主体表",
+        "必填字段 `boundary_note` 未出现在知识主体表"
       ]
     }
   ]

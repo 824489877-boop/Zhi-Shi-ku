@@ -359,7 +359,7 @@ def do_fix(rows: list[dict]) -> int:
         for x in r["diffs"]:
             fm = fm_set(fm, x["field"], x["want"])
         text = f"---\n{fm}\n---\n" + r["body"]
-        r["path"].write_text(text, encoding="utf-8")
+        r["path"].write_text(text, encoding="utf-8", newline="\n")
         n += 1
         print(f"  回写 {r['slug']}：{'、'.join(x['field'] for x in r['diffs'])}")
     print(f"回写 {n} 张卡" if n else "无差异，未改动任何卡片")
@@ -393,14 +393,14 @@ def main() -> int:
         out, rows = build()          # 回写后重算，报告反映回写结果
         for p, text in out.items():
             p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(text, encoding="utf-8")
+            p.write_text(text, encoding="utf-8", newline="\n")
         print(f"已重写 {len(out)} 个报告文件")
         return rc
     if a.check:
         return check(out)
     for p, text in out.items():
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(text, encoding="utf-8")
+        p.write_text(text, encoding="utf-8", newline="\n")
     n = sum(1 for r in rows if r["diffs"])
     print(f"已生成 {len(out)} 个文件；{n} 张卡与派生态不一致（未回写，用 --fix）")
     return 1 if n else 0

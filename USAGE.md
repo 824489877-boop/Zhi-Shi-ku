@@ -78,13 +78,15 @@ python rebuild.py && python check_pipeline.py
 
 ```bash
 # 1. 源材料按章号放进 step3/source/chapter-04.md … chapter-36.md
-#    第 5 章与第 4 章逐字相同，已去重
+#    （第 5 章 2026-12-06 补入；此前缺该章，章表里只有 35 章）
 
 # 2. 逐章抽取候选、字段、逐字引文与判读快照
 python step3/build_chapter_cards.py --all
 
 # 3. 人工校订误抽词与必建对象（可选，改完重跑上一步）
-#    step3/chapter-overrides.json 的 skip / rename / force
+#    step3/chapter-overrides.json 的 skip / rename / force / types
+#    types 按卡名直给 type·sub·role：classify() 只看关键词，
+#    「大马士革钢」会被判成人物、「婆罗米文」会被判成机构。
 
 # 4. 每章留可审的卡：至少 2 条证据、每章上限 50 张
 python step3/curate_chapters.py
@@ -109,6 +111,9 @@ python rebuild.py && python check_pipeline.py
   手工建卡时若 `name_en` 是纯数字，也要写成 `name_en: "291"`。
 - **span 定位**：同名小节（如多次出现的「·意大利」）必须先跑 `repair_spans.py`，
   它会按逐字引文回查，写成 `§节名#序号 ¶段序`，否则证据层会报「只有 N 段」。
+- **参考文献的分区小节**：第 5 章的「参考文献」下按「综合／中国／日本／印度／非洲／拉丁美洲」再分节，
+  这些名字不在 `REF_HEADS` 里，会被当正文小节扫描。第 5 章实测没有抽出书目垃圾（书目行没有「中文（English）」括注），
+  但换一批书目就可能抽进来；遇到先看 `--list` 的最后几条落在哪一节。
 
 ---
 
@@ -211,3 +216,4 @@ python check_pipeline.py     # 23 项：16 个生成物 + 6 个门禁 + 1 个反
 | 重建摘要「未挂载 34」 | 这些卡没有归位规则 | 在 `structure.json` 的 topics 里补规则 |
 | 图里缺边 | 新关系谓词没在谓词表里 | 补 `catalog/predicates-domain.json` 后重跑 `graph.py` |
 | 页面白屏 | JS 语法错 | `graph_html.py` / `graph_force.py` 自带 `node --check` 门，会拦在前一步 |
+| test-kit 报「变 manifest.json」，本地却是绿的 | 换行符不一致：`make_test_kit` 用 `read_bytes` 算 sha256，CRLF 与 LF 哈希不同 | 产物一律写 LF（`write_text(..., newline="\n")`），仓库用 `.gitattributes` 钉 `eol=lf` |

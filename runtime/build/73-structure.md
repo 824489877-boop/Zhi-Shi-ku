@@ -8,13 +8,13 @@
 
 | 层 | 单位 | 数 | 说明 |
 |---|---|---|---|
-| L1 KU | 卡片 | 1503 | 知识元，事实层 |
-| L2 Topic | 同质对象簇 | 52 | 按对象类型与子类归位，每卡恰好一簇 |
+| L1 KU | 卡片 | 1552 | 知识元，事实层 |
+| L2 Topic | 同质对象簇 | 53 | 按对象类型与子类归位，每卡恰好一簇 |
 | L3 Theme | 研究面向 | 12 | 若干 Topic 的上位并合 |
 | L4 Dimension | 分析维度 | 7 | 跨主题横切：形态／材料／技术／功能／时间／语境／意义 |
-| L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明、第3章 古典时期和早期拜占庭、第4章 中世纪欧洲和伊斯兰世界、第6章 欧洲文艺复兴与奥斯曼帝国、第7章 文化的交汇、第8章 欧洲与美国的工业革命、第9章 博览会时代：英国、第10章 手工艺理想与艺术运动、第11章 博览会时代：英国之外的欧洲、第12章 新艺术和装饰的冲动、第13章 美国、第14章 加拿大、澳大利亚和新西兰、第15章 其他各个地区的初步工业化、第16章 亚非地区及前工业化国家、第17章 欧美现代设计、第18章 先锋派的艺术与文学、第19章 第一次世界大战、第20章 苏联、第21章 魏玛德国、第22章 法国、第23章 英国、第24章 西欧与南欧、第25章 中欧和东欧、第26章 斯堪的纳维亚、第27章 意大利、德国、苏联和葡萄牙、第28章 美国、第29章 拉丁美洲：古巴、墨西哥和巴西、第30章 拉丁美洲：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭、第31章 英联邦国家、第32章 近东及中东地区、第33章 非洲、第34章 亚洲：印度、缅甸及其他地区、第35章 亚洲：中国和暹罗、第36章 亚洲：日本 |
+| L5 Domain | 域 | 1 | 设计史 · 第1章 史前时代、第2章 早期文明、第3章 古典时期和早期拜占庭、第4章 中世纪欧洲和伊斯兰世界、第5章 亚洲、非洲和美洲、第6章 欧洲文艺复兴与奥斯曼帝国、第7章 文化的交汇、第8章 欧洲与美国的工业革命、第9章 博览会时代：英国、第10章 手工艺理想与艺术运动、第11章 博览会时代：英国之外的欧洲、第12章 新艺术和装饰的冲动、第13章 美国、第14章 加拿大、澳大利亚和新西兰、第15章 其他各个地区的初步工业化、第16章 亚非地区及前工业化国家、第17章 欧美现代设计、第18章 先锋派的艺术与文学、第19章 第一次世界大战、第20章 苏联、第21章 魏玛德国、第22章 法国、第23章 英国、第24章 西欧与南欧、第25章 中欧和东欧、第26章 斯堪的纳维亚、第27章 意大利、德国、苏联和葡萄牙、第28章 美国、第29章 拉丁美洲：古巴、墨西哥和巴西、第30章 拉丁美洲：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭、第31章 英联邦国家、第32章 近东及中东地区、第33章 非洲、第34章 亚洲：印度、缅甸及其他地区、第35章 亚洲：中国和暹罗、第36章 亚洲：日本 |
 
-归位率 1469/1503：**34 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
+归位率 1518/1552：**34 张卡尚未挂载到任何 Topic**，不参与上三层计数（明细见文末）。
 
 ## 域
 
@@ -30,6 +30,7 @@
 | 第2章 早期文明 | `ch02` | 116 |
 | 第3章 古典时期和早期拜占庭 | `ch03` | 59 |
 | 第4章 中世纪欧洲和伊斯兰世界 | `ch04` | 42 |
+| 第5章 亚洲、非洲和美洲 | `ch05` | 49 |
 | 第6章 欧洲文艺复兴与奥斯曼帝国 | `ch06` | 48 |
 | 第7章 文化的交汇 | `ch07` | 29 |
 | 第8章 欧洲与美国的工业革命 | `ch08` | 34 |
@@ -61,12 +62,12 @@
 | 第34章 亚洲：印度、缅甸及其他地区 | `ch34` | 21 |
 | 第35章 亚洲：中国和暹罗 | `ch35` | 44 |
 | 第36章 亚洲：日本 | `ch36` | 48 |
-| **合计** | | 1503 |
+| **合计** | | 1552 |
 
 ## 树
 
 ```
-设计史 · 第1章 史前时代、第2章 早期文明、第3章 古典时期和早期拜占庭、第4章 中世纪欧洲和伊斯兰世界、第6章 欧洲文艺复兴与奥斯曼帝国、第7章 文化的交汇、第8章 欧洲与美国的工业革命、第9章 博览会时代：英国、第10章 手工艺理想与艺术运动、第11章 博览会时代：英国之外的欧洲、第12章 新艺术和装饰的冲动、第13章 美国、第14章 加拿大、澳大利亚和新西兰、第15章 其他各个地区的初步工业化、第16章 亚非地区及前工业化国家、第17章 欧美现代设计、第18章 先锋派的艺术与文学、第19章 第一次世界大战、第20章 苏联、第21章 魏玛德国、第22章 法国、第23章 英国、第24章 西欧与南欧、第25章 中欧和东欧、第26章 斯堪的纳维亚、第27章 意大利、德国、苏联和葡萄牙、第28章 美国、第29章 拉丁美洲：古巴、墨西哥和巴西、第30章 拉丁美洲：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭、第31章 英联邦国家、第32章 近东及中东地区、第33章 非洲、第34章 亚洲：印度、缅甸及其他地区、第35章 亚洲：中国和暹罗、第36章 亚洲：日本（1503 KU，其中 34 未挂载）
+设计史 · 第1章 史前时代、第2章 早期文明、第3章 古典时期和早期拜占庭、第4章 中世纪欧洲和伊斯兰世界、第5章 亚洲、非洲和美洲、第6章 欧洲文艺复兴与奥斯曼帝国、第7章 文化的交汇、第8章 欧洲与美国的工业革命、第9章 博览会时代：英国、第10章 手工艺理想与艺术运动、第11章 博览会时代：英国之外的欧洲、第12章 新艺术和装饰的冲动、第13章 美国、第14章 加拿大、澳大利亚和新西兰、第15章 其他各个地区的初步工业化、第16章 亚非地区及前工业化国家、第17章 欧美现代设计、第18章 先锋派的艺术与文学、第19章 第一次世界大战、第20章 苏联、第21章 魏玛德国、第22章 法国、第23章 英国、第24章 西欧与南欧、第25章 中欧和东欧、第26章 斯堪的纳维亚、第27章 意大利、德国、苏联和葡萄牙、第28章 美国、第29章 拉丁美洲：古巴、墨西哥和巴西、第30章 拉丁美洲：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭、第31章 英联邦国家、第32章 近东及中东地区、第33章 非洲、第34章 亚洲：印度、缅甸及其他地区、第35章 亚洲：中国和暹罗、第36章 亚洲：日本（1552 KU，其中 34 未挂载）
 ├─ making 造物与技术（66）
 │  ├─ lithic-industry 石器工业（序列与工序）（27）：acheulean、aegean-civilization、aurignacian、cishan-culture、cycladic、dawenkou-culture、erligang-culture、erlitou-culture、glass-blowing、harappan-culture、indus-valley-civilization、jomon、levallois、longshan-culture、minoan-civilization、mode-1-to-mode-5、mousterian、mycenaean、oldowan、olmec、peiligang-culture、piece-mold-casting、sumer、ubaid、urnfield-culture、uruk、yangshao-culture
 │  ├─ lithic-objects 石器器物（12）：adze-bce7000、ch01-fig01-undated、ch01-fig02-bce500000、ch01-fig03-bce37000、ch01-fig04-bce3500、ch02-fig08-bce2500、cylinder-seal-bce3400、handaxe-bce1700000、plow-6000bp、potters-wheel-undated、seal-undated、sickle-18000bp
@@ -92,8 +93,9 @@
 │  ├─ ch03-places 第三章·地点（5）：byzantium、constantinople-0330、herculaneum、pompeii、vesuvius
 │  ├─ ch03-periods 第三章·分期与文化（4）：hallstatt、la-tene、migration-period、roman-iron-age
 │  └─ ch03-ideas 第三章·观念与制度（4）：banausoi、invention-as-design、makers-of-things、roman-legal-system
-├─ medieval-world 中世纪世界（42）
-│  └─ ch04-chapter 第4章 中世纪欧洲和伊斯兰世界（42）：adam-lucas-2、albarello-undated、apprentice、arabic-calligraphy、ballista-undated、bellifortis、cathedral-crusade、ch04-ku-1ae1169a、ch04-ku-2122c973、ch04-ku-dcc1eb54、ch04-ku-e2a5ac7d、chain-mail-undated、charlemagne、chest-undated、cupboard-undated、guild、heavy-wheel-plough-undated、horseshoe-undated、ibn-al-bawwab、jean-gimpel、journeyman、koran、kufic-undated、limbourg、lustreware-undated、master-craftsman、mechanical-clock-undated、mechanical-eagle-undated、miniscule、muhammad、perpetual-motion-machine-undated、scriptoria、seljuk、sling-undated、spectacles-undated、stanniferous-glaze、stirrup-undated、trebuchet-undated、vikings、villard-de-honnecourt、water-clock-undated、water-mill-undated
+├─ medieval-world 中世纪世界（91）
+│  ├─ ch04-chapter 第4章 中世纪欧洲和伊斯兰世界（42）：adam-lucas-2、albarello-undated、apprentice、arabic-calligraphy、ballista-undated、bellifortis、cathedral-crusade、ch04-ku-1ae1169a、ch04-ku-2122c973、ch04-ku-dcc1eb54、ch04-ku-e2a5ac7d、chain-mail-undated、charlemagne、chest-undated、cupboard-undated、guild、heavy-wheel-plough-undated、horseshoe-undated、ibn-al-bawwab、jean-gimpel、journeyman、koran、kufic-undated、limbourg、lustreware-undated、master-craftsman、mechanical-clock-undated、mechanical-eagle-undated、miniscule、muhammad、perpetual-motion-machine-undated、scriptoria、seljuk、sling-undated、spectacles-undated、stanniferous-glaze、stirrup-undated、trebuchet-undated、vikings、villard-de-honnecourt、water-clock-undated、water-mill-undated
+│  └─ ch05-chapter 第5章 亚洲、非洲和美洲（49）：ainu、almoravid、aramaic、ashoka、bantu-2、berber、blue-and-white-undated、brahmi、breast-harness-undated、ch05-ku-4b9aae71、ch05-ku-4cf1517c、ch05-ku-9b53183e、ch05-ku-b5caa3e7、chola、damascus-steel、delhi-sultanate、devanagari、diamond-sutra、dorset、great-mosque-undated、gupta、igbo-ukwu、joseph-needham、junk-undated、kairouan、kumbi-saleh、lacquerware-2-undated、mali、maura、minamoto-yoritomo、moche、movable-type、olmec-culture、otokode、rashtrakutas、sei-shonagon、shotuku、soninke、takrur、teotihuacan、terracotta-army-undated、thule、tifinagh、umayyad、vishwakarma、waterwheel-undated、white-porcelain-undated、woodblock-printing、zapotec
 ├─ renaissance-exchange 文艺复兴与交汇（77）
 │  ├─ ch06-chapter 第6章 欧洲文艺复兴与奥斯曼帝国（48）：aldine、arno、arsenal、augsburg、baroque-and-rococo、bayezid-ii、caravel、caribbean、carrack、cassone、ch06-ku-1b41aa8f、ch06-ku-92d9d8eb、ch06-ku-9dc4edfd、ch06-ku-cd2b1c51、ch06-ku-df440fd6、ch06-ku-fb85f7c7、champ-fleury、cicero、colleoni-war、constantine-2、diwani、ehl-i-hiref、english-boulle、fluitschip、francesco-griffo、galileo、gobelins、great-turkish-bombard、henry、isabella、latin-psalter、louis-xiv、ludovico-sforza、luther、medicis、mehmed-ii、murano、old-testament、ottoman、painter-and-engineer-of-the-duke、pistoia、selim-i、serrurier-de-roi、seville、soncinos、suleymaniye、topkapi-palace、tughra-undated
 │  └─ ch07-chapter 第7章 文化的交汇（29）：akbar、akbar-2、algonquin、atakebune、aztecs、ch07-ku-390bbe3e、ch07-ku-9a8d4f19、ch07-ku-9e4e8167、ginza、go-yozei、guatamala、gujerat、inca、juan-cromberger、juan-pablos、kamakura、lima、maya、mexica、muromachi、nahuatl、plains、red-seal、seto、shah-jahan-2、sun-stone、tokugawa-ieyasu、uchigatana-undated、windsor
@@ -144,24 +146,24 @@
 | 空间与地点（21） | — | — | — | — | 20/21 | 21/21 | 7/21 |
 | 知识生产（25） | — | — | — | — | 6/25 | — | 13/25 |
 | 古典与拜占庭（59） | 19/59 | 7/59 | 13/59 | 16/59 | 29/59 | 4/59 | 19/59 |
-| 中世纪世界（42） | 15/42 | 10/42 | 1/42 | 5/42 | 8/42 | 4/42 | 9/42 |
+| 中世纪世界（91） | 22/91 | 12/91 | 3/91 | 6/91 | 29/91 | 9/91 | 26/91 |
 | 文艺复兴与交汇（77） | 2/77 | — | 1/77 | — | 16/77 | 1/77 | 25/77 |
 | 工业革命与博览会（200） | 2/200 | — | — | — | 9/200 | — | 101/200 |
 | 工业化外围与殖民世界（111） | — | — | — | — | 3/111 | — | 52/111 |
 | 现代设计与战争（105） | 5/105 | — | — | 2/105 | 12/105 | 2/105 | 40/105 |
 | 两次大战之间的欧洲（385） | 1/385 | — | 1/385 | — | 19/385 | 1/385 | 191/385 |
 | 两次大战之间的世界（363） | 1/363 | — | 1/363 | — | 14/363 | 1/363 | 160/363 |
-| **全库** | 134/1503 | 53/1503 | 38/1503 | 70/1503 | 213/1503 | 66/1503 | 683/1503 |
+| **全库** | 141/1552 | 55/1552 | 40/1552 | 71/1552 | 234/1552 | 71/1552 | 700/1552 |
 
 ## 空在哪
 
-- **形态与结构**（全库 134/1503，薄）：3/12 个主题完全没有——缺 空间与地点、知识生产、工业化外围与殖民世界
-- **材料**（全库 53/1503，薄）：9/12 个主题完全没有——缺 时间与主体、空间与地点、知识生产、文艺复兴与交汇、工业革命与博览会、工业化外围与殖民世界、现代设计与战争、两次大战之间的欧洲、两次大战之间的世界
-- **技术与工序**（全库 38/1503，薄）：5/12 个主题完全没有——缺 空间与地点、知识生产、工业革命与博览会、工业化外围与殖民世界、现代设计与战争
-- **功能与用途**（全库 70/1503，薄）：8/12 个主题完全没有——缺 时间与主体、空间与地点、知识生产、文艺复兴与交汇、工业革命与博览会、工业化外围与殖民世界、两次大战之间的欧洲、两次大战之间的世界
-- **时间**（全库 213/1503，薄）：四个主题都有材料
-- **语境与归属**（全库 66/1503，薄）：3/12 个主题完全没有——缺 知识生产、工业革命与博览会、工业化外围与殖民世界
-- **意义与解释**（全库 683/1503，薄）：四个主题都有材料
+- **形态与结构**（全库 141/1552，薄）：3/12 个主题完全没有——缺 空间与地点、知识生产、工业化外围与殖民世界
+- **材料**（全库 55/1552，薄）：9/12 个主题完全没有——缺 时间与主体、空间与地点、知识生产、文艺复兴与交汇、工业革命与博览会、工业化外围与殖民世界、现代设计与战争、两次大战之间的欧洲、两次大战之间的世界
+- **技术与工序**（全库 40/1552，薄）：5/12 个主题完全没有——缺 空间与地点、知识生产、工业革命与博览会、工业化外围与殖民世界、现代设计与战争
+- **功能与用途**（全库 71/1552，薄）：8/12 个主题完全没有——缺 时间与主体、空间与地点、知识生产、文艺复兴与交汇、工业革命与博览会、工业化外围与殖民世界、两次大战之间的欧洲、两次大战之间的世界
+- **时间**（全库 234/1552，薄）：四个主题都有材料
+- **语境与归属**（全库 71/1552，薄）：3/12 个主题完全没有——缺 知识生产、工业革命与博览会、工业化外围与殖民世界
+- **意义与解释**（全库 700/1552，薄）：四个主题都有材料
 
 零覆盖组合共 28 个（共 84 个格）。空格有两种来源，别混为一谈：「空间与地点」缺形态／材料／技术／功能，是因为地点卡本来就不承担器物层面的字段；「时间与主体」缺材料与功能，才是这一章真的没说。
 

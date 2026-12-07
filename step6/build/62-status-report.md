@@ -2,7 +2,7 @@
 
 派生规则见 `63-status-contract.md`。本报告只报差异，不改卡片；`--fix` 才回写 frontmatter。
 
-共 1503 张卡，**0 张与本卡现值不一致**。
+共 1552 张卡，**0 张与本卡现值不一致**。
 
 ## 一、逐卡比对
 
@@ -1511,6 +1511,55 @@
 | `ch36-ku-c48c0a4b` | publication | 2 | 0 | `unverified` | `unverified` | `low` | `low` | 1 | — |
 | `ch36-ku-98da31e6` | publication | 2 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
 | `ch36-ku-d864a54a` | publication | 2 | 0 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `lacquerware-2-undated` | work | 5 | 3 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `woodblock-printing` | procedure | 4 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `white-porcelain-undated` | work | 4 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `teotihuacan` | place | 4 | 3 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `bantu-2` | group | 3 | 3 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `movable-type` | procedure | 2 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `waterwheel-undated` | work | 2 | 2 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `blue-and-white-undated` | work | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `joseph-needham` | person | 1 | 1 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `ch05-ku-b5caa3e7` | publication | 1 | 0 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `ch05-ku-4b9aae71` | publication | 1 | 0 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `shotuku` | person | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `ainu` | group | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `minamoto-yoritomo` | person | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `otokode` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `sei-shonagon` | person | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `ch05-ku-4cf1517c` | publication | 1 | 0 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `ch05-ku-9b53183e` | publication | 1 | 0 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `gupta` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `delhi-sultanate` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `damascus-steel` | material | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `maura` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `devanagari` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `kairouan` | place | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `great-mosque-undated` | work | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `soninke` | group | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `mali` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `olmec-culture` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `dorset` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `thule` | term | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `terracotta-army-undated` | work | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `breast-harness-undated` | work | 1 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `brahmi` | term | 5 | 5 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `umayyad` | term | 4 | 3 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `zapotec` | group | 4 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `junk-undated` | work | 3 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `rashtrakutas` | term | 3 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `chola` | term | 3 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `vishwakarma` | group | 3 | 3 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `diamond-sutra` | publication | 2 | 1 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `aramaic` | term | 2 | 2 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `ashoka` | person | 2 | 2 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `igbo-ukwu` | place | 2 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `berber` | term | 2 | 2 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `tifinagh` | term | 2 | 2 | `unverified` | `unverified` | `low` | `low` | 1 | — |
+| `almoravid` | term | 2 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `kumbi-saleh` | place | 2 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `takrur` | term | 2 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
+| `moche` | term | 2 | 2 | `source_backed` | `source_backed` | `low` | `low` | 1 | — |
 
 ## 三、逐条陈述的账
 
@@ -21391,6 +21440,559 @@
 **缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表
 
 **未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `lacquerware-2-undated` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `date` | 它在汉代漆器的生产中同样发挥着显著作用 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `design_analysis` | 漆器作为奢侈品，主要由朝廷控制的工厂生产并供给皇室和各 种朝廷机构的官员使用 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `design_analysis` | 除了陶瓷和漆器的批量生产之外 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `design_analysis` | 木材和金属加工、陶瓷、漆器和纺织生产等工艺技巧都与朝廷相关 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `medium_material` | 在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `woodblock-printing` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `historical_context` | 同时也是令人印象深刻的雕版印刷代表作 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `historical_context` | 雕版印刷并没有取代书法 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `historical_context` | 日本最早雕版印刷的范本是佛教经文的微型卷轴 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `period_developed` | 雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `action_name` 未出现在知识主体表；必填字段 `purpose` 未出现在知识主体表；必填字段 `inputs` 未出现在知识主体表；必填字段 `tools_equipment` 未出现在知识主体表；必填字段 `process_steps` 未出现在知识主体表；必填字段 `operating_mechanism` 未出现在知识主体表；必填字段 `outputs` 未出现在知识主体表；必填字段 `constraints` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`quality_criteria`、`roles`
+
+### `white-porcelain-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `date` | 在陶瓷行业已经能够生产出一种称之为白瓷的瓷器 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `medium_material` | 而定窑则以生产纯净的白瓷闻名 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `design_analysis` | 擅长生产黑白花瓷器的磁州窑以及将有色釉料添加到白瓷中的青白窑 | 2 | 0 | `supported` | `unverified` | 判读为 partial，缺口未补 |
+| `design_analysis` | 它和青白瓷一样是由老百姓使用的 | 2 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+
+**未闭合字段**：`design_analysis`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `teotihuacan` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `spatial_scope` | 而位于今天的墨西哥城不远的特奥蒂瓦坎是一个可能有多达20万居民的大都市 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+| `relation_to_design` | 特奥蒂瓦坎的陶工生产了各种各样的物品 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `period_role` | 不过特奥蒂瓦坎陶瓷曾在中美洲被广泛用于交易 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `period_role` | 在特奥蒂瓦坎文明和早期奥尔梅克文明的强烈影响下 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**未闭合字段**：`spatial_scope`
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `bantu-2` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `membership_rule` | 班图部落继承铁器时代的技术 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `period_active` | 班图人在公元500年引入了铁器时代的文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `composition_scale` | 一些班图人部落并没有像其他地区一样发展出农业文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`region`、`livelihood`、`internal_organization`、`representation`
+
+### `movable-type` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `process_steps` | 宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载… | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `historical_context` | 尽管印刷术在向活字印刷升级 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `action_name` 未出现在知识主体表；必填字段 `purpose` 未出现在知识主体表；必填字段 `inputs` 未出现在知识主体表；必填字段 `tools_equipment` 未出现在知识主体表；必填字段 `operating_mechanism` 未出现在知识主体表；必填字段 `outputs` 未出现在知识主体表；必填字段 `constraints` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`quality_criteria`、`roles`、`period_developed`
+
+### `waterwheel-undated` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `date` | 中国才将装有水平和垂直水轮机的水车应用于工业用途 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+| `function_use` | 而木制翻水车则被用来提水灌溉农田 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**未闭合字段**：`date`
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `blue-and-white-undated` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `date` | 这就是欧洲人梦寐以求的著名“青花”制品 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `joseph-needham` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `occupation` | 乔瑟芬·李约瑟认为 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+
+**未闭合字段**：`occupation`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `ch05-ku-b5caa3e7` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `publication_year` | 宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载… | 1 | 0 | `supported` | `n/a` | 非事实陈述，不参与派生 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表；必填字段 `bibliographic_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `ch05-ku-4b9aae71` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `publication_year` | 他的主要作品是《廉颇蔺相如列传》（1095年） | 1 | 0 | `supported` | `n/a` | 非事实陈述，不参与派生 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表；必填字段 `bibliographic_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `shotuku` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `occupation` | 孝谦天皇于764年命令将这种卷轴放于木塔之中 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `ainu` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `membership_rule` | 铸剑工匠还通过与唐朝、西伯利亚和占据日本北部领土的阿伊努人之间进行贸易来获得他们的技术 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`composition_scale`、`period_active`、`region`、`livelihood`、`internal_organization`、`representation`
+
+### `minamoto-yoritomo` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `occupation` | 当源赖朝在长期的部落战争中胜利后 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `otokode` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 这被称为“男手”或男性书写 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `sei-shonagon` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `occupation` | 以及清少纳言的宫廷生活回忆录《枕草子》都是突出的代表 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `contribution_scope` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `ch05-ku-4cf1517c` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `bibliographic_boundary` | 藤原紫式部的长篇小说《源氏物语》 | 1 | 0 | `supported` | `n/a` | 非事实陈述，不参与派生 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `publication_year` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `ch05-ku-9b53183e` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `bibliographic_boundary` | 以及清少纳言的宫廷生活回忆录《枕草子》都是突出的代表 | 1 | 0 | `supported` | `n/a` | 非事实陈述，不参与派生 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `publication_year` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `contents` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `gupta` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `time_range` | 印度的艺术、哲学和文学在笈多王朝时期（320—500年）繁荣起来 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `delhi-sultanate` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `time_range` | 约1206年德里苏丹国成 立 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `damascus-steel` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `development_period` | 这种钢被称作大马士革钢 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `material_name_original` 未出现在知识主体表；必填字段 `material_name_zh` 未出现在知识主体表；必填字段 `composition` 未出现在知识主体表；必填字段 `properties` 未出现在知识主体表；必填字段 `applications` 未出现在知识主体表；必填字段 `constraints` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`supply_economics`、`environmental_note`
+
+### `maura` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 阿育王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀王朝皇帝 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `devanagari` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `characteristics` | 包括用来书写梵文字母、印地语和其他各种语言 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `kairouan` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `period_role` | 凯鲁万的大清真寺是阿拉伯建筑技术和设计的代表 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `spatial_scope` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `great-mosque-undated` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `date` | 凯鲁万的大清真寺是阿拉伯建筑技术和设计的代表 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `design_analysis` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `soninke` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `membership_rule` | 加纳由索宁克人的先民建立 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`composition_scale`、`period_active`、`region`、`livelihood`、`internal_organization`、`representation`
+
+### `mali` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `time_range` | 台克鲁尔的权力已经被在西非传播其文化的新马里帝国所取代 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `olmec-culture` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `usage_history` | 在特奥蒂瓦坎文明和早期奥尔梅克文明的强烈影响下 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `dorset` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 被称为多塞特文化 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `thule` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `scope_note` | 他们最终被图勒的原始因纽特人 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `terracotta-army-undated` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `design_analysis` | 里面有几千个实际等大尺寸、栩栩如生的士兵与马匹所组成的兵马俑军队（图5.01） | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `breast-harness-undated` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `design_analysis` | 中国还发明了防止马匹窒息的胸带马具 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `format_structure` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `brahmi` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 印度的第一个文字系统婆罗米文是阿拉姆语派生出来的语言 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 在一枚大概是4世纪阿育王统治时期发行的硬币上也发现了婆罗米文 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+| `time_range` | 和婆罗米文类似，它起源于印度之外，最有可能源自于公元前5世纪波斯人占领印度期间的阿拉姆语… | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+| `significance` | 但随着婆罗米文的广泛使用而逐渐衰落下去 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `characteristics` | 它发源于婆罗米文并且影响了其他的印度文字 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**未闭合字段**：`scope_note`、`time_range`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `umayyad` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 成立于661年的倭马亚王朝的统治者是其中的第二任 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `time_range` | 倭马亚王朝的军队负责将伊斯兰教引进北非 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 它建造于670年左右的倭马亚王朝 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 倭马亚王朝在756年瓦解 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `zapotec` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `membership_rule` | 起源于瓦哈卡山谷的早期萨巴特克文化就是其中之一 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `composition_scale` | 尽管早期的萨巴特克人也有金匠和陶工等工匠 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `composition_scale` | 他们的祖先崇拜是萨巴特克人的中心信仰 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `composition_scale` | 萨巴特克 人的文字系统是中美洲最早的文字系统之一 | 3 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`period_active`、`region`、`livelihood`、`internal_organization`、`representation`
+
+### `junk-undated` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `format_structure` | 一个明显的例子是被称为“舢板”的中国船舶设计 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `design_analysis` | 中式帆船是一种高效的设计 | 2 | 1 | `partial` | `source_backed` | 单源已核准，无独立印证 |
+| `design_analysis` | 中式帆船的帆可以向内转向以适应顶风航行 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `date` 未出现在知识主体表；必填字段 `attribution_status` 未出现在知识主体表；必填字段 `medium_material` 未出现在知识主体表；必填字段 `technique` 未出现在知识主体表；必填字段 `visual_features` 未出现在知识主体表；必填字段 `function_use` 未出现在知识主体表；必填字段 `significance` 未出现在知识主体表；必填字段 `instance_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`dimensions`、`information_encoding`、`production_context`、`collection_current`、`image_assets`
+
+### `rashtrakutas` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `scope_note` | 罗湿陀罗拘陀、瞿折罗-普腊蒂哈腊和波罗三个王朝争夺着北方的控制权 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 北方罗湿陀罗拘陀王朝的经济严重依赖棉花和棉布的生产 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `definition` | 罗湿陀罗拘陀王朝的工匠不是单独的生产商 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `chola` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 南方的主导力量是朱罗王朝 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 朱罗王朝正是以精心雕刻人像的寺庙而闻名 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 维贾雅·拉马斯瓦米描述了印度南部朱罗王朝工匠的生活 | 2 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `vishwakarma` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `membership_rule` | 建筑师和工匠们自称维什瓦卡玛 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `period_active` | 维什瓦卡玛是一个在12世纪开始出现在铭文上的术语 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `composition_scale` | 维什瓦卡玛工匠的凝聚力下降 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `group_name_original` 未出现在知识主体表；必填字段 `group_name_zh` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`region`、`livelihood`、`internal_organization`、`representation`
+
+### `diamond-sutra` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `publication_year` | 雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》 | 1 | 0 | `supported` | `n/a` | 非事实陈述，不参与派生 |
+| `contents` | 中国的日 图 5.04:《金刚经》 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `title_original` 未出现在知识主体表；必填字段 `publisher` 未出现在知识主体表；必填字段 `publication_place` 未出现在知识主体表；必填字段 `language` 未出现在知识主体表；必填字段 `core_arguments` 未出现在知识主体表；必填字段 `reception` 未出现在知识主体表；必填字段 `bibliographic_boundary` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`edition`、`volume_issue`、`pages`、`identifiers`、`methodology`、`key_concepts`
+
+### `aramaic` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 印度的第一个文字系统婆罗米文是阿拉姆语派生出来的语言 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `time_range` | 最有可能源自于公元前5世纪波斯人占领印度期间的阿拉姆语字母表 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+
+**未闭合字段**：`time_range`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `ashoka` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `occupation` | 阿育王是公元前269年到公元前232年之间统治印度次大陆大部分地区的摩揭陀王朝皇帝 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `contribution_scope` | 在一枚大概是4世纪阿育王统治时期发行的硬币上也发现了婆罗米文 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+
+**未闭合字段**：`contribution_scope`
+
+**缺必填字段**：必填字段 `birth_death` 未出现在知识主体表；必填字段 `nationality` 未出现在知识主体表；必填字段 `active_period` 未出现在知识主体表；必填字段 `expertise` 未出现在知识主体表；必填字段 `major_contributions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`name_original`、`birthplace`、`education_training`、`awards`
+
+### `igbo-ukwu` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `period_role` | 在尼日利亚东南部的一个小镇伊博乌科渥和其他附近的遗址考古发掘中 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `spatial_scope` | 伊博乌科渥的铁匠率先在西非使用了铜及其合金 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `berber` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 古老的本土准文字柏柏尔语则是一个例外 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 柏柏尔语被认为是提非纳文的起源 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+
+**未闭合字段**：`scope_note`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`time_range`、`etymology`、`earliest_use`、`translation_note`
+
+### `tifinagh` · `unverified` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 柏柏尔语被认为是提非纳文的起源 | 1 | 0 | `partial` | `unverified` | 判读为 partial，缺口未补 |
+| `time_range` | 提非纳文被发现于公元前3世纪 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**未闭合字段**：`definition`
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `almoravid` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `time_range` | 穆拉比特王朝强大起来 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `definition` | 也许部分原因是来自北方穆拉比特王朝的突袭 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `kumbi-saleh` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `spatial_scope` | 帝国 的首都是昆比撒勒城 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `period_role` | 昆比撒勒城是这里的贸易中心 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `modern_name` 未出现在知识主体表；必填字段 `administrative_context` 未出现在知识主体表；必填字段 `relation_to_design` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`historical_names`、`coordinates`
+
+### `takrur` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `definition` | 加纳的竞争对手伊斯兰贸易帝国台克鲁尔在1230年占领其首都 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `time_range` | 台克鲁尔的权力已经被在西非传播其文化的新马里帝国所取代 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `scope_note` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
+
+### `moche` · `source_backed` / `low`
+
+| 字段 | 值 | 证据 | 分组 | 判读 | 状态 | 理由 |
+|---|---|---|---|---|---|---|
+| `time_range` | 莫希文化主导着秘鲁北海岸 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+| `scope_note` | 只有玛雅文化比莫希文化的故事性更强 | 1 | 1 | `supported` | `source_backed` | 单源已核准，无独立印证 |
+
+**缺必填字段**：必填字段 `term_original` 未出现在知识主体表；必填字段 `term_original_language` 未出现在知识主体表；必填字段 `term_zh` 未出现在知识主体表；必填字段 `translation_status` 未出现在知识主体表；必填字段 `definition` 未出现在知识主体表；必填字段 `characteristics` 未出现在知识主体表；必填字段 `usage_history` 未出现在知识主体表；必填字段 `distinctions` 未出现在知识主体表；必填字段 `boundary_note` 未出现在知识主体表
+
+**未录入的条件字段**（本章无此项，不计缺口）：`etymology`、`earliest_use`、`translation_note`
 
 ## 四、口径说明
 

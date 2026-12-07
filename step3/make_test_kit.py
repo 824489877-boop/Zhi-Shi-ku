@@ -161,7 +161,7 @@ def stat_slice(text: str) -> dict:
 
 def write(p: Path, text: str) -> None:
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(text, encoding="utf-8")
+    p.write_text(text, encoding="utf-8", newline="\n")
 
 
 def card_00(stats: dict, v3_chars: int) -> str:

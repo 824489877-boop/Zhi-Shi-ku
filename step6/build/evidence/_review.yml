@@ -48617,3 +48617,849 @@ evd-ch36-ku-b88c3e3e-005:
   reviewed: true
   review_method: "quote_verbatim+semantic_reading"
   note: "逐字引文定位到本章节段；值为原文分句"
+evd-blue-and-white-undated-001:
+  ku_id: units/works/blue-and-white-undated
+  field: date
+  claim_ids: [claim-019e47c124724cfe]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-junk-undated-001:
+  ku_id: units/works/junk-undated
+  field: format_structure
+  claim_ids: [claim-966b4375875b983e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-junk-undated-002:
+  ku_id: units/works/junk-undated
+  field: design_analysis
+  claim_ids: [claim-a1c0252ab6063336]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-junk-undated-003:
+  ku_id: units/works/junk-undated
+  field: design_analysis
+  claim_ids: [claim-b7df5b0e13973b42]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-joseph-needham-001:
+  ku_id: units/persons/joseph-needham
+  field: occupation
+  claim_ids: [claim-6eea9775e98c6c5a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-diamond-sutra-001:
+  ku_id: units/publications/diamond-sutra
+  field: publication_year
+  claim_ids: [claim-96eca39859b8e0a4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-diamond-sutra-002:
+  ku_id: units/publications/diamond-sutra
+  field: contents
+  claim_ids: [claim-dc5aa751ac98e788]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-ch05-ku-b5caa3e7-001:
+  ku_id: units/publications/ch05-ku-b5caa3e7
+  field: publication_year
+  claim_ids: [claim-799c4c7b89abff5e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-ch05-ku-4b9aae71-001:
+  ku_id: units/publications/ch05-ku-4b9aae71
+  field: publication_year
+  claim_ids: [claim-efd91e664834ac73]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-shotuku-001:
+  ku_id: units/persons/shotuku
+  field: occupation
+  claim_ids: [claim-0edd05948a6ff121]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-ainu-001:
+  ku_id: units/groups/ainu
+  field: membership_rule
+  claim_ids: [claim-8a45fffb06ff962a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-minamoto-yoritomo-001:
+  ku_id: units/persons/minamoto-yoritomo
+  field: occupation
+  claim_ids: [claim-c9773f3cb3defeab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-otokode-001:
+  ku_id: units/terms/otokode
+  field: definition
+  claim_ids: [claim-9d268d560e18e8e7]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-sei-shonagon-001:
+  ku_id: units/persons/sei-shonagon
+  field: occupation
+  claim_ids: [claim-cec5b2c71de82ab4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-ch05-ku-4cf1517c-001:
+  ku_id: units/publications/ch05-ku-4cf1517c
+  field: bibliographic_boundary
+  claim_ids: [claim-52f73f59f28c0805]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-ch05-ku-9b53183e-001:
+  ku_id: units/publications/ch05-ku-9b53183e
+  field: bibliographic_boundary
+  claim_ids: [claim-5126acb83120afff]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-gupta-001:
+  ku_id: units/terms/gupta
+  field: time_range
+  claim_ids: [claim-9ef25c733231ab66]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-rashtrakutas-001:
+  ku_id: units/terms/rashtrakutas
+  field: scope_note
+  claim_ids: [claim-598d3e72cb111957]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-rashtrakutas-002:
+  ku_id: units/terms/rashtrakutas
+  field: scope_note
+  claim_ids: [claim-7baa8b31e985addf]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-rashtrakutas-003:
+  ku_id: units/terms/rashtrakutas
+  field: definition
+  claim_ids: [claim-96364300d319b89a]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-delhi-sultanate-001:
+  ku_id: units/terms/delhi-sultanate
+  field: time_range
+  claim_ids: [claim-4049124f4a573520]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-chola-001:
+  ku_id: units/terms/chola
+  field: definition
+  claim_ids: [claim-2141e10a32069595]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-chola-002:
+  ku_id: units/terms/chola
+  field: scope_note
+  claim_ids: [claim-7588d00862cc27cd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-chola-003:
+  ku_id: units/terms/chola
+  field: scope_note
+  claim_ids: [claim-99896c9428486939]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-damascus-steel-001:
+  ku_id: units/materials/damascus-steel
+  field: development_period
+  claim_ids: [claim-b1dce48ea525c354]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-vishwakarma-001:
+  ku_id: units/groups/vishwakarma
+  field: membership_rule
+  claim_ids: [claim-4787aae1bf748d32]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-vishwakarma-002:
+  ku_id: units/groups/vishwakarma
+  field: period_active
+  claim_ids: [claim-eef4c4e035fb6662]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-vishwakarma-003:
+  ku_id: units/groups/vishwakarma
+  field: composition_scale
+  claim_ids: [claim-514bc641fa6f119e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-brahmi-001:
+  ku_id: units/terms/brahmi
+  field: definition
+  claim_ids: [claim-d8eaf3571925734b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-brahmi-002:
+  ku_id: units/terms/brahmi
+  field: scope_note
+  claim_ids: [claim-8d900ee2adb0fc7f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-brahmi-003:
+  ku_id: units/terms/brahmi
+  field: time_range
+  claim_ids: [claim-798e9fe1e1d8dc1d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-brahmi-004:
+  ku_id: units/terms/brahmi
+  field: significance
+  claim_ids: [claim-24ec75f355743540]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-brahmi-005:
+  ku_id: units/terms/brahmi
+  field: characteristics
+  claim_ids: [claim-5cfa1e528dceaee2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-aramaic-001:
+  ku_id: units/terms/aramaic
+  field: definition
+  claim_ids: [claim-d689353f57b61c95]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-aramaic-002:
+  ku_id: units/terms/aramaic
+  field: time_range
+  claim_ids: [claim-c4db322e04cafff1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-ashoka-001:
+  ku_id: units/persons/ashoka
+  field: occupation
+  claim_ids: [claim-729b98b319b19149]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-ashoka-002:
+  ku_id: units/persons/ashoka
+  field: contribution_scope
+  claim_ids: [claim-d1f4ddbfcd2d678e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-maura-001:
+  ku_id: units/terms/maura
+  field: definition
+  claim_ids: [claim-d883b09c887d848c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-devanagari-001:
+  ku_id: units/terms/devanagari
+  field: characteristics
+  claim_ids: [claim-577748721f2bcc1c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-igbo-ukwu-001:
+  ku_id: units/places/igbo-ukwu
+  field: period_role
+  claim_ids: [claim-f8394f46fa085ab0]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-igbo-ukwu-002:
+  ku_id: units/places/igbo-ukwu
+  field: spatial_scope
+  claim_ids: [claim-827abb9c0d5d0392]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-berber-001:
+  ku_id: units/terms/berber
+  field: definition
+  claim_ids: [claim-601116d6627c04f5]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-berber-002:
+  ku_id: units/terms/berber
+  field: scope_note
+  claim_ids: [claim-99250a402893fade]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-tifinagh-001:
+  ku_id: units/terms/tifinagh
+  field: definition
+  claim_ids: [claim-0c85084b4da559ba]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-tifinagh-002:
+  ku_id: units/terms/tifinagh
+  field: time_range
+  claim_ids: [claim-627dd57fb02f36d1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-umayyad-001:
+  ku_id: units/terms/umayyad
+  field: definition
+  claim_ids: [claim-8965812983fbda4b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-umayyad-002:
+  ku_id: units/terms/umayyad
+  field: time_range
+  claim_ids: [claim-226d35bdcfa9005d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-umayyad-003:
+  ku_id: units/terms/umayyad
+  field: scope_note
+  claim_ids: [claim-21adc04000bdabf1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-umayyad-004:
+  ku_id: units/terms/umayyad
+  field: scope_note
+  claim_ids: [claim-99c1fb1d00599182]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-kairouan-001:
+  ku_id: units/places/kairouan
+  field: period_role
+  claim_ids: [claim-c15593a5562ce544]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-great-mosque-undated-001:
+  ku_id: units/works/great-mosque-undated
+  field: date
+  claim_ids: [claim-053a53b1599207ea]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-almoravid-001:
+  ku_id: units/terms/almoravid
+  field: time_range
+  claim_ids: [claim-73a9beb6c1b66f76]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-almoravid-002:
+  ku_id: units/terms/almoravid
+  field: definition
+  claim_ids: [claim-f40d8792a43ea93b]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-soninke-001:
+  ku_id: units/groups/soninke
+  field: membership_rule
+  claim_ids: [claim-9c7f95b0ff9b09c3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-kumbi-saleh-001:
+  ku_id: units/places/kumbi-saleh
+  field: spatial_scope
+  claim_ids: [claim-364bb478aa3ff506]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-kumbi-saleh-002:
+  ku_id: units/places/kumbi-saleh
+  field: period_role
+  claim_ids: [claim-21bfa3816b3844ae]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-takrur-001:
+  ku_id: units/terms/takrur
+  field: definition
+  claim_ids: [claim-118d80fe41f7f56c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-takrur-002:
+  ku_id: units/terms/takrur
+  field: time_range
+  claim_ids: [claim-d646b2963085f2fd]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-mali-001:
+  ku_id: units/terms/mali
+  field: time_range
+  claim_ids: [claim-e0723cca73974b0d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-zapotec-001:
+  ku_id: units/groups/zapotec
+  field: membership_rule
+  claim_ids: [claim-3729440377fdc9b3]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-zapotec-002:
+  ku_id: units/groups/zapotec
+  field: composition_scale
+  claim_ids: [claim-a7d3c5a368bd2cfc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-zapotec-003:
+  ku_id: units/groups/zapotec
+  field: composition_scale
+  claim_ids: [claim-d9e1e594e803315d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-zapotec-004:
+  ku_id: units/groups/zapotec
+  field: composition_scale
+  claim_ids: [claim-376afe2b949b0f85]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-moche-001:
+  ku_id: units/terms/moche
+  field: time_range
+  claim_ids: [claim-3d25610aeb5a81ca]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-moche-002:
+  ku_id: units/terms/moche
+  field: scope_note
+  claim_ids: [claim-98be35aab76d1f35]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-olmec-culture-001:
+  ku_id: units/terms/olmec-culture
+  field: usage_history
+  claim_ids: [claim-067c32e81e34024f]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-dorset-001:
+  ku_id: units/terms/dorset
+  field: definition
+  claim_ids: [claim-cf7558b915813ac4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-thule-001:
+  ku_id: units/terms/thule
+  field: scope_note
+  claim_ids: [claim-50bded59d01cbca4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-terracotta-army-undated-001:
+  ku_id: units/works/terracotta-army-undated
+  field: design_analysis
+  claim_ids: [claim-e0d118ea6562ff9d]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-lacquerware-2-undated-001:
+  ku_id: units/works/lacquerware-2-undated
+  field: date
+  claim_ids: [claim-ad36f8dfbb0dc914]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-lacquerware-2-undated-002:
+  ku_id: units/works/lacquerware-2-undated
+  field: design_analysis
+  claim_ids: [claim-9274af419737204c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-lacquerware-2-undated-003:
+  ku_id: units/works/lacquerware-2-undated
+  field: medium_material
+  claim_ids: [claim-a7c1390acf78c795]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-lacquerware-2-undated-004:
+  ku_id: units/works/lacquerware-2-undated
+  field: design_analysis
+  claim_ids: [claim-fac8653b9becdf39]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-lacquerware-2-undated-005:
+  ku_id: units/works/lacquerware-2-undated
+  field: design_analysis
+  claim_ids: [claim-6d4f4cd33c880fab]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-woodblock-printing-001:
+  ku_id: units/procedures/woodblock-printing
+  field: historical_context
+  claim_ids: [claim-bb23542badac31c1]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-woodblock-printing-002:
+  ku_id: units/procedures/woodblock-printing
+  field: period_developed
+  claim_ids: [claim-8bb2fd30a79b5e90]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-woodblock-printing-003:
+  ku_id: units/procedures/woodblock-printing
+  field: historical_context
+  claim_ids: [claim-7741941f9f03a49e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-woodblock-printing-004:
+  ku_id: units/procedures/woodblock-printing
+  field: historical_context
+  claim_ids: [claim-0e167324b30b4f61]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-movable-type-001:
+  ku_id: units/procedures/movable-type
+  field: process_steps
+  claim_ids: [claim-bd4d07504ffab437]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-movable-type-002:
+  ku_id: units/procedures/movable-type
+  field: historical_context
+  claim_ids: [claim-0561363adf35c0dc]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-white-porcelain-undated-001:
+  ku_id: units/works/white-porcelain-undated
+  field: date
+  claim_ids: [claim-dd42fb79146845e2]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-white-porcelain-undated-002:
+  ku_id: units/works/white-porcelain-undated
+  field: medium_material
+  claim_ids: [claim-7926c443d3ae3175]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-white-porcelain-undated-003:
+  ku_id: units/works/white-porcelain-undated
+  field: design_analysis
+  claim_ids: [claim-ba0843a939edbb55]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-white-porcelain-undated-004:
+  ku_id: units/works/white-porcelain-undated
+  field: design_analysis
+  claim_ids: [claim-f4d095cc7ef3be88]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-waterwheel-undated-001:
+  ku_id: units/works/waterwheel-undated
+  field: date
+  claim_ids: [claim-f4d1597175498d49]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-waterwheel-undated-002:
+  ku_id: units/works/waterwheel-undated
+  field: function_use
+  claim_ids: [claim-1fcb5a12c5fcd81e]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-breast-harness-undated-001:
+  ku_id: units/works/breast-harness-undated
+  field: design_analysis
+  claim_ids: [claim-9a6d00281935f6c8]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-teotihuacan-001:
+  ku_id: units/places/teotihuacan
+  field: spatial_scope
+  claim_ids: [claim-cd6899adbacd1684]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-teotihuacan-002:
+  ku_id: units/places/teotihuacan
+  field: relation_to_design
+  claim_ids: [claim-aecdb2db75133a0c]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-teotihuacan-003:
+  ku_id: units/places/teotihuacan
+  field: period_role
+  claim_ids: [claim-e75c1d1472d3a793]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-teotihuacan-004:
+  ku_id: units/places/teotihuacan
+  field: period_role
+  claim_ids: [claim-01a655177b876ba4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-bantu-2-001:
+  ku_id: units/groups/bantu-2
+  field: membership_rule
+  claim_ids: [claim-40c2a3e0770697cb]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-bantu-2-002:
+  ku_id: units/groups/bantu-2
+  field: period_active
+  claim_ids: [claim-0a11cd8b3dde1d70]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"
+evd-bantu-2-003:
+  ku_id: units/groups/bantu-2
+  field: composition_scale
+  claim_ids: [claim-33d274397f49b9a4]
+  stance: supports
+  support_review: confirmed
+  reviewed: true
+  review_method: "quote_verbatim+semantic_reading"
+  note: "逐字引文定位到本章节段；值为原文分句"

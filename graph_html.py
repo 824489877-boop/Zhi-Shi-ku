@@ -356,7 +356,7 @@ def js_syntax_ok(html: str) -> tuple[bool | None, str]:
 
 def write(html: str) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
-    OUT_HTML.write_text(html, encoding="utf-8")
+    OUT_HTML.write_text(html, encoding="utf-8", newline="\n")
     print("写出 %s  %s 字符" % (OUT_HTML.relative_to(ROOT), f"{len(html):,}"))
 
 

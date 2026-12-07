@@ -445,7 +445,7 @@ def main() -> None:
             if cur != text:
                 bad.append(path.name)
             continue
-        path.write_text(text, encoding="utf-8")
+        path.write_text(text, encoding="utf-8", newline="\n")
         print(f"写出 {path.relative_to(PKG)}  {len(text):,} 字符  {text.count(chr(10)):>4} 行")
     if check:
         if bad:

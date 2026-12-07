@@ -178,7 +178,7 @@ def main() -> None:
         print("一致：附录与裁决文件一致" if ok else "漂移：裁决文件或探测结果已变，需重跑")
         raise SystemExit(0 if ok else 1)
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(text, encoding="utf-8")
+    OUT.write_text(text, encoding="utf-8", newline="\n")
     print(f"写出 {OUT.relative_to(PKG)}  {len(text):,} 字符  {text.count(chr(10))} 行")
 
 

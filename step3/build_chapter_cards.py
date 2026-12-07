@@ -46,7 +46,8 @@ DIRS = {
 }
 
 CHAPTER_TITLES = {
-    4: "第4章 中世纪欧洲和伊斯兰世界", 6: "第6章 欧洲文艺复兴与奥斯曼帝国",
+    4: "第4章 中世纪欧洲和伊斯兰世界", 5: "第5章 亚洲、非洲和美洲",
+    6: "第6章 欧洲文艺复兴与奥斯曼帝国",
     7: "第7章 文化的交汇", 8: "第8章 欧洲与美国的工业革命",
     9: "第9章 博览会时代：英国", 10: "第10章 手工艺理想与艺术运动",
     11: "第11章 博览会时代：英国之外的欧洲", 12: "第12章 新艺术和装饰的冲动",
@@ -398,6 +399,9 @@ def extract_candidates(src: Source, ch: int, ov: dict) -> list[dict]:
         "skip": list(g.get("skip", [])) + list(local.get("skip", [])),
         "rename": {**g.get("rename", {}), **local.get("rename", {})},
         "force": list(g.get("force", [])) + list(local.get("force", [])),
+        # 类型人工指定：classify() 只看关键词，「大马士革钢」会被当成人物、
+        # 「婆罗米文」会被当成机构。这里按名字直接给 type/sub/role，优先于 classify。
+        "types": {**g.get("types", {}), **local.get("types", {})},
     }
     skip = set(cfg["skip"])
     rename = cfg["rename"]
@@ -476,6 +480,14 @@ def extract_candidates(src: Source, ch: int, ov: dict) -> list[dict]:
                     "section": sec["title"], "line": b.line, "index": b.index,
                     "force_type": item.get("type"), "force_sub": item.get("sub"),
                     "force_role": item.get("role")})
+    # 类型映射对抽取值与 force 值同样生效：键是卡名（去掉括注后的 zh）。
+    for c in out:
+        spec = cfg["types"].get(c["zh"]) or cfg["types"].get(norm(c["zh"]))
+        if not spec:
+            continue
+        c["force_type"] = spec.get("type") or c.get("force_type")
+        c["force_sub"] = spec.get("sub") or "other"
+        c["force_role"] = spec.get("role") or "subject"
     return out
 
 
@@ -604,11 +616,17 @@ def build_chapter(ch: int, force: bool, list_only: bool) -> dict:
         # 同一次生成里的撞名也必须错开，否则两张卡共用一个 slug，
         # 判读只挂到第一张，第二张的字段全部报「不存在」。
         if slug in used_in_run or (slug in existing and existing[slug] != f"ch{ch:02d}"):
+            # work/event 的 slug 必须以年份或 -undated 结尾（G11 门禁）。
+            # 撞名时不能把序号接在尾部（-undated-2 会被判「缺年份后缀」），
+            # 要插在 -undated 之前：lacquerware-2-undated。
+            tail = "-undated" if slug.endswith("-undated") else ""
+            head = slug[: -len(tail)] if tail else slug
             k = 2
-            while f"{slug}-{k}" in used_in_run or (
-                    f"{slug}-{k}" in existing and existing[f"{slug}-{k}"] != f"ch{ch:02d}"):
+            while (f"{head}-{k}{tail}" in used_in_run or (
+                    f"{head}-{k}{tail}" in existing
+                    and existing[f"{head}-{k}{tail}"] != f"ch{ch:02d}")):
                 k += 1
-            slug = f"{slug}-{k}"
+            slug = f"{head}-{k}{tail}"
         used_in_run.add(slug)
         existing[slug] = f"ch{ch:02d}"
         rel = f"step3/build/units/{DIRS[typ]}/{slug}.md"

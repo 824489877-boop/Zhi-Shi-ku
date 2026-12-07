@@ -470,8 +470,8 @@ def run_query(idx: dict, qs: list, top: int, as_json: bool) -> int:
 def write(idx: dict, md: str) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "71-index.json").write_text(json.dumps(idx, ensure_ascii=False, indent=1) + "\n",
-                                       encoding="utf-8")
-    (OUT / "71-index.md").write_text(md, encoding="utf-8")
+                                       encoding="utf-8", newline="\n")
+    (OUT / "71-index.md").write_text(md, encoding="utf-8", newline="\n")
     s = idx["stats"]
     print("已生成 2 个文件：卡 %d／陈述 %d／证据 %d／关系边 %d／索引词 %d"
           % (s["cards"], s["claims"], s["evidence"], s["relations"], s["terms"]))

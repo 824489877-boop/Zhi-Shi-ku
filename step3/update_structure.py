@@ -4,7 +4,6 @@
 
 一章一个 Topic， era 一个 Theme；Topic 规则只看 chNN 标签，保证每张新卡
 恰好归位一次。新 Topic 放在最前面，旧章的通用规则不会抢走新章的卡。
-第 5 章的文件与第 4 章逐字相同，已去重，不建章。
 """
 
 from __future__ import annotations
@@ -16,7 +15,8 @@ PKG = Path(__file__).resolve().parent.parent
 STRUCT = PKG / "runtime" / "inputs" / "structure.json"
 
 CHAPTERS = {
-    4: "第4章 中世纪欧洲和伊斯兰世界", 6: "第6章 欧洲文艺复兴与奥斯曼帝国",
+    4: "第4章 中世纪欧洲和伊斯兰世界", 5: "第5章 亚洲、非洲和美洲",
+    6: "第6章 欧洲文艺复兴与奥斯曼帝国",
     7: "第7章 文化的交汇", 8: "第8章 欧洲与美国的工业革命",
     9: "第9章 博览会时代：英国", 10: "第10章 手工艺理想与艺术运动",
     11: "第11章 博览会时代：英国之外的欧洲", 12: "第12章 新艺术和装饰的冲动",
@@ -34,7 +34,7 @@ CHAPTERS = {
     35: "第35章 亚洲：中国和暹罗", 36: "第36章 亚洲：日本",
 }
 ERAS = [
-    ("medieval-world", "中世纪世界", [4]),
+    ("medieval-world", "中世纪世界", [4, 5]),
     ("renaissance-exchange", "文艺复兴与交汇", [6, 7]),
     ("industrial-age", "工业革命与博览会", [8, 9, 10, 11, 12]),
     ("expanding-world", "工业化外围与殖民世界", [13, 14, 15, 16]),
@@ -49,7 +49,7 @@ def main() -> int:
     declared = {c["id"]: c for c in d["domain"]["chapters"]}
     for n, zh in CHAPTERS.items():
         declared[f"ch{n:02d}"] = {"id": f"ch{n:02d}", "zh": zh}
-    d["domain"]["chapters"] = list(declared.values())
+    d["domain"]["chapters"] = sorted(declared.values(), key=lambda c: c["id"])
 
     new_ids = {f"ch{n:02d}-chapter" for n in CHAPTERS}
     d["topics"] = [t for t in d["topics"] if t["id"] not in new_ids]
