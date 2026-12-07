@@ -1,0 +1,1202 @@
+{
+  "sources": [
+    {
+      "id": "S1",
+      "category": "二手研究",
+      "citation": "《世界设计史》第10章《手工艺理想与艺术运动：英国及其他地区（1861–1915）》",
+      "locator": "本地转写 `设计史/10.md`，用文件行号定位",
+      "url": "",
+      "independence_group": "textbook-ch10"
+    },
+    {
+      "id": "S2",
+      "category": "一手史料",
+      "citation": "William Morris, The Art of the People，1879 年演讲，收入 Hopes and Fears for Art",
+      "locator": "演讲题页与结尾段",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hopes_and_fears_for_art_-_five_lectures_delivered_in_Birmingham%2C_London%2C_and_Nottingham%2C_1878-1881_%28IA_hopesfearsforart00morr_0%29.pdf#page=72",
+      "independence_group": "morris-1879"
+    },
+    {
+      "id": "S3",
+      "category": "二手机构资料",
+      "citation": "National Trust, Red House",
+      "locator": "About Red House",
+      "url": "https://www.nationaltrust.org.uk/visit/london/red-house",
+      "independence_group": "nt-red-house"
+    },
+    {
+      "id": "S4",
+      "category": "二手机构资料",
+      "citation": "Victoria and Albert Museum, Arts and Crafts beyond the UK",
+      "locator": "Vienna 段，含伦敦访问和行会范本",
+      "url": "https://www.vam.ac.uk/articles/arts-and-crafts-beyond-the-uk",
+      "independence_group": "vam-transmission"
+    },
+    {
+      "id": "S5",
+      "category": "图像与馆藏著录",
+      "citation": "Victoria and Albert Museum, A history of jewellery，M.31-2005",
+      "locator": "Arts and Crafts 段与藏品图注",
+      "url": "https://www.vam.ac.uk/articles/a-history-of-jewellery",
+      "independence_group": "vam-jewellery"
+    },
+    {
+      "id": "S6",
+      "category": "图像与馆藏著录",
+      "citation": "The Metropolitan Museum of Art, Tea service with tray，作品记录 752017",
+      "locator": "馆方解说与 Artwork Details",
+      "url": "https://www.metmuseum.org/art/collection/search/752017",
+      "independence_group": "met-tea"
+    },
+    {
+      "id": "S7",
+      "category": "二手机构资料",
+      "citation": "Victoria and Albert Museum, Arts and Crafts: an introduction",
+      "locator": "莫里斯与拉斯金的关系段",
+      "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction",
+      "independence_group": "vam-introduction"
+    },
+    {
+      "id": "S8",
+      "category": "图像与馆藏著录",
+      "citation": "The Metropolitan Museum of Art, Josef Hoffmann, Vase，作品记录 487327",
+      "locator": "作品解说中的工坊成立年份",
+      "url": "https://www.metmuseum.org/art/collection/search/487327",
+      "independence_group": "met-vase"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "john-ruskin",
+      "title": "约翰·拉斯金",
+      "english": "John Ruskin",
+      "type": "person",
+      "subtype": "theorist",
+      "role": "actor",
+      "field": "major_contributions",
+      "summary": "约翰·拉斯金（1819—1900）在著述中把手工艺实践、材料与劳动伦理联系起来。",
+      "summary_en": "John Ruskin linked craft, materials and the ethics of labour in his writings.",
+      "source": "S1",
+      "locator": "L11",
+      "path": "知识元/person/john-ruskin.md"
+    },
+    {
+      "id": "william-morris",
+      "title": "威廉·莫里斯",
+      "english": "William Morris",
+      "type": "person",
+      "subtype": "designer",
+      "role": "actor",
+      "field": "major_contributions",
+      "summary": "莫里斯把令人满足的劳动及装饰艺术置于设计改革的讨论中。",
+      "summary_en": "Morris placed satisfying work and the decorative arts at the centre of design reform.",
+      "source": "S1",
+      "locator": "L35",
+      "path": "知识元/person/william-morris.md"
+    },
+    {
+      "id": "arts-and-crafts-movement",
+      "title": "英国工艺美术运动",
+      "english": "Arts and Crafts Movement",
+      "type": "movement",
+      "subtype": "reform_movement",
+      "role": "subject",
+      "field": "defining_claims",
+      "summary": "英国工艺美术运动中的改革者共同关注制品质量与工业化社会的生活、劳动条件。",
+      "summary_en": "British Arts and Crafts reformers linked the quality of objects to living and working conditions in industrial society.",
+      "source": "S1",
+      "locator": "L7、L31–35",
+      "path": "知识元/movement/arts-and-crafts-movement.md"
+    },
+    {
+      "id": "art-of-the-people-1879",
+      "title": "人民的艺术",
+      "english": "The Art of the People",
+      "type": "publication",
+      "subtype": "other",
+      "role": "source_document",
+      "field": "core_arguments",
+      "summary": "莫里斯在1879年演讲结尾将艺术联系到制作者的劳动和使用者的幸福。",
+      "summary_en": "In his 1879 lecture Morris connected art with the happiness of makers and users.",
+      "source": "S2",
+      "locator": "演讲结尾段",
+      "path": "知识元/publication/art-of-the-people-1879.md"
+    },
+    {
+      "id": "philip-webb",
+      "title": "菲利普·韦伯",
+      "english": "Philip Webb",
+      "type": "person",
+      "subtype": "architect",
+      "role": "actor",
+      "field": "major_contributions",
+      "summary": "菲利普·韦伯为莫里斯设计了位于贝克斯利希斯的红屋。",
+      "summary_en": "Philip Webb designed Red House in Bexleyheath for Morris.",
+      "source": "S1",
+      "locator": "L43–53",
+      "path": "知识元/person/philip-webb.md"
+    },
+    {
+      "id": "red-house-1860",
+      "title": "红屋",
+      "english": "Red House",
+      "type": "work",
+      "subtype": "building",
+      "role": "subject",
+      "field": "format_structure",
+      "summary": "红屋使用红砖。橡木楼梯、瓷砖大厅与砖砌烟囱属于书中列出的室内与构造特征。",
+      "summary_en": "Red House uses red brick, with an oak staircase, a tiled hall and brick chimneys described in the textbook.",
+      "source": "S1",
+      "locator": "L43–53",
+      "path": "知识元/work/red-house-1860.md"
+    },
+    {
+      "id": "morris-marshall-faulkner",
+      "title": "莫里斯－马歇尔－福克纳公司",
+      "english": "Morris, Marshall, Faulkner & Co.",
+      "type": "institution",
+      "subtype": "company",
+      "role": "actor",
+      "field": "functions",
+      "summary": "这家装饰艺术公司承担从室内装饰到小件工艺品制作的工作。",
+      "summary_en": "The decorative arts firm took on work ranging from interiors to small crafted objects.",
+      "source": "S1",
+      "locator": "L45–47",
+      "path": "知识元/institution/morris-marshall-faulkner.md"
+    },
+    {
+      "id": "charles-robert-ashbee",
+      "title": "查尔斯·罗伯特·阿什比",
+      "english": "Charles Robert Ashbee",
+      "type": "person",
+      "subtype": "designer",
+      "role": "actor",
+      "field": "major_contributions",
+      "summary": "阿什比于1888年创办手工艺行会与学校，把设计训练和工艺生产联系起来。",
+      "summary_en": "Ashbee founded the Guild and School of Handicraft in 1888, linking design training and craft production.",
+      "source": "S1",
+      "locator": "L221–225",
+      "path": "知识元/person/charles-robert-ashbee.md"
+    },
+    {
+      "id": "guild-of-handicraft",
+      "title": "手工艺行会与学校",
+      "english": "Guild and School of Handicraft",
+      "type": "institution",
+      "subtype": "workshop",
+      "role": "actor",
+      "field": "functions",
+      "summary": "行会生产家用与教会物品。迁往奇平·坎普登后，工作室与城市销售体系的衔接遇到困难。",
+      "summary_en": "The Guild made domestic and ecclesiastical goods. After relocating to Chipping Campden, it struggled to maintain links to city markets.",
+      "source": "S1",
+      "locator": "L223–229、L238",
+      "path": "知识元/institution/guild-of-handicraft.md"
+    },
+    {
+      "id": "ashbee-peacock-brooch-1900",
+      "title": "阿什比孔雀吊坠胸针",
+      "english": "Peacock pendant-brooch",
+      "type": "work",
+      "subtype": "other",
+      "role": "subject",
+      "field": "design_analysis",
+      "summary": "约1900年，阿什比设计、手工艺行会制作的孔雀吊坠胸针。V&A 馆藏号 M.31-2005。",
+      "summary_en": "A peacock pendant-brooch designed by Ashbee and made by the Guild around 1900. V&A museum number M.31-2005.",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "path": "知识元/work/ashbee-peacock-brooch-1900.md"
+    },
+    {
+      "id": "josef-hoffmann",
+      "title": "约瑟夫·霍夫曼",
+      "english": "Josef Hoffmann",
+      "type": "person",
+      "subtype": "architect",
+      "role": "actor",
+      "field": "major_contributions",
+      "summary": "霍夫曼曾在伦敦访问阿什比的手工艺行会，后共同创办维也纳工坊。",
+      "summary_en": "Hoffmann visited Ashbee’s Guild in London and later co-founded the Wiener Werkstätte.",
+      "source": "S4",
+      "locator": "Vienna 段",
+      "path": "知识元/person/josef-hoffmann.md"
+    },
+    {
+      "id": "koloman-moser",
+      "title": "科洛曼·莫泽",
+      "english": "Koloman Moser",
+      "type": "person",
+      "subtype": "designer",
+      "role": "actor",
+      "field": "major_contributions",
+      "summary": "莫泽与霍夫曼共同创办维也纳工坊，并参与馆藏茶具的设计。",
+      "summary_en": "Moser co-founded the Wiener Werkstätte with Hoffmann and helped design the museum’s tea service.",
+      "source": "S6",
+      "locator": "解说段及 Designers 字段",
+      "path": "知识元/person/koloman-moser.md"
+    },
+    {
+      "id": "wiener-werkstatte",
+      "title": "维也纳工坊",
+      "english": "Wiener Werkstätte",
+      "type": "institution",
+      "subtype": "workshop",
+      "role": "actor",
+      "field": "functions",
+      "summary": "维也纳工坊把高质量的日常用品带入家庭作为目标，V&A 指出其组织模式取法于英国手工艺行会。",
+      "summary_en": "The Wiener Werkstätte aimed to bring well-designed goods into homes. The V&A identifies the English Guild as its organisational model.",
+      "source": "S4",
+      "locator": "Vienna 段",
+      "path": "知识元/institution/wiener-werkstatte.md"
+    },
+    {
+      "id": "wiener-tea-service-1906",
+      "title": "维也纳工坊托盘茶具",
+      "english": "Tea service with tray",
+      "type": "work",
+      "subtype": "product",
+      "role": "subject",
+      "field": "design_analysis",
+      "summary": "约1906—1908年的托盘茶具以银合金、木与青金石制成，馆藏说明还记录了几何形式与植物细部。",
+      "summary_en": "This tea service with tray, dated ca. 1906–1908, uses silver alloy, wood and lapis lazuli. The catalogue discusses its geometry and vegetal details.",
+      "source": "S6",
+      "locator": "Date、Medium 与解说段",
+      "path": "知识元/work/wiener-tea-service-1906.md"
+    },
+    {
+      "id": "carl-otto-czeschka",
+      "title": "卡尔·奥托·切施卡",
+      "english": "Carl Otto Czeschka",
+      "type": "person",
+      "subtype": "designer",
+      "role": "actor",
+      "field": "major_contributions",
+      "summary": "大都会艺术博物馆将切施卡列为茶具设计者之一，并据器物上的印记及花卉纹样讨论他的参与。",
+      "summary_en": "The Met lists Czeschka among the designers and discusses his involvement using the mark and floral details.",
+      "source": "S6",
+      "locator": "Designers 字段及解说段",
+      "path": "知识元/person/carl-otto-czeschka.md"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "node": "john-ruskin",
+      "field": "major_contributions",
+      "value": "约翰·拉斯金（1819—1900）在著述中把手工艺实践、材料与劳动伦理联系起来。",
+      "evidence": [
+        "E01"
+      ]
+    },
+    {
+      "id": "C02",
+      "node": "william-morris",
+      "field": "major_contributions",
+      "value": "莫里斯把令人满足的劳动及装饰艺术置于设计改革的讨论中。",
+      "evidence": [
+        "E02"
+      ]
+    },
+    {
+      "id": "C03",
+      "node": "arts-and-crafts-movement",
+      "field": "defining_claims",
+      "value": "英国工艺美术运动中的改革者共同关注制品质量与工业化社会的生活、劳动条件。",
+      "evidence": [
+        "E03"
+      ]
+    },
+    {
+      "id": "C04",
+      "node": "art-of-the-people-1879",
+      "field": "core_arguments",
+      "value": "莫里斯在1879年演讲结尾将艺术联系到制作者的劳动和使用者的幸福。",
+      "evidence": [
+        "E04"
+      ]
+    },
+    {
+      "id": "C05",
+      "node": "philip-webb",
+      "field": "major_contributions",
+      "value": "菲利普·韦伯为莫里斯设计了位于贝克斯利希斯的红屋。",
+      "evidence": [
+        "E05"
+      ]
+    },
+    {
+      "id": "C06",
+      "node": "red-house-1860",
+      "field": "format_structure",
+      "value": "红屋使用红砖。橡木楼梯、瓷砖大厅与砖砌烟囱属于书中列出的室内与构造特征。",
+      "evidence": [
+        "E06"
+      ]
+    },
+    {
+      "id": "C07",
+      "node": "morris-marshall-faulkner",
+      "field": "functions",
+      "value": "这家装饰艺术公司承担从室内装饰到小件工艺品制作的工作。",
+      "evidence": [
+        "E07"
+      ]
+    },
+    {
+      "id": "C08",
+      "node": "charles-robert-ashbee",
+      "field": "major_contributions",
+      "value": "阿什比于1888年创办手工艺行会与学校，把设计训练和工艺生产联系起来。",
+      "evidence": [
+        "E08"
+      ]
+    },
+    {
+      "id": "C09",
+      "node": "guild-of-handicraft",
+      "field": "functions",
+      "value": "行会生产家用与教会物品。迁往奇平·坎普登后，工作室与城市销售体系的衔接遇到困难。",
+      "evidence": [
+        "E09"
+      ]
+    },
+    {
+      "id": "C10",
+      "node": "ashbee-peacock-brooch-1900",
+      "field": "design_analysis",
+      "value": "约1900年，阿什比设计、手工艺行会制作的孔雀吊坠胸针。V&A 馆藏号 M.31-2005。",
+      "evidence": [
+        "E10"
+      ]
+    },
+    {
+      "id": "C11",
+      "node": "josef-hoffmann",
+      "field": "major_contributions",
+      "value": "霍夫曼曾在伦敦访问阿什比的手工艺行会，后共同创办维也纳工坊。",
+      "evidence": [
+        "E11"
+      ]
+    },
+    {
+      "id": "C12",
+      "node": "koloman-moser",
+      "field": "major_contributions",
+      "value": "莫泽与霍夫曼共同创办维也纳工坊，并参与馆藏茶具的设计。",
+      "evidence": [
+        "E12"
+      ]
+    },
+    {
+      "id": "C13",
+      "node": "wiener-werkstatte",
+      "field": "functions",
+      "value": "维也纳工坊把高质量的日常用品带入家庭作为目标，V&A 指出其组织模式取法于英国手工艺行会。",
+      "evidence": [
+        "E13"
+      ]
+    },
+    {
+      "id": "C14",
+      "node": "wiener-tea-service-1906",
+      "field": "design_analysis",
+      "value": "约1906—1908年的托盘茶具以银合金、木与青金石制成，馆藏说明还记录了几何形式与植物细部。",
+      "evidence": [
+        "E14"
+      ]
+    },
+    {
+      "id": "C15",
+      "node": "carl-otto-czeschka",
+      "field": "major_contributions",
+      "value": "大都会艺术博物馆将切施卡列为茶具设计者之一，并据器物上的印记及花卉纹样讨论他的参与。",
+      "evidence": [
+        "E15"
+      ]
+    },
+    {
+      "id": "C16",
+      "node": "red-house-1860",
+      "field": "date",
+      "value": "教材图题与正文关联1859年，National Trust明确著录1860年完工。",
+      "evidence": [
+        "E16",
+        "E17"
+      ]
+    },
+    {
+      "id": "C17",
+      "node": "ashbee-peacock-brooch-1900",
+      "field": "collection_current",
+      "value": "V&A 馆藏号 M.31-2005。",
+      "evidence": [
+        "E18"
+      ]
+    },
+    {
+      "id": "C18",
+      "node": "ashbee-peacock-brooch-1900",
+      "field": "date",
+      "value": "约1900年。",
+      "evidence": [
+        "E19"
+      ]
+    },
+    {
+      "id": "C19",
+      "node": "wiener-tea-service-1906",
+      "field": "date",
+      "value": "约1906—1908年。",
+      "evidence": [
+        "E20"
+      ]
+    },
+    {
+      "id": "C20",
+      "node": "wiener-tea-service-1906",
+      "field": "medium_material",
+      "value": "银合金、木、青金石。",
+      "evidence": [
+        "E21"
+      ]
+    },
+    {
+      "id": "C21",
+      "node": "wiener-werkstatte",
+      "field": "founded",
+      "value": "V&A 网页记1902年。建会年份暂列争议。",
+      "evidence": [
+        "E22"
+      ]
+    },
+    {
+      "id": "C22",
+      "node": "wiener-werkstatte",
+      "field": "founded",
+      "value": "The Met 的《Vase》条目记1903年。建会年份暂列争议。",
+      "evidence": [
+        "E23"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "arts-and-crafts-movement",
+      "predicate": "associated_person",
+      "to": "william-morris",
+      "label": "关联人物",
+      "source": "S3",
+      "locator": "About Red House",
+      "note": "保护机构将莫里斯列为运动的发起人物。",
+      "id": "R01",
+      "evidence": [
+        "E24"
+      ]
+    },
+    {
+      "from": "john-ruskin",
+      "predicate": "influenced",
+      "to": "william-morris",
+      "label": "思想影响",
+      "source": "S7",
+      "locator": "Morris and Ruskin 段",
+      "note": "馆方明确说明莫里斯受拉斯金思想启发。",
+      "id": "R02",
+      "evidence": [
+        "E25"
+      ]
+    },
+    {
+      "from": "william-morris",
+      "predicate": "author_of",
+      "to": "art-of-the-people-1879",
+      "label": "撰作",
+      "source": "S2",
+      "locator": "演讲题页",
+      "note": "演讲署名 William Morris。",
+      "id": "R03",
+      "evidence": [
+        "E26"
+      ]
+    },
+    {
+      "from": "philip-webb",
+      "predicate": "creator_of",
+      "to": "red-house-1860",
+      "label": "设计",
+      "source": "S3",
+      "locator": "About Red House",
+      "note": "红屋由韦伯设计。",
+      "id": "R04",
+      "evidence": [
+        "E27"
+      ]
+    },
+    {
+      "from": "red-house-1860",
+      "predicate": "commissioned_by",
+      "to": "william-morris",
+      "label": "受委托于",
+      "source": "S3",
+      "locator": "About Red House",
+      "note": "保护机构将莫里斯著录为委托人。",
+      "id": "R05",
+      "evidence": [
+        "E28"
+      ]
+    },
+    {
+      "from": "philip-webb",
+      "predicate": "member_of",
+      "to": "morris-marshall-faulkner",
+      "label": "参与公司",
+      "source": "S1",
+      "locator": "L45–47",
+      "note": "教材将韦伯列入公司成员。",
+      "id": "R06",
+      "evidence": [
+        "E29"
+      ]
+    },
+    {
+      "from": "william-morris",
+      "predicate": "member_of",
+      "to": "morris-marshall-faulkner",
+      "label": "参与公司",
+      "source": "S1",
+      "locator": "L45–47",
+      "note": "教材叙述莫里斯设立并参与这家公司。",
+      "id": "R07",
+      "evidence": [
+        "E30"
+      ]
+    },
+    {
+      "from": "john-ruskin",
+      "predicate": "influenced",
+      "to": "charles-robert-ashbee",
+      "label": "著作影响",
+      "source": "S1",
+      "locator": "L221–225",
+      "note": "阿什比组织阅读拉斯金著作，学习小组成为行会骨干。",
+      "id": "R08",
+      "evidence": [
+        "E31"
+      ]
+    },
+    {
+      "from": "charles-robert-ashbee",
+      "predicate": "operates",
+      "to": "guild-of-handicraft",
+      "label": "组织行会",
+      "source": "S1",
+      "locator": "L221–229",
+      "note": "阿什比创办行会与学校并组织训练。",
+      "id": "R09",
+      "evidence": [
+        "E32"
+      ]
+    },
+    {
+      "from": "charles-robert-ashbee",
+      "predicate": "creator_of",
+      "to": "ashbee-peacock-brooch-1900",
+      "label": "设计",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "note": "馆藏图注将阿什比列为设计者。",
+      "id": "R10",
+      "evidence": [
+        "E33"
+      ]
+    },
+    {
+      "from": "ashbee-peacock-brooch-1900",
+      "predicate": "produced_at",
+      "to": "guild-of-handicraft",
+      "label": "由其制作",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "note": "馆藏图注将手工艺行会列为制作单位。",
+      "id": "R11",
+      "evidence": [
+        "E34"
+      ]
+    },
+    {
+      "from": "guild-of-handicraft",
+      "predicate": "influenced",
+      "to": "wiener-werkstatte",
+      "label": "组织范本",
+      "source": "S4",
+      "locator": "Vienna 段",
+      "note": "V&A 将阿什比的行会明确列为维也纳工坊的范本。",
+      "id": "R12",
+      "evidence": [
+        "E35"
+      ]
+    },
+    {
+      "from": "josef-hoffmann",
+      "predicate": "member_of",
+      "to": "wiener-werkstatte",
+      "label": "共同创办",
+      "source": "S6",
+      "locator": "作品解说段",
+      "note": "馆方说明将霍夫曼列为共同创办人。",
+      "id": "R13",
+      "evidence": [
+        "E36"
+      ]
+    },
+    {
+      "from": "koloman-moser",
+      "predicate": "member_of",
+      "to": "wiener-werkstatte",
+      "label": "共同创办",
+      "source": "S6",
+      "locator": "作品解说段",
+      "note": "馆方说明将莫泽列为共同创办人。",
+      "id": "R14",
+      "evidence": [
+        "E37"
+      ]
+    },
+    {
+      "from": "josef-hoffmann",
+      "predicate": "creator_of",
+      "to": "wiener-tea-service-1906",
+      "label": "参与设计",
+      "source": "S6",
+      "locator": "Designers 字段",
+      "note": "霍夫曼为馆藏列出的设计者之一。",
+      "id": "R15",
+      "evidence": [
+        "E38"
+      ]
+    },
+    {
+      "from": "koloman-moser",
+      "predicate": "creator_of",
+      "to": "wiener-tea-service-1906",
+      "label": "参与设计",
+      "source": "S6",
+      "locator": "Designers 字段",
+      "note": "莫泽为馆藏列出的设计者之一。",
+      "id": "R16",
+      "evidence": [
+        "E39"
+      ]
+    },
+    {
+      "from": "wiener-tea-service-1906",
+      "predicate": "produced_at",
+      "to": "wiener-werkstatte",
+      "label": "由其制作",
+      "source": "S6",
+      "locator": "Manufacturer 字段",
+      "note": "馆藏将维也纳工坊列为制作机构。",
+      "id": "R17",
+      "evidence": [
+        "E40"
+      ]
+    },
+    {
+      "from": "carl-otto-czeschka",
+      "predicate": "creator_of",
+      "to": "wiener-tea-service-1906",
+      "label": "参与设计",
+      "source": "S6",
+      "locator": "Designers 字段",
+      "note": "馆藏将切施卡列为设计者之一。",
+      "id": "R18",
+      "evidence": [
+        "E41"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E01",
+      "target": "C01",
+      "source": "S1",
+      "locator": "L11",
+      "paraphrase": "约翰·拉斯金（1819—1900）在著述中把手工艺实践、材料与劳动伦理联系起来。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E02",
+      "target": "C02",
+      "source": "S1",
+      "locator": "L35",
+      "paraphrase": "莫里斯把令人满足的劳动及装饰艺术置于设计改革的讨论中。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E03",
+      "target": "C03",
+      "source": "S1",
+      "locator": "L7、L31–35",
+      "paraphrase": "英国工艺美术运动中的改革者共同关注制品质量与工业化社会的生活、劳动条件。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E04",
+      "target": "C04",
+      "source": "S2",
+      "locator": "演讲结尾段",
+      "paraphrase": "莫里斯在1879年演讲结尾将艺术联系到制作者的劳动和使用者的幸福。",
+      "claim_scope": "source_claim",
+      "independence_group": "morris-1879",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E05",
+      "target": "C05",
+      "source": "S1",
+      "locator": "L43–53",
+      "paraphrase": "菲利普·韦伯为莫里斯设计了位于贝克斯利希斯的红屋。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E06",
+      "target": "C06",
+      "source": "S1",
+      "locator": "L43–53",
+      "paraphrase": "红屋使用红砖。橡木楼梯、瓷砖大厅与砖砌烟囱属于书中列出的室内与构造特征。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E07",
+      "target": "C07",
+      "source": "S1",
+      "locator": "L45–47",
+      "paraphrase": "这家装饰艺术公司承担从室内装饰到小件工艺品制作的工作。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E08",
+      "target": "C08",
+      "source": "S1",
+      "locator": "L221–225",
+      "paraphrase": "阿什比于1888年创办手工艺行会与学校，把设计训练和工艺生产联系起来。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E09",
+      "target": "C09",
+      "source": "S1",
+      "locator": "L223–229、L238",
+      "paraphrase": "行会生产家用与教会物品。迁往奇平·坎普登后，工作室与城市销售体系的衔接遇到困难。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E10",
+      "target": "C10",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "paraphrase": "约1900年，阿什比设计、手工艺行会制作的孔雀吊坠胸针。V&A 馆藏号 M.31-2005。",
+      "claim_scope": "source_claim",
+      "independence_group": "vam-jewellery",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E11",
+      "target": "C11",
+      "source": "S4",
+      "locator": "Vienna 段",
+      "paraphrase": "霍夫曼曾在伦敦访问阿什比的手工艺行会，后共同创办维也纳工坊。",
+      "claim_scope": "source_claim",
+      "independence_group": "vam-transmission",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E12",
+      "target": "C12",
+      "source": "S6",
+      "locator": "解说段及 Designers 字段",
+      "paraphrase": "莫泽与霍夫曼共同创办维也纳工坊，并参与馆藏茶具的设计。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E13",
+      "target": "C13",
+      "source": "S4",
+      "locator": "Vienna 段",
+      "paraphrase": "维也纳工坊把高质量的日常用品带入家庭作为目标，V&A 指出其组织模式取法于英国手工艺行会。",
+      "claim_scope": "source_claim",
+      "independence_group": "vam-transmission",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E14",
+      "target": "C14",
+      "source": "S6",
+      "locator": "Date、Medium 与解说段",
+      "paraphrase": "约1906—1908年的托盘茶具以银合金、木与青金石制成，馆藏说明还记录了几何形式与植物细部。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E15",
+      "target": "C15",
+      "source": "S6",
+      "locator": "Designers 字段及解说段",
+      "paraphrase": "大都会艺术博物馆将切施卡列为茶具设计者之一，并据器物上的印记及花卉纹样讨论他的参与。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E16",
+      "target": "C16",
+      "source": "S3",
+      "locator": "About Red House",
+      "paraphrase": "教材图题与正文关联1859年，National Trust明确著录1860年完工。",
+      "claim_scope": "basic_fact",
+      "independence_group": "nt-red-house",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E17",
+      "target": "C16",
+      "source": "S1",
+      "locator": "L43、L53",
+      "paraphrase": "教材把设计和图题关联到1859年。",
+      "claim_scope": "basic_fact",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E18",
+      "target": "C17",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "paraphrase": "V&A 馆藏号 M.31-2005。",
+      "claim_scope": "basic_fact",
+      "independence_group": "vam-jewellery",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E19",
+      "target": "C18",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "paraphrase": "约1900年。",
+      "claim_scope": "basic_fact",
+      "independence_group": "vam-jewellery",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E20",
+      "target": "C19",
+      "source": "S6",
+      "locator": "Date 字段",
+      "paraphrase": "约1906—1908年。",
+      "claim_scope": "basic_fact",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E21",
+      "target": "C20",
+      "source": "S6",
+      "locator": "Medium 字段",
+      "paraphrase": "银合金、木、青金石。",
+      "claim_scope": "basic_fact",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E22",
+      "target": "C21",
+      "source": "S4",
+      "locator": "Vienna 段",
+      "paraphrase": "V&A 网页记1902年。建会年份暂列争议。",
+      "claim_scope": "basic_fact",
+      "independence_group": "vam-transmission",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E23",
+      "target": "C22",
+      "source": "S8",
+      "locator": "作品解说段",
+      "paraphrase": "The Met 的《Vase》条目记1903年。建会年份暂列争议。",
+      "claim_scope": "basic_fact",
+      "independence_group": "met-vase",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E24",
+      "target": "R01",
+      "source": "S3",
+      "locator": "About Red House",
+      "paraphrase": "保护机构将莫里斯列为运动的发起人物。",
+      "claim_scope": "source_claim",
+      "independence_group": "nt-red-house",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E25",
+      "target": "R02",
+      "source": "S7",
+      "locator": "Morris and Ruskin 段",
+      "paraphrase": "馆方明确说明莫里斯受拉斯金思想启发。",
+      "claim_scope": "source_claim",
+      "independence_group": "vam-introduction",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E26",
+      "target": "R03",
+      "source": "S2",
+      "locator": "演讲题页",
+      "paraphrase": "演讲署名 William Morris。",
+      "claim_scope": "source_claim",
+      "independence_group": "morris-1879",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E27",
+      "target": "R04",
+      "source": "S3",
+      "locator": "About Red House",
+      "paraphrase": "红屋由韦伯设计。",
+      "claim_scope": "source_claim",
+      "independence_group": "nt-red-house",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E28",
+      "target": "R05",
+      "source": "S3",
+      "locator": "About Red House",
+      "paraphrase": "保护机构将莫里斯著录为委托人。",
+      "claim_scope": "source_claim",
+      "independence_group": "nt-red-house",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E29",
+      "target": "R06",
+      "source": "S1",
+      "locator": "L45–47",
+      "paraphrase": "教材将韦伯列入公司成员。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E30",
+      "target": "R07",
+      "source": "S1",
+      "locator": "L45–47",
+      "paraphrase": "教材叙述莫里斯设立并参与这家公司。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E31",
+      "target": "R08",
+      "source": "S1",
+      "locator": "L221–225",
+      "paraphrase": "阿什比组织阅读拉斯金著作，学习小组成为行会骨干。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E32",
+      "target": "R09",
+      "source": "S1",
+      "locator": "L221–229",
+      "paraphrase": "阿什比创办行会与学校并组织训练。",
+      "claim_scope": "source_claim",
+      "independence_group": "textbook-ch10",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E33",
+      "target": "R10",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "paraphrase": "馆藏图注将阿什比列为设计者。",
+      "claim_scope": "source_claim",
+      "independence_group": "vam-jewellery",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E34",
+      "target": "R11",
+      "source": "S5",
+      "locator": "孔雀胸针图注",
+      "paraphrase": "馆藏图注将手工艺行会列为制作单位。",
+      "claim_scope": "source_claim",
+      "independence_group": "vam-jewellery",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E35",
+      "target": "R12",
+      "source": "S4",
+      "locator": "Vienna 段",
+      "paraphrase": "V&A 将阿什比的行会明确列为维也纳工坊的范本。",
+      "claim_scope": "source_claim",
+      "independence_group": "vam-transmission",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E36",
+      "target": "R13",
+      "source": "S6",
+      "locator": "作品解说段",
+      "paraphrase": "馆方说明将霍夫曼列为共同创办人。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E37",
+      "target": "R14",
+      "source": "S6",
+      "locator": "作品解说段",
+      "paraphrase": "馆方说明将莫泽列为共同创办人。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E38",
+      "target": "R15",
+      "source": "S6",
+      "locator": "Designers 字段",
+      "paraphrase": "霍夫曼为馆藏列出的设计者之一。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E39",
+      "target": "R16",
+      "source": "S6",
+      "locator": "Designers 字段",
+      "paraphrase": "莫泽为馆藏列出的设计者之一。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E40",
+      "target": "R17",
+      "source": "S6",
+      "locator": "Manufacturer 字段",
+      "paraphrase": "馆藏将维也纳工坊列为制作机构。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    },
+    {
+      "id": "E41",
+      "target": "R18",
+      "source": "S6",
+      "locator": "Designers 字段",
+      "paraphrase": "馆藏将切施卡列为设计者之一。",
+      "claim_scope": "source_claim",
+      "independence_group": "met-tea",
+      "accessed": "2026-12-07",
+      "review": "AI语义核对，独立人工复核待完成"
+    }
+  ],
+  "decisions": [
+    {
+      "candidate": "图谱旧记录把莫里斯－马歇尔－福克纳公司归入人物",
+      "decision": "纠正",
+      "reason": "教材第10章 L45–47 记载公司及其人员，归入 institution/company。"
+    },
+    {
+      "candidate": "从霍夫曼访问行会推导阿什比是霍夫曼的教师",
+      "decision": "拒绝",
+      "reason": "S4 支持访问与机构范本，没有教学或师承证明。"
+    },
+    {
+      "candidate": "将1859年与1860年红屋记录拆为两个建筑",
+      "decision": "合并",
+      "reason": "S1 L43、L53 与 S3 指向同一地点同一建筑，分别记录设计语境与完工。"
+    },
+    {
+      "candidate": "取1902或1903为唯一的维也纳工坊创办年",
+      "decision": "待决",
+      "reason": "S4、S8 口径不同，需查同期章程或登记文件。"
+    },
+    {
+      "candidate": "以孔雀羽纹与茶具植物细部相似推导图案传承",
+      "decision": "拒绝",
+      "reason": "馆藏只支持各自的作品归属，组织范本无法证明图案源流。"
+    },
+    {
+      "candidate": "同章的比亚兹莱《莎乐美》插图、无出处的家居图片",
+      "decision": "不纳入",
+      "reason": "本期的家庭装饰和工坊生产问题缺少来自这两类材料的直接关系证据。"
+    }
+  ]
+}
