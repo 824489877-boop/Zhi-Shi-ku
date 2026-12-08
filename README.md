@@ -830,8 +830,8 @@ python rebuild.py
 ## 还悬着的事
 
 1. `publication` 的「内容与论证」「接受与研究」两节仍缺真实出版物检验。第 1 章的出版物只有书目信息，两节按实况整节省略，不靠书名推测。
-2. `movement` 仍是 hold。触发条件写在 `discovery.json`：任一章出现 ≥5 个有主张与形式语汇的流派，即转正式域层。
-3. 源材料（`知识元分析.rar`、`copys.rar`）已不在本机：`extract_sources.py` 会报缺失并保留 `sources.json` 原样，其余环节不受影响。
+2. ~~`movement` 仍是 hold~~（2026-12-08 已转正）：第18章出现表现主义、立体主义与俄耳甫斯主义、未来主义、俄国未来主义、旋涡主义画派、达达主义 6 个有主张与形式语汇的流派，触发 `discovery.json` 写明的转正条件（任一章 ≥5 个）。裁决 `hold → promote`，`catalog/types.json` 的 layer 升为 `domain`、`profile` 移出 `extensions`，证据补 6 条第18章逐字引文；边界校验与 25 项门禁全过。
+3. ~~源材料（`知识元分析.rar`、`copys.rar`）已不在本机~~（2026-12-08 核实：过时信息）。manifest 的 11 项源材料都在本机对应路径，`extract_sources.py` 实测 0 缺失、指纹一致。脚本仍保留"源不在本机时返回 2、不动 sources.json"的换机兜底，但当前不适用。
 4. 图1.02 卡停在 `unverified`：`visual_features`、`attribution_status` 两个核心字段未核，`dimensions`、`collection_current` 亦然。图像文件没随来源提供，补图才能动；改判读改不动它。
 5. **第 2 章证据层已清零到只剩图版（2026-12-08）**：469 条 core + 27 条 `time_range` + 20 条其他
    conditional + 4 条 `representation` 全部配上逐字引文与判读。补 core 时修了书目节 `paras=0`
@@ -862,4 +862,4 @@ python rebuild.py
    按「不硬造内容」保留占位；等第二篇／第二卷或图像资料到位再逐条建。
 3. **第二篇／第二卷进来时**，先跑 `python check_pipeline.py` 确认这版是干净的，再动卡片。
 
-`step2/extract_sources.py` 在源材料（那三个 rar）不在本机时返回 2 并保留 `sources.json` 原样，其余环节不受影响。
+`step2/extract_sources.py` 保留换机兜底：源材料不在本机时返回 2 并保留 `sources.json` 原样，其余环节不受影响。当前本机 11 项源材料齐全，实测可直接重抽。2026-12-08 补修该脚本残留的 `date.today()`——`sources.json` 的 `generated` 墙钟字段已删除，抽取结果重新成为输入的函数。

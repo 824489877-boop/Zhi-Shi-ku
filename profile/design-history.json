@@ -88,12 +88,7 @@
       "event",
       "place"
     ],
-    "extensions": [
-      {
-        "id": "movement",
-        "demote": "不足则降为 `term/style_name`（风格名），形式描述并入 `work.visual_features`；第四步核定为「暂缓」：第1章 0 实例、源侧 18 张卡 0 实例，证据不足以转正也不足以降级。"
-      }
-    ],
+    "extensions": [],
     "disabled": [
       {
         "id": "family",
@@ -256,6 +251,11 @@
       "topic": "第四步：term 的判定例外",
       "decision": "`term/period_name` 与 `term/industry_name` 不以「有可考用法」为判据，改以「有可界定时段或所指范围」为判据。",
       "reason": "原 test 要求「有可考的用法」，时期名与考古学文化名通常没有「用法」，只有所指时段；不改则这两个子类永远过不了本类型的 test，形成自相矛盾的契约。"
+    },
+    {
+      "topic": "第四步：movement 触发转正（2026-12-08）",
+      "decision": "`movement` 由扩展层升为域层，移出 extensions；hold 裁决改为 promote。",
+      "reason": "第18章出现表现主义、立体主义与俄耳甫斯主义、未来主义、俄国未来主义、旋涡主义画派、达达主义 6 个有可辨识共同主张与形式语汇、跨多名行动者的流派，达到 discovery.json 写明的触发条件「任一章出现 ≥5 个有主张与形式语汇的流派」；系统已建 50 张 movement 卡。无主张与形式语汇、仅有风格描述者仍降为 term/style_name。"
     }
   ]
 }

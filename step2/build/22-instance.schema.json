@@ -1,7 +1,7 @@
 {
   "schema": "my-agent-kds/instance/1.0",
   "domain": "设计史论",
-  "fingerprint": "eeaca8636f71d1a3ae04f02ffcda791c4a793a97409ffaec2690926c4402a916",
+  "fingerprint": "8fc03da1bf3bccd7ea514b77d04e0040d13a252ad33547fccc85bbf5870fb3ed",
   "card": {
     "path": "03-knowledge/units/<dir>/<slug>.md",
     "evidence_sidecar": "03-knowledge/evidence/<type>/<slug>.md",
@@ -1503,7 +1503,7 @@
     },
     "movement": {
       "zh": "流派",
-      "layer": "extension",
+      "layer": "domain",
       "dir": "03-knowledge/units/movements/",
       "volume": "07-术语-term.md",
       "sub_types": [

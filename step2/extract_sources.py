@@ -21,7 +21,6 @@ import hashlib
 import json
 import re
 import sys
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -619,7 +618,6 @@ def build(manifest: dict) -> dict:
 
     return {
         "schema": "my-agent-kds/extracted-sources/1.0",
-        "generated": date.today().isoformat(),
         "fingerprint": fingerprint,
         "ledger": ledger,
         "missing": missing,

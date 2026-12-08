@@ -1110,7 +1110,7 @@
       "id": "movement",
       "zh": "流派",
       "en": "Movement",
-      "layer": "extension",
+      "layer": "domain",
       "question": "这个流派或运动是什么，它主张并做成了什么？",
       "test": "有可辨识的共同主张与形式取向，跨越多个行动者或机构，且有可界定的时段。",
       "boundary": "单一机构归 institution；单一主张归 concept；仅时间段与风格描述而无主张者，作为 term 的风格名处理。",

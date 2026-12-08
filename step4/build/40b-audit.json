@@ -1,5 +1,5 @@
 {
-  "fingerprint": "f45568936161",
+  "fingerprint": "e1d9ff706d86",
   "types": 14,
   "sub_types": 123,
   "content_fields": 166,
@@ -11,8 +11,7 @@
   "cases": 34,
   "verdicts": {
     "add": 2,
-    "hold": 1,
-    "promote": 1,
+    "promote": 2,
     "reject": 4,
     "route": 2
   },
@@ -28,7 +27,5 @@
     "A9 语料覆盖：这一章与源卡里到底有没有该类实例",
     "A10 判定闭包：语料里并列考虑过的类型对，必须都有明确裁决"
   ],
-  "unverified_types": [
-    "movement"
-  ]
+  "unverified_types": []
 }

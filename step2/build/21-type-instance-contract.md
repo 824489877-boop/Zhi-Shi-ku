@@ -4,7 +4,7 @@
 >
 > 域画像：`profile/design-history.json`｜类型目录：`catalog/types.json`｜源抽取：`step2/extracted/sources.json`
 >
-> 生成器：`step2/build_instances.py`｜第二步｜输入指纹：`eeaca8636f71`
+> 生成器：`step2/build_instances.py`｜第二步｜输入指纹：`8fc03da1bf3b`
 
 
 ## 一、总览
@@ -18,7 +18,7 @@
 | `archive` | 档案 | domain | 06-文献-archive.md | 584 | 6 | 13 | 8 |
 | `term` | 术语 | core | 07-术语-term.md | 196 | 5 | 14 | 10 |
 | `concept` | 观念 | domain | 07-术语-term.md | 196 | 6 | 10 | 4 |
-| `movement` | 流派 | extension | 07-术语-term.md | 196 | 5 | 9 | 4 |
+| `movement` | 流派 | domain | 07-术语-term.md | 196 | 5 | 9 | 4 |
 | `material` | 材料 | domain | 07-术语-term.md | 196 | 6 | 11 | 4 |
 | `procedure` | 工艺 | domain | 08-程序-procedure.md | 40 | 7 | 13 | 10 |
 | `event` | 事件 | core | 09-事件-event.md | 114 | 6 | 11 | 10 |

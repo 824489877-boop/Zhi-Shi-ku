@@ -19,7 +19,7 @@
     ],
     "primary_use": "为设计史论研究与写作提供可追溯的知识元、关系与主题结构。"
   },
-  "input_digest": "5ded3d8e4c2d692f270187cc5eb7c21413a8605a0f44a2b3c35eb676703eb489",
+  "input_digest": "725bed808b13d376cb1f426f61cff357968e572e7970ca01ef6ff61463f89dc3",
   "layers": {
     "person": "core",
     "group": "domain",
@@ -30,7 +30,7 @@
     "archive": "domain",
     "term": "core",
     "concept": "domain",
-    "movement": "extension",
+    "movement": "domain",
     "material": "domain",
     "procedure": "domain",
     "event": "core",
@@ -1536,7 +1536,7 @@
     {
       "id": "movement",
       "zh": "流派",
-      "layer": "extension",
+      "layer": "domain",
       "question": "这个流派或运动是什么，它主张并做成了什么？",
       "test": "有可辨识的共同主张与形式取向，跨越多个行动者或机构，且有可界定的时段。",
       "boundary": "单一机构归 institution；单一主张归 concept；仅时间段与风格描述而无主张者，作为 term 的风格名处理。",

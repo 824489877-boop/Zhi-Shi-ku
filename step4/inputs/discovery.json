@@ -103,8 +103,8 @@
     {
       "id": "movement",
       "zh": "流派",
-      "verdict": "hold",
-      "instances": 0,
+      "verdict": "promote",
+      "instances": 6,
       "vs": [
         "term",
         "concept",
@@ -112,16 +112,32 @@
       ],
       "evidence": [
         {
-          "ref": "ch01:L38",
-          "quote": "考古学家称为奥杜韦文化（Oldowan）"
+          "ref": "ch18:L29",
+          "quote": "表现主义"
         },
         {
-          "ref": "ch01:L106",
-          "quote": "早期绳文文化时期"
+          "ref": "ch18:L64",
+          "quote": "艺术创新"
+        },
+        {
+          "ref": "ch18:L101",
+          "quote": "俄耳甫斯主义"
+        },
+        {
+          "ref": "ch18:L210",
+          "quote": "未来主义运动"
+        },
+        {
+          "ref": "ch18:L539",
+          "quote": "旋涡主义画派"
+        },
+        {
+          "ref": "ch18:L571",
+          "quote": "达达主义"
         }
       ],
-      "gap": "第1章 0 实例、源侧 18 卡 0 实例：不足以转正，也不足以按「不足则降级」下判。本章的「文化」都是考古学文化名，没有主张与形式语汇，已由 term/industry_name 承接。",
-      "decision": "保留扩展层，裁决记 hold；补 term/style_name 作为降级落点，使原降级路径可达。触发条件：任一章出现 ≥5 个有主张与形式语汇的流派，或全书画册级语料出现 3 个以上，即转正式域层。",
+      "gap": "第1章 0 实例不足以转正，故先记 hold 并补 term/style_name 降级落点。后续第18章出现表现主义、立体主义与俄耳甫斯主义、未来主义、俄国未来主义、旋涡主义画派、达达主义 6 个有可辨识共同主张与形式语汇、跨多名行动者的流派，满足触发条件「任一章出现 ≥5 个有主张与形式语汇的流派」。",
+      "decision": "由扩展层升为域层，移出 extensions；以第18章 6 个流派为转正依据。无主张与形式语汇、仅有风格描述者仍降为 term/style_name，形式描述并入 work.visual_features。",
       "fallback": "降为 term/style_name（风格名），形式描述并入 work.visual_features。"
     },
     {

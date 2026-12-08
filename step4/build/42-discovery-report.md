@@ -4,7 +4,7 @@
 >
 > 类型目录：`catalog/types.json`｜域画像：`profile/design-history.json`｜裁决输入：`step4/inputs/*.json`
 >
-> 生成器：`step4/boundary.py`｜输入指纹：`f45568936161`
+> 生成器：`step4/boundary.py`｜输入指纹：`e1d9ff706d86`
 
 ## 一、总览
 
@@ -13,7 +13,7 @@
 | `taxon` | 分类群 | 新增类型 | 6 | `person`、`group`、`term` | — |
 | `group` | 人群 | 新增类型 | 7 | `institution`、`movement`、`person` | — |
 | `material` | 材料 | 扩展转正 | 10 | `work`、`term`、`procedure` | — |
-| `movement` | 流派 | 暂缓 | 0 | `term`、`concept`、`group` | — |
+| `movement` | 流派 | 扩展转正 | 6 | `term`、`concept`、`group` | — |
 | `family` | 家族（作为独立类型） | 路由既有类型 | 2 | `institution`、`person`、`group` | group/family |
 | `sign_system` | 书写／符号系统 | 不设类型 | 3 | `work`、`concept` | — |
 | `technocomplex` | 工业复合体（文化 + 器物组合 + 时段） | 不设类型 | 5 | `term`、`movement` | — |
@@ -24,8 +24,7 @@
 | 裁决 | 数 |
 |---|---|
 | 新增类型 | 2 |
-| 扩展转正 | 1 |
-| 暂缓 | 1 |
+| 扩展转正 | 2 |
 | 路由既有类型 | 2 |
 | 不设类型 | 4 |
 
@@ -81,17 +80,21 @@
 - `ch01:L110`　找到泥土制造技术
 - `ch01:L79`　木材必须有弹性
 
-## 二.4 `movement` 流派 → 暂缓
+## 二.4 `movement` 流派 → 扩展转正
 
-- **实例**：0（门槛 5）
-- **判定缺口**：第1章 0 实例、源侧 18 卡 0 实例：不足以转正，也不足以按「不足则降级」下判。本章的「文化」都是考古学文化名，没有主张与形式语汇，已由 term/industry_name 承接。
-- **裁决**：保留扩展层，裁决记 hold；补 term/style_name 作为降级落点，使原降级路径可达。触发条件：任一章出现 ≥5 个有主张与形式语汇的流派，或全书画册级语料出现 3 个以上，即转正式域层。
+- **实例**：6（门槛 5）
+- **判定缺口**：第1章 0 实例不足以转正，故先记 hold 并补 term/style_name 降级落点。后续第18章出现表现主义、立体主义与俄耳甫斯主义、未来主义、俄国未来主义、旋涡主义画派、达达主义 6 个有可辨识共同主张与形式语汇、跨多名行动者的流派，满足触发条件「任一章出现 ≥5 个有主张与形式语汇的流派」。
+- **裁决**：由扩展层升为域层，移出 extensions；以第18章 6 个流派为转正依据。无主张与形式语汇、仅有风格描述者仍降为 term/style_name，形式描述并入 work.visual_features。
 - **退路**：降为 term/style_name（风格名），形式描述并入 work.visual_features。
 
 证据：
 
-- `ch01:L38`　考古学家称为奥杜韦文化（Oldowan）
-- `ch01:L106`　早期绳文文化时期
+- `ch18:L29`　表现主义
+- `ch18:L64`　艺术创新
+- `ch18:L101`　俄耳甫斯主义
+- `ch18:L210`　未来主义运动
+- `ch18:L539`　旋涡主义画派
+- `ch18:L571`　达达主义
 
 ## 二.5 `family` 家族（作为独立类型） → 路由既有类型
 
