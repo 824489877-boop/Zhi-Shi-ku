@@ -2,7 +2,22 @@
 
 把三套互相冲突的参考体系，压成一套**可执行、可重生成、可整包粘贴给别的模型**的契约。本域为设计史论。
 
-> **公开版说明**：本仓库不含 `step3/source/` 下的两章教材 OCR 原文（版权原因）。在线知识图谱见 GitHub Pages（根目录 `index.html`），本地完整版见 `runtime/build/74-graph.html`。
+<p align="center">
+  <img src="assets/preview/graph-force.png" alt="知识图谱 · 力导图视图：1518 个知识元、151 条正式关系" width="100%">
+</p>
+
+<p align="center"><sub>力导图视图 · 36 章 1518 个知识元 · 151 条正式关系 · 34 条对端未建 · 点击节点可展开证据</sub></p>
+
+### 看图的两个入口
+
+| 入口 | 看到什么 | 需要什么 |
+|---|---|---|
+| 本页上图（`assets/preview/*.png`） | 静态高清截图，力导图 + 层级图各一张 | 无，往下滚就能看 |
+| GitHub Pages | 可交互的完整图谱：缩放、拖动、按类型/章筛选、点节点查证据 | 仓库 `Settings → Pages → Source: main / (root)` 开启后，访问 `https://824489877-boop.github.io/Zhi-Shi-ku/` |
+
+本机看完整交互版：双击仓库根目录 `index.html`（单文件、零依赖、不联网）。
+
+> **公开版说明**：本仓库不含 `step3/source/` 下的两章教材 OCR 原文（版权原因）。根目录 `index.html` 与 `runtime/build/74-graph.html` 为同源生成物，前者供 Pages 直接托管。
 
 - **第一步**：类型与字段——这条知识是什么、每个值写在哪、什么形式。
 - **第二步**：具体知识元——一张卡确切长什么样、字段落在哪一节、怎么校验。
